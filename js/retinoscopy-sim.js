@@ -3,7 +3,7 @@ var RETSIM=(function(){
  var css='.rs{font-size:16px}.rs *{box-sizing:border-box}.rs .rs-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.rs .rs-tabs button{border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:18px;padding:6px 14px;font-size:14px;cursor:pointer}.rs .rs-tabs button[aria-pressed=true]{background:#1D4E89;color:#fff}'
  +'.rs .rs-wrap{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:900px){.rs .rs-wrap{grid-template-columns:minmax(320px,470px) 1fr}}'
  +'.rs canvas{width:100%;height:auto;border-radius:10px;background:#111;display:block;touch-action:none;cursor:ew-resize}'
- +'.rs .rs-panel{border:1px solid #d5e3f3;border-radius:10px;padding:10px 12px;background:#fff;color:#1b2a3a}.rs .rs-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.rs .rs-row label{font-size:14px;font-weight:600;min-width:118px}'
+ +'.rs .rs-panel{border:1px solid #d5e3f3;border-radius:10px;padding:10px 12px;background:#fff;color:#1b2a3a}.rs .rs-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.rs .rs-row label{font-size:14px;font-weight:600;min-width:118px}.rs-rx{margin:10px 0 6px;padding:10px 12px;border:1px solid #d6e0ec;border-radius:10px;background:#f7faff}.rs-rx-h{font-size:14px;font-weight:700;margin-bottom:6px}.rs-rx-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rs-rx-f{display:flex;flex-direction:column;gap:3px;margin:0;font-weight:400}.rs-rx-f span{font-size:12.5px;color:#4a5668;font-weight:600}.rs-rx-f input{width:100%;min-width:0;padding:6px 8px;font-size:16px;border:1px solid #b9c6d6;border-radius:6px;background:#fff}.rs-rx-out{margin-top:8px;font-size:15px}.rs-rx-out b{font-size:16px}.rs-rx-note{font-size:12.5px;color:#6b7785;margin-top:2px}'
  +'.rs select,.rs input[type=number]{border:1px solid #c9d6e6;border-radius:6px;padding:4px 6px;font-size:14px;max-width:110px}.rs input[type=range]{flex:1;min-width:140px}'
  +'.rs .rs-b{border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:16px;padding:4px 11px;font-size:13px;cursor:pointer}.rs .rs-b.pri{background:#1D4E89;color:#fff}.rs .rs-b:disabled{opacity:.5;cursor:default}'
  +'.rs .rs-lens{font-size:22px;font-weight:700;color:#1D4E89;min-width:90px;text-align:center}.rs .rs-meta{font-size:13px;color:#5f6b7a}.rs .rs-case{background:#f6f9fd;border-left:4px solid #1D4E89;padding:8px 12px;border-radius:0 8px 8px 0;margin:0 0 8px;font-size:15px}'
@@ -131,7 +131,14 @@ var RETSIM=(function(){
    function wsDraw(){ws.innerHTML=S.rec.length?'<table class="rs-ws"><tr><th>Meridian</th><th>Gross</th><th>Net (gross − working lens)</th></tr>'+S.rec.map(function(r){return '<tr><td>'+r.m+'°</td><td>'+f2(r.g)+'</td><td>'+f2(r.g-r.w)+'</td></tr>'}).join('')+'</table>':'<p class="rs-meta">No meridians recorded yet.</p>'}
    wsDraw();
    rb.querySelector('#rsRec').onclick=function(){var m=an(S.th+90);S.rec=S.rec.filter(function(r){return r.m!==m});S.rec.push({m:m,g:S.L,w:W()});if(S.rec.length>2)S.rec.shift();wsDraw()};
-   p.appendChild(el('div',{'class':'rs-row'},'<label>Your prescription</label>Sph <input type="number" id="rsAS" step="0.25" value="0"> Cyl <input type="number" id="rsAC" step="0.25" value="0"> × <input type="number" id="rsAA" step="5" min="0" max="180" value="180">'));
+   var rx=el('div',{'class':'rs-rx'},'<div class="rs-rx-h">Your prescription</div><div class="rs-rx-g">'+
+    '<label class="rs-rx-f"><span>Sphere (D)</span><input type="number" id="rsAS" step="0.25" value="0" inputmode="decimal"></label>'+
+    '<label class="rs-rx-f"><span>Cylinder (D)</span><input type="number" id="rsAC" step="0.25" value="0" inputmode="decimal"></label>'+
+    '<label class="rs-rx-f"><span>Axis (°)</span><input type="number" id="rsAA" step="5" min="0" max="180" value="180" inputmode="numeric"></label></div>'+
+    '<div class="rs-rx-out" aria-live="polite"></div><div class="rs-rx-note">Minus or plus cylinder: both are accepted.</div>');p.appendChild(rx);
+   (function(){function sg(v){v=+v||0;return (v>0?'+':v<0?'\u2212':'')+Math.abs(v).toFixed(2)}function up(){var s=rx.querySelector('#rsAS').value,c=+rx.querySelector('#rsAC').value||0,a=rx.querySelector('#rsAA').value||180;
+    rx.querySelector('.rs-rx-out').innerHTML='Reads as: <b>'+(Math.abs(c)<0.125?sg(s)+' DS':sg(s)+' / '+sg(c)+' \u00d7 '+Math.round(+a)+'\u00b0')+'</b>'}
+    rx.querySelectorAll('input').forEach(function(i){i.addEventListener('input',up)});up()})();
    var ab=el('div',{'class':'rs-row'},'<button type="button" class="rs-b pri" id="rsChk">Check</button><button type="button" class="rs-b" id="rsShow">Show answer</button><button type="button" class="rs-b" id="rsNext">Next case</button>');p.appendChild(ab);
    var fb=el('div');p.appendChild(fb);
    ab.querySelector('#rsChk').onclick=function(){var aS=+p.querySelector('#rsAS').value||0,aC=+p.querySelector('#rsAC').value||0,aA=+p.querySelector('#rsAA').value||180;if(aC>0){aS=aS+aC;aC=-aC;aA=an(aA+90)}

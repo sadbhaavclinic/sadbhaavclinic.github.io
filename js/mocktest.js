@@ -204,7 +204,7 @@
       bar.appendChild(fill); td.appendChild(bar); tr.appendChild(td);
       body.appendChild(tr);
     });
-    tb.appendChild(body); tw.appendChild(tb); r.appendChild(tw);
+    tb.appendChild(body); tw.appendChild(tb); if (Object.keys(topics).length > 1) r.appendChild(tw);
 
     var acts = el('div', 'mt-actions');
     acts.appendChild(btn('mt-btn mt-primary', 'Retake this test', function () { clear(); begin(false); }));

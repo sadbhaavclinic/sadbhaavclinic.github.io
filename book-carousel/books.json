@@ -1,5 +1,13 @@
 [
  {
+  "title": "OKAT Decoded Volume 1: Foundational Knowledge",
+  "subtitle": "#1 bestseller, Amazon India Medical Entrance Exam eBooks. 3,300 original MCQs on the basic sciences for AIOS-OKAT",
+  "cover": "images/okat-decoded-vol1.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HNTTY422?tag=dhavalb20-21",
+  "category": "Ophthalmology Students",
+  "featured": true
+ },
+ {
   "title": "OptomDecoded: Comprehensive Optometry",
   "subtitle": "Licensing exam edition: 5,885 original MCQs, 150 OSCE stations and 800 viva questions",
   "cover": "images/optom-decoded-cover.jpg",
@@ -60,6 +68,22 @@
   "subtitle": "European Board of Ophthalmology Diploma: 3,721 original MCQs",
   "cover": "images/febo-decoded-cover.jpg",
   "amazonUrl": "https://www.amazon.in/dp/B0HRWWWGK3?tag=dhavalb20-21",
+  "category": "Ophthalmology Students",
+  "featured": true
+ },
+ {
+  "title": "OKAT Decoded Volume 2: Clinical Knowledge",
+  "subtitle": "Top-4 bestseller, Amazon India Medical Entrance Exam eBooks. 4,500 original MCQs across the clinical subspecialties",
+  "cover": "images/okat-decoded-vol2.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HNTX9BNX?tag=dhavalb20-21",
+  "category": "Ophthalmology Students",
+  "featured": true
+ },
+ {
+  "title": "OKAT Decoded Volume 3: Clinical Skills",
+  "subtitle": "#2 bestseller, Amazon India Medical Entrance Exam eBooks. 2,400 original MCQs: case vignettes and data interpretation",
+  "cover": "images/okat-decoded-vol3.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HP8T9HPX?tag=dhavalb20-21",
   "category": "Ophthalmology Students",
   "featured": true
  },

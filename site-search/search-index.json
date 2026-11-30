@@ -4718,5 +4718,170 @@
   "title": "Dry Eye Diagnosis Checker: TFOS DEWS III (2025) and DEWS II Criteria",
   "url": "dry-eye-diagnosis-checker-tfos-dews.html",
   "desc": "Check dry eye diagnosis with TFOS DEWS III (OSDI-6 4 or more) and DEWS II criteria: non-invasive breakup time under 10 s, osmolarity 308, staining thresholds, test order, subtype clues and mimics."
+ },
+ {
+  "title": "Ophthalmic Surgery Simulator: Free Practice for Capsulorhexis, Phaco Fluidics, PCR, MSICS, Trabeculectomy and Injections",
+  "url": "surgery-simulator.html",
+  "desc": "Free browser-based ophthalmic surgery simulators: capsulorhexis, phaco fluidics and surge, incisions, hydrodissection, nucleus management, IOL insertion, toric alignment, posterior capsule rupture, MSICS, trabeculectomy and intravitreal injection."
+ },
+ {
+  "title": "Capsulorhexis Simulator: Practise a Round, Centred 5 to 5.5 mm Rhexis and Rescue a Runout",
+  "url": "capsulorhexis-simulator.html",
+  "desc": "An interactive capsulorhexis trainer: puncture, raise the flap and tear a continuous curvilinear capsulorhexis with your mouse or finger. Regrasp, manage OVD, rescue runouts, and get scored on size, roundness, centration and IOL overlap."
+ },
+ {
+  "title": "Phaco Fluidics and Surge Simulator: Bottle Height, Vacuum, Flow and Chamber Stability",
+  "url": "phaco-fluidics-surge-simulator.html",
+  "desc": "A live phaco fluidics simulator: set bottle height, aspiration flow, vacuum limit, pump type, tubing and tip, occlude and release the tip, and watch eye pressure, line vacuum and the chamber depth respond, including post-occlusion surge."
+ },
+ {
+  "title": "Cataract Incision Architecture Simulator: Self-Sealing Wounds, Iris Prolapse and Induced Astigmatism",
+  "url": "cataract-incision-architecture-simulator.html",
+  "desc": "Build a clear corneal, limbal or MSICS scleral tunnel incision: choose width, tunnel length, uniplanar, biplanar or triplanar architecture, blade and entry, and see whether it will seal, prolapse the iris, oar-lock or detach Descemet, with typical induced astigmatism."
+ },
+ {
+  "title": "Phaco Nucleus Management Simulator: Divide and Conquer, Chop, Hard and Soft Nuclei Step by Step",
+  "url": "phaco-nucleus-management-simulator.html",
+  "desc": "Step-by-step decision simulator for nucleus management in phaco: divide and conquer, horizontal chop, brunescent and soft nuclei, with settings, technique and safety at each step and drawings that update as you go."
+ },
+ {
+  "title": "Hydrodissection Simulator: Fluid Wave, Decompression, Free Rotation and the Posterior Polar Trap",
+  "url": "hydrodissection-simulator.html",
+  "desc": "Interactive hydrodissection simulator: inject under the rhexis edge, watch the fluid wave cross the red reflex, decompress the bag, test rotation, and learn to avoid capsular block and posterior capsule rupture in pseudoexfoliation and posterior polar cataract."
+ },
+ {
+  "title": "IOL Insertion and Orientation Simulator: Right Way Up (Z not S), In the Bag or Sulcus",
+  "url": "iol-insertion-orientation-simulator.html",
+  "desc": "Step-by-step simulator for IOL insertion: open the bag with OVD, recognise an upside-down IOL (S shape) from the right orientation (Z shape), inject safely, dial the haptics in, and choose a sulcus IOL and power after a capsule tear."
+ },
+ {
+  "title": "Toric IOL Alignment Simulator: Reference Marks, Cyclotorsion and Residual Astigmatism",
+  "url": "toric-iol-alignment-simulator.html",
+  "desc": "Align a toric IOL under the microscope: rotate the degree gauge to the reference marks to allow for cyclotorsion, dial the IOL to the target axis, and see the true axis error, residual cylinder and percentage of the toric effect lost."
+ },
+ {
+  "title": "Posterior Capsule Rupture Simulator: First Actions, Vitrectomy, IOL Choice and Dropped Nucleus",
+  "url": "posterior-capsule-rupture-simulator.html",
+  "desc": "A step-by-step decision simulator for posterior capsule rupture: recognise the signs, keep the chamber formed, protect the nucleus, stain and remove vitreous, choose the IOL, and manage a dropped nucleus without chasing it."
+ },
+ {
+  "title": "MSICS Simulator: Manual Small Incision Cataract Surgery Step by Step",
+  "url": "msics-steps-simulator.html",
+  "desc": "A step-by-step decision simulator for manual small incision cataract surgery (MSICS): peritomy, scleral groove, sclerocorneal tunnel, entry, capsulotomy, nucleus prolapse, delivery with an irrigating vectis, cortex and IOL."
+ },
+ {
+  "title": "Trabeculectomy Simulator: Mitomycin C, Scleral Flap, Sclerostomy and Flow Titration Step by Step",
+  "url": "trabeculectomy-steps-simulator.html",
+  "desc": "A step-by-step decision simulator for trabeculectomy with mitomycin C: fornix-based flap, wide posterior MMC, partial-thickness scleral flap, sclerostomy, peripheral iridectomy, releasable sutures and watertight closure."
+ },
+ {
+  "title": "Intravitreal Injection Simulator: Choose the Site, Distance from the Limbus and Safe Technique",
+  "url": "intravitreal-injection-simulator.html",
+  "desc": "Practise choosing the intravitreal injection site on a phakic or pseudophakic eye: measure the distance from the limbus, pick the quadrant, avoid the 3 and 9 o’clock meridians, and test yourself on asepsis and aftercare."
+ },
+ {
+  "title": "RAPD Simulator: Practise the Swinging Flashlight Test and Grade with Neutral Density Filters",
+  "url": "rapd-swinging-flashlight-simulator.html",
+  "desc": "Practise the swinging flashlight test on eight cases: optic neuritis, central retinal artery occlusion, asymmetric glaucoma, dense cataract, third nerve palsy, Horner syndrome and bilateral optic atrophy, and grade the RAPD with neutral density filters."
+ },
+ {
+  "title": "Cover Test Simulator: Cover–Uncover, Alternate Cover and Prism Measurement of Squint",
+  "url": "cover-test-simulator.html",
+  "desc": "Practise the cover–uncover and alternate cover tests on nine cases (esotropia, exotropia, phorias, alternating squint, hypertropia and intermittent exotropia) and measure the deviation with a prism bar."
+ },
+ {
+  "title": "Goldmann Applanation Tonometry Simulator: Read the Mires and Avoid the Common Errors",
+  "url": "goldmann-applanation-tonometry-simulator.html",
+  "desc": "Practise Goldmann applanation tonometry: turn the dial until the inner edges of the mires touch, and learn to correct thick and thin mires, unequal semicircles, pulsation, high astigmatism and thin corneas after LASIK."
+ },
+ {
+  "title": "Focimeter (Lensometer) Simulator: Read Sphere, Cylinder, Axis and Prism from Spectacles",
+  "url": "focimeter-lensometer-simulator.html",
+  "desc": "Practise neutralising spectacle lenses with a manual focimeter: rotate the axis wheel until the lines are continuous, focus the sphere and cylinder lines, read the axis and measure prism from the target displacement."
+ },
+ {
+  "title": "Gonioscopy Grading Practice: Shaffer Grade, Angle Structures, PAS, PXF, Pigment Dispersion and Recession",
+  "url": "gonioscopy-grading-practice.html",
+  "desc": "Practise gonioscopy grading on original drawings: identify the deepest visible structure, assign the Shaffer grade and recognise synechial closure, pseudoexfoliation, pigment dispersion, angle recession and neovascularisation."
+ },
+ {
+  "title": "Fundus Grading Practice: Diabetic Retinopathy, Macular Oedema and ROP Zone, Stage and Treatment",
+  "url": "fundus-grading-dr-rop-practice.html",
+  "desc": "Practise grading diabetic retinopathy (international scale, 4-2-1 rule, high-risk PDR) and macular oedema on original fundus drawings, and ROP zone, stage, plus disease and ETROP treatment decisions on zone diagrams."
+ },
+ {
+  "title": "Corneal Laceration Suturing Simulator: Bite Length, Depth, Spacing and a Watertight Seidel Test",
+  "url": "corneal-laceration-suturing-simulator.html",
+  "desc": "Practise suturing corneal and corneoscleral lacerations: place each 10-0 nylon bite with the mouse, choose its depth, and get feedback on equal bites, length, orientation, visual axis, spacing and a Seidel test for leaks."
+ },
+ {
+  "title": "Keratoplasty Suturing Simulator: Cardinal Sutures, Even Spacing and Suture-Induced Astigmatism",
+  "url": "keratoplasty-suturing-simulator.html",
+  "desc": "Place 16 interrupted 10-0 nylon sutures in a penetrating keratoplasty: learn the cardinal order (12, 6, 3, 9), even spacing and tension, and see the astigmatism a tight suture creates."
+ },
+ {
+  "title": "Lid Laceration Repair Simulator: Margin Alignment, Tarsus, Skin and Canalicular Injuries",
+  "url": "lid-laceration-repair-simulator.html",
+  "desc": "Step-by-step simulator for repairing full-thickness lid margin lacerations (grey line suture first, tarsus, skin) and canalicular lacerations with a stent."
+ },
+ {
+  "title": "Retinal Detachment Surgery Simulator: Pneumatic Retinopexy, Scleral Buckle or Vitrectomy?",
+  "url": "retinal-detachment-surgery-choice-simulator.html",
+  "desc": "Decide how to repair retinal detachments: pneumatic retinopexy, scleral buckle or vitrectomy, with tamponade choice and positioning, across four cases including PVR and a giant retinal tear."
+ },
+ {
+  "title": "Vitrectomy Simulator: Pars Plana Vitrectomy Step by Step for Retinal Detachment",
+  "url": "vitrectomy-steps-simulator.html",
+  "desc": "Step-by-step pars plana vitrectomy simulator: port placement, checking the infusion, core vitrectomy, posterior hyaloid with triamcinolone, peripheral shave, fluid–air exchange, endolaser and tamponade."
+ },
+ {
+  "title": "Macular Hole Surgery Simulator: Vitrectomy, ILM Peel, Gas and Positioning",
+  "url": "macular-hole-surgery-simulator.html",
+  "desc": "Step-by-step simulator for full-thickness macular hole surgery: vitrectomy and PVD, ILM staining and peeling, gas tamponade, positioning and gas safety."
+ },
+ {
+  "title": "Retinal Laser Simulator: Panretinal Photocoagulation and Barrage Laser Practice",
+  "url": "retinal-laser-prp-barrage-simulator.html",
+  "desc": "Place laser burns yourself: titrate power, choose spot size, spacing and patterns, and practise panretinal photocoagulation (avoiding macula, disc and vessels) and barrage laser around a horseshoe tear."
+ },
+ {
+  "title": "Anterior Segment Laser Simulator: Nd:YAG Capsulotomy, Laser Iridotomy and SLT",
+  "url": "yag-capsulotomy-lpi-slt-laser-simulator.html",
+  "desc": "Practise Nd:YAG posterior capsulotomy (energy, focus, opening size, avoiding IOL pits), laser peripheral iridotomy (site, patency, thick irides) and selective laser trabeculoplasty (titration, spot count)."
+ },
+ {
+  "title": "Entropion and Ectropion Surgery Simulator: Which Operation for Which Lid?",
+  "url": "entropion-ectropion-surgery-simulator.html",
+  "desc": "Decide the operation for six lid malpositions: involutional and cicatricial entropion (including trachomatous trichiasis), involutional, medial, cicatricial and paralytic ectropion, using laxity tests and causes."
+ },
+ {
+  "title": "Ptosis Surgery Simulator: Choosing the Operation and Levator Advancement Step by Step",
+  "url": "ptosis-surgery-simulator.html",
+  "desc": "Choose the right ptosis operation by levator function and phenylephrine response (MMCR, levator advancement, levator resection, frontalis sling), then perform a levator advancement step by step."
+ },
+ {
+  "title": "Lacrimal Surgery Simulator: Congenital Blockage, DCR Steps and Acute Dacryocystitis",
+  "url": "lacrimal-dcr-surgery-simulator.html",
+  "desc": "Manage watery eyes: congenital nasolacrimal duct obstruction by age, external dacryocystorhinostomy step by step, and acute dacryocystitis (antibiotics first, no probing)."
+ },
+ {
+  "title": "Chalazion Surgery and Evisceration vs Enucleation Simulator",
+  "url": "chalazion-evisceration-enucleation-simulator.html",
+  "desc": "Step-by-step chalazion incision and curettage (and when to biopsy), and the choice between evisceration and enucleation, including the rule never to eviscerate an eye with a suspected tumour."
+ },
+ {
+  "title": "Pterygium Surgery Simulator: Excision with Conjunctival Autograft Step by Step",
+  "url": "pterygium-surgery-simulator.html",
+  "desc": "Step-by-step pterygium surgery: indications, excision of head and body, smoothing the cornea, harvesting a thin Tenon-free conjunctival autograft, limbus-to-limbus orientation, fibrin glue or sutures, and recurrent pterygium."
+ },
+ {
+  "title": "DMEK and DSAEK Simulator: Endothelial Keratoplasty Step by Step",
+  "url": "dmek-dsaek-simulator.html",
+  "desc": "Step-by-step simulator for endothelial keratoplasty: when to choose DMEK or DSAEK, descemetorhexis, inferior iridotomy, graft injection and orientation, unfolding, air or gas tamponade and positioning."
+ },
+ {
+  "title": "Strabismus Surgery Simulator: Recession and Resection Step by Step",
+  "url": "strabismus-surgery-steps-simulator.html",
+  "desc": "Step-by-step simulator for horizontal strabismus surgery: exposing and isolating the muscle, locking sutures, disinsertion, measuring a recession, safe partial-thickness scleral bites, and resection."
  }
 ]
