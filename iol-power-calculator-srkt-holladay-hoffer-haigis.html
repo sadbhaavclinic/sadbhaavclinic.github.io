@@ -284,12 +284,14 @@
             <li class="nav-item dropdown" data-nav="practice">
               <a href="#" title="Mock tests, cases and exam guides" class="nav-link dropdown-toggle" id="practiceNavDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Exam Prep</a>
               <div class="dropdown-menu" aria-labelledby="practiceNavDropdown">
+                <a class="dropdown-item" href="eye-care-exams-worldwide.html">Exams Worldwide (by region and role)</a>
                 <a class="dropdown-item" href="mock-tests.html">Free Timed Mock Tests</a>
                 <a class="dropdown-item" href="spot-the-diagnosis.html">Spot the Diagnosis (226 cases)</a>
                 <a class="dropdown-item" href="viva-hot-seat.html">Viva Hot Seat (123 stations)</a>
                 <a class="dropdown-item" href="ophthalmology-osce-stations.html">OSCE Spot Stations (87 stations)</a>
                 <a class="dropdown-item" href="ophthalmology-practical-exam-case-kit.html">MS/DNB Practical Case Kit</a>
                 <a class="dropdown-item" href="ophthalmology-theory-short-notes.html">Theory Short Notes</a>
+                <a class="dropdown-item" href="rpcqbank.html">MD/MS/DNB Theory Question Bank</a>
                 <a class="dropdown-item" href="diagnostics-lab.html">Diagnostics Lab (fields, OCT, FFA and more)</a>
                 <a class="dropdown-item" href="ophthalmic-instruments-atlas.html">Instruments Atlas (viva)</a>
                 <div class="dropdown-divider"></div>
@@ -393,8 +395,10 @@
 .cx-ok{color:#1e7b3a;font-weight:600}.cx-bad{color:#b3261e;font-weight:600}.cx-mid{color:#9a5b00;font-weight:600}
 @media(max-width:760px){.bx-eyes{grid-template-columns:1fr}.bx-eye{border-right:0;border-bottom:1px solid #d5e3f3}}
 @media(max-width:420px){.bx-f{grid-template-columns:1fr}}
-@media print{body *{visibility:hidden}#iolcalc,#iolcalc *{visibility:visible}#iolcalc{position:absolute;left:0;top:0;width:100%;font-size:11px}#iolcalc .bx-noprint{display:none}.bx-eyes{grid-template-columns:1fr 1fr!important}#iolcalc input,#iolcalc select{border:0!important;background:transparent!important}}
+@page{margin:8mm}.bx-paed{margin:10px 0;padding:8px 12px;border:1px solid #f0c27a;background:#fff8ec;border-radius:6px;font-size:13px}.bx-paed p{margin:4px 0}.bx-ph{font-weight:700;color:#8a4b00;margin-bottom:4px}.bx-pt{border-collapse:collapse;margin:6px 0}.bx-pt td,.bx-pt th{border:1px solid #e5d3b3;padding:3px 8px;font-size:12.5px}.bx-pn{font-size:12px;color:#5a4a33}
+@media print{.iol-ph{display:none!important}#iolcalc{zoom:.7}body *{visibility:hidden}#iolcalc,#iolcalc *{visibility:visible}#iolcalc{position:absolute;left:0;top:0;width:100%;font-size:11px}#iolcalc .bx-noprint{display:none}.bx-eyes{grid-template-columns:1fr 1fr!important}#iolcalc input,#iolcalc select{border:0!important;background:transparent!important}}
 </style>
+<div class="iol-tools" style="border:1px solid #d5e3f3;background:#f6f9fd;border-radius:8px;padding:8px 12px;margin:0 0 12px;font-size:14.5px"><strong>More IOL tools:</strong> <a href="toric-iol-rotation-calculator.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">Toric IOL rotation planner</a> · <a href="refractive-surprise-iol-exchange-piggyback-calculator.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">Refractive surprise planner</a> · <a href="second-eye-iol-power-adjustment-calculator.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">Second-eye adjustment</a> · <a href="personalised-iol-constant-optimisation-calculator.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">Personalise your constants</a> · <a href="sia-toric-calculator.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">SIA and toric planning</a> · <a href="paediatric-cataract-iol-power-calculation.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">Paediatric IOL power</a> · <a href="post-refractive-iol-calculation.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">After refractive surgery</a> · <a href="sulcus-iol-power-adjustment.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">Sulcus IOL power</a> · <a href="lricalculator.html" style="color:#1D4E89;text-decoration:underline;font-weight:600">LRI calculator</a></div>
 <div class="bx-wrap" id="iolcalc">
 <div class="bx-head"><b>Biometry and IOL calculation</b><span><input id="bxName" type="text" placeholder="Patient name or ID (optional)" aria-label="Patient name or ID"> &nbsp;<span id="bxDate"></span></span></div>
 <div class="bx-set">
@@ -406,7 +410,7 @@
  <div><label for="ioSIA">SIA (D)</label><input id="ioSIA" type="number" step="0.01" value="0.30" inputmode="decimal"></div>
  <div><label for="bxIncSite">Incision</label><select id="bxIncSite"><option value="temporal">Temporal</option><option value="superior">Superior</option><option value="custom">Custom meridian</option></select></div>
  <div id="bxIncWrap" style="display:none"><label for="ioInc">Meridian (&deg;)</label><input id="ioInc" type="number" step="1" value="" inputmode="decimal"></div>
- <div><label for="ioAge">Age (years)</label><input id="ioAge" type="number" step="1" value="" inputmode="decimal"></div>
+ <div><label for="ioAge">Age (years)</label><input id="ioAge" type="number" step="0.5" min="0" value="" placeholder="e.g. 0.5" inputmode="decimal"></div>
  <div class="bx-chk"><input type="checkbox" id="ioWK"><label for="ioWK" style="display:inline">Wang-Koch for AL &gt; 25 mm</label></div>
  <div class="bx-chk"><input type="checkbox" id="ioPost"><label for="ioPost" style="display:inline">Previous LASIK, PRK, SMILE or RK</label></div>
 </div>
@@ -414,6 +418,7 @@
  <div class="bx-eye bx-od" data-eye="od"></div>
  <div class="bx-eye bx-os" data-eye="os"></div>
 </div>
+<div id="bxPaed" class="bx-paed" style="display:none"></div>
 <div class="bx-foot"><span id="bxNote"></span>
  <div class="bx-noprint"><button type="button" class="bx-btn" id="ioPrint">Print report</button><button type="button" class="bx-btn bx-g" id="ioCopy">Copy summary for notes</button><button type="button" class="bx-btn bx-g" id="bxCopyEye">Copy right-eye values to left</button><button type="button" class="bx-btn bx-g" id="bxClear">Clear both eyes</button></div>
  <p style="margin:6px 0 0">For learning and cross-checking only. Base surgical decisions on your biometer's software and validated online calculators, with lens constants optimised for your IOL. Nothing is stored or sent.</p></div>
@@ -475,6 +480,7 @@ var dt=new Date();$('bxDate').textContent=dt.toLocaleDateString('en-GB',{day:'2-
 function incMeridian(k){var s=$('bxIncSite').value;if(s==='custom'){return num('ioInc')}if(s==='superior')return 90;return k==='od'?180:0}
 function eyeData(k){var p='bx'+k;return{L:num(p+'AL'),ACD:num(p+'ACD'),K1:num(p+'K1'),K1A:num(p+'K1A'),K2:num(p+'K2'),T:num(p+'T')}}
 var summary={};
+var EM={};
 function calcEye(k,c,warnG){var p='bx'+k,e=eyeData(k),out=$(p+'Out'),warn=[];summary[k]='';
  var K1=e.K1,K2=e.K2,L=e.L;var a2=isNaN(e.K1A)?NaN:axisNorm(e.K1A+90);$(p+'K2A').textContent=isNaN(a2)?'–':(Math.round(a2)||180);
  if(!(K1>30&&K1<60)||!(K2>30&&K2<60)){$(p+'DK').textContent='–';$(p+'MK').textContent='–'}else{var cyl=Math.abs(K2-K1),st=K2>=K1?a2:e.K1A;$(p+'DK').textContent='-'+cyl.toFixed(2)+' D @ '+(isNaN(st)?'–':((Math.round(axisNorm(st))||180)+'°'));$(p+'MK').textContent=((K1+K2)/2).toFixed(2)+' D ('+(337.5/((K1+K2)/2)).toFixed(2)+' mm)'}
@@ -496,7 +502,7 @@ function calcEye(k,c,warnG){var p='bx'+k,e=eyeData(k),out=$(p+'Out'),warn=[];sum
   var best=rows.slice().sort(function(a,b){var da=Math.abs(a[1]-T)+(a[1]>T?0.06:0),db=Math.abs(b[1]-T)+(b[1]>T?0.06:0);return da-db})[0];
   html+='<table class="bx-p"><tr><th>IOL (D)</th><th>Ref (D)</th></tr>'+rows.map(function(o){return'<tr'+(o[0]===best[0]?' class="hit"':'')+'><td>'+o[0].toFixed(1)+'</td><td>'+(isNaN(o[1])?'–':f2(o[1]))+'</td></tr>'}).join('')+'</table>';
   html+='<div class="bx-fe">Emme. IOL: <b>'+P0.toFixed(2)+'</b> D</div></div>';
-  emme[fk]=best;});
+  emme[fk]=best;EM[k+fk]=P0;});
  html+='</div><p style="font-size:12px;margin:4px 0 0">'+recTxt(L)+' Highlighted row: power closest to target '+f2(T)+' D.</p>';
  var keys=Object.keys(emme).filter(function(x){return r.indexOf(x)>-1});if(keys.length>1){var ps=keys.map(function(x){return emme[x][0]});var spread=Math.max.apply(null,ps)-Math.min.apply(null,ps);if(spread>0.5)warn.push('<span class="cx-mid">Suited formulas differ by '+spread.toFixed(1)+' D: re-check biometry.</span>')}
  var ch=emme.srkt?emme.srkt[0]:NaN;if(!isNaN(ch))html+='<p style="font-size:12px;margin:3px 0 0">Sulcus (3-piece, no optic capture): about '+sulcus(ch).toFixed(1)+' D for '+ch.toFixed(1)+' D in the bag.</p>';
@@ -512,16 +518,34 @@ function calcEye(k,c,warnG){var p='bx'+k,e=eyeData(k),out=$(p+'Out'),warn=[];sum
  out.innerHTML=html;
  summary[k]=EYES[k].n+': AL '+L.toFixed(2)+', K '+K1.toFixed(2)+'/'+K2.toFixed(2)+', ACD '+(isNaN(ACD)?'-':ACD.toFixed(2))+', target '+f2(T)+'; '+Object.keys(emme).map(function(x){return IOLF.F[x].n+' '+emme[x][0].toFixed(1)+' ('+f2(emme[x][1])+')'}).join(', ')+'.'+(summary[k+'t']||'');
  return{L:L,K:K};}
+function r05(x){return Math.round(x*2)/2}
+function paed(age){var box=$('bxPaed');if(!(age>0&&age<10)){box.style.display='none';box.innerHTML='';box.removeAttribute('data-h');return}
+ var t7,t7txt;if(age<1){t7=6;t7txt='+6 to +10 D (or consider leaving the eye aphakic with a contact lens under about 7 months, as in the Infant Aphakia Treatment Study)'}else if(age<7){t7=r05(7-age);t7txt='+'+t7.toFixed(1)+' D'}else{t7=0.5;t7txt='plano to about +0.5 D'}
+ var fac=age<2?0.8:(age<=8?0.9:1),pc=Math.round((1-fac)*100);
+ var rows=['od','os'].map(function(k){var P=EM[k+'srkt'];if(isNaN(P)||P===undefined)return '';return '<tr><td>'+(k==='od'?'Right (OD)':'Left (OS)')+'</td><td>'+P.toFixed(2)+' D</td><td>'+(fac<1?r05(P*fac).toFixed(1)+' D (−'+pc+'%)':'No reduction after 8 years')+'</td></tr>'}).join('');
+ box.style.display='';
+ var H='<div class="bx-ph">Child: suggested undercorrection for age '+age+' year'+(age==1?'':'s')+'</div>'
+ +'<p><b>Rule of 7</b> (Wilson: age + target ≈ 7, up to age 7): aim for <b>'+t7txt+'</b> at the spectacle plane. '
+ +'<button type="button" class="bx-btn bx-noprint" id="bxUse7">Use +'+t7.toFixed(1)+' D as target for both eyes</button></p>'
+ +(rows?'<table class="bx-pt"><tr><th>Eye</th><th>Emmetropic IOL (SRK/T)</th><th>Dahan: implant</th></tr>'+rows+'</table>':'<p>Enter biometry to see the Dahan power.</p>')
+ +'<p class="bx-pn"><b>Dahan</b>: implant 80% of the emmetropic power under 2 years and 90% from 2 to 8 years (shown here using the SRK/T emmetropic power). '
+ +'Unilateral cataract: many surgeons choose a smaller hyperopic target, closer to the fellow eye, to limit anisometropia. Use immersion A-scan under anaesthesia; contact A-scan shortens the axial length. '
+ +'These are guides, not rules: the surgeon decides. More: <a href="paediatric-cataract-iol-power-calculation.html">paediatric IOL power calculation</a>.</p>';
+ if(box.getAttribute('data-h')!==H){box.innerHTML=H;box.setAttribute('data-h',H)}
+ box.setAttribute('data-t7',t7);}
 function calc(){var A=num('ioA');if(!(A>110&&A<125)){$('bxNote').innerHTML='<span class="cx-bad">Enter an A-constant between 110 and 125.</span>';return}
  var c=IOLF.consts(A);if($('ioA0').value!==''&&!isNaN(num('ioA0'))){c.a0=num('ioA0');c.a1=isNaN(num('ioA1'))?0.4:num('ioA1');c.a2=isNaN(num('ioA2'))?0.1:num('ioA2');c.a0est=false}
  summary.odt='';summary.ost='';var od=calcEye('od',c),os=calcEye('os',c),notes=[];
- var age=num('ioAge');if(age>0&&age<10)notes.push('<span class="cx-bad">Child under 10: see <a href="paediatric-cataract-iol-power-calculation.html">paediatric IOL power</a> for undercorrection targets.</span>');
+ var age=num('ioAge');paed(age);
  if(od&&os){var dl=Math.abs(od.L-os.L),dk=Math.abs(od.K-os.K);if(dl>0.3)notes.push('<span class="cx-mid">AL differs by '+dl.toFixed(2)+' mm between eyes (more than 0.3 mm): re-measure unless anisometropia explains it.</span>');if(dk>0.9)notes.push('<span class="cx-mid">Mean K differs by '+dk.toFixed(2)+' D between eyes (more than 0.9 D): re-measure.</span>');if(dl<=0.3&&dk<=0.9)notes.push('<span class="cx-ok">Interocular check passed</span> (AL difference '+dl.toFixed(2)+' mm, K difference '+dk.toFixed(2)+' D).')}
  notes.push('Constants: A '+c.A.toFixed(2)+', SRK/T ACD '+c.acd.toFixed(2)+', Holladay SF '+c.sf.toFixed(2)+', Hoffer pACD '+c.pacd.toFixed(2)+', Haigis a0 '+c.a0.toFixed(2)+(c.a0est?' (estimated from A)':'')+'.');
  $('bxNote').innerHTML=notes.join(' ');}
 document.getElementById('iolcalc').addEventListener('input',calc);document.getElementById('iolcalc').addEventListener('change',calc);
 $('bxIncSite').addEventListener('change',function(){$('bxIncWrap').style.display=this.value==='custom'?'':'none'});
 $('ioPrint').addEventListener('click',function(){window.print()});
+$('bxPaed').addEventListener('click',function(ev){if(ev.target&&ev.target.id==='bxUse7'){var t=this.getAttribute('data-t7');$('bxodT').value=t;$('bxosT').value=t;calc()}});
+window.addEventListener('beforeprint',function(){var el=$('iolcalc');while(el&&el!==document.body){Array.prototype.forEach.call(el.parentNode.children,function(sib){if(sib!==el&&sib.tagName!=='SCRIPT'&&sib.tagName!=='STYLE'){sib.classList.add('iol-ph')}});el=el.parentNode}document.body.classList.add('iol-printing')});
+window.addEventListener('afterprint',function(){Array.prototype.forEach.call(document.querySelectorAll('.iol-ph'),function(x){x.classList.remove('iol-ph')});document.body.classList.remove('iol-printing')});
 $('ioCopy').addEventListener('click',function(){var t='Biometry and IOL calculation (RPC Rounds, for cross-checking)'+($('bxModel').value?' · IOL '+$('bxModel').value:'')+' · A '+num('ioA')+'. '+[summary.od,summary.os].filter(Boolean).join(' ');try{navigator.clipboard.writeText(t);this.textContent='Copied'}catch(e){window.prompt('Copy this summary',t)}});
 $('bxCopyEye').addEventListener('click',function(){['AL','ACD','LT','CCT','WTW','K1','K2','T'].forEach(function(f){$('bxos'+f).value=$('bxod'+f).value});var a=num('bxodK1A');$('bxosK1A').value=isNaN(a)?'':Math.round(axisNorm(180-a))||180;calc()});
 $('bxClear').addEventListener('click',function(){['od','os'].forEach(function(k){['AL','ACD','LT','CCT','WTW','K1','K1A','K2'].forEach(function(f){$('bx'+k+f).value=''});$('bx'+k+'T').value='0'});calc()});
@@ -566,7 +590,7 @@ calc();
   <h6>Start exploring</h6>
   <div class="rs-tiles">
     <a href="start-here.html"><span class="fa fa-compass"></span><b>Start here</b><small>New reader? Begin here</small></a>
-    <a href="resident-learning-dashboard.html"><span class="fa fa-th-large"></span><b>Learning dashboard</b><small>Filter all 728 pages</small></a>
+    <a href="resident-learning-dashboard.html"><span class="fa fa-th-large"></span><b>Learning dashboard</b><small>Filter all 750 pages</small></a>
     <a href="desk-reference.html"><span class="fa fa-clipboard"></span><b>Desk reference</b><small>Charts, doses, calculators</small></a>
     <a href="mock-tests.html"><span class="fa fa-pencil-square-o"></span><b>Mock tests</b><small>Free, timed, explained</small></a>
   </div>
@@ -586,29 +610,29 @@ calc();
 <div class="rs-box categories">
   <h6>Subspecialties <small>pages</small></h6>
   <ul class="rs-list rs-subs">
-    <li><a href="cornea.html">Cornea</a> <span class="rs-sep">&middot;</span> <a href="refractive-surgery-residents.html">Refractive</a><a class="rs-n" href="resident-learning-dashboard.html?s=C" title="See all 61 pages in the Learning Dashboard">61</a></li>
-    <li><a href="lens.html">Lens &amp; Cataract</a><a class="rs-n" href="resident-learning-dashboard.html?s=L" title="See all 58 pages in the Learning Dashboard">58</a></li>
-    <li><a href="glaucoma.html">Glaucoma</a><a class="rs-n" href="resident-learning-dashboard.html?s=G" title="See all 43 pages in the Learning Dashboard">43</a></li>
+    <li><a href="cornea.html">Cornea</a> <span class="rs-sep">&middot;</span> <a href="refractive-surgery-residents.html">Refractive</a><a class="rs-n" href="resident-learning-dashboard.html?s=C" title="See all 65 pages in the Learning Dashboard">65</a></li>
+    <li><a href="lens.html">Lens &amp; Cataract</a><a class="rs-n" href="resident-learning-dashboard.html?s=L" title="See all 65 pages in the Learning Dashboard">65</a></li>
+    <li><a href="glaucoma.html">Glaucoma</a><a class="rs-n" href="resident-learning-dashboard.html?s=G" title="See all 44 pages in the Learning Dashboard">44</a></li>
     <li><a href="retina.html">Retina &amp; Vitreous</a><a class="rs-n" href="resident-learning-dashboard.html?s=R" title="See all 87 pages in the Learning Dashboard">87</a></li>
     <li><a href="uvea.html">Uvea</a><a class="rs-n" href="resident-learning-dashboard.html?s=U" title="See all 27 pages in the Learning Dashboard">27</a></li>
     <li><a href="neurophthalmology.html">Neuro-ophthalmology</a><a class="rs-n" href="resident-learning-dashboard.html?s=N" title="See all 41 pages in the Learning Dashboard">41</a></li>
-    <li><a href="pediatricophthalmology.html">Paediatrics</a> <span class="rs-sep">&middot;</span> <a href="strabismus.html">Strabismus</a><a class="rs-n" href="resident-learning-dashboard.html?s=P" title="See all 52 pages in the Learning Dashboard">52</a></li>
-    <li><a href="oculoplasty.html">Oculoplasty &amp; Orbit</a><a class="rs-n" href="resident-learning-dashboard.html?s=O" title="See all 32 pages in the Learning Dashboard">32</a></li>
+    <li><a href="pediatricophthalmology.html">Paediatrics</a> <span class="rs-sep">&middot;</span> <a href="strabismus.html">Strabismus</a><a class="rs-n" href="resident-learning-dashboard.html?s=P" title="See all 54 pages in the Learning Dashboard">54</a></li>
+    <li><a href="oculoplasty.html">Oculoplasty &amp; Orbit</a><a class="rs-n" href="resident-learning-dashboard.html?s=O" title="See all 33 pages in the Learning Dashboard">33</a></li>
     <li><a href="oculartrauma.html">Ocular Trauma</a><a class="rs-n" href="resident-learning-dashboard.html?s=T" title="See all 14 pages in the Learning Dashboard">14</a></li>
-    <li><a href="opticslectures.html">Optics &amp; Refraction</a><a class="rs-n" href="resident-learning-dashboard.html?s=X" title="See all 84 pages in the Learning Dashboard">84</a></li>
+    <li><a href="opticslectures.html">Optics &amp; Refraction</a><a class="rs-n" href="resident-learning-dashboard.html?s=X" title="See all 87 pages in the Learning Dashboard">87</a></li>
     <li><a href="basicsciences.html">Basic Sciences</a><a class="rs-n" href="resident-learning-dashboard.html?s=B" title="See all 50 pages in the Learning Dashboard">50</a></li>
-    <li><a href="misc.html">General &amp; Mixed</a><a class="rs-n" href="resident-learning-dashboard.html?s=Z" title="See all 335 pages in the Learning Dashboard">335</a></li>
+    <li><a href="misc.html">General &amp; Mixed</a><a class="rs-n" href="resident-learning-dashboard.html?s=Z" title="See all 342 pages in the Learning Dashboard">342</a></li>
   </ul>
   <p class="rs-k">Browse by type</p>
   <div class="rs-chips">
-    <a href="resident-learning-dashboard.html?u=H">High-yield <i>186</i></a>
-    <a href="resident-learning-dashboard.html?u=V">Viva prep <i>394</i></a>
+    <a href="resident-learning-dashboard.html?u=H">High-yield <i>187</i></a>
+    <a href="resident-learning-dashboard.html?u=V">Viva prep <i>397</i></a>
     <a href="resident-learning-dashboard.html?u=K">Classifications <i>59</i></a>
-    <a href="resident-learning-dashboard.html?u=I">Imaging <i>54</i></a>
-    <a href="resident-learning-dashboard.html?u=S">Surgical <i>113</i></a>
+    <a href="resident-learning-dashboard.html?u=I">Imaging <i>56</i></a>
+    <a href="resident-learning-dashboard.html?u=S">Surgical <i>116</i></a>
     <a href="resident-learning-dashboard.html?u=E">Emergencies <i>29</i></a>
-    <a href="resident-learning-dashboard.html?u=A">Calculators <i>51</i></a>
-    <a href="resident-learning-dashboard.html?u=Q">Quizzes <i>206</i></a>
+    <a href="resident-learning-dashboard.html?u=A">Calculators <i>62</i></a>
+    <a href="resident-learning-dashboard.html?u=Q">Quizzes <i>211</i></a>
   </div>
 </div>
 <div class="rs-box">
@@ -712,6 +736,7 @@ calc();
                 <li><a href="okap-abo-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OKAP &amp; ABO Decoded</a></li>
                 <li><a href="febo-decoded.html"><span class="fa fa-chevron-right mr-2"></span>FEBO Decoded</a></li>
                 <li><a href="optom-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OptomDecoded (optometry)</a></li>
+                <li><a href="ophthtech-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OphthTech Decoded (technicians)</a></li>
                 <li><a href="sherlocks-eye-clinic.html"><span class="fa fa-chevron-right mr-2"></span>Sherlock’s Eye Clinic (case files)</a></li>
                 <li><a href="eye-court-ophthal-adalat.html"><span class="fa fa-chevron-right mr-2"></span>The Eye Court (differentials)</a></li>
                 <li><a href="ophthalmind.html"><span class="fa fa-chevron-right mr-2"></span>OphthalMIND (puzzles)</a></li>

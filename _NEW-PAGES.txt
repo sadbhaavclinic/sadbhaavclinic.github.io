@@ -2,8 +2,11 @@ allied-eye-care.html
 artificial-eye-care-patients.html
 caring-for-parent-after-eye-surgery-gujarati.html
 caring-for-parent-after-eye-surgery-hindi.html
+cataract-surgery-corneal-opacities.html
 diabetes-eye-action-plan-gujarati.html
 diabetes-eye-action-plan-hindi.html
+difficult-cataract-surgery-tips.html
+digital-vision-chart-features-guide.html
 dispensing-optician-m1-optics-for-dispensing.html
 dispensing-optician-m10-eye-health-referral-law-practice.html
 dispensing-optician-m2-prescriptions-transposition-effective-power.html
@@ -14,6 +17,7 @@ dispensing-optician-m6-frames-facial-measurements-selection.html
 dispensing-optician-m7-verification-focimetry-standards.html
 dispensing-optician-m8-fitting-adjustments-repairs-non-tolerance.html
 dispensing-optician-m9-special-dispensing-children-sport-low-vision-contact-lenses.html
+dry-eye-diagnosis-checker-tfos-dews.html
 eye-bank-m1-corneal-anatomy-physiology-endothelium.html
 eye-bank-m10-eye-bank-management-community-certification.html
 eye-bank-m2-keratoplasty-types-tissue-requirements.html
@@ -31,6 +35,7 @@ eye-bank-study-course.html
 eye-bank-technician-career-guide.html
 eye-bank-viva-osce.html
 eye-care-careers.html
+eye-care-exams-worldwide.html
 eye-care-support-m1-eye-basics-common-diseases.html
 eye-care-support-m10-ethics-law-quality-career.html
 eye-care-support-m2-vision-screening-referral.html
@@ -50,6 +55,10 @@ eye-care-support-viva-osce.html
 eye-ot-assistant-guide.html
 eye-symptom-checker-gujarati.html
 eye-symptom-checker-hindi.html
+femtosecond-laser-cataract-surgery-pros-cons.html
+glaucoma-target-iop-calculator.html
+keratoconus-progression-cross-linking-checker.html
+keratometry-in-every-patient.html
 low-vision-m1-definitions-causes-classification.html
 low-vision-m10-services-policy-law-practice.html
 low-vision-m2-functional-vision-assessment.html
@@ -125,6 +134,11 @@ ophthalmic-technician-mock-test-4.html
 ophthalmic-technician-mock-test-5.html
 ophthalmic-technician-mock-test.html
 ophthalmic-technician-viva-practical.html
+ophthtech-decoded-sample-mock-test-1.html
+ophthtech-decoded-sample-mock-test-2.html
+ophthtech-decoded-sample-mock-test-3.html
+ophthtech-decoded-sample-mock-test-4.html
+ophthtech-decoded.html
 optician-dispensing-career-guide.html
 optician-mock-test-2.html
 optician-mock-test-3.html
@@ -147,3 +161,11 @@ orthoptics-mock-test.html
 orthoptics-study-course.html
 orthoptics-viva-osce.html
 orthoptist-career-guide.html
+paediatric-cycloplegic-eye-drops-guide.html
+personalised-iol-constant-optimisation-calculator.html
+ptosis-surgery-procedure-selector.html
+refractive-surprise-iol-exchange-piggyback-calculator.html
+retinoscopy-simulator-practice.html
+second-eye-iol-power-adjustment-calculator.html
+strabismus-surgery-dosage-calculator.html
+toric-iol-rotation-calculator.html

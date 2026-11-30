@@ -284,12 +284,14 @@
             <li class="nav-item dropdown" data-nav="practice">
               <a href="#" title="Mock tests, cases and exam guides" class="nav-link dropdown-toggle" id="practiceNavDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Exam Prep</a>
               <div class="dropdown-menu" aria-labelledby="practiceNavDropdown">
+                <a class="dropdown-item" href="eye-care-exams-worldwide.html">Exams Worldwide (by region and role)</a>
                 <a class="dropdown-item" href="mock-tests.html">Free Timed Mock Tests</a>
                 <a class="dropdown-item" href="spot-the-diagnosis.html">Spot the Diagnosis (226 cases)</a>
                 <a class="dropdown-item" href="viva-hot-seat.html">Viva Hot Seat (123 stations)</a>
                 <a class="dropdown-item" href="ophthalmology-osce-stations.html">OSCE Spot Stations (87 stations)</a>
                 <a class="dropdown-item" href="ophthalmology-practical-exam-case-kit.html">MS/DNB Practical Case Kit</a>
                 <a class="dropdown-item" href="ophthalmology-theory-short-notes.html">Theory Short Notes</a>
+                <a class="dropdown-item" href="rpcqbank.html">MD/MS/DNB Theory Question Bank</a>
                 <a class="dropdown-item" href="diagnostics-lab.html">Diagnostics Lab (fields, OCT, FFA and more)</a>
                 <a class="dropdown-item" href="ophthalmic-instruments-atlas.html">Instruments Atlas (viva)</a>
                 <div class="dropdown-divider"></div>
@@ -362,6 +364,7 @@
 <p class="text-muted" style="font-size:13px;margin-top:-10px;margin-bottom:20px;"><span class="fa fa-refresh mr-1"></span>Last updated: November 2026</p>
 
 <style>.cx-grid{display:flex;flex-wrap:wrap;gap:10px 14px}.cx-grid>div{flex:1 1 150px;min-width:140px}.cx-chk input{width:auto!important;margin:0 6px 0 0;vertical-align:-2px}.cx-chk label{display:inline;font-weight:400;margin:0}.cx-chk{margin:4px 0}.cx-res{width:100%;border-collapse:collapse;margin-top:6px;font-size:14.5px}.cx-res th,.cx-res td{border:1px solid #d5e3f3;padding:6px 8px;background:#fff;text-align:left}.cx-res th{background:#eef4fb;width:48%}.cx-ok{color:#1e7b3a;font-weight:600}.cx-bad{color:#b3261e;font-weight:600}.cx-mid{color:#9a5b00;font-weight:600}.cx-tabs button{border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:4px;padding:6px 10px;margin:0 6px 6px 0;font-size:14px;cursor:pointer}.cx-tabs button.on{background:#1D4E89;color:#fff}.cx-pane{display:none}.cx-pane.on{display:block}</style>
+<div class="dr-note"><p class="mb-0">Residual astigmatism after a toric IOL? Use the <a href="toric-iol-rotation-calculator.html">toric IOL rotation planner</a> to find the best axis, the rotation and the predicted refraction.</p></div>
 <p class="lead">Toric IOL calculators ask for your <b>surgically induced astigmatism (SIA)</b>: the astigmatism your incision adds. It is not the change in the cylinder number; it must be worked out as a vector, because astigmatism has both size and axis. Enter keratometry before and after surgery for one eye, or paste a series to get your own average (centroid) SIA.</p><div class="cx-tabs" role="tablist"><button type="button" class="on" data-p="p1">One eye</button><button type="button" data-p="p2">Series (your mean SIA)</button><button type="button" data-p="p3">Toric rotation</button></div><div class="cx-pane on" id="p1"><div class="dr-tool dr-note"><p style="font-size:14px;margin-bottom:4px;"><b>Before surgery</b></p><div class="cx-grid"><div><label for="aK1">Flat K (D)</label><input id="aK1" type="number" step="0.01" value="43.50"></div><div><label for="aK2">Steep K (D)</label><input id="aK2" type="number" step="0.01" value="44.25"></div><div><label for="aAx">Steep axis (°)</label><input id="aAx" type="number" step="1" value="90"></div></div><p style="font-size:14px;margin:8px 0 4px;"><b>After surgery (at least 4–6 weeks)</b></p><div class="cx-grid"><div><label for="bK1">Flat K (D)</label><input id="bK1" type="number" step="0.01" value="43.60"></div><div><label for="bK2">Steep K (D)</label><input id="bK2" type="number" step="0.01" value="44.00"></div><div><label for="bAx">Steep axis (°)</label><input id="bAx" type="number" step="1" value="100"></div></div><div class="dr-out" id="aOut" aria-live="polite"></div></div></div><div class="cx-pane" id="p2"><div class="dr-tool dr-note"><label for="sList">One eye per line: pre-op cylinder, pre-op steep axis, post-op cylinder, post-op steep axis (commas or spaces)</label><textarea id="sList" rows="7" style="width:100%;font-family:monospace;font-size:14px;border:1px solid #c9d6e6;border-radius:4px;padding:6px;">0.75 90 0.40 100
 1.00 85 0.70 80
 0.50 180 0.60 5
@@ -423,7 +426,7 @@ on(['tC','tR'],rot);})();</script>
   <h6>Start exploring</h6>
   <div class="rs-tiles">
     <a href="start-here.html"><span class="fa fa-compass"></span><b>Start here</b><small>New reader? Begin here</small></a>
-    <a href="resident-learning-dashboard.html"><span class="fa fa-th-large"></span><b>Learning dashboard</b><small>Filter all 728 pages</small></a>
+    <a href="resident-learning-dashboard.html"><span class="fa fa-th-large"></span><b>Learning dashboard</b><small>Filter all 750 pages</small></a>
     <a href="desk-reference.html"><span class="fa fa-clipboard"></span><b>Desk reference</b><small>Charts, doses, calculators</small></a>
     <a href="mock-tests.html"><span class="fa fa-pencil-square-o"></span><b>Mock tests</b><small>Free, timed, explained</small></a>
   </div>
@@ -443,29 +446,29 @@ on(['tC','tR'],rot);})();</script>
 <div class="rs-box categories">
   <h6>Subspecialties <small>pages</small></h6>
   <ul class="rs-list rs-subs">
-    <li><a href="cornea.html">Cornea</a> <span class="rs-sep">&middot;</span> <a href="refractive-surgery-residents.html">Refractive</a><a class="rs-n" href="resident-learning-dashboard.html?s=C" title="See all 61 pages in the Learning Dashboard">61</a></li>
-    <li><a href="lens.html">Lens &amp; Cataract</a><a class="rs-n" href="resident-learning-dashboard.html?s=L" title="See all 58 pages in the Learning Dashboard">58</a></li>
-    <li><a href="glaucoma.html">Glaucoma</a><a class="rs-n" href="resident-learning-dashboard.html?s=G" title="See all 43 pages in the Learning Dashboard">43</a></li>
+    <li><a href="cornea.html">Cornea</a> <span class="rs-sep">&middot;</span> <a href="refractive-surgery-residents.html">Refractive</a><a class="rs-n" href="resident-learning-dashboard.html?s=C" title="See all 65 pages in the Learning Dashboard">65</a></li>
+    <li><a href="lens.html">Lens &amp; Cataract</a><a class="rs-n" href="resident-learning-dashboard.html?s=L" title="See all 65 pages in the Learning Dashboard">65</a></li>
+    <li><a href="glaucoma.html">Glaucoma</a><a class="rs-n" href="resident-learning-dashboard.html?s=G" title="See all 44 pages in the Learning Dashboard">44</a></li>
     <li><a href="retina.html">Retina &amp; Vitreous</a><a class="rs-n" href="resident-learning-dashboard.html?s=R" title="See all 87 pages in the Learning Dashboard">87</a></li>
     <li><a href="uvea.html">Uvea</a><a class="rs-n" href="resident-learning-dashboard.html?s=U" title="See all 27 pages in the Learning Dashboard">27</a></li>
     <li><a href="neurophthalmology.html">Neuro-ophthalmology</a><a class="rs-n" href="resident-learning-dashboard.html?s=N" title="See all 41 pages in the Learning Dashboard">41</a></li>
-    <li><a href="pediatricophthalmology.html">Paediatrics</a> <span class="rs-sep">&middot;</span> <a href="strabismus.html">Strabismus</a><a class="rs-n" href="resident-learning-dashboard.html?s=P" title="See all 52 pages in the Learning Dashboard">52</a></li>
-    <li><a href="oculoplasty.html">Oculoplasty &amp; Orbit</a><a class="rs-n" href="resident-learning-dashboard.html?s=O" title="See all 32 pages in the Learning Dashboard">32</a></li>
+    <li><a href="pediatricophthalmology.html">Paediatrics</a> <span class="rs-sep">&middot;</span> <a href="strabismus.html">Strabismus</a><a class="rs-n" href="resident-learning-dashboard.html?s=P" title="See all 54 pages in the Learning Dashboard">54</a></li>
+    <li><a href="oculoplasty.html">Oculoplasty &amp; Orbit</a><a class="rs-n" href="resident-learning-dashboard.html?s=O" title="See all 33 pages in the Learning Dashboard">33</a></li>
     <li><a href="oculartrauma.html">Ocular Trauma</a><a class="rs-n" href="resident-learning-dashboard.html?s=T" title="See all 14 pages in the Learning Dashboard">14</a></li>
-    <li><a href="opticslectures.html">Optics &amp; Refraction</a><a class="rs-n" href="resident-learning-dashboard.html?s=X" title="See all 84 pages in the Learning Dashboard">84</a></li>
+    <li><a href="opticslectures.html">Optics &amp; Refraction</a><a class="rs-n" href="resident-learning-dashboard.html?s=X" title="See all 87 pages in the Learning Dashboard">87</a></li>
     <li><a href="basicsciences.html">Basic Sciences</a><a class="rs-n" href="resident-learning-dashboard.html?s=B" title="See all 50 pages in the Learning Dashboard">50</a></li>
-    <li><a href="misc.html">General &amp; Mixed</a><a class="rs-n" href="resident-learning-dashboard.html?s=Z" title="See all 335 pages in the Learning Dashboard">335</a></li>
+    <li><a href="misc.html">General &amp; Mixed</a><a class="rs-n" href="resident-learning-dashboard.html?s=Z" title="See all 342 pages in the Learning Dashboard">342</a></li>
   </ul>
   <p class="rs-k">Browse by type</p>
   <div class="rs-chips">
-    <a href="resident-learning-dashboard.html?u=H">High-yield <i>186</i></a>
-    <a href="resident-learning-dashboard.html?u=V">Viva prep <i>394</i></a>
+    <a href="resident-learning-dashboard.html?u=H">High-yield <i>187</i></a>
+    <a href="resident-learning-dashboard.html?u=V">Viva prep <i>397</i></a>
     <a href="resident-learning-dashboard.html?u=K">Classifications <i>59</i></a>
-    <a href="resident-learning-dashboard.html?u=I">Imaging <i>54</i></a>
-    <a href="resident-learning-dashboard.html?u=S">Surgical <i>113</i></a>
+    <a href="resident-learning-dashboard.html?u=I">Imaging <i>56</i></a>
+    <a href="resident-learning-dashboard.html?u=S">Surgical <i>116</i></a>
     <a href="resident-learning-dashboard.html?u=E">Emergencies <i>29</i></a>
-    <a href="resident-learning-dashboard.html?u=A">Calculators <i>51</i></a>
-    <a href="resident-learning-dashboard.html?u=Q">Quizzes <i>206</i></a>
+    <a href="resident-learning-dashboard.html?u=A">Calculators <i>62</i></a>
+    <a href="resident-learning-dashboard.html?u=Q">Quizzes <i>211</i></a>
   </div>
 </div>
 <div class="rs-box">
@@ -569,6 +572,7 @@ on(['tC','tR'],rot);})();</script>
                 <li><a href="okap-abo-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OKAP &amp; ABO Decoded</a></li>
                 <li><a href="febo-decoded.html"><span class="fa fa-chevron-right mr-2"></span>FEBO Decoded</a></li>
                 <li><a href="optom-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OptomDecoded (optometry)</a></li>
+                <li><a href="ophthtech-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OphthTech Decoded (technicians)</a></li>
                 <li><a href="sherlocks-eye-clinic.html"><span class="fa fa-chevron-right mr-2"></span>Sherlock’s Eye Clinic (case files)</a></li>
                 <li><a href="eye-court-ophthal-adalat.html"><span class="fa fa-chevron-right mr-2"></span>The Eye Court (differentials)</a></li>
                 <li><a href="ophthalmind.html"><span class="fa fa-chevron-right mr-2"></span>OphthalMIND (puzzles)</a></li>

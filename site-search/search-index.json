@@ -1605,7 +1605,7 @@
   "desc": "OKAT Decoded by Dr Dhaval Patel: three volumes, 10,200 original MCQs for AIOS-OKAT with explanations, why-not lines, pearls and 18 mock tests. Free samples."
  },
  {
-  "title": "Free Ophthalmology Mock Tests: OKAT, NEET-PG, DNB, FRCOphth, OKAP",
+  "title": "Free Ophthalmology Mock Tests: FRCOphth, ICO, OKAP, ABO, FEBO, OKAT, NEET-PG, DNB and More",
   "url": "mock-tests.html",
   "desc": "Free timed ophthalmology mock tests with explanations: AIOS-OKAT samples, NEET-PG/INI-CET, DNB/MS final, FRCOphth Part 1/ICO and OKAP, with topic breakdowns."
  },
@@ -4608,5 +4608,115 @@
   "title": "Allied Eye Care: Study Courses, Mock Tests and Careers for Technicians, Nurses, Orthoptists and More",
   "url": "allied-eye-care.html",
   "desc": "Study courses, mock tests, viva checklists and career guides for allied eye-care professionals: ophthalmic technicians, nurses, orthoptists, dispensing opticians, ocularists, eye bank staff, imaging specialists, low vision workers and support staff."
+ },
+ {
+  "title": "Femto Cataract Surgery (FLACS): Pros, Cons and the Evidence. Is It Worth the Cost?",
+  "url": "femtosecond-laser-cataract-surgery-pros-cons.html",
+  "desc": "An honest, evidence-based look at femtosecond laser-assisted cataract surgery (FLACS) for surgeons: what the laser does, FEMCAT, FACT and registry results, real advantages, drawbacks, cost, the few cases where it helps, and how to counsel patients."
+ },
+ {
+  "title": "Why Take Keratometry in Every Patient, Including Routine Refraction",
+  "url": "keratometry-in-every-patient.html",
+  "desc": "Why K readings should be recorded for every patient: a start point and cross-check for refraction, Javal's rule, lenticular astigmatism, early keratoconus, myopia monitoring with the AL/CR ratio, future IOL calculation, and roles for residents, optometrists and opticians."
+ },
+ {
+  "title": "How to Use Your Digital Vision Chart Fully: Features Most Clinics Never Use",
+  "url": "digital-vision-chart-features-guide.html",
+  "desc": "A practical guide to LCD digital vision charts such as Cyberchart and Aurochart: correct set-up, randomisation, crowding, logMAR, duochrome, astigmatic fan, binocular balance, Worth four-dot, fixation disparity, stereo, contrast and pitfalls."
+ },
+ {
+  "title": "Cataract Surgery in Eyes with Corneal Opacities: Planning, Biometry, Visualisation and Technique",
+  "url": "cataract-surgery-corneal-opacities.html",
+  "desc": "How to plan and perform cataract surgery in eyes with corneal scars: cataract alone vs triple procedure or staged keratoplasty, biometry when K is unreliable, endoilluminator and trypan blue for visualisation, MSICS, endothelial protection and counselling."
+ },
+ {
+  "title": "Difficult Cataract Surgery Tips: Small Pupil, Weak Zonules, White, Hard and Posterior Polar Cataracts and More",
+  "url": "difficult-cataract-surgery-tips.html",
+  "desc": "A tips page for difficult cataract surgery: corneal opacity, small pupil, floppy iris, pseudoexfoliation, white and brunescent cataracts, posterior polar cataract, Fuchs dystrophy, short and long eyes, post-vitrectomy eyes, children, preparation and rescue."
+ },
+ {
+  "title": "Retinoscopy Simulator: Practise With, Against and Neutral, Working Distance, Cycloplegia and Astigmatism",
+  "url": "retinoscopy-simulator-practice.html",
+  "desc": "An interactive streak retinoscopy simulator: sweep the streak with your mouse, choose working distance and cycloplegia, add trial lenses, neutralise 36 cases including astigmatism, scissors and dull reflexes, and drill reflex judgement."
+ },
+ {
+  "title": "OphthTech Decoded: Ophthalmic Technician, Assistant and Imaging Exam Book with 3,140 MCQs, 78 OSCE Stations and 375 Viva Questions",
+  "url": "ophthtech-decoded.html",
+  "desc": "OphthTech Decoded by Dr Dhaval Patel: 3,140 original MCQs, 78 OSCE stations and 375 viva questions for COA, COT, COMT, CRA, OCT-C and technician exams in India and the Gulf. Try 4 free mocks."
+ },
+ {
+  "title": "OphthTech Decoded Free Sample Mock 1: 50 Ophthalmic Technician MCQs (COA format)",
+  "url": "ophthtech-decoded-sample-mock-test-1.html",
+  "desc": "Free 50-question ophthalmic technician sample mock (COA format) from OphthTech Decoded: timed, with explanations, why-not lines and results by topic."
+ },
+ {
+  "title": "OphthTech Decoded Free Sample Mock 2: 50 Ophthalmic Technician MCQs (COT format)",
+  "url": "ophthtech-decoded-sample-mock-test-2.html",
+  "desc": "Free 50-question ophthalmic technician sample mock (COT format) from OphthTech Decoded: timed, with explanations, why-not lines and results by topic."
+ },
+ {
+  "title": "OphthTech Decoded Free Sample Mock 3: 50 Ophthalmic Technician MCQs (India and Gulf format)",
+  "url": "ophthtech-decoded-sample-mock-test-3.html",
+  "desc": "Free 50-question ophthalmic technician sample mock (India and Gulf format) from OphthTech Decoded: timed, with explanations, why-not lines and results by topic."
+ },
+ {
+  "title": "OphthTech Decoded Free Sample Mock 4: 50 Ophthalmic Technician MCQs (imaging (CRA/OCT-C style))",
+  "url": "ophthtech-decoded-sample-mock-test-4.html",
+  "desc": "Free 50-question ophthalmic technician sample mock (imaging (CRA/OCT-C style)) from OphthTech Decoded: timed, with explanations, why-not lines and results by topic."
+ },
+ {
+  "title": "Eye Care Exams Worldwide: Ophthalmology, Optometry and Technician Exams by Region and Role",
+  "url": "eye-care-exams-worldwide.html",
+  "desc": "A map of eye-care exams by region and role: ICO, FRCOphth, OKAP and ABO, FEBO, RANZCO, Gulf licensing, NEET-PG, MS/DNB and OKAT, UKMLA and USMLE, NBEO, OCANZ and GOC, COA, COT, CRA and OCT-C, with guides, free mocks and books."
+ },
+ {
+  "title": "Toric IOL Rotation Calculator: Re-rotation Planner with Predicted Residual Astigmatism",
+  "url": "toric-iol-rotation-calculator.html",
+  "desc": "Free toric IOL re-rotation planner: enter the post-operative refraction and the IOL axis to get the best axis, the shortest rotation and its direction, the predicted refraction, a partial-rotation table and the toric power the eye needed."
+ },
+ {
+  "title": "Refractive Surprise After Cataract Surgery: IOL Exchange, Piggyback and Laser Power Calculator",
+  "url": "refractive-surprise-iol-exchange-piggyback-calculator.html",
+  "desc": "Plan the fix for a refractive surprise after cataract surgery: piggyback sulcus IOL power (1.5x and 1.3x rules), IOL exchange power from biometry with a personalised constant, laser option, causes to check first."
+ },
+ {
+  "title": "Second-Eye IOL Power Adjustment: Using the First Eye's Prediction Error (50% Rule)",
+  "url": "second-eye-iol-power-adjustment-calculator.html",
+  "desc": "Refine the second eye's IOL power from the first eye's refractive prediction error: 50% correction (Aristodemou, Covert), when to adjust, when not to, with a printout-based calculator."
+ },
+ {
+  "title": "Personalise Your IOL Constants: A-Constant, Surgeon Factor, pACD and Haigis a0 Optimiser",
+  "url": "personalised-iol-constant-optimisation-calculator.html",
+  "desc": "Optimise your own IOL constants from your results: SRK/T A-constant, Holladay 1 surgeon factor, Hoffer Q pACD and Haigis a0, with mean absolute error and percentage within 0.5 D before and after."
+ },
+ {
+  "title": "Cycloplegic Eye Drops in Children: Age-Wise Regimens, Atropine vs Cyclopentolate, Safety and Toxicity Signs",
+  "url": "paediatric-cycloplegic-eye-drops-guide.html",
+  "desc": "Age-based guide to cycloplegic drops in children: cyclopentolate 0.5% or 1% by age (UK and US guidance), atropine regimen, infants and premature babies, Down syndrome, safe instillation and signs of toxicity."
+ },
+ {
+  "title": "Keratoconus Progression and Cross-Linking Eligibility Checker: Kmax, Pachymetry, Global Consensus Criteria",
+  "url": "keratoconus-progression-cross-linking-checker.html",
+  "desc": "Compare two tomography visits to check keratoconus progression (Kmax 1 D, Global Consensus 2 of 3 domains, cylinder, refraction, thinning), stage the cornea and screen for cross-linking (400 micron rule)."
+ },
+ {
+  "title": "Glaucoma Target IOP Calculator: Starting Target, Stricter Options and Field Projection",
+  "url": "glaucoma-target-iop-calculator.html",
+  "desc": "Set a target IOP: 20% reduction for treated ocular hypertension (OHTS), at least 25% for POAG (AAO), 30% for normal-tension glaucoma (CNTGS), stricter options, CCT, and a visual field projection by MD rate."
+ },
+ {
+  "title": "Strabismus Surgery Dosage Calculator: Recession and Resection in mm for Esotropia and Exotropia",
+  "url": "strabismus-surgery-dosage-calculator.html",
+  "desc": "Horizontal strabismus surgery doses from Parks-based tables: bilateral MR recession, recess-resect for esotropia, bilateral LR recession and recess-resect for exotropia, interpolated by prism dioptres, with adjustments."
+ },
+ {
+  "title": "Ptosis Surgery Procedure Selector: MRD1, Levator Function and Phenylephrine Test",
+  "url": "ptosis-surgery-procedure-selector.html",
+  "desc": "Choose a ptosis procedure from MRD1, levator function and the phenylephrine test: levator advancement, Muller muscle-conjunctival resection, Fasanella-Servat, levator resection or frontalis sling, with red flags."
+ },
+ {
+  "title": "Dry Eye Diagnosis Checker: TFOS DEWS III (2025) and DEWS II Criteria",
+  "url": "dry-eye-diagnosis-checker-tfos-dews.html",
+  "desc": "Check dry eye diagnosis with TFOS DEWS III (OSDI-6 4 or more) and DEWS II criteria: non-invasive breakup time under 10 s, osmolarity 308, staining thresholds, test order, subtype clues and mimics."
  }
 ]
