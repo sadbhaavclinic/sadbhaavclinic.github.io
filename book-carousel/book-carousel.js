@@ -1,3 +1,15 @@
+
+/* From 27 Feb 2027 (India time) Amazon.in no longer sells Kindle eBooks: send readers in India to Amazon.com (US tag). */
+function bcwKindleUrl(u) {
+  try {
+    if (Date.now() < Date.UTC(2027, 1, 26, 18, 30)) return u;
+    var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    if (!/^Asia\/(Kolkata|Calcutta)$/.test(tz)) return u;
+    var x = new URL(u);
+    if (!/amazon\.in$/.test(x.hostname) || !/\/dp\/B0/i.test(x.pathname)) return u;
+    x.host = 'www.amazon.com'; x.searchParams.set('tag', 'dhavalb20-20'); return x.toString();
+  } catch (e) { return u; }
+}
 /* =========================================================
    Sadbhaav Clinic — Floating "My Books" Widget
    =========================================================
@@ -229,7 +241,7 @@
           '</div>' +
           '<p class="bcw-book-title">' + book.title + '</p>' +
           '<p class="bcw-book-sub">' + (book.subtitle || "") + '</p>' +
-          '<a class="bcw-buy-btn" href="' + book.amazonUrl + '" target="_blank" rel="noopener">View on Amazon</a>';
+          '<a class="bcw-buy-btn" href="' + bcwKindleUrl(book.amazonUrl) + '" target="_blank" rel="noopener">View on Amazon</a>';
         slidesEl.appendChild(slide);
 
         var dot = document.createElement("span");

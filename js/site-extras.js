@@ -31,6 +31,8 @@
   else s='com';
  }
  if(s==='in')return;
+ /* These stores do not sell Kindle eBooks, so Kindle links (/dp/B0...) go to Amazon.com instead. */
+ var NOKIN={'ae':1,'sa':1,'sg':1,'eg':1,'pl':1,'se':1,'com.tr':1,'com.be':1};
  var NAMED=/amazon\s*(india|us|uk|\.in|\.com|\.co\.uk|canada|australia|germany)/i;
  function fix(a){
   if(!a||a.getAttribute('data-geo-done')||a.hasAttribute('data-no-geo'))return;
@@ -38,7 +40,9 @@
   var m=h.match(/^https?:\/\/(www\.)?amazon\.in\/(.*)$/i); if(!m)return;
   var tx=(a.textContent||'').replace(/\s+/g,' ').trim();if(NAMED.test(tx)||/^(india|us|usa|uk|canada|australia|germany)$/i.test(tx))return;
   var rest=m[2].replace(/([?&])tag=[^&#]*&?/,'$1').replace(/[?&]$/,'');
-  a.setAttribute('href','https://www.amazon.'+s+'/'+rest);a.setAttribute('data-geo-done','1');
+  var to=s;if(NOKIN[s]&&/(^|\/)dp\/B0[A-Z0-9]{8}/i.test(rest))to='com';
+  if(to==='com'&&!/[?&]tag=/.test(rest)){var hs=rest.indexOf('#'),hp=hs<0?'':rest.slice(hs);if(hs>=0)rest=rest.slice(0,hs);rest+=(rest.indexOf('?')<0?'?':'&')+'tag=dhavalb20-20'+hp;}
+  a.setAttribute('href','https://www.amazon.'+to+'/'+rest);a.setAttribute('data-geo-done','1');
  }
  function all(){var L=document.querySelectorAll('a[href*="amazon.in/"]');for(var i=0;i<L.length;i++)fix(L[i]);}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();

@@ -4,7 +4,10 @@
    - Where a page offers only an Amazon India link, points it to the reader's store (US, UK, Canada, Australia).
    - Adds the right affiliate tag to any amazon.com, .co.uk or .ca link that lacks one
      (site-extras.js sends untagged amazon.in links to the local store but drops the tag).
-   - Changes nothing else for readers in India or where the country cannot be guessed.
+   - Readers in India: Amazon closes the Kindle Store on Amazon.in after 26 February 2027.
+     Until then a short note tells them to buy Kindle editions on Amazon.in (UPI works); from
+     27 February 2027 (India time) Kindle links (ASINs starting B0) go to Amazon.com with the US tag
+     and the note explains how to pay. Elements marked data-kin-until are hidden from that date.
    No cookies, no tracking, nothing is sent anywhere. */
 (function () {
   var S = {
@@ -101,8 +104,34 @@
       }
     });
   }
+  var SWITCH = Date.UTC(2027, 1, 26, 18, 30); // 27 Feb 2027, 00:00 India time
+  function kindleNote(c) {
+    var after = Date.now() >= SWITCH;
+    var U = document.querySelectorAll("[data-kin-until]");
+    for (var i = 0; i < U.length; i++) if (after) U[i].style.display = "none";
+    if (c !== "in") return;
+    var K = Array.prototype.slice.call(document.querySelectorAll('a[href*="amazon."]')).filter(function (a) {
+      return /\/dp\/B0[A-Z0-9]{8}/i.test(a.href) && (storeOf(a.hostname) === "in" || storeOf(a.hostname) === "us");
+    });
+    if (!K.length) return;
+    if (after) K.forEach(function (a) {
+      if (storeOf(a.hostname) !== "in") return;
+      var sib = a.parentNode ? a.parentNode.querySelectorAll('a[href*="amazon.com/"]') : [];
+      if (sib.length) a.style.display = "none"; else retarget(a, "us");
+    });
+    if (document.querySelector(".kin-note")) return;
+    var n = document.createElement("p");
+    n.className = "kin-note kin-auto";
+    n.setAttribute("style", "font-size:13.5px;line-height:1.45;margin:8px 0;padding:8px 10px;border-left:4px solid #b26a00;background:#fff8ec;color:#3b2a10;border-radius:4px");
+    n.textContent = after
+      ? "Readers in India: Kindle eBooks are now sold on Amazon.com. Pay with a credit or debit card enabled for international payments, or an Amazon.com gift card (UPI does not work). Your existing Kindle books stay in your library."
+      : "Readers in India: Amazon.in stops selling Kindle eBooks after 26 February 2027. Until then you can buy here as usual, including with UPI, and the book stays in your Kindle library afterwards. From 27 February, Kindle eBooks for India are sold only on Amazon.com (international card or Amazon.com gift card).";
+    var a = K.filter(function (x) { return x.closest(".text") && !x.closest(".sidebar-box,aside,nav,header,footer"); })[0] || K[0], host = a.closest("p,li,div,td") || a.parentNode;
+    if (host && host.parentNode) host.parentNode.insertBefore(n, host.nextSibling);
+  }
   function start() {
     run();
+    try { kindleNote(guess()); } catch (e) {}
     if (window.MutationObserver) {
       var t;
       new MutationObserver(function () { clearTimeout(t); t = setTimeout(repair, 150); })
