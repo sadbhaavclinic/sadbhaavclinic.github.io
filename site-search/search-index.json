@@ -615,9 +615,9 @@
   "desc": "INO for residents: MLF anatomy, the adduction-lag/dissociated-nystagmus finding, MS vs stroke by age, and why MRI can miss it — RPC Rounds, "
  },
  {
-  "title": "iNotes 2027 Series (9 Volumes) and Free iNotes Downloads",
+  "title": "iNotes 2027 Series (10 Volumes) and Free iNotes Downloads",
   "url": "inotes.html",
-  "desc": "iNotes 2027, Dr Dhaval Patel's postgraduate exam notes in nine subspecialty volumes on Kindle, plus the free 2013 and 2020 iNotes manuals to download."
+  "desc": "iNotes 2027, Dr Dhaval Patel's postgraduate exam notes in ten subspecialty volumes on Kindle, plus the free 2013 and 2020 iNotes manuals to download."
  },
  {
   "title": "Instruments in Ophthalmology: Who Invented What",
@@ -4822,7 +4822,7 @@
  {
   "title": "Lid Laceration Repair Simulator: Margin Alignment, Tarsus, Skin and Canalicular Injuries",
   "url": "lid-laceration-repair-simulator.html",
-  "desc": "Step-by-step simulator for repairing full-thickness lid margin lacerations (grey line suture first, tarsus, skin) and canalicular lacerations with a stent."
+  "desc": "Hands-on simulator: suture a full-thickness lid margin laceration yourself (grey line first, then tarsus, then skin) and see the margin at one week, plus decisions for canalicular lacerations."
  },
  {
   "title": "Retinal Detachment Surgery Simulator: Pneumatic Retinopexy, Scleral Buckle or Vitrectomy?",
@@ -4883,5 +4883,80 @@
   "title": "Strabismus Surgery Simulator: Recession and Resection Step by Step",
   "url": "strabismus-surgery-steps-simulator.html",
   "desc": "Step-by-step simulator for horizontal strabismus surgery: exposing and isolating the muscle, locking sutures, disinsertion, measuring a recession, safe partial-thickness scleral bites, and resection."
+ },
+ {
+  "title": "Eye Nurse Decoded: CRNO and Ophthalmic Nursing Exam Book with 3,000 MCQs, 70 OSCE Stations and 350 Viva Questions",
+  "url": "eye-nurse-decoded.html",
+  "desc": "Eye Nurse Decoded by Dr Dhaval Patel: 3,000 original MCQs with 2 CRNO-format mock exams, 70 OSCE stations and 350 viva questions for the CRNO and ophthalmic nursing exams, posts and interviews."
+ },
+ {
+  "title": "Strabismus and Ocular Motility Simulator: 19 Cases from Duane and Brown Syndromes to Nerve Palsies, Myasthenia and Thyroid Eye Disease",
+  "url": "strabismus-motility-syndromes-simulator.html",
+  "desc": "Move a penlight through the nine gaze positions and watch both eyes respond. Diagnose 19 cases (Duane, Brown, nerve palsies, INO, myasthenia, thyroid eye disease, blowout fracture, Möbius, Parinaud, childhood esotropias and exotropias, V pattern), then choose the key test and the management."
+ },
+ {
+  "title": "Slit-Lamp Examination Simulator: 18 Cases from Conjunctivitis and Uveitis to Keratitis, Angle Closure and Cataract",
+  "url": "slit-lamp-examination-simulator.html",
+  "desc": "Examine 18 patients at a virtual slit lamp: diffuse light, a movable slit beam (cells, flare, van Herick, corneal thickness, lens), cobalt blue with fluorescein, retroillumination, lid eversion, phenylephrine, corneal sensation and IOP. Diagnose, choose the key sign and the management."
+ },
+ {
+  "title": "Fundus Examination Simulator with 90D and 20D Lenses: 18 Cases from Diabetic Retinopathy and AMD to Retinal Detachment and Papilloedema",
+  "url": "fundus-examination-90d-20d-simulator.html",
+  "desc": "Look around 18 drawn fundi through a 90D lens at the slit lamp and a 20D indirect lens: inverted images, an upright learning aid, a slit beam (Watzke–Allen), red-free light and scleral depression. Diagnose, choose the key test and the management."
+ },
+ {
+  "title": "Eye OPD Simulator: Practise Slit Lamp, Fundus (90D/20D), Strabismus, Pupils, Tonometry and Refraction",
+  "url": "opd-simulator.html",
+  "desc": "Free eye OPD simulators in examination order: retinoscopy and focimetry, RAPD, cover test and a 19-case strabismus simulator, an 18-case slit-lamp simulator, tonometry and gonioscopy, and an 18-case 90D/20D fundus simulator."
+ },
+ {
+  "title": "Watering Eye Simulator: Syringing, Probing, Dye Disappearance and Jones Tests in 11 Cases",
+  "url": "watering-eye-syringing-probing-simulator.html",
+  "desc": "Examine 11 patients with a watering eye: tear meniscus, dye disappearance, pressure over the sac, lid laxity, then syringe the drainage system yourself (hard or soft stop, where the saline goes), Jones I and II, and probe a baby with CNLDO. Diagnose and manage."
+ },
+ {
+  "title": "Ptosis Examination Simulator: Measure MRD1 and Levator Function, and Diagnose 11 Causes of a Droopy Lid",
+  "url": "ptosis-examination-simulator.html",
+  "desc": "Examine 11 patients with ptosis: measure MRD1 and levator function on a millimetre ruler (holding the brow), check downgaze lid lag, fatigue, ice, phenylephrine and Hering’s law, jaw-winking, pupils and apraclonidine, Bell’s and eye movements."
+ },
+ {
+  "title": "Eyelid Lumps and Lid Position Simulator: Chalazion to Sebaceous Carcinoma, Entropion, Trichiasis and Floppy Lids",
+  "url": "eyelid-lumps-lid-position-simulator.html",
+  "desc": "Examine 11 patients with lid lumps or lid malposition: look, feel, evert the lid, check the lashes, laxity, staining and lymph nodes, then decide between chalazion, stye, BCC, sebaceous carcinoma, keratoacanthoma, xanthelasma, molluscum, entropion, trachomatous trichiasis, floppy eyelid and infantile haemangioma."
+ },
+ {
+  "title": "Proptosis and Orbit Examination Simulator: Hertel Exophthalmometry and 12 Orbital Cases",
+  "url": "proptosis-orbit-examination-simulator.html",
+  "desc": "Examine 12 patients with a prominent or displaced eye: read a Hertel exophthalmometer (removing parallax), look from above, check movements, retropulsion, bruit, Valsalva, vision, colour, pupils and the activity score, then diagnose thyroid eye disease, optic neuropathy, orbital vs preseptal cellulitis, CCF, orbital tumours and pseudoproptosis."
+ },
+ {
+  "title": "Dry Eye Work-up Simulator: Time the TBUT, Read the Schirmer, Stain and Express the Glands in 9 Cases",
+  "url": "dry-eye-workup-simulator.html",
+  "desc": "Work up 9 patients with ocular surface symptoms: time the tear break-up yourself, read a Schirmer strip, stain with fluorescein and lissamine green, express the meibomian glands, test corneal sensation and closure, then separate evaporative from aqueous-deficient dry eye and find the less obvious causes."
+ },
+ {
+  "title": "Bedside Neuro-ophthalmology Simulator: Confrontation Fields, Colour, Red Desaturation, Amsler and Pupils in 11 Cases",
+  "url": "neuro-ophthalmology-bedside-examination-simulator.html",
+  "desc": "Examine 11 patients with visual loss or a pupil problem: test confrontation fields point by point (each eye, at 1 m and 2 m), colour plates, red desaturation, Amsler grid, photostress, swinging light and near reaction, then localise the lesion and decide what to do."
+ },
+ {
+  "title": "Children’s Eye Examination Simulator: Red Reflex, Fixation, Grating Acuity, Congenital Glaucoma and ROP Screening",
+  "url": "childrens-eye-examination-simulator.html",
+  "desc": "Examine 10 babies and children: the red reflex (Brückner) for leukocoria, cataract and anisometropia, corneal light reflexes, fixation preference, grating cards for infant acuity, corneal diameter for congenital glaucoma, and ROP screening (zone, stage, plus, treat or review)."
+ },
+ {
+  "title": "Phakic IOL Planner: ICL, IPCL, Eyecryl Phakic and Iris-Claw Suitability, Corneal-Plane Power and Vault",
+  "url": "phakic-iol-planner.html",
+  "desc": "Check an eye for a phakic IOL by lens type (EVO ICL, IPCL, Eyecryl Phakic, Artisan/Verisyse): age and stability, chamber depth, endothelial count, angle, pupil against optic, corneal-plane refraction, sizing principles and post-operative vault grading."
+ },
+ {
+  "title": "Phakic IOL Surgery Simulator: ICL, IPCL, Eyecryl Phakic and Iris-Claw Implantation Step by Step",
+  "url": "phakic-iol-icl-ipcl-surgery-simulator.html",
+  "desc": "Choose the lens (EVO ICL, IPCL, Eyecryl Phakic, spherical or toric, or an Artisan/Verisyse iris-claw lens) and implant it: selection, loading, slow injection, orientation marks, tucking the footplates, toric rotation, viscoelastic and iridotomy decisions, enclavation, and grading the vault on OCT; plus a complications quiz."
+ },
+ {
+  "title": "LASIK, PRK, SMILE and SILK Surgery Simulator: Flaps, Surface Ablation and Lenticule Extraction Step by Step",
+  "url": "lasik-prk-smile-silk-surgery-simulator.html",
+  "desc": "Perform LASIK (microkeratome or femtosecond flap), PRK, SMILE and SILK step by step: screening, suction, a smooth microkeratome pass, lifting and replacing the flap, ablation with the eye tracker (pause for eye movement), epithelial removal and mitomycin C, suction loss, dissection order and lenticule extraction; with a live cross-section and a complications quiz."
  }
 ]

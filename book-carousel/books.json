@@ -24,6 +24,14 @@
   "featured": true
  },
  {
+  "title": "Eye Nurse Decoded: CRNO and Ophthalmic Nursing Exam MCQs",
+  "subtitle": "3,000 original MCQs, 70 OSCE stations and 350 viva questions with explanations",
+  "cover": "images/eye-nurse-decoded-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0GX33F84L?tag=dhavalb20-21",
+  "category": "Allied eye care",
+  "featured": false
+ },
+ {
   "title": "Sherlock’s Eye Clinic",
   "subtitle": "179 detective-style ophthalmology case files",
   "cover": "images/sherlocks-eye-clinic-cover.jpg",
@@ -412,6 +420,14 @@
   "subtitle": "Ophthalmology Postgraduate Exam Notes (third edition, fully revised for 2027)",
   "cover": "images/inotesneuro.jpg",
   "amazonUrl": "https://www.amazon.in/dp/B072M7HX9N?tag=dhavalb20-21",
+  "category": "Ophthalmology Students",
+  "featured": false
+ },
+ {
+  "title": "iNotes 2027: Oculoplasty",
+  "subtitle": "Ophthalmology Postgraduate Exam Notes (third edition, fully revised for 2027)",
+  "cover": "images/inotesoculoplasty.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B071WH568D?tag=dhavalb20-21",
   "category": "Ophthalmology Students",
   "featured": false
  },

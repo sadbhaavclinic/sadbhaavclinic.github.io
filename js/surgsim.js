@@ -29,7 +29,8 @@ var SURGSIM=(function(){
  +'.ss .ss-steps li.todo{color:#8a96a6}.ss .ss-steps li.todo:before{background:#c9d6e6}'
  +'.ss svg{max-width:100%;height:auto;display:block}'
  +'[data-theme=dark] .ss{color:#e8edf3}[data-theme=dark] .ss .ss-panel,[data-theme=dark] .ss .ss-item,[data-theme=dark] .ss .ss-opt{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}'
- +'[data-theme=dark] .ss .ss-case,[data-theme=dark] .ss .ss-fb.info{background:#1a2230;color:#e8edf3}';
+ +'[data-theme=dark] .ss .ss-case,[data-theme=dark] .ss .ss-fb.info{background:#1a2230;color:#e8edf3}'
+  +'.ss svg text{paint-order:stroke;stroke-linejoin:round}.ss svg text[fill="#c9d4e0"],.ss svg text[fill="#e8edf3"],.ss svg text[fill="#fff"],.ss svg text[fill="#ffffff"],.ss svg text[fill="#ffb0b0"],.ss svg text[fill="#ffcf5a"],.ss svg text[fill="#a8f0c6"],.ss svg text[fill="#9fd3ff"]{stroke:rgba(10,12,16,.8);stroke-width:3.5px}.ss svg text[fill="#5a4a3a"],.ss svg text[fill="#a04040"],.ss svg text[fill="#2a4a6a"],.ss svg text[fill="#1b3a6b"],.ss svg text[fill="#0d2a5c"],.ss svg text[fill="#1b1b1b"],.ss svg text[fill="#5a2a00"],.ss svg text[fill="#7a0d05"]{stroke:rgba(255,255,255,.8);stroke-width:3.5px}';
  function el(t,a,h){var e=document.createElement(t);if(a)for(var k in a)e.setAttribute(k,a[k]);if(h!=null)e.innerHTML=h;return e}
  function css(){if(document.getElementById('ss-css'))return;var s=document.createElement('style');s.id='ss-css';s.textContent=CSS;document.head.appendChild(s)}
  function canvas(root,w,h){var c=el('canvas');var r=window.devicePixelRatio||1;c.width=w*r;c.height=h*r;c.style.aspectRatio=w+'/'+h;var x=c.getContext('2d');x.setTransform(r,0,0,r,0,0);root.appendChild(c);return {c:c,x:x,w:w,h:h}}
@@ -42,7 +43,8 @@ var SURGSIM=(function(){
   function show(){if(i>=Q.length){box.innerHTML='<div class="ss-h">'+(title||'Drill')+': done</div><p>Score: <b>'+score+' / '+Q.length+'</b></p>';var r=el('button',{'class':'ss-b pri',type:'button'},'Start again');r.onclick=function(){i=0;score=0;show()};box.appendChild(r);return}
    var q=Q[i];box.innerHTML='<div class="ss-meta">'+(title||'Drill')+' · question '+(i+1)+' of '+Q.length+'</div><p class="ss-h">'+q.q+'</p>';
    var o=el('div',{'class':'ss-opts'});box.appendChild(o);var f=el('div');box.appendChild(f);var done=false;
-   q.o.forEach(function(t,k){var b=el('button',{'class':'ss-opt',type:'button'},t);b.onclick=function(){if(done)return;done=true;if(k===q.a){score++;b.classList.add('ok')}else{b.classList.add('no');o.children[q.a].classList.add('ok')}
+   var ord=q.o.map(function(_,k){return k});if(!q.fixed&&ord.length>1){var rest=ord.filter(function(k){return k!==q.a});ord=rest;ord.splice(1+(i*2)%(q.o.length-1),0,q.a)}var cb=null;
+   ord.forEach(function(k){var t=q.o[k];var b=el('button',{'class':'ss-opt',type:'button'},t);if(k===q.a)cb=b;b.onclick=function(){if(done)return;done=true;if(k===q.a){score++;b.classList.add('ok')}else{b.classList.add('no');cb.classList.add('ok')}
      fb(f,k===q.a?'ok':'no',(k===q.a?'<b>Correct.</b> ':'<b>Not quite.</b> ')+q.e);var n=el('button',{'class':'ss-b pri',type:'button'},i+1<Q.length?'Next':'See score');n.onclick=function(){i++;show()};f.appendChild(n)};o.appendChild(b)})}
   show()}
  /* generic step-by-step procedure drill: cfg={cases:[{t,h,steps:[{s:'short step name',q,o:[],a,e}]}],fig:function(ci,si,state)->svg} */
@@ -60,7 +62,7 @@ var SURGSIM=(function(){
     var r=el('button',{'class':'ss-b pri',type:'button'},'Repeat this case');r.onclick=function(){si=0;err=0;show()};pan.appendChild(r);return}
    var s=c.steps[si];pan.appendChild(el('div',{'class':'ss-meta'},'Step '+(si+1)+' of '+c.steps.length+(err?' · wrong choices so far: '+err:'')));
    pan.appendChild(el('p',{'class':'ss-h'},s.q));var o=el('div',{'class':'ss-opts'});pan.appendChild(o);var f=el('div');pan.appendChild(f);var done=false;
-   var order=s.o.map(function(_,k){return k});if(!s.fixed)order.sort(function(a,b){return ((a*7+si*3+ci)%5)-((b*7+si*3+ci)%5)});
+   var order=s.o.map(function(_,k){return k});if(!s.fixed&&order.length>1){var rest=order.filter(function(k){return k!==s.a});rest.sort(function(a,b){return ((a*7+si*3+ci)%5)-((b*7+si*3+ci)%5)});var pos=1+((si*2+ci)%(order.length-1));rest.splice(pos,0,s.a);order=rest}
    order.forEach(function(k){var b=el('button',{'class':'ss-opt',type:'button'},s.o[k]);b.onclick=function(){if(done)return;
      if(k===s.a){done=true;b.classList.add('ok');f.innerHTML='<div class="ss-fb ok"><b>Correct.</b> '+s.e+'</div>';var n=el('button',{'class':'ss-b pri',type:'button'},si+1<c.steps.length?'Next step':'Finish');n.onclick=function(){si++;show()};f.appendChild(n);figBox.innerHTML=cfg.fig?cfg.fig(ci,si+1):''}
      else{err++;b.classList.add('no');b.disabled=true;f.innerHTML='<div class="ss-fb no"><b>Not this.</b> '+(s.w&&s.w[k]?s.w[k]:'Think about what keeps the eye safe at this stage, then choose again.')+'</div>'}};o.appendChild(b)});
@@ -93,7 +95,7 @@ var SURGSIM=(function(){
   function len(v){return Math.sqrt(v.x*v.x+v.y*v.y)}
   function instr(){var p=st.phase;
    if(p==='start')return 'Step 1. <b>Puncture</b> the capsule near the centre with the cystitome: press and hold inside the pupil, then drag outward to make the first cut. Release when the cut reaches the size you want (2.5 to 2.75 mm from centre for a 5 to 5.5 mm rhexis).';
-   if(p==='tear')return st.grab?'Tearing. Move in the direction you want the tear to go. Release and regrasp near the tear front to keep control.':'Step 2. <b>Grasp the flap</b>: press within 1 mm of the tear front (the white dot), then pull. The tear goes where you pull, but drifts outward the further you are from the tear front.';
+   if(p==='tear')return st.grab?'Tearing. Move in the direction you want the tear to go. Release and regrasp near the tear front to keep control.':'Step 2. <b>Grasp the flap</b>: press within 1 mm of the tear front (the white dot), then pull slowly round, aiming a little inside the circle you want. The capsule carries the tear slightly outside the line of your pull: more so with a young or pressurised capsule, a grasp far from the tear front, or a long pull without regrasping.';
    if(p==='done')return 'Rhexis complete. See your result below.';
    if(p==='fail')return 'The tear ran out to the periphery.';return ''}
   function panel(){var c=st.c;pan.innerHTML='';
@@ -127,7 +129,7 @@ var SURGSIM=(function(){
    var vis=(c.refl==='white'&&!st.trypan)?0.22:1;
    function line(pts,col,w){if(pts.length<2)return;x.strokeStyle=col;x.lineWidth=w;x.lineJoin='round';x.beginPath();pts.forEach(function(p,i){var X=cx+p.x*S,Y=cy+p.y*S;i?x.lineTo(X,Y):x.moveTo(X,Y)});x.stroke()}
    if(st.P0&&st.C&&st.phase!=='done')line([st.P0,st.C],'rgba(255,255,255,'+vis+')',2);
-   line(st.path,'rgba(255,255,255,'+vis+')',2.4);
+   line(st.phase==='done'?st.path.concat([st.path[0]]):st.path,'rgba(255,255,255,'+vis+')',2.4);
    // iris on top (hides anything behind it)
    x.save();x.beginPath();x.arc(cx,cy,5.75*S,0,2*Math.PI);x.arc(cx,cy,pr,0,2*Math.PI,true);x.closePath();
    var ig=x.createRadialGradient(cx,cy,pr,cx,cy,5.75*S);ig.addColorStop(0,'#5b3a22');ig.addColorStop(1,'#8a6240');x.fillStyle=ig;x.fill();
@@ -146,23 +148,33 @@ var SURGSIM=(function(){
    // scale bar
    x.fillStyle='rgba(255,255,255,.85)';x.fillRect(16,H-22,S,3);x.font='12px sans-serif';x.fillText('1 mm',16,H-28)}
   function angleOf(p){return Math.atan2(p.y,p.x)}
-  function advance(target){ // move tear front toward target by small steps
-   var guard=0;while(guard++<40){var v={x:target.x-st.T.x,y:target.y-st.T.y};var d=len(v);if(d<0.35)break;
-    var r=len(st.T)||1e-6;var rh={x:st.T.x/r,y:st.T.y/r};var vh={x:v.x/d,y:v.y/d};
-    var lever=0.55*clamp((st.arc-1.3)/3,0,1);var ovdT=Math.max(0,(60-st.ovd)/110);var k=clamp(st.k0+lever+ovdT,0,0.88);
-    var dir={x:vh.x*(1-k)+rh.x*k,y:vh.y*(1-k)+rh.y*k};var dl=len(dir);dir.x/=dl;dir.y/=dl;
-    // the tear cannot turn more than ~25 degrees per 0.1 mm (it follows its own momentum)
-    if(st.head){var a0=Math.atan2(st.head.y,st.head.x),a1=Math.atan2(dir.y,dir.x);var da=a1-a0;while(da>Math.PI)da-=2*Math.PI;while(da<-Math.PI)da+=2*Math.PI;da=clamp(da,-0.45,0.45);dir={x:Math.cos(a0+da),y:Math.sin(a0+da)}}
-    st.head=dir;var step=0.06;var nT={x:st.T.x+dir.x*step,y:st.T.y+dir.y*step};
+  var KB=2.4,G=0.25,OF=1.2;
+  function advance(hand,budget){ // the tear front moves only as far as the forceps moved in this event
+   var used=0;while(used<budget-1e-6){var r=len(st.T)||1e-6;var rh={x:st.T.x/r,y:st.T.y/r};var d=len({x:hand.x-st.T.x,y:hand.y-st.T.y});if(d<0.3)break; // flap slack: no pull
+    // The capsule carries the tear outside the line the forceps traces: a little for a routine capsule, more for an elastic or pressurised
+    // capsule, a grasp far from the tear front, a long pull without regrasping or a shallow chamber; near the zonules it runs away.
+    var th=st.k0*KB+0.55*clamp((d-1.6)/2,0,1)+0.3*clamp((st.arc-3.5)/3,0,1)+Math.max(0,(55-st.ovd)/120);
+    var off=th*OF+2.2*clamp((r-3.7)/1,0,1);var hr=len(hand)||1e-6;
+    var tgt={x:hand.x+hand.x/hr*off,y:hand.y+hand.y/hr*off};var v={x:tgt.x-st.T.x,y:tgt.y-st.T.y};var vd=len(v)||1e-6;var vh={x:v.x/vd,y:v.y/vd};
+    var h=st.head||vh;var ha=Math.atan2(h.y,h.x);var ra=Math.atan2(rh.y,rh.x);
+    var rel=ha-ra;while(rel>Math.PI)rel-=2*Math.PI;while(rel<-Math.PI)rel+=2*Math.PI;var sgn=rel>=0?1:-1; // +1: heading turns anticlockwise to go inward
+    ha+=sgn*0.05/Math.max(r,1);                        // curl: follow the circle at this radius
+    var err=Math.atan2(vh.y,vh.x)-ha;while(err>Math.PI)err-=2*Math.PI;while(err<-Math.PI)err+=2*Math.PI;
+    if(!(st.fresh>0)&&(Math.abs(err)>1.9||Math.abs(err)>1.35&&d<0.8))break;                       // pulling sideways or backwards folds the flap: the tear does not propagate
+    err=err*clamp(d/1.1,0.35,1);       // a tear cannot be turned back on itself; a very short lever steers less
+    var gg=st.fresh>0?0.6:G;st.fresh=(st.fresh||0)-0.05;ha+=clamp(err*gg,-0.35,0.35); // a fresh regrasp re-aims the flap                         // steering by the pull
+    var dir={x:Math.cos(ha),y:Math.sin(ha)};
+    st.head=dir;var step=Math.min(0.05,budget-used);used+=step;var nT={x:st.T.x+dir.x*step,y:st.T.y+dir.y*step};
     var aOld=angleOf(st.T),aNew=angleOf(nT);var dA=aNew-aOld;while(dA>Math.PI)dA-=2*Math.PI;while(dA<-Math.PI)dA+=2*Math.PI;st.sweep+=dA;
-    st.T=nT;st.path.push(nT);st.arc+=step;st.ovd=Math.max(0,st.ovd-st.c.leak*step*1.6);
+    st.T=nT;st.path.push(nT);st.arc+=step;st.ovd=Math.max(0,st.ovd-st.c.leak*step*1.2);
     var rr=len(nT);
     if(rr>5.0){st.phase='fail';st.grab=false;st.warn='';panel();return}
-    if(rr>4.5)st.warn='<b>The tear is heading to the periphery.</b> Pull back towards the centre now (and top up the OVD).';
+    if(rr>4.2)st.warn='<b>The tear is heading to the periphery.</b> Stop, top up the OVD, regrasp close to the tear front and pull back towards the centre.';
     else if(rr>st.pr+0.05&&!st.ring)st.warn='The tear front is behind the iris: you cannot see it. Bring it back inside the pupil.';
-    else if(st.warn&&st.warn.indexOf('periphery')>0)st.warn='';
+    else if(rr>3.3)st.warn='The tear is drifting outward. Regrasp near the tear front and pull a little towards the centre.';
+    else if(st.warn)st.warn='';
     if(Math.abs(st.sweep)>2*Math.PI-0.5){var s0=st.path[0];var dd=len({x:nT.x-s0.x,y:nT.y-s0.y});
-     if(dd<0.3||Math.abs(st.sweep)>2*Math.PI+0.35){finish(rr>=len(s0)-0.06&&dd<0.3);return}}
+     if(dd<0.35||Math.abs(st.sweep)>2*Math.PI+0.35){finish(rr>=len(s0)-0.08&&dd<0.35);return}}
    }}
   function finish(outsideIn){st.phase='done';st.grab=false;st.warn='';
    var pts=st.path,n=pts.length,mx=0,my=0;pts.forEach(function(p){mx+=p.x;my+=p.y});mx/=n;my/=n;
@@ -186,10 +198,10 @@ var SURGSIM=(function(){
    t.appendChild(el('div',{'class':'ss-fb '+((dia>=4.5&&dia<=6&&overlap&&irr<=0.8)?'ok':'warn')},adv.join(' ')));st.res=t;panel();draw()}
   function down(e){var p=ptr(cv,e),m=mm(p);st.m=p;
    if(st.phase==='start'){if(len(m)>st.pr-0.3){note('Puncture inside the pupil, near the centre.');return}if(len(m)>1.2){note('Start the puncture near the centre (within about 1 mm).');return}st.P0=m;st.C=m;st.cutting=true;e.preventDefault();draw();return}
-   if(st.phase==='tear'){var d=len({x:m.x-st.T.x,y:m.y-st.T.y});if(d>1.0){note('Grasp the flap close to the tear front: within 1 mm of the white dot.');return}st.grab=true;st.arc=0;st.regr++;e.preventDefault();panel();draw()}}
+   if(st.phase==='tear'){var d=len({x:m.x-st.T.x,y:m.y-st.T.y});if(d>1.3){note('Grasp the flap close to the tear front: within about 1 mm of the white dot.');return}st.grab=true;st.arc=0;st.regr++;st.lastM=m;st.hf=m;st.fresh=0.4;e.preventDefault();panel();draw()}}
   function move(e){if(!st)return;var p=ptr(cv,e),m=mm(p);st.m=p;
    if(st.cutting){st.C=m;draw();e.preventDefault();return}
-   if(st.grab&&st.phase==='tear'){advance(m);e.preventDefault();var w=st.warn;draw();if(st.phase==='tear'&&pan.querySelector('.ss-bar span'))pan.querySelector('.ss-bar span').style.width=Math.round(st.ovd)+'%';if(w!==st._lw){st._lw=w;panel()}}}
+   if(st.grab&&st.phase==='tear'){var mv=st.lastM?len({x:m.x-st.lastM.x,y:m.y-st.lastM.y}):0;st.lastM=m;st.hf=st.hf?{x:st.hf.x+(m.x-st.hf.x)*0.45,y:st.hf.y+(m.y-st.hf.y)*0.45}:m;advance(st.hf,Math.min(mv*1.1,0.5));e.preventDefault();var w=st.warn;draw();if(st.phase==='tear'&&pan.querySelector('.ss-bar span'))pan.querySelector('.ss-bar span').style.width=Math.round(st.ovd)+'%';if(w!==st._lw){st._lw=w;panel()}}}
   function up(){if(st.cutting){st.cutting=false;var r=len(st.C);if(r<1.8||r>3.4){note(r<1.8?'The first cut is too short: drag out to about 2.5 to 2.75 mm from centre.':'The first cut is too long for a 5 to 5.5 mm rhexis.');st.P0=null;st.C=null;draw();return}
      st.T={x:st.C.x,y:st.C.y};st.path=[st.T];st.phase='tear';st.sweep=0;var rr=len(st.T);st.head={x:-st.T.y/rr,y:st.T.x/rr};panel();draw();return}
    if(st.grab){st.grab=false;panel();draw()}}
@@ -353,18 +365,18 @@ var SURGSIM=(function(){
   var W=480,H=380,cx=240,cy=190,R=150,rn=128;o=o||{};
   var col={soft:'#f3e6b5',norm:'#e0b45c',hard:'#9a6326'}[o.hard||'norm'];
   var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Surgeon\'s view of the lens"><rect width="'+W+'" height="'+H+'" rx="12" fill="#0c0f14"/>';
-  s+='<defs><radialGradient id="rr'+(o.rh||'')+'" cx="45%" cy="42%" r="60%"><stop offset="0" stop-color="#f08a3c"/><stop offset=".75" stop-color="#c2461b"/><stop offset="1" stop-color="#7a2410"/></radialGradient></defs>';
+  var nid='nu'+(o.rh||'')+(o.hard||'');s+='<defs><radialGradient id="rr'+(o.rh||'')+'" cx="45%" cy="42%" r="60%"><stop offset="0" stop-color="#f08a3c"/><stop offset=".75" stop-color="#c2461b"/><stop offset="1" stop-color="#7a2410"/></radialGradient><radialGradient id="'+nid+'" cx="'+cx+'" cy="'+cy+'" r="'+rn+'" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="'+col+'" stop-opacity="1"/><stop offset=".7" stop-color="'+col+'" stop-opacity=".92"/><stop offset="1" stop-color="#f6e7bf" stop-opacity=".8"/></radialGradient></defs>';
   s+='<circle cx="'+cx+'" cy="'+cy+'" r="180" fill="#8a6240"/><circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="url(#rr'+(o.rh||'')+')"/>';
   if(!o.hide){
    var q=[[0,-1,1,0],[1,0,0,1],[0,1,-1,0],[-1,0,0,-1]];// quadrants via angles
    var rem=o.rem||0;
-   for(var i=0;i<4;i++){if(i<rem)continue;var a0=-Math.PI/2+i*Math.PI/2,a1=a0+Math.PI/2,g=(o.cr?5:0);
+   if(!o.cr&&!rem&&!o.chop)s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+rn+'" fill="url(#'+nid+')"/>';else for(var i=0;i<4;i++){if(i<rem)continue;var a0=-Math.PI/2+i*Math.PI/2,a1=a0+Math.PI/2,g=(o.cr?5:0);
     var gx=Math.cos(a0+Math.PI/4)*g,gy=Math.sin(a0+Math.PI/4)*g;
-    s+='<path d="M'+(cx+gx)+' '+(cy+gy)+' L'+(cx+gx+Math.cos(a0)*rn)+' '+(cy+gy+Math.sin(a0)*rn)+' A'+rn+' '+rn+' 0 0 1 '+(cx+gx+Math.cos(a1)*rn)+' '+(cy+gy+Math.sin(a1)*rn)+' Z" fill="'+col+'" stroke="rgba(60,30,10,.35)"/>'}
+    s+='<path d="M'+(cx+gx)+' '+(cy+gy)+' L'+(cx+gx+Math.cos(a0)*rn)+' '+(cy+gy+Math.sin(a0)*rn)+' A'+rn+' '+rn+' 0 0 1 '+(cx+gx+Math.cos(a1)*rn)+' '+(cy+gy+Math.sin(a1)*rn)+' Z" fill="url(#'+nid+')" stroke="'+(o.cr||o.chop||rem?'rgba(60,30,10,.35)':'none')+'"/>'}
    if(o.tr>=1&&!o.cr)s+='<rect x="'+(cx-14)+'" y="'+(cy-95)+'" width="28" height="190" rx="12" fill="rgba(90,40,15,.45)"/>';
    if(o.tr>=2&&!o.cr)s+='<rect x="'+(cx-95)+'" y="'+(cy-14)+'" width="190" height="28" rx="12" fill="rgba(90,40,15,.45)"/>';
-   if(o.chop>=1)s+='<path d="M'+cx+' '+(cy-rn)+' L'+(cx+4)+' '+(cy-30)+' L'+(cx-3)+' '+(cy+40)+' L'+cx+' '+(cy+rn)+'" stroke="#2a1405" stroke-width="5" fill="none"/>';
-   if(o.chop>=2)[30,150,210,330].forEach(function(d){var a=d*Math.PI/180;s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+Math.cos(a)*rn)+'" y2="'+(cy+Math.sin(a)*rn)+'" stroke="#2a1405" stroke-width="4"/>'});
+   if(o.chop>=1&&rem<4)s+='<path d="M'+cx+' '+(cy-rn)+' L'+(cx+4)+' '+(cy-30)+' L'+(cx-3)+' '+(cy+40)+' L'+cx+' '+(cy+rn)+'" stroke="#2a1405" stroke-width="5" fill="none"/>';
+   if(o.chop>=2&&rem<4)[30,150,210,330].forEach(function(d){var a=d*Math.PI/180;s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+Math.cos(a)*rn)+'" y2="'+(cy+Math.sin(a)*rn)+'" stroke="#2a1405" stroke-width="4"/>'});
   }
   s+='<circle cx="'+cx+'" cy="'+cy+'" r="112" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-dasharray="7 5"/>';
   if(o.tip)s+='<line x1="470" y1="40" x2="'+(cx+18)+'" y2="'+(cy-6)+'" stroke="#cfd8e3" stroke-width="9" stroke-linecap="round"/><circle cx="'+(cx+16)+'" cy="'+(cy-5)+'" r="6" fill="#9aa6b4"/>';
@@ -428,7 +440,7 @@ var SURGSIM=(function(){
    var r=el('div',{'class':'ss-row'});
    var inj=el('button',{'class':'ss-b pri',type:'button'},'Inject (hold)');
    function start(e){e.preventDefault();if(S.done||S.fail)return;if(S.c.k==='polar'){S.fail='polar';say('no','<b>The posterior capsule blew out.</b> In a posterior polar cataract the capsule under the plaque is thin or already open, so a hydrodissection wave can rupture it and drop the nucleus. Never hydrodissect these: use gentle hydrodelineation (inside the nucleus) only, low flow, and keep the bottle low.');draw();return}
-    S.inj=true;clearInterval(timer);timer=setInterval(function(){if(!S.inj)return;S.p=Math.min(1.4,S.p+0.012*(S.c.k==='pxf'?0.8:1));S.trap+=0.012;
+    S.inj=true;clearInterval(timer);timer=setInterval(function(){if(!S.inj)return;var crossed=S.p>=1;S.p=Math.min(1.4,S.p+0.016*(S.c.k==='pxf'?0.8:1));S.trap+=crossed?0.02:0.005;
      if(S.trap>(S.c.k==='pxf'?1.0:1.2)){S.inj=false;clearInterval(timer);S.fail='block';say('no','<b>Capsular block.</b> You kept injecting without letting the fluid escape. Trapped fluid behind the nucleus pushed it forward against the rhexis and the pressure split the posterior capsule. After each wave, press the centre of the nucleus to let the fluid out.')}
      var bs=pan.querySelector('.ss-bar span');if(bs){bs.style.width=Math.min(100,Math.round(S.trap/1.2*100))+'%';bs.style.background=S.trap>0.9?'#C62828':S.trap>0.6?'#F9A825':'#2E7D32'}
      draw()},30)}
@@ -511,7 +523,7 @@ var SURGSIM=(function(){
    {t:'Low cylinder',tg:170,cyl:1.0,tau:5,h:'Target axis 170°. Cylinder at the corneal plane 1.00 D.'}];
   var wrap=el('div',{'class':'ss'});root.appendChild(wrap);var list=el('div',{'class':'ss-list'});wrap.appendChild(list);
   var g=el('div',{'class':'ss-wrap'});wrap.appendChild(g);var left=el('div');g.appendChild(left);var cv=canvas(left,480,440);
-  left.appendChild(el('p',{'class':'ss-meta'},'Surgeon’s view. Degrees run anticlockwise from 3 o’clock, as on the planning printout. Drag on the image to rotate the IOL.'));
+  left.appendChild(el('p',{'class':'ss-meta'},'Surgeon’s view. Degrees run anticlockwise from 3 o’clock, as on the planning printout. Blue marks: reference marks made with the patient sitting up. Drag on the image to rotate the IOL.'));
   var pan=el('div',{'class':'ss-panel'});g.appendChild(pan);var S;
   CASES.forEach(function(c,i){var b=el('button',{'class':'ss-item',type:'button'},'<b>'+(i+1)+'.</b> '+c.t);b.onclick=function(){reset(i)};list.appendChild(b)});
   function n180(a){a=a%180;if(a<0)a+=180;return a}
@@ -550,7 +562,7 @@ var SURGSIM=(function(){
    x.fillStyle='rgba(200,235,255,.28)';x.beginPath();x.arc(0,0,62,0,2*Math.PI);x.fill();x.lineWidth=3;x.stroke();
    x.fillStyle='#fff';[-52,-44,-36,36,44,52].forEach(function(d){x.beginPath();x.arc(d,0,3,0,2*Math.PI);x.fill()});x.restore();
    if(showTrue){var t0=P(150,c.tg+c.tau),t1=P(150,c.tg+c.tau+180);x.strokeStyle='#7ee2a8';x.setLineDash([8,6]);x.lineWidth=2;x.beginPath();x.moveTo(t0[0],t0[1]);x.lineTo(t1[0],t1[1]);x.stroke();x.setLineDash([]);x.fillStyle='#7ee2a8';x.textAlign='left';x.fillText('true target axis',14,430)}
-   x.textAlign='left';x.fillStyle='#fff';x.font='13px sans-serif';x.fillText('Blue: reference marks made sitting up',14,18)}
+   x.textAlign='left'}
   var drag=false;function ang(e){var p=ptr(cv,e);return n180(Math.atan2(220-p.y,p.x-240)*180/Math.PI)}
   cv.c.addEventListener('mousedown',function(e){drag=true;S.iol=Math.round(ang(e));S.res=null;draw();panel()});
   cv.c.addEventListener('touchstart',function(e){drag=true;S.iol=Math.round(ang(e));S.res=null;draw();e.preventDefault()},{passive:false});
@@ -568,6 +580,7 @@ var SURGSIM=(function(){
    if(o.ovd)add+='<ellipse cx="240" cy="232" rx="70" ry="22" fill="rgba(120,190,255,.35)" stroke="#9fd3ff"/>';
    if(o.cut)add+='<line x1="470" y1="350" x2="'+262+'" y2="'+236+'" stroke="#cfd8e3" stroke-width="6" stroke-linecap="round"/><line x1="10" y1="60" x2="200" y2="170" stroke="#9fd3ff" stroke-width="4"/>';
    if(o.drop)add+='<text x="14" y="24" fill="#ffb0b0" font-size="13">Nucleus fragment sinking into the vitreous</text><ellipse cx="300" cy="300" rx="34" ry="16" fill="rgba(224,180,92,.5)" stroke="rgba(255,255,255,.4)" stroke-dasharray="4 4"/>';
+   if(o.iol)add+='<g><path d="M'+(240-52)+' '+(190-22)+' C 170 90, 250 60, 312 92" stroke="#cfe3ff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M'+(240+52)+' '+(190+22)+' C 310 290, 230 320, 168 288" stroke="#cfe3ff" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="240" cy="190" r="58" fill="rgba(255,226,205,.28)" stroke="#e6f0ff" stroke-width="2.5"/><ellipse cx="222" cy="170" rx="14" ry="7" fill="rgba(255,255,255,.35)" transform="rotate(-30 222 170)"/></g>';
    return s.replace('</svg>',add+'</svg>')}
   var C=[
    {t:'Tear during phaco, nucleus still in the bag',h:'Halfway through quadrant removal the chamber suddenly deepens and the pupil dilates. Two quadrants are left.',
@@ -581,14 +594,14 @@ var SURGSIM=(function(){
     {s:'Bimanual vitrectomy: high cut, low vacuum',q:'Which vitrectomy approach and settings?',o:['Bimanual (separate infusion and cutter through side ports), high cut rate, low vacuum and flow','Coaxial through the main wound with high vacuum','Cut the vitreous with scissors at the wound','I/A with high vacuum'],a:0,e:'Separating infusion from the cutter avoids hydrating and pushing more vitreous forward. High cut rate with low vacuum cuts without pulling on the retina.'},
     {s:'Clear the wounds; IOL by capsule support',q:'The vitreous is cleared. Before choosing the IOL, check:',o:['No vitreous in the wounds and a round pupil; then choose the IOL by the capsule support left','Nothing more is needed','The cornea only','The IOL power only'],a:0,e:'A peaked pupil means vitreous is still tracking to a wound. Then decide: one-piece in the bag for a small round tear, three-piece in the sulcus with optic capture for a larger tear with intact rhexis, or another fixation method if there is no support.'}]},
    {t:'Tear during cortex removal',h:'Removing 6 o’clock cortex with I/A, the capsule catches in the port and a small central tear appears. No vitreous is visible yet.',
-    f:[fig({hide:1,tear:1}),fig({hide:1,tear:1,ovd:1,label:'OVD over the tear'}),fig({hide:1,tear:1,ovd:1,label:'Cortex removed dry or bimanually'}),fig({hide:1,tear:1,label:'One-piece IOL in the bag, gently'})],
+    f:[fig({hide:1,tear:1}),fig({hide:1,tear:1,ovd:1,label:'OVD over the tear'}),fig({hide:1,tear:1,ovd:1,label:'Cortex removed dry or bimanually'}),fig({hide:1,tear:1,iol:1,label:'One-piece IOL in the bag, gently'})],
     steps:[
     {s:'Release vacuum; do not pull',q:'The capsule is caught in the I/A port. What do you do first?',o:['Release vacuum (reflux) to let the capsule go, keeping irrigation on','Pull the I/A tip back quickly','Increase vacuum to aspirate the capsule','Switch off the infusion'],a:0,e:'Reflux releases the capsule. Pulling extends the tear.'},
     {s:'OVD over the tear',q:'A small round tear without vitreous. Next?',o:['Fill the chamber with dispersive OVD over the tear before you continue','Carry on with the same settings','Perform a large vitrectomy at once','Close the eye and refer'],a:0,e:'OVD holds the vitreous face back while you finish.'},
     {s:'Remaining cortex: dry or bimanual, low flow',q:'How do you remove the remaining cortex?',o:['Low flow; dry aspiration with a cannula or bimanual I/A, working away from the tear','High vacuum straight over the tear','Leave all of it','Polish the capsule'],a:0,e:'Strip cortex towards the tear, not away from it, and keep flow low.'},
     {s:'IOL by the capsule left',q:'The tear is small, round and central; rhexis intact. Which IOL?',o:['A one-piece IOL placed gently in the bag (or a three-piece in the sulcus with optic capture if in doubt)','A one-piece acrylic in the sulcus','No IOL','An anterior chamber IOL'],a:0,e:'A small round tear is stable and can support an in-the-bag lens if you avoid stressing it. Never put a one-piece acrylic lens in the sulcus.'}]},
    {t:'Dropped nucleus',h:'During chop, a large piece of nucleus falls back through a posterior capsule tear and is now in the vitreous.',
-    f:[fig({hide:1,tear:1,drop:1}),fig({hide:1,tear:1,drop:1,label:'Do not chase it'}),fig({hide:1,tear:1,cut:1,label:'Anterior vitrectomy, remove what is in front'}),fig({hide:1,tear:1,label:'IOL by support; refer'}),fig({hide:1,label:'Vitreoretinal surgery planned'})],
+    f:[fig({hide:1,tear:1,drop:1}),fig({hide:1,tear:1,drop:1,label:'Do not chase it'}),fig({hide:1,tear:1,cut:1,label:'Anterior vitrectomy, remove what is in front'}),fig({hide:1,tear:1,iol:1,label:'IOL by support; refer'}),fig({hide:1,label:'Vitreoretinal surgery planned'})],
     steps:[
     {s:'Do not chase the fragment',q:'The piece sinks into the vitreous. What do you do?',o:['Do not chase it: leave it for a vitreoretinal surgeon','Go after it with the phaco tip','Try to float it up with a jet of fluid','Press on the globe to bring it forward'],a:0,e:'Chasing a dropped nucleus with phaco or irrigation pulls on the vitreous base and causes retinal tears and detachment.',w:{1:'Phaco in the vitreous causes giant retinal tears and detachment.'}},
     {s:'Anterior vitrectomy; remove lens matter in front',q:'What do you do in the front of the eye?',o:['Clear vitreous from the chamber and wounds with an anterior vitrectomy, and remove lens matter that is safely accessible in front of the capsule','Nothing; close at once','Remove all the vitreous through the front','Inject a large volume of air'],a:0,e:'A clean anterior segment makes the vitreoretinal surgery easier and reduces inflammation and pressure.'},
@@ -629,7 +642,7 @@ var SURGSIM=(function(){
  M.trab=function(root){css();
   function fig(o){o=o||{};var W=480,H=360;
    var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Superior limbus during trabeculectomy"><rect width="'+W+'" height="'+H+'" rx="12" fill="#0c0f14"/>';
-   s+='<rect x="0" y="40" width="'+W+'" height="190" fill="#e9e4dc"/><path d="M0 230 Q240 200 480 230 L480 360 L0 360 Z" fill="#9fd3ff" opacity=".35"/><text x="14" y="350" fill="#c9d4e0" font-size="12">cornea</text><text x="14" y="62" fill="#5a4a3a" font-size="12">sclera (12 o’clock)</text>';
+   s+='<rect x="0" y="40" width="'+W+'" height="190" fill="#e9e4dc"/><path d="M0 230 Q240 200 480 230 L480 360 L0 360 Z" fill="#5f3c21"/><path d="M0 232 Q240 202 480 232 L480 360 L0 360 Z" fill="rgba(25,12,5,.0)" stroke="rgba(30,15,5,.3)"/>'+(function(){var q="";for(var k=0;k<26;k++){var xx=k*19+4;q+='<line x1="'+xx+'" y1="'+(240-Math.sin(xx/480*Math.PI)*28)+'" x2="'+(xx+6)+'" y2="360" stroke="rgba(30,15,5,.28)" stroke-width="1.2"/>'}return q})()+'<path d="M0 230 Q240 200 480 230 L480 260 Q240 232 0 260 Z" fill="rgba(210,230,245,.18)"/><text x="14" y="350" fill="#c9d4e0" font-size="12">cornea</text><text x="14" y="62" fill="#5a4a3a" font-size="12">sclera (12 o’clock)</text>';
    s+='<path d="M0 226 Q240 196 480 226" stroke="#7a8a9a" stroke-width="2" fill="none" stroke-dasharray="5 5"/>';
    if(o.conj)s+='<path d="M60 224 Q240 194 420 224" stroke="#d87b7b" stroke-width="8" fill="none" opacity=".7"/><text x="262" y="64" fill="#a04040" font-size="12">conjunctiva reflected (fornix-based)</text>';
    if(o.mmc)s+='<g fill="rgba(255,255,255,.95)" stroke="#999"><rect x="130" y="70" width="60" height="26" rx="4"/><rect x="210" y="66" width="60" height="26" rx="4"/><rect x="290" y="70" width="60" height="26" rx="4"/></g><text x="130" y="120" fill="#5a4a3a" font-size="12">MMC sponges: wide area, away from the limbus</text>';
@@ -690,7 +703,7 @@ var SURGSIM=(function(){
    x.fillStyle='#6b4a2e';x.beginPath();x.arc(cx,cy,LR*K,0,2*Math.PI);x.fill();x.fillStyle='#111';x.beginPath();x.arc(cx,cy,2*K,0,2*Math.PI);x.fill();
    x.strokeStyle='rgba(255,255,255,.5)';x.lineWidth=1;x.beginPath();x.arc(cx,cy,LR*K,0,2*Math.PI);x.stroke();
    // labels
-   x.fillStyle='#e8edf3';x.font='13px sans-serif';x.textAlign='center';x.fillText('12',cx,22);x.fillText('6',cx,432);x.fillText('3',470,cy+4);x.fillText('9',10,cy+4);
+   x.fillStyle='#e8edf3';x.font='13px sans-serif';x.textAlign='center';[['12',cx,22],['6',cx,432],['3',466,cy+4],['9',14,cy+4]].forEach(function(l){x.fillStyle='rgba(12,15,20,.8)';x.beginPath();x.arc(l[1],l[2]-4,11,0,2*Math.PI);x.fill();x.fillStyle='#e8edf3';x.fillText(l[0],l[1],l[2])});
    var tl=S.c.eye==='R'?'temporal':'nasal',tr=S.c.eye==='R'?'nasal':'temporal';x.fillStyle='#c9d4e0';x.fillText(tl,60,40);x.fillText(tr,420,40);
    x.fillStyle='#3a4656';x.font='bold 14px sans-serif';x.fillText((S.c.eye==='R'?'Right':'Left')+' eye',cx,cy+LR*K+30);x.font='13px sans-serif';x.textAlign='left';
    if(S.pt){x.fillStyle=S.cls==='ok'?'#2E7D32':S.cls==='warn'?'#F9A825':'#C62828';x.beginPath();x.arc(S.pt.x,S.pt.y,7,0,2*Math.PI);x.fill();x.strokeStyle='#fff';x.lineWidth=2;x.stroke()}
@@ -806,41 +819,179 @@ var SURGSIM=(function(){
    t+='<div class="ss-fb '+(order&&!leak&&cyl<1.5?'ok':'warn')+'">'+(cyl>=1.5?'Uneven tension or spacing has made the cornea steep along the tight sutures. Later, guided by topography, the tight suture(s) on the steep meridian can be removed selectively.':'Good balance of tension and spacing.')+'</div>';
    st.res=t;panel();draw()}
   function draw(){var x=cv.x;x.clearRect(0,0,480,480);x.fillStyle='#0c0f14';x.fillRect(0,0,480,480);
-   x.fillStyle='#e9e4dc';x.beginPath();x.arc(cx,cy,235,0,2*Math.PI);x.fill();x.fillStyle='rgba(190,210,225,.9)';x.beginPath();x.arc(cx,cy,5.75*S,0,2*Math.PI);x.fill();
-   x.fillStyle='rgba(225,240,255,.95)';x.beginPath();x.arc(cx,cy,GR*S,0,2*Math.PI);x.fill();x.strokeStyle='#5a6a7a';x.lineWidth=2;x.beginPath();x.arc(cx,cy,GR*S,0,2*Math.PI);x.stroke();
-   x.fillStyle='#e8edf3';x.font='12px sans-serif';x.textAlign='center';[[12,90],[3,0],[6,270],[9,180]].forEach(function(o){var a=o[1]*Math.PI/180;x.fillText(o[0],cx+Math.cos(a)*222,cy-Math.sin(a)*222+4)});x.textAlign='left';
+   // sclera with a few vessels, iris and pupil seen through the cornea, hazy host rim, clear donor button
+   x.fillStyle='#ece6dc';x.beginPath();x.arc(cx,cy,235,0,2*Math.PI);x.fill();x.strokeStyle='rgba(180,60,50,.35)';x.lineWidth=1.2;for(var v=0;v<10;v++){var va=v*0.63+0.2;x.beginPath();x.moveTo(cx+Math.cos(va)*232,cy+Math.sin(va)*232);x.quadraticCurveTo(cx+Math.cos(va+0.12)*215,cy+Math.sin(va+0.12)*215,cx+Math.cos(va+0.05)*(5.9*S),cy+Math.sin(va+0.05)*(5.9*S));x.stroke()}
+   var ir=x.createRadialGradient(cx,cy,1.6*S,cx,cy,5.75*S);ir.addColorStop(0,'#3b2414');ir.addColorStop(.5,'#6a4426');ir.addColorStop(1,'#4a2e18');x.fillStyle=ir;x.beginPath();x.arc(cx,cy,5.75*S,0,2*Math.PI);x.fill();
+   x.strokeStyle='rgba(25,12,5,.35)';x.lineWidth=1;for(var a2=0;a2<6.283;a2+=0.07){x.beginPath();x.moveTo(cx+Math.cos(a2)*1.6*S,cy+Math.sin(a2)*1.6*S);x.lineTo(cx+Math.cos(a2)*5.6*S,cy+Math.sin(a2)*5.6*S);x.stroke()}
+   x.fillStyle='#070707';x.beginPath();x.arc(cx,cy,1.5*S,0,2*Math.PI);x.fill();
+   x.fillStyle='rgba(225,232,238,.28)';x.beginPath();x.arc(cx,cy,5.75*S,0,2*Math.PI);x.arc(cx,cy,GR*S,0,2*Math.PI,true);x.fill();
+   x.fillStyle='rgba(255,255,255,.06)';x.beginPath();x.arc(cx,cy,GR*S,0,2*Math.PI);x.fill();x.fillStyle='rgba(255,255,255,.75)';x.beginPath();x.ellipse(cx-1.6*S,cy-1.9*S,10,6,-0.6,0,2*Math.PI);x.fill();
+   x.strokeStyle='rgba(235,240,245,.85)';x.lineWidth=1.6;x.beginPath();x.arc(cx,cy,GR*S,0,2*Math.PI);x.stroke();x.strokeStyle='rgba(150,165,180,.9)';x.lineWidth=2;x.beginPath();x.arc(cx,cy,5.75*S,0,2*Math.PI);x.stroke();
+   x.font='12px sans-serif';x.textAlign='center';[[12,90],[3,0],[6,270],[9,180]].forEach(function(o){var a=o[1]*Math.PI/180,lx=cx+Math.cos(a)*222,ly=cy-Math.sin(a)*222;x.fillStyle='rgba(12,15,20,.8)';x.beginPath();x.arc(lx,ly,11,0,2*Math.PI);x.fill();x.fillStyle='#e8edf3';x.fillText(o[0],lx,ly+4)});x.textAlign='left';
    st.s.forEach(function(s,i){var a=s.a*Math.PI/180,r1=(GR-0.9)*S,r2=(GR+0.9)*S;x.strokeStyle=s.t>1.2?'#ff6b6b':s.t<0.8?'#ffcf5a':'#2f6bff';x.lineWidth=s.t>1.2?3:2;x.beginPath();x.moveTo(cx+Math.cos(a)*r1,cy-Math.sin(a)*r1);x.lineTo(cx+Math.cos(a)*r2,cy-Math.sin(a)*r2);x.stroke();
-    x.fillStyle='#1b2a3a';x.font='10px sans-serif';x.fillText(i+1,cx+Math.cos(a)*(r2+8)-4,cy-Math.sin(a)*(r2+8)+4)});
-   x.fillStyle='#c9d4e0';x.font='12px sans-serif';x.fillText('Blue: even  ·  red: tight  ·  yellow: loose',14,470)}
+    x.fillStyle='#fff';x.font='10px sans-serif';x.fillText(i+1,cx+Math.cos(a)*(r2+8)-4,cy-Math.sin(a)*(r2+8)+4)});
+   x.font='12px sans-serif';x.fillStyle='rgba(12,15,20,.8)';x.fillRect(8,455,x.measureText('Blue: even  ·  red: tight  ·  yellow: loose').width+12,20);x.fillStyle='#e8edf3';x.fillText('Blue: even  ·  red: tight  ·  yellow: loose',14,470)}
   cv.c.addEventListener('click',function(e){var p=ptr(cv,e);var dx=(p.x-cx)/S,dy=(cy-p.y)/S;var r=Math.sqrt(dx*dx+dy*dy);if(Math.abs(r-GR)>1.1){st.msg='Click on the graft–host junction.';st.msgc='warn';panel();return}if(st.s.length>=24)return;add(((Math.atan2(dy,dx)*180/Math.PI)+360)%360)});
   reset()};
- /* ---------- Lid margin laceration repair (drill) ---------- */
+
+ /* ---------- Lid margin laceration repair (hands-on) ---------- */
  M.lid=function(root){css();
-  function fig(o){o=o||{};var s='<svg viewBox="0 0 480 340" role="img" aria-label="Lower lid laceration"><rect width="480" height="340" rx="12" fill="#0c0f14"/>';
-   s+='<path d="M20 120 Q240 60 460 120 L460 300 L20 300 Z" fill="#d8a98a"/><path d="M20 120 Q240 60 460 120" stroke="#5a3a2a" stroke-width="3" fill="none"/>';
-   s+='<path d="M40 112 Q240 56 440 112" stroke="#f2eee8" stroke-width="14" fill="none" opacity=".7"/><text x="30" y="60" fill="#c9d4e0" font-size="12">eye (above)</text>';
-   for(var k=0;k<18;k++)s+='<line x1="'+(50+k*22)+'" y1="'+(125-Math.sin((k+2)/20*3.14)*44)+'" x2="'+(46+k*22)+'" y2="'+(140-Math.sin((k+2)/20*3.14)*44)+'" stroke="#2a1a10" stroke-width="2"/>';
-   if(!o.closed){s+='<path d="M236 80 L222 300 L262 300 L248 80 Z" fill="#7a1d12"/>';if(o.notch)s+='<text x="280" y="200" fill="#7a0d05" font-size="13" font-weight="700">notched margin</text>'}
-   if(o.canal)s+='<circle cx="120" cy="104" r="5" fill="#2a1a10"/><text x="70" y="160" fill="#5a2a00" font-size="13" font-weight="700">punctum and canaliculus</text>';
-   if(o.margin)s+='<path d="M222 92 C232 86 252 86 262 92" stroke="#2f6bff" stroke-width="3" fill="none"/><text x="270" y="86" fill="#0d2a5c" font-size="13" font-weight="700">grey line suture</text>';
-   if(o.tarsus)s+='<g stroke="#2f6bff" stroke-width="2"><line x1="228" y1="130" x2="256" y2="130"/><line x1="228" y1="150" x2="256" y2="150"/></g><text x="270" y="150" fill="#0d2a5c" font-size="13" font-weight="700">tarsal sutures (partial thickness)</text>';
-   if(o.skin)s+='<g stroke="#111" stroke-width="2"><line x1="226" y1="190" x2="258" y2="190"/><line x1="226" y1="220" x2="258" y2="220"/><line x1="226" y1="250" x2="258" y2="250"/></g><text x="270" y="240" fill="#1b1b1b" font-size="13" font-weight="700">skin sutures</text>';
-   if(o.label)s+='<text x="14" y="328" fill="#e8edf3" font-size="14">'+o.label+'</text>';return s+'</svg>'}
-  var C=[{t:'Full-thickness lower lid margin laceration',h:'Age 28, cut by glass; full-thickness laceration through the lower lid margin, lateral to the punctum; globe intact.',
-   f:[fig({}),fig({label:'Globe examined first'}),fig({margin:1,label:'Margin aligned first'}),fig({margin:1,tarsus:1,label:'Tarsus approximated'}),fig({margin:1,tarsus:1,skin:1,label:'Skin closed; margin sutures tied away from the cornea'}),fig({closed:1,label:'Smooth margin, no notch'})],
-   steps:[
-   {s:'Examine the globe first',q:'Before repairing the lid, what must you do?',o:['Examine the globe for an open injury, and check the canaliculus','Repair the lid at once','Give a tetanus booster only','Patch both eyes'],a:0,e:'A lid laceration can hide a ruptured globe; an open globe takes priority. Lacerations medial to the punctum often cut the canaliculus.'},
-   {s:'Align the margin first (grey line)',q:'Which structure do you suture first?',o:['The margin: a suture through the grey line (or the meibomian gland line) to align it exactly','The skin','The tarsus','The conjunctiva'],a:0,e:'Exact alignment of the margin decides whether a notch remains. Place it first, leave it long, and use it to align the rest.'},
-   {s:'Tarsus: partial thickness, absorbable',q:'How do you close the tarsal plate?',o:['Partial-thickness absorbable sutures (for example 6-0) so nothing rubs the cornea','Full-thickness nylon through the conjunctiva','Leave the tarsus open','Skin glue'],a:0,e:'The tarsus gives the lid its strength. Full-thickness sutures through the conjunctiva would rub the cornea.'},
-   {s:'Skin last; tie margin sutures away from the cornea',q:'And finally?',o:['Close the skin, and tie the margin sutures with long ends held away from the cornea (tucked under a skin suture)','Leave the skin open','Tie margin sutures with short ends on the conjunctival side','Close skin before the margin'],a:0,e:'Long ends secured under a skin suture cannot rub the cornea.'},
-   {s:'Result',q:'A week later the margin shows a small notch. The most likely cause?',o:['The margin was not aligned exactly, or the tarsus was not closed','Too many skin sutures','Using absorbable tarsal sutures','Removing the sutures at 1 to 2 weeks'],a:0,e:'Notches come from poor margin alignment or missing tarsal support; eversion of the edges at the margin helps prevent them.'}]},
-   {t:'Medial laceration through the canaliculus',h:'Age 6, dog bite; laceration medial to the lower punctum.',
-    f:[fig({canal:1}),fig({canal:1,label:'Canalicular laceration suspected'}),fig({canal:1,label:'Repair within about 48 hours'}),fig({canal:1,closed:1,label:'Stent in place; lid closed'})],
+  var W=480,H=380,S=22,OX=240,OY=118,L=9.5; // px per mm; wound at X=0; grey line of the medial piece at Y=0; wound length in mm
+  var CASES=[
+   {t:'Lateral lower lid margin laceration',h:'Age 28, cut by glass. Full-thickness laceration through the right lower lid margin, 8 mm lateral to the punctum. Vision 6/6; no other injury found yet.',step:0.25},
+   {t:'Margin laceration with a step',h:'Age 45, punched by a hand wearing a ring. Full-thickness laceration of the right lower lid; the lateral piece has dropped, so the margin is out of line by about 0.7 mm.',step:0.7},
+   {t:'Medial laceration (canaliculus)',canal:1}];
+  var TOOLS={m:{n:'Margin suture',d:'6-0 silk, vertical mattress through the grey line',col:'#161616'},t:{n:'Tarsal suture',d:'6-0 absorbable (polyglactin), partial thickness',col:'#7b4fd6'},s:{n:'Skin suture',d:'7-0 nylon, interrupted',col:'#1f5fd1'}};
+  var wrap=el('div',{'class':'ss'});root.appendChild(wrap);var list=el('div',{'class':'ss-list'});wrap.appendChild(list);
+  var g=el('div',{'class':'ss-wrap'});wrap.appendChild(g);var left=el('div');g.appendChild(left);var cv=canvas(left,W,H);
+  var meta=el('p',{'class':'ss-meta'},'Surgeon’s view of the right lower lid (nose to the right). Choose a suture, click where the needle enters on one side of the wound, then where it exits on the other. Each suture is tied as you place it.');left.appendChild(meta);
+  var pan=el('div',{'class':'ss-panel'});g.appendChild(pan);var drill=el('div');wrap.appendChild(drill);var st;
+  CASES.forEach(function(c,i){var b=el('button',{'class':'ss-item',type:'button'},'<b>'+(i+1)+'.</b> '+c.t);b.onclick=function(){reset(i)};list.appendChild(b)});
+  function reset(i){var c=CASES[i];[].forEach.call(list.children,function(b,k){b.setAttribute('aria-current',k===i?'true':'false')});
+   if(c.canal){g.style.display='none';drill.style.display='';drill.innerHTML='';canal(drill);return}
+   g.style.display='';drill.style.display='none';
+   st={i:i,c:c,sut:[],pend:null,tool:'m',full:false,globe:false,canal:false,ends:'',msg:'',review:null,order:[],labels:true};panel();draw()}
+  function len(x,y){return Math.sqrt(x*x+y*y)}
+  // ---- geometry: half-gap of the wound at depth Y, after the sutures placed so far
+  function g0(Y){return Y<-0.35||Y>L?0:1.35*(1-Math.max(Y,0)/L)}
+  function closeF(Y,deep){var f=1;st.sut.forEach(function(s){if(s.bad==='miss'||deep&&s.k==='s')return;var r=s.k==='s'?1.6:2.3;var d=Math.abs(Y-s.Y);f=Math.min(f,Math.max(0,(d-0.5)/r))});return f}
+  function half(Y){return st.healed?0:g0(Y)*closeF(Y)}
+  function stepNow(){var ms=st.sut.filter(function(s){return s.k==='m'&&!s.bad});if(ms.length)return Math.min.apply(null,ms.map(function(s){return s.dh}));
+   var ts=st.sut.filter(function(s){return s.k==='t'&&!s.bad});if(ts.length)return st.c.step*0.6;return st.c.step} // lateral piece sits this much low
+  function P(X,Y){return [OX+X*S,OY+Y*S]}
+  var LASH=(function(){var a=[],sd=7,r=function(){sd=(sd*9301+49297)%233280;return sd/233280};for(var k=3;k<428;k+=3+r()*4){a.push([k,8+r()*9,r(),r()<0.35?2:0])}return a})();
+  function side(m){var X=m.x,Y=m.y;var sp=stepNow();var Yl=Y; // which piece is under the pointer
+   if(X<0){var hw=half(Y);if(X>-hw-0.05&&Y>=sp-0.3&&Y<=L)return null;return {side:'L',rel:Y-sp,bite:Math.max(0,-X-half(Y))}}
+   var hw2=half(Y);if(X<hw2+0.05&&Y>=-0.3&&Y<=L)return null;return {side:'R',rel:Y,bite:Math.max(0,X-half(Y))}}
+  // ---- placing a suture
+  function place(a,b){if(!a||!b||a.side===b.side){st.msg='Enter on one side of the wound and exit on the other.';panel();return}
+   var Lp=a.side==='L'?a:b,Rp=a.side==='L'?b:a;var k=st.tool,p=[],bad='';var Y=(Lp.rel+stepNow()+Rp.rel)/2;var dh=Math.abs(Lp.rel-Rp.rel);
+   var deep=Math.max(Lp.rel,Rp.rel),shallow=Math.min(Lp.rel,Rp.rel);
+   if(deep>L-0.3){st.msg='That is below the end of the wound.';panel();return}
+   if(shallow<-0.6){st.msg='That is above the lid margin, on the eye.';panel();return}
+   if(k==='m'){if(shallow<-0.45||deep>0.6){p.push('not at the margin: a margin suture enters and exits in the grey line, about 1 to 2 mm from the cut edge');bad='miss'}
+     else if(dh>0.25)p.push('the two bites are at different heights ('+dh.toFixed(1)+' mm): the margin will be tied with a step');}
+   if(k==='t'){if(shallow<0.4||deep>4.3){p.push('outside the tarsal plate (it lies from the lash line to about 4 mm below it)');bad='miss'}
+     else if(dh>0.4)p.push('bites at different heights on the two sides ('+dh.toFixed(1)+' mm): the tarsus will be tied out of line');
+     if(st.full)p.push('full thickness through the conjunctiva: the knot and suture will rub the cornea');}
+   if(k==='s'){if(shallow<0.6){p.push('too close to the margin: a skin suture here catches the lashes and its ends rub the eye; the margin suture does this job');bad='miss'}
+     else if(dh>0.5)p.push('uneven heights on the two sides: the skin will heal with a ridge');}
+   var bl=[Lp.bite,Rp.bite],lo=k==='m'?0.8:k==='t'?1.0:0.7,hi=k==='m'?2.2:k==='t'?2.6:1.8;
+   if(Math.min(bl[0],bl[1])<lo)p.push('a bite is too close to the cut edge (aim '+lo+' to '+hi+' mm): it will cheese through');
+   else if(Math.max(bl[0],bl[1])>hi)p.push('a bite is too far from the edge (aim '+lo+' to '+hi+' mm)');
+   if(Math.abs(bl[0]-bl[1])>0.8)p.push('unequal bites ('+bl[0].toFixed(1)+' and '+bl[1].toFixed(1)+' mm)');
+   if(k==='t'&&st.full&&!bad)bad='full';
+   var s={k:k,Lp:Lp,Rp:Rp,Y:Y,dh:dh,p:p,bad:bad};
+   if(!bad&&k!=='m'&&!st.sut.some(function(q){return q.k==='m'&&!q.bad}))p.push('placed before the margin is aligned: deeper sutures tied first often lock the margin out of line');
+   st.order.push(k);st.sut.push(s);st.msg='';st.review=null;panel();draw()}
+  // ---- panel
+  function panel(){var c=st.c;pan.innerHTML='<div class="ss-case"><b>'+c.t+'.</b> '+c.h+'</div>';
+   var r0=el('div',{'class':'ss-row'});r0.appendChild(el('label',null,'Before you repair'));
+   var gb=el('button',{'class':'ss-b',type:'button','aria-pressed':st.globe?'true':'false'},'Examine the globe');gb.onclick=function(){st.globe=true;st.msg='Globe examined: no laceration, normal pressure, no hyphaema. An open globe would have come first.';panel()};r0.appendChild(gb);
+   var cb=el('button',{'class':'ss-b',type:'button','aria-pressed':st.canal?'true':'false'},'Check the canaliculus');cb.onclick=function(){st.canal=true;st.msg='The wound is lateral to the punctum; probing shows an intact canaliculus.';panel()};r0.appendChild(cb);pan.appendChild(r0);
+   var r1=el('div',{'class':'ss-row'});r1.appendChild(el('label',null,'Suture'));
+   Object.keys(TOOLS).forEach(function(k){var b=el('button',{'class':'ss-b',type:'button','aria-pressed':st.tool===k?'true':'false',title:TOOLS[k].d},TOOLS[k].n);b.onclick=function(){st.tool=k;st.pend=null;panel();draw()};r1.appendChild(b)});pan.appendChild(r1);
+   if(st.tool==='t'){var r2=el('div',{'class':'ss-row'});r2.appendChild(el('label',null,'Tarsal bite'));
+    [['Partial thickness',false],['Full thickness',true]].forEach(function(o){var b=el('button',{'class':'ss-b',type:'button','aria-pressed':st.full===o[1]?'true':'false'},o[0]);b.onclick=function(){st.full=o[1];panel()};r2.appendChild(b)});pan.appendChild(r2)}
+   pan.appendChild(el('p',{style:'font-size:14px;margin:4px 0'},'<b>'+TOOLS[st.tool].n+'</b> ('+TOOLS[st.tool].d+'). '+(st.pend?'Now click the <b>exit</b> point on the other side of the wound.':'Click the <b>entry</b> point.')));
+   if(st.msg)pan.appendChild(el('div',{'class':'ss-fb '+(/^Globe|^The wound is lateral/.test(st.msg)?'info':'warn')},st.msg));
+   if(st.sut.length){var s=st.sut[st.sut.length-1];pan.appendChild(el('div',{'class':'ss-fb '+(s.bad?'no':s.p.length?'warn':'ok')},'<b>'+TOOLS[s.k].n+' '+st.sut.filter(function(q){return q.k===s.k}).length+':</b> '+(s.p.length?s.p.join('; ')+'.':'good: right layer, equal bites at the same height.')))}
+   if(st.sut.some(function(q){return q.k==='m'&&!q.bad})){var r3=el('div',{'class':'ss-row'});r3.appendChild(el('label',null,'Margin suture ends'));
+    [['long','Leave long, tuck under a skin suture'],['short','Cut short']].forEach(function(o){var b=el('button',{'class':'ss-b',type:'button','aria-pressed':st.ends===o[0]?'true':'false'},o[1]);b.onclick=function(){st.ends=o[0];st.review=null;st.healed=false;panel();draw()};r3.appendChild(b)});pan.appendChild(r3)}
+   var r4=el('div',{'class':'ss-row'});
+   var fin=el('button',{'class':'ss-b pri',type:'button'},'Finish and review at one week');fin.onclick=review;r4.appendChild(fin);
+   var un=el('button',{'class':'ss-b',type:'button'},'Remove last suture');un.onclick=function(){st.sut.pop();st.order.pop();st.review=null;st.healed=false;st.msg='';panel();draw()};r4.appendChild(un);
+   var lb=el('button',{'class':'ss-b',type:'button','aria-pressed':st.labels?'true':'false'},'Labels');lb.onclick=function(){st.labels=!st.labels;panel();draw()};r4.appendChild(lb);
+   var rs=el('button',{'class':'ss-b warn',type:'button'},'Start again');rs.onclick=function(){reset(st.i)};r4.appendChild(rs);pan.appendChild(r4);
+   if(st.review)pan.appendChild(st.review);
+   pan.appendChild(el('p',{'class':'ss-meta',style:'margin-top:8px'},'<b>Order:</b> margin first (it decides whether a notch remains), then tarsus, then skin. Evert the margin slightly so it does not heal with a notch as the scar contracts.'))}
+  function closedOver(a,b,deep){for(var Y=a;Y<=b;Y+=0.2){if(g0(Y)*closeF(Y,deep)>0.2)return false}return true}
+  function review(){var good=function(k){return st.sut.filter(function(s){return s.k===k&&!s.bad})};
+   var m=good('m'),tt=good('t'),sk=good('s');var step=stepNow();var rows=[],ok=0,tot=0;
+   function row(lbl,pass,txt){tot++;if(pass)ok++;rows.push('<tr><td>'+lbl+'</td><td>'+(pass?'<span class="ss-good">':'<span class="ss-bad">')+txt+'</span></td></tr>')}
+   row('Globe and canaliculus checked first',st.globe&&st.canal,st.globe&&st.canal?'Yes':'No: '+(!st.globe?'examine the globe (an open globe takes priority)':'probe the canaliculus'));
+   row('Margin aligned',m.length&&step<=0.25,m.length?(step<=0.25?'Yes (step '+step.toFixed(1)+' mm)':'Step of '+step.toFixed(1)+' mm: a visible notch'):'No margin suture: the margin heals notched');
+   row('Margin sutured first',st.order[0]==='m',st.order[0]==='m'?'Yes':'No');
+   row('Tarsus closed (partial thickness)',tt.length>=1&&closedOver(0.4,3.6,1)&&!st.sut.some(function(s){return s.bad==='full'}),st.sut.some(function(s){return s.bad==='full'})?'Full-thickness tarsal suture: corneal abrasion':tt.length?(closedOver(0.4,3.6,1)?'Yes ('+tt.length+')':'Gaps remain in the tarsal plate'):'Not closed: the lid is weak and the notch widens');
+   row('Skin closed',sk.length&&closedOver(0.7,L-1.2),sk.length?(closedOver(0.7,L-1.2)?'Yes ('+sk.length+')':'Gaps remain in the skin'):'Not closed');
+   row('Margin suture ends',st.ends==='long',st.ends==='long'?'Long, tucked under a skin suture':st.ends==='short'?'Cut short: the stiff ends rub the cornea':'Not decided');
+   var notch=!(m.length&&step<=0.25&&tt.length&&closedOver(0.4,3.6,1));
+   var t=el('div');t.innerHTML='<div class="ss-h" style="margin-top:8px">One week later</div><table class="ss-t">'+rows.join('')+'</table>';
+   t.appendChild(el('div',{'class':'ss-fb '+(ok===tot?'ok':notch?'no':'warn')},ok===tot?'Smooth, well-aligned margin with no notch. Remove the skin sutures at about 5 to 7 days and the margin suture at about 10 to 14 days.':notch?'The margin has healed with a notch. Notches come from an unaligned margin or an unsupported tarsus; a late notch may need a wedge excision and repair.':'The margin is smooth, but see the points above.'));
+   st.review=t;st.notch=notch;st.healed=true;panel();draw(true)}
+  // ---- drawing
+  function draw(rev){var x=cv.x;x.clearRect(0,0,W,H);var sp=stepNow();var showRev=st.review;
+   // globe
+   x.fillStyle='#f3efe8';x.fillRect(0,0,W,OY);var ic=P(-0.6,-5.1);
+   var ig=x.createRadialGradient(ic[0],ic[1],10,ic[0],ic[1],5.6*S);ig.addColorStop(0,'#4a2c18');ig.addColorStop(.6,'#6b4426');ig.addColorStop(1,'#3a2212');x.fillStyle=ig;x.beginPath();x.arc(ic[0],ic[1],5.6*S,0,2*Math.PI);x.fill();
+   x.fillStyle='#0d0d0d';x.beginPath();x.arc(ic[0],ic[1],1.9*S,0,2*Math.PI);x.fill();x.fillStyle='rgba(255,255,255,.7)';x.beginPath();x.arc(ic[0]-18,ic[1]-14,6,0,2*Math.PI);x.fill();
+   x.strokeStyle='rgba(190,60,60,.25)';x.lineWidth=1;for(var v=0;v<7;v++){x.beginPath();x.moveTo(20+v*60,OY-4);x.quadraticCurveTo(40+v*60,OY-30,10+v*65,OY-60);x.stroke()}
+   // each lid piece: skin, margin band, lashes, tarsus outline
+   function piece(sideL){var dy=sideL?sp:0;x.save();x.beginPath();
+    if(sideL){x.moveTo(0,P(0,-0.3+dy)[1]);for(var Y=-0.3+dy;Y<=L+0.01;Y+=0.1){var q=P(-half(Y),Y);x.lineTo(q[0],q[1])}x.lineTo(OX,H);x.lineTo(0,H)}
+    else{x.moveTo(W,P(0,-0.3)[1]);for(var Y2=-0.3;Y2<=L+0.01;Y2+=0.1){var q2=P(half(Y2),Y2);x.lineTo(q2[0],q2[1])}x.lineTo(OX,H);x.lineTo(W,H)}
+    x.closePath();x.clip();
+    var sg=x.createLinearGradient(0,OY,0,H);sg.addColorStop(0,'#d9a383');sg.addColorStop(1,'#e8bc9c');x.fillStyle=sg;x.fillRect(0,OY-30,W,H);
+    x.strokeStyle='rgba(150,90,60,.25)';x.lineWidth=1.2;for(var c=0;c<5;c++){var yy=P(0,5.5+c*1.6+dy)[1];x.beginPath();x.moveTo(0,yy);x.quadraticCurveTo(W/2,yy+10,W,yy-2);x.stroke()}
+    // tarsal plate seen through the skin
+    var t0=P(-9,0.45+dy),t1=P(9,4.2+dy);x.fillStyle='rgba(255,236,220,.20)';x.strokeStyle='rgba(150,95,65,.18)';x.lineWidth=1;x.beginPath();x.moveTo(t0[0],t0[1]);x.lineTo(t1[0],t0[1]);x.lineTo(t1[0],t1[1]-14);x.quadraticCurveTo(t1[0],t1[1],t1[0]-30,t1[1]);x.lineTo(t0[0]+30,t1[1]);x.quadraticCurveTo(t0[0],t1[1],t0[0],t1[1]-14);x.closePath();x.fill();x.stroke();
+    // margin band: posterior border, meibomian orifices, grey line, lash line
+    var m0=P(0,-0.3+dy)[1],m1=P(0,0.42+dy)[1];x.fillStyle='#c9826a';x.fillRect(0,m0,W,m1-m0);x.fillStyle='rgba(255,220,210,.45)';x.fillRect(0,m0,W,3);
+    x.fillStyle='rgba(250,240,200,.9)';for(var k=8;k<W;k+=13){x.beginPath();x.arc(k,P(0,-0.12+dy)[1],1.4,0,2*Math.PI);x.fill()}
+    x.strokeStyle='#8a8f94';x.lineWidth=1.3;x.beginPath();x.moveTo(0,P(0,dy)[1]);x.lineTo(W,P(0,dy)[1]);x.stroke();
+    x.lineCap='round';LASH.forEach(function(l){var lx=l[0],ly=m1-1+l[3];x.strokeStyle='rgba(28,16,10,'+(0.75+0.25*l[2])+')';x.lineWidth=1.1+0.6*l[2];x.beginPath();x.moveTo(lx,ly);x.quadraticCurveTo(lx-1-l[2]*2,ly+l[1]*0.65,lx-3-l[2]*5,ly+l[1]);x.stroke()});
+    x.restore()}
+   piece(true);piece(false);
+   // punctum (medial, on the margin)
+   var pu=P(8.8,-0.1);x.fillStyle='#e6b19c';x.beginPath();x.arc(pu[0],pu[1],5,0,2*Math.PI);x.fill();x.fillStyle='#2b1510';x.beginPath();x.arc(pu[0],pu[1],1.8,0,2*Math.PI);x.fill();
+   // wound interior: raw tissue with the cut tarsus in its walls
+   if(!(showRev&&!st.notch)){x.beginPath();var pts=[];for(var Y=sp-0.3;Y<=L;Y+=0.1)pts.push(P(-half(Y),Y));for(var Y3=L;Y3>=-0.3;Y3-=0.1)pts.push(P(half(Y3),Y3));
+    x.moveTo(pts[0][0],pts[0][1]);pts.forEach(function(q){x.lineTo(q[0],q[1])});x.closePath();var wg=x.createLinearGradient(OX-30,0,OX+30,0);wg.addColorStop(0,'#6e140c');wg.addColorStop(.5,'#3c0904');wg.addColorStop(1,'#6e140c');x.fillStyle=wg;x.fill();
+    x.strokeStyle='#f1dccb';x.lineWidth=3;[[-1,sp],[1,0]].forEach(function(o){x.beginPath();for(var Y=0.45+o[1];Y<=4.2+o[1];Y+=0.1){var q=P(o[0]*half(Y)*0.82,Y);Y===0.45+o[1]?x.moveTo(q[0],q[1]):x.lineTo(q[0],q[1])}if(half(2+o[1])>0.15)x.stroke()})}
+   if(showRev&&st.notch){var nq=P(0,0);x.fillStyle='#f3efe8';x.beginPath();x.moveTo(nq[0]-16,nq[1]-8);x.quadraticCurveTo(nq[0],nq[1]+16,nq[0]+16,nq[1]-8);x.closePath();x.fill()}
+   if(showRev&&!st.notch){x.strokeStyle='rgba(170,80,60,.45)';x.lineWidth=1.2;x.beginPath();var a0=P(0,0.5),a1=P(0,L-0.8);x.moveTo(a0[0],a0[1]);x.lineTo(a1[0],a1[1]);x.stroke()}
+   // sutures
+   if(!showRev)st.sut.forEach(function(s){var aL=P(-half(s.Lp.rel+sp)-s.Lp.bite,s.Lp.rel+sp),aR=P(half(s.Rp.rel)+s.Rp.bite,s.Rp.rel);var col=s.bad?'#ff8a3d':TOOLS[s.k].col;
+    x.strokeStyle=col;x.lineWidth=s.k==='m'?2.6:2;if(s.k==='t')x.setLineDash([4,3]);x.beginPath();x.moveTo(aL[0],aL[1]);x.lineTo(aR[0],aR[1]);x.stroke();x.setLineDash([]);
+    x.fillStyle=col;[aL,aR].forEach(function(q){x.beginPath();x.arc(q[0],q[1],2.6,0,2*Math.PI);x.fill()});
+    if(s.k==='m'&&!s.bad){var mid=[(aL[0]+aR[0])/2,(aL[1]+aR[1])/2];x.lineWidth=1.6;x.beginPath();x.moveTo(mid[0],mid[1]);if(st.ends==='long'){x.quadraticCurveTo(mid[0]+10,mid[1]+30,mid[0]+4,mid[1]+62);x.moveTo(mid[0],mid[1]);x.quadraticCurveTo(mid[0]+18,mid[1]+28,mid[0]+16,mid[1]+60)}else{x.lineTo(mid[0]+4,mid[1]+6)}x.stroke()}
+    if(s.k==='s'){var md=[(aL[0]+aR[0])/2,(aL[1]+aR[1])/2];x.lineWidth=1.4;x.beginPath();x.moveTo(md[0],md[1]);x.lineTo(md[0]+7,md[1]+6);x.moveTo(md[0],md[1]);x.lineTo(md[0]+8,md[1]+1);x.stroke()}});
+   if(st.pend){var pq=st.pend;var pp=P(pq.x,pq.y);x.fillStyle='#ffcf5a';x.strokeStyle='#5a4300';x.lineWidth=1;x.beginPath();x.arc(pp[0],pp[1],4.5,0,2*Math.PI);x.fill();x.stroke()}
+   // labels
+   if(st.labels){x.font='12px sans-serif';function lab(t,X,Y,tx,ty){var a=P(X,Y);x.strokeStyle='rgba(255,255,255,.85)';x.lineWidth=1;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(tx,ty);x.stroke();
+     var w=x.measureText(t).width+8;var bx=Math.max(4,Math.min(W-w-4,tx-w/2));x.fillStyle='rgba(12,15,20,.78)';x.fillRect(bx,ty-9,w,17);x.fillStyle='#fff';x.fillText(t,bx+4,ty+4)}
+    lab('grey line',-7.5,sp,50,OY-30);lab('meibomian orifices',-4.2,-0.12+sp,140,OY-62);lab('lash line',5.4,0.6,380,OY+44);lab('tarsal plate (under the skin)',5.2,2.8,350,OY+104);lab('punctum',8.8,-0.1,430,OY-46);
+    if(!showRev&&half(2)>0.2)lab('cut tarsus',0.5,2.4,300,OY+170)}
+   if(showRev){x.fillStyle='rgba(12,15,20,.78)';x.fillRect(12,H-36,150,24);x.fillStyle='#fff';x.font='13px sans-serif';x.fillText('One week later',20,H-19)}
+   x.fillStyle='rgba(20,20,20,.75)';x.fillRect(W-16-S,H-20,S,3);x.font='12px sans-serif';x.fillText('1 mm',W-16-S,H-26)}
+  cv.c.addEventListener('click',function(e){if(st.review){st.review=null;st.healed=false;panel();draw();return}var p=ptr(cv,e);var m={x:(p.x-OX)/S,y:(p.y-OY)/S};
+   if(!st.globe||!st.canal){st.msg='First examine the globe and check the canaliculus (buttons on the right).';panel();return}
+   var sd=side(m);if(!sd){st.msg='Click on the lid either side of the wound, not in the gap.';panel();return}
+   if(!st.pend){st.pend={x:m.x,y:m.y,sd:sd};st.msg='';panel();draw()}else{var a=st.pend.sd;st.pend=null;place(a,sd)}});
+  // ---- canalicular laceration: decisions, with a matching drawing
+  function cfig(o){var s='<svg viewBox="0 0 480 300" role="img" aria-label="Medial lower lid laceration through the canaliculus"><defs><linearGradient id="lsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a383"/><stop offset="1" stop-color="#e8bc9c"/></linearGradient></defs>';
+   s+='<rect width="480" height="300" fill="#f3efe8"/><circle cx="170" cy="-10" r="120" fill="#6b4426"/><circle cx="170" cy="-10" r="42" fill="#0d0d0d"/>';
+   s+='<path d="M0 100 L480 100 L480 300 L0 300 Z" fill="url(#lsk)"/><rect x="0" y="92" width="480" height="16" fill="#c9826a"/><line x1="0" y1="99" x2="480" y2="99" stroke="#8a8f94" stroke-width="1.3"/>';
+   LASH.forEach(function(l){if(l[0]>300)return;s+='<path d="M'+l[0].toFixed(1)+' '+(107+l[3])+' q'+(-1-l[2]*2).toFixed(1)+' '+(l[1]*0.65).toFixed(1)+' '+(-3-l[2]*5).toFixed(1)+' '+l[1].toFixed(1)+'" stroke="rgba(28,16,10,'+(0.75+0.25*l[2]).toFixed(2)+')" stroke-width="'+(1.1+0.6*l[2]).toFixed(2)+'" stroke-linecap="round" fill="none"/>'});
+   s+='<circle cx="330" cy="98" r="6" fill="#e6b19c"/><circle cx="330" cy="98" r="2" fill="#2b1510"/>';
+   s+='<path d="M330 104 L330 122 L470 122" stroke="'+(o.stent?'#2f6bff':'rgba(90,40,30,.45)')+'" stroke-width="'+(o.stent?3:2)+'" stroke-dasharray="'+(o.stent?'0':'5 4')+'" fill="none"/>';
+   if(!o.closed)s+='<path d="M372 92 L364 240 L384 240 L392 92 Z" fill="#5a0f08"/>';else s+='<path d="M380 108 L376 236" stroke="rgba(170,80,60,.5)" stroke-width="1.4"/>';
+   if(o.ends)s+='<circle cx="370" cy="122" r="4" fill="none" stroke="#ffcf5a" stroke-width="2"/><circle cx="388" cy="122" r="4" fill="none" stroke="#ffcf5a" stroke-width="2"/>';
+   s+='<g font-size="12" font-family="sans-serif" fill="#fff"><rect x="236" y="54" width="62" height="17" fill="rgba(12,15,20,.78)"/><text x="241" y="66">punctum</text><line x1="298" y1="64" x2="326" y2="94" stroke="#fff"/>';
+   s+='<rect x="404" y="148" width="72" height="17" fill="rgba(12,15,20,.78)"/><text x="409" y="160">canaliculus</text><line x1="430" y1="148" x2="430" y2="124" stroke="#fff"/>';
+   s+='<rect x="18" y="270" width="160" height="17" fill="rgba(12,15,20,.78)"/><text x="23" y="282">nose to the right</text>';
+   if(o.label)s+='<rect x="190" y="270" width="'+(o.label.length*6.6+12)+'" height="17" fill="rgba(12,15,20,.78)"/><text x="196" y="282">'+o.label+'</text>';
+   return s+'</g></svg>'}
+  var CC=[{t:'Medial laceration through the canaliculus',h:'Age 6, dog bite; a full-thickness laceration of the right lower lid 4 mm medial to the punctum. The globe is intact.',
+    f:[cfig({}),cfig({label:'Probe the punctum'}),cfig({ends:1,label:'Find both cut ends'}),cfig({stent:1,label:'Stent through both ends'}),cfig({stent:1,closed:1,label:'Lid closed over the stent'})],
     steps:[
-    {s:'Suspect the canaliculus',q:'A laceration medial to the punctum suggests:',o:['A canalicular laceration: probe the punctum to confirm','Only a skin cut','A lacrimal gland injury','An orbital fracture always'],a:0,e:'Medial lid lacerations, especially from dog bites, often divide the canaliculus.'},
-    {s:'Repair early with a stent',q:'How and when do you repair it?',o:['Within about 24 to 48 hours, finding both cut ends and placing a mono- or bicanalicular stent','Wait a month for swelling to settle','Close the skin only','Probe and syringe weekly instead'],a:0,e:'Early repair over a stent gives the best chance of a working canaliculus; the stent is usually left for several weeks to a few months.'},
-    {s:'Antibiotics and tetanus for bites',q:'Additional care after a dog bite?',o:['Tetanus cover, antibiotic prophylaxis and rabies risk assessment','Nothing more','Steroids only','Delay all treatment'],a:0,e:'Bites are contaminated wounds; check tetanus and rabies risk and give antibiotic prophylaxis.'}]}];
-  proc(root,{cases:C,fig:function(ci,si){var f=C[ci].f;return f[Math.min(si,f.length-1)]},note:'Original drawings of the lower lid; not to scale.'})};
+    {s:'Suspect the canaliculus',q:'A laceration medial to the punctum suggests:',o:['A canalicular laceration: probe the punctum to confirm','Only a skin cut','A lacrimal gland injury','An orbital floor fracture'],a:0,e:'Medial lid lacerations, especially from dog bites, often divide the canaliculus.'},
+    {s:'Find the cut ends',q:'Where is the medial cut end usually found?',o:['Deep in the wound, pale and rolled, with a pouting mucosal ring; a microscope and irrigation through the upper punctum help','On the skin surface','In the lacrimal sac only','It cannot be found; ligate it'],a:0,e:'The medial end retracts and lies deep; magnification and good lighting make the repair.'},
+    {s:'Repair early over a stent',q:'How and when do you repair it?',o:['Within about 24 to 48 hours, with a mono- or bicanalicular stent through both cut ends','Wait a month for the swelling to settle','Close the skin only','Probe and syringe weekly instead'],a:0,e:'Early repair over a stent gives the best chance of a patent canaliculus; the stent usually stays for several weeks to a few months.'},
+    {s:'Close the lid over the stent',q:'After the canaliculus, the lid is closed:',o:['With the medial lid repositioned to the posterior lacrimal crest (pericanalicular sutures), then skin','Skin only, the canaliculus will hold','With tight full-thickness sutures through the stent','Left open to drain'],a:0,e:'Pericanalicular sutures take tension off the anastomosis and keep the medial lid against the globe.'},
+    {s:'Bites: wider care',q:'Additional care after a dog bite?',o:['Tetanus cover, antibiotic prophylaxis and rabies risk assessment','Nothing more','Steroids only','Delay all treatment'],a:0,e:'Bites are contaminated wounds; check tetanus and rabies risk and give antibiotic prophylaxis.'}]}];
+  function canal(box){var r=proc(box,{cases:CC,fig:function(ci,si){var f=CC[ci].f;return f[Math.min(si,f.length-1)]},note:'Original drawing of the right lower lid; not to scale.'});var l=box.querySelector('.ss-list');if(l)l.style.display='none'}
+  reset(0)};
 
  /* ---------- Retina: RD repair choice, vitrectomy steps, macular hole ---------- */
  function rdFig(o){o=o||{};var W=480,H=400,cx=240,cy=200,R=180;// right eye, as drawn on a retinal chart (12 at top)
@@ -848,22 +999,25 @@ var SURGSIM=(function(){
   s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="#c8673a"/><circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="none" stroke="#e8edf3" stroke-dasharray="4 5" opacity=".5"/>';
   for(var h=1;h<=12;h++){var a=(h*30-90)*Math.PI/180;s+='<text x="'+(cx+Math.cos(a)*(R+12)-5)+'" y="'+(cy+Math.sin(a)*(R+12)+4)+'" fill="#c9d4e0" font-size="11">'+h+'</text>'}
   if(o.det&&o.det[0]%12===o.det[1]%12){s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="rgba(170,190,210,.75)"/>';o=Object.assign({},o,{det:null})}
-  if(o.det){var a0=(o.det[0]*30-90)*Math.PI/180,a1=(o.det[1]*30-90)*Math.PI/180,r0=o.mac?0:(o.det[2]||70);
-   s+='<path d="M'+(cx+Math.cos(a0)*r0)+' '+(cy+Math.sin(a0)*r0)+' L'+(cx+Math.cos(a0)*R)+' '+(cy+Math.sin(a0)*R)+' A'+R+' '+R+' 0 '+(((o.det[1]-o.det[0]+12)%12)>6?1:0)+' 1 '+(cx+Math.cos(a1)*R)+' '+(cy+Math.sin(a1)*R)+' L'+(cx+Math.cos(a1)*r0)+' '+(cy+Math.sin(a1)*r0)+' Z" fill="rgba(170,190,210,.75)" stroke="#e8edf3" stroke-width="1"/>'}
+  if(o.det){var a0=(o.det[0]*30-90)*Math.PI/180,a1=(o.det[1]*30-90)*Math.PI/180,r0=o.mac?0:(o.det[2]||70);var span=((o.det[1]-o.det[0]+12)%12)*Math.PI/6,am=a0+span/2;
+   var pt=function(a,r){return (cx+Math.cos(a)*r).toFixed(1)+' '+(cy+Math.sin(a)*r).toFixed(1)};var rm=(r0+R)/2,bw=0.09;
+   s+='<path d="M'+pt(a0,r0)+' Q'+pt(a0-bw,rm)+' '+pt(a0,R)+' A'+R+' '+R+' 0 '+(span>Math.PI?1:0)+' 1 '+pt(a1,R)+' Q'+pt(a1+bw,rm)+' '+pt(a1,r0)+(r0>0?' Q'+pt(am,r0*0.55)+' '+pt(a0,r0):'')+' Z" fill="rgba(170,190,210,.75)" stroke="#e8edf3" stroke-width="1"/>';
+   if(r0>0)for(var f2=0;f2<3;f2++){var af=a0+span*(0.25+f2*0.25);s+='<path d="M'+pt(af-0.05,r0*0.9+12)+' Q'+pt(af,(r0+R)/2)+' '+pt(af+0.04,R-6)+'" stroke="rgba(255,255,255,.45)" stroke-width="1.2" fill="none"/>'}}
   s+='<circle cx="'+(cx+48)+'" cy="'+cy+'" r="16" fill="#f3c99a"/><circle cx="'+(cx-30)+'" cy="'+cy+'" r="6" fill="'+(o.mac?'rgba(170,190,210,1)':'#7a2410')+'"/>';
   (o.br||[]).forEach(function(b){var a=(b[0]*30-90)*Math.PI/180,r=b[1]||150;var X=cx+Math.cos(a)*r,Y=cy+Math.sin(a)*r;if(b[2]==='giant'){s+='<path d="M'+(cx+Math.cos(a-0.5)*165)+' '+(cy+Math.sin(a-0.5)*165)+' A165 165 0 0 1 '+(cx+Math.cos(a+0.6)*165)+' '+(cy+Math.sin(a+0.6)*165)+'" stroke="#d01e1e" stroke-width="6" fill="none"/>'}
    else s+='<path d="M'+(X-7)+' '+(Y-3)+' q7 -10 14 0 q-7 12 -14 0z" fill="#d01e1e" stroke="#fff" stroke-width=".8"/>'});
   if(o.pvr)for(var k=0;k<5;k++){var a2=(k*0.6+2.3),r2=120;s+='<path d="M'+(cx+Math.cos(a2)*r2-8)+' '+(cy+Math.sin(a2)*r2)+' l16 0 M'+(cx+Math.cos(a2)*r2)+' '+(cy+Math.sin(a2)*r2-8)+' l0 16" stroke="#fff" stroke-width="2"/>'}
   if(o.buckle)s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+(R-26)+'" fill="none" stroke="#9fd3ff" stroke-width="12" opacity=".55"/>';
   if(o.label)s+='<text x="14" y="'+(H-12)+'" fill="#e8edf3" font-size="13">'+o.label+'</text>';
-  s+='<text x="14" y="22" fill="#c9d4e0" font-size="12">Retinal chart, right eye (grey = detached; red = breaks)</text>';return s+'</svg>'}
+  s+='<text x="'+(W-12)+'" y="'+(H-30)+'" text-anchor="end" fill="#c9d4e0" font-size="12">Retinal chart, right eye</text><text x="'+(W-12)+'" y="'+(H-14)+'" text-anchor="end" fill="#c9d4e0" font-size="12">grey = detached; red = breaks</text>';return s+'</svg>'}
  function ppvFig(o){o=o||{};var W=480,H=380,cx=240,cy=200,R=150;
   var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Section through the eye during vitrectomy"><rect width="'+W+'" height="'+H+'" rx="12" fill="#0c0f14"/><defs><clipPath id="gl'+(o.k||0)+'"><circle cx="'+cx+'" cy="'+cy+'" r="'+(R-8)+'"/></clipPath></defs>';
   s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="#e9e4dc"/><circle cx="'+cx+'" cy="'+cy+'" r="'+(R-8)+'" fill="'+(o.vit===0?'#1a2433':'rgba(200,215,230,.35)')+'"/>';
   s+='<g clip-path="url(#gl'+(o.k||0)+')">';
   if(o.vit!==0&&o.core)s+='<circle cx="'+cx+'" cy="'+cy+'" r="80" fill="#1a2433"/>';
-  if(o.fill)s+=o.fill>=1?'<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="'+(o.oil?'rgba(255,214,120,.55)':'rgba(255,255,255,.55)')+'"/>':'<circle cx="'+cx+'" cy="'+(cy+10)+'" r="'+(R*o.fill)+'" fill="rgba(255,255,255,.55)" stroke="#fff"/>';
+  if(o.fill)s+=o.fill>=1?'<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="'+(o.oil?'rgba(255,214,120,.55)':'rgba(255,255,255,.55)')+'"/>':(function(){var ym=cy+R-2*R*o.fill*0.9;return '<rect x="0" y="'+ym+'" width="'+W+'" height="'+(H-ym)+'" fill="rgba(255,255,255,.55)"/><line x1="0" y1="'+ym+'" x2="'+W+'" y2="'+ym+'" stroke="#fff" stroke-width="1.5"/>'})();
   var rr=R-11,ra=15*Math.PI/180,rb=165*Math.PI/180;s+='</g><path d="M'+(cx+rr*Math.cos(ra))+' '+(cy+rr*Math.sin(ra))+' A'+rr+' '+rr+' 0 0 1 '+(cx+rr*Math.cos(rb))+' '+(cy+rr*Math.sin(rb))+'" stroke="#c8673a" stroke-width="5" fill="none"/>';
+  if(o.down)s+='<g stroke="#ffcf5a" fill="#ffcf5a"><line x1="440" y1="150" x2="440" y2="280" stroke-width="2.5"/><path d="M432 272 L440 290 L448 272 Z"/></g><text x="466" y="126" text-anchor="end" fill="#ffcf5a" font-size="12">up, when</text><text x="466" y="140" text-anchor="end" fill="#ffcf5a" font-size="12">face down</text><text x="466" y="310" text-anchor="end" fill="#ffcf5a" font-size="12">bubble on</text><text x="466" y="324" text-anchor="end" fill="#ffcf5a" font-size="12">the macula</text>';
   if(o.mh)s+='<rect x="'+(cx-6)+'" y="'+(cy+R-16)+'" width="12" height="10" fill="#0c0f14"/>';
   if(o.peel)s+='<path d="M'+(cx-40)+' '+(cy+R-18)+' Q'+cx+' '+(cy+R-28)+' '+(cx+40)+' '+(cy+R-18)+'" stroke="#2f6bff" stroke-width="3" fill="none"/>';
   if(o.laser)for(var k=0;k<9;k++){var a=Math.PI*0.2+k*0.08;s+='<circle cx="'+(cx-Math.cos(a)*(R-14))+'" cy="'+(cy-Math.sin(a)*(R-14)+60)+'" r="4" fill="#fff"/>'}
@@ -892,7 +1046,7 @@ var SURGSIM=(function(){
   proc(root,{cases:C,fig:function(ci,si){var f=C[ci].f;return f[Math.min(si,f.length-1)]},note:'Original drawings. Retinal charts are drawn as for a right eye.'})};
  M.ppv=function(root){css();
   var C=[{t:'Vitrectomy for a rhegmatogenous detachment',h:'Age 61, pseudophakic, macula-off detachment with a superotemporal horseshoe tear; no PVR.',
-   f:[ppvFig({iol:1}),ppvFig({iol:1,ports:1,label:'Three 23 or 25 gauge ports'}),ppvFig({iol:1,ports:1,label:'Infusion checked inside the eye'}),ppvFig({iol:1,ports:1,tools:1,core:1,label:'Core vitrectomy'}),ppvFig({iol:1,ports:1,tools:1,core:1,tri:1,label:'Triamcinolone shows the hyaloid'}),ppvFig({iol:1,ports:1,tools:1,core:1,label:'Peripheral shave with indentation'}),ppvFig({iol:1,ports:1,tools:1,vit:0,fill:1,label:'Fluid–air exchange'}),ppvFig({iol:1,ports:1,vit:0,fill:1,laser:1,label:'Endolaser around the break'}),ppvFig({iol:1,vit:0,fill:0.7,label:'Gas tamponade; position as advised'})],
+   f:[ppvFig({iol:1}),ppvFig({iol:1,ports:1,label:'Three 23 or 25 gauge ports'}),ppvFig({iol:1,ports:1,label:'Infusion checked inside the eye'}),ppvFig({iol:1,ports:1,tools:1,core:1,label:'Core vitrectomy'}),ppvFig({iol:1,ports:1,tools:1,core:1,tri:1,label:'Triamcinolone shows the hyaloid'}),ppvFig({iol:1,ports:1,tools:1,core:1,label:'Peripheral shave with indentation'}),ppvFig({iol:1,ports:1,tools:1,vit:0,fill:1,label:'Fluid–air exchange'}),ppvFig({iol:1,ports:1,vit:0,fill:1,laser:1,label:'Endolaser around the break'}),ppvFig({iol:1,vit:0,fill:1,label:'Gas tamponade; position as advised'})],
    steps:[
    {s:'Ports 3.5–4 mm behind the limbus',q:'Where do the sclerotomy ports go in a pseudophakic eye?',o:['3.5 mm behind the limbus (4 mm in phakic eyes), through the pars plana','1 mm behind the limbus','8 mm behind the limbus','Through the cornea'],a:0,e:'The pars plana is safe: anterior entry risks the ciliary body and lens, posterior entry the retina.'},
    {s:'Check the infusion tip inside',q:'Before turning on the infusion, you must:',o:['See the infusion cannula tip inside the vitreous cavity (not under the choroid or retina)','Just turn it on','Fill the eye with air first','Remove the IOL'],a:0,e:'Infusing into the suprachoroidal or subretinal space causes a choroidal or retinal detachment. Look before you open it.'},
@@ -905,7 +1059,7 @@ var SURGSIM=(function(){
   proc(root,{cases:C,fig:function(ci,si){var f=C[ci].f;return f[Math.min(si,f.length-1)]},note:'Original drawings; not to scale.'})};
  M.mh=function(root){css();
   var C=[{t:'Full-thickness macular hole',h:'Age 66, 3 months of central distortion; OCT shows a 380 µm full-thickness macular hole with vitreomacular traction released.',
-   f:[ppvFig({mh:1,label:'Full-thickness macular hole'}),ppvFig({mh:1,ports:1,tools:1,core:1,label:'Vitrectomy and PVD'}),ppvFig({mh:1,ports:1,tools:1,core:1,peel:1,label:'ILM stained and peeled'}),ppvFig({ports:1,tools:1,vit:0,fill:1,label:'Fluid–gas exchange'}),ppvFig({vit:0,fill:0.8,label:'Gas; posture as advised'})],
+   f:[ppvFig({mh:1,label:'Full-thickness macular hole'}),ppvFig({mh:1,ports:1,tools:1,core:1,label:'Vitrectomy and PVD'}),ppvFig({mh:1,ports:1,tools:1,core:1,peel:1,label:'ILM stained and peeled'}),ppvFig({ports:1,tools:1,vit:0,fill:1,label:'Fluid–gas exchange'}),ppvFig({vit:0,fill:0.8,down:1,label:'Gas; posture as advised'})],
    steps:[
    {s:'Vitrectomy and PVD',q:'First?',o:['Vitrectomy with induction of a posterior vitreous detachment if not already present','Laser the hole','Inject anti-VEGF','Observe for a year'],a:0,e:'Relieving traction is the first step.'},
    {s:'Stain and peel the ILM',q:'What improves closure rates?',o:['Staining (for example brilliant blue) and peeling the internal limiting membrane around the hole','Laser around the hole','No peel','Peel only the outer retina'],a:0,e:'ILM peeling improves anatomical closure; inverted ILM flaps can help large or chronic holes.'},
@@ -924,6 +1078,7 @@ var SURGSIM=(function(){
   var pan=el('div',{'class':'ss-panel'});g.appendChild(pan);var st,S=16,FX=200,FY=240;// fovea screen position, px per mm
   CASES.forEach(function(c,i){var b=el('button',{'class':'ss-item',type:'button'},'<b>'+(i+1)+'.</b> '+c.t);b.onclick=function(){reset(i)};list.appendChild(b)});
   var VES=[[[4.5,-0.3],[3,-2.2],[0,-3.4],[-3.5,-3.4],[-7,-2.6],[-10,-1.8]],[[4.5,0.3],[3,2.2],[0,3.4],[-3.5,3.4],[-7,2.6],[-10,1.8]],[[4.6,-0.6],[6,-3.5],[7,-7]],[[4.6,0.6],[6,3.5],[7,7]],[[4.2,-0.4],[2.6,-4.2],[1.6,-8.5]],[[4.2,0.4],[2.6,4.2],[1.6,8.5]]];
+  VES=VES.map(function(L){var o=[];var P2=[L[0]].concat(L,[L[L.length-1]]);for(var i=1;i<P2.length-2;i++){for(var s=0;s<8;s++){var u=s/8,u2=u*u,u3=u2*u;var f=function(k){return 0.5*((2*P2[i][k])+(-P2[i-1][k]+P2[i+1][k])*u+(2*P2[i-1][k]-5*P2[i][k]+4*P2[i+1][k]-P2[i+2][k])*u2+(-P2[i-1][k]+3*P2[i][k]-3*P2[i+1][k]+P2[i+2][k])*u3)};o.push([f(0),f(1)])}}o.push(L[L.length-1]);return o});
   function reset(i){var c=CASES[i];S=c.k==='bar'?40:16;FX=c.k==='bar'?240:200;FY=240;st={i:i,c:c,b:[],pw:200,sp:c.k==='bar'?300:500,gap:1,pat:1,res:''};
    [].forEach.call(list.children,function(b,k){b.setAttribute('aria-current',k===i?'true':'false')});
    cap.textContent=c.k==='bar'?'Peripheral view centred on the tear (1 mm scale shown). Place burns on attached retina around the tear.':'Right eye: macula at the left of the disc. The dashed circle is 3 mm from the fovea (stay outside it); the small circle is 0.5 mm from the disc margin.';panel();draw()}
@@ -962,7 +1117,7 @@ var SURGSIM=(function(){
   function draw(){var x=cv.x,c=st.c;x.clearRect(0,0,480,480);x.fillStyle='#050505';x.fillRect(0,0,480,480);
    x.save();x.beginPath();x.arc(240,240,228,0,2*Math.PI);x.clip();var gr=x.createRadialGradient(FX,FY,10,240,240,260);gr.addColorStop(0,c.ideal<200?'#9a3a1a':'#e0783e');gr.addColorStop(1,c.ideal<200?'#5a1f0c':'#a64320');x.fillStyle=gr;x.fillRect(0,0,480,480);
    if(c.k==='prp'){var dp=P({x:4.5,y:0});x.fillStyle='#f3c99a';x.beginPath();x.arc(dp[0],dp[1],0.9*S,0,2*Math.PI);x.fill();
-    x.strokeStyle='#7d1508';x.lineCap='round';VES.forEach(function(L,k){x.lineWidth=k<2?4:3;x.beginPath();L.forEach(function(p,i){var q=P({x:p[0],y:p[1]});i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1])});x.stroke()});
+    x.lineCap='round';VES.forEach(function(L,k){var w0=k<2?4.2:3.2;for(var i=1;i<L.length;i++){var a=P({x:L[i-1][0],y:L[i-1][1]}),b=P({x:L[i][0],y:L[i][1]});x.strokeStyle=k%2?'#8e1a0a':'#741206';x.lineWidth=w0-(w0-1.4)*i/L.length;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()}});
     x.fillStyle='rgba(90,20,6,.5)';x.beginPath();x.arc(FX,FY,0.8*S,0,2*Math.PI);x.fill();
     x.setLineDash([5,5]);x.strokeStyle='rgba(255,255,255,.6)';x.lineWidth=1.2;x.beginPath();x.arc(FX,FY,3*S,0,2*Math.PI);x.stroke();x.beginPath();x.arc(dp[0],dp[1],1.4*S,0,2*Math.PI);x.stroke();x.setLineDash([])}
    else{var tp=P(TEAR);x.fillStyle='rgba(160,50,30,.9)';x.beginPath();x.moveTo(tp[0]-TEAR.r*S,tp[1]);x.quadraticCurveTo(tp[0],tp[1]-TEAR.r*S*1.6,tp[0]+TEAR.r*S,tp[1]);x.quadraticCurveTo(tp[0],tp[1]+TEAR.r*S*0.7,tp[0]-TEAR.r*S,tp[1]);x.fill();x.strokeStyle='#fff';x.lineWidth=1.5;x.stroke();
@@ -975,6 +1130,7 @@ var SURGSIM=(function(){
   reset(0)};
  /* ---------- Anterior segment lasers: YAG capsulotomy, laser PI, SLT ---------- */
  M.alaser=function(root){css();
+  var PCO=null;
   var CASES=[{t:'Nd:YAG posterior capsulotomy',k:'yag',h:'Age 70, 3 years after cataract surgery; vision 6/18 from posterior capsule opacification; acrylic IOL in the bag; pupil dilated.'},
    {t:'Laser peripheral iridotomy (light iris)',k:'lpi',thick:2,h:'Age 61, primary angle closure suspect, blue-grey iris; pilocarpine 2% instilled.'},
    {t:'Laser peripheral iridotomy (thick brown iris)',k:'lpi',thick:6,h:'Age 58, Indian patient with a thick brown iris; narrow angles with appositional closure.'},
@@ -985,7 +1141,7 @@ var SURGSIM=(function(){
   CASES.forEach(function(c,i){var b=el('button',{'class':'ss-item',type:'button'},'<b>'+(i+1)+'.</b> '+c.t);b.onclick=function(){reset(i)};list.appendChild(b)});
   function reset(i){var c=CASES[i];st={i:i,c:c,E:c.k==='yag'?1.5:c.k==='lpi'?3:0.6,focus:'post',shots:[],open:{},pits:0,site:null,depth:0,patent:false,bleed:false,argon:false,spots:[],bub:false,titr:[],res:''};
    [].forEach.call(list.children,function(b,k){b.setAttribute('aria-current',k===i?'true':'false')});
-   cap.textContent=c.k==='yag'?'Retroillumination through a dilated pupil: grey = opacified capsule; the circle is the 6 mm IOL optic. Click to fire.':c.k==='lpi'?'Iris through an iridotomy lens; 12 o’clock at the top. Click to choose the site, then fire.':'Gonioscopy lens view of the meshwork as a ring; click along the ring to place spots.';panel();draw()}
+   cap.textContent=c.k==='yag'?'Retroillumination through a dilated pupil: grey = opacified capsule; the circle is the 6 mm IOL optic. Click to fire: each shot splits the taut capsule into a linear tear; aim the next shot at the end of the tear to extend it (a cross gives a cruciate opening).':c.k==='lpi'?'Iris through an iridotomy lens; 12 o’clock at the top. Click to choose the site, then fire.':'Gonioscopy lens view of the meshwork as a ring; click along the ring to place spots.';panel();draw()}
   function panel(){var c=st.c;pan.innerHTML='<div class="ss-case"><b>'+c.t+'.</b> '+c.h+'</div>';
    var r=el('div',{'class':'ss-row'});r.appendChild(el('label',null,'Energy'));var mx=c.k==='slt'?1.6:c.k==='lpi'?8:4,mn=c.k==='slt'?0.3:0.5,step=0.1;var i=el('input',{type:'range',min:mn,max:mx,step:step,value:st.E,'aria-label':'Energy'});var v=el('span',{'class':'ss-val'},st.E.toFixed(1)+' mJ');i.oninput=function(){st.E=+i.value;v.textContent=st.E.toFixed(1)+' mJ'};r.appendChild(i);r.appendChild(v);pan.appendChild(r);
    if(c.k==='yag'){var r2=el('div',{'class':'ss-row'});r2.appendChild(el('label',null,'Focus'));[['ant','On the IOL'],['cap','On the capsule'],['post','Just behind the capsule']].forEach(function(o){var b=el('button',{'class':'ss-b',type:'button','aria-pressed':st.focus===o[0]?'true':'false'},o[1]);b.onclick=function(){st.focus=o[0];panel()};r2.appendChild(b)});pan.appendChild(r2)}
@@ -995,17 +1151,28 @@ var SURGSIM=(function(){
    pan.appendChild(el('p',{style:'font-size:14px'},info));if(st.res)pan.appendChild(el('div',null,st.res));
    pan.appendChild(el('p',{'class':'ss-meta',style:'margin-top:6px'},c.k==='yag'?'Start low (about 1 to 1.5 mJ), focus just behind the capsule, and open a cruciate or circular opening of about 3.5 to 4 mm, starting away from the visual axis.':c.k==='lpi'?'Choose a crypt in the peripheral third of the iris, superiorly under the lid or temporally; avoid 12 o’clock where bubbles collect. Patency: you see the lens capsule through the hole, or a gush of pigment and aqueous.':'Titrate: raise energy until fine champagne bubbles appear, then reduce by 0.1 mJ. About 50 adjacent, non-overlapping spots per 180°.'))}
   function fire(p){var c=st.c;
-   if(c.k==='yag'){var r=Math.sqrt(p.x*p.x+p.y*p.y);if(r>3.2)return;var pit=st.focus==='ant'||(st.focus==='cap'&&st.E>2.2)||st.E>3;if(pit)st.pits++;var rad=0.18+0.17*Math.sqrt(st.E);for(var gx=-3.2;gx<=3.2;gx+=0.1)for(var gy=-3.2;gy<=3.2;gy+=0.1){if((gx-p.x)*(gx-p.x)+(gy-p.y)*(gy-p.y)<=rad*rad)st.open[gx.toFixed(1)+','+gy.toFixed(1)]=1}
-    st.shots.push({x:p.x,y:p.y,E:st.E,pit:pit})}
+   if(c.k==='yag'){var r=Math.sqrt(p.x*p.x+p.y*p.y);if(r>3.2)return;var pit=st.focus==='ant'||(st.focus==='cap'&&st.E>2.2)||st.E>3;if(pit)st.pits++;// a taut capsule splits into a linear rent: a shot next to the last one continues its line; an isolated shot splits radially
+    var L=0.75+0.5*Math.sqrt(st.E),Wd=0.3+0.15*Math.sqrt(st.E),ang;var near=null,nd=1e9;st.shots.forEach(function(s){if(s.L){var dx=p.x-s.x,dy=p.y-s.y,u=dx*Math.cos(s.ang)+dy*Math.sin(s.ang),v=-dx*Math.sin(s.ang)+dy*Math.cos(s.ang);if(Math.abs(v)<0.45&&Math.abs(u)<s.L+1.2&&Math.abs(v)<nd){nd=Math.abs(v);near=s}}});
+    var last=null;for(var li=st.shots.length-1;li>=0;li--)if(st.shots[li].L){last=st.shots[li];break}var ld=last?Math.sqrt((p.x-last.x)*(p.x-last.x)+(p.y-last.y)*(p.y-last.y)):99;
+    if(near)ang=near.ang;else if(last&&ld<1.4&&ld>0.2)ang=Math.atan2(p.y-last.y,p.x-last.x);else if(r>0.4)ang=Math.atan2(p.y,p.x);else ang=Math.PI/2;
+    var ca=Math.cos(ang),sa=Math.sin(ang);for(var gx=-3.2;gx<=3.2;gx+=0.1)for(var gy=-3.2;gy<=3.2;gy+=0.1){var dx=gx-p.x,dy=gy-p.y,u=dx*ca+dy*sa,v=-dx*sa+dy*ca;if((u*u)/(L*L)+(v*v)/(Wd*Wd)<=1&&gx*gx+gy*gy<=3.25*3.25)st.open[(Math.round(gx*10)/10).toFixed(1)+','+(Math.round(gy*10)/10).toFixed(1)]=1}
+    st.shots.push({x:p.x,y:p.y,E:st.E,pit:pit,L:L,W:Wd,ang:ang})}
    else if(c.k==='lpi'){if(!st.site){var r2=Math.sqrt(p.x*p.x+p.y*p.y);if(r2<2.2||r2>5.6){st.res='<div class="ss-fb warn">Choose a site on the iris, not in the pupil or beyond the limbus.</div>';panel();return}st.site=p;st.res='';panel();draw();return}
     if(st.patent)return;var need=st.c.thick*(st.argon?0.5:1);st.depth+=st.E/3;st.shots.push({E:st.E});if(st.E>6||(st.c.thick>4&&!st.argon&&st.shots.length>4))st.bleed=true;if(st.depth>=need)st.patent=true}
    else{var a=Math.atan2(p.y,p.x);var r3=Math.sqrt(p.x*p.x+p.y*p.y);if(r3<4.2||r3>5.6)return;st.titr.push(st.E);st.bub=st.E>=c.thr;st.spots.push({a:a,E:st.E,bub:st.bub})}
    st.res='';panel();draw()}
   function assess(){var c=st.c,t,ok;
-   if(c.k==='yag'){var cl=0;for(var r=0.1;r<=3.2;r+=0.1){var all=true;for(var a=0;a<6.28&&all;a+=0.2){var gx=(Math.round(Math.cos(a)*r*10)/10).toFixed(1),gy=(Math.round(Math.sin(a)*r*10)/10).toFixed(1);if(!st.open[gx+','+gy])all=false}if(all)cl=r;else break}
+   if(c.k==='yag'){// capsule cut free from the periphery (a disc inside a ring of tears) drops back: count it as open
+    var key=function(x,y){return x.toFixed(1)+','+y.toFixed(1)},seen={},q=[];for(var a0=0;a0<6.283;a0+=0.03){var ex=Math.round(Math.cos(a0)*3.2*10)/10,ey=Math.round(Math.sin(a0)*3.2*10)/10,k0=key(ex,ey);if(!st.open[k0]&&!seen[k0]){seen[k0]=1;q.push([ex,ey])}}
+    while(q.length){var cc=q.pop();[[0.1,0],[-0.1,0],[0,0.1],[0,-0.1]].forEach(function(d){var nx=Math.round((cc[0]+d[0])*10)/10,ny=Math.round((cc[1]+d[1])*10)/10,k1=key(nx,ny);if(nx*nx+ny*ny<=3.2*3.2&&!seen[k1]&&!st.open[k1]){seen[k1]=1;q.push([nx,ny])}})}
+    for(var ix=-32;ix<=32;ix++)for(var iy=-32;iy<=32;iy++){var fx=ix/10,fy=iy/10,k2=key(fx,fy);if(fx*fx+fy*fy<=3.2*3.2&&!seen[k2]&&!st.open[k2])st.open[k2]=2}
+    var cl=0;for(var r=0.1;r<=3.2;r+=0.1){var all=true;for(var a=0;a<6.28&&all;a+=0.2){var gx=(Math.round(Math.cos(a)*r*10)/10).toFixed(1),gy=(Math.round(Math.sin(a)*r*10)/10).toFixed(1);if(!st.open[gx+','+gy])all=false}if(all)cl=r;else break}
+    // a cruciate opening: its four flaps retract, so the clear zone is about as wide as the shortest arm allows
+    var reach=function(a){var r=0;for(var rr=0.1;rr<=3.2;rr+=0.1){var gx=(Math.round(Math.cos(a)*rr*10)/10).toFixed(1),gy=(Math.round(Math.sin(a)*rr*10)/10).toFixed(1);if(st.open[gx+','+gy])r=rr;else break}return r};
+    [0,Math.PI/4].forEach(function(a0){var m=Math.min(reach(a0),reach(a0+Math.PI/2),reach(a0+Math.PI),reach(a0+1.5*Math.PI));cl=Math.max(cl,m*0.85)});
     var dia=2*cl,tot=st.shots.reduce(function(s,x){return s+x.E},0);ok=dia>=3.5&&!st.pits;
     t='<table class="ss-t"><tr><td>Clear central opening</td><td>'+dia.toFixed(1)+' mm '+(dia>=3.5?'<span class="ss-good">enough</span>':'<span class="ss-mid">too small (aim 3.5 to 4 mm)</span>')+'</td></tr><tr><td>Shots / total energy</td><td>'+st.shots.length+' / '+tot.toFixed(1)+' mJ</td></tr><tr><td>IOL pits</td><td>'+(st.pits?'<span class="ss-bad">'+st.pits+'</span>':'<span class="ss-good">0</span>')+'</td></tr></table>';
-    t+='<div class="ss-fb '+(ok?'ok':'warn')+'">'+(st.pits?'Pits come from focusing on the IOL or using too much energy: focus just behind the capsule and start low. ':'')+(dia<3.5?'Open more: a small opening still scatters light and can close down. ':'')+(ok?'Good capsulotomy. Check the pressure about an hour later; a pressure rise is the commonest early problem, and warn about floaters and retinal detachment symptoms.':'')+'</div>'}
+    t+='<div class="ss-fb '+(ok?'ok':'warn')+'">'+(st.pits?'Pits come from focusing on the IOL or using too much energy: focus just behind the capsule and start low. ':'')+(dia<3.5?'Open more: a small opening still scatters light and can close down. ':'')+(dia>4.6?'Larger than needed: an opening near the optic edge adds energy and risk (IOL movement, vitreous prolapse) for no visual gain. ':'')+(ok?'Good capsulotomy. Check the pressure about an hour later; a pressure rise is the commonest early problem, and warn about floaters and retinal detachment symptoms.':'')+'</div>'}
    else if(c.k==='lpi'){if(!st.site){st.res='<div class="ss-fb warn">Choose the site first.</div>';panel();return}var r2=Math.sqrt(st.site.x*st.site.x+st.site.y*st.site.y),clock=(Math.round(((Math.atan2(st.site.x,-st.site.y)*180/Math.PI)+360)%360/30)%12)||12;
     var periph=r2>=4.0,top=clock===12,goodLoc=[10,11,1,2,3,9].indexOf(clock)>=0;ok=st.patent&&periph&&!top&&goodLoc&&!st.bleed;
     t='<table class="ss-t"><tr><td>Site</td><td>'+clock+' o’clock, '+(periph?'<span class="ss-good">peripheral</span>':'<span class="ss-mid">too central</span>')+'</td></tr><tr><td>Patent</td><td>'+(st.patent?'<span class="ss-good">Yes</span>':'<span class="ss-bad">Not yet</span>')+'</td></tr><tr><td>Shots</td><td>'+st.shots.length+'</td></tr><tr><td>Bleeding</td><td>'+(st.bleed?'<span class="ss-mid">Yes: press the contact lens to stop it</span>':'<span class="ss-good">No</span>')+'</td></tr></table>';
@@ -1015,11 +1182,16 @@ var SURGSIM=(function(){
     var per180=deg?n*180/deg:0;var titr=st.titr.length&&Math.max.apply(null,st.titr)>=c.thr;ok=deg>=170&&per180>=40&&per180<=65&&bubAll<=n*0.3&&titr;
     t='<table class="ss-t"><tr><td>Arc treated</td><td>'+Math.round(deg)+'°</td></tr><tr><td>Spots per 180°</td><td>'+Math.round(per180)+' (aim about 50)</td></tr><tr><td>Spots with large bubbles</td><td>'+bubAll+'</td></tr><tr><td>Overlapping</td><td>'+ov+'</td></tr></table>';
     t+='<div class="ss-fb '+(ok?'ok':'warn')+'">'+(!titr?'You never found the bubble threshold: titrate up until fine bubbles appear, then reduce by 0.1 mJ. ':'')+(bubAll>n*0.3?'Most spots produced bubbles: reduce the energy just below the threshold. ':'')+(deg<170?'Treat the full 180° (or 360°). ':'')+(per180>65?'Spots are crowded: place them adjacent but not overlapping. ':'')+(ok?'Good SLT. Check pressure about an hour later; full effect takes 6 to 8 weeks.':'')+'</div>'}
-   st.res=t;panel()}
+   st.res=t;panel();draw()}
   function P(p){return [cx+p.x*S,cy+p.y*S]}
   function draw(){var x=cv.x,c=st.c;x.clearRect(0,0,480,480);x.fillStyle='#050505';x.fillRect(0,0,480,480);
    if(c.k==='yag'){x.fillStyle='#8a6240';x.beginPath();x.arc(cx,cy,230,0,2*Math.PI);x.fill();var gr=x.createRadialGradient(cx,cy,10,cx,cy,3.3*S);gr.addColorStop(0,'#f08a3c');gr.addColorStop(1,'#a8401c');x.fillStyle=gr;x.beginPath();x.arc(cx,cy,3.4*S,0,2*Math.PI);x.fill();
-    for(var gx=-3.2;gx<=3.2;gx+=0.1)for(var gy=-3.2;gy<=3.2;gy+=0.1){if(gx*gx+gy*gy>3.2*3.2)continue;if(st.open[gx.toFixed(1)+','+gy.toFixed(1)])continue;var q=P({x:gx,y:gy});x.fillStyle='rgba(200,200,195,'+(0.55+0.15*Math.sin(gx*7)*Math.cos(gy*5))+')';x.fillRect(q[0]-2,q[1]-2,4.2,4.2)}
+    if(!PCO){PCO=document.createElement('canvas');PCO.width=480;PCO.height=480;var y=PCO.getContext('2d');var sd=11,R=function(){sd=(sd*9301+49297)%233280;return sd/233280};
+     y.save();y.beginPath();y.arc(cx,cy,3.2*S,0,2*Math.PI);y.clip();var hz=y.createRadialGradient(cx,cy,0.5*S,cx,cy,3.2*S);hz.addColorStop(0,'rgba(196,196,188,.55)');hz.addColorStop(1,'rgba(214,212,204,.78)');y.fillStyle=hz;y.fillRect(0,0,480,480);
+     for(var k=0;k<330;k++){var a=R()*6.283,r=Math.sqrt(R())*3.25*S,px=cx+Math.cos(a)*r,py=cy+Math.sin(a)*r,rr=2.5+R()*7;var pg=y.createRadialGradient(px-rr*.3,py-rr*.3,0.5,px,py,rr);pg.addColorStop(0,'rgba(250,250,244,.55)');pg.addColorStop(.7,'rgba(222,222,214,.35)');pg.addColorStop(1,'rgba(140,140,130,.25)');y.fillStyle=pg;y.beginPath();y.arc(px,py,rr,0,2*Math.PI);y.fill()}
+     y.strokeStyle='rgba(250,250,246,.35)';y.lineWidth=1.4;for(var k2=0;k2<14;k2++){var a2=R()*6.283,r2=(0.6+R()*2.2)*S;y.beginPath();y.moveTo(cx+Math.cos(a2)*r2,cy+Math.sin(a2)*r2);y.quadraticCurveTo(cx+Math.cos(a2+0.4)*(r2+20),cy+Math.sin(a2+0.4)*(r2+20),cx+Math.cos(a2+0.7)*(r2-10),cy+Math.sin(a2+0.7)*(r2-10));y.stroke()}y.restore()}
+    var tmp=document.createElement('canvas');tmp.width=480;tmp.height=480;var tx=tmp.getContext('2d');tx.drawImage(PCO,0,0);tx.globalCompositeOperation='destination-out';tx.fillStyle='#000';
+    st.shots.forEach(function(s){if(!s.L)return;var q=P(s),ca=Math.cos(s.ang),sa=Math.sin(s.ang);tx.beginPath();for(var a=0;a<=6.3;a+=0.2){var j=0.88+0.14*Math.sin(a*5+s.x*7+s.y*3);var u=Math.cos(a)*s.L*S*j,v=Math.sin(a)*s.W*S*j;tx.lineTo(q[0]+u*ca-v*sa,q[1]+u*sa+v*ca)}tx.closePath();tx.fill()});Object.keys(st.open).forEach(function(kk){if(st.open[kk]!==2)return;var v=kk.split(',');var q=P({x:+v[0],y:+v[1]});tx.fillRect(q[0]-0.06*S,q[1]-0.06*S,0.12*S,0.12*S)});x.drawImage(tmp,0,0,480,480);
     x.strokeStyle='rgba(190,225,255,.9)';x.lineWidth=2;x.beginPath();x.arc(cx,cy,3*S,0,2*Math.PI);x.stroke();st.shots.forEach(function(s){if(s.pit){var q=P(s);x.fillStyle='#fff';x.beginPath();x.arc(q[0]+3,q[1]-3,2.5,0,2*Math.PI);x.fill()}})}
    else if(c.k==='lpi'){x.fillStyle='#e9e4dc';x.beginPath();x.arc(cx,cy,230,0,2*Math.PI);x.fill();x.fillStyle=c.thick>4?'#5b3a22':'#7c8ea0';x.beginPath();x.arc(cx,cy,5.75*S,0,2*Math.PI);x.fill();
     for(var k=0;k<40;k++){var a=k*0.157,r1=2.6*S,r2=5.6*S;x.strokeStyle=c.thick>4?'rgba(30,15,5,.35)':'rgba(40,50,70,.35)';x.lineWidth=2;x.beginPath();x.moveTo(cx+Math.cos(a)*r1,cy+Math.sin(a)*r1);x.lineTo(cx+Math.cos(a)*r2,cy+Math.sin(a)*r2);x.stroke()}
@@ -1034,23 +1206,65 @@ var SURGSIM=(function(){
   reset(0)};
 
  /* ---------- Oculoplasty decision drills ---------- */
- function lidFig(o){o=o||{};var W=480,H=300,cx=240,cy=150;
-  var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Eyelids"><rect width="'+W+'" height="'+H+'" rx="12" fill="#0c0f14"/>';
-  s+='<rect x="20" y="20" width="440" height="260" rx="40" fill="#d8a98a"/>';
-  var up=o.ptosis||0;// mm of ptosis, cornea radius ~ 55 px (11.5 mm), so 4.8 px/mm
-  s+='<ellipse cx="'+cx+'" cy="'+cy+'" rx="150" ry="62" fill="#f4efe8"/><circle cx="'+cx+'" cy="'+cy+'" r="55" fill="#6b4a2e"/><circle cx="'+cx+'" cy="'+cy+'" r="20" fill="#111"/><circle cx="'+(cx+6)+'" cy="'+(cy-6)+'" r="4" fill="#fff"/>';
-  // upper lid edge: MRD1 normally ~4 mm above the reflex; ptosis lowers it
-  var ul=cy-4.5*4.8-55*0.15+up*4.8;s+='<path d="M80 '+(cy+4)+' Q'+cx+' '+(ul-58)+' 400 '+(cy+4)+' L400 20 L80 20 Z" fill="#d8a98a"/><path d="M80 '+(cy+4)+' Q'+cx+' '+(ul-58)+' 400 '+(cy+4)+'" stroke="#5a3a2a" stroke-width="3" fill="none"/>';
-  if(o.crease!==0)s+='<path d="M95 '+(cy-30)+' Q'+cx+' '+(ul-95-(o.highCrease?18:0))+' 385 '+(cy-30)+'" stroke="#a87458" stroke-width="2" fill="none"/>';
-  var lo=o.lower||'normal';var ly=cy+50;
-  if(lo==='ectropion'||lo==='medial'||lo==='cicatricial'||lo==='paralytic'){var qx=lo==='medial'?140:cx,dep=lo==='medial'?110:(lo==='paralytic'?130:150);s+='<path d="M80 '+(cy+4)+' Q'+qx+' '+(cy+dep+40)+' 400 '+(cy+4)+'" fill="#c0392b" opacity=".85"/>';s+='<path d="M80 '+(cy+4)+' Q'+qx+' '+(cy+dep)+' 400 '+(cy+4)+' L400 280 L80 280 Z" fill="#d8a98a"/><path d="M80 '+(cy+4)+' Q'+qx+' '+(cy+dep)+' 400 '+(cy+4)+'" stroke="#5a3a2a" stroke-width="3" fill="none"/>';if(lo==='cicatricial')for(var k=0;k<4;k++)s+='<path d="M'+(170+k*30)+' 240 l12 -30" stroke="#9a6a50" stroke-width="3"/>'}
-  else{s+='<path d="M80 '+(cy+4)+' Q'+cx+' '+(ly+(lo==='entropion'?-6:14))+' 400 '+(cy+4)+' L400 280 L80 280 Z" fill="#d8a98a"/><path d="M80 '+(cy+4)+' Q'+cx+' '+(ly+(lo==='entropion'?-6:14))+' 400 '+(cy+4)+'" stroke="#5a3a2a" stroke-width="3" fill="none"/>'}
-  if(lo==='ectropion'||lo==='medial'||lo==='cicatricial'||lo==='paralytic'){s+='<path d="M'+(cx-150)+' '+cy+' A150 62 0 0 0 '+(cx+150)+' '+cy+' A150 62 0 0 0 '+(cx-150)+' '+cy+'Z" fill="#f4efe8"/><circle cx="'+cx+'" cy="'+cy+'" r="55" fill="#6b4a2e"/><circle cx="'+cx+'" cy="'+cy+'" r="20" fill="#111"/><circle cx="'+(cx+6)+'" cy="'+(cy-6)+'" r="4" fill="#fff"/><path d="M80 '+(cy+4)+' Q'+cx+' '+(ul-58)+' 400 '+(cy+4)+' L400 20 L80 20 Z" fill="#d8a98a"/><path d="M80 '+(cy+4)+' Q'+cx+' '+(ul-58)+' 400 '+(cy+4)+'" stroke="#5a3a2a" stroke-width="3" fill="none"/>';if(o.crease!==0)s+='<path d="M95 '+(cy-30)+' Q'+cx+' '+(ul-95)+' 385 '+(cy-30)+'" stroke="#a87458" stroke-width="2" fill="none"/>'}
-  for(var k2=0;k2<12;k2++){var X=120+k2*22,Y=cy+40+(lo==='entropion'?-12:lo==='ectropion'||lo==='cicatricial'?42:lo==='paralytic'?36:lo==='medial'?(X<220?34:26):26);s+='<line x1="'+X+'" y1="'+Y+'" x2="'+(X+2)+'" y2="'+(Y+(lo==='entropion'?-14:12))+'" stroke="#2a1a10" stroke-width="2"/>'}
-  if(o.tt)for(var k3=0;k3<10;k3++){var X2=140+k3*20;s+='<line x1="'+X2+'" y1="'+(ul-2)+'" x2="'+(X2+4)+'" y2="'+(ul+16)+'" stroke="#2a1a10" stroke-width="2"/>'}
-  if(o.sac)s+='<ellipse cx="72" cy="'+(cy+30)+'" rx="22" ry="18" fill="#c44a3a" opacity=".85"/>';
-  if(o.chalazion)s+='<ellipse cx="290" cy="'+(ul-28)+'" rx="16" ry="12" fill="#c98a6a" stroke="#9a5a40"/>';
-  if(o.label)s+='<text x="14" y="294" fill="#e8edf3" font-size="13">'+o.label+'</text>';
+ function lidFig(o){o=o||{};var W=480,H=300,cx=250,cy=150,k=9.6;// px per mm: the cornea (11.5 mm) is 110 px across
+  var lab=o.label||'',lo=o.lower||'normal';
+  var lac=o.lac||(/nasolacrimal|Massage|Probing|DCR|Dacryocystorhinostomy|Osteotomy|Flaps joined/i.test(lab)?1:0);
+  var sock=/Enucleation|Evisceration/.test(lab),blind=/Blind painful/.test(lab),water=lac&&/obstruction|Massage|Probing|planned/i.test(lab);
+  var rnd=(function(){var sd=5;return function(){sd=(sd*9301+49297)%233280;return sd/233280}})();
+  var MC=[104,cy+8],LC=[392,cy-6];
+  var ul=cy-4.5*k+(o.ptosis||0)*k;          // upper lid margin at the pupil (MRD1 about 4.5 mm)
+  var drop={normal:0,entropion:-4,ectropion:26,medial:0,cicatricial:30,paralytic:22}[lo]||0;
+  var ll=cy+5.4*k+drop;                      // lower lid margin (MRD2 about 5.5 mm)
+  function upper(){return 'M'+MC[0]+' '+MC[1]+' C'+(MC[0]+60)+' '+(ul-24)+' '+(cx+40)+' '+(ul-6)+' '+LC[0]+' '+LC[1]}
+  function lower(y){return 'C'+(cx+70)+' '+(y+8)+' '+(MC[0]+(lo==='medial'?40:60))+' '+(lo==='medial'?y+58:y+6)+' '+MC[0]+' '+(lo==='medial'?MC[1]+14:MC[1])}
+  var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="External view of the eyelids"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4a07f"/><stop offset=".5" stop-color="#dcaa8a"/><stop offset="1" stop-color="#d09a78"/></linearGradient>'
+   +'<radialGradient id="ir" cx="50%" cy="50%" r="50%"><stop offset=".35" stop-color="#3b2414"/><stop offset=".75" stop-color="#6a4426"/><stop offset="1" stop-color="#3f2716"/></radialGradient>'
+   +'<clipPath id="fis'+(o.ptosis||0)+lo+'"><path d="'+upper()+' C'+(cx+70)+' '+(cy+5.4*k+8)+' '+(MC[0]+60)+' '+(cy+5.4*k+6)+' '+MC[0]+' '+MC[1]+' Z"/></clipPath></defs>';
+  s+='<rect width="'+W+'" height="'+H+'" rx="12" fill="#0c0f14"/><rect x="12" y="12" width="'+(W-24)+'" height="'+(H-24)+'" rx="30" fill="url(#sk)"/>';
+  // brow
+  for(var b=0;b<70;b++){var bx=120+b*3.6+rnd()*3,by=40-Math.sin((bx-120)/260*Math.PI)*14+(lo==='paralytic'?10:0)+rnd()*6;s+='<line x1="'+bx.toFixed(1)+'" y1="'+by.toFixed(1)+'" x2="'+(bx+7+rnd()*3).toFixed(1)+'" y2="'+(by-3-rnd()*3).toFixed(1)+'" stroke="rgba(60,36,22,.75)" stroke-width="1.6" stroke-linecap="round"/>'}
+  // red conjunctiva exposed below the globe when the lower lid falls away
+  if(drop>8||lo==='medial')s+='<path d="M'+MC[0]+' '+MC[1]+' C'+(MC[0]+60)+' '+(cy+5.4*k+6)+' '+(cx+70)+' '+(cy+5.4*k+8)+' '+LC[0]+' '+LC[1]+' '+lower(ll).replace(/^C/,'C')+'" fill="#c2463a"/>';
+  if(sock){s+='<path d="'+upper()+' '+lower(ll)+' Z" fill="#c9776c"/><ellipse cx="'+cx+'" cy="'+(cy+4)+'" rx="120" ry="40" fill="rgba(235,235,235,.85)" stroke="#bbb"/><text x="'+cx+'" y="'+(cy+9)+'" text-anchor="middle" font-size="12" fill="#5a4a3a">conformer in the socket</text>'}
+  else{
+   s+='<g clip-path="url(#fis'+(o.ptosis||0)+lo+')"><rect x="0" y="0" width="'+W+'" height="'+H+'" fill="'+(blind?'#f0d6cf':'#f5f1ea')+'"/>';
+   s+='<ellipse cx="'+(MC[0]+6)+'" cy="'+MC[1]+'" rx="16" ry="12" fill="'+(blind?'#e2b0a8':'#f1dcd6')+'"/>';
+   if(blind)for(var v=0;v<14;v++){var va=rnd()*6.28;s+='<path d="M'+(cx+Math.cos(va)*150).toFixed(0)+' '+(cy+Math.sin(va)*60).toFixed(0)+' Q'+(cx+Math.cos(va+0.2)*100).toFixed(0)+' '+(cy+Math.sin(va+0.2)*40).toFixed(0)+' '+(cx+Math.cos(va)*62).toFixed(0)+' '+(cy+Math.sin(va)*58).toFixed(0)+'" stroke="rgba(190,40,30,.6)" stroke-width="1.4" fill="none"/>'}
+   s+='<circle cx="'+cx+'" cy="'+cy+'" r="55" fill="url(#ir)"/>';for(var a=0;a<6.28;a+=0.16)s+='<line x1="'+(cx+Math.cos(a)*20).toFixed(1)+'" y1="'+(cy+Math.sin(a)*20).toFixed(1)+'" x2="'+(cx+Math.cos(a)*53).toFixed(1)+'" y2="'+(cy+Math.sin(a)*53).toFixed(1)+'" stroke="rgba(20,10,4,.3)" stroke-width="1"/>';
+   s+='<circle cx="'+cx+'" cy="'+cy+'" r="19" fill="#0a0a0a"/>'+(blind?'<circle cx="'+cx+'" cy="'+cy+'" r="55" fill="rgba(230,235,240,.55)"/>':'')+'<ellipse cx="'+(cx+14)+'" cy="'+(cy-16)+'" rx="7" ry="5" fill="rgba(255,255,255,.9)"/>';
+   if(water)s+='<rect x="0" y="'+(cy+5.4*k-9)+'" width="'+W+'" height="12" fill="rgba(200,230,250,.55)"/>';
+   s+='</g>'}
+  // upper lid skin (covers above the margin), crease, margin and lashes
+  s+='<path d="'+upper()+' L'+LC[0]+' 12 L'+MC[0]+' 12 Z" fill="url(#sk)" opacity="0"/>';
+  if(o.crease!==0){var cr=ul-(o.highCrease?15:9)*k*0.85;s+='<path d="M'+(MC[0]+14)+' '+(MC[1]-22)+' C'+(MC[0]+70)+' '+(cr-6)+' '+(cx+40)+' '+(cr+2)+' '+(LC[0]-10)+' '+(LC[1]-22)+'" stroke="rgba(130,80,55,.7)" stroke-width="2" fill="none"/>'}
+  s+='<path d="'+upper()+'" stroke="#6b3f2a" stroke-width="3" fill="none"/>';
+  // lower lid margin
+  s+='<path d="M'+LC[0]+' '+LC[1]+' '+lower(ll)+'" stroke="#8a5038" stroke-width="'+(lo==='entropion'?2:3)+'" fill="none"/>';
+  function onCurve(t,P0,P1,P2,P3){var u=1-t;return [u*u*u*P0[0]+3*u*u*t*P1[0]+3*u*t*t*P2[0]+t*t*t*P3[0],u*u*u*P0[1]+3*u*u*t*P1[1]+3*u*t*t*P2[1]+t*t*t*P3[1]]}
+  var U=[MC,[MC[0]+60,ul-24],[cx+40,ul-6],LC],Lw=[LC,[cx+70,ll+8],[MC[0]+(lo==='medial'?40:60),lo==='medial'?ll+58:ll+6],[MC[0],lo==='medial'?MC[1]+14:MC[1]]];
+  // puncta
+  if(!sock){var pu=onCurve(0.07,U[0],U[1],U[2],U[3]),pl=onCurve(0.93,Lw[0],Lw[1],Lw[2],Lw[3]);s+='<circle cx="'+pu[0]+'" cy="'+pu[1]+'" r="2.2" fill="#3a1d12"/><circle cx="'+pl[0]+'" cy="'+(pl[1]+(lo==='medial'||drop>8?3:0))+'" r="2.2" fill="#3a1d12"/>'}
+  // upper lashes: curve up and out; in trichiasis many turn down onto the eye
+  for(var i=0;i<46;i++){var t=0.12+i*0.0185+rnd()*0.008,p=onCurve(t,U[0],U[1],U[2],U[3]),L=12+rnd()*8,lat=(t-0.5)*10;var tt=o.tt&&rnd()<0.45;
+   var ex=p[0]+lat+(tt?2:4),ey=tt?p[1]+L:p[1]-L,cx2=p[0]+lat*0.4,cy2=tt?p[1]+L*0.4:p[1]-L*0.75;s+='<path d="M'+p[0].toFixed(1)+' '+p[1].toFixed(1)+' Q'+cx2.toFixed(1)+' '+cy2.toFixed(1)+' '+ex.toFixed(1)+' '+ey.toFixed(1)+'" stroke="rgba(28,16,10,.9)" stroke-width="'+(1.1+rnd()*0.7).toFixed(2)+'" fill="none" stroke-linecap="round"/>'}
+  // lower lashes: shorter, curve down; turned in (entropion) they point up onto the eye
+  for(var j=0;j<30;j++){var t2=0.06+j*0.026+rnd()*0.01;if(t2>0.86)break;var q=onCurve(t2,Lw[0],Lw[1],Lw[2],Lw[3]),L2=7+rnd()*5,inw=lo==='entropion';
+   s+='<path d="M'+q[0].toFixed(1)+' '+q[1].toFixed(1)+' q'+(-1).toFixed(1)+' '+(inw?-L2*0.6:L2*0.6).toFixed(1)+' '+(-2-rnd()*2).toFixed(1)+' '+(inw?-L2:L2).toFixed(1)+'" stroke="rgba(28,16,10,.85)" stroke-width="'+(1+rnd()*0.5).toFixed(2)+'" fill="none" stroke-linecap="round"/>'}
+  if(lo==='cicatricial')for(var c2=0;c2<4;c2++)s+='<path d="M'+(190+c2*34)+' 268 q6 -16 2 -34" stroke="rgba(150,95,70,.8)" stroke-width="3" fill="none"/>';
+  if(o.chalazion)s+='<ellipse cx="300" cy="'+(ul-16)+'" rx="17" ry="12" fill="rgba(214,150,120,.9)" stroke="rgba(150,90,60,.7)"/>';
+  if(o.sac)s+='<ellipse cx="66" cy="'+(cy+30)+'" rx="26" ry="22" fill="rgba(200,80,62,.85)"/><ellipse cx="60" cy="'+(cy+24)+'" rx="8" ry="5" fill="rgba(255,220,200,.45)"/>';
+  // lacrimal drainage system seen through the skin
+  if(lac){var sacY=cy-6,ac='rgba(70,140,220,.85)';var lu=onCurve(0.07,U[0],U[1],U[2],U[3]),lw=onCurve(0.93,Lw[0],Lw[1],Lw[2],Lw[3]);
+   s+='<g fill="none" stroke="'+ac+'" stroke-width="5" stroke-linecap="round" opacity=".85"><path d="M'+lu[0]+' '+lu[1]+' l0 -9 L68 '+(sacY+6)+'"/><path d="M'+lw[0]+' '+lw[1]+' l0 9 L68 '+(sacY+12)+'"/><path d="M62 '+(sacY+34)+' L70 '+(H-26)+'" stroke-width="7"/></g><ellipse cx="62" cy="'+(sacY+12)+'" rx="12" ry="24" fill="rgba(70,140,220,.35)" stroke="'+ac+'" stroke-width="2"/>';
+   s+='<text x="88" y="'+(H-34)+'" font-size="11" fill="#1b3a6b">lacrimal sac and duct (under the skin)</text>';
+   if(/obstruction|Massage|Probing|planned|Dacryocystorhinostomy/i.test(lab))s+='<g stroke="#c62828" stroke-width="3"><line x1="58" y1="'+(H-46)+'" x2="78" y2="'+(H-32)+'"/><line x1="78" y1="'+(H-46)+'" x2="58" y2="'+(H-32)+'"/></g>';
+   if(/Massage/.test(lab))s+='<path d="M30 '+(sacY-10)+' L50 '+(sacY+6)+'" stroke="#1b1b1b" stroke-width="3"/><path d="M50 '+(sacY+6)+' l-9 -2 l5 -7 z" fill="#1b1b1b"/><text x="20" y="'+(sacY-16)+'" font-size="11" fill="#1b1b1b">press</text>';
+   if(/Probing/.test(lab))s+='<path d="M'+(lu[0]+46)+' '+(lu[1]-58)+' L'+lu[0]+' '+(lu[1]-2)+' L'+lu[0]+' '+(lu[1]-9)+' L64 '+(sacY+6)+' L68 '+(H-40)+'" stroke="#2d3640" stroke-width="2.5" fill="none" stroke-linejoin="round"/><rect x="'+(lu[0]+40)+'" y="'+(lu[1]-74)+'" width="10" height="20" rx="3" fill="#2d3640" transform="rotate(40 '+(lu[0]+45)+' '+(lu[1]-64)+')"/><text x="'+(lu[0]+58)+'" y="'+(lu[1]-60)+'" font-size="11" fill="#1b1b1b">probe</text>';
+   if(/incision/.test(lab))s+='<path d="M44 '+(cy-50)+' Q36 '+(cy-10)+' 44 '+(cy+40)+'" stroke="#7a1d12" stroke-width="2.5" fill="none"/>';
+   if(/Osteotomy/.test(lab))s+='<ellipse cx="44" cy="'+(sacY+14)+'" rx="14" ry="20" fill="rgba(120,30,20,.55)" stroke="#5a1408"/><text x="20" y="'+(sacY-22)+'" font-size="11" fill="#1b1b1b">bone window</text>';
+   if(/Flaps joined|settled/.test(lab)){s+='<path d="M50 '+(sacY+12)+' L28 '+(sacY+12)+'" stroke="#2e7d32" stroke-width="3"/><path d="M28 '+(sacY+12)+' l8 -5 l0 10 z" fill="#2e7d32"/><text x="16" y="'+(sacY-8)+'" font-size="11" fill="#1b1b1b">to the nose</text>';
+    if(/Flaps joined/.test(lab))for(var sct=0;sct<5;sct++)s+='<line x1="38" y1="'+(cy-44+sct*20)+'" x2="50" y2="'+(cy-44+sct*20)+'" stroke="#1f3f8f" stroke-width="2"/>';else s+='<path d="M44 '+(cy-50)+' Q36 '+(cy-10)+' 44 '+(cy+40)+'" stroke="rgba(150,90,70,.45)" stroke-width="1.5" fill="none"/>'}}
+  if(o.label)s+='<rect x="10" y="'+(H-26)+'" width="'+(o.label.length*7+14)+'" height="20" rx="4" fill="rgba(12,15,20,.8)"/><text x="17" y="'+(H-11)+'" fill="#e8edf3" font-size="13">'+o.label+'</text>';
   return s+'</svg>'}
  M.lidpos=function(root){css();
   var C=[
@@ -1116,16 +1330,42 @@ var SURGSIM=(function(){
   proc(root,{cases:C,fig:function(ci,si){var f=C[ci].f;return f[Math.min(si,f.length-1)]},note:'Original drawings; not to scale.'})};
 
  /* ---------- Pterygium, endothelial keratoplasty, strabismus surgery (drills) ---------- */
- function frontEye(o){o=o||{};var W=480,H=320,cx=240,cy=160;
-  var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Front view of the eye"><rect width="'+W+'" height="'+H+'" rx="12" fill="#0c0f14"/><ellipse cx="'+cx+'" cy="'+cy+'" rx="210" ry="120" fill="#f4efe8"/>';
-  if(o.vessels!==0)for(var k=0;k<8;k++)s+='<path d="M'+(40+k*8)+' '+(120+k*10)+' q40 '+(k%2?8:-8)+' 80 0" stroke="#d86a6a" stroke-width="1.2" fill="none" opacity=".6"/>';
-  s+='<circle cx="'+cx+'" cy="'+cy+'" r="70" fill="#6b4a2e"/><circle cx="'+cx+'" cy="'+cy+'" r="24" fill="#111"/>';
-  if(o.ptery)s+='<path d="M40 '+(cy-50)+' L'+(cx-70+o.ptery)+' '+(cy-8)+' Q'+(cx-60+o.ptery)+' '+cy+' '+(cx-70+o.ptery)+' '+(cy+8)+' L40 '+(cy+50)+' Z" fill="rgba(230,150,140,.8)" stroke="#c0605a"/>';
-  if(o.bare)s+='<path d="M60 '+(cy-30)+' L'+(cx-72)+' '+(cy-14)+' L'+(cx-72)+' '+(cy+14)+' L60 '+(cy+30)+' Z" fill="#fbfaf6" stroke="#bbb" stroke-dasharray="4 3"/>';
-  if(o.graft)s+='<path d="M60 '+(cy-30)+' L'+(cx-72)+' '+(cy-14)+' L'+(cx-72)+' '+(cy+14)+' L60 '+(cy+30)+' Z" fill="rgba(240,200,190,.7)" stroke="#2f6bff" stroke-width="2"/>';
-  if(o.donor)s+='<path d="M'+(cx+40)+' '+(cy-120)+' L'+(cx+110)+' '+(cy-108)+' L'+(cx+95)+' '+(cy-70)+' L'+(cx+45)+' '+(cy-76)+' Z" fill="#fbfaf6" stroke="#2f6bff" stroke-dasharray="4 3"/><text x="'+(cx+48)+'" y="'+(cy-52)+'" fill="#1b3a6b" font-size="12" font-weight="700">donor site</text>';
-  if(o.muscle){var x0=o.muscle==='MR'?cx-105:cx+105;s+='<rect x="'+(o.muscle==='MR'?x0-90:x0)+'" y="'+(cy-26)+'" width="90" height="52" fill="rgba(180,60,60,.55)" stroke="#8a2a2a"/>';if(o.hook)s+='<path d="M'+(o.muscle==='MR'?x0-60:x0+60)+' '+(cy-70)+' l0 100 l10 0" stroke="#5a6a7a" stroke-width="4" fill="none"/>';if(o.suture)s+='<line x1="'+x0+'" y1="'+(cy-22)+'" x2="'+x0+'" y2="'+(cy+22)+'" stroke="#7b2cbf" stroke-width="3"/>';if(o.moved)s+='<line x1="'+(o.muscle==='MR'?x0-30:x0+30)+'" y1="'+(cy-30)+'" x2="'+(o.muscle==='MR'?x0-30:x0+30)+'" y2="'+(cy+30)+'" stroke="#2f6bff" stroke-width="3" stroke-dasharray="5 3"/>'}
-  if(o.label)s+='<text x="14" y="'+(H-12)+'" fill="#e8edf3" font-size="13">'+o.label+'</text>';return s+'</svg>'}
+ function frontEye(o){o=o||{};var W=480,H=320,cx=250,cy=160,k=12.2,LR=70;// px per mm; cornea 11.5 mm
+  var sd=3,R=function(){sd=(sd*9301+49297)%233280;return sd/233280};var id='fe'+Math.round(R()*1e6);
+  var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Surgeon’s view of the exposed eye"><defs><clipPath id="'+id+'"><path d="M8 '+(cy-6)+' C 90 22, 410 22, 472 '+(cy-6)+' C 410 300, 90 300, 8 '+(cy-6)+' Z"/></clipPath>'
+   +'<radialGradient id="'+id+'i"><stop offset=".3" stop-color="#3b2414"/><stop offset=".75" stop-color="#6a4426"/><stop offset="1" stop-color="#3f2716"/></radialGradient></defs>';
+  s+='<rect width="'+W+'" height="'+H+'" rx="12" fill="#0c0f14"/><g clip-path="url(#'+id+')"><rect width="'+W+'" height="'+H+'" fill="#f2ede4"/>';
+  // conjunctival vessels running towards the limbus
+  if(o.vessels!==0||o.ptery)for(var v=0;v<22;v++){var a=R()*6.283,r0=LR+20+R()*30,r1=200;s+='<path d="M'+(cx+Math.cos(a)*r1).toFixed(0)+' '+(cy+Math.sin(a)*r1*0.62).toFixed(0)+' Q'+(cx+Math.cos(a+0.2)*(r0+50)).toFixed(0)+' '+(cy+Math.sin(a+0.2)*(r0+50)*0.7).toFixed(0)+' '+(cx+Math.cos(a)*r0).toFixed(0)+' '+(cy+Math.sin(a)*r0*0.8).toFixed(0)+'" stroke="rgba(200,70,60,'+(0.25+R()*0.3).toFixed(2)+')" stroke-width="'+(0.8+R()*1.2).toFixed(1)+'" fill="none"/>'}
+  // extraocular muscle (nasal = left: medial rectus 5.5 mm from the limbus; lateral rectus 6.9 mm)
+  if(o.muscle){var MR=o.muscle==='MR',ins=(MR?5.5:6.9)*k,dir=MR?-1:1,back=o.moved?(MR?5:0)*k:0,res=o.muscle==='LR'&&/Reattached/.test(o.label||'');
+   var x0=cx+dir*(LR+ins+back),hw=5.2*k,vis=/incision|hook|Hook|Disinserted|Measured|Reattached|Locking|Sutures|Checked/.test(o.label||'')?1:0.45;
+   var x1=x0+dir*150;s+='<g opacity="'+vis+'"><path d="M'+x0+' '+(cy-hw)+' L'+x1+' '+(cy-hw-16)+' L'+x1+' '+(cy+hw+16)+' L'+x0+' '+(cy+hw)+' Z" fill="#b8574a"/>';
+   for(var f=0;f<12;f++){var yy=cy-hw+6+f*(2*hw-12)/11;s+='<line x1="'+(x0+dir*14)+'" y1="'+yy.toFixed(1)+'" x2="'+x1+'" y2="'+(yy+(yy-cy)*0.25).toFixed(1)+'" stroke="rgba(120,30,25,.45)" stroke-width="1.2"/>'}
+   s+='<rect x="'+(MR?x0-14:x0)+'" y="'+(cy-hw)+'" width="14" height="'+(2*hw)+'" fill="#efe2d6"/>';// tendon
+   if(res)for(var c=0;c<3;c++)s+='<line x1="'+(x0+dir*(20+c*4))+'" y1="'+(cy-hw+4)+'" x2="'+(x0+dir*(20+c*4))+'" y2="'+(cy+hw-4)+'" stroke="rgba(90,20,15,.5)" stroke-width="1.2"/>';s+='</g>';
+   if(o.moved&&MR)s+='<line x1="'+(cx-LR-ins)+'" y1="'+(cy-hw)+'" x2="'+(cx-LR-ins)+'" y2="'+(cy+hw)+'" stroke="#2f6bff" stroke-width="2" stroke-dasharray="5 4"/><text x="'+(cx-LR-ins+6)+'" y="'+(cy+hw+16)+'" font-size="11" fill="#1b3a6b">old insertion</text>';
+   if(/incision/.test(o.label||''))s+='<path d="M'+(cx+dir*(LR+6))+' '+(cy-hw-30)+' Q'+(cx+dir*(LR+2))+' '+cy+' '+(cx+dir*(LR+6))+' '+(cy+hw+30)+'" stroke="#8a2a2a" stroke-width="2" fill="none"/>';
+   if(o.hook){var hx=x0+dir*40;s+='<path d="M'+hx+' 10 L'+hx+' '+(cy+hw+6)+' q0 10 '+(-dir*10)+' 10" stroke="#55606c" stroke-width="4" fill="none" stroke-linecap="round"/>'}
+   if(o.suture){var sx=x0+dir*(res?40:6);[cy-hw+5,cy+hw-5].forEach(function(y){s+='<path d="M'+sx+' '+(y-6)+' l'+(dir*8)+' 6 l'+(-dir*8)+' 6" stroke="#7b2cbf" stroke-width="2.5" fill="none"/><path d="M'+sx+' '+y+' q'+(dir*30)+' '+(y<cy?-30:30)+' '+(dir*60)+' '+(y<cy?-40:40)+'" stroke="#7b2cbf" stroke-width="1.5" fill="none"/>'})}}
+  // cornea over iris
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+LR+'" fill="url(#'+id+'i)"/>';for(var a2=0;a2<6.283;a2+=0.12)s+='<line x1="'+(cx+Math.cos(a2)*26).toFixed(1)+'" y1="'+(cy+Math.sin(a2)*26).toFixed(1)+'" x2="'+(cx+Math.cos(a2)*67).toFixed(1)+'" y2="'+(cy+Math.sin(a2)*67).toFixed(1)+'" stroke="rgba(20,10,4,.3)" stroke-width="1"/>';
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="24" fill="#080808"/><circle cx="'+cx+'" cy="'+cy+'" r="'+LR+'" fill="rgba(220,235,245,.08)" stroke="rgba(160,175,190,.7)" stroke-width="2"/><ellipse cx="'+(cx+20)+'" cy="'+(cy-26)+'" rx="10" ry="6" fill="rgba(255,255,255,.85)"/>';
+  // pterygium: a fleshy vascular wing from the nasal conjunctiva onto the cornea, grey cap ahead of the head
+  if(o.ptery){var hx2=cx-LR+o.ptery,inf=o.ptery>40;s+='<path d="M'+(hx2-6)+' '+(cy-14)+' Q'+(hx2+8)+' '+cy+' '+(hx2-6)+' '+(cy+14)+'" stroke="rgba(190,200,205,.8)" stroke-width="7" fill="none"/>';
+   s+='<path d="M0 '+(cy-62)+' C 120 '+(cy-58)+', '+(hx2-40)+' '+(cy-22)+', '+hx2+' '+(cy-8)+' Q'+(hx2+8)+' '+cy+' '+hx2+' '+(cy+8)+' C '+(hx2-40)+' '+(cy+22)+', 120 '+(cy+58)+', 0 '+(cy+62)+' Z" fill="rgba(228,160,145,'+(inf?.92:.82)+')"/>';
+   for(var pv=0;pv<14;pv++){var yy2=cy-50+pv*7.5;s+='<path d="M0 '+yy2.toFixed(0)+' Q'+(hx2/2)+' '+(cy+(yy2-cy)*0.45).toFixed(0)+' '+(hx2-8)+' '+(cy+(yy2-cy)*0.12).toFixed(0)+'" stroke="rgba('+(inf?'180,30,25':'190,60,50')+','+(0.45+R()*0.3).toFixed(2)+')" stroke-width="'+(1+R()).toFixed(1)+'" fill="none"/>'}}
+  // bare sclera after excision (with small bleeding points), autograft, donor site
+  var bed='M40 '+(cy-36)+' C 110 '+(cy-30)+', '+(cx-LR-10)+' '+(cy-20)+', '+(cx-LR+2)+' '+(cy-16)+' L'+(cx-LR+2)+' '+(cy+16)+' C '+(cx-LR-10)+' '+(cy+20)+', 110 '+(cy+30)+', 40 '+(cy+36)+' Z';
+  if(o.bare){s+='<path d="'+bed+'" fill="#faf6ee" stroke="rgba(180,90,80,.6)" stroke-width="1.5"/>';for(var b=0;b<7;b++)s+='<circle cx="'+(70+R()*90).toFixed(0)+'" cy="'+(cy-18+R()*36).toFixed(0)+'" r="1.8" fill="rgba(180,30,20,.7)"/>';s+='<path d="M'+(cx-LR+4)+' '+(cy-12)+' Q'+(cx-LR+14)+' '+cy+' '+(cx-LR+4)+' '+(cy+12)+'" stroke="rgba(255,255,255,.5)" stroke-width="5" fill="none"/>'}
+  if(o.graft){s+='<path d="'+bed+'" fill="rgba(240,200,188,.88)" stroke="rgba(150,80,70,.8)" stroke-width="1.5"/>';for(var g=0;g<6;g++){var gx=50+g*((cx-LR-60)/5),gy=cy-30+Math.abs(g-2.5)*1.5;s+='<path d="M'+gx.toFixed(0)+' '+(gy-6).toFixed(0)+' l0 12" stroke="#1f3f8f" stroke-width="2"/><path d="M'+gx.toFixed(0)+' '+(2*cy-gy-6).toFixed(0)+' l0 12" stroke="#1f3f8f" stroke-width="2"/>'}}
+  if(o.donor)s+='<path d="M'+(cx+60)+' 44 C '+(cx+110)+' 40, '+(cx+150)+' 52, '+(cx+160)+' 70 C '+(cx+130)+' 84, '+(cx+90)+' 84, '+(cx+62)+' 78 Z" fill="#faf6ee" stroke="rgba(180,90,80,.6)" stroke-dasharray="4 3"/><text x="'+(cx+70)+'" y="100" fill="#1b3a6b" font-size="12" font-weight="700">donor site (superior)</text>';
+  s+='</g>';
+  // lids held open by a speculum
+  s+='<path d="M8 '+(cy-6)+' C 90 22, 410 22, 472 '+(cy-6)+'" stroke="#a9745a" stroke-width="10" fill="none"/><path d="M8 '+(cy-6)+' C 90 300, 410 300, 472 '+(cy-6)+'" stroke="#a9745a" stroke-width="10" fill="none"/>';
+  s+='<path d="M60 40 Q 40 20 20 30" stroke="#9aa6b2" stroke-width="4" fill="none"/><path d="M60 280 Q 40 300 20 290" stroke="#9aa6b2" stroke-width="4" fill="none"/>';
+  s+='<text x="20" y="22" fill="#c9d4e0" font-size="12">nasal</text><text x="'+(W-20)+'" y="22" text-anchor="end" fill="#c9d4e0" font-size="12">temporal</text>';
+  if(o.label)s+='<rect x="10" y="'+(H-28)+'" width="'+(o.label.length*7+14)+'" height="20" rx="4" fill="rgba(12,15,20,.8)"/><text x="17" y="'+(H-13)+'" fill="#e8edf3" font-size="13">'+o.label+'</text>';return s+'</svg>'}
  function corneaX(o){o=o||{};var W=480,H=260,s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Section through the cornea"><rect width="'+W+'" height="'+H+'" rx="12" fill="#0c0f14"/>';
   s+='<path d="M30 200 Q240 20 450 200" stroke="rgba(170,210,240,'+(o.oedema?'.95':'.6')+')" stroke-width="'+(o.oedema?34:26)+'" fill="none"/>';
   if(o.dm!==0)s+='<path d="M48 214 Q240 50 432 214" stroke="#f2c14e" stroke-width="2" fill="none"'+(o.dm==='strip'?' stroke-dasharray="3 10"':'')+'/>';
@@ -1177,6 +1417,237 @@ var SURGSIM=(function(){
    steps:[{s:'Measure and secure behind the resection',q:'In a resection, where do you place the locking sutures?',o:['At the measured distance behind the insertion (the amount to be resected), then excise the segment in front','At the insertion, as in a recession','On the sclera only','In the belly at random'],a:0,e:'A resection shortens the muscle: the sutures go behind the segment you remove.'},
     {s:'Reattach at the original insertion',q:'Where does the shortened muscle go?',o:['Back to its original insertion','5 mm behind the insertion','To the limbus','To the superior rectus'],a:0,e:'Reattaching at the insertion tightens the muscle and strengthens its action.'}]}];
   proc(root,{cases:C,fig:function(ci,si){var f=C[ci].f;return f[Math.min(si,f.length-1)]},note:'Original drawings; front view; not to scale. Use your own dosage table: see the strabismus surgery calculator.'})};
+
+ /* ---------- Hands-on step runner (shared by the phakic IOL and corneal refractive simulators) ---------- */
+ function taskSim(root,cfg){css();
+  var W=cfg.W||600,H=cfg.H||420;var top=el('div',{'class':'ss-row',style:'margin-bottom:8px'});root.appendChild(top);
+  var wrap=el('div',{'class':'ss'});root.appendChild(wrap);var g=el('div',{'class':'ss-wrap'});wrap.appendChild(g);
+  var left=el('div');g.appendChild(left);var cv=canvas(left,W,H);var cap=el('p',{'class':'ss-meta'},cfg.note||'');left.appendChild(cap);
+  var pan=el('div',{'class':'ss-panel'});g.appendChild(pan);var quizBox=el('div',{style:'display:none'});root.appendChild(quizBox);
+  var st=null,keys=Object.keys(cfg.procs);
+  keys.forEach(function(k){var b=el('button',{'class':'ss-b',type:'button'},cfg.procs[k].name);b.onclick=function(){start(k)};top.appendChild(b)});
+  if(cfg.quiz){var qb=el('button',{'class':'ss-b',type:'button'},cfg.quizName||'Complications and tips');qb.onclick=function(){wrap.style.display='none';quizBox.style.display='';quizBox.innerHTML='';[].forEach.call(top.children,function(b){b.setAttribute('aria-pressed',b===qb?'true':'false')});quiz(quizBox,cfg.quiz,cfg.quizName||'Complications and tips')};top.appendChild(qb)}
+  function start(k){wrap.style.display='';quizBox.style.display='none';var P=cfg.procs[k];st={k:k,P:P,i:0,err:0,t:0,msg:'',cls:'info',drag:null,anim:null,done:false,f:{}};if(P.init)P.init(st);
+   [].forEach.call(top.children,function(b,i){b.setAttribute('aria-pressed',keys[i]===k?'true':'false')});enter();panel()}
+  function step(){return st.P.steps[st.i]}
+  function enter(){var s=step();if(s&&s.enter)s.enter(st)}
+  function say(t,c){st.msg=t;st.cls=c||'info'}
+  function next(){st.i++;st.drag=null;if(st.i>=st.P.steps.length){st.done=true}else enter();panel()}
+  function bad(t){st.err++;say(t,'no');panel()}
+  st={};var api={say:say,next:next,bad:bad,panel:function(){panel()}};
+  function panel(){var P=st.P;pan.innerHTML='<div class="ss-case">'+P.intro+'</div>';
+   if(st.done){pan.appendChild(el('div',{'class':'ss-fb '+(st.err?'warn':'ok')},'<b>Procedure complete.</b> '+(st.err?st.err+' error'+(st.err>1?'s':'')+' on the way; read the notes and repeat.':'No errors.')+(P.tips?'<br><b>Tips:</b><ul style="margin:4px 0 0 18px">'+P.tips.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul>':'')));
+    var r=el('button',{'class':'ss-b pri',type:'button'},'Repeat');r.onclick=function(){start(st.k)};pan.appendChild(r);progress();return}
+   var s=step();pan.appendChild(el('div',{'class':'ss-meta'},'Step '+(st.i+1)+' of '+P.steps.length+(st.err?' · errors so far: '+st.err:'')));
+   pan.appendChild(el('p',{'class':'ss-h'},s.t));if(s.hint)pan.appendChild(el('p',{style:'font-size:14.5px;margin:0 0 6px'},s.hint));
+   if(s.kind==='choice'){var o=el('div',{'class':'ss-opts'});pan.appendChild(o);var n=s.o.length,ord=s.o.map(function(_,k){return k}).filter(function(k){return k!==s.a});ord.splice(1+((st.i*2+keys.indexOf(st.k))%(n-1)),0,s.a);
+    ord.forEach(function(k){var b=el('button',{'class':'ss-opt',type:'button'},s.o[k]);b.onclick=function(){if(k===s.a){say('<b>Correct.</b> '+s.e,'ok');if(s.after)s.after(st);next()}else{b.disabled=true;bad('<b>Not this.</b> '+((s.w&&s.w[k])||'Think about safety at this stage and choose again.'))}};o.appendChild(b)})}
+   if(s.btns){var r2=el('div',{'class':'ss-row'});s.btns(st).forEach(function(b){if(!b)return;if(b.range){var lab=el('label',null,b.l);r2.appendChild(lab);var inp=el('input',{type:'range',min:b.min,max:b.max,step:b.step,value:b.v(st),'aria-label':b.l});var out=el('span',{'class':'ss-meta'},b.fmt(b.v(st)));inp.oninput=function(){b.set(st,+inp.value);out.textContent=b.fmt(+inp.value)};r2.appendChild(inp);r2.appendChild(out);return}
+     var e=el('button',{'class':'ss-b'+(b.pri?' pri':''),type:'button','aria-pressed':b.on?'true':'false'},b.t);if(b.dis)e.disabled=true;e.onclick=function(){var res=b.f(st,api);if(res!==false)panel()};r2.appendChild(e)});pan.appendChild(r2)}
+   if(st.msg)pan.appendChild(el('div',{'class':'ss-fb '+st.cls,'aria-live':'polite'},st.msg));progress()}
+  function progress(){var P=st.P;pan.appendChild(el('ol',{'class':'ss-steps',style:'margin-top:10px'},P.steps.map(function(s,k){return '<li class="'+(k<st.i||st.done?'':'todo')+'">'+(k<st.i||st.done?s.s:(k===st.i?'<b>?</b>':'&nbsp;'))+'</li>'}).join('')))}
+  function P2(e){return ptr(cv,e)}
+  function down(e){if(!st||st.done)return;var s=step(),p=P2(e);if(!s)return;
+   if(s.kind==='click'){var r=s.hit(p,st,api);if(r==='ok'){if(s.ok)say(s.ok(st),'ok');if(s.complete(st))next();else panel()}else if(r){bad(r)}if(e.cancelable)e.preventDefault();return}
+   if(s.kind==='drag'){if(s.start(p,st)){st.drag={p0:p,p:p,t0:st.t,last:st.t,pause:0,path:[p]};if(e.cancelable)e.preventDefault()}else if(s.startBad){bad(s.startBad(p,st))}}}
+  function move(e){if(!st||!st.drag)return;var s=step(),p=P2(e);var d=st.drag;var gap=st.t-d.last;if(gap>d.pause)d.pause=gap;d.last=st.t;d.p=p;d.path.push(p);if(s.move)s.move(p,st);if(e.cancelable)e.preventDefault()}
+  function up(){if(!st||!st.drag)return;var s=step();var r=s.end(st,api);st.drag=null;if(r==='ok'){if(s.ok)say(s.ok(st),'ok');next()}else if(r){bad(r)}else panel()}
+  cv.c.addEventListener('mousedown',down);cv.c.addEventListener('mousemove',move);window.addEventListener('mouseup',up);
+  cv.c.addEventListener('touchstart',down,{passive:false});cv.c.addEventListener('touchmove',move,{passive:false});cv.c.addEventListener('touchend',up);
+  var last=0;function loop(ts){var dt=last?Math.min(0.1,(ts-last)/1000):0;last=ts;if(st&&st.P){st.t+=dt;var s=step();if(s&&s.tick&&s.tick(st,dt,api))panel();if(root.isConnected){cv.x.clearRect(0,0,W,H);st.P.draw(cv.x,st,W,H)}}requestAnimationFrame(loop)}
+  start(keys[0]);requestAnimationFrame(loop)}
+ function sLabel(x,t,px,py,al){x.save();x.font='12px sans-serif';x.textAlign=al||'left';x.lineWidth=3;x.strokeStyle='rgba(0,0,0,.75)';x.strokeText(t,px,py);x.fillStyle='#f2f5f9';x.fillText(t,px,py);x.restore()}
+ /* ---------- Phakic IOL implantation ---------- */
+ M.phakic=function(root){
+  var CX=300,CY=205,K=25,LR=150;// 1 mm = 25 px; limbus radius 6 mm
+  var LENS={icl:{name:'ICL (EVO / EVO+)',len:12.6,w:7,optic:5.5,feet:4,port:true,mat:'Collamer (collagen copolymer), plate haptic, central port 0.36 mm',sizes:'12.1, 12.6, 13.2, 13.7 mm',marks:'two orientation marks on the leading right and trailing left footplates'},
+   ipcl:{name:'IPCL',len:12.75,w:7,optic:5.5,feet:6,port:true,mat:'hydrophilic acrylic, plate haptic with six points of contact, central hole',sizes:'11.0 to 14.0 mm in 0.25 mm steps',marks:'the manufacturer’s orientation marks (check the package insert)'},
+   eye:{name:'Eyecryl Phakic',len:12.5,w:7,optic:5.2,feet:4,port:true,mat:'hydrophilic acrylic, plate haptic, central hole',sizes:'12.0 to 13.5 mm in 0.5 mm steps (check the current range)',marks:'the manufacturer’s orientation marks (check the package insert)'}};
+  function eyeBase(x,W,H,pup){x.fillStyle='#0b0d10';x.fillRect(0,0,W,H);var sg=x.createRadialGradient(CX,CY,LR,CX,CY,280);sg.addColorStop(0,'#f1ebe2');sg.addColorStop(1,'#d9cfc2');x.fillStyle=sg;x.beginPath();x.arc(CX,CY,270,0,6.283);x.fill();
+   x.strokeStyle='rgba(190,60,60,.35)';x.lineWidth=1.2;for(var v=0;v<26;v++){var a=v/26*6.283;x.beginPath();x.moveTo(CX+Math.cos(a)*265,CY+Math.sin(a)*265);x.quadraticCurveTo(CX+Math.cos(a+0.1)*210,CY+Math.sin(a+0.1)*210,CX+Math.cos(a)*LR*1.05,CY+Math.sin(a)*LR*1.05);x.stroke()}
+   x.fillStyle='#120a06';x.beginPath();x.arc(CX,CY,LR,0,6.283);x.fill();return pup||70}
+  function iris(x,pup,col){x.save();x.beginPath();x.arc(CX,CY,LR,0,6.283);x.arc(CX,CY,pup,6.283,0,true);x.clip();var g=x.createRadialGradient(CX,CY,pup,CX,CY,LR);g.addColorStop(0,col||'#6b4325');g.addColorStop(1,'#3d2414');x.fillStyle=g;x.fillRect(CX-LR,CY-LR,2*LR,2*LR);
+   x.strokeStyle='rgba(20,10,4,.35)';x.lineWidth=1;for(var k=0;k<60;k++){var a=k/60*6.283;x.beginPath();x.moveTo(CX+Math.cos(a)*pup,CY+Math.sin(a)*pup);x.lineTo(CX+Math.cos(a)*LR,CY+Math.sin(a)*LR);x.stroke()}x.restore();
+   x.strokeStyle='rgba(255,255,255,.18)';x.lineWidth=2;x.beginPath();x.arc(CX,CY,LR,0,6.283);x.stroke()}
+  function inc(x,w,sup){var c=sup?-Math.PI/2:Math.PI;x.strokeStyle='rgba(120,40,30,.9)';x.lineWidth=4;x.beginPath();x.arc(CX,CY,LR+4,c-w/2,c+w/2);x.stroke();if(sup)sLabel(x,'superior tunnel incision',CX-60,CY-LR-14);else sLabel(x,'main incision (temporal)',CX-LR-120,CY-34)}
+  function pcLens(x,st,alpha){var L=st.L,f=st.f,sc=f.scale==null?1:f.scale,rot=(f.rot||0)*Math.PI/180;x.save();x.translate(CX+(f.dx||0),CY);x.rotate(rot);x.scale(sc,sc);x.globalAlpha=alpha;
+   var hl=L.len*K/2,hw=L.w*K/2;x.fillStyle='rgba(215,235,250,.28)';x.strokeStyle='rgba(235,245,255,.85)';x.lineWidth=1.6;
+   x.beginPath();x.moveTo(-hl+18,-hw);x.lineTo(hl-18,-hw);x.quadraticCurveTo(hl,-hw,hl,-hw+18);x.lineTo(hl,hw-18);x.quadraticCurveTo(hl,hw,hl-18,hw);x.lineTo(-hl+18,hw);x.quadraticCurveTo(-hl,hw,-hl,hw-18);x.lineTo(-hl,-hw+18);x.quadraticCurveTo(-hl,-hw,-hl+18,-hw);x.closePath();x.fill();x.stroke();
+   x.beginPath();x.arc(0,0,L.optic*K/2,0,6.283);x.stroke();if(L.port){x.beginPath();x.arc(0,0,3,0,6.283);x.stroke()}
+   var fl=st.f.flip?-1:1;x.fillStyle='rgba(255,230,120,.95)';// orientation marks: leading right (+x,+y?) and trailing left as seen by the surgeon
+   [[hl-14,-hw+12*fl],[-hl+14,hw-12*fl]].forEach(function(m){x.beginPath();x.arc(m[0],m[1],4,0,6.283);x.fill()});
+   if(st.toric){x.strokeStyle='rgba(255,255,255,.9)';x.lineWidth=2;[-1,1].forEach(function(s){x.beginPath();x.moveTo(s*(L.optic*K/2+4),0);x.lineTo(s*(L.optic*K/2+16),0);x.stroke()})}
+   x.restore()}
+  function feet(st){var L=st.L,f=st.f,rot=(f.rot||0)*Math.PI/180,hl=L.len*K/2-10,hw=L.w*K/2-10,pts=L.feet===6?[[hl,-hw],[hl,hw],[-hl,-hw],[-hl,hw],[0,-hw-4],[0,hw+4]]:[[hl,-hw],[hl,hw],[-hl,-hw],[-hl,hw]];
+   return pts.map(function(q){return {x:CX+q[0]*Math.cos(rot)-q[1]*Math.sin(rot),y:CY+q[0]*Math.sin(rot)+q[1]*Math.cos(rot)}})}
+  function drawPC(x,st,W,H){var f=st.f,pup=eyeBase(x,W,H,f.miosis?40:70);
+   x.fillStyle='rgba(200,180,150,.12)';x.beginPath();x.arc(CX,CY,pup,0,6.283);x.fill();
+   var shown=f.phase>=1;if(shown&&f.tucked){pcLens(x,st,0.95)}
+   iris(x,pup);
+   if(shown){if(!f.tucked){pcLens(x,st,0.95)}else{var ft=feet(st);ft.forEach(function(q,k){if(!f.tuck[k]){x.save();x.globalAlpha=0.95;x.fillStyle='rgba(215,235,250,.5)';x.beginPath();x.arc(q.x,q.y,10,0,6.283);x.fill();x.restore()}})
+     x.save();x.beginPath();x.arc(CX,CY,pup,0,6.283);x.clip();pcLens(x,st,0.95);x.restore();
+     feet(st).forEach(function(q,k){if(!f.tuck[k]){x.fillStyle='rgba(215,235,250,.55)';x.strokeStyle='rgba(255,255,255,.9)';x.beginPath();x.arc(q.x,q.y,11,0,6.283);x.fill();x.stroke()}})}}
+   if(f.phase===0.5){var pr=Math.min(1,f.inj||0);x.save();x.translate(CX-LR+10+pr*130,CY);x.fillStyle='rgba(215,235,250,.5)';x.strokeStyle='rgba(255,255,255,.8)';x.beginPath();x.ellipse(0,0,20+pr*120,8+pr*60,0,0,6.283);x.fill();x.stroke();x.restore()}
+   inc(x,0.5);if(st.toric&&f.phase>=1){x.strokeStyle='rgba(120,220,255,.9)';x.setLineDash([6,5]);x.lineWidth=2;var a=st.axis*Math.PI/180;x.beginPath();x.moveTo(CX-Math.cos(a)*195,CY+Math.sin(a)*195);x.lineTo(CX+Math.cos(a)*195,CY-Math.sin(a)*195);x.stroke();x.setLineDash([]);sLabel(x,'planned axis '+st.axis+'°',CX+Math.cos(a)*150-30,CY-Math.sin(a)*150-12)}
+   if(f.cart){x.fillStyle='rgba(200,210,220,.95)';x.fillRect(CX-LR-110,CY-7,110,14);sLabel(x,'cartridge',CX-LR-100,CY+26)}
+   sLabel(x,'Surgeon’s view, right eye; 1 mm ≈ '+K+' px; original drawing',12,20);if(f.view)sLabel(x,f.view,12,H-12)}
+  function vaultFig(x,st,W,H){var v=st.f.vault;x.fillStyle='#0b0d10';x.fillRect(0,0,W,H);sLabel(x,'Anterior segment OCT (cross-section, original drawing): vault = gap between the back of the phakic lens and the front of the natural lens',12,20);
+   var yC=120,s=0.18;x.strokeStyle='#cfd8e3';x.lineWidth=3;x.beginPath();x.ellipse(300,yC+260,330,250,0,Math.PI*1.2,Math.PI*1.8);x.stroke();
+   var lensTop=yC+250;x.fillStyle='rgba(200,200,190,.35)';x.beginPath();x.ellipse(300,lensTop+80,170,80,0,0,6.283);x.fill();x.strokeStyle='rgba(230,230,220,.9)';x.lineWidth=2;x.stroke();
+   x.fillStyle='rgba(140,90,60,.8)';x.fillRect(60,lensTop-40,140,10);x.fillRect(400,lensTop-40,140,10);
+   var pl=lensTop-v*s;x.strokeStyle='rgba(120,220,255,.95)';x.lineWidth=4;x.beginPath();x.moveTo(120,lensTop+8);x.quadraticCurveTo(300,pl-30,480,lensTop+8);x.stroke();
+   x.strokeStyle='rgba(255,220,120,.9)';x.lineWidth=1;x.beginPath();x.moveTo(300,pl-14);x.lineTo(300,lensTop);x.stroke();sLabel(x,'vault',306,(pl+lensTop)/2);
+   var ang=st.f.angle;sLabel(x,'Angle: '+ang,12,H-36);sLabel(x,'Measure on the OCT and grade it.',12,H-12)}
+  var VC=[{v:520,a:'open, grade 3–4',g:0},{v:120,a:'open',g:1},{v:1350,a:'narrow; iris pushed forward',g:2},{v:640,a:'open',g:0},{v:210,a:'open',g:1},{v:980,a:'mildly narrowed',g:2}];
+  function pcSteps(key){var L=LENS[key];return [
+   {s:'Patient selection confirmed',kind:'choice',t:'Before the day of surgery, which set of findings makes this eye suitable?',o:['Stable refraction, anterior chamber depth (endothelium to lens) at or above the minimum for the lens (about 2.8–3.0 mm), endothelial count above the age-related minimum, open angle, no cataract or uveitis','Any myope over 18 who dislikes glasses','An eye with early cataract and a shallow chamber','An eye with a narrow angle if the cornea is thin'],a:0,e:'For the EVO ICL, labelling sets minimum endothelial counts by age and ACD; sizes come from white-to-white (or sulcus-to-sulcus) and ACD. Confirm with the manufacturer’s calculator.'},
+   {s:'Pupil dilated, lens loaded',kind:'choice',t:'How is the '+L.name+' loaded into the cartridge?',o:['Right way up, checking '+L.marks+', with the lens bathed in viscoelastic or saline and no twist','Upside down, so it flips into place in the eye','Dry, to stop it slipping','Folded with the optic creased'],a:0,e:'A lens loaded upside down unfolds upside down and must be removed or flipped. '+L.name+': '+L.mat+'; sizes '+L.sizes+'.',after:function(st){st.f.cart=true;st.f.view='Pupil dilated; anterior chamber filled with cohesive viscoelastic'}},
+   {s:'Injected and unfolded',kind:'act',t:'Inject the lens through the main incision.',hint:'Set a slow, steady injection speed, then press Inject. Watch it unfold.',
+    btns:function(st){return [{range:1,l:'Speed',min:1,max:10,step:1,v:function(s){return s.f.spd||4},set:function(s,v){s.f.spd=v},fmt:function(v){return v<=4?'slow':(v<=7?'medium':'fast')}},{t:'Inject',pri:1,dis:st.f.phase>=0.5,f:function(s,api){s.f.phase=0.5;s.f.inj=0;s.f.flip=(s.f.spd||4)>7;s.f.cart=false;api.say('Injecting…')}}]},
+    tick:function(st,dt,api){if(st.f.phase!==0.5)return;st.f.inj+=dt*0.6;if(st.f.inj>=1){st.f.phase=1;st.f.scale=1;st.f.tucked=false;if(st.f.flip){api.say('The lens shot in fast and opened with a twist. Check the marks!','warn')}else api.say('The lens unfolded slowly in the anterior chamber, in front of the iris.','ok');api.next();return true}}},
+   {s:'Orientation checked',kind:'act',t:'Is the lens the right way up?',hint:'Look at the yellow orientation marks. Right way up: '+L.marks+' (as you look from above).',
+    btns:function(st){return [{t:'Right way up',f:function(s,api){if(s.f.flip){api.bad('No: the marks are on the leading left and trailing right footplates, so it is upside down. An upside-down lens vaults badly and must be removed and reloaded.');s.f.flip=false;s.f.view='Lens removed, reloaded and re-injected the right way up';return}api.say('<b>Correct.</b> Marks on the leading right and trailing left.','ok');api.next();return false}},
+     {t:'Upside down',f:function(s,api){if(!s.f.flip){api.bad('Look again: the marks are on the leading right and trailing left footplates. It is the right way up.');return}s.f.flip=false;s.f.view='Lens removed, reloaded and re-injected the right way up';api.say('<b>Correct.</b> It was upside down; it has been removed, reloaded and re-injected the right way up.','ok');api.next();return false}}]}},
+   {s:'Footplates under the iris',kind:'click',t:'Tuck each footplate under the iris.',hint:'Click each footplate with the manipulator (one at a time). Never press on the optic: it can touch the natural lens and cause a cataract.',
+    enter:function(st){st.f.tucked=true;st.f.tuck=feet(st).map(function(){return false})},
+    hit:function(p,st){var d=Math.hypot(p.x-CX-(st.f.dx||0),p.y-CY);if(d<st.L.optic*K/2+8)return 'Do not touch the optic: pressure on the centre of the lens can damage the natural lens. Work on the footplates at the edges.';var ft=feet(st),hit=-1;ft.forEach(function(q,k){if(Math.hypot(p.x-q.x,p.y-q.y)<22)hit=k});if(hit<0)return null;if(st.f.tuck[hit])return null;st.f.tuck[hit]=true;return 'ok'},
+    ok:function(st){var n=st.f.tuck.filter(Boolean).length;return n+' of '+st.f.tuck.length+' footplates under the iris.'},complete:function(st){return st.f.tuck.every(Boolean)}},
+   {s:'Toric axis aligned',kind:'drag',t:'Toric lens: rotate it to the planned axis.',hint:'Drag around the lens to rotate it until the white marks lie on the blue dashed line (within 5°). Rotate gently with the footplates under the iris.',
+    enter:function(st){if(!st.toric){st.f.skipT=true}},
+    start:function(p,st){if(!st.toric)return false;st.f.a0=Math.atan2(-(p.y-CY),p.x-CX)*180/Math.PI;st.f.r0=st.f.rot;return true},
+    move:function(p,st){var a=Math.atan2(-(p.y-CY),p.x-CX)*180/Math.PI;st.f.rot=st.f.r0-(a-st.f.a0)},
+    end:function(st){var d=((-st.f.rot-st.axis)%180+270)%180-90;return Math.abs(d)<=5?'ok':null},ok:function(){return 'Aligned within 5°.'},
+    tick:function(st,dt,api){if(!st.toric&&st.f.skipT){st.f.skipT=false;api.say('Spherical lens: no rotation needed.','ok');api.next();return true}}},
+   {s:'Viscoelastic removed; port checked',kind:'choice',t:'Before closing, what about the viscoelastic and an iridotomy?',o:['Remove all the viscoelastic (including behind the lens); with a central-port or central-hole design a peripheral iridotomy is usually not needed','Leave viscoelastic in to keep the chamber deep','Always do two surgical iridectomies even with a central port','Skip checking the pressure'],a:0,e:'Retained viscoelastic causes pressure spikes in the first hours. Central-port lenses (EVO ICL, IPCL and Eyecryl designs with a central hole) were designed to avoid the need for a preoperative iridotomy; older ICLs without a port needed one.',after:function(st){st.f.view='Chamber washed; pupil constricted; wounds hydrated'}},
+   {s:'Vault graded',kind:'act',t:'Two hours and one week after surgery: grade the vault.',hint:'Ideal vault is about 250–750 µm (one guide: about 0.5–1.5 times the central corneal thickness).',enter:function(st){var c=VC[(st.k.length+st.i)%VC.length];st.f.vault=c.v;st.f.angle=c.a;st.f.g=c.g;st.f.view='';st.fig='vault'},
+    btns:function(st){return [['Low (under about 250 µm)',1],['Ideal (about 250–750 µm)',0],['High (over about 750–1000 µm)',2]].map(function(o){return {t:o[0],f:function(s,api){if(o[1]!==s.f.g){api.bad('Measure again: the vault here is about '+s.f.vault+' µm.');return}
+      var m=['Ideal: routine follow-up of vault, pressure, endothelium and lens.','Low vault: watch for anterior subcapsular cataract (less of a problem with central-port designs); if very low or the lens is opacifying, exchange for a larger size.','High vault with a narrowed angle: check pressure and angle; observe if stable, or rotate the lens vertically/obliquely or exchange for a smaller size if the angle closes or pressure rises.'][o[1]];api.say('<b>Correct.</b> '+m,'ok');api.next();return false}}})}}]}
+  var IC=[{s:'Patient selected',kind:'choice',t:'Which eye suits an iris-claw (Artisan/Verisyse) lens?',o:['Anterior chamber depth (epithelium to lens) of at least about 3.2 mm, healthy endothelium, a round, reactive pupil and a normal iris; stable myopia (or hyperopia/toric models)','A shallow chamber with a peaked pupil','Any eye with endothelial cells under 2000','An eye with chronic uveitis'],a:0,e:'The lens has a fixed overall length of 8.5 mm with a 5 or 6 mm optic, so no sizing is needed; the chamber depth and endothelium matter most.'},
+   {s:'Pupil constricted',kind:'choice',t:'How do you prepare the pupil?',o:['Constrict it (pilocarpine) to protect the natural lens and give an iris surface for enclavation','Dilate it fully','Leave it as it is','Constrict one eye and dilate the other'],a:0,e:'The opposite of a posterior chamber phakic lens, which needs a dilated pupil.',after:function(st){st.f.miosis=true}},
+   {s:'Incisions made',kind:'choice',t:'Incisions for the rigid PMMA lens?',o:['A superior corneoscleral or corneal tunnel of about 5.2–6.2 mm (for the 5 or 6 mm optic) and two side ports aimed at the enclavation sites','A 2.2 mm clear corneal incision only','No side ports','A single paracentesis'],a:0,e:'The foldable Artiflex/Veriflex goes through a smaller (about 3.2 mm) incision. Close the large wound with sutures.'},
+   {s:'Lens inserted and centred',kind:'act',t:'Insert the lens and rotate it so the claws lie horizontally at 3 and 9 o’clock.',btns:function(st){return [{t:'Insert and rotate',pri:1,f:function(s,api){s.f.claw=true;s.f.enc=[false,false];api.say('Lens in the chamber, centred over the pupil, claws at 3 and 9 o’clock.','ok');api.next();return false}}]}},
+   {s:'Iris enclavated',kind:'click',t:'Enclavate the iris into each claw.',hint:'Click the mid-peripheral iris just beside each claw (not at the pupil edge and not at the root).',
+    hit:function(p,st){var r=Math.hypot(p.x-CX,p.y-CY),a=Math.atan2(p.y-CY,p.x-CX);var side=Math.cos(a)>0?0:1;if(Math.abs(Math.sin(a))>0.4)return null;if(r<62)return 'Too close to the pupil edge: enclavating there distorts the pupil and the claw can slip.';if(r>128)return 'Too peripheral: the iris root bleeds and is thin; use the mid-periphery.';if(st.f.enc[side])return null;st.f.enc[side]=true;return 'ok'},
+    ok:function(st){return st.f.enc.filter(Boolean).length+' of 2 claws enclavated.'},complete:function(st){return st.f.enc.every(Boolean)}},
+   {s:'Iridotomy and closure',kind:'choice',t:'What completes the operation?',o:['A peripheral iridectomy or iridotomy (to prevent pupil block), remove the viscoelastic, suture the wound and check centration','No iridotomy is needed for an iris-claw lens','Leave the viscoelastic','Leave the wound unsutured'],a:0,e:'Long term: monitor the endothelium (lens-endothelium distance), the pupil and claw fixation; disenclavation after trauma needs re-enclavation.'}];
+  function drawIC(x,st,W,H){var f=st.f,pup=eyeBase(x,W,H,f.miosis?42:70);iris(x,pup);inc(x,0.9,true);
+   if(f.claw){x.save();x.fillStyle='rgba(215,235,250,.3)';x.strokeStyle='rgba(235,245,255,.9)';x.lineWidth=1.8;x.beginPath();x.arc(CX,CY,3*K,0,6.283);x.fill();x.stroke();
+    [-1,1].forEach(function(s,k){var cx=CX+s*3.9*K;x.beginPath();x.moveTo(CX+s*3*K,CY-18);x.quadraticCurveTo(cx,CY-26,cx+s*10,CY-6);x.lineTo(cx+s*10,CY+6);x.quadraticCurveTo(cx,CY+26,CX+s*3*K,CY+18);x.stroke();
+     if(f.enc&&f.enc[k]){x.fillStyle='rgba(120,75,45,1)';x.strokeStyle='rgba(60,35,20,1)';x.lineWidth=1.5;x.beginPath();x.ellipse(cx+s*4,CY,10,7,0,0,6.283);x.fill();x.stroke();x.strokeStyle='rgba(235,245,255,.9)';x.lineWidth=1.8}});x.restore()}
+   sLabel(x,'Surgeon’s view; iris-claw lens (8.5 mm long, 6 mm optic); original drawing',12,20)}
+  var Q=[{q:'Six hours after an ICL, pressure is 42 mmHg and the chamber is deep with a central-port lens. Most likely cause?',o:['Retained viscoelastic','Pupil block','Malignant glaucoma','Steroid response'],a:0,e:'Early spikes are usually from viscoelastic; release fluid from the side port and give pressure-lowering drugs. Pupil block is rare with a central port.'},
+   {q:'A lens without a central port and no iridotomy: the iris bulges forward and the chamber is shallow peripherally on day 1. Cause and treatment?',o:['Pupil block: laser or surgical iridotomy','Retained viscoelastic: wait','Low vault: exchange','Normal'],a:0,e:'This is why port-less designs and iris-claw lenses need an iridotomy.'},
+   {q:'Vault 80 µm at 1 month with a new anterior subcapsular opacity in line with the lens.',o:['Exchange for a larger size (or remove and consider lens surgery if the cataract is significant)','Observe for 10 years','Rotate the lens 180°','Laser iridotomy'],a:0,e:'Low vault with lens opacity is an indication to act.'},
+   {q:'Toric phakic lens: 25° off axis on day 1 with residual astigmatism.',o:['Rotate it back to the planned axis early','Leave it','Exchange for a spherical lens','Give glasses for life'],a:0,e:'Check the vault too: misalignment with low vault suggests undersizing (exchange for a larger lens); otherwise realign.'},
+   {q:'Iris-claw lens: one claw has come free after a blow to the eye.',o:['Re-enclavate the iris into the claw surgically','Observe','Laser the claw','Give steroid drops only'],a:0,e:'A dislocated rigid lens can damage the endothelium.'},
+   {q:'Which test must be repeated regularly for life after a phakic lens?',o:['Endothelial cell count (specular microscopy), with vault or lens–endothelium distance, pressure and lens clarity','Schirmer test','Colour vision','Corneal sensation'],a:0,e:'Explant if there is progressive endothelial loss.'}];
+  var procs={};
+  ['icl','ipcl','eye'].forEach(function(k){[false,true].forEach(function(tor){procs[k+(tor?'t':'')]={name:LENS[k].name+(tor?' toric':''),intro:'<b>'+LENS[k].name+(tor?' toric':'')+'.</b> '+LENS[k].mat+'. Sizes: '+LENS[k].sizes+'. Myope, −9.00 D'+(tor?' with 2.50 D of astigmatism (planned axis 15°)':'')+'; temporal approach.',
+    init:function(st){st.L=LENS[k];st.toric=tor;st.axis=15;st.f.rot=tor?-40:0;st.f.phase=0;st.f.tuck=[]},steps:pcSteps(k),draw:function(x,st,W,H){if(st.fig==='vault')vaultFig(x,st,W,H);else drawPC(x,st,W,H)},
+    tips:['Size from white-to-white (or sulcus-to-sulcus) and ACD with the manufacturer’s calculator; check the result against your own vault outcomes.','Load carefully and inject slowly: most upside-down lenses come from fast injection.','Never press on the optic; work on the footplates.','Remove all viscoelastic; check the pressure at 1–3 hours.','Follow the vault, pressure, lens and endothelium for life.']}})});
+  procs.artisan={name:'Iris-claw (Artisan/Verisyse)',intro:'<b>Iris-claw lens.</b> One-piece PMMA, fixed 8.5 mm length, 5 or 6 mm optic; enclavated on the mid-peripheral iris. Myope, −14.00 D.',init:function(st){st.f={}},steps:IC,draw:drawIC,
+   tips:['No sizing needed, but the anterior chamber must be deep enough.','Constrict the pupil before insertion.','Enclavate mid-peripheral iris symmetrically so the optic is centred.','Do a peripheral iridotomy and suture the large wound.','Monitor the endothelium for life.']};
+  taskSim(root,{procs:procs,quiz:Q,quizName:'Complications quiz',note:'Choose a lens at the top; each has its own steps. A teaching model: original drawings; sizes and features summarised from published data and labelling (check the current package insert).'})};
+
+ /* ---------- Corneal refractive surgery: LASIK (microkeratome or femtosecond), PRK, SMILE, SILK ---------- */
+ M.kerato=function(root){
+  var CX=230,CY=200,K=24,CR=138,OZ=6.5,CCT=540,SE=-5,DEPTH=Math.round(Math.abs(SE)*OZ*OZ/3);
+  function grid(r){var g=[];for(var x=-r;x<=r;x+=12)for(var y=-r;y<=r;y+=12)if(x*x+y*y<=r*r)g.push({x:x,y:y,c:false});return g}
+  function cover(st,key,p,rad){var G=st.f[key];if(!G)return;G.forEach(function(q){if(!q.c&&Math.hypot(CX+q.x-p.x,CY+q.y-p.y)<rad)q.c=true})}
+  function coverSeg(st,key,p,rad){var d=st.drag,a=d&&d.path.length>1?d.path[d.path.length-2]:p,n=Math.max(1,Math.ceil(Math.hypot(p.x-a.x,p.y-a.y)/6));for(var i=0;i<=n;i++)cover(st,key,{x:a.x+(p.x-a.x)*i/n,y:a.y+(p.y-a.y)*i/n},rad)}
+  function frac(st,key){var G=st.f[key];return G.filter(function(q){return q.c}).length/G.length}
+  function eye(x,st,W,H){x.fillStyle='#0b0d10';x.fillRect(0,0,W,H);var sg=x.createRadialGradient(CX,CY,CR,CX,CY,195);sg.addColorStop(0,'#f1ebe2');sg.addColorStop(1,'#d5cabd');x.fillStyle=sg;x.beginPath();x.arc(CX,CY,190,0,6.283);x.fill();
+   var g=x.createRadialGradient(CX,CY,40,CX,CY,CR);g.addColorStop(0,'#3a2516');g.addColorStop(0.3,'#6b4325');g.addColorStop(1,'#2c1a0e');x.fillStyle=g;x.beginPath();x.arc(CX,CY,CR,0,6.283);x.fill();
+   var px=CX+(st.f.eyeDx||0),py=CY+(st.f.eyeDy||0);x.fillStyle='#050505';x.beginPath();x.arc(px,py,40,0,6.283);x.fill();x.fillStyle='rgba(255,255,255,.9)';x.beginPath();x.arc(px+6,py-6,3,0,6.283);x.fill();
+   if(st.f.ring){x.strokeStyle='rgba(170,180,190,.95)';x.lineWidth=12;x.beginPath();x.arc(CX,CY,CR+18,0,6.283);x.stroke();sLabel(x,st.f.ringLab||'suction ring',CX+CR-20,CY-CR-8)}}
+  function section(x,st,W,H){var P=st.P,x0=W-215,y0=H-150,w=200,s=0.22;x.fillStyle='rgba(15,20,27,.92)';x.fillRect(x0-8,y0-22,w+16,165);sLabel(x,'Cross-section (µm)',x0,y0-8);
+   var layers=P.layers(st),y=y0;layers.forEach(function(L){var h=Math.max(6,L.t*s);x.fillStyle=L.c;x.fillRect(x0,y,w,h);sLabel(x,L.n+' '+L.t,x0+4,y+h/2+4);y+=h});
+   var m=P.metrics(st);sLabel(x,m,x0,y0+138)}
+  function tracker(x,st){if(!st.f.abl)return;var pr=st.f.abl;x.save();x.beginPath();x.arc(CX+(st.f.offX||0),CY,OZ/2*K,0,6.283);x.clip();x.fillStyle='rgba(120,200,255,'+(0.08+0.25*pr)+')';x.fillRect(0,0,600,420);x.restore();
+   x.strokeStyle=st.f.jump?'rgba(255,80,80,.95)':'rgba(120,255,140,.9)';x.lineWidth=2;var px=CX+(st.f.eyeDx||0),py=CY;x.beginPath();x.moveTo(px-50,py);x.lineTo(px+50,py);x.moveTo(px,py-50);x.lineTo(px,py+50);x.stroke();x.beginPath();x.arc(CX,CY,OZ/2*K,0,6.283);x.setLineDash([5,4]);x.stroke();x.setLineDash([]);
+   sLabel(x,'Ablation '+Math.round(pr*100)+'%'+(st.f.paused?' · PAUSED':'')+(st.f.jump?' · eye moved!':''),12,40)}
+  function flap(x,st){var f=st.f.flap;if(!f)return;var r=4.5*K;
+   if(f==='cut'||f==='down'){x.strokeStyle='rgba(255,255,255,.55)';x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,r,0.55,-0.55+6.283*0+5.73);x.stroke();if(f==='down'&&st.f.striae){x.strokeStyle='rgba(255,255,255,.4)';[-20,0,20].forEach(function(d){x.beginPath();x.moveTo(CX-60,CY+d);x.lineTo(CX+40,CY+d-8);x.stroke()})}}
+   if(f==='lifted'){x.fillStyle='rgba(230,225,215,.55)';x.strokeStyle='rgba(255,255,255,.8)';x.beginPath();x.ellipse(CX+r+38,CY,40,r*0.95,0,0,6.283);x.fill();x.stroke();sLabel(x,'flap folded over the nasal hinge',CX+r-30,CY-r-14);x.strokeStyle='rgba(255,255,255,.3)';x.beginPath();x.arc(CX,CY,r,0,6.283);x.stroke()}}
+  function epi(x,st){var G=st.f.epi;if(!G)return;x.fillStyle='rgba(235,240,245,.35)';G.forEach(function(q){if(!q.c){x.beginPath();x.arc(CX+q.x,CY+q.y,8,0,6.283);x.fill()}});x.strokeStyle='rgba(255,255,255,.6)';x.beginPath();x.arc(CX,CY,4.25*K,0,6.283);x.stroke()}
+  function lent(x,st){if(!st.f.lent)return;var r=OZ/2*K;if(!st.f.out){x.strokeStyle='rgba(255,255,255,.7)';x.setLineDash([4,4]);x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,r,0,6.283);x.stroke();x.setLineDash([]);x.strokeStyle='rgba(255,255,255,.35)';x.beginPath();x.arc(CX,CY,3.75*K,0,6.283);x.stroke()}
+   var ia=-2.1,ir=3.75*K;x.strokeStyle=st.f.inc?'rgba(255,210,120,.95)':'rgba(255,210,120,.5)';x.lineWidth=st.f.inc?4:2;x.beginPath();x.arc(CX,CY,ir,ia-0.25,ia+0.25);x.stroke();if(!st.f.inc)sLabel(x,'planned incision',CX+Math.cos(ia)*ir-40,CY+Math.sin(ia)*ir-12);
+   ['ant','post'].forEach(function(k,i){var G=st.f[k];if(!G)return;x.fillStyle=i?'rgba(120,200,255,.12)':'rgba(255,200,120,.12)';G.forEach(function(q){if(q.c){x.beginPath();x.arc(CX+q.x,CY+q.y,8,0,6.283);x.fill()}})});
+   if(st.f.out){x.fillStyle='rgba(240,240,230,.85)';x.beginPath();x.ellipse(CX+CR+90,CY-110,38,30,0.3,0,6.283);x.fill();sLabel(x,'lenticule spread out: edges complete?',CX+CR+10,CY-60)}}
+  function draw(x,st,W,H){eye(x,st,W,H);epi(x,st);flap(x,st);lent(x,st);tracker(x,st);section(x,st,W,H);sLabel(x,st.P.name+' · right eye, surgeon’s view; original drawing',12,20)}
+  var lasikLayers=function(st){var ft=st.f.ft||110;return [{n:'flap',t:ft,c:'rgba(230,200,170,.9)'},{n:'ablation',t:DEPTH,c:'rgba(120,200,255,.85)'},{n:'residual bed',t:CCT-ft-DEPTH,c:'rgba(200,160,130,.9)'}]};
+  var lasikMet=function(st){var ft=st.f.ft||110;return 'RSB '+(CCT-ft-DEPTH)+' µm · PTA '+Math.round((ft+DEPTH)/CCT*100)+'%'};
+  function screen(proc){return {s:'Eye screened and plan checked',kind:'choice',t:'Patient: 26 years, −5.00 D stable for 2 years, CCT '+CCT+' µm, normal tomography. Planned optical zone '+OZ+' mm; ablation about '+DEPTH+' µm (Munnerlyn estimate D × OZ² / 3). Is '+proc+' reasonable?',
+   o:['Yes: normal tomography, residual stromal bed well above 300 µm and percent tissue altered under 40%','No: every −5.00 D eye needs a phakic IOL','No: CCT must be over 600 µm','Yes, even if tomography showed inferior steepening'],a:0,e:'Screening rules: abnormal topography or tomography, thin corneas, young age, high myopia, residual stromal bed under about 300 µm and PTA (flap or cap + ablation) / CCT of 40% or more raise ectasia risk. Use the planner page for your own numbers.'}}
+  function ablStep(){return {s:'Ablation centred',kind:'act',t:'Excimer ablation with the eye tracker on.',hint:'Ask the patient to look at the fixation light, then start. If the eye makes a large jump (red cross), pause at once, re-centre and resume.',
+   btns:function(st){return [{t:st.f.ablOn?'Running…':'Start laser',pri:1,dis:st.f.ablOn,f:function(s){s.f.ablOn=true;s.f.abl=s.f.abl||0;s.f.jumpAt=0.4}},{t:'Pause',dis:!st.f.ablOn||st.f.paused,f:function(s,api){s.f.paused=true;if(s.f.jump){api.say('Paused in time. Re-centre on the pupil and resume.','ok')}else api.say('Paused.','info')}},{t:'Re-centre and resume',dis:!st.f.paused,f:function(s){s.f.paused=false;s.f.jump=false;s.f.eyeDx=0}}]},
+   tick:function(st,dt,api){if(!st.f.ablOn||st.f.paused)return;st.f.abl=Math.min(1,st.f.abl+dt/7);
+    if(!st.f.jumped&&st.f.abl>st.f.jumpAt){st.f.jumped=true;st.f.jump=true;st.f.eyeDx=34;st.f.jT=0;return true}
+    if(st.f.jump){st.f.jT+=dt;if(st.f.jT>1.2){st.f.jump=false;st.f.offX=10;st.f.eyeDx=0;api.bad('The eye moved and the laser was not paused: the tracker cannot follow a large jump, so part of the ablation is decentred. Always keep a finger on the pause.');return true}}
+    if(st.f.abl>=1){st.f.ablOn=false;api.say('Ablation complete.','ok');api.next();return true}}}}
+  function ldrag(fromLeft,okMsg,startBad){return {kind:'drag',start:function(p,st){var r=4.5*K,inLeft=p.x<CX-r*0.5&&Math.abs(p.y-CY)<r;var inRight=p.x>CX+r*0.4&&Math.abs(p.y-CY)<r+40;return fromLeft?inLeft:inRight},
+   startBad:function(p,st){return startBad},end:function(st){var d=st.drag;var dx=d.p.x-d.p0.x;if(fromLeft?dx>150:dx<-150)return 'ok';return null},ok:function(){return okMsg}}}
+  var LQ=[{q:'Day 1 after LASIK: fine wavy lines across the visual axis, vision 6/12.',o:['Flap striae: lift, refloat and stretch the flap promptly','Normal: wait a month','DLK: steroids only','Ectasia'],a:0,e:'Visually significant striae should be treated early, before they become fixed.'},
+   {q:'Day 2: white granular haze confined to the interface, spreading from the periphery to the centre.',o:['Diffuse lamellar keratitis: intensive topical steroids; lift and irrigate for stage 3–4','Infection: always start antifungals','Epithelial ingrowth','Normal healing'],a:0,e:'Distinguish from infectious keratitis (focal, painful, anterior chamber reaction, culture). Pressure-induced interface fluid (from steroid response) looks similar and needs pressure lowering, not more steroid.'},
+   {q:'A buttonhole appears during the microkeratome pass.',o:['Lay the flap back, do not ablate, and plan surface ablation (PRK) months later','Ablate through the hole','Cut a deeper flap at once','Remove the flap'],a:0,e:'Ablating a buttonhole causes scarring and irregular astigmatism.'},
+   {q:'Free cap after the microkeratome pass.',o:['Place it epithelium-up in a moist chamber, ablate if the bed is regular, then replace it using the alignment marks','Discard it','Replace it upside down','Suture it immediately without alignment'],a:0,e:'Pre-op corneal marks are essential to realign a free cap.'},
+   {q:'Grey cells nested at the flap edge 3 months later, growing towards the centre.',o:['Epithelial ingrowth: lift the flap and scrape (with flap suturing or glue if recurrent) if progressive or threatening vision','Ignore always','Laser it with the excimer','Antibiotics'],a:0,e:'Small, stable peripheral ingrowth can be watched.'},
+   {q:'Progressive steepening and thinning a year after LASIK.',o:['Post-LASIK ectasia: corneal cross-linking; rigid or scleral lenses for vision','More LASIK','Observation only','Phakic IOL immediately'],a:0,e:'Prevention is better screening: tomography, PTA and residual bed.'},
+   {q:'PRK at 3 months: reticular subepithelial haze reducing vision after a deep ablation.',o:['Topical steroids; if persistent, PTK with mitomycin C','Repeat PRK without MMC','Nothing ever helps','Contact lenses only'],a:0,e:'Mitomycin C 0.02% during higher-correction PRK reduces haze.'},
+   {q:'SMILE: suction is lost during the lenticule cut.',o:['Stop; follow the platform’s restart rules (in many cases the lenticule cut is not resumed and LASIK or PRK is planned later)','Continue without suction','Re-dock and cut at a different depth without checking','Pull the lenticule out anyway'],a:0,e:'Suction loss during the cap or side cut can usually be restarted; know your platform’s guidance.'},
+   {q:'After SMILE extraction, the lenticule edge looks incomplete.',o:['Look for and remove the retained fragment before ending','Leave it','Apply a bandage lens only','Laser it'],a:0,e:'Retained lenticule tissue causes irregular astigmatism.'},
+   {q:'Why is SMILE or SILK sometimes preferred to LASIK?',o:['No flap (small incision): fewer cut corneal nerves and no flap complications; often less dry eye early on','It corrects every refraction','No screening is needed','It removes no tissue'],a:0,e:'Enhancements are less straightforward than LASIK (often PRK on the cap or a CIRCLE-type conversion).'}];
+  var post={s:'Post-operative care given',kind:'choice',t:'Post-operative care?',o:['Topical antibiotic and steroid, lubricants, a shield at night, no rubbing; review on day 1 and day 7','No drops','Oral steroids only','Patch for a week'],a:0,e:'Day 1: look for striae, DLK, epithelial defects and infection.'};
+  var procs={
+   lmk:{name:'LASIK (microkeratome)',intro:'<b>LASIK with a linear microkeratome</b>, nasal hinge, intended flap 110 µm.',layers:lasikLayers,metrics:lasikMet,init:function(st){st.f.ft=110},
+    steps:[screen('LASIK'),
+     {s:'Suction on and confirmed',kind:'act',t:'Place the suction ring and confirm suction before cutting.',btns:function(st){return [{t:'Apply suction',pri:1,dis:st.f.ring,f:function(s,api){s.f.ring=true;api.say('Ring on, suction applied.')}},{t:'Confirm suction pressure',dis:!st.f.ring,f:function(s,api){api.say('<b>Good.</b> The patient’s vision dims, the eye is firm, and the ring does not move: suction is adequate.','ok');api.next();return false}},{t:'Start the pass now',dis:!st.f.ring,f:function(s,api){api.bad('Confirm suction first: low pressure gives thin, irregular or buttonholed flaps.')}}]}},
+     (function(){var d={s:'Flap cut',kind:'drag',t:'Make the microkeratome pass.',hint:'Drag from the temporal side (left) across the cornea to the hinge side (right) in one smooth movement. Do not stop half-way.',
+      start:function(p,st){return p.x<CX-CR*0.6&&Math.abs(p.y-CY)<CR},startBad:function(){return 'Start the pass on the temporal side (left of the cornea).'},
+      end:function(st){var d=st.drag;if(d.p.x-d.p0.x<200)return null;if(d.pause>0.6){st.f.flap='cut';return 'You stopped mid-pass: this gives an irregular flap (a “stop” ridge). A smooth, continuous pass is essential.'}st.f.flap='cut';st.f.ring=false;return 'ok'},ok:function(){return 'Smooth pass: a 9 mm flap with a nasal hinge.'}};return d})(),
+     (function(){var d=ldrag(true,'Flap lifted and reflected onto the nasal hinge.','Lift from the edge opposite the hinge (temporal, on the left).');d.s='Flap lifted';d.t='Lift the flap.';d.hint='Drag from the temporal flap edge (left) towards the hinge (right).';var e=d.end;d.end=function(st){var r=e(st);if(r==='ok')st.f.flap='lifted';return r};return d})(),
+     ablStep(),
+     (function(){var d=ldrag(false,'Flap replaced.','Start on the folded flap (right) and float it back.');d.s='Flap replaced';d.t='Float the flap back into place.';d.hint='Drag from the folded flap (right) back over the bed (to the left).';var e=d.end;d.end=function(st){var r=e(st);if(r==='ok'){st.f.flap='down';st.f.striae=true}return r};return d})(),
+     {s:'Interface checked',kind:'choice',t:'You see a few fine lines in the flap and an uneven gutter.',o:['Irrigate the interface, realign the flap so the gutters are even, smooth it from the hinge outwards and wait for it to adhere','Leave it; striae always vanish','Press hard on the centre','Lift and discard the flap'],a:0,e:'Even gutters and a smooth flap prevent striae; check again at the slit lamp before the patient leaves.',after:function(st){st.f.striae=false}},post],
+    tips:['Confirm suction before every pass; abort if the ring moves.','Make one smooth pass; stopping causes a ridge.','Keep a finger on the pause during ablation.','Check gutters and striae before the patient leaves and on day 1.']},
+   lfs:{name:'LASIK (femtosecond flap)',intro:'<b>Femtosecond LASIK</b>, 9 mm flap, 110 µm, superior or nasal hinge (nasal here).',layers:lasikLayers,metrics:lasikMet,init:function(st){st.f.ft=110},
+    steps:[screen('femtosecond LASIK'),
+     {s:'Docked and flap cut',kind:'act',t:'Dock the interface, check centration and the meniscus or applanation, then fire the femtosecond laser.',btns:function(st){return [{t:'Dock and centre',pri:1,dis:st.f.ring,f:function(s,api){s.f.ring=true;s.f.ringLab='patient interface';api.say('Docked; the pupil is centred and applanation is even.')}},{t:'Fire laser',dis:!st.f.ring,f:function(s,api){s.f.flap='cut';s.f.ring=false;api.say('Flap cut. A little opaque bubble layer (OBL) is visible at the edge.','ok');api.next();return false}}]}},
+     {s:'OBL handled',kind:'choice',t:'There is opaque bubble layer over part of the bed.',o:['Lift the flap gently; most OBL clears within minutes; wait for it to clear before tracking if it blocks the pupil view','Ablate through it immediately whatever the tracking','Cut a second flap','Abandon surgery'],a:0,e:'Dense OBL can interfere with the eye tracker and iris registration.'},
+     (function(){var d=ldrag(true,'Flap dissected along the lamellar plane and reflected.','Start at the edge opposite the hinge (left).');d.s='Flap lifted';d.t='Open the side cut and lift the flap.';d.hint='Drag from the temporal edge (left) towards the hinge (right).';var e=d.end;d.end=function(st){var r=e(st);if(r==='ok')st.f.flap='lifted';return r};return d})(),
+     ablStep(),
+     (function(){var d=ldrag(false,'Flap replaced; gutters even.','Start on the folded flap (right).');d.s='Flap replaced';d.t='Replace the flap.';d.hint='Drag from the folded flap (right) back over the bed.';var e=d.end;d.end=function(st){var r=e(st);if(r==='ok')st.f.flap='down';return r};return d})(),post],
+    tips:['Centre the dock carefully; decentred flaps limit the ablation zone.','Let OBL clear before ablation if it affects tracking.','Femtosecond flaps have fewer buttonholes and free caps, but watch for DLK and transient light sensitivity.']},
+   prk:{name:'PRK',intro:'<b>PRK (surface ablation)</b>: epithelium removed, no flap. Same eye (CCT '+CCT+' µm).',layers:function(){return [{n:'epithelium removed',t:50,c:'rgba(240,240,240,.6)'},{n:'ablation',t:DEPTH,c:'rgba(120,200,255,.85)'},{n:'residual stroma',t:CCT-50-DEPTH,c:'rgba(200,160,130,.9)'}]},metrics:function(){return 'Residual stroma '+(CCT-50-DEPTH)+' µm'},init:function(st){st.f.epi=grid(4.25*K)},
+    steps:[{s:'Indication confirmed',kind:'choice',t:'When is PRK preferred over LASIK?',o:['Thinner corneas, epithelial basement membrane disease, contact sports or risk of trauma, previous flap problems','Always, because recovery is faster','Only for hyperopia over +6 D','Never'],a:0,e:'PRK keeps more stroma but recovery is slower and painful for a few days.'},
+     {s:'Epithelium removed',kind:'drag',t:'Remove the epithelium over the treatment zone.',hint:'Alcohol 20% in a well for about 20–40 seconds, then sweep the loosened epithelium off. Drag across the zone until it is all clear (or choose transepithelial ablation on some lasers).',
+      start:function(p,st){return Math.hypot(p.x-CX,p.y-CY)<CR},move:function(p,st){coverSeg(st,'epi',p,18)},end:function(st){return frac(st,'epi')>0.92?'ok':null},ok:function(){return 'Epithelium cleared over 8.5 mm; edges neat.'}},
+     ablStep(),
+     {s:'Mitomycin C decision',kind:'choice',t:'Ablation depth is about '+DEPTH+' µm. Mitomycin C?',o:['Yes: MMC 0.02% on a sponge for a short time (often 12–30 s) for deeper ablations or haze risk, then irrigate thoroughly','Never use MMC','Leave MMC on for 5 minutes','Inject MMC into the stroma'],a:0,e:'MMC reduces haze after higher corrections; thorough irrigation protects the endothelium.'},
+     {s:'Bandage lens and drops',kind:'choice',t:'Finish the case.',o:['Cold balanced salt solution, a bandage contact lens, antibiotic and steroid drops, oral pain relief; review until the epithelium heals (about 3–4 days)','No bandage lens','Patch tightly for a week','Topical anaesthetic drops to take home'],a:0,e:'Never give anaesthetic drops to take home: they delay healing and can cause ulcers.'}],
+    tips:['Keep alcohol exposure short and contained in the well.','Use MMC for deeper ablations and irrigate well.','Check epithelial healing and remove the bandage lens when healed.','Taper steroids according to haze risk; watch pressure.']},
+   smile:{name:'SMILE',intro:'<b>SMILE (lenticule extraction)</b>: cap 120 µm, lenticule '+OZ+' mm, 3 mm superior incision.',layers:function(){return [{n:'cap',t:120,c:'rgba(230,200,170,.9)'},{n:'lenticule',t:DEPTH+15,c:'rgba(255,200,120,.85)'},{n:'residual bed',t:CCT-120-DEPTH-15,c:'rgba(200,160,130,.9)'}]},metrics:function(){return 'Lenticule ≈ ablation + ~15 µm base · RSB '+(CCT-120-DEPTH-15)+' µm'},
+    init:function(st){st.f.lent=true;st.f.ant=grid(OZ/2*K);st.f.post=grid(OZ/2*K)},
+    steps:[screen('SMILE'),
+     {s:'Docked; laser done; suction loss handled',kind:'act',t:'Dock, centre on the patient’s fixation, and run the laser.',btns:function(st){return [{t:'Dock and fire',pri:1,dis:st.f.ring,f:function(s,api){s.f.ring=true;s.f.ringLab='curved contact glass';s.f.las=0;api.say('Lenticule cut in progress…')}},{t:'Stop: follow the restart rules',dis:!st.f.lost,f:function(s,api){s.f.ring=false;s.f.lost=false;api.say('<b>Correct.</b> Suction loss: stop. On many platforms a loss during the cap or side cut can be re-docked and completed; a loss during the lenticule cut often means stopping and doing LASIK or PRK later. Here the loss was during the side cut: re-docked and completed.','ok');api.next();return false}},{t:'Keep going',dis:!st.f.lost,f:function(s,api){api.bad('Never continue after suction loss: the planes will not match.')}}]},
+      tick:function(st,dt,api){if(st.f.ring&&st.f.las!=null&&!st.f.lost&&st.f.las<0.8){st.f.las+=dt/4;if(st.f.las>=0.8){st.f.lost=true;api.say('Suction lost near the end, during the side cut!','warn');return true}}}},
+     {s:'Incision opened',kind:'click',t:'Open the small incision.',hint:'Click the planned incision (dashed orange arc, superior).',hit:function(p,st){var a=Math.atan2(p.y-CY,p.x-CX),r=Math.hypot(p.x-CX,p.y-CY);if(Math.abs(r-3.75*K)<18&&Math.abs(a+2.1)<0.35){st.f.inc=true;return 'ok'}return 'That is not the incision: find the dashed orange arc.'},ok:function(){return 'Incision opened with a spatula.'},complete:function(st){return st.f.inc}},
+     {s:'Dissection order chosen',kind:'choice',t:'Which plane do you separate first?',o:['The anterior (cap–lenticule) plane first, then the posterior plane','The posterior plane first','Both at once by pulling the lenticule','Neither: pull it out'],a:0,e:'Commonly taught: free the anterior surface first. If the posterior plane is opened first, the lenticule can stay stuck to the cap and is hard to find and remove. Identify the lenticule edge before each plane.'},
+     {s:'Anterior plane freed',kind:'drag',t:'Separate the anterior plane.',hint:'Sweep the dissector across the whole lenticule area (drag back and forth inside the dashed circle).',start:function(p,st){return Math.hypot(p.x-CX,p.y-CY)<CR},move:function(p,st){coverSeg(st,'ant',p,16)},end:function(st){return frac(st,'ant')>0.85?'ok':null},ok:function(){return 'Anterior plane free.'}},
+     {s:'Posterior plane freed',kind:'drag',t:'Now separate the posterior plane.',hint:'Sweep again across the whole area.',start:function(p,st){return Math.hypot(p.x-CX,p.y-CY)<CR},move:function(p,st){coverSeg(st,'post',p,16)},end:function(st){return frac(st,'post')>0.85?'ok':null},ok:function(){return 'Posterior plane free.'}},
+     {s:'Lenticule extracted',kind:'drag',t:'Extract the lenticule through the incision.',hint:'Grasp it in the centre and drag it out through the incision (upwards and out of the cornea).',start:function(p,st){return Math.hypot(p.x-CX,p.y-CY)<OZ/2*K},end:function(st){var p=st.drag.p;if(Math.hypot(p.x-CX,p.y-CY)>CR){st.f.out=true;return 'ok'}return null},ok:function(){return 'Lenticule out.'}},
+     {s:'Lenticule inspected',kind:'choice',t:'What do you check now?',o:['Spread the lenticule and check that its edge is complete all round; irrigate the pocket','Nothing: finish','Throw it away unseen','Apply a bandage lens and stop'],a:0,e:'A missing piece means a retained fragment that must be found.'},post],
+    tips:['Centre on the patient’s fixation (no iris registration on many platforms; manual cyclotorsion alignment for astigmatism).','Know the suction-loss rules for your platform.','Free the anterior plane first; find the edge before each plane.','Always check the lenticule is complete.']},
+   silk:{name:'SILK',intro:'<b>SILK (smooth incision lenticular keratomileusis)</b>: lenticule extraction on the ELITA femtosecond laser.',layers:function(){return [{n:'cap',t:120,c:'rgba(230,200,170,.9)'},{n:'biconvex lenticule',t:DEPTH+10,c:'rgba(255,200,120,.85)'},{n:'residual bed',t:CCT-120-DEPTH-10,c:'rgba(200,160,130,.9)'}]},metrics:function(){return 'RSB '+(CCT-120-DEPTH-10)+' µm (illustrative)'},
+    init:function(st){st.f.lent=true;st.f.ant=grid(OZ/2*K);st.f.post=grid(OZ/2*K)},
+    steps:[{s:'Differences understood',kind:'choice',t:'What is distinctive about SILK compared with SMILE?',o:['A biconvex lenticule; the ELITA system allows centration and cyclotorsion adjustment after docking, and in the published study most lenticules needed little or no dissection','No incision is needed','It uses an excimer laser','It makes a flap'],a:0,e:'Other KLEx platforms include SMILE (VisuMax), SmartSight (Schwind) and CLEAR (Ziemer).'},
+     {s:'Docked and treated',kind:'act',t:'Dock, adjust centration and cyclotorsion, and run the laser.',btns:function(st){return [{t:'Dock, adjust and fire',pri:1,f:function(s,api){s.f.ring=false;api.say('Treatment complete.','ok');api.next();return false}}]}},
+     {s:'Incision opened',kind:'click',t:'Open the small incision.',hint:'Click the planned incision (dashed orange arc).',hit:function(p,st){var a=Math.atan2(p.y-CY,p.x-CX),r=Math.hypot(p.x-CX,p.y-CY);if(Math.abs(r-3.75*K)<18&&Math.abs(a+2.1)<0.35){st.f.inc=true;return 'ok'}return 'Find the dashed orange arc.'},ok:function(){return 'Incision opened.'},complete:function(st){return st.f.inc}},
+     {s:'Planes separated',kind:'drag',t:'Separate the planes gently.',hint:'Usually only light separation is needed: sweep across part of the area.',start:function(p,st){return Math.hypot(p.x-CX,p.y-CY)<CR},move:function(p,st){coverSeg(st,'ant',p,22)},end:function(st){return frac(st,'ant')>0.5?'ok':null},ok:function(){return 'Planes free with little dissection.'}},
+     {s:'Lenticule extracted',kind:'drag',t:'Extract the lenticule.',hint:'Drag it out through the incision.',start:function(p,st){return Math.hypot(p.x-CX,p.y-CY)<OZ/2*K},end:function(st){var p=st.drag.p;if(Math.hypot(p.x-CX,p.y-CY)>CR){st.f.out=true;return 'ok'}return null},ok:function(){return 'Lenticule out; check it is complete.'}},post],
+    tips:['The same screening rules as other corneal refractive procedures apply.','Check lenticule completeness every time.','Follow the platform’s guidance for suction loss.']}};
+  Object.keys(procs).forEach(function(k){procs[k].draw=draw});
+  taskSim(root,{procs:procs,quiz:LQ,quizName:'Complications quiz',note:'Choose LASIK (microkeratome or femtosecond), PRK, SMILE or SILK. Ablation depth uses the Munnerlyn estimate; real platforms differ. A teaching model with original drawings.'})};
 
 
  M.quiz=function(root,Q,t){css();var w=el('div',{'class':'ss'});root.appendChild(w);quiz(w,Q,t)};

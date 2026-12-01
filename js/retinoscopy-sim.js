@@ -1,7 +1,7 @@
 /* RPC Rounds Diagnostics Lab: streak retinoscopy simulator (teaching model, not a physical ray trace). */
 var RETSIM=(function(){
  var css='.rs{font-size:16px}.rs *{box-sizing:border-box}.rs .rs-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.rs .rs-tabs button{border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:18px;padding:6px 14px;font-size:14px;cursor:pointer}.rs .rs-tabs button[aria-pressed=true]{background:#1D4E89;color:#fff}'
- +'.rs .rs-wrap{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:900px){.rs .rs-wrap{grid-template-columns:minmax(320px,470px) 1fr}}'
+ +'.rs .rs-wrap{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:900px){.rs .rs-wrap{grid-template-columns:minmax(340px,600px) 1fr}}.rs .rs-live{font-size:17px;font-weight:700;margin:6px 0;padding:8px 12px;border-radius:8px;background:#f6f9fd;border:1px solid #c9d6e6}.rs .rs-live.w{border-color:#1e7a3a;background:#eaf6ee}.rs .rs-live.a{border-color:#b3261e;background:#fbeceb}.rs .rs-live.n{border-color:#a5761a;background:#fdf6e6}.rs canvas.rs-fp{cursor:default;margin-top:8px;background:#0f141b}.rs .rs-pre{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}'
  +'.rs canvas{width:100%;height:auto;border-radius:10px;background:#111;display:block;touch-action:none;cursor:ew-resize}'
  +'.rs .rs-panel{border:1px solid #d5e3f3;border-radius:10px;padding:10px 12px;background:#fff;color:#1b2a3a}.rs .rs-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.rs .rs-row label{font-size:14px;font-weight:600;min-width:118px}.rs-rx{margin:10px 0 6px;padding:10px 12px;border:1px solid #d6e0ec;border-radius:10px;background:#f7faff}.rs-rx-h{font-size:14px;font-weight:700;margin-bottom:6px}.rs-rx-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rs-rx-f{display:flex;flex-direction:column;gap:3px;margin:0;font-weight:400}.rs-rx-f span{font-size:12.5px;color:#4a5668;font-weight:600}.rs-rx-f input{width:100%;min-width:0;padding:6px 8px;font-size:16px;border:1px solid #b9c6d6;border-radius:6px;background:#fff}.rs-rx-out{margin-top:8px;font-size:15px}.rs-rx-out b{font-size:16px}.rs-rx-note{font-size:12.5px;color:#6b7785;margin-top:2px}'
  +'.rs select,.rs input[type=number]{border:1px solid #c9d6e6;border-radius:6px;padding:4px 6px;font-size:14px;max-width:110px}.rs input[type=range]{flex:1;min-width:140px}'
@@ -59,20 +59,20 @@ var RETSIM=(function(){
  function init(root){
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
   root.className='rs';
-  var tabs=el('div',{'class':'rs-tabs'});var modes=[['case','Neutralise a case'],['judge','Judge the reflex (quick drill)']];
+  var tabs=el('div',{'class':'rs-tabs'});var modes=[['explore','1. Explore: see how the reflex works'],['case','2. Practise: neutralise 36 cases'],['judge','3. Test: quick reflex drill']];
   var body=el('div');root.appendChild(tabs);root.appendChild(body);
-  var S={mode:'case',ci:0,wd:1,cyc:'none',th:90,L:0,s:0,auto:false,t:0,rec:[],judge:null,score:{ok:0,n:0}};
+  var S={mode:'explore',ci:0,wd:1,cyc:'none',th:90,L:0,s:0,auto:true,t:0,rec:[],judge:null,score:{ok:0,n:0},ex:{age:30,acc:0,S:-2,C:0,A:180},dial:false};
   var done={};try{done=JSON.parse(localStorage.getItem('rpc-retsim')||'{}')}catch(e){}
   modes.forEach(function(m){var b=el('button',{type:'button','aria-pressed':m[0]===S.mode},m[1]);b.onclick=function(){S.mode=m[0];[].forEach.call(tabs.children,function(x){x.setAttribute('aria-pressed',x===b)});build()};tabs.appendChild(b)});
-  var cv,ctx,raf;
-  function cur(){return S.mode==='case'?CASES[S.ci]:S.judge}
+  var cv,ctx,raf,fp,fpx;
+  function cur(){return S.mode==='case'?CASES[S.ci]:(S.mode==='explore'?S.ex:S.judge)}
   function W(){return WD[S.wd][1]}
   function accNow(k){if(S.cyc!=='none'||!k.acc)return 0;if(k.age>=16&&k.acc<0.75)return 0;var fl=k.age<16?0.25*Math.sin(S.t*1.7):0;return Math.max(0,k.acc*(1+fl))}
   function pupilR(k){var r=k.age>65?0.42:0.55;if(S.cyc!=='none')r=k.sp?0.6:0.82;return r}
   function effE(k){var m=S.th+90;var R=mer(k.S,k.C,k.A,m)-accNow(k);return R-S.L+W()}
   function skew(k){if(Math.abs(k.C)<0.5)return 0;var m=an(S.th+90);var d1=((m-k.A)%180+180)%180;if(d1>90)d1-=180;var d2=d1>0?d1-90:d1+90;var d=Math.abs(d1)<Math.abs(d2)?d1:d2;if(Math.abs(d)<4)return 0;return -Math.sign(d)*Math.min(Math.abs(d)*0.7,28)*Math.min(1,Math.abs(k.C)/1.5)}
   function draw(){
-   if(!cv)return;var k=cur();var w=cv.width,h=cv.height,cx=w/2,cy=h/2,R0=h*0.36,Rp=R0*pupilR(k);
+   if(!cv)return;var k=cur();var w=cv.width,h=cv.height,cx=w/2,cy=h/2,R0=h*0.4,Rp=R0*pupilR(k);
    ctx.clearRect(0,0,w,h);ctx.fillStyle='#141414';ctx.fillRect(0,0,w,h);
    // eye: sclera and iris
    ctx.fillStyle='#d9cfc4';ctx.beginPath();ctx.ellipse(cx,cy,R0*2.1,R0*1.15,0,0,7);ctx.fill();
@@ -93,11 +93,39 @@ var RETSIM=(function(){
    ctx.restore();
    ctx.strokeStyle='rgba(0,0,0,.6)';ctx.lineWidth=2;ctx.beginPath();ctx.arc(cx,cy,Rp,0,7);ctx.stroke();
    ctx.fillStyle='#cfd8e3';ctx.font=(h*0.045)+'px sans-serif';ctx.fillText('Streak '+an(S.th)+'°  ·  testing the '+an(S.th+90)+'° meridian',10,h*0.07);
-   if(S.mode==='case'){ctx.fillText('Lens '+f2(S.L)+' D  ·  '+WD[S.wd][0]+' cm',10,h*0.96)}
+   if(S.mode!=='judge'){ctx.fillText('Lens '+f2(S.L)+' D  ·  '+WD[S.wd][0]+' cm',10,h*0.96)}
+   var dx=w-62,dy=62,dr=44;ctx.strokeStyle='rgba(207,216,227,.7)';ctx.lineWidth=2;ctx.beginPath();ctx.arc(dx,dy,dr,0,7);ctx.stroke();ctx.fillStyle='rgba(20,28,38,.85)';ctx.fill();
+   for(var q=0;q<12;q++){var aa=q*Math.PI/6;ctx.beginPath();ctx.moveTo(dx+Math.cos(aa)*dr*0.82,dy-Math.sin(aa)*dr*0.82);ctx.lineTo(dx+Math.cos(aa)*dr,dy-Math.sin(aa)*dr);ctx.stroke()}
+   ctx.strokeStyle='#ffe9a8';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(dx-Math.cos(th)*dr*0.9,dy+Math.sin(th)*dr*0.9);ctx.lineTo(dx+Math.cos(th)*dr*0.9,dy-Math.sin(th)*dr*0.9);ctx.stroke();
+   ctx.fillStyle='#ffe9a8';ctx.beginPath();ctx.arc(dx+Math.cos(th)*dr*0.9,dy-Math.sin(th)*dr*0.9,7,0,7);ctx.fill();ctx.fillStyle='#cfd8e3';ctx.font=(h*0.036)+'px sans-serif';ctx.fillText('drag to turn',dx-38,dy+dr+16);
+   if(S.mode==='explore')live(k,E);
   }
+  function live(k,E){var lv=root.querySelector('#rsLive');if(!lv)return;var aE=Math.abs(E),txt,c;
+   if(aE<0.13){txt='Neutral: the pupil fills with light and does not move. This meridian is neutralised.';c='n'}
+   else if(E>0){txt='With movement: the reflex moves the same way as the streak. Add plus.';c='w'}
+   else{txt='Against movement: the reflex moves opposite to the streak. Add minus.';c='a'}
+   if(k.sc)txt='Scissors reflex: two bands move in opposite directions (irregular astigmatism).';
+   txt+=aE>=0.13&&!k.sc?(aE>3?' Far from neutral: dim, slow, narrow band.':(aE<1?' Close to neutral: bright, fast, wide band.':'')):'';
+   if(lv.getAttribute('data-t')!==txt){lv.setAttribute('data-t',txt);lv.className='rs-live '+c;lv.textContent=txt}
+   if(fp)fpDraw(k)}
+  function fpDraw(k){var w=fp.width,h=fp.height,x=fpx;x.clearRect(0,0,w,h);x.fillStyle='#0f141b';x.fillRect(0,0,w,h);var m=S.th+90,Rm=mer(k.S,k.C,k.A,m)-S.L,ex=50,k1=(w-110)/1.2,wd=WD[S.wd][0]/100,ox=ex+wd*k1,ay=h*0.52;
+   x.strokeStyle='#3a4757';x.lineWidth=1;x.beginPath();x.moveTo(ex,ay);x.lineTo(w-20,ay);x.stroke();
+   x.fillStyle='#d9cfc4';x.beginPath();x.arc(ex-14,ay,16,0,7);x.fill();x.fillStyle='#000';x.beginPath();x.arc(ex-2,ay,5,0,7);x.fill();
+   x.fillStyle='#8fb3e0';x.fillRect(ox-4,ay-22,8,44);x.font='12px sans-serif';x.fillStyle='#cfd8e3';x.fillText('you ('+WD[S.wd][0]+' cm)',ox-28,ay+38);x.fillText('patient',ex-30,ay+38);
+   var lab,fx=null;if(Rm<-0.05){var d=-1/Rm;fx=ex+d*k1;lab='far point '+(d*100).toFixed(0)+' cm in front of the eye'}else if(Rm>0.05)lab='far point behind the eye (hyperopia): rays diverge';else lab='far point at infinity (emmetropic in this meridian)';
+   x.strokeStyle='rgba(255,200,90,.85)';x.lineWidth=1.5;
+   if(fx!=null&&fx<w-20){[-1,1].forEach(function(sg){x.beginPath();x.moveTo(ex,ay+sg*12);x.lineTo(fx,ay);x.lineTo(Math.min(w-20,fx+(fx-ex)*0.4),ay-sg*12*0.4*(fx-ex)/(fx-ex));x.stroke()});x.fillStyle='#ffd36b';x.beginPath();x.arc(fx,ay,5,0,7);x.fill()}
+   else{[-1,1].forEach(function(sg){x.beginPath();x.moveTo(ex,ay+sg*12);x.lineTo(w-20,ay+sg*(Rm>0.05?12+(w-20-ex)*0.04:(fx!=null?12-(w-20-ex)*0.01:12)));x.stroke()})}
+   x.fillStyle='#cfd8e3';x.fillText('Meridian '+an(m)+'° with the trial lens: '+lab+'.',12,18);
+   var res=Math.abs(Rm+1/wd)<0.13?'It lies at your peephole: neutral.':(fx!=null&&(-1/Rm)<wd?'It lies between you and the patient: against movement.':'It lies beyond you (or behind the eye): with movement.');x.fillText(res,12,h-10)}
   function loop(){S.t+=0.03;if(S.auto)S.s=1.5*Math.sin(S.t*1.4);var sl=root.querySelector('#rsS');if(sl&&S.auto)sl.value=S.s;draw();raf=requestAnimationFrame(loop)}
-  function canvas(){var c=el('canvas',{width:640,height:420,'aria-label':'Simulated retinoscopy reflex. Move the pointer left and right across the image to sweep the streak.'});
-   function mv(ev){var r=c.getBoundingClientRect();var x=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;S.auto=false;var ab=root.querySelector('#rsAuto');if(ab)ab.textContent='Auto sweep';S.s=Math.max(-1.8,Math.min(1.8,(x/r.width-0.5)*3.6));var sl=root.querySelector('#rsS');if(sl)sl.value=S.s}
+  function canvas(){var c=el('canvas',{width:640,height:480,'aria-label':'Simulated retinoscopy reflex. Move the pointer left and right across the image to sweep the streak.'});
+   function pt(ev){var r=c.getBoundingClientRect();var X=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left,Y=(ev.touches?ev.touches[0].clientY:ev.clientY)-r.top;return {x:X*c.width/r.width,y:Y*c.height/r.height}}
+   function onDial(p){return Math.hypot(p.x-(c.width-62),p.y-62)<58}
+   function turn(p){var a=Math.atan2(-(p.y-62),p.x-(c.width-62))*180/Math.PI;a=Math.round(((a%180)+180)%180/5)*5;S.th=a||180;var tr=root.querySelector('#rsTh');if(tr)tr.value=S.th%181;var tv=root.querySelector('#rsThV');if(tv)tv.textContent=an(S.th)+'°'}
+   function dn(ev){var p=pt(ev);if(onDial(p)){S.dial=true;turn(p);if(ev.cancelable)ev.preventDefault()}}
+   c.addEventListener('mousedown',dn);c.addEventListener('touchstart',dn,{passive:false});window.addEventListener('mouseup',function(){S.dial=false});c.addEventListener('touchend',function(){S.dial=false});
+   function mv(ev){if(S.dial){turn(pt(ev));return}var r=c.getBoundingClientRect();var x=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;S.auto=false;var ab=root.querySelector('#rsAuto');if(ab)ab.textContent='Auto sweep';S.s=Math.max(-1.8,Math.min(1.8,(x/r.width-0.5)*3.6));var sl=root.querySelector('#rsS');if(sl)sl.value=S.s}
    c.addEventListener('mousemove',mv);c.addEventListener('touchmove',function(e){mv(e);e.preventDefault()},{passive:false});
    cv=c;ctx=c.getContext('2d');return c}
   function ctrl(lbl,html){var r=el('div',{'class':'rs-row'});r.appendChild(el('label',null,lbl));var d=el('span',null,html);while(d.firstChild)r.appendChild(d.firstChild);return r}
@@ -119,7 +147,7 @@ var RETSIM=(function(){
   }
   var infoEl;
   function info(){if(!infoEl)return;var k=cur();var t='';if(S.cyc==='none'&&k.age<40&&k.acc>=0.75)t='Undilated: the pupil is small'+(k.age<16?' and the reflex keeps changing as the child accommodates':'')+'. Results may hide hyperopia or exaggerate myopia.';else if(S.cyc==='none')t='Undilated pupil.';else t=(S.cyc==='atr'?'Atropine':'Cyclopentolate')+': pupil dilated, accommodation relaxed. Enter the full cycloplegic finding; the tonus allowance is a prescribing decision.';infoEl.textContent=t}
-  function build(){cancelAnimationFrame(raf);body.innerHTML='';if(S.mode==='case')buildCase();else buildJudge();loop()}
+  function build(){cancelAnimationFrame(raf);body.innerHTML='';fp=null;if(S.mode==='case')buildCase();else if(S.mode==='explore')buildExplore();else buildJudge();loop()}
   function buildCase(){
    var list=el('div',{'class':'rs-list'});CASES.forEach(function(k,i){var b=el('button',{type:'button','class':'rs-item'+(done[i]?' done':''),'aria-current':i===S.ci},(i+1)+'. '+k.t+'<small>Age '+k.age+(done[i]?' · solved':'')+'</small>');b.onclick=function(){S.ci=i;S.L=0;S.rec=[];S.th=90;S.cyc='none';build()};list.appendChild(b)});
    body.appendChild(el('p',{'class':'rs-meta'},CASES.length+' cases. Choose one, then neutralise each principal meridian, record the gross findings and enter the prescription.'));body.appendChild(list);
@@ -154,6 +182,22 @@ var RETSIM=(function(){
    ab.querySelector('#rsNext').onclick=function(){S.ci=(S.ci+1)%CASES.length;S.L=0;S.rec=[];S.th=90;S.cyc='none';build()};
    wrap.appendChild(left);wrap.appendChild(p);body.appendChild(wrap);info();
   }
+  function buildExplore(){S.cyc='cyc';
+   body.appendChild(el('p',{'class':'rs-meta'},'Set the patient’s refraction yourself and watch what the reflex does. Sweep with the pointer or a finger, turn the streak with the dial, add trial lenses, and see where the far point lies.'));
+   var wrap=el('div',{'class':'rs-wrap'});var left=el('div');left.appendChild(canvas());left.appendChild(el('div',{'class':'rs-live',id:'rsLive'},''));
+   var f=el('canvas',{'class':'rs-fp',width:640,height:150,'aria-label':'Diagram of the far point of the tested meridian relative to the examiner'});fp=f;fpx=f.getContext('2d');left.appendChild(f);
+   left.appendChild(el('p',{'class':'rs-meta'},'The reflex moves “with” when the far point lies beyond you (or behind the eye), “against” when it lies between you and the patient, and fills the pupil when it lies at your peephole.'));
+   var p=el('div',{'class':'rs-panel'});var k=S.ex;
+   function sl(id,lb,mn,mx,stp,v,fmt){var r=el('div',{'class':'rs-row'});r.appendChild(el('label',{'for':id},lb));var i=el('input',{type:'range',id:id,min:mn,max:mx,step:stp,value:v});var o=el('span',{'class':'rs-lens',style:'font-size:17px;min-width:70px'},fmt(v));i.oninput=function(){o.textContent=fmt(+i.value)};r.appendChild(i);r.appendChild(o);p.appendChild(r);return {i:i,o:o,f:fmt}}
+   p.appendChild(el('div',{'class':'rs-h',style:'font-weight:700;margin-bottom:4px'},'The patient’s eye'));
+   var sS=sl('rsXS','Sphere (D)',-10,10,0.25,k.S,f2),sC=sl('rsXC','Cylinder (D)',-6,0,0.25,k.C,f2),sA=sl('rsXA','Axis (°)',5,180,5,k.A,function(v){return Math.round(v)+'°'});
+   sS.i.addEventListener('input',function(){k.S=+this.value});sC.i.addEventListener('input',function(){k.C=+this.value});sA.i.addEventListener('input',function(){k.A=+this.value});
+   var pr=el('div',{'class':'rs-pre'});[['Myope −2.00',-2,0,180,0,0],['Hyperope +3.00',3,0,180,0,0],['Emmetrope',0,0,180,0,0],['With-the-rule −2.00 × 180',-0.5,-2,180,0,0],['Oblique −1.50 × 45',-1,-1.5,45,0,0],['Keratoconus (scissors)',-3,-4,40,1,0],['Dense cataract (dull)',-1.5,0,180,0,0.45]].forEach(function(q){var b=el('button',{type:'button','class':'rs-b'},q[0]);b.onclick=function(){k.S=q[1];k.C=q[2];k.A=q[3];k.sc=q[4];k.du=q[5]||0;if(!k.du)delete k.du;if(!k.sc)delete k.sc;
+     [[sS,k.S],[sC,k.C],[sA,k.A]].forEach(function(z){z[0].i.value=z[1];z[0].o.textContent=z[0].f(z[1])})};pr.appendChild(b)});p.appendChild(el('div',{'class':'rs-meta'},'Presets:'));p.appendChild(pr);
+   p.appendChild(el('div',{'class':'rs-h',style:'font-weight:700;margin:10px 0 4px'},'Your retinoscope and lenses'));common(p,true);
+   var cyr=p.querySelector('#rsCy');if(cyr)cyr.parentNode.remove();
+   p.appendChild(el('p',{'class':'rs-meta'},'Try it: start with the myope preset at 66.7 cm (against), add minus until the pupil fills, then switch to a hyperope (with) and add plus. For astigmatism, turn the streak to each principal meridian.'));
+   wrap.appendChild(left);wrap.appendChild(p);body.appendChild(wrap)}
   // Judge drill
   var JT=['motion','lens','net','pattern'];
   function newJudge(){var r=Math.random;var type=JT[Math.floor(r()*JT.length)];var wd=W();var k={age:30,acc:0,S:0,C:0,A:180};
