@@ -4958,5 +4958,15 @@
   "title": "LASIK, PRK, SMILE and SILK Surgery Simulator: Flaps, Surface Ablation and Lenticule Extraction Step by Step",
   "url": "lasik-prk-smile-silk-surgery-simulator.html",
   "desc": "Perform LASIK (microkeratome or femtosecond flap), PRK, SMILE and SILK step by step: screening, suction, a smooth microkeratome pass, lifting and replacing the flap, ablation with the eye tracker (pause for eye movement), epithelial removal and mitomycin C, suction loss, dissection order and lenticule extraction; with a live cross-section and a complications quiz."
+ },
+ {
+  "title": "IOL Vision Simulator: Compare Cataract Lenses, Day and Night",
+  "url": "iol-vision-simulator.html",
+  "desc": "Compare a cataract and each lens type (monofocal, EDOF, multifocal, trifocal, toric) on the same road, by day and at night; add diabetic retinopathy, AMD or glaucoma."
+ },
+ {
+  "title": "Refractive Surprise Analyser: Why Did Cataract, LASIK, PRK or SMILE Miss the Target?",
+  "url": "refractive-surprise-analyser-cataract-lasik-prk.html",
+  "desc": "Enter the pre-operative data and the post-operative refraction to find the cause of a refractive surprise: IOL power, formula or biometry error, missed or rotated toric lens, and after LASIK, PRK or SMILE under- or overcorrection, regression, axis error, ectasia and whether an enhancement is safe."
  }
 ]
