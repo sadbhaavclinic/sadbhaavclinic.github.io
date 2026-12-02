@@ -409,20 +409,31 @@ var IVS_SCENE = (function () {
 
   /* ---------- night lights ---------- */
   function halos(c, lights, kind, g) {
-    c.save(); c.globalCompositeOperation = 'lighter';
+    // drawn on their own layer, softened, then added to the picture (light adds to light)
+    var hl = ivsCanvas(), h = hl.getContext('2d');
     lights.forEach(function (L, idx) {
-      var s = L.s, col = L.c, rgb = col[0] + ',' + col[1] + ',' + col[2], br = L.k === 'head' ? 1.25 : L.k === 'tail' ? 0.8 : 1;
-      function glow(r, a) { var gr = c.createRadialGradient(L.x, L.y, 0, L.x, L.y, r); gr.addColorStop(0, 'rgba(' + rgb + ',' + a + ')'); gr.addColorStop(1, 'rgba(' + rgb + ',0)'); c.fillStyle = gr; c.beginPath(); c.arc(L.x, L.y, r, 0, 6.283); c.fill(); }
-      function ring(r, w, a) { c.strokeStyle = 'rgba(' + rgb + ',' + a + ')'; c.lineWidth = w; c.beginPath(); c.arc(L.x, L.y, r, 0, 6.283); c.stroke(); }
-      function rays(n, len, a, seed) { var R = ivsRng(seed); c.strokeStyle = 'rgba(' + rgb + ',' + a + ')'; c.lineWidth = Math.max(1, s * 0.25); for (var i = 0; i < n; i++) { var an = R() * 6.283, l = len * (0.5 + R()); c.beginPath(); c.moveTo(L.x, L.y); c.lineTo(L.x + Math.cos(an) * l, L.y + Math.sin(an) * l); c.stroke(); } }
-      glow(s * 2.6, 0.55 * br);
-      if (kind === 'bi') { ring(s * 6, s * 1.3, 0.42 * br); glow(s * 7.5, 0.12 * br); }
-      else if (kind === 'tri') { ring(s * 4.8, s * 1.0, 0.32 * br); ring(s * 8.2, s * 1.1, 0.2 * br); glow(s * 9, 0.1 * br); }
-      else if (kind === 'edof') { ring(s * 4.4, s * 0.8, 0.16 * br); glow(s * 6.5, 0.1 * br); }
-      else if (kind === 'nd') { glow(s * 5, 0.12 * br); rays(6, s * 3.5, 0.12 * br, idx + 3); }
-      if (g) { glow(s * (8 + 7 * g), 0.07 * g * br); rays(10 + 4 * g, s * (4 + 4 * g), 0.12 + 0.05 * g, idx + 11); }
+      var s = L.s, col = L.c, br = L.k === 'head' ? 1.2 : L.k === 'tail' ? 0.75 : 0.9;
+      function rgba(c3, a) { return 'rgba(' + c3[0] + ',' + c3[1] + ',' + c3[2] + ',' + a.toFixed(3) + ')'; }
+      function glow(r, a) { var gr = h.createRadialGradient(L.x, L.y, 0, L.x, L.y, r); gr.addColorStop(0, rgba(col, a)); gr.addColorStop(0.35, rgba(col, a * 0.35)); gr.addColorStop(1, rgba(col, 0)); h.fillStyle = gr; h.beginPath(); h.arc(L.x, L.y, r, 0, 6.283); h.fill(); }
+      // soft ring with a faint colour fringe (diffractive lenses split colours slightly)
+      function ring(r, w, a) {
+        [[-0.25, [150, 190, 255]], [0, col], [0.25, [255, 175, 140]]].forEach(function (f) {
+          var rr = r + f[0] * w * 2, R0 = Math.max(0, rr - w), R1 = rr + w, gr = h.createRadialGradient(L.x, L.y, R0, L.x, L.y, R1);
+          var aa = a * (f[0] === 0 ? 1 : 0.45);
+          gr.addColorStop(0, rgba(f[1], 0)); gr.addColorStop(0.5, rgba(f[1], aa)); gr.addColorStop(1, rgba(f[1], 0));
+          h.fillStyle = gr; h.beginPath(); h.arc(L.x, L.y, R1, 0, 6.283); h.fill();
+        });
+      }
+      function rays(n, len, a, seed) { var R = ivsRng(seed); h.lineCap = 'round'; for (var i = 0; i < n; i++) { var an = R() * 6.283, l = len * (0.5 + R()), gr = h.createLinearGradient(L.x, L.y, L.x + Math.cos(an) * l, L.y + Math.sin(an) * l); gr.addColorStop(0, rgba(col, a)); gr.addColorStop(1, rgba(col, 0)); h.strokeStyle = gr; h.lineWidth = Math.max(0.8, s * 0.22); h.beginPath(); h.moveTo(L.x, L.y); h.lineTo(L.x + Math.cos(an) * l, L.y + Math.sin(an) * l); h.stroke(); } }
+      glow(s * 1.5, 0.95 * br); glow(s * 4, 0.28 * br);            // bright core and normal bloom every eye sees
+      if (kind === 'bi') { ring(s * 5.0, s * 0.9, 0.18 * br); glow(s * 6, 0.05 * br); }
+      else if (kind === 'tri') { ring(s * 4.0, s * 0.8, 0.13 * br); ring(s * 6.8, s * 0.9, 0.085 * br); glow(s * 7, 0.04 * br); }
+      else if (kind === 'edof') { ring(s * 3.6, s * 0.7, 0.06 * br); glow(s * 4.5, 0.035 * br); }
+      else if (kind === 'nd') { glow(s * 4.2, 0.07 * br); rays(6, s * 3, 0.07 * br, idx + 3); }
+      if (g) { glow(s * (7 + 6 * g), 0.055 * g * br); rays(10 + 4 * g, s * (3.5 + 3.5 * g), 0.09 + 0.04 * g, idx + 11); }
     });
-    c.restore();
+    var soft = blur(hl, 1.3);
+    c.save(); c.globalCompositeOperation = 'lighter'; c.drawImage(soft, 0, 0); c.restore();
   }
 
   /* ---------- one option rendered over the whole scene ---------- */
