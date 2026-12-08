@@ -147,7 +147,7 @@
   }
 }
 </script>
-<script src="https://kit.fontawesome.com/8d5cac4b15.js" crossorigin="anonymous" defer></script> <!-- Fontawesome signed in kit -->
+<link rel="stylesheet" href="fontawesome/css/all.min.css?v=20261207"><link rel="stylesheet" href="fontawesome/css/v4-shims.min.css?v=20261207"> <!-- Font Awesome Free 6, self-hosted (7 Dec 2026) -->
     <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V3DX49N7XV"></script>
 <script>
@@ -197,6 +197,7 @@
 <link rel="stylesheet" href="css/reader.css?v=20261116">
 <style id="rpc-linkfix">.text .dr-note a,.text .dr-flag a,.text .vh-ans a,.text figcaption a,.text dd a,.text th a,.text .qc-today a,.text .fl-photo-content a,.text>a,.text div>a:not([class]){color:var(--brand-secondary);text-decoration:underline;font-weight:500}</style>
 <style id="okat-best">.okat-best{display:inline-block;background:#FFB300;color:#1b1b1b;font-weight:700;font-size:12.5px;letter-spacing:.2px;border-radius:4px;padding:2px 8px;margin:0 0 6px}.okat-bestbox{border:1px solid #FFB300;background:#FFF8E1;border-radius:8px;padding:12px 16px;margin:14px 0}.okat-bestbox p{margin:0}.sidebar-okat strong .okat-best{display:block;width:max-content;margin:0 0 4px}</style>
+<style id="analogy-box">.analogy-box{background:#FDF1F5;border:1px solid #F1C6D6;border-left:6px solid #B0275A;border-radius:12px;padding:16px 20px 12px;margin:28px 0 24px;color:#2b2b2b}.analogy-box .analogy-tag{display:inline-block;background:#B0275A;color:#fff!important;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;border-radius:999px;padding:3px 11px;margin:0 0 8px}.analogy-box .analogy-tag .fa{margin-right:5px;color:#fff!important}.analogy-box h2,.analogy-box h3{color:#8A1C46!important;border-bottom:0!important;margin-top:0!important;padding-bottom:0!important;font-size:1.45rem}.analogy-box table{background:#fff;margin-bottom:12px}.analogy-box thead th{background:#B0275A!important;color:#fff!important;border-color:#B0275A!important}.analogy-box th[scope=row]{background:#FBE3EC!important;color:#5a1530;font-size:13.5px}.analogy-box td{font-size:14px}.analogy-box .analogy-tips{background:#fff;border:1px dashed #D98AA8;border-radius:8px;padding:10px 14px;margin:10px 0}.analogy-box .analogy-tips ul{margin:6px 0 2px;padding-left:20px}.analogy-box .analogy-limit,.analogy-box .analogy-note{font-size:13px;color:#6b3a4e;margin:8px 0 2px}.analogy-box .analogy-limit strong{color:#8A1C46}@media (max-width:575.98px){.analogy-box{padding:14px 14px 10px}.analogy-box h2,.analogy-box h3{font-size:1.25rem}}.analogy-tips strong{color:#8A1C46;font-weight:700}@media (max-width:575.98px){.analogy-box table.analogy-table,.analogy-box table.analogy-table tbody,.analogy-box table.analogy-table tr,.analogy-box table.analogy-table th,.analogy-box table.analogy-table td{display:block;width:100%}.analogy-box table.analogy-table thead{display:none}.analogy-box table.analogy-table tr{margin-bottom:10px;border:1px solid #F1C6D6;border-radius:8px;overflow:hidden}.analogy-box table.analogy-table th[scope=row]{white-space:normal}.analogy-box table.analogy-table td[data-label]::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;color:#B0275A}}</style>
 </head>
   <body class="theme-blog">
 
@@ -362,12 +363,18 @@
 <p class="grad-note"><strong>Part of the</strong> <a href="surgery-simulator.html">Surgery Simulator</a>: capsulorhexis, fluidics, incisions, nucleus, hydrodissection, IOL, toric alignment, PCR, MSICS, trabeculectomy and intravitreal injection.</p>
 <h2 id="sim" class="grad-section">The simulator</h2>
 <div id="sim-rhexis"></div>
-<script src="js/surgsim.js?v=20261201"></script>
+<script src="js/surgsim.js?v=20261207"></script>
 <script>SURGSIM.rhexis(document.getElementById("sim-rhexis"));</script>
 <noscript><p>The simulator needs JavaScript. The notes below still explain every step.</p></noscript>
 <p class="grad-note"><strong>A teaching model.</strong> This simulator reproduces the decisions and the visible signs, not the feel of real tissue. It does not replace wet-lab practice, supervised surgery or a commercial virtual-reality trainer. Original drawings and code.</p>
 <h2 id="how" class="grad-section">How to use it</h2><ol><li>Choose a case. Stain the capsule or insert a pupil ring first if the case needs it.</li><li>Press near the centre and drag outward to make the first cut to about 2.5 to 2.75 mm from the centre.</li><li>Press within 1 mm of the tear front (the white dot) to grasp the flap, then pull in the direction you want the tear to go.</li><li>Release and regrasp every 2 to 3 clock hours. Top up OVD when the bar falls.</li><li>Finish by joining the start from outside in. Your rhexis is scored on size, roundness, centration and optic overlap.</li></ol>
 <h2 id="teach" class="grad-section">What it teaches</h2><div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th>Situation</th><th>What the simulator shows</th><th>What to do in theatre</th></tr></thead><tbody><tr><td>Long pull without regrasping</td><td>Control falls; the tear drifts outward</td><td>Regrasp close to the tear front</td></tr><tr><td>Shallow chamber</td><td>OVD runs out; outward drift increases</td><td>Top up OVD; consider a dispersive-cohesive combination</td></tr><tr><td>Young, elastic capsule</td><td>Strong outward tendency</td><td>Short, centripetal pulls</td></tr><tr><td>White, swollen lens</td><td>No red reflex; edge hard to see; fast runout</td><td>Trypan blue, high-viscosity OVD, decompress the lens</td></tr><tr><td>Small pupil</td><td>The tear front disappears behind the iris</td><td>Expand the pupil, or plan a smaller rhexis you can see</td></tr></tbody></table></div>
+<aside class="analogy-box" aria-labelledby="an-rhexis">
+<p class="analogy-tag"><span class="fa fa-lightbulb-o" aria-hidden="true"></span>Think of it this way</p>
+<h3 id="an-rhexis">Tearing a circle in cling film</h3>
+<p>Try tearing a neat circle out of cling film stretched over a bowl. The tear goes wherever the pull sends it: pull along the edge of the circle and it stays round; pull outward and it races towards the rim. The anterior capsule behaves in much the same way.</p><div class="analogy-tips"><p style="margin:0 0 4px"><strong>What the cling film tells you</strong></p><ul><li>Regrasp the flap close to the tearing edge, often, so you stay in control of the direction.</li><li>Keep the pull tangential (along the circle), not outward.</li><li>If the bowl underneath pushes up, the film tears outward. In the eye, positive pressure (a shallow chamber, a swollen white cataract) does the same, so top up the viscoelastic to flatten the capsule.</li></ul></div>
+<p class="analogy-limit"><strong>Where the comparison stops:</strong> cling film is the same everywhere; the capsule is not. It is thinner and more elastic in children and weaker in pseudoexfoliation, so the same pull can behave differently in different eyes.</p>
+</aside>
 <h2 id="mistakes" class="grad-section">Common mistakes</h2><ul><li>Starting the first cut too far out, so the rhexis ends up too large to overlap the optic.</li><li>Holding the flap far from the tear front and pulling for half the circle.</li><li>Ignoring a shallowing chamber until the tear has already run out.</li><li>Closing from inside the start point, which leaves a tag that can split radially later.</li></ul>
 
 <div class="selftest" data-mode="cards"><h3 class="mt-4" style="color: var(--brand-accent);">Revise with flip cards</h3><script type="application/json">[{"f": "Ideal rhexis for a 6 mm optic", "b": ["About 5 to 5.5 mm, round, centred", "360° overlap of the optic edge"]}, {"f": "Why the tear runs out", "b": ["Pulling outward, long pulls without regrasping", "Shallow chamber; high pressure in the lens (intumescent)"]}, {"f": "Rescue a runout", "b": ["Refill OVD to flatten the lens", "Unfold the flap and pull back towards the centre (Little technique)"]}, {"f": "White cataract", "b": ["Trypan blue; high-viscosity OVD", "Decompress the lens before tearing"]}]</script></div>
@@ -417,11 +424,25 @@
 <div class="rs-box rs-start">
   <h6>Start exploring</h6>
   <div class="rs-tiles">
+    <a class="rs-sims" href="eye-simulators.html" style="grid-column:1/-1"><span class="fa fa-gamepad"></span><b>All simulators</b><small>73 hands-on tools, vision to surgery</small></a>
     <a href="start-here.html"><span class="fa fa-compass"></span><b>Start here</b><small>New reader? Begin here</small></a>
-    <a href="resident-learning-dashboard.html"><span class="fa fa-th-large"></span><b>Learning dashboard</b><small>Filter all 799 pages</small></a>
+    <a href="resident-learning-dashboard.html"><span class="fa fa-th-large"></span><b>Learning dashboard</b><small>Filter all 810 pages</small></a>
     <a href="desk-reference.html"><span class="fa fa-clipboard"></span><b>Desk reference</b><small>Charts, doses, calculators</small></a>
     <a href="mock-tests.html"><span class="fa fa-pencil-square-o"></span><b>Mock tests</b><small>Free, timed, explained</small></a>
   </div>
+</div>
+<div class="rs-box rs-practice">
+  <h6>Practise hands-on</h6>
+  <ul class="rs-list rs-ico">
+    <li><a href="diagnostics-lab.html"><span class="fa fa-flask" aria-hidden="true"></span>Diagnostics Lab (all)</a></li>
+    <li><a href="oct-practice-interpretation.html"><span class="fa fa-eye" aria-hidden="true"></span>OCT reading practice</a></li>
+    <li><a href="perimetry-practice-visual-field-interpretation.html"><span class="fa fa-th" aria-hidden="true"></span>Visual field practice</a></li>
+    <li><a href="opd-simulator.html"><span class="fa fa-stethoscope" aria-hidden="true"></span>OPD simulator</a></li>
+    <li><a href="surgery-simulator.html"><span class="fa fa-user-md" aria-hidden="true"></span>Surgery simulator</a></li>
+    <li><a href="iol-power-calculator-srkt-holladay-hoffer-haigis.html"><span class="fa fa-calculator" aria-hidden="true"></span>IOL power calculator</a></li>
+    <li><a href="biometry-printout-practice-interpretation.html"><span class="fa fa-calculator" aria-hidden="true"></span>Biometry printout practice</a></li>
+    <li><a href="retinoscopy-simulator-practice.html"><span class="fa fa-eye" aria-hidden="true"></span>Retinoscopy simulator</a></li>
+  </ul>
 </div>
 <a class="sidebar-okat sidebar-dec sidebar-learn" href="learn-ophthalmology-differently-books.html" aria-label="Four books that teach ophthalmology differently, by Dr Dhaval Patel"> <div class="so-covers"><img src="images/sherlocks-eye-clinic-thumb.jpg" alt="" width="200" height="320" loading="lazy"><img src="images/eye-court-ophthal-adalat-thumb.jpg" alt="" width="200" height="320" loading="lazy"><img src="images/ophthalmind-thumb.jpg" alt="" width="200" height="320" loading="lazy"></div> <strong>New: learn ophthalmology differently</strong> <span>Detective cases, courtroom trials, 1,188 puzzles and ophthalmology in verse. Free samples inside.</span><br> <em>See the four books &rarr;</em> </a> <a class="sidebar-okat sidebar-dec" href="decoded-series-ophthalmology-exam-books.html" aria-label="The Decoded series of exam books by Dr Dhaval Patel">
   <div class="so-covers"><img src="images/fico-decoded-thumb.jpg" alt="" width="200" height="320" loading="lazy"><img src="images/okap-abo-decoded-thumb.jpg" alt="" width="200" height="320" loading="lazy"><img src="images/febo-decoded-thumb.jpg" alt="" width="200" height="320" loading="lazy"></div>
@@ -438,29 +459,29 @@
 <div class="rs-box categories">
   <h6>Subspecialties <small>pages</small></h6>
   <ul class="rs-list rs-subs">
-    <li><a href="cornea.html">Cornea</a> <span class="rs-sep">&middot;</span> <a href="refractive-surgery-residents.html">Refractive</a><a class="rs-n" href="resident-learning-dashboard.html?s=C" title="See all 76 pages in the Learning Dashboard">76</a></li>
-    <li><a href="lens.html">Lens &amp; Cataract</a><a class="rs-n" href="resident-learning-dashboard.html?s=L" title="See all 79 pages in the Learning Dashboard">79</a></li>
-    <li><a href="glaucoma.html">Glaucoma</a><a class="rs-n" href="resident-learning-dashboard.html?s=G" title="See all 51 pages in the Learning Dashboard">51</a></li>
-    <li><a href="retina.html">Retina &amp; Vitreous</a><a class="rs-n" href="resident-learning-dashboard.html?s=R" title="See all 96 pages in the Learning Dashboard">96</a></li>
-    <li><a href="uvea.html">Uvea</a><a class="rs-n" href="resident-learning-dashboard.html?s=U" title="See all 28 pages in the Learning Dashboard">28</a></li>
+    <li><a href="cornea.html">Cornea</a> <span class="rs-sep">&middot;</span> <a href="refractive-surgery-residents.html">Refractive</a><a class="rs-n" href="resident-learning-dashboard.html?s=C" title="See all 78 pages in the Learning Dashboard">78</a></li>
+    <li><a href="lens.html">Lens &amp; Cataract</a><a class="rs-n" href="resident-learning-dashboard.html?s=L" title="See all 80 pages in the Learning Dashboard">80</a></li>
+    <li><a href="glaucoma.html">Glaucoma</a><a class="rs-n" href="resident-learning-dashboard.html?s=G" title="See all 54 pages in the Learning Dashboard">54</a></li>
+    <li><a href="retina.html">Retina &amp; Vitreous</a><a class="rs-n" href="resident-learning-dashboard.html?s=R" title="See all 99 pages in the Learning Dashboard">99</a></li>
+    <li><a href="uvea.html">Uvea</a><a class="rs-n" href="resident-learning-dashboard.html?s=U" title="See all 29 pages in the Learning Dashboard">29</a></li>
     <li><a href="neurophthalmology.html">Neuro-ophthalmology</a><a class="rs-n" href="resident-learning-dashboard.html?s=N" title="See all 47 pages in the Learning Dashboard">47</a></li>
-    <li><a href="pediatricophthalmology.html">Paediatrics</a> <span class="rs-sep">&middot;</span> <a href="strabismus.html">Strabismus</a><a class="rs-n" href="resident-learning-dashboard.html?s=P" title="See all 59 pages in the Learning Dashboard">59</a></li>
+    <li><a href="pediatricophthalmology.html">Paediatrics</a> <span class="rs-sep">&middot;</span> <a href="strabismus.html">Strabismus</a><a class="rs-n" href="resident-learning-dashboard.html?s=P" title="See all 60 pages in the Learning Dashboard">60</a></li>
     <li><a href="oculoplasty.html">Oculoplasty &amp; Orbit</a><a class="rs-n" href="resident-learning-dashboard.html?s=O" title="See all 43 pages in the Learning Dashboard">43</a></li>
-    <li><a href="oculartrauma.html">Ocular Trauma</a><a class="rs-n" href="resident-learning-dashboard.html?s=T" title="See all 14 pages in the Learning Dashboard">14</a></li>
-    <li><a href="opticslectures.html">Optics &amp; Refraction</a><a class="rs-n" href="resident-learning-dashboard.html?s=X" title="See all 88 pages in the Learning Dashboard">88</a></li>
+    <li><a href="oculartrauma.html">Ocular Trauma</a><a class="rs-n" href="resident-learning-dashboard.html?s=T" title="See all 15 pages in the Learning Dashboard">15</a></li>
+    <li><a href="opticslectures.html">Optics &amp; Refraction</a><a class="rs-n" href="resident-learning-dashboard.html?s=X" title="See all 90 pages in the Learning Dashboard">90</a></li>
     <li><a href="basicsciences.html">Basic Sciences</a><a class="rs-n" href="resident-learning-dashboard.html?s=B" title="See all 50 pages in the Learning Dashboard">50</a></li>
-    <li><a href="misc.html">General &amp; Mixed</a><a class="rs-n" href="resident-learning-dashboard.html?s=Z" title="See all 344 pages in the Learning Dashboard">344</a></li>
+    <li><a href="misc.html">General &amp; Mixed</a><a class="rs-n" href="resident-learning-dashboard.html?s=Z" title="See all 347 pages in the Learning Dashboard">347</a></li>
   </ul>
   <p class="rs-k">Browse by type</p>
   <div class="rs-chips">
-    <a href="resident-learning-dashboard.html?u=H">High-yield <i>188</i></a>
-    <a href="resident-learning-dashboard.html?u=V">Viva prep <i>409</i></a>
+    <a href="resident-learning-dashboard.html?u=H">High-yield <i>189</i></a>
+    <a href="resident-learning-dashboard.html?u=V">Viva prep <i>410</i></a>
     <a href="resident-learning-dashboard.html?u=K">Classifications <i>63</i></a>
-    <a href="resident-learning-dashboard.html?u=I">Imaging <i>75</i></a>
-    <a href="resident-learning-dashboard.html?u=S">Surgical <i>143</i></a>
-    <a href="resident-learning-dashboard.html?u=E">Emergencies <i>33</i></a>
-    <a href="resident-learning-dashboard.html?u=A">Calculators <i>110</i></a>
-    <a href="resident-learning-dashboard.html?u=Q">Quizzes <i>212</i></a>
+    <a href="resident-learning-dashboard.html?u=I">Imaging <i>76</i></a>
+    <a href="resident-learning-dashboard.html?u=S">Surgical <i>151</i></a>
+    <a href="resident-learning-dashboard.html?u=E">Emergencies <i>35</i></a>
+    <a href="resident-learning-dashboard.html?u=A">Calculators <i>120</i></a>
+    <a href="resident-learning-dashboard.html?u=Q">Quizzes <i>213</i></a>
   </div>
 </div>
 <div class="rs-box">
@@ -557,13 +578,9 @@
               </ul>
               <h2 class="ftco-heading-2">Dr. Dhaval Patel's Books</h2>
               <ul class="list-unstyled">
-                <li><a href="okat-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OKAT Decoded (3 volumes)</a></li>
-                <li><a href="frcophth-decoded.html"><span class="fa fa-chevron-right mr-2"></span>FRCOphth Decoded (Part 1 &amp; 2)</a></li>
-                <li><a href="fico-decoded.html"><span class="fa fa-chevron-right mr-2"></span>FICO Decoded (ICO exams)</a></li>
-                <li><a href="okap-abo-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OKAP &amp; ABO Decoded</a></li>
-                <li><a href="febo-decoded.html"><span class="fa fa-chevron-right mr-2"></span>FEBO Decoded</a></li>
-                <li><a href="mykindlebooks.html#ophthalmology-books"><span class="fa fa-chevron-right mr-2"></span>For Ophthalmology Residents</a></li>
-                <li><a href="mykindlebooks.html"><span class="fa fa-chevron-right mr-2"></span>See All My Books</a></li>
+                <li><a href="decoded-series-ophthalmology-exam-books.html"><span class="fa fa-chevron-right mr-2"></span>Exam books (Decoded series)</a></li>
+                <li><a href="mykindlebooks.html#optom-decoded"><span class="fa fa-chevron-right mr-2"></span>Optometry, technician and nursing books</a></li>
+                <li><a href="mykindlebooks.html"><span class="fa fa-chevron-right mr-2"></span>See all my books</a></li>
               </ul>
             </div>
           </div>
@@ -623,7 +640,7 @@
   <script src="js/jquery.magnific-popup.min.js"></script>
   <script src="js/jquery.animateNumber.min.js"></script>
   <script src="js/scrollax.min.js"></script>
-  <script src="js/main.js?v=20261106"></script>
+  <script src="js/main.js?v=20261208"></script>
 
     <script src="book-carousel/book-carousel.js?v=20261201"></script>
 
@@ -633,5 +650,6 @@
 <script src="js/site-extras.js?v=20261201" defer></script>
 <script src="js/reader.js?v=20261116" defer></script>
 <script src="js/amazon-store.js?v=20261201" defer></script>
+<script src="js/range-steps.js?v=20261207" defer></script>
 </body>
 </html>

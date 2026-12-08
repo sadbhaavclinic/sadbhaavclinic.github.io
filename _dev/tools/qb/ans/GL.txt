@@ -1,0 +1,355 @@
+@@ 8
+# Mechanical theory
+- Raised IOP deforms the lamina cribrosa (posterior bowing, compression of laminar beams), blocking axoplasmic flow at the lamina and causing ganglion cell death by apoptosis; the larger superior and inferior laminar pores explain early arcuate defects.
+# Vascular theory
+- Reduced or unstable optic nerve head perfusion (low ocular perfusion pressure, nocturnal hypotension, vasospasm, faulty autoregulation) causes ischaemia; important in normal-tension glaucoma (disc haemorrhages, migraine, Raynaud).
+# Unifying concepts
+- Biomechanics (translaminar pressure gradient with low CSF pressure), neurotrophic factor deprivation (BDNF), glutamate excitotoxicity, oxidative stress, glial activation, mitochondrial dysfunction; both mechanisms interact.
+# Clinical relevance
+- IOP is the only proven modifiable factor (EMGT, OHTS); neuroprotection (brimonidine: LoGTS; nicotinamide trials) and blood pressure management are being studied.
+@@ 10
+# Structure–function correlation
+- Structural loss (RNFL and GCL thinning on OCT) often precedes detectable field loss: 25–35% ganglion cells may be lost before standard perimetry shows a defect; in advanced disease, OCT floors out and fields are better for monitoring.
+- Map structure to function: superior RNFL to inferior field; macular GCL to central 10° field (use 10-2).
+# Detecting progression: fields
+- Event analysis (GPA in Humphrey: change from baseline at the same points; “likely progression”), trend analysis (rate of change of VFI or MD in dB per year; regression).
+- Need enough tests: about six fields in the first 2 years to detect fast progressors.
+# OCT
+- Guided progression analysis of RNFL and GCL; rates of thinning (µm per year); beware artefacts, segmentation errors, floor effect, ageing (about 0.5 µm per year).
+# Clinical use
+- Combine structure and function, confirm with repeat tests, judge rate against life expectancy, adjust target IOP.
+@@ 11
+# Why monitor IOP over 24 hours
+- IOP fluctuates (peak often in early morning or at night when supine); single office readings miss peaks in a third or more of patients; fluctuation may matter in progression despite “normal” office IOP.
+# Methods
+- Diurnal phasing in hospital (every 2–3 hours, including supine readings), modified (office hours) phasing.
+- Home tonometry: rebound tonometer (iCare HOME), self-operated; good agreement with Goldmann for monitoring trends.
+- Continuous: contact lens sensor (Triggerfish: relative changes), implantable sensors (Eyemate) for research.
+# Indications
+- Progression despite controlled office IOP, normal-tension glaucoma, suspected nocturnal spikes, checking drug effect, before surgery decisions.
+@@ 12
+# Minimum diagnostic criteria for POAG
+- Adult, open angle on gonioscopy, characteristic glaucomatous optic neuropathy (rim thinning, notching, RNFL defects, disc haemorrhages) with or without corresponding reproducible field defect, no secondary cause; IOP not part of the definition.
+# Severity staging
+- Hodapp–Parrish–Anderson (mild: MD better than −6 dB; moderate −6 to −12; severe worse than −12 or central involvement), ICD-10 staging.
+# Target pressure
+- The IOP range at which progression is unlikely to affect quality of life: start with 20–30% reduction (mild), 30–40% (moderate), 40% or more or IOP in low teens (severe); adjust for age, life expectancy, rate of progression, risk factors; reassess regularly.
+# Modern diagnosis and management
+- Diagnosis: OCT (RNFL, GCL, BMO-MRW), standard automated perimetry, pachymetry, gonioscopy, AI-assisted disc analysis.
+- Management: SLT first-line or prostaglandin analogues; add agents, consider MIGS, trabeculectomy with MMC or drainage devices for progression; adherence support; low-vision aids in advanced disease.
+@@ 13
+# Definitions
+- Ocular hypertension: IOP above 21 mmHg on repeated measurement with normal discs, fields and open angles.
+- Glaucoma suspect: one or more of suspicious disc or RNFL, suspicious field, raised IOP, angle-closure suspect or strong family history, without definite damage.
+# Risk assessment (OHTS and EGPS)
+- Older age, higher IOP, thinner central cornea, larger cup-disc ratio, higher pattern standard deviation; disc haemorrhage; risk calculators estimate 5-year conversion.
+# Management
+- OHTS: treatment reduced 5-year conversion from 9.5% to 4.4%; treat high-risk patients (e.g. IOP over 30 mmHg, thin cornea, family history, single-eyed); low-risk may be observed.
+- Aim for 20% reduction; SLT or prostaglandin analogue.
+# Follow-up
+- Every 6–12 months: IOP, disc photographs or OCT, fields; more often if high risk.
+@@ 15
+# Plateau iris
+- Anteriorly positioned ciliary processes push the peripheral iris forward against the trabecular meshwork; flat iris plane centrally with deep central AC; narrow angle remains after a patent iridotomy.
+# Diagnosis
+- Gonioscopy: “double hump” sign on indentation; UBM shows anterior ciliary processes with no ciliary sulcus.
+# Plateau iris configuration vs syndrome
+- Configuration: anatomical appearance; syndrome: angle closure and IOP rise despite a patent iridotomy (often on dilatation).
+# Management
+- Laser peripheral iridotomy first (to exclude pupil block), laser iridoplasty (ALPI), pilocarpine, lens extraction (with or without endocyclophotocoagulation), trabeculectomy for chronic disease.
+@@ 16
+# Provocative tests for angle closure
+- Prone test (lie prone for 60 minutes; IOP rise of 8 mmHg or more is positive), dark room test, combined dark-room prone test, mydriatic test (weak mydriatics; risk of precipitating attack), pilocarpine-phenylephrine test, water drinking test (for open-angle outflow reserve).
+# Limitations
+- Low sensitivity and specificity, risk of inducing an attack; largely replaced by gonioscopy, dark-room gonioscopy, AS-OCT and UBM (dynamic imaging in light and dark).
+# Use today
+- Mostly research or in selected patients to decide on prophylactic iridotomy; ZAP showed low conversion rates in primary angle-closure suspects.
+@@ 17
+# Reverse pupillary block
+- Pressure in the anterior chamber exceeds that in the posterior chamber, pushing the mid-peripheral iris backwards against the zonules and lens (concave iris).
+# Settings
+- Pigment dispersion syndrome (blinking, accommodation), after phakic IOL, after silicone oil, after some vitrectomy (intraoperative lens-iris diaphragm retropulsion syndrome, LIDRS) with mydriasis and deep AC.
+# Consequences
+- Iris rubbing against zonules releases pigment (transillumination defects, Krukenberg spindle, pigmentary glaucoma).
+# Management
+- Laser peripheral iridotomy equalises pressures and flattens the iris (debated long-term benefit in PDS); lifting the iris during surgery for LIDRS.
+@@ 19
+# Clinical features
+- Glaucomatous disc changes and field defects with IOP never above 21 mmHg; disc haemorrhages common; dense paracentral field defects close to fixation; more common in East Asian populations, women, and with vasospasm.
+# Pathogenesis
+- IOP-dependent component (still benefits from lowering), vascular dysregulation (migraine, Raynaud, nocturnal hypotension, sleep apnoea), low CSF pressure (translaminar gradient), autoimmune factors, OPTN gene.
+# Differential diagnosis
+- Undetected high IOP (diurnal phasing), compressive optic neuropathy (MRI if atypical: young age, pallor more than cupping, field respecting vertical meridian), previous ischaemic events, myopic discs, congenital anomalies, burnt-out secondary glaucoma.
+# Management
+- CNTGS: 30% IOP reduction slowed progression; prostaglandin analogues, SLT, brimonidine (LoGTS), surgery if progressive; avoid nocturnal hypotension (adjust antihypertensive timing); manage sleep apnoea; regular fields.
+@@ 20
+# Definitions
+- Advanced glaucoma: severe field loss (MD worse than −12 dB or fixation threatened) or cup-disc ratio 0.9 or more.
+- Absolute glaucoma: no perception of light with high IOP; painful blind eye.
+# Management of advanced glaucoma
+- Low target IOP (low teens or less), early surgery (trabeculectomy with MMC; snuff-out risk is low), 10-2 fields, low-vision support.
+# Management of absolute glaucoma
+- Aim is comfort: topical steroids and cycloplegics, IOP-lowering drops if needed, cyclophotocoagulation (diode), retrobulbar alcohol or chlorpromazine injection, evisceration or enucleation for intractable pain; cosmetic shell or prosthesis.
+@@ 21
+# ZAP trial (Zhongshan Angle Closure Prevention)
+- 889 Chinese primary angle-closure suspects: laser iridotomy in one eye, the other as control.
+- Low incidence of progression to angle closure (about 4–5 per 1000 eye-years); LPI halved the risk but number needed to treat is high; routine prophylactic LPI not recommended for all suspects (similar in ANA-LIG).
+# EAGLE trial
+- 419 patients aged 50 or more with primary angle closure (IOP 30 mmHg or more) or PACG: clear lens extraction vs LPI with drops.
+- Lens extraction gave better quality of life, lower IOP, fewer medications, fewer surgeries, and was cost-effective.
+# Clinical implications
+- Lens extraction is a first-line option in PAC with raised IOP and PACG in people aged 50 or more; LPI still used for acute attacks and selected suspects.
+@@ 24
+# Aniridia
+- Bilateral partial or complete absence of iris; PAX6 gene (11p13); autosomal dominant (two-thirds) or sporadic.
+# WAGR syndrome
+- Sporadic deletion including WT1: Wilms tumour, aniridia, genitourinary anomalies, mental retardation: renal ultrasound every 3 months until 8 years.
+# Ocular features
+- Photophobia, nystagmus, foveal hypoplasia, aniridia-associated keratopathy (limbal stem cell deficiency), cataract, glaucoma (about 50%: angle closure by iris stump rotating forward), optic nerve hypoplasia, ectopia lentis.
+# Management
+- Tinted or iris contact lenses, refractive correction, low-vision aids; glaucoma: medications, goniotomy (prophylactic), trabeculectomy, drainage devices; keratopathy: lubricants, limbal stem cell transplant, keratoprosthesis; careful cataract surgery (artificial iris implants).
+@@ 25
+# Childhood Glaucoma Research Network (CGRN) classification (2013)
+- Primary: primary congenital glaucoma (neonatal, infantile, late-recognised; spontaneously arrested), juvenile open-angle glaucoma.
+- Secondary: glaucoma with non-acquired ocular anomalies (Axenfeld–Rieger, Peters, aniridia, ectropion uveae), glaucoma with non-acquired systemic disease (Sturge–Weber, NF1, Marfan, Lowe, rubella), glaucoma with acquired conditions (uveitis, trauma, steroids, tumours, ROP), glaucoma following cataract surgery.
+# Definitions
+- Childhood glaucoma: IOP-related damage to the eye in a child (two or more of: IOP over 21 mmHg, optic disc cupping, corneal changes such as Haab striae or enlargement, progressive myopia, glaucomatous field defect).
+- Glaucoma suspect in children: one criterion.
+@@ 27
+# Phacolytic glaucoma
+- Open-angle glaucoma caused by leakage of high-molecular-weight lens proteins through an intact capsule of a hypermature cataract; macrophages and proteins block the trabecular meshwork.
+# Features
+- Elderly, poor vision for long, sudden pain and redness, very high IOP, corneal oedema, deep AC with floating white particles (no KPs), pseudohypopyon, open angle.
+# Management
+- Lower IOP (topical and systemic, IV mannitol), topical steroids; cataract extraction (SICS or ECCE) with thorough AC wash; trabeculectomy rarely needed.
+# Differential
+- Phacomorphic (swollen lens, shallow AC, angle closure), lens particle glaucoma (after trauma or surgery), phacoanaphylactic uveitis.
+@@ 29
+# Steroid-induced glaucoma
+- IOP rise after corticosteroids by any route (topical, periocular, intravitreal, systemic, inhaled, skin); about 30% are moderate responders and 5% high responders; higher in POAG, children, high myopes, connective tissue disease.
+# Mechanism
+- Increased extracellular matrix in the trabecular meshwork, reduced phagocytosis, cytoskeletal changes (cross-linked actin networks), myocilin induction.
+# Features
+- Usually 2–6 weeks after starting; open angle; mimics POAG; vernal keratoconjunctivitis in boys using steroids unsupervised is a classic Indian presentation.
+# Management
+- Stop or reduce steroid, use lower-potency agents (loteprednol, fluorometholone), steroid-sparing drugs; IOP-lowering drops, SLT (works well), surgery (trabeculectomy) for persistent cases; remove depot steroids (sub-Tenon triamcinolone, implants) if needed.
+@@ 30
+# Causes of secondary glaucoma
+- Open angle: pigmentary, pseudoexfoliation, steroid, uveitic (trabeculitis), lens-induced (phacolytic, lens particle), traumatic (angle recession, hyphaema, ghost cell), raised episcleral venous pressure (CCF, Sturge–Weber, TED), tumours.
+- Angle closure with pupil block: phacomorphic, ectopia lentis, seclusio pupillae (iris bombé), aphakic and pseudophakic pupil block.
+- Angle closure without pupil block: NVG, ICE syndrome, epithelial downgrowth, aqueous misdirection, choroidal effusion, posterior segment tumours, scleral buckle, PAS after inflammation.
+# Pattern of IOP rise in uveitic glaucoma
+- Acute inflammation: IOP often low (ciliary body shutdown) or high (trabeculitis: herpetic, Posner–Schlossman, toxoplasma).
+- Treatment phase: steroid response.
+- Chronic: PAS, trabecular scarring, seclusio pupillae; IOP rises as inflammation subsides and the ciliary body recovers.
+@@ 32
+# Pigment dispersion syndrome (PDS)
+- Young myopic men; posterior iris bowing (reverse pupil block) rubs pigment epithelium against zonules.
+# Features
+- Krukenberg spindle, mid-peripheral radial transillumination defects, heavily pigmented trabecular meshwork (homogeneous band), Zentmayer ring (pigment on zonules), Scheie line (posterior lens capsule pigment), concave iris on gonioscopy; IOP spikes after exercise or dilatation.
+# Pigmentary glaucoma
+- 10–35% of PDS patients over time; may become less active after 50 years (pigment burn-out).
+# Management
+- Prostaglandin analogues, pilocarpine (reduces contact but myopic RD risk), SLT or ALT (lower energy: heavy pigmentation causes spikes), laser iridotomy (flattens iris; uncertain benefit), trabeculectomy; check peripheral retina (lattice).
+@@ 33
+# Classification
+- Open angle: trabeculitis, trabecular obstruction by inflammatory cells and proteins, steroid response.
+- Angle closure: with pupil block (seclusio pupillae, iris bombé), without pupil block (PAS, ciliary body swelling and rotation).
+- Specific: Posner–Schlossman, Fuchs uveitis syndrome, herpetic and CMV anterior uveitis, JIA.
+# Treatment options
+- Control inflammation (topical, periocular or systemic steroids; immunosuppression; antivirals for herpetic and CMV uveitis).
+- Aqueous suppressants first (beta-blockers, CAIs, alpha-agonists); prostaglandins can be used when inflammation is controlled; avoid pilocarpine.
+- Laser iridotomy for pupil block (often needs surgical iridectomy).
+- Surgery: trabeculectomy with MMC (higher failure), drainage devices (Ahmed, Baerveldt: preferred in many), cyclophotocoagulation for refractory cases; perioperative steroid cover.
+@@ 37
+# Aphakic and pseudophakic glaucoma
+- Open angle: steroid response, inflammation, retained lens material, hyphaema, ghost cells, viscoelastic retention (early), vitreous in AC, epithelial downgrowth.
+- Angle closure: pupil block (AC IOL without iridotomy, vitreous in pupil), PAS, aqueous misdirection, NVG.
+# Evaluation
+- Gonioscopy, UBM (IOL position, ciliary body), B-scan.
+# Management
+- Medications, laser iridotomy (pupil block), Nd:YAG hyaloidotomy, IOL repositioning or exchange, vitrectomy for vitreous-related cases, drainage devices (preferred over trabeculectomy in aphakia), cyclophotocoagulation.
+@@ 41
+# Rho-kinase inhibitors
+- Netarsudil 0.02% (also norepinephrine transporter inhibition) and ripasudil: increase trabecular outflow by relaxing the meshwork, reduce episcleral venous pressure; once daily; side effects: conjunctival hyperaemia, corneal verticillata, subconjunctival haemorrhage; fixed combination with latanoprost.
+# Latanoprostene bunod 0.024%
+- Prostaglandin analogue linked to a nitric oxide-donating group: dual action (uveoscleral and trabecular outflow); slightly greater IOP lowering than latanoprost.
+# Omidenepag isopropyl 0.002%
+- Selective EP2 receptor agonist (non-prostaglandin FP); increases both outflows; less periorbitopathy; avoid in pseudophakic eyes (macular oedema) and with tafluprost.
+# Preservative-free therapy
+- Benzalkonium chloride causes ocular surface disease, poor adherence and surgical failure; preservative-free or alternative preservatives (Polyquad, SofZia); unit-dose and multi-dose PF bottles; sustained-release implants (bimatoprost SR, travoprost intracameral implant).
+@@ 43
+# Laser peripheral iridotomy (LPI)
+- Nd:YAG (with or without argon pre-treatment), superior or temporal peripheral iris; indications: angle closure with pupil block, fellow eye of acute angle closure, PAC; complications: IOP spike, bleeding, dysphotopsia, cataract.
+# Laser iridoplasty (ALPI)
+- Contraction burns to the peripheral iris; for plateau iris and when LPI fails to open the angle, acute attack not responding to medication.
+# ALT and SLT
+- ALT (argon, 50 µm burns, thermal damage), largely replaced by SLT (532 nm Q-switched frequency-doubled Nd:YAG, 400 µm spot, selectively targets pigmented cells, repeatable).
+- Indications: POAG, ocular hypertension, PXF, pigmentary glaucoma; first-line (LiGHT).
+- Effect: 20–30% IOP reduction in responders; lasts about 2–5 years.
+# Others
+- Cyclophotocoagulation (diode, micropulse), laser suture lysis, YAG hyaloidotomy, goniopuncture after deep sclerectomy.
+@@ 44
+# Indications
+- Progression or uncontrolled IOP despite maximum tolerated therapy, advanced disease needing low targets, poor adherence or intolerance, primary surgery in selected cases.
+# Steps
+- Traction suture, fornix or limbus-based conjunctival flap, antimetabolite (MMC 0.2–0.4 mg/mL for 1–3 minutes, or injected), partial-thickness scleral flap, sclerostomy (punch), peripheral iridectomy, flap closure with adjustable or releasable sutures, watertight conjunctival closure, AC maintenance.
+# Factors affecting success
+- Better: older patients, Caucasian, primary surgery, no previous conjunctival surgery.
+- Worse: young age, Black or Indian ethnicity, previous surgery, uveitis, NVG, aphakia, long-term topical medication, active inflammation.
+# Wound modulation
+- Antimetabolites: MMC (stronger, longer), 5-FU (injections post-operatively); anti-VEGF, collagen matrix implants (Ologen) as alternatives; intensive post-operative steroids; needling with antimetabolites; bleb massage and suture lysis.
+# Complications
+- Early: hypotony, shallow AC, choroidal effusion, bleb leak, hyphaema, aqueous misdirection; late: bleb failure, encapsulation, blebitis and endophthalmitis, cataract, hypotony maculopathy.
+@@ 47
+# Encapsulated bleb (Tenon cyst)
+- Dome-shaped, tense, elevated, vascularised bleb with thick wall; occurs 2–8 weeks after surgery; IOP rises.
+# Risk factors
+- Previous topical medication (especially sympathomimetics), young age, male, previous surgery, no antimetabolite use, laser trabeculoplasty.
+# Management
+- Aqueous suppressants, digital massage, observation (many improve over months).
+- Needling (bleb revision) with 5-FU or MMC injection.
+- Surgical excision of the cyst wall with antimetabolites if needling fails.
+@@ 48
+# Releasable sutures
+- Scleral flap sutures that can be removed at the slit lamp without laser, by pulling an externalised knot in the cornea or conjunctiva.
+# Advantages
+- Tight closure at surgery lowers early hypotony and shallow AC; controlled titration of flow after surgery (days 7–21); no laser needed; can be removed through thick Tenon.
+# Disadvantages
+- Exposed suture end can irritate or cause infection; difficult if covered by epithelium; timing affects outcome (earlier with 5-FU, up to several weeks with MMC).
+# Alternatives
+- Laser suture lysis (Hoskins or Mermoud lens), adjustable sutures.
+@@ 49
+# Types
+- Non-valved (Molteno, Baerveldt 250 and 350 mm²): need temporary tube ligation or ripcord; lower long-term IOP.
+- Valved (Ahmed FP7): flow-restrictive valve; immediate IOP control; higher hypertensive phase.
+- Newer: PAUL glaucoma implant, Ahmed ClearPath; Aurolab aqueous drainage implant (low cost, India).
+# Mechanism
+- Tube in the AC, sulcus or pars plana drains aqueous to a plate placed 8–10 mm behind the limbus; fibrous capsule forms around the plate and controls absorption.
+# Indications
+- Failed trabeculectomy, NVG, uveitic glaucoma, ICE syndrome, aphakia, extensive conjunctival scarring, after PK or keratoprosthesis, childhood glaucoma after failed angle surgery.
+# Evidence
+- TVT (tube vs trab after previous surgery), PTVT (primary), ABC and AVB (Ahmed vs Baerveldt).
+# Complications
+- Hypotony, hypertensive phase, tube exposure (patch graft), tube–corneal touch and endothelial loss, diplopia (motility), plate extrusion, endophthalmitis, tube blockage.
+@@ 50
+# Diode cyclophotocoagulation (transscleral)
+- 810 nm laser applied 1.2 mm behind the limbus with G-probe, about 1.5–2 W for 1.5–2 seconds; destroys ciliary epithelium to reduce aqueous secretion.
+- Indications: refractory glaucoma, painful blind eyes, poor surgical candidates, NVG.
+- Complications: inflammation, hypotony, phthisis, pain, scleral thinning, loss of vision (in seeing eyes).
+# Micropulse transscleral cyclophotocoagulation
+- Repeated short on-off cycles (micropulse) allow tissue cooling; may also increase uveoscleral outflow.
+- Fewer complications, can be used in seeing eyes and earlier disease; effect moderate, may need repeating.
+# Endocyclophotocoagulation (ECP)
+- Direct visualisation through an endoscope; often combined with phaco.
+@@ 51
+# Non-penetrating glaucoma surgery
+- Remove the inner wall of Schlemm canal and juxtacanalicular meshwork without entering the AC; aqueous filters through the trabeculo-Descemet window.
+# Deep sclerectomy
+- Superficial and deep scleral flaps; deep flap removed with unroofing of Schlemm canal; collagen or other implants to keep the space; subconjunctival bleb forms; Nd:YAG goniopuncture later to enhance flow.
+# Viscocanalostomy
+- Injection of high-viscosity viscoelastic into Schlemm canal to dilate it; superficial flap sutured tight; no bleb intended.
+# Advantages and limits
+- Fewer complications (hypotony, shallow AC, choroidal effusion, cataract) than trabeculectomy; less IOP lowering; steep learning curve; not for angle-closure eyes.
+@@ 52
+# Combined phaco-trabeculectomy
+- One-site or two-site surgery: phacoemulsification with trabeculectomy (MMC).
+# Indications
+- Visually significant cataract with uncontrolled glaucoma or advanced disease needing low target IOP, patients who cannot attend two operations, angle closure with PAS.
+# Advantages and disadvantages
+- One anaesthesia and recovery; avoids post-cataract IOP spike; protects trabeculectomy from later cataract surgery.
+- IOP lowering less than trabeculectomy alone; more inflammation; higher failure than staged surgery.
+# Alternatives
+- Phaco alone (in PACG lowers IOP), phaco with MIGS, phaco with goniosynechialysis, staged surgery (trabeculectomy first, phaco 6 months later).
+@@ 53
+# Goniotomy
+- Incision of the trabecular meshwork from inside under direct gonioscopic view (Barkan lens); needs a clear cornea; incise 90–120° in one session.
+# Trabeculotomy
+- External approach (find Schlemm canal under a scleral flap, rotate a trabeculotome into the AC) or 360° circumferential trabeculotomy with an illuminated microcatheter or suture (better IOP outcomes); usable with cloudy corneas.
+# Indications
+- Primary congenital glaucoma (first-line), some secondary childhood glaucomas, juvenile open-angle glaucoma; combined trabeculotomy-trabeculectomy for severe or Indian presentations (high success in India).
+# Complications
+- Hyphaema, iris or lens injury, Descemet detachment, false passage, failure.
+@@ 54
+# LiGHT trial (Laser in Glaucoma and ocular HyperTension)
+- 718 newly diagnosed untreated OAG and OHT patients in the UK: SLT first vs eye drops first.
+- At 3 years: 74% of SLT patients were drop-free with similar quality of life, better IOP control and fewer surgeries, lower cost; at 6 years: fewer patients progressed and fewer needed trabeculectomy in the SLT group.
+# Implications
+- SLT is a first-line option (NICE 2022); avoids drop side effects and adherence problems.
+# Practical points
+- 360° treatment, energy titrated to bubble formation, check IOP at 1 hour; repeat SLT works; less effective in angle closure and some secondary glaucomas.
+@@ 55
+# MIGS (minimally invasive glaucoma surgery)
+- Ab interno, minimal tissue trauma, high safety, rapid recovery, modest IOP lowering; often combined with cataract surgery.
+# Types
+- Trabecular bypass: iStent, iStent inject, Hydrus (Schlemm canal scaffold).
+- Trabecular excision or incision: Kahook Dual Blade, trabectome, GATT (gonioscopy-assisted transluminal trabeculotomy).
+- Canal dilatation: OMNI, iTrack (canaloplasty ab interno).
+- Suprachoroidal: CyPass (withdrawn: endothelial loss), iStent supra.
+- Subconjunctival (bleb-forming, less minimally invasive): XEN gel stent, PreserFlo microshunt.
+# Indications
+- Mild to moderate open-angle glaucoma, reducing medications, combined with cataract surgery; bleb-forming devices for moderate disease.
+# Outcomes
+- IOP reduction modest (about 2–5 mmHg beyond phaco), fewer medications (HORIZON for Hydrus, iStent pivotal trials); cost and access limit use in India.
+@@ 56
+# Strategies to decrease glaucoma morbidity
+- Awareness (World Glaucoma Week), opportunistic case detection (IOP and disc assessment for adults over 40 at every visit), family screening of glaucoma patients, training of optometrists and general ophthalmologists in gonioscopy and disc evaluation, affordable medication and laser access, adherence counselling, low-vision rehabilitation.
+# Ideal tertiary glaucoma service
+- Dedicated clinic with OCT, perimetry, gonioscopy, pachymetry, UBM and AS-OCT; laser suite (SLT, LPI); surgical expertise (trabeculectomy, drainage devices, MIGS, childhood glaucoma); electronic records and progression software; counsellors; links to vision centres and tele-glaucoma; research and training.
+# Screening
+- Population screening is not cost-effective (low prevalence, poor test accuracy); targeted screening of high-risk groups (first-degree relatives, people over 40 with myopia, diabetes, steroid users) and opportunistic case finding are preferred; AI disc photograph grading is promising.
+@@ 57
+# Diagnostic difficulties in high myopia
+- Disc: large, tilted, torted discs with peripapillary atrophy and shallow cups; difficult to judge cupping and rim.
+- OCT: RNFL measurements unreliable (displaced vessels, peripapillary atrophy, staphyloma, segmentation errors; myopic eyes outside the normative database); macular GCL analysis and BMO-MRW may help.
+- Fields: myopic defects (enlarged blind spot, defects from staphyloma or lacquer cracks), refractive scotomas; need correct refraction.
+- IOP: thin cornea and low scleral rigidity (Schiotz under-reads).
+- Overlap with myopic optic neuropathy; higher risk of normal-tension glaucoma.
+# Management
+- Establish baseline with photographs, OCT and fields; monitor progression rather than single measurements; target IOP like NTG; medical and laser therapy (SLT, pilocarpine avoided due to RD risk); surgery: trabeculectomy carries higher hypotony maculopathy risk (careful MMC use and tighter flap).
+@@ 58
+# Juvenile open-angle glaucoma (JOAG)
+- Open-angle glaucoma with onset between 4 and 40 years (typically teenage and young adults); often strong family history (autosomal dominant).
+# Genetics
+- MYOC (myocilin; GLC1A on chromosome 1q) mutations in about 10–30%; misfolded myocilin accumulates in trabecular cells; CYP1B1 in some.
+# Features
+- Very high IOP (often over 40 mmHg), myopia, open angle with high iris insertion or prominent iris processes, rapid cupping and field loss, often asymmetric; diagnosed late.
+# Management
+- Family screening (genetic testing of relatives where available).
+- Medical therapy usually inadequate; SLT less effective.
+- Surgery early: trabeculectomy with MMC, angle surgery (trabeculotomy, GATT: good results in young eyes), drainage devices; careful lifelong follow-up.
+@@ 59
+# Adherence problems
+- Up to half of patients do not take drops as prescribed; poor adherence contributes to progression and blindness.
+# Barriers
+- Patient: lack of understanding (asymptomatic disease), forgetfulness, poor technique (missing the eye), arthritis, poor vision, depression, side effects (red eyes), cost, multiple drops.
+- Doctor and system: poor communication, complex regimens, insufficient follow-up, drug availability.
+# Detection
+- Ask non-judgementally, check pharmacy refills, watch drop instillation, electronic monitors (research).
+# Strategies
+- Education about glaucoma and the purpose of drops, written instructions, demonstration of drop technique, simplify (once-daily, fixed combinations), preservative-free options for side effects, reminders (alarms, apps, SMS), involve family, link drops to daily routines, review at each visit, low-cost generics, SLT as first-line (LiGHT), sustained-release implants (bimatoprost implant, travoprost intracameral implant), early surgery when adherence cannot be achieved.
+@@ 60
+# Principles
+- Balance maternal vision and fetal safety; discuss with the obstetrician; plan before pregnancy if possible; consider stopping drops in stable early disease with close monitoring (IOP falls in pregnancy).
+# Drug choices
+- Brimonidine: often preferred in pregnancy (FDA category B), but stop before delivery and in breastfeeding (risk of central nervous system depression and apnoea in infants).
+- Beta-blockers (timolol 0.25% gel): usable, use the lowest dose; monitor fetal heart rate (bradycardia) near delivery; secreted in breast milk.
+- Carbonic anhydrase inhibitors: topical acceptable; oral acetazolamide avoided in the first trimester (teratogenic in animals).
+- Prostaglandin analogues: theoretical risk of uterine contraction; generally avoided in pregnancy, acceptable in breastfeeding.
+- Pilocarpine: limited data; avoid near term.
+- Reduce systemic absorption with punctal occlusion and eyelid closure.
+# Non-drug options
+- SLT (safe, avoids medication), surgery if needed (trabeculectomy without antimetabolites in pregnancy; avoid MMC), local anaesthesia.
+@@ 61
+# Bleb-related infection
+- Blebitis: infection confined to the bleb (milky bleb, surrounding conjunctival injection, mucopurulent discharge, mild AC cells, no vitreous involvement).
+- Bleb-related endophthalmitis: spread into the vitreous; severe vision loss.
+# Risk factors
+- Thin, avascular, cystic blebs (MMC), inferior or nasal blebs, bleb leaks, releasable sutures, blepharitis, conjunctivitis, contact lens use, young age, diabetes.
+# Organisms
+- Streptococcus species, Haemophilus influenzae (more virulent than post-cataract organisms), Staphylococcus, Enterococcus.
+# Management
+- Blebitis: intensive topical fortified antibiotics (or fluoroquinolones) every hour, with systemic antibiotics; topical steroids after response; close review.
+- Endophthalmitis: vitreous tap and intravitreal vancomycin and ceftazidime, early vitrectomy, systemic antibiotics.
+# Prevention
+- Avoid inferior blebs, use diffuse MMC application to produce diffuse blebs, repair leaks and thin blebs (bleb revision, conjunctival advancement), educate patients about warning signs (red eye, discharge), treat blepharitis.

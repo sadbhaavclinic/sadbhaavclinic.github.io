@@ -1,0 +1,7 @@
+R=[
+("Mild cases are often managed with preservative-free artificial tears, cool compresses, and UV-blocking sunglasses. Surgery is recommended when the growth starts distorting the cornea's shape, causing astigmatism, approaching or blocking central vision, or causing persistent irritation that conservative care can't control.",
+ "Mild cases are often managed with lubricating drops (preservative-free artificial tears), cool compresses and UV-blocking sunglasses. Surgery is advised when the growth starts to change the shape of the cornea (causing astigmatism, a cylinder number), comes close to or covers the centre of vision, or keeps the eye irritated even with drops."),
+("The standard technique, conjunctival autograft, removes the pterygium and covers the area with a small graft of the eye's own healthy tissue — this significantly reduces the chance of the growth coming back compared to older techniques.",
+ "The standard technique is called a conjunctival autograft: the pterygium is removed, and the bare area is covered with a thin patch of your own healthy eye-surface tissue. Compared with older methods that left the area bare, this greatly reduces the chance of the growth coming back."),
+("The main thing to watch for long-term is recurrence, which the conjunctival autograft technique substantially reduces compared to older methods.","The main long-term concern is the growth coming back (recurrence). Covering the area with your own tissue (autograft) greatly reduces this compared with older methods."),
+]

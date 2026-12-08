@@ -1,0 +1,11 @@
+# Jekyll settings for GitHub Pages: keep the Claude Code rules, build scripts and local helper files off the public website.
+exclude:
+  - CLAUDE.md
+  - _dev
+  - script.sh
+  - readme.txt
+  - prepros-6.config
+  - scss
+  - rootCA.pem
+  - rootca.crt
+  - rootca.key

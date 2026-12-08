@@ -1,0 +1,103 @@
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>First find the cause: wrong lens implanted, biometry error, capsular block (myopic shift), cystoid macular oedema (hyperopic shift) or an unstable early refraction.</li><li>Wait for a stable refraction (usually two to four weeks) before deciding, unless an early exchange is planned while the bag is still open.</li><li>Piggyback (sulcus) lens power is about 1.5 × the spherical equivalent for hyperopic misses and about 1.3 × for myopic misses, up to about ±7 D.</li><li>IOL exchange is best calculated from the biometry with a constant personalised to this eye's outcome; without biometry, roughly 1.5 D of IOL power changes the refraction by 1 D.</li><li>Many surgeons prefer laser vision correction for small myopic misses and a piggyback lens for hyperopic misses.</li></ul></div>
+
+<p class="lead">A refractive surprise after cataract surgery has three main fixes: exchange the IOL, add a piggyback lens in the sulcus, or reshape the cornea with a laser. This planner works out the lens power for each route from the post-operative refraction, and, if you enter the biometry, personalises the formula to this eye so the exchange power is more accurate.</p>
+
+<div id="rs" class="tk">
+<div class="tk-card">
+ <p class="tk-h">1. The outcome</p>
+ <div class="tk-grid">
+  <div><label for="sSE">Post-operative spherical equivalent (D)</label><input id="sSE" type="number" step="0.25" placeholder="+2.00" inputmode="decimal"></div>
+  <div><label for="sT">Target refraction (D)</label><input id="sT" type="number" step="0.25" value="0" inputmode="decimal"></div>
+  <div><label for="sP">Implanted IOL power (D)</label><input id="sP" type="number" step="0.5" placeholder="21.0" inputmode="decimal"></div>
+  <div><label for="sWk">Weeks since surgery</label><input id="sWk" type="number" step="1" min="0" placeholder="3" inputmode="numeric"></div>
+ </div>
+ <p class="tk-h" style="margin-top:12px">2. Biometry (optional, for an accurate exchange power)</p>
+ <div class="tk-grid">
+  <div><label for="sAL">Axial length (mm)</label><input id="sAL" type="number" step="0.01" placeholder="23.50" inputmode="decimal"></div>
+  <div><label for="sK">Mean K (D)</label><input id="sK" type="number" step="0.01" placeholder="44.00" inputmode="decimal"></div>
+  <div><label for="sA">A-constant of the IOL</label><input id="sA" type="number" step="0.1" placeholder="118.7" inputmode="decimal"></div>
+  <div><label for="sA2">A-constant of the new IOL (if different)</label><input id="sA2" type="number" step="0.1" placeholder="same" inputmode="decimal"></div>
+ </div>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="sGo">Calculate</button><button type="button" class="tk-b" id="sEx">Load example</button><button type="button" class="tk-b" id="sClr">Clear</button></div>
+ <div id="sErr" class="tk-err" role="alert"></div>
+</div>
+<div id="sOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="rs-cause" class="grad-section">Before you treat: find the cause</h2>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th>Check</th><th>Why</th></tr></thead><tbody>
+<tr><td>Lens label and operation note</td><td>Wrong power or wrong lens implanted (wrong patient, eye or sticker)</td></tr>
+<tr><td>Biometry printout</td><td>Axial length or keratometry error, wrong formula or constant, missed previous refractive surgery</td></tr>
+<tr><td>Fellow eye and old glasses</td><td>Does the result fit the refractive history?</td></tr>
+<tr><td>Slit lamp</td><td>IOL decentration or tilt, optic capture, capsular block syndrome (fluid behind the IOL pushes it forward: myopic shift)</td></tr>
+<tr><td>OCT macula</td><td>Cystoid macular oedema can cause a hyperopic shift</td></tr>
+<tr><td>Repeat refraction and topography</td><td>Early, unstable or astigmatic refraction; surface disease</td></tr>
+</tbody></table></div>
+
+<h2 id="rs-choose" class="grad-section">Choosing the fix</h2>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th>Option</th><th>Best for</th><th>Cautions</th></tr></thead><tbody>
+<tr><td>IOL exchange</td><td>Large errors, early (bag still opens easily), a wrong lens, or when a different lens type is also wanted</td><td>Harder after a few months or after YAG capsulotomy; risk of capsule or zonule damage; the new power is calculated, not measured</td></tr>
+<tr><td>Piggyback (sulcus) lens</td><td>Hyperopic surprises, late cases, fibrosed bag, open capsule, high myopes at risk of retinal detachment</td><td>Use a lens designed for the sulcus (or a three-piece lens); avoid single-piece acrylic lenses in the sulcus (iris chafe, pigment dispersion, UGH syndrome); interlenticular opacification with two acrylic bag lenses</td></tr>
+<tr><td>Laser vision correction (LASIK or PRK)</td><td>Small myopic errors and astigmatism, healthy cornea</td><td>Less predictable for hyperopia; not suitable for thin or irregular corneas; also treats astigmatism</td></tr>
+<tr><td>Spectacles or contact lens</td><td>Small errors, patient happy, high surgical risk</td><td>Anisometropia if the other eye is very different</td></tr>
+</tbody></table></div>
+
+<h2 id="rs-how" class="grad-section">How the planner calculates</h2>
+<ol>
+<li><strong>Piggyback power:</strong> the refraction-based rule (1.5 × spherical equivalent for hyperopia, 1.3 × for myopia). It does not need biometry because the lens corrects the measured error directly; beyond about ±7 D use a vergence formula such as the Holladay R formula.</li>
+<li><strong>Exchange with biometry:</strong> the planner finds the constant that makes the SRK/T formula predict exactly the refraction this eye has with its current lens. That constant captures where the lens really sits in this eye. It then calculates the power that gives the target with that personalised constant (adjusted if the new lens has a different A-constant).</li>
+<li><strong>Exchange without biometry:</strong> a rule of thumb, about 1.5 D of IOL power per 1 D of refraction at the bag position. The true ratio is higher in short eyes and lower in long eyes, so use biometry when you can.</li>
+</ol>
+<p>Related: <a href="iol-power-calculator-srkt-holladay-hoffer-haigis.html">IOL power calculator</a>, <a href="second-eye-iol-power-adjustment-calculator.html">second-eye IOL adjustment</a>, <a href="sulcus-iol-power-adjustment.html">sulcus IOL power</a>, <a href="blurred-vision-after-cataract-surgery-approach.html">blurred vision after cataract surgery</a>, <a href="toric-iol-rotation-calculator.html">toric IOL rotation planner</a>.</p>
+<p class="tk-small">For learning and planning support. Confirm every power with the manufacturer's calculator and your own judgement. Nothing you type is stored or sent.</p>
+
+<script src="js/iol-formulas.js?v=20261130"></script>
+<script>
+(function(){
+ function $(i){return document.getElementById(i)} var f=TK.f;
+ function r05(x){return Math.round(x*2)/2}
+ function solveA(L,K,P,R){ // A-constant for which SRK/T predicts refraction R with power P
+  var lo=105,hi=130;function g(A){return IOLF.refFor(IOLF.F.srkt.f,L,K,IOLF.consts(A),P,0)-R}
+  var glo=g(lo),ghi=g(hi);if(isNaN(glo)||isNaN(ghi)||glo*ghi>0)return NaN;
+  for(var i=0;i<70;i++){var m=(lo+hi)/2,gm=g(m);if(gm*glo>0){lo=m;glo=gm}else hi=m}return (lo+hi)/2}
+ function calc(){$('sErr').textContent='';var SE=TK.n('sSE'),T=TK.n('sT'),P=TK.n('sP'),wk=TK.n('sWk'),L=TK.n('sAL'),K=TK.n('sK'),A=TK.n('sA'),A2=TK.n('sA2');
+  if(isNaN(SE)||isNaN(P)){$('sErr').textContent='Enter at least the post-operative spherical equivalent and the implanted IOL power.';return}
+  if(isNaN(T))T=0;var err=SE-T,ae=Math.abs(err),hyp=err>0,h='',W=[];
+  // piggyback
+  var fac=hyp?1.5:1.3,pb=fac*err,pbr=r05(pb);
+  // exchange: rule
+  var exR=P+1.5*err;
+  // exchange: biometry
+  var bio=!isNaN(L)&&!isNaN(K)&&!isNaN(A),exB=NaN,Ap=NaN;
+  if(bio){Ap=solveA(L,K,P,SE);if(!isNaN(Ap)){var Anew=isNaN(A2)?Ap:Ap+(A2-A);exB=IOLF.F.srkt.f(L,K,IOLF.consts(Anew),T)}}
+  var ex=isNaN(exB)?exR:exB;
+  // verdict
+  var cls,ver,adv;
+  if(ae<0.5){cls='tk-ok';ver='Small miss: usually no surgery';adv='A residual error under 0.50 D is usually best left alone or managed with spectacles.'}
+  else{cls=ae>=1.5?'tk-bad':'tk-warn';ver=(hyp?'Hyperopic':'Myopic')+' surprise of '+ae.toFixed(2)+' D';
+   adv=hyp?'For a hyperopic miss, an early IOL exchange (while the bag opens easily) or a sulcus piggyback lens are the usual choices; laser correction of hyperopia is less predictable.':'For a myopic miss, many surgeons prefer laser vision correction for small errors (healthy cornea), and an IOL exchange for larger ones.'}
+  if(!isNaN(wk)&&wk<2&&ae>=0.5)adv+=' The refraction may still be changing at '+wk+' week'+(wk==1?'':'s')+': repeat it before a final decision, unless you plan an early exchange.';
+  if(!isNaN(wk)&&wk>=12&&ae>=0.5)adv+=' After about three months the bag may be fibrosed, which makes exchange harder; a piggyback lens is often simpler.';
+  h+='<p class="tk-big">'+ver+'</p><span class="tk-tag '+cls+'">'+(ae<0.5?'Observe':'Plan a correction')+'</span><p style="margin:.5em 0 0">'+adv+'</p>';
+  h+='<div class="table-responsive"><table class="tk-t"><thead><tr><th>Option</th><th>Lens power</th><th>How it was worked out</th></tr></thead><tbody>';
+  h+='<tr'+(hyp?' class="best"':'')+'><td>Piggyback lens in the sulcus</td><td>'+f(pbr,1)+' D (exact '+f(pb)+')</td><td>'+fac+' × '+f(err)+' D'+(Math.abs(err)>7?' <b>Outside ±7 D: use a vergence formula (Holladay R).</b>':'')+'</td></tr>';
+  h+='<tr'+(!hyp&&ae>=1.5?' class="best"':'')+'><td>IOL exchange (bag)</td><td>'+(isNaN(ex)?'–':ex.toFixed(2)+' D → implant '+r05(ex).toFixed(1)+' D')+'</td><td>'+(isNaN(exB)?'Rule of thumb: '+P.toFixed(1)+' + 1.5 × '+f(err)+(bio?' (biometry could not be solved: check the values)':' (enter biometry for a personalised result)'):'SRK/T with a constant personalised to this eye ('+Ap.toFixed(2)+' instead of '+A.toFixed(1)+')'+(!isNaN(A2)?', adjusted for the new lens':'')+'. Rule of thumb gives '+exR.toFixed(1)+' D.')+'</td></tr>';
+  h+='<tr'+(!hyp&&ae<1.5&&ae>=0.5?' class="best"':'')+'><td>Laser vision correction</td><td>Treat '+f(-err)+' D (spherical equivalent)</td><td>Plan on the full manifest refraction, including any cylinder</td></tr>';
+  h+='</tbody></table></div>';
+  W.push('Prediction error: actual '+f(SE)+' − target '+f(T)+' = '+f(err)+' D ('+(hyp?'hyperopic: the eye needs more power':'myopic: the eye has too much power')+').');
+  W.push('Piggyback: the lens sits in front of the existing IOL and its power is derived from the refraction, so biometry is not needed. Factor '+fac+' for a '+(hyp?'hyperopic':'myopic')+' miss: '+fac+' × '+f(err)+' = '+f(pb)+' D.');
+  if(!isNaN(exB)){W.push('Exchange: with the nominal A-constant '+A.toFixed(1)+', SRK/T would predict '+f(IOLF.refFor(IOLF.F.srkt.f,L,K,IOLF.consts(A),P,0))+' D for the '+P.toFixed(1)+' D lens, but the eye is '+f(SE)+' D.');
+   W.push('The constant that reproduces the actual result is '+Ap.toFixed(2)+'. A '+(Ap<A?'lower':'higher')+' constant means the lens is behaving as if it sits '+(Ap<A?'further forward':'further back')+' than the formula assumed.');
+   W.push('With that constant, the power for '+f(T)+' D is '+exB.toFixed(2)+' D. Implant the nearest available power, checking the predicted refraction on the manufacturer\'s calculator.')}
+  else W.push('Exchange rule of thumb: about 1.5 D of bag IOL power per 1 D of refraction, so '+P.toFixed(1)+' + 1.5 × '+f(err)+' = '+exR.toFixed(2)+' D. This is approximate: the ratio is larger in short eyes and smaller in long eyes.');
+  h+='<details class="tk-work"><summary>Show the working</summary><ol>'+W.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol></details>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" id="sCopy">Copy summary</button><button type="button" class="tk-b" onclick="window.print()">Print</button></div>';
+  $('sOut').innerHTML=h;$('sOut').style.display='block';
+  var sum='Refractive surprise: SE '+f(SE)+' (target '+f(T)+') with '+P.toFixed(1)+' D IOL. Piggyback '+f(pbr,1)+' D; exchange '+(isNaN(ex)?'-':r05(ex).toFixed(1)+' D')+(isNaN(exB)?' (rule of thumb)':' (personalised SRK/T)')+'; laser '+f(-err)+' D SE.';
+  $('sCopy').onclick=function(){TK.copy(this,sum)}}
+ $('sGo').onclick=calc;
+ $('sEx').onclick=function(){$('sSE').value='1.75';$('sT').value='-0.25';$('sP').value='20.5';$('sWk').value='3';$('sAL').value='23.10';$('sK').value='44.25';$('sA').value='118.7';$('sA2').value='';calc()};
+ $('sClr').onclick=function(){['sSE','sP','sWk','sAL','sK','sA','sA2'].forEach(function(i){$(i).value=''});$('sT').value='0';$('sOut').style.display='none';$('sErr').textContent=''};
+ TK.ph('sOut');
+})();
+</script>

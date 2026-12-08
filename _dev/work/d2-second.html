@@ -1,0 +1,85 @@
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>The two eyes of a patient tend to miss the target in the same direction, so the first eye's prediction error helps choose the second eye's lens.</li><li>Prediction error = actual post-operative spherical equivalent − the refraction the formula predicted for the lens implanted.</li><li>Correct the second eye by about <strong>half</strong> of the first eye's error. Full correction does not help more on average.</li><li>The benefit is clearest when the first-eye error is between about 0.50 and 1.50 D, with the same IOL model, formula and constant.</li><li>The link is weaker when the two corneas differ by more than about 0.60 D, after different surgery, or when the first eye had a complication.</li></ul></div>
+
+<p class="lead">If the first eye after cataract surgery ended up more myopic or hyperopic than predicted, the second eye is likely to do the same. This tool takes the first eye's prediction error and the second eye's biometry printout, and suggests the lens power that aims for your target after a 50% adjustment.</p>
+
+<div id="se" class="tk">
+<div class="tk-card">
+ <p class="tk-h">1. First eye</p>
+ <div class="tk-grid">
+  <div><label for="eP1">Predicted refraction for the lens implanted (D)</label><input id="eP1" type="number" step="0.01" placeholder="-0.20" inputmode="decimal"></div>
+  <div><label for="eA1">Actual spherical equivalent (D)</label><input id="eA1" type="number" step="0.25" placeholder="+0.50" inputmode="decimal"></div>
+  <div><label for="eK1">Mean K, first eye (optional)</label><input id="eK1" type="number" step="0.01" placeholder="44.10" inputmode="decimal"></div>
+ </div>
+ <p class="tk-small">Use the refraction at least two to four weeks after surgery (many studies used one month). The predicted refraction is the value printed next to the implanted power on the biometry printout.</p>
+ <p class="tk-h" style="margin-top:12px">2. Second eye</p>
+ <div class="tk-grid">
+  <div><label for="eT">Target refraction (D)</label><input id="eT" type="number" step="0.25" value="-0.25" inputmode="decimal"></div>
+  <div><label for="eK2">Mean K, second eye (optional)</label><input id="eK2" type="number" step="0.01" placeholder="44.30" inputmode="decimal"></div>
+ </div>
+ <label for="eRows" style="margin-top:10px">Second-eye printout: one IOL power and its predicted refraction per line</label>
+ <textarea id="eRows" placeholder="21.0  -0.62&#10;20.5  -0.28&#10;20.0  +0.07&#10;19.5  +0.41"></textarea>
+ <p class="tk-small">Copy three to six rows from the printout of the same formula and IOL used for the first eye. Separate the numbers with a space, comma or tab.</p>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="eGo">Calculate</button><button type="button" class="tk-b" id="eEx">Load example</button><button type="button" class="tk-b" id="eClr">Clear</button></div>
+ <div id="eErr" class="tk-err" role="alert"></div>
+</div>
+<div id="eOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="se-why" class="grad-section">Why the second eye follows the first</h2>
+<p>Most of a formula's error comes from things shared by both eyes: how the lens settles in this patient's capsular bag (effective lens position), the patient's anatomy, the same biometer, the same surgeon and the same constant. So the errors of paired eyes are correlated. They are not identical, which is why the best correction is partial.</p>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th>Evidence</th><th>Finding</th></tr></thead><tbody>
+<tr><td>Aristodemou et al., Ophthalmology 2011 (2,129 patients)</td><td>Paired-eye errors were correlated. A 50% correction factor improved second-eye results when the first-eye error was within ±1.50 D, or when non-optimised constants were used. The correlation was weaker when the corneas differed by more than 0.60 D.</td></tr>
+<tr><td>Covert et al., 2010</td><td>Adjusting the full first-eye error gave no clear benefit; a partial (about 50%) adjustment was better.</td></tr>
+<tr><td>Zhang et al., prospective study</td><td>Adjusting the second eye by 50% of the first-eye error when it exceeded ±0.50 D improved the second-eye prediction.</td></tr>
+</tbody></table></div>
+
+<h2 id="se-when" class="grad-section">When not to adjust</h2>
+<ul>
+<li>The first eye had a complication (posterior capsule rupture, sulcus lens, capsular block) or a different lens.</li>
+<li>Different formula, constant or biometer between eyes.</li>
+<li>The two corneas differ by more than about 0.60 D, or one eye had refractive surgery or a different axial length pattern (for example, anisometropia).</li>
+<li>The first-eye refraction is unreliable or still changing (macular oedema, surface disease).</li>
+<li>Very large first-eye errors: look for a cause (wrong lens, biometry error) instead of carrying it forward.</li>
+</ul>
+<p>Related: <a href="refractive-surprise-iol-exchange-piggyback-calculator.html">refractive surprise planner</a>, <a href="personalised-iol-constant-optimisation-calculator.html">personal IOL constant optimiser</a>, <a href="iol-power-calculator-srkt-holladay-hoffer-haigis.html">IOL power calculator</a>, <a href="immediate-sequential-bilateral-cataract-surgery.html">immediately sequential bilateral cataract surgery</a> (where this adjustment is not possible).</p>
+<p class="tk-small">For learning and planning support. The surgeon makes the final choice. Nothing you type is stored or sent.</p>
+
+<script>
+(function(){
+ function $(i){return document.getElementById(i)} var f=TK.f;
+ function rows(){return $('eRows').value.split(/\n/).map(function(l){var p=l.trim().replace(/,/g,' ').split(/\s+/).map(parseFloat);return p.length>=2&&!isNaN(p[0])&&!isNaN(p[1])?[p[0],p[1]]:null}).filter(Boolean).sort(function(a,b){return a[0]-b[0]})}
+ function calc(){$('eErr').textContent='';var pr=TK.n('eP1'),ac=TK.n('eA1'),T=TK.n('eT'),k1=TK.n('eK1'),k2=TK.n('eK2'),R=rows();
+  if(isNaN(pr)||isNaN(ac)){$('eErr').textContent='Enter the first eye’s predicted and actual refraction.';return}
+  if(isNaN(T))T=0; if(R.length<2){$('eErr').textContent='Enter at least two rows from the second-eye printout (IOL power and predicted refraction).';return}
+  var pe=ac-pr,ape=Math.abs(pe),cf=0.5,adjT=T-cf*pe,h='',warn=[],W=[];
+  var kd=(!isNaN(k1)&&!isNaN(k2))?Math.abs(k1-k2):NaN;
+  if(!isNaN(kd)&&kd>0.6)warn.push('The corneas differ by '+kd.toFixed(2)+' D (more than 0.60 D): the eyes are less alike, so the adjustment is less reliable.');
+  if(ape>1.5)warn.push('The first-eye error is large ('+f(pe)+' D). Look for a cause (lens, biometry, constant) before carrying it forward.');
+  // interpolate power giving predicted = adjT (and = T for comparison)
+  function powerFor(t){for(var i=0;i<R.length-1;i++){var a=R[i],b=R[i+1];if((a[1]-t)*(b[1]-t)<=0){return a[1]===b[1]?a[0]:a[0]+(t-a[1])*(b[0]-a[0])/(b[1]-a[1])}}return NaN}
+  var pAdj=powerFor(adjT),pRaw=powerFor(T);
+  var useAdj=ape>=0.5;
+  var cls=useAdj?(warn.length?'tk-warn':'tk-ok'):'tk-info';
+  h+='<p class="tk-big">'+(useAdj?'Adjust: aim the printout at '+f(adjT)+' D instead of '+f(T)+' D':'No adjustment needed (first-eye error '+f(pe)+' D)')+'</p>';
+  h+='<span class="tk-tag '+cls+'">First-eye prediction error '+f(pe)+' D</span>';
+  if(warn.length)h+='<ul>'+warn.map(function(w){return '<li>'+w+'</li>'}).join('')+'</ul>';
+  h+='<div class="table-responsive"><table class="tk-t"><thead><tr><th>Second-eye IOL</th><th>Printout prediction</th><th>Expected after adjustment (+50% of first-eye error)</th></tr></thead><tbody>';
+  var pick=useAdj?pAdj:pRaw,best=null,bd=1e9;R.forEach(function(r){var d=Math.abs(r[1]+cf*pe-T)+((r[1]+cf*pe)>T?0.02:0);if(d<bd){bd=d;best=r[0]}});
+  R.forEach(function(r){var exp=r[1]+cf*pe;h+='<tr'+(useAdj&&r[0]===best?' class="best"':'')+'><td>'+r[0].toFixed(1)+' D</td><td>'+f(r[1])+'</td><td>'+(useAdj?f(exp):'–')+'</td></tr>'});
+  h+='</tbody></table></div>';
+  h+='<p style="margin:.6em 0 0">'+(useAdj?(isNaN(pAdj)?'The adjusted aim lies outside the printout rows: add rows that cover '+f(adjT)+' D.':'Exact power for the adjusted aim: '+pAdj.toFixed(2)+' D; unadjusted: '+(isNaN(pRaw)?'–':pRaw.toFixed(2))+' D. Highlighted: the available power expected to land closest to '+f(T)+' D (slightly myopic preferred).'):'Use the printout as usual. Errors under 0.50 D add little, and some studies applied the adjustment only above ±0.50 D.')+'</p>';
+  W.push('First-eye prediction error = actual '+f(ac)+' − predicted '+f(pr)+' = '+f(pe)+' D. The eye ended up '+(pe>0?'more hyperopic':'more myopic')+' than the formula expected.');
+  W.push('The second eye is likely to miss in the same direction, by about half as much: expected extra error '+f(cf*pe)+' D.');
+  W.push('So choose the lens the printout predicts at target − half the error: '+f(T)+' − ('+f(cf*pe)+') = '+f(adjT)+' D. Each lens is then expected to land at its printout value '+(pe>0?'+':'−')+' '+Math.abs(cf*pe).toFixed(2)+' D.');
+  if(!isNaN(pAdj)&&!isNaN(pRaw))W.push('Power change from the unadjusted choice: '+f(pAdj-pRaw)+' D of IOL power.');
+  h+='<details class="tk-work"><summary>Show the working</summary><ol>'+W.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol></details>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" id="eCopy">Copy summary</button><button type="button" class="tk-b" onclick="window.print()">Print</button></div>';
+  $('eOut').innerHTML=h;$('eOut').style.display='block';
+  var s='Second-eye adjustment: first-eye PE '+f(pe)+' D; '+(useAdj?'aim printout at '+f(adjT)+' (50% correction); suggested IOL '+(best==null?'-':best.toFixed(1))+' D':'no adjustment')+'.';
+  $('eCopy').onclick=function(){TK.copy(this,s)}}
+ $('eGo').onclick=calc;
+ $('eEx').onclick=function(){$('eP1').value='-0.20';$('eA1').value='0.75';$('eK1').value='44.10';$('eT').value='-0.25';$('eK2').value='44.30';$('eRows').value='21.5  -0.95\n21.0  -0.62\n20.5  -0.28\n20.0  0.07\n19.5  0.41';calc()};
+ $('eClr').onclick=function(){['eP1','eA1','eK1','eK2','eRows'].forEach(function(i){$(i).value=''});$('eT').value='-0.25';$('eOut').style.display='none';$('eErr').textContent=''};
+ TK.ph('eOut');
+})();
+</script>

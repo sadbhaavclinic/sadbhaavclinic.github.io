@@ -46,7 +46,7 @@
     <link rel="stylesheet" href="css/clinic-refresh.css?v=20261124c">
 
     <!-- Fontawesome Kit (loaded once — remove the cdnjs link above if you keep this) -->
-    <script src="https://kit.fontawesome.com/8d5cac4b15.js" crossorigin="anonymous" defer></script>
+    <link rel="stylesheet" href="fontawesome/css/all.min.css?v=20261207"><link rel="stylesheet" href="fontawesome/css/v4-shims.min.css?v=20261207"> <!-- Font Awesome Free 6, self-hosted (7 Dec 2026) -->
 
     <!-- JSON-LD: fill in real opening hours before publishing -->
     <script type="application/ld+json">
@@ -362,6 +362,7 @@ document.getElementById('dtAdd').onclick=function(){addRow('',4,'fixed',1);build
 try{document.getElementById('dtStart').valueAsDate=new Date()}catch(e){}
 addRow('Antibiotic drops',4,'fixed',1);addRow('Steroid drops',4,'taper',0);build();})();
 </script>
+<div class="book-promo qg-promo qg-cat" style="margin-top:8px;"><div class="bp-covers"><a href="https://www.amazon.in/dp/B0HV3GP315?tag=dhavalb20-21" target="_blank" rel="noopener sponsored"><img src="images/cataract-surgery-quick-guide-thumb.jpg" alt="Cataract Surgery book cover" width="74" height="118" loading="lazy"></a></div><div><h3>For patients and families: Cataract Surgery</h3><p style="color:#C9D6E3;">A short, plain-language book by Dr Dhaval Patel on what to expect before, during and after cataract surgery: choosing your lens, tests and medicines, the day of the operation, putting in eye drops, recovery, and which symptoms mean you should call your eye doctor. With an eye drop chart and recovery plan.</p><p style="font-size:13.5px;color:#C9D6E3;">Book 2 of <a href="mykindlebooks.html#quick-guides">The Eye Doctor&#x27;s Quick Guides</a>. Kindle edition.</p><div class="bp-btns"><a class="bp-btn" href="https://www.amazon.in/dp/B0HV3GP315?tag=dhavalb20-21" target="_blank" rel="noopener sponsored">Amazon India</a><a class="bp-btn bp-ghost" href="https://www.amazon.com/dp/B0HV3GP315?tag=dhavalb20-20" target="_blank" rel="noopener sponsored">Amazon US</a><a class="bp-btn bp-ghost" href="https://www.amazon.co.uk/dp/B0HV3GP315?tag=dhavalb2007-21" target="_blank" rel="noopener sponsored">Amazon UK</a><a class="bp-btn bp-ghost" href="https://www.amazon.com.au/dp/B0HV3GP315" target="_blank" rel="noopener sponsored">Amazon Australia</a><a class="bp-btn bp-ghost" href="https://www.amazon.ca/dp/B0HV3GP315?tag=dhavalb200c-20" target="_blank" rel="noopener sponsored">Amazon Canada</a><a class="bp-btn bp-ghost" href="mykindlebooks.html#quick-guides">More books by Dr Patel</a></div></div></div><!--/qg-->
 <div class="intl-contact no-print"><h3>Questions?</h3><p>Message us on WhatsApp or call the clinic. Clinic hours: Monday to Saturday, 10 am to 1 pm and 5 pm to 8 pm.</p>
 <div class="intl-btns"><a class="intl-btn intl-wa" href="https://api.whatsapp.com/send?phone=917016912180&text=Hello%2C%20I%20have%20a%20question%20about%20my%20eye%20drops." target="_blank" rel="noopener"><span class="fa fa-whatsapp"></span> WhatsApp us</a><a class="intl-btn intl-mail" href="tel:+917016912180"><span class="fa fa-phone"></span> +91 70169 12180</a></div></div>
           </div>
@@ -528,7 +529,7 @@ addRow('Antibiotic drops',4,'fixed',1);addRow('Steroid drops',4,'taper',0);build
     <!-- Google Maps API + js/google-map.js removed — no map on this page.
          If you add one back here, first confirm in Google Cloud Console that
          the API key is restricted by HTTP referrer to your domain. -->
-    <script src="js/main.js?v=20261106"></script>
+    <script src="js/main.js?v=20261208"></script>
 
 
     <a href="https://api.whatsapp.com/send?phone=917016912180&text=I+need+to+book+an+appointment" class="whatsapp-float" title="Message us on WhatsApp" target="_blank" rel="noopener"><span class="fa fa-whatsapp"></span></a>
@@ -540,5 +541,6 @@ addRow('Antibiotic drops',4,'fixed',1);addRow('Steroid drops',4,'taper',0);build
   <script src="site-search/search-widget.js?v=20261106"></script>
 
 <script src="js/site-extras.js?v=20261201" defer></script>
+<script src="js/amazon-store.js?v=20261201" defer></script>
 </body>
 </html>

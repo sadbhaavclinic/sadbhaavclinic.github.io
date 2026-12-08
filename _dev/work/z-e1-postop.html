@@ -1,0 +1,417 @@
+<style>
+.tk{font-size:16px}.tk *{box-sizing:border-box}.tk-card{background:#f5f8fb;border:1px solid #d6dee6;border-radius:10px;padding:14px;margin:12px 0;color:#1c2733}
+.tk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tk label{display:block;font-size:.85rem;color:#5b6b7b;margin-bottom:3px}
+.tk input,.tk select,.tk textarea{width:100%;padding:8px 10px;font-size:1rem;border:1px solid #c9d4df;border-radius:8px;background:#fff;color:#1c2733}
+.tk textarea{font-family:ui-monospace,Consolas,monospace;font-size:.9rem;min-height:150px}
+.tk-h{font-weight:700;margin:0 0 8px;color:#1D4E89}.tk-small{font-size:.86rem;color:#5b6b7b;margin:8px 0 0}
+.tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tk-b{padding:8px 14px;font-size:.95rem;border-radius:8px;border:1px solid #1D4E89;background:#fff;color:#1D4E89;cursor:pointer}.tk-b.pri{background:#1D4E89;color:#fff}
+.tk-err{color:#b3261e;margin:8px 0 0;font-weight:600}.tk-big{font-size:1.25rem;font-weight:700;color:#1D4E89;margin:0 0 6px}
+.tk-tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:600;color:#fff;margin:2px 0}.tk-ok{background:#1f7a4d}.tk-warn{background:#b26a00}.tk-bad{background:#b3261e}.tk-info{background:#1D4E89}
+.tk-t{border-collapse:collapse;width:100%;margin-top:8px;font-size:.95rem;background:#fff}.tk-t th,.tk-t td{border:1px solid #d6dee6;padding:5px 8px;text-align:left;vertical-align:top}.tk-t th{color:#5b6b7b;font-size:.85rem}.tk-t tr.best td{background:#eaf3ec;font-weight:600}
+.tk-work{margin:12px 0 4px;background:#fff;border:1px solid #d6dee6;border-radius:8px;padding:8px 12px}.tk-work summary{cursor:pointer;font-weight:700;color:#1D4E89}.tk-work ol,.tk-work ul{margin:8px 0 0;padding-left:1.3em}.tk-work li{margin:5px 0}
+.tk-chk label{display:flex;gap:8px;align-items:flex-start;color:#1c2733;font-size:.95rem;margin:4px 0}.tk-chk input{width:auto;margin-top:4px}
+[data-theme=dark] .tk-card,[data-theme=dark] .tk-work{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}[data-theme=dark] .tk-t{background:#1d2430}[data-theme=dark] .tk-t th,[data-theme=dark] .tk-t td{border-color:#3a4a5e}[data-theme=dark] .tk-chk label{color:#e8edf3}
+@page{margin:10mm}@media print{.tk-ph{display:none!important}.tk-noprint{display:none!important}.tk-out{zoom:.85}}
+</style>
+<script>
+var TK={ph:function(id){window.addEventListener('beforeprint',function(){var el=document.getElementById(id);if(!el||el.style.display==='none')return;while(el&&el!==document.body){Array.prototype.forEach.call(el.parentNode.children,function(x){if(x!==el&&x.tagName!=='SCRIPT'&&x.tagName!=='STYLE')x.classList.add('tk-ph')});el=el.parentNode}});window.addEventListener('afterprint',function(){Array.prototype.forEach.call(document.querySelectorAll('.tk-ph'),function(x){x.classList.remove('tk-ph')})})},
+ f:function(x,d){d=d==null?2:d;if(Math.abs(x)<Math.pow(10,-d)/2)x=0;return (x>0?'+':'')+x.toFixed(d)},
+ n:function(id){var v=parseFloat(document.getElementById(id).value);return v},
+ copy:function(btn,txt){function ok(){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,function(){});else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}}};
+</script>
+
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul>
+<li>A refractive surprise has two separate questions: <b>why</b> did it happen, and <b>how</b> to fix it. Find the cause first, because the cause decides the fix.</li>
+<li>After cataract surgery, compare the outcome with what the formula predicted for the lens actually implanted. The size and direction of the miss point to the lens label, the axial length, the keratometry, the formula or the lens position.</li>
+<li>Residual astigmatism is checked with vectors: corneal astigmatism, the posterior cornea and the incision, minus any toric correction. A good fit to a rotated lens means the toric lens has moved.</li>
+<li>After LASIK, PRK or SMILE, compare attempted with achieved correction, look at the trend over time, and rule out ectasia before any enhancement.</li>
+<li>Wait for a stable refraction before treating, unless an early IOL exchange or toric rotation is planned.</li></ul></div>
+<p class="lead">This analyser takes the pre-operative data and the post-operative refraction and works out where the miss came from: a wrong spherical power, the formula or biometry, toric astigmatism that was not corrected, a rotated toric lens, or, after laser surgery, under- or overcorrection, regression, an axis error and whether an enhancement is safe. It then points to the fix, with links to the matching calculators.</p>
+
+<script src="js/iol-formulas.js?v=20261130"></script>
+<div class="tk" id="ps">
+<div class="ps-tabs tk-noprint" role="tablist" aria-label="Type of surgery">
+<button type="button" class="tk-b pri" role="tab" aria-selected="true" data-tab="iol">After cataract surgery (IOL)</button>
+<button type="button" class="tk-b" role="tab" aria-selected="false" data-tab="lvc">After LASIK, PRK or SMILE</button></div>
+
+<!-- ================= IOL ================= -->
+<div id="psIOL" role="tabpanel">
+<div class="tk-card"><p class="tk-h">1. Biometry and plan</p><div class="tk-grid">
+<div><label for="iAL">Axial length (mm)</label><input id="iAL" type="number" step="0.01"></div>
+<div><label for="iK1">K1, flat (D)</label><input id="iK1" type="number" step="0.01"></div>
+<div><label for="iK1a">K1 axis (°)</label><input id="iK1a" type="number" step="1"></div>
+<div><label for="iK2">K2, steep (D)</label><input id="iK2" type="number" step="0.01"></div>
+<div><label for="iK2a">K2 axis (°)</label><input id="iK2a" type="number" step="1" placeholder="K1 axis + 90"></div>
+<div><label for="iACD">ACD (mm, for Haigis)</label><input id="iACD" type="number" step="0.01"></div>
+<div><label for="iForm">Formula used</label><select id="iForm"><option value="srkt">SRK/T</option><option value="hol1">Holladay 1</option><option value="hq">Hoffer Q</option><option value="haigis">Haigis</option><option value="srk2">SRK II</option></select></div>
+<div><label for="iA">A-constant</label><input id="iA" type="number" step="0.1"></div>
+<div><label for="iTgt">Planned target (D)</label><input id="iTgt" type="number" step="0.25"></div>
+<div><label for="iPrev">Previous corneal refractive surgery</label><select id="iPrev"><option value="none">None</option><option value="myo">Myopic LASIK / PRK / SMILE</option><option value="hyp">Hyperopic LASIK / PRK</option><option value="rk">Radial keratotomy (RK)</option></select></div>
+</div><p class="tk-small">Other formulas (Barrett, Kane, EVO and others) are not reproduced here; if you used one, choose the closest formula above, or enter the prediction from the printout in "Predicted refraction" below.</p></div>
+
+<div class="tk-card"><p class="tk-h">2. Lens implanted</p><div class="tk-grid">
+<div><label for="iP">IOL power implanted (D)</label><input id="iP" type="number" step="0.5"></div>
+<div><label for="iPred">Predicted refraction on the printout (optional)</label><input id="iPred" type="number" step="0.01" placeholder="from formula"></div>
+<div><label for="iPlace">Lens position</label><select id="iPlace"><option value="bag">In the bag</option><option value="sulcus">Sulcus</option><option value="ac">Anterior chamber</option></select></div>
+<div><label for="iTor">Toric lens?</label><select id="iTor"><option value="0">No</option><option value="1">Yes</option></select></div>
+<div class="iTorOnly"><label for="iTc">Toric cylinder at IOL plane (D)</label><input id="iTc" type="number" step="0.25"></div>
+<div class="iTorOnly"><label for="iRatio">IOL-to-cornea ratio</label><input id="iRatio" type="number" step="0.01" value="0.69"></div>
+<div class="iTorOnly"><label for="iTax">Planned toric axis (°)</label><input id="iTax" type="number" step="1"></div>
+<div class="iTorOnly"><label for="iTact">Axis seen at the slit lamp (°, optional)</label><input id="iTact" type="number" step="1"></div>
+<div><label for="iSIA">Incision SIA (D)</label><input id="iSIA" type="number" step="0.05" value="0.25"></div>
+<div><label for="iInc">Incision meridian (°)</label><input id="iInc" type="number" step="1" value="180"></div>
+</div><p class="tk-small">Toric ratio: about 0.69 is typical (for example a 1.50 D toric IOL corrects about 1.03 D at the cornea); it varies with the effective lens position.</p></div>
+
+<div class="tk-card"><p class="tk-h">3. Outcome</p><div class="tk-grid">
+<div><label for="iS">Post-op sphere (D)</label><input id="iS" type="number" step="0.25"></div>
+<div><label for="iC">Cylinder (D, + or −)</label><input id="iC" type="number" step="0.25"></div>
+<div><label for="iCa">Axis (°)</label><input id="iCa" type="number" step="1"></div>
+<div><label for="iWk">Weeks since surgery</label><input id="iWk" type="number" step="1"></div>
+<div><label for="iPK">Post-op mean K (D, optional)</label><input id="iPK" type="number" step="0.01"></div>
+</div>
+<div class="tk-chk" style="margin-top:8px"><label><input type="checkbox" id="iCME"> Macular thickening (CME) on OCT</label><label><input type="checkbox" id="iShallow"> Anterior chamber shallower than expected, or fluid behind the IOL</label><label><input type="checkbox" id="iTilt"> IOL tilted or decentred</label></div>
+<div class="tk-btns tk-noprint"><button type="button" class="tk-b pri" id="iGo">Analyse</button><button type="button" class="tk-b" id="iEx1">Example: hyperopic surprise</button><button type="button" class="tk-b" id="iEx2">Example: rotated toric</button><button type="button" class="tk-b" id="iEx3">Example: no toric</button><button type="button" class="tk-b" id="iClr">Clear</button><button type="button" class="tk-b" onclick="window.print()">Print</button></div>
+<p class="tk-err" id="iErr" role="alert"></p></div>
+<div id="iOut" class="tk-out" aria-live="polite"></div>
+</div>
+
+<!-- ================= LVC ================= -->
+<div id="psLVC" role="tabpanel" hidden>
+<div class="tk-card"><p class="tk-h">1. Before surgery</p><div class="tk-grid">
+<div><label for="lProc">Procedure</label><select id="lProc"><option value="lasik">LASIK (flap)</option><option value="prk">PRK / surface ablation</option><option value="smile">SMILE / lenticule extraction</option></select></div>
+<div><label for="lAge">Age (years)</label><input id="lAge" type="number"></div>
+<div><label for="lS">Manifest sphere (D)</label><input id="lS" type="number" step="0.25"></div>
+<div><label for="lC">Cylinder (D, + or −)</label><input id="lC" type="number" step="0.25"></div>
+<div><label for="lA">Axis (°)</label><input id="lA" type="number" step="1"></div>
+<div><label for="lCyc">Cycloplegic sphere (D, optional)</label><input id="lCyc" type="number" step="0.25"></div>
+<div><label for="lCCT">Central thickness (µm)</label><input id="lCCT" type="number"></div>
+<div><label for="lK">Mean K (D, optional)</label><input id="lK" type="number" step="0.01"></div>
+</div></div>
+<div class="tk-card"><p class="tk-h">2. Treatment</p><div class="tk-grid">
+<div><label for="lTS">Sphere entered (D)</label><input id="lTS" type="number" step="0.25" placeholder="= manifest"></div>
+<div><label for="lTC">Cylinder entered (D)</label><input id="lTC" type="number" step="0.25" placeholder="= manifest"></div>
+<div><label for="lTA">Axis entered (°)</label><input id="lTA" type="number" step="1" placeholder="= manifest"></div>
+<div><label for="lTgt">Target SE (D)</label><input id="lTgt" type="number" step="0.25" value="0"></div>
+<div><label for="lOZ">Optical zone (mm)</label><input id="lOZ" type="number" step="0.1" value="6.5"></div>
+<div><label for="lFlap">Flap / cap / epithelium (µm)</label><input id="lFlap" type="number"></div>
+<div><label for="lAbl">Ablation or lenticule depth (µm, optional)</label><input id="lAbl" type="number" placeholder="estimated"></div>
+</div><p class="tk-small">Leave the treatment boxes empty if the manifest refraction was treated as it was. Depth is estimated with the Munnerlyn rule if left empty.</p></div>
+<div class="tk-card"><p class="tk-h">3. Outcome</p><div class="tk-grid">
+<div><label for="lPS">Post-op sphere (D)</label><input id="lPS" type="number" step="0.25"></div>
+<div><label for="lPC">Cylinder (D, + or −)</label><input id="lPC" type="number" step="0.25"></div>
+<div><label for="lPA">Axis (°)</label><input id="lPA" type="number" step="1"></div>
+<div><label for="lMon">Months since surgery</label><input id="lMon" type="number" step="0.5"></div>
+<div><label for="lTrend">Refraction over recent visits</label><select id="lTrend"><option value="stable">Stable (within 0.50 D)</option><option value="myo">Drifting towards myopia</option><option value="hyp">Drifting towards hyperopia</option><option value="unk">Only one visit so far</option></select></div>
+<div><label for="lPCCT">Post-op central thickness (µm, optional)</label><input id="lPCCT" type="number"></div>
+</div>
+<div class="tk-chk" style="margin-top:8px"><label><input type="checkbox" id="lTopo"> Topography irregular, decentred or inferior steepening</label><label><input type="checkbox" id="lHaze"> Haze (PRK) or interface haze (LASIK)</label><label><input type="checkbox" id="lSter"> Still using steroid drops</label><label><input type="checkbox" id="lIOP"> IOP raised</label><label><input type="checkbox" id="lDry"> Dry eye or unstable tear film</label><label><input type="checkbox" id="lNS"> Lens changes (nuclear sclerosis)</label></div>
+<div class="tk-btns tk-noprint"><button type="button" class="tk-b pri" id="lGo">Analyse</button><button type="button" class="tk-b" id="lEx1">Example: myopic regression</button><button type="button" class="tk-b" id="lEx2">Example: axis error</button><button type="button" class="tk-b" id="lEx3">Example: overcorrection</button><button type="button" class="tk-b" id="lClr">Clear</button><button type="button" class="tk-b" onclick="window.print()">Print</button></div>
+<p class="tk-err" id="lErr" role="alert"></p></div>
+<div id="lOut" class="tk-out" aria-live="polite"></div>
+</div>
+</div>
+
+<style>
+#ps .ps-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+#ps .ps-sec{margin:14px 0 6px;font-weight:700;color:#1D4E89;font-size:1.05rem}
+#ps .ps-list{margin:6px 0;padding-left:1.25em}#ps .ps-list li{margin:6px 0}
+#ps .ps-v{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+#ps .ps-plot{max-width:380px;width:100%;height:auto;display:block;margin:8px auto}
+#ps .ps-flex{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}#ps .ps-flex>div{flex:1 1 300px;min-width:0}
+#ps [hidden]{display:none!important}
+</style>
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id);};
+function num(id){var v=$(id).value;if(v===''||v==null)return NaN;return parseFloat(v);}
+function f2(x){return (x>=0?'+':'−')+Math.abs(x).toFixed(2);}
+function a0(x){x=((Math.round(x)%180)+180)%180;return x===0?180:x;}
+function esc(s){return String(s);}
+/* astigmatism as a vector: magnitude M with its steep meridian at axis th -> double-angle components */
+function V(M,th){var r=2*th*Math.PI/180;return {x:M*Math.cos(r),y:M*Math.sin(r)};}
+function add(a,b){return {x:a.x+b.x,y:a.y+b.y};}function sub(a,b){return {x:a.x-b.x,y:a.y-b.y};}function sc(a,k){return {x:a.x*k,y:a.y*k};}
+function mag(a){return Math.hypot(a.x,a.y);}function ax(a){var t=Math.atan2(a.y,a.x)*90/Math.PI;return a0(t);}
+function desc(a){var m=mag(a);if(m<0.05)return '0.00 D';var t=ax(a);var k=t<=30||t>=150?'against the rule':(t>=60&&t<=120?'with the rule':'oblique');return m.toFixed(2)+' D steep at '+t+'° ('+k+')';}
+/* refraction -> steep-meridian astigmatism (spectacle or corneal plane) */
+function rxAst(S,C,A,vertex){
+  if(!(C)||isNaN(C))C=0;if(isNaN(A))A=180;
+  var p1=S,p2=S+C; // p1 along axis A, p2 along A+90
+  if(vertex){p1=p1/(1-0.012*p1);p2=p2/(1-0.012*p2);}
+  var cyl=p2-p1; // power difference: meridian A+90 minus meridian A
+  // the eye is "steeper" (more myopic) where the correcting lens is more minus
+  var steep=cyl<0?A+90:A;return {v:V(Math.abs(cyl),steep),se:(p1+p2)/2,cyl:Math.abs(cyl),steep:a0(steep)};
+}
+function li(arr){return '<ul class="ps-list">'+arr.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';}
+function tag(k,t){return '<span class="tk-tag tk-'+k+'">'+t+'</span>';}
+function plot(vs){ // double-angle plot
+  var R=140,mx=0.5;vs.forEach(function(v){mx=Math.max(mx,mag(v.v));});mx=Math.ceil(mx*2)/2;var s='<svg class="ps-plot" viewBox="-210 -172 420 344" role="img" aria-label="Double-angle vector plot">';
+  s+='<circle r="'+R+'" fill="#fff" stroke="#c9d4df"/><circle r="'+R/2+'" fill="none" stroke="#e1e8ef"/><line x1="-'+R+'" y1="0" x2="'+R+'" y2="0" stroke="#e1e8ef"/><line y1="-'+R+'" x1="0" y2="'+R+'" x2="0" stroke="#e1e8ef"/>';
+  s+='<text x="'+(R+4)+'" y="4" font-size="11" fill="#5b6b7b">0/180°</text><text x="-12" y="'+(-R-6)+'" font-size="11" fill="#5b6b7b">45°</text><text x="'+(-R-34)+'" y="4" font-size="11" fill="#5b6b7b">90°</text><text x="-14" y="'+(R+14)+'" font-size="11" fill="#5b6b7b">135°</text>';
+  s+='<text x="'+(R/2+2)+'" y="-3" font-size="10" fill="#8a99a8">'+(mx/2).toFixed(2)+' D</text>';
+  s+='<defs>'+vs.map(function(v,i){return '<marker id="psm'+i+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="'+v.c+'"/></marker>';}).join('')+'</defs>';
+  vs.forEach(function(v,i){var x=v.v.x/mx*R,y=-v.v.y/mx*R;if(Math.hypot(x,y)<1)return;s+='<line x1="0" y1="0" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="'+v.c+'" stroke-width="3" marker-end="url(#psm'+i+')"'+(v.dash?' stroke-dasharray="5 4"':'')+'/>';});
+  s+='</svg><p class="tk-small" style="text-align:center">'+vs.map(function(v){return '<span style="color:'+v.c+';font-weight:700">■</span> '+v.n;}).join(' &nbsp; ')+'<br>Double-angle plot: each arrow is an astigmatism, drawn at twice its axis so that vectors can be added.</p>';
+  return s;
+}
+
+/* ---------------- IOL ---------------- */
+var IO=['iAL','iK1','iK1a','iK2','iK2a','iACD','iA','iTgt','iP','iPred','iTc','iTax','iTact','iS','iC','iCa','iWk','iPK'];
+function torVis(){var t=$('iTor').value==='1';document.querySelectorAll('#psIOL .iTorOnly').forEach(function(e){e.hidden=!t;});}
+$('iTor').addEventListener('change',torVis);
+function setI(o){IO.forEach(function(k){$(k).value='';});['iCME','iShallow','iTilt'].forEach(function(k){$(k).checked=false;});for(var k in o){if(typeof o[k]==='boolean')$(k).checked=o[k];else $(k).value=o[k];}torVis();}
+var EXI={
+ iEx1:{iAL:23.62,iK1:43.25,iK1a:178,iK2:43.75,iK2a:88,iACD:3.05,iForm:'srkt',iA:118.7,iTgt:-0.25,iP:21.5,iPlace:'bag',iTor:'0',iSIA:0.25,iInc:180,iS:1.25,iC:-0.5,iCa:178,iWk:5},
+ iEx2:{iAL:24.1,iK1:42.5,iK1a:5,iK2:44.5,iK2a:95,iACD:3.2,iForm:'srkt',iA:119.0,iTgt:-0.25,iP:20.5,iPlace:'bag',iTor:'1',iTc:3.0,iRatio:0.69,iTax:95,iSIA:0.25,iInc:180,iS:0.5,iC:-1.5,iCa:140,iWk:1},
+ iEx3:{iAL:23.4,iK1:43.0,iK1a:175,iK2:44.75,iK2a:85,iACD:3.0,iForm:'hol1',iA:118.9,iTgt:0,iP:21.5,iPlace:'bag',iTor:'0',iSIA:0.25,iInc:180,iS:0.75,iC:-1.5,iCa:175,iWk:6}};
+Object.keys(EXI).forEach(function(k){$(k).addEventListener('click',function(){setI(EXI[k]);anI();});});
+$('iClr').addEventListener('click',function(){setI({iRatio:0.69,iSIA:0.25,iInc:180});$('iOut').innerHTML='';$('iErr').textContent='';});
+$('iGo').addEventListener('click',anI);
+
+function anI(){
+  var e=$('iErr'),out=$('iOut');e.textContent='';out.innerHTML='';
+  var L=num('iAL'),K1=num('iK1'),K1a=num('iK1a'),K2=num('iK2'),K2a=num('iK2a'),acd=num('iACD'),A=num('iA'),tg=num('iTgt'),I=num('iP'),pred=num('iPred');
+  var S=num('iS'),C=num('iC'),Ca=num('iCa'),wk=num('iWk'),form=$('iForm').value,place=$('iPlace').value,prev=$('iPrev').value,tor=$('iTor').value==='1';
+  if(isNaN(tg))tg=0;if(isNaN(C))C=0;if(isNaN(Ca))Ca=180;if(isNaN(K1a))K1a=180;if(isNaN(K2a))K2a=a0(K1a+90);
+  if(isNaN(S)){e.textContent='Enter the post-operative sphere (and cylinder and axis if any).';return;}
+  var bio=!isNaN(L)&&!isNaN(K1)&&!isNaN(K2)&&!isNaN(A)&&!isNaN(I);
+  if(!bio&&isNaN(pred)){e.textContent='Enter the biometry, A-constant and implanted power, or at least the predicted refraction from the printout.';return;}
+  if(form==='haigis'&&isNaN(acd)&&isNaN(pred)){e.textContent='Haigis needs the ACD.';return;}
+  var Km=(K1+K2)/2,obs=rxAst(S,C,Ca,false),obsC=rxAst(S,C,Ca,true),SE=obs.se,tags=[],cause=[],fix=[],work=[];
+  var FF=IOLF.F,c=bio?IOLF.consts(A):null,p=NaN;
+  if(bio){p=IOLF.refFor(FF[form].f,L,Km,c,I,acd);work.push('Predicted refraction for the implanted '+I.toFixed(2)+' D lens with '+FF[form].n+' (A '+A+'): '+f2(p)+' D.');}
+  if(!isNaN(pred)){if(!isNaN(p))work.push('Printout prediction entered: '+f2(pred)+' D (used instead of the recalculated value).');p=pred;}
+  var PE=SE-p,dev=SE-tg;
+  var h='<div class="tk-card"><p class="tk-big">Spherical equivalent: '+f2(SE)+' D (target '+f2(tg)+' D)</p>';
+  var sev=Math.abs(PE)<=0.5?['ok','Within ±0.50 D of the prediction']:Math.abs(PE)<=1?['warn','Prediction error '+f2(PE)+' D']:['bad','Refractive surprise: '+f2(PE)+' D'];
+  h+='<div class="ps-v">'+tag(sev[0],sev[1])+(Math.abs(p-tg)>0.12?tag('info','Lens chosen was predicted to give '+f2(p)+' D'):'')+'</div>';
+  h+='<table class="tk-t"><tr><th>Predicted for the lens implanted</th><td>'+f2(p)+' D</td></tr><tr><th>Actual (spectacle SE)</th><td>'+f2(SE)+' D</td></tr><tr><th>Prediction error (actual − predicted)</th><td><b>'+f2(PE)+' D</b> '+(PE>0?'(more hyperopic than predicted: the lens was effectively too weak)':PE<0?'(more myopic than predicted: the lens was effectively too strong)':'')+'</td></tr></table>';
+  // other formulas
+  if(bio){
+    var rows='',best=null;
+    Object.keys(FF).forEach(function(k){if(k==='haigis'&&isNaN(acd))return;var q=IOLF.refFor(FF[k].f,L,Km,c,I,acd);if(isNaN(q))return;var er=SE-q;if(!best||Math.abs(er)<Math.abs(best.er))best={k:k,er:er};rows+='<tr data-k="'+k+'"><td>'+FF[k].n+(k===form?' (used)':'')+'</td><td>'+f2(q)+'</td><td>'+f2(er)+'</td></tr>';});
+    if(L>25&&IOLF.WK[form]){var w=IOLF.WK[form],La=w[0]*L+w[1],qw=IOLF.refFor(FF[form].f,La,Km,c,I,acd);if(!isNaN(qw))rows+='<tr><td>'+FF[form].n+' with Wang–Koch AL '+La.toFixed(2)+' mm</td><td>'+f2(qw)+'</td><td>'+f2(SE-qw)+'</td></tr>';}
+    h+='<p class="ps-sec">Same lens, other formulas (same A-constant converted)</p><table class="tk-t"><tr><th>Formula</th><th>Would have predicted</th><th>Error</th></tr>'+rows.replace('<tr data-k="'+best.k+'">','<tr class="best">')+'</table>';
+    // personalised constant and ideal power
+    var lo=105,hi=130,fn=FF[form].f,g=function(a){return IOLF.refFor(fn,L,Km,IOLF.consts(a),I,acd)-SE;},glo=g(lo),Ap=NaN;
+    if(!isNaN(glo)&&!isNaN(g(hi))&&glo*g(hi)<0){for(var i=0;i<60;i++){var m=(lo+hi)/2,gm=g(m);if(gm*glo>0){lo=m;glo=gm;}else hi=m;}Ap=(lo+hi)/2;}
+    if(!isNaN(Ap)){
+      var ideal=fn(L,Km,IOLF.consts(Ap),tg,acd),ir=Math.round(ideal*2)/2;
+      h+='<p class="ps-sec">What power would have hit the target?</p><table class="tk-t"><tr><th>A-constant that fits this outcome</th><td>'+Ap.toFixed(2)+' (entered '+A+')</td></tr><tr><th>Lens power for '+f2(tg)+' D with that constant</th><td><b>'+ideal.toFixed(2)+' D</b> (nearest 0.5 D: '+ir.toFixed(1)+' D)</td></tr><tr><th>Difference from the lens implanted</th><td>'+f2(ir-I)+' D</td></tr></table>';
+      work.push('Back-solved the A-constant that makes '+FF[form].n+' predict the actual '+f2(SE)+' D for '+I.toFixed(2)+' D: '+Ap.toFixed(2)+'. With it, the power for the target is '+ideal.toFixed(2)+' D. This is also the starting point for an exchange with the same lens model.');
+      if(place==='bag'&&Math.abs(dev)>=0.75)fix.push('<b>IOL exchange</b> (same model in the bag): about <b>'+ir.toFixed(1)+' D</b>, from the constant personalised to this eye. Check it in the <a href="refractive-surprise-iol-exchange-piggyback-calculator.html">exchange and piggyback calculator</a>.');
+    }
+    // equivalent biometry errors
+    var dL=0.1,sL=(IOLF.refFor(fn,L+dL,Km,c,I,acd)-IOLF.refFor(fn,L,Km,c,I,acd))/dL,sK=(IOLF.refFor(fn,L,Km+0.25,c,I,acd)-IOLF.refFor(fn,L,Km,c,I,acd))/0.25;
+    if(Math.abs(PE)>0.5&&sL&&sK){var eL=PE/sL,eK=PE/sK;
+      cause.push('<b>Biometry:</b> an axial length '+Math.abs(eL).toFixed(2)+' mm '+(eL<0?'shorter':'longer')+' than measured, <i>or</i> a mean K '+Math.abs(eK).toFixed(2)+' D '+(eK<0?'flatter':'steeper')+' than measured, would explain the whole error. Compare with the fellow eye and any repeat biometry; check for a poor signal, a dense cataract, silicone oil or a staphyloma (AL), and dry eye, contact lens wear or a poor scan (K).');
+      work.push('Sensitivity of this prediction: '+sL.toFixed(2)+' D per mm of axial length and '+sK.toFixed(2)+' D per dioptre of K.');}
+    if(Math.abs(PE)>0.75&&best&&best.k!==form&&Math.abs(best.er)<=0.5)cause.push('<b>Formula choice:</b> '+FF[best.k].n+' would have predicted this outcome within '+Math.abs(best.er).toFixed(2)+' D. For an eye of '+L.toFixed(2)+' mm, '+(L<22?'short-eye formulas (Hoffer Q, Haigis, Barrett, Kane) usually do better than SRK/T.':L>26?'long eyes need a modern formula or the Wang–Koch adjustment.':'modern formulas (Barrett, Kane, EVO) are recommended.'));
+  }
+  // pattern-based causes
+  if(Math.abs(PE)>=1.5)cause.unshift('<b>Wrong lens?</b> An error of '+Math.abs(PE).toFixed(2)+' D is large. First check the lens sticker in the operation notes against the plan (power, model, eye and patient). A whole-step mix-up, a lens for the other eye or a transposed digit are the commonest causes of big surprises.');
+  if(prev==='myo'&&PE>0.5)cause.unshift('<b>Previous myopic laser surgery:</b> standard keratometry overestimates the corneal power and the formula places the lens wrongly, so hyperopic surprises are typical. Use post-refractive methods (Barrett True-K, Haigis-L, the ASCRS calculator) for the exchange calculation.');
+  if(prev==='hyp'&&PE<-0.5)cause.unshift('<b>Previous hyperopic laser surgery:</b> keratometry underestimates the corneal power, so myopic surprises are typical. Use post-refractive methods for the exchange calculation.');
+  if(prev==='rk')cause.unshift('<b>Radial keratotomy:</b> a hyperopic shift and day-to-day fluctuation are common for up to three months after cataract surgery. Wait for stability before any second procedure.');
+  if(place==='sulcus'&&PE<-0.3)cause.push('<b>Sulcus lens:</b> a lens in the sulcus sits further forward than in the bag and acts stronger. Usually 0.5–1.0 D less power is used (unless the optic is captured in the capsulorhexis). A myopic error of this size fits a missed adjustment.');
+  if(place==='ac')cause.push('<b>Anterior chamber lens:</b> needs its own constant; check that the AC lens constant was used.');
+  if($('iShallow').checked&&PE<0)cause.unshift('<b>Capsular block syndrome or a forward-placed lens:</b> fluid behind the IOL pushes it forward and causes a myopic shift. Confirm on slit lamp or OCT; a Nd:YAG opening of the posterior capsule or an anterior capsulotomy releases it.');
+  if($('iCME').checked&&PE>0)cause.unshift('<b>Macular thickening:</b> CME moves the photoreceptors forward and can cause a hyperopic shift. Treat the CME and re-refract before changing the lens.');
+  if($('iTilt').checked)cause.push('<b>Tilt or decentration:</b> can induce astigmatism and a myopic shift; consider repositioning if marked.');
+  if(!isNaN(num('iPK'))&&!isNaN(Km)&&Math.abs(num('iPK')-Km)>0.5)cause.push('<b>Corneal change:</b> the post-op mean K differs from the pre-op value by '+Math.abs(num('iPK')-Km).toFixed(2)+' D. Either one measurement was wrong or the cornea changed (wound, oedema, surface).');
+  if(!isNaN(wk)&&wk<3)cause.push('<b>Early refraction:</b> at '+wk+' week(s) the refraction may still change (wound, oedema). Repeat it at 3–4 weeks before deciding, unless an early exchange is planned.');
+  h+='</div>';
+
+  // ---------------- astigmatism ----------------
+  var hA='';
+  if(!isNaN(K1)&&!isNaN(K2)){
+    var steepA=K2>=K1?K2a:K1a,Kv=V(Math.abs(K2-K1),steepA),post=V(0.3,180),sia=num('iSIA'),inc=num('iInc');if(isNaN(sia))sia=0;if(isNaN(inc))inc=180;
+    var Sv=V(sia,inc+90),tot=add(add(Kv,post),Sv),Tc=num('iTc'),r=num('iRatio')||0.69,Tax=num('iTax'),Tact=num('iTact'),T=null;
+    if(tor){if(isNaN(Tc)||isNaN(Tax)){e.textContent='For a toric lens, enter the IOL-plane cylinder and the planned axis.';}else{T=Tc*r;}}
+    var useAx=!isNaN(Tact)?Tact:Tax,expect=T!=null?sub(tot,V(T,useAx)):tot;
+    var obsV=obsC.v,dv=sub(obsV,expect);
+    hA='<div class="tk-card"><p class="tk-big">Astigmatism: '+obsC.cyl.toFixed(2)+' D at the cornea</p><div class="ps-flex"><div>';
+    hA+='<table class="tk-t"><tr><th>Corneal astigmatism (keratometry)</th><td>'+desc(Kv)+'</td></tr><tr><th>+ posterior cornea (typical, estimated)</th><td>0.30 D against the rule</td></tr><tr><th>+ incision (SIA '+sia.toFixed(2)+' D at '+a0(inc)+'°)</th><td>'+desc(Sv)+'</td></tr><tr><th>= Expected without a toric lens</th><td><b>'+desc(tot)+'</b></td></tr>';
+    if(T!=null)hA+='<tr><th>− Toric correction ('+Tc.toFixed(2)+' D × '+r.toFixed(2)+' at '+a0(useAx)+'°)</th><td>'+T.toFixed(2)+' D</td></tr><tr><th>= Expected residual</th><td><b>'+desc(expect)+'</b></td></tr>';
+    hA+='<tr><th>Observed (refraction at corneal plane)</th><td><b>'+desc(obsV)+'</b></td></tr><tr><th>Difference (observed − expected)</th><td>'+desc(dv)+'</td></tr></table></div><div>';
+    var pv=[{v:Kv,c:'#7f8c8d',n:'Keratometry'},{v:tot,c:'#1D4E89',n:'Expected, no toric'}];if(T!=null)pv.push({v:expect,c:'#b26a00',n:'Expected residual'});pv.push({v:obsV,c:'#b3261e',n:'Observed'});
+    hA+=plot(pv)+'</div></div>';
+    var mt=mag(tot),aV=[];
+    if(!tor){
+      if(mt>=1.0)aV.push(tag('bad','Toric lens indicated: about '+mt.toFixed(2)+' D expected'));else if(mt>=0.75)aV.push(tag('warn','Borderline: toric or an on-axis incision/LRI'));else aV.push(tag('ok','Toric not needed (expected '+mt.toFixed(2)+' D)'));
+      var fit=mag(dv);
+      if(mt>=0.75){var need=mt/r,steps=[1,1.5,2.25,3,3.75,4.5,5.25,6],pick=steps.reduce(function(a,b){return Math.abs(b-need)<Math.abs(a-need)?b:a;});
+        cause.push('<b>Uncorrected corneal astigmatism:</b> the cornea was expected to leave about '+desc(tot)+' after surgery. '+(fit<=0.5?'The observed cylinder fits this (difference '+fit.toFixed(2)+' D), so the cause is corneal astigmatism that a toric lens would have corrected':'The observed cylinder differs from this by '+fit.toFixed(2)+' D, so other factors (measurement, tilt, wound) also contribute')+'. A toric lens of about '+pick.toFixed(2)+' D at the IOL plane (≈'+(pick*r).toFixed(2)+' D at the cornea), aligned at '+ax(tot)+'°, would have been the usual choice.');
+        if(obsC.cyl>=0.75)fix.push('<b>Residual astigmatism of '+obsC.cyl.toFixed(2)+' D:</b> options are glasses, a toric contact lens, limbal relaxing incisions (small amounts), LASIK or PRK, a toric piggyback (sulcus) lens, or, if early, an exchange for a toric IOL.');}
+      if(mag(dv)>0.6&&mt<0.75)cause.push('<b>Astigmatism not explained by the cornea:</b> '+obsC.cyl.toFixed(2)+' D observed, '+mt.toFixed(2)+' D expected. Check for IOL tilt or decentration, a tight suture or wound, the ocular surface, and repeat keratometry or topography.');
+    } else if(T!=null){
+      // fit a rotation and a power scale
+      var bestR={th:0,d:1e9},bestP={k:1,d:1e9};
+      for(var th=-90;th<=90;th+=1){var d=mag(sub(obsV,sub(tot,V(T,Tax+th))));if(d<bestR.d)bestR={th:th,d:d};}
+      for(var k=0;k<=2.01;k+=0.05){var d2=mag(sub(obsV,sub(tot,V(T*k,Tax))));if(d2<bestP.d)bestP={k:k,d:d2};}
+      var d0=mag(sub(obsV,expect));
+      aV.push(d0<=0.5?tag('ok','Residual fits the plan (within 0.50 D)'):tag('bad','Residual does not fit the plan ('+d0.toFixed(2)+' D off)'));
+      if(d0>0.5){
+        if(Math.abs(bestR.th)>=5&&bestR.d<=0.5&&bestR.d<bestP.d){
+          var rot=bestR.th,dirTxt=rot>0?'anticlockwise':'clockwise';
+          aV.push(tag('warn','Fits a lens rotated '+Math.abs(rot)+'° '+dirTxt));
+          cause.unshift('<b>Toric lens rotation:</b> the residual fits a lens lying about '+Math.abs(rot)+'° '+dirTxt+' of the planned axis (at about '+a0(Tax+rot)+'°; remaining error '+bestR.d.toFixed(2)+' D). Confirm the axis at the slit lamp with the pupil dilated.'+(Math.abs(Math.abs(rot)-90)<=10?' A rotation near 90° also fits a lens placed on the wrong (flat) meridian.':''));
+          fix.unshift('<b>Rotate the toric lens</b> back towards '+a0(Tax)+'°, ideally within 1–3 weeks before the capsule fibroses. Use the <a href="toric-iol-rotation-calculator.html">toric IOL rotation calculator</a> to find the best axis from this refraction (it may not be exactly the planned axis).');
+        } else if(bestP.d<=0.5&&Math.abs(bestP.k-1)>=0.25){
+          aV.push(tag('warn',bestP.k<1?'Fits an under-correcting toric':'Fits an over-correcting toric'));
+          cause.push('<b>Toric power:</b> the residual fits a toric effect of about '+(bestP.k*100).toFixed(0)+'% of the expected correction. '+(bestP.k<1?'Under-correction: posterior corneal astigmatism, SIA or the lens-to-cornea ratio may have been underestimated (common in with-the-rule eyes), or the keratometry was too low.':'Over-correction: posterior corneal astigmatism was not allowed for (common in against-the-rule eyes), or the keratometry overestimated the cylinder.'));
+          fix.push('<b>Toric power mismatch:</b> rotation will not fix it. Options are glasses, LASIK or PRK, or an exchange for a toric lens of a different power.');
+        } else cause.push('<b>Residual not explained by rotation or power alone:</b> check the keratometry against topography (irregular or unstable cornea), the SIA of this surgeon, lens tilt and the ocular surface.');
+      }
+      if(!isNaN(Tact)&&Math.abs(((Tact-Tax+90)%180+180)%180-90)>=5)cause.unshift('<b>Lens seen off axis:</b> the slit lamp shows the lens at '+a0(Tact)+'°, '+Math.abs(((Tact-Tax+90)%180+180)%180-90)+'° from the planned '+a0(Tax)+'°. Each degree of rotation loses about 3.3% of the toric effect.');
+    }
+    hA+='<div class="ps-v">'+aV.join('')+'</div></div>';
+  }
+
+  // fixes for sphere
+  var piggy=dev>0?1.5*dev:1.3*dev;
+  if(Math.abs(dev)>=0.75){
+    fix.push('<b>Piggyback (sulcus) lens:</b> about '+f2(Math.round(piggy*2)/2)+' D (refraction rule: 1.5 × SE for hyperopic, 1.3 × for myopic errors). Use a lens designed for the sulcus.');
+    fix.push('<b>Laser vision correction (LASIK or PRK)</b> for a small or myopic error with astigmatism, if the cornea is healthy and the refraction is stable.');
+  }
+  if(Math.abs(dev)<0.75&&obsC.cyl<0.75)fix.unshift('<b>Glasses or nothing:</b> the outcome is within the usual range. Explain, and recheck if symptoms persist.');
+  else fix.push('<b>Glasses or contact lenses</b> are always an option, especially if the other eye is similar or surgery is risky.');
+
+  out.innerHTML=h+hA+'<div class="tk-card"><p class="tk-big">Likely causes to check</p>'+(cause.length?li(cause):'<p>No single cause stands out. Check the measurements and repeat the refraction.</p>')+'<p class="tk-big" style="margin-top:12px">Ways to fix it</p>'+li(fix)+'<details class="tk-work"><summary>Show the working</summary>'+li(work.concat(['Astigmatism is handled as vectors in double-angle space: keratometric cylinder (steep axis) + 0.30 D against-the-rule for the posterior cornea (Koch 2012, an average) + SIA (steepening 90° from the incision) − toric correction at the corneal plane. The refraction is converted to the corneal plane (vertex 12 mm) before comparison.']))+'</details></div>';
+}
+
+/* ---------------- LVC ---------------- */
+var LO=['lAge','lS','lC','lA','lCyc','lCCT','lK','lTS','lTC','lTA','lTgt','lOZ','lFlap','lAbl','lPS','lPC','lPA','lMon','lPCCT'],LC=['lTopo','lHaze','lSter','lIOP','lDry','lNS'];
+function setL(o){LO.forEach(function(k){$(k).value='';});LC.forEach(function(k){$(k).checked=false;});$('lTgt').value=0;$('lOZ').value=6.5;for(var k in o){if(typeof o[k]==='boolean')$(k).checked=o[k];else $(k).value=o[k];}flapDef();}
+function flapDef(){var p=$('lProc').value;$('lFlap').placeholder=p==='prk'?'50 (epithelium)':p==='smile'?'120 (cap)':'110 (flap)';}
+$('lProc').addEventListener('change',flapDef);flapDef();
+var EXL={
+ lEx1:{lProc:'lasik',lAge:29,lS:-8.5,lC:-0.75,lA:180,lCCT:540,lOZ:6.0,lFlap:110,lPS:-1.25,lPC:-0.5,lPA:175,lMon:9,lTrend:'myo',lPCCT:458},
+ lEx2:{lProc:'smile',lAge:26,lS:-4.0,lC:-2.5,lA:10,lCCT:550,lOZ:6.5,lFlap:120,lPS:0.25,lPC:-1.25,lPA:47,lMon:4,lTrend:'stable'},
+ lEx3:{lProc:'prk',lAge:44,lS:-3.5,lC:0,lA:180,lCyc:-3.0,lCCT:520,lOZ:6.5,lPS:1.0,lPC:0,lPA:180,lMon:2,lTrend:'unk',lSter:true}};
+Object.keys(EXL).forEach(function(k){$(k).addEventListener('click',function(){setL(EXL[k]);$('lTrend').value=EXL[k].lTrend||'stable';$('lProc').value=EXL[k].lProc;flapDef();anL();});});
+$('lClr').addEventListener('click',function(){setL({});$('lOut').innerHTML='';$('lErr').textContent='';});
+$('lGo').addEventListener('click',anL);
+function depth(S,C,oz){var m=Math.min(S,S+(C||0));return m<0?oz*oz*Math.abs(m)/3:0;}
+function anL(){
+  var e=$('lErr'),out=$('lOut');e.textContent='';out.innerHTML='';
+  var proc=$('lProc').value,age=num('lAge'),S=num('lS'),C=num('lC')||0,A=num('lA'),cyc=num('lCyc'),cct=num('lCCT'),TS=num('lTS'),TC=num('lTC'),TA=num('lTA'),tg=num('lTgt')||0,oz=num('lOZ')||6.5,fl=num('lFlap'),ab=num('lAbl');
+  var PS=num('lPS'),PC=num('lPC')||0,PA=num('lPA'),mon=num('lMon'),trend=$('lTrend').value,pcct=num('lPCCT');
+  if(isNaN(S)||isNaN(PS)){e.textContent='Enter the pre-operative and post-operative refraction.';return;}
+  if(isNaN(A))A=180;if(isNaN(PA))PA=180;
+  var entered=!isNaN(TS)||!isNaN(TC)||!isNaN(TA);if(isNaN(TS))TS=S;if(isNaN(TC))TC=C;if(isNaN(TA))TA=A;
+  if(isNaN(fl))fl=proc==='prk'?50:proc==='smile'?120:110;
+  var est=isNaN(ab);if(est){ab=depth(TS,TC,oz);if(proc==='smile')ab+=15;}
+  var SEp=S+C/2,SEq=PS+PC/2,att=tg-SEp,ach=SEq-SEp,err=SEq-tg,ratio=Math.abs(att)>=0.5?ach/att:NaN,myo=att>0;
+  var pre=rxAst(S,C,A,false),pst=rxAst(PS,PC,PA,false),T=rxAst(0,TC,TA,false).v;
+  var TIA=T,SIA=sub(pre.v,pst.v),DV=sub(TIA,SIA),CI=mag(TIA)>=0.25?mag(SIA)/mag(TIA):NaN,AE=NaN;
+  if(mag(TIA)>=0.25&&mag(SIA)>=0.1){AE=ax(SIA)-ax(TIA);if(AE>90)AE-=180;if(AE<-90)AE+=180;}
+  var cause=[],fix=[],tags=[],work=[];
+  var early=!isNaN(mon)&&mon<(proc==='prk'?3:1);
+  // sphere verdict
+  var under=myo?err<-0.5:err>0.5,over=myo?err>0.5:err<-0.5;
+  tags.push(Math.abs(err)<=0.5?tag('ok','SE within ±0.50 D of target'):under?tag('bad','Under-correction / regression: '+f2(err)+' D'):tag('bad','Over-correction: '+f2(err)+' D'));
+  if(!isNaN(ratio))tags.push(tag(Math.abs(ratio-1)<=0.1?'ok':'warn','Achieved '+(ratio*100).toFixed(0)+'% of attempted'));
+  if(!isNaN(CI))tags.push(tag(Math.abs(CI-1)<=0.2?'ok':'warn','Cylinder correction index '+CI.toFixed(2)));
+  if(!isNaN(AE))tags.push(tag(Math.abs(AE)<=5?'ok':Math.abs(AE)<=15?'warn':'bad','Angle of error '+(AE>0?'+':'')+AE.toFixed(0)+'°'));
+  // residual bed and PTA
+  var rsb=NaN,pta=NaN,enh=depth(PS,PC,oz),rsb2=NaN,pta2=NaN;
+  if(!isNaN(cct)){
+    if(proc==='prk'){rsb=cct-50-ab;rsb2=rsb-enh;pta=(ab+50)/cct;pta2=(ab+enh+50)/cct;}
+    else{rsb=cct-fl-ab;rsb2=rsb-enh;pta=(fl+ab)/cct;pta2=(fl+ab+enh)/cct;}
+    work.push((est?'Estimated':'Entered')+' '+(proc==='smile'?'lenticule':'ablation')+' depth: '+ab.toFixed(0)+' µm'+(est?' (Munnerlyn: zone² × dioptres / 3'+(proc==='smile'?', plus about 15 µm minimum lenticule thickness':'')+')':'')+'. Enhancement for the residual: about '+enh.toFixed(0)+' µm.');
+  }
+  if(!isNaN(pcct)&&!isNaN(cct)){var expT=cct-ab,dT=pcct-expT;work.push('Expected post-op thickness about '+expT.toFixed(0)+' µm; measured '+pcct+' µm ('+(dT>=0?'+':'')+dT.toFixed(0)+' µm).');
+    if(dT>=20&&myo&&under)cause.push('<b>Epithelial thickening:</b> the cornea is '+dT.toFixed(0)+' µm thicker than expected, which fits epithelial remodelling over the ablation, a common cause of myopic regression after high corrections. Epithelial thickness mapping (OCT) confirms it.');
+    if(dT<=-20)cause.push('<b>Thinner than expected:</b> the cornea is '+Math.abs(dT).toFixed(0)+' µm thinner than expected. Check the ablation depth and screen for ectasia.');}
+  // ectasia
+  var risky=(rsb<280)||(pta>0.4),ect=(trend==='myo'&&($('lTopo').checked||pst.cyl>pre.cyl+0.5||risky))||($('lTopo').checked&&trend!=='hyp'&&pst.cyl>pre.cyl+0.5);
+  if(risky&&!ect)cause.push('<b>High-risk tissue numbers:</b> '+(pta>0.4?'PTA about '+(pta*100).toFixed(0)+'%':'')+(pta>0.4&&rsb<280?', ':'')+(rsb<280?'residual bed about '+rsb.toFixed(0)+' \u00b5m':'')+'. The refraction is not drifting, but screen with tomography and be cautious with any further tissue removal.'+(proc==='smile'?' (For SMILE the cap is counted as for a LASIK flap here, which is conservative.)':''));
+  if(ect)cause.unshift('<b>Rule out ectasia first:</b> '+[trend==='myo'?'myopic drift':'',$('lTopo').checked?'irregular or inferior steepening on topography':'',pst.cyl>pre.cyl+0.5?'cylinder increasing':'',rsb<280?'residual bed about '+rsb.toFixed(0)+' µm':'',pta>0.4?'PTA '+(pta*100).toFixed(0)+'%':''].filter(Boolean).join(', ')+'. Tomography (posterior elevation, pachymetry map) and serial follow-up; <b>no enhancement</b>; corneal cross-linking if progression is confirmed.');
+  if(early)cause.push('<b>Too early to judge:</b> '+(proc==='prk'?'after PRK the refraction often stays hyperopic for several weeks while the epithelium remodels, and haze-related regression appears at 1–6 months.':'the refraction usually settles in the first 1–3 months.')+' Wait for two refractions at least a month apart within 0.50 D.');
+  if(under&&myo){
+    if(trend==='myo'||trend==='unk'){
+      if(Math.abs(att)>=6||oz<6.0)cause.push('<b>Regression after a high correction or small zone:</b> attempted '+f2(att)+' D with a '+oz.toFixed(1)+' mm zone. Epithelial hyperplasia fills the ablation over months; it is more common above about −6 D, with small zones and in thinner, steeper corneas.');
+      if(!isNaN(age)&&age>=45||$('lNS').checked)cause.push('<b>Lens changes:</b> nuclear sclerosis causes a myopic shift'+(isNaN(age)?'':' (age '+age+')')+'. Examine the lens; if it is the cause, a laser enhancement will not last.');
+      if(proc==='prk'&&$('lHaze').checked)cause.push('<b>Haze with regression after PRK:</b> treat with topical steroids under IOP watch; any re-treatment needs mitomycin C.');
+      if(!isNaN(age)&&age<35)cause.push('<b>Accommodative (pseudo)myopia:</b> in young patients, check a cycloplegic refraction before calling it regression.');
+    } else cause.push('<b>Stable under-correction:</b> the laser removed less than planned (nomogram, room humidity and temperature, a wet stromal bed, older laser optics) or the treatment entered was smaller than needed. If other eyes treated the same day show the same pattern, review the nomogram.');
+  }
+  if(over&&myo){
+    if(!isNaN(cyc)&&cyc-S>=0.5)cause.push('<b>Pre-op manifest over-minused:</b> the cycloplegic sphere ('+f2(cyc)+') was '+(cyc-S).toFixed(2)+' D more plus than the manifest ('+f2(S)+'). The eye was treated for accommodation it did not need.');
+    if(!isNaN(age)&&age>=40)cause.push('<b>Age-related response:</b> older corneas respond more to the same treatment; many nomograms reduce myopic treatments above about 40 years.');
+    if(proc==='prk'&&early)cause.push('<b>Early PRK overshoot:</b> a small early hyperopic result often regresses towards plano over the first months.');
+    if($('lSter').checked)cause.push('<b>Steroids:</b> long steroid courses after PRK reduce healing and regression and can keep the eye overcorrected; review the taper.');
+    if(entered&&Math.abs(TS+TC/2)>Math.abs(SEp-tg)+0.37)cause.push('<b>Treatment entered larger than the refraction:</b> '+f2(TS+TC/2)+' D was entered for a refraction of '+f2(SEp)+' D (target '+f2(tg)+' D).');
+  }
+  if(!myo&&under)cause.push('<b>Hyperopic regression or latent hyperopia:</b> hyperopic treatments regress more, and latent hyperopia (more plus on cycloplegic refraction) unmasks with age.'+(!isNaN(cyc)&&cyc-S>=0.75?' The cycloplegic sphere was '+(cyc-S).toFixed(2)+' D more plus than the manifest.':''));
+  if($('lSter').checked&&$('lIOP').checked)cause.push('<b>Steroid response:</b> raised IOP needs attention in its own right. After LASIK, steroid-induced pressure can cause fluid in the interface (pressure-induced stromal keratitis, PISK) with a falsely low central IOP reading; measure peripherally and reduce steroids.');
+  if(proc==='lasik'&&$('lHaze').checked)cause.push('<b>Interface haze after LASIK:</b> DLK in the first days; later, with steroids and raised pressure, think of PISK (worsens with more steroid).');
+  if($('lDry').checked)cause.push('<b>Dry eye:</b> an unstable tear film makes the refraction and the topography vary. Treat the surface and repeat the measurements before any decision.');
+  // astig causes
+  if(!isNaN(AE)&&Math.abs(AE)>=10&&mag(TIA)>=0.75){
+    if(Math.abs(Math.abs(AE)-90)<=15)cause.unshift('<b>Cylinder treated about 90° off:</b> the angle of error is '+AE.toFixed(0)+'°. This pattern fits a plus/minus cylinder transposition error or an axis typed wrongly. Check the treatment printout.');
+    else cause.unshift('<b>Axis error of about '+Math.abs(AE).toFixed(0)+'° '+(AE>0?'anticlockwise':'clockwise')+':</b> the cylinder was corrected on the wrong axis. Common causes are cyclotorsion between sitting and lying (without iris registration or limbal marks), an axis entry error or head tilt. Each degree off loses about 3.3% of the effect; 30° off leaves the same amount of cylinder at a new axis.');
+  }
+  if(!isNaN(CI)&&mag(TIA)>=0.75&&(Math.abs(AE)||0)<10){if(CI<0.8)cause.push('<b>Cylinder under-corrected</b> (index '+CI.toFixed(2)+'): common with higher cylinders and with SMILE for low to moderate astigmatism.');if(CI>1.2)cause.push('<b>Cylinder over-corrected</b> (index '+CI.toFixed(2)+'): check the nomogram for cylinder.');}
+  if($('lTopo').checked&&!ect)cause.push('<b>Decentred or irregular ablation:</b> induces irregular astigmatism and coma (ghosting, halos). Topography-guided or wavefront-guided treatment is usually needed rather than a standard enhancement.');
+  // fixes
+  var stable=trend==='stable'&&!early;
+  if(ect)fix.push('<b>No enhancement.</b> Monitor with tomography; cross-linking if ectasia progresses; rigid or scleral lenses for vision.');
+  else{
+    if(Math.abs(err)<=0.5&&pst.cyl<0.75)fix.push('<b>No treatment needed:</b> the result is within the usual range.');
+    fix.push('<b>Glasses or contact lenses</b> meanwhile, or long term.');
+    if(Math.abs(err)>0.5||pst.cyl>=0.75){
+      if(!stable)fix.push('<b>Wait:</b> enhance only after the refraction is stable (two visits a month or more apart, within 0.50 D), usually at least 3 months after LASIK or SMILE and 6 months after PRK.');
+      var safe=!isNaN(rsb2)&&rsb2>=300&&pta2<=0.4,marg=!isNaN(rsb2)&&rsb2>=250&&rsb2<300;
+      var how=proc==='lasik'?'lift the flap (or surface ablation on the flap with mitomycin C if the flap is old or thin)':proc==='prk'?'repeat surface ablation with mitomycin C':'surface ablation on the cap with mitomycin C, or convert the cap into a flap (CIRCLE)';
+      if(!isNaN(rsb2))fix.push('<b>Enhancement:</b> '+how+'. Residual '+(proc==='prk'?'stroma':'bed')+' after it about <b>'+rsb2.toFixed(0)+' µm</b>, PTA <b>'+(pta2*100).toFixed(0)+'%</b>: '+(safe?tag('ok','within usual limits'):marg?tag('warn','borderline'):tag('bad','not advisable'))+(safe?'':' Consider a phakic IOL or, in older patients, lens-based options instead.'));
+      else fix.push('<b>Enhancement:</b> '+how+'. Enter the pre-op thickness to check the residual bed and PTA.');
+      if(PS+PC/2>0.5)fix.push('<b>Hyperopic residual:</b> a hyperopic enhancement removes tissue mainly in the mid-periphery and needs a large zone; it regresses more than myopic treatments.');
+      if(!isNaN(age)&&age>=40&&myo&&err<0&&err>=-1)fix.push('<b>Presbyopic age:</b> a small myopic residual in one eye can help near vision; ask about near tasks before enhancing.');
+    }
+  }
+  var h='<div class="tk-card"><p class="tk-big">Result: SE '+f2(SEq)+' D (target '+f2(tg)+' D), cylinder '+pst.cyl.toFixed(2)+' D</p><div class="ps-v">'+tags.join('')+'</div><div class="ps-flex"><div>';
+  h+='<table class="tk-t"><tr><th>Pre-op SE</th><td>'+f2(SEp)+' D</td></tr><tr><th>Attempted change</th><td>'+f2(att)+' D</td></tr><tr><th>Achieved change</th><td>'+f2(ach)+' D</td></tr><tr><th>Error from target</th><td><b>'+f2(err)+' D</b></td></tr>';
+  h+='<tr><th>Target-induced astigmatism (TIA)</th><td>'+desc(TIA)+'</td></tr><tr><th>Surgically induced astigmatism (SIA)</th><td>'+desc(SIA)+'</td></tr><tr><th>Difference vector</th><td>'+desc(DV)+'</td></tr>';
+  if(!isNaN(rsb))h+='<tr><th>'+(proc==='prk'?'Residual stroma':'Residual stromal bed')+' now (estimated)</th><td>'+rsb.toFixed(0)+' µm, PTA '+(pta*100).toFixed(0)+'%</td></tr>';
+  h+='</table></div><div>'+plot([{v:pre.v,c:'#7f8c8d',n:'Pre-op'},{v:TIA,c:'#1D4E89',n:'Target (TIA)'},{v:SIA,c:'#1f7a4d',n:'Achieved (SIA)'},{v:pst.v,c:'#b3261e',n:'Post-op'}])+'</div></div></div>';
+  work.push('Correction index = |SIA| / |TIA| (1.0 is ideal; below 1 under-correction). Angle of error = axis of SIA − axis of TIA (positive: anticlockwise). Vectors in double-angle space (Alpins method). Refractive astigmatism at the spectacle plane.');
+  out.innerHTML=h+'<div class="tk-card"><p class="tk-big">Likely causes to check</p>'+(cause.length?li(cause):'<p>No single cause stands out.</p>')+'<p class="tk-big" style="margin-top:12px">What to do</p>'+li(fix)+'<details class="tk-work"><summary>Show the working</summary>'+li(work)+'</details></div>';
+}
+
+/* tabs */
+document.querySelectorAll('#ps [data-tab]').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-tab');document.querySelectorAll('#ps [data-tab]').forEach(function(x){var on=x===b;x.classList.toggle('pri',on);x.setAttribute('aria-selected',on);});$('psIOL').hidden=t!=='iol';$('psLVC').hidden=t!=='lvc';});});
+torVis();
+if(typeof TK!=='undefined'&&TK.ph)TK.ph('ps');
+})();
+</script>
+
+<h2 id="iol-causes">Why cataract surgery misses the target</h2>
+<div class="table-responsive"><table class="table table-bordered"><thead><tr><th scope="col">Pattern</th><th scope="col">Think of</th></tr></thead><tbody>
+<tr><td>Large error (1.5 D or more), either direction</td><td>Wrong lens implanted: check the sticker, eye and patient. Then axial length errors (poor signal, dense cataract, staphyloma, silicone oil).</td></tr>
+<tr><td>Hyperopic after previous myopic LASIK, PRK or SMILE</td><td>Keratometry overestimates corneal power; standard formulas fail. Use post-refractive methods.</td></tr>
+<tr><td>Myopic after previous hyperopic laser</td><td>Keratometry underestimates corneal power.</td></tr>
+<tr><td>Hyperopic in a long eye</td><td>SRK/T and Holladay 1 bias: use a modern formula or the Wang–Koch adjustment.</td></tr>
+<tr><td>Error in a short eye</td><td>Effective lens position is hard to predict: Hoffer Q, Haigis, Barrett or Kane do better than SRK/T.</td></tr>
+<tr><td>Myopic, lens in the sulcus</td><td>Power not reduced by 0.5–1.0 D for sulcus placement (unless the optic is captured).</td></tr>
+<tr><td>Myopic, early, shallow chamber</td><td>Capsular block syndrome: fluid behind the IOL.</td></tr>
+<tr><td>Hyperopic with macular thickening</td><td>Cystoid macular oedema.</td></tr>
+<tr><td>Astigmatism as expected from keratometry, non-toric lens</td><td>Toric lens or limbal relaxing incisions were indicated.</td></tr>
+<tr><td>Astigmatism at a new axis with a toric lens</td><td>Toric lens rotation (most rotate in the first days), or the wrong axis marked.</td></tr>
+<tr><td>Toric lens on axis but under- or over-corrected</td><td>Posterior corneal astigmatism, surgeon's SIA or keratometry error.</td></tr>
+</tbody></table></div>
+
+<h2 id="lvc-causes">Why laser vision correction misses</h2>
+<div class="table-responsive"><table class="table table-bordered"><thead><tr><th scope="col">Pattern</th><th scope="col">Think of</th></tr></thead><tbody>
+<tr><td>Gradual myopic drift after high myopic correction</td><td>Epithelial hyperplasia (regression); confirm with epithelial thickness mapping.</td></tr>
+<tr><td>Myopic drift with increasing or irregular astigmatism</td><td>Ectasia: tomography, no enhancement, cross-linking.</td></tr>
+<tr><td>Myopic drift after 45</td><td>Nuclear sclerosis.</td></tr>
+<tr><td>Overcorrection in a young patient</td><td>Over-minused pre-operative refraction (accommodation); compare with cycloplegic refraction.</td></tr>
+<tr><td>Overcorrection after 40</td><td>Age-related response; nomogram adjustment.</td></tr>
+<tr><td>Hyperopia early after PRK</td><td>Usually temporary; wait.</td></tr>
+<tr><td>Cylinder at a new axis</td><td>Cyclotorsion or axis entry error; about 90° off suggests a plus/minus cylinder transposition.</td></tr>
+<tr><td>Ghosting, halos, irregular topography</td><td>Decentred ablation or central island: topography-guided treatment.</td></tr>
+<tr><td>Variable refraction</td><td>Dry eye, haze or interface problems.</td></tr>
+</tbody></table></div>
+<p>To plan the fix, use the <a href="refractive-surprise-iol-exchange-piggyback-calculator.html">IOL exchange and piggyback calculator</a>, the <a href="toric-iol-rotation-calculator.html">toric IOL rotation calculator</a>, the <a href="second-eye-iol-power-adjustment-calculator.html">second-eye IOL adjustment calculator</a>, the <a href="personalised-iol-constant-optimisation-calculator.html">IOL constant optimisation calculator</a> and the <a href="refractive-surgery-calculator.html">refractive surgery calculator</a> (residual bed and PTA).</p>

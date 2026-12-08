@@ -1,1 +1,6 @@
 .DS_Store
+rootCA.pem
+rootca.crt
+rootca.key
+*.key
+*.pem

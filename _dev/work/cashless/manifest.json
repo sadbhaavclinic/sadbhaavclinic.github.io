@@ -1,0 +1,531 @@
+[
+ {
+  "file": "irdai-standard-preauth.pdf",
+  "sources": [
+   "https://irdai.gov.in/documents/37343/365525/Modification+of+existing+format+for+%E2%80%9CRequest+for+Cashless+Hospitalization+f.pdf/4006c458-334a-b89b-b793-b822c93f4458?version=1.0&t=1631531182821&download=true"
+  ],
+  "what": "IRDAI standard cashless request form"
+ },
+ {
+  "file": "acko-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Acko%20Preauth%20Form.pdf"
+  ],
+  "what": "Acko General Insurance: Pre-auth form"
+ },
+ {
+  "file": "acko-claim.pdf",
+  "sources": [
+   "https://acko-cms.ackoassets.com/Claim_Form_Acko_Group_Health_Insurance_Policy_f0ae948b40.pdf"
+  ],
+  "what": "Acko General Insurance: Claim form"
+ },
+ {
+  "file": "abhi-preauth.pdf",
+  "sources": [
+   "https://www.adityabirlacapital.com/healthinsurance/assets/pdf/Preauthorization-Form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Aditya%20birla%20health%20insurance%20Preauth%20Form.pdf"
+  ],
+  "what": "Aditya Birla Health Insurance: Pre-auth form"
+ },
+ {
+  "file": "abhi-claim-a.pdf",
+  "sources": [
+   "https://www.adityabirlacapital.com/healthinsurance/assets/pdf/Claim-Form-Part-A.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Aditya%20Birla%20Health%20Insurance%20Claim%20Form.pdf"
+  ],
+  "what": "Aditya Birla Health Insurance: Claim form Part A"
+ },
+ {
+  "file": "abhi-claim-b.pdf",
+  "sources": [
+   "https://www.adityabirlacapital.com/healthinsurance/assets/pdf/Claim-Form-Part-B.pdf"
+  ],
+  "what": "Aditya Birla Health Insurance: Claim form Part B"
+ },
+ {
+  "file": "bajaj-preauth.pdf",
+  "sources": [
+   "https://general.bajajallianz.com/Corp/content/health/health_claim_forms/cashless_request_form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/BajajallianzPreauthForm.pdf"
+  ],
+  "what": "Bajaj General Insurance (formerly Bajaj Allianz): Pre-auth form"
+ },
+ {
+  "file": "bajaj-claim.pdf",
+  "sources": [
+   "https://general.bajajallianz.com/Corp/content/claim/Reimbursement_claim_intimation_form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Bajaj-General-Claim-Form.pdf"
+  ],
+  "what": "Bajaj General Insurance (formerly Bajaj Allianz): Claim form"
+ },
+ {
+  "file": "care-preauth.pdf",
+  "sources": [
+   "https://cms.careinsurance.com/cms/public/uploads/download_center/pre-authorization-form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Care%20Health%20Insurance%20Preauth%20Form.pdf"
+  ],
+  "what": "Care Health Insurance (formerly Religare): Pre-auth form"
+ },
+ {
+  "file": "care-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Care%20health%20claim%20form.pdf"
+  ],
+  "what": "Care Health Insurance (formerly Religare): Claim form"
+ },
+ {
+  "file": "chola-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Chola%20MS%20PreAuth%20Form.pdf"
+  ],
+  "what": "Cholamandalam MS General Insurance: Pre-auth form"
+ },
+ {
+  "file": "chola-claim.pdf",
+  "sources": [
+   "https://www.cholainsurance.com/documents/d/guest/chola-ms-reimbursement-claim-form",
+   "https://krbusinesssolutions.in/admin/upload_doc/Chola%20MS%20Health%20Claim%20Form.pdf"
+  ],
+  "what": "Cholamandalam MS General Insurance: Claim form"
+ },
+ {
+  "file": "ericson-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Ericson%20TPA%20Preauth%20Form.pdf"
+  ],
+  "what": "Ericson Insurance TPA: Pre-auth form"
+ },
+ {
+  "file": "fhpl-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Family%20Health%20Plan%20TPA%20Pre%20auth%20form.pdf"
+  ],
+  "what": "Family Health Plan Insurance TPA (FHPL): Pre-auth form"
+ },
+ {
+  "file": "fhpl-claim.pdf",
+  "sources": [
+   "https://www.fhpl.net/Forms/REIMBURSEMENT%20CLAIM%20FORM.pdf"
+  ],
+  "what": "Family Health Plan Insurance TPA (FHPL): Claim form"
+ },
+ {
+  "file": "generali-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Future%20Generali%20Pre%20Auth%20Form_new.pdf"
+  ],
+  "what": "Generali Central Insurance (formerly Future Generali): Pre-auth form"
+ },
+ {
+  "file": "generali-claim.pdf",
+  "sources": [
+   "https://www.generalicentralinsurance.com/downloads/health-insurance/health-total/claim-forms/health-total-claim-form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Future%20generali%20claim%20form.pdf"
+  ],
+  "what": "Generali Central Insurance (formerly Future Generali): Claim form"
+ },
+ {
+  "file": "digit-preauth.pdf",
+  "sources": [
+   "https://cdn.godigit.com/GO_DIGIT_GENERAL_INSURANCE_CASHLESS_FORM.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Go%20Digit%20GIC%20Preauth%20Form.pdf"
+  ],
+  "what": "Go Digit General Insurance: Pre-auth form"
+ },
+ {
+  "file": "digit-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/go-digit-health-Insurnace-claim-form.pdf"
+  ],
+  "what": "Go Digit General Insurance: Claim form"
+ },
+ {
+  "file": "goodhealth-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Goodhealthpreauthform.pdf"
+  ],
+  "what": "Good Health Insurance TPA: Pre-auth form"
+ },
+ {
+  "file": "hdfc-preauth.pdf",
+  "sources": [
+   "https://www.hdfcergo.com/documents/downloads/claimforms/PRE_AUT_1.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/HDFC%20Health%20Pre%20Auth%20Form.pdf"
+  ],
+  "what": "HDFC ERGO General Insurance: Pre-auth form"
+ },
+ {
+  "file": "hdfc-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/HDFC%20Ergo%20Health%20Claim%20Form.pdf"
+  ],
+  "what": "HDFC ERGO General Insurance: Claim form"
+ },
+ {
+  "file": "healthassist-preauth.pdf",
+  "sources": [
+   "https://safewaytpa.in/documents/4_PRE_AUTHFORM-IRDA.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Safeway-Health-Assist-TPA-Pre-Auth-Form.pdf"
+  ],
+  "what": "Health Assist Insurance TPA (formerly Safeway): Pre-auth form"
+ },
+ {
+  "file": "healthindia-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Health%20India%20Pre%20Auth%20Form.pdf"
+  ],
+  "what": "Health India Insurance TPA: Pre-auth form"
+ },
+ {
+  "file": "icicil-preauth.pdf",
+  "sources": [
+   "https://www.icicilombard.com/docs/default-source/default-document-library/download-pre-authorisation-form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/ICICI%20Lombard%20Preauth%20Form.pdf"
+  ],
+  "what": "ICICI Lombard General Insurance: Pre-auth form"
+ },
+ {
+  "file": "icicil-claim.pdf",
+  "sources": [
+   "https://www.icicilombard.com/docs/default-source/downloads/claim_form_ihealthcare.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/ICICI%20Lombard%20Claim%20Form.pdf"
+  ],
+  "what": "ICICI Lombard General Insurance: Claim form"
+ },
+ {
+  "file": "iffco-preauth.pdf",
+  "sources": [
+   "https://www.iffcotokio.co.in/content/dam/iffcotokio/iffco-pdf/sites/default/files/download_forms/Health%20Cashless%20Request%20Form_4.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Iffco-tokio-Pre-Auth-Form.pdf"
+  ],
+  "what": "IFFCO-Tokio General Insurance: Pre-auth form"
+ },
+ {
+  "file": "iffco-claim.pdf",
+  "sources": [
+   "https://www.iffcotokio.co.in/content/dam/iffcotokio/pdfs/health-claim-form-2.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/IFFCO%20TOKIO%20Health%20Claim%20Form.pdf"
+  ],
+  "what": "IFFCO-Tokio General Insurance: Claim form"
+ },
+ {
+  "file": "indusind-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Indusind-Reliance-Preauth-Form.pdf"
+  ],
+  "what": "IndusInd General Insurance (formerly Reliance General): Pre-auth form"
+ },
+ {
+  "file": "indusind-claim-a.pdf",
+  "sources": [
+   "https://www.reliancegeneral.co.in/Downloads/Health_(TPA)_Claim_FormA.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Indusind-Reliance-Claim-Form.pdf"
+  ],
+  "what": "IndusInd General Insurance (formerly Reliance General): Claim form Part A"
+ },
+ {
+  "file": "indusind-claim-b.pdf",
+  "sources": [
+   "https://www.reliancegeneral.co.in/Downloads/Health_(TPA)_Claim_FormB.pdf"
+  ],
+  "what": "IndusInd General Insurance (formerly Reliance General): Claim form Part B"
+ },
+ {
+  "file": "liberty-preauth.pdf",
+  "sources": [
+   "https://www.libertyinsurance.in/Docx/Cashless%20Preauthorization%20Request%20Form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Liberty%20Pre%20Auth%20Form.pdf"
+  ],
+  "what": "Liberty General Insurance: Pre-auth form"
+ },
+ {
+  "file": "liberty-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Liberty%20claim%20form.pdf"
+  ],
+  "what": "Liberty General Insurance: Claim form"
+ },
+ {
+  "file": "magma-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Magma-Preauth-Form.pdf"
+  ],
+  "what": "Magma General Insurance (formerly Magma HDI): Pre-auth form"
+ },
+ {
+  "file": "magma-claim.pdf",
+  "sources": [
+   "https://www.magmainsurance.com/documents/5553002/5571063/Claim_Form_part_B+Group+Health+Insurance.pdf/54a685f7-8fde-75bb-26d8-509e8257a4a2?t=1713326426328",
+   "https://krbusinesssolutions.in/admin/upload_doc/Magma%20HDI%20Claim%20form.pdf"
+  ],
+  "what": "Magma General Insurance (formerly Magma HDI): Claim form"
+ },
+ {
+  "file": "manipal-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Manipal%20Cigna%20Pre%20Auth.pdf"
+  ],
+  "what": "ManipalCigna Health Insurance: Pre-auth form"
+ },
+ {
+  "file": "manipal-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Manipal%20Cigna%20Claim%20Form.pdf"
+  ],
+  "what": "ManipalCigna Health Insurance: Claim form"
+ },
+ {
+  "file": "mdindia-preauth.pdf",
+  "sources": [
+   "https://mdindiaonline.com/pdf/IRDA%20-%20Pre%20Auth%20Form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/MDindia%20Pre%20Auth%20Form.pdf"
+  ],
+  "what": "MDIndia Health Insurance TPA: Pre-auth form"
+ },
+ {
+  "file": "mediassist-preauth.pdf",
+  "sources": [
+   "https://t.mediassist.in/Resource/Guide/CASHLESS_FORM.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/MediAssistPreAuthForm_new.pdf"
+  ],
+  "what": "Medi Assist Insurance TPA: Pre-auth form"
+ },
+ {
+  "file": "mediassist-claim.pdf",
+  "sources": [
+   "https://t.mediassist.in/Resource/PolicyDocs/Reimbursement_ClaimForm.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Medi%20Asssit%20Claim%20form.pdf"
+  ],
+  "what": "Medi Assist Insurance TPA: Claim form"
+ },
+ {
+  "file": "medsave-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/MedSavePreAuthForm.pdf"
+  ],
+  "what": "Medsave Health Insurance TPA: Pre-auth form"
+ },
+ {
+  "file": "national-claim.pdf",
+  "sources": [
+   "https://nationalinsurance.nic.co.in/en/file/claim-formpdf-1",
+   "https://krbusinesssolutions.in/admin/upload_doc/National%20Insurance%20Claim%20Form.pdf"
+  ],
+  "what": "National Insurance Company: Claim form"
+ },
+ {
+  "file": "navi-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/NAVIPreAuthForm.pdf"
+  ],
+  "what": "Navi General Insurance: Pre-auth form"
+ },
+ {
+  "file": "navi-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Navi%20General%20Insurancet%20Claim%20Form.pdf"
+  ],
+  "what": "Navi General Insurance: Claim form"
+ },
+ {
+  "file": "newindia-claim.pdf",
+  "sources": [
+   "https://www.newindia.co.in/cms/24b38b03-6b17-42e8-b047-43c7784c6528/Claim_Form.pdf?guest=true",
+   "https://krbusinesssolutions.in/admin/upload_doc/The%20New%20India%20Health%20Insurance%20Claim%20Form%20%281%29.pdf"
+  ],
+  "what": "The New India Assurance: Claim form"
+ },
+ {
+  "file": "niva-preauth.pdf",
+  "sources": [
+   "https://transactions.nivabupa.com/pages/doc/claim_form/pre-auth-claim-form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/NivaBupaPreauthForm.pdf"
+  ],
+  "what": "Niva Bupa Health Insurance (formerly Max Bupa): Pre-auth form"
+ },
+ {
+  "file": "niva-claim.pdf",
+  "sources": [
+   "https://transactions.nivabupa.com/pages/doc/claim_form/ReimbursementClaimForm.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Niva%20Bupa%20Claim%20Form.pdf"
+  ],
+  "what": "Niva Bupa Health Insurance (formerly Max Bupa): Claim form"
+ },
+ {
+  "file": "oriental-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Oriental%20Insurance%20Claim%20Form.pdf"
+  ],
+  "what": "The Oriental Insurance Company: Claim form"
+ },
+ {
+  "file": "phs-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/ParamountPreAuthForm.pdf"
+  ],
+  "what": "Paramount Health Services and Insurance TPA (PHS): Pre-auth form"
+ },
+ {
+  "file": "raheja-preauth.pdf",
+  "sources": [
+   "https://www.rahejaqbe.com/uploads/images/health-claim/pdf/Cashless_Hospitalisation_Form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/RahejaQBIPreAuthForm.pdf"
+  ],
+  "what": "Raheja QBE General Insurance: Pre-auth form"
+ },
+ {
+  "file": "raheja-claim.pdf",
+  "sources": [
+   "https://www.rahejaqbe.com/uploads/images/health-qube-super-saver-plan/pdf/download/Retail_Health_Claim_Form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Raheja%20QBI%20Health%20Claim%20Form-.pdf"
+  ],
+  "what": "Raheja QBE General Insurance: Claim form"
+ },
+ {
+  "file": "royal-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/RoyalSundaramPreAuthForm.pdf"
+  ],
+  "what": "Royal Sundaram General Insurance: Pre-auth form"
+ },
+ {
+  "file": "royal-claim.pdf",
+  "sources": [
+   "https://grouphealth.royalsundaram.in/HBPortal/EmpDownloads/NewClaimFrom.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Royal%20sundaram%20health%20claim%20form.pdf"
+  ],
+  "what": "Royal Sundaram General Insurance: Claim form"
+ },
+ {
+  "file": "sbi-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/SBIGeneralPreAuthForm.pdf"
+  ],
+  "what": "SBI General Insurance: Pre-auth form"
+ },
+ {
+  "file": "sbi-claim.pdf",
+  "sources": [
+   "https://content.sbigeneral.in/uploads/62163b48adc94f18bf154a1f12557f45.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/SBI%20General%20claim%20form.pdf"
+  ],
+  "what": "SBI General Insurance: Claim form"
+ },
+ {
+  "file": "shriram-claim.pdf",
+  "sources": [
+   "https://cdn.shriramgi.com/webassets/download/claim/47bafbd9-69a3-4ae8-8189-52d608574341_REIMBURSEMENT%20CLAIM%20FORM%20-%20INDEMNITY%20PRODUCTS%20%20(1).pdf"
+  ],
+  "what": "Shriram General Insurance: Claim form"
+ },
+ {
+  "file": "star-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/StarHealthPreAuthForm.pdf"
+  ],
+  "what": "Star Health and Allied Insurance: Pre-auth form"
+ },
+ {
+  "file": "star-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Star%20Health%20Claim%20Form.pdf"
+  ],
+  "what": "Star Health and Allied Insurance: Claim form"
+ },
+ {
+  "file": "tata-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/TATAAIGPreAuthForm.pdf"
+  ],
+  "what": "Tata AIG General Insurance: Pre-auth form"
+ },
+ {
+  "file": "tata-claim.pdf",
+  "sources": [
+   "https://www.tataaig.com/s3/all_medicare_c73ac3dea5.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/TATA%20AIG%20claim%20form.pdf"
+  ],
+  "what": "Tata AIG General Insurance: Claim form"
+ },
+ {
+  "file": "united-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/United%20India%20Claim%20Form.pdf"
+  ],
+  "what": "United India Insurance: Claim form"
+ },
+ {
+  "file": "sompo-preauth.pdf",
+  "sources": [
+   "https://www.universalsompo.com/assets/file/claims/part-c-cashless-request-form.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/UniversalSompoPreAuthForm.pdf"
+  ],
+  "what": "Universal Sompo General Insurance: Pre-auth form"
+ },
+ {
+  "file": "sompo-claim.pdf",
+  "sources": [
+   "https://www.universalsompo.com/assets/file/claims/ig-health-claim.pdf",
+   "https://krbusinesssolutions.in/admin/upload_doc/Universal%20Sompo%20Claim%20Form.pdf"
+  ],
+  "what": "Universal Sompo General Insurance: Claim form"
+ },
+ {
+  "file": "vidal-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/VidalPreauthform.pdf"
+  ],
+  "what": "Vidal Health Insurance TPA: Pre-auth form"
+ },
+ {
+  "file": "volo-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/VoloEastwestPreauthform.pdf"
+  ],
+  "what": "Volo Health Insurance TPA (formerly East West Assist): Pre-auth form"
+ },
+ {
+  "file": "volo-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Volo%20Formely%20East%20west%20tpa%20claim%20form.pdf"
+  ],
+  "what": "Volo Health Insurance TPA (formerly East West Assist): Claim form"
+ },
+ {
+  "file": "zuno-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Edelweiss%20General%20Insurance%20Pre%20Auth%20Form.pdf"
+  ],
+  "what": "Zuno General Insurance (formerly Edelweiss General): Pre-auth form"
+ },
+ {
+  "file": "zuno-claim.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Zuno%20Claim%20form.pdf"
+  ],
+  "what": "Zuno General Insurance (formerly Edelweiss General): Claim form"
+ },
+ {
+  "file": "zk-preauth.pdf",
+  "sources": [
+   "https://krbusinesssolutions.in/admin/upload_doc/Kotak%20Pre%20Auth%20Form.pdf"
+  ],
+  "what": "Zurich Kotak General Insurance (formerly Kotak General): Pre-auth form"
+ },
+ {
+  "file": "zk-claim-a.pdf",
+  "sources": [
+   "https://www.zurichkotak.com/docs/default-source/default-document-library/health-insurance---claim-form---part-a36b8a7d8ab7a60adacbfff0000d284de.pdf?sfvrsn=64c2c7ab_0",
+   "https://krbusinesssolutions.in/admin/upload_doc/Kotak%20Health%20Claim%20Form.pdf"
+  ],
+  "what": "Zurich Kotak General Insurance (formerly Kotak General): Claim form Part A"
+ },
+ {
+  "file": "zk-claim-b.pdf",
+  "sources": [
+   "https://cms.zurichkotak.com/uploads/Health_Insurance_Part_B_Claim_Form_ZK_v1_24_25_23072024_bc038c95fa.pdf"
+  ],
+  "what": "Zurich Kotak General Insurance (formerly Kotak General): Claim form Part B"
+ }
+]

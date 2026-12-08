@@ -1,0 +1,836 @@
+# Website work queue (thread started 23 Nov 2026)
+
+Original baseline: owner's upload "sad-website-copy-12" of 23 Nov 2026 (695 pages, no images). Deliver changed files only, as zips, when asked. Earlier changelog (entries 1–64) is not in this project.
+
+**Status (24 Nov 2026, 21:30): owner confirmed the 24 Nov FINAL bundle is live and working (after re-uploading css/clinic-refresh.css, which had gone missing in the upload). `base/` refreshed to the working copy; next delivery = changes after this point.** Older status: entries 65–87 DELIVERED and uploaded to GitHub by the owner on 23 Nov 2026. Entries 88–102 DELIVERED as zips on 23 Nov 2026 (files "…-2026-11-23b.zip"; the pages zip was re-sent twice, the last one is final); waiting for the owner to confirm the GitHub upload, after which `base/` should be refreshed to the current working copy. Entries 103–109 DELIVERED as sadbhaav-ALL-2026-11-24.zip on 24 Nov 2026; waiting for the owner to confirm the upload, after which `base/` should be refreshed.**
+
+## Correction to the handover (owner, 23 Nov 2026)
+- The handover line "Never change the content of ivdosage.html" is NOT the owner's rule. The owner said he never had such a rule: ivdosage.html is now treated like every other blog page (sitewide edits apply; content can be corrected).
+
+## Working method from 23 Nov 2026 (owner's instruction)
+- The owner will not send a fresh copy of the site each time. Work continues on the same working copy, and the owner uploads after a reasonable batch of changes.
+- Baseline for "changed files only" = `base/` snapshot of the last uploaded site (md5 list `baseline-2026-11-23-uploaded.md5`, 915 files, until the 23 Nov "b" delivery is confirmed). The next delivery contains only files that differ from that snapshot; after each upload, the snapshot moves forward again.
+- Sitewide edits (sidebar counts, footer, script tags, menu) are batched into one pass just before a delivery, and the owner is told when a change touches hundreds of pages.
+- If a future session cannot see the working copy (new session or lost workspace), it must ask the owner for the current site once (GitHub repo link or zip), because the zips alone are not a full site.
+- New pages built with tools/build_generic.py automatically get the current blog menu, the link-visibility style and the store script (function `sitefix`).
+
+## Standing rule added 23 Nov 2026: Amazon affiliate tags by country
+- India (amazon.in): `?tag=dhavalb20-21`
+- US (amazon.com): `?tag=dhavalb20-20`
+- UK (amazon.co.uk): `?tag=dhavalb2007-21`
+- Canada (amazon.ca): `?tag=dhavalb200c-20`
+- Australia (amazon.com.au) and other stores: no tag (owner cannot open an Australian Associates account with an Indian bank account); plain /dp/ link.
+- Tags go on clickable links (href) only; JSON-LD Book "url" values stay plain.
+- Product (non-book) affiliate links use tagged Amazon India search URLs (`amazon.in/s?k=...&tag=dhavalb20-21`), never guessed ASINs, with rel="sponsored" and a disclosure line.
+- Store by country (from entry 89): `js/amazon-store.js` puts the reader's store first in multi-store button groups, points lone Amazon India links to the reader's store (US, UK, Canada, Australia), and re-adds the correct tag to any amazon.com/.co.uk/.ca link without one. It works alongside the older code in `js/site-extras.js` (which sends unlabelled amazon.in links to the local store, including Germany, France etc., but drops tags). Any page with Amazon links must load `js/amazon-store.js?v=...`.
+
+## Standing rule added 23 Nov 2026: links must stand out
+- Every link in body text must be visibly different (brand colour and underline). The site CSS (section-themes.css) styles links only inside p, li and td within `.text`. Blog pages carry `<style id="rpc-linkfix">` covering note boxes (.dr-note, .dr-flag), answer boxes (.vh-ans), figcaptions, dd, th and bare div links. New boxes placed outside `.text` need inline link styles (links inside `rpc-dxlink` and `rpc-bookcase` boxes always carry inline styles). A browser audit script (tools/linkaudit.py, pass an absolute site path) checks all pages; header strip links (phone, email, text size) are design, not body text.
+
+## Standing rule added 23 Nov 2026: navigation and search
+- Every new hub or major section must be reachable from the blog menu or a hub within two clicks of the blog home. Check with a click-depth test before each delivery.
+- Site search is only the navbar search (`site-search/search-widget.js` + `search-index.json`). The Google Programmable Search box in the blog sidebar was removed on 23 Nov 2026 at the owner's request; do not add it back. Every new page must be added to search-index.json.
+
+## Standing rule added 23 Nov 2026: spelling for US-aimed pages
+- Pages written for US readers use US spelling: okap-abo-decoded.html and its sample mock, okap-study-plan.html, abo-written-qualifying-exam-study-plan.html, nbeo-study-plan-on-a-budget.html, ophthalmology-rotation-guide-medical-students.html, usmle-ophthalmology-high-yield.html, us-ophthalmology-residency-for-international-graduates.html. Everything else stays British (UKMLA page British). check.py has these as exceptions.
+- Excerpts from the owner's US-spelled books are shown in British spelling on the site.
+
+## Standing rule: third-party material
+- Books, slide decks, PDFs and blogs by other authors (for example LENS by Dr Pranessh Ravi and Dr Prasanna Venkatesh Ramesh / TNOA; the cataract OSCE deck by Dr Akshay Kumar; the Eyedolatry blog) are used only as topic checklists. All site text is written fresh from primary sources; no images are taken from them.
+
+## Standing rule added 23 Nov 2026: GIC empanelment wording
+- Clinic is empanelled with the General Insurance Council (Common Empanelment), GIC Empanelment No. 1016644, from 12 November 2026.
+- Only the placard image (no date) is used on the site; the certificate image is not used (it prints a date and number). Number and date go in text on cashless-facilities.html only.
+- Always add "subject to policy terms and pre-authorisation". Eye care only: dental pages do not carry the GIC banner (dental generally not covered).
+- Not published: "one of the few clinics in Ahmedabad with GIC empanelment" (cannot be verified; comparative claims are risky under the NMC advertising guidelines).
+
+## Standing rule added 23 Nov 2026: clinic page writing style
+- Patient pages: plain sentences, "what it does for you" first, every medical term explained in everyday words.
+- Owner's instruction (23 Nov, later): length is not the main concern; never drop important details to make text shorter.
+- No brochure phrases ("indispensable", "paramount", "latest", "committed to delivering") and no text aimed at other doctors.
+
+## Delivered and uploaded 23 Nov 2026
+
+- 65 `ophthalmic-examination-lenses.html` (owner's draft, fact-checked).
+- 66–72 `indirect-ophthalmoscopy-scleral-depression`, `slit-lamp-examination-technique`, `eye-clinic-equipment-buying-guide`, `ophthalmic-imaging-devices-compared`, `tonometers-compared`, `hertel-exophthalmometry`, `contrast-sensitivity-testing`.
+- 73 OptomDecoded (ASIN B0HSMNPPMD): `optom-decoded.html`, four sample mocks, marketing on 52 optometry pages, books.json, 3 images.
+- 74 US/UK/Canada affiliate tags on 213 Amazon links in 67 pages.
+- 75 Nine `landmark-trials-*` pages (119 trials) + tile grid on landmark-trials.html.
+- 76 OSCE hub `ophthalmology-osce-stations.html` + eight `osce-*` pages (87 stations, 348 questions).
+- 77 IOL calculator redesigned as a two-eye biometry report.
+- 78 `starting-private-eye-practice-india.html`.
+- 79 `near-point-accommodation-convergence-npa-npc.html`.
+- 80 `artificial-tears-guide`, `lumps-and-bumps-on-the-eye`, `eye-myths-and-facts`; external tools section on eye-calculators.html.
+- 81 Owner's Instruments Atlas update (page + js/dx-inst.js + js/dx-inst-cases.js, ?v=20261123); British spelling fixes.
+- 82 Original inline-SVG drawings on 30 OSCE stations.
+- 83 MS/DNB practical exam case kit: hub + seven `practical-exam-case-*` pages.
+- 84 `ophthalmology-theory-short-notes.html` (41 topics) and `wet-lab-drills-ophthalmology.html` (8 drills).
+- 85 `which-exam-book-chooser.html` + chooser boxes on seven exam pages.
+- 86 Affiliate buying boxes (Amazon India search links) on seven pages; Amazon Associate disclosure in editorial-policy.html.
+- 87 OptomDecoded in footer (462 pages); sidebar counts updated on 534 pages.
+
+## Delivered as zips 23 Nov 2026 (b), upload not yet confirmed
+
+### 88. Nine pages for international exam candidates
+- US spelling: `okap-study-plan.html`, `abo-written-qualifying-exam-study-plan.html`, `nbeo-study-plan-on-a-budget.html` (optometry teal), `ophthalmology-rotation-guide-medical-students.html`.
+- British: `frcophth-part-1-high-yield.html`, `refraction-certificate-guide.html`, `uk-optometry-osce-guide.html` (optometry teal), `ranzco-exams-guide.html`, landing page `international-students-ophthalmology-optometry.html`.
+
+### 89. Store-by-country script
+- New `js/amazon-store.js`; script tag on every page with Amazon links (now including ivdosage.html).
+
+### 90. Sidebar counts
+- Now "Filter all 558 pages" on all blog pages. tools/bk/register.py recomputes all subspecialty and type counts from the dashboard DATA.
+
+### 91. Five pages for international medical students
+- `ukmla-ophthalmology.html` (British), `ophthalmology-for-medical-students-core-curriculum.html`, `direct-ophthalmoscopy-practice.html`, `eye-osce-stations-medical-students.html`, `usmle-ophthalmology-high-yield.html` (US spelling).
+
+### 92. Five pages for international postgraduates
+- `working-as-ophthalmologist-in-uk.html`, `us-ophthalmology-residency-for-international-graduates.html` (US spelling), `nice-vs-aao-eye-guidelines-compared.html`, `frcophth-part-2-oral-guide.html`, `ophthalmology-fellowship-application-kit.html`.
+
+### 93. Link visibility fix
+- `<style id="rpc-linkfix">` on all blog pages; re-audit clean.
+
+### 94. Diagnostics Lab cross-links
+- Topic-matched "Practise reading the tests" box on 206 blog pages; Lab box with all 11 modules on 7 hub pages. Name "Diagnostics Lab" kept.
+
+### 95. Navigation
+- Blog menu additions (OSCE Spot Stations, MS/DNB Practical Case Kit, Theory Short Notes, Which Book for Which Exam?, International Students); every content page within two clicks of the blog home except cataractenglish.html (three).
+
+### 96. GIC empanelment marketing
+- Placard images; GIC section (#gic) on cashless-facilities.html; GIC band on 164 eye clinic and patient pages; GIC sidebar card on 71 eye pages; trust strip on 110 pages; footer "GIC cashless insurance" on all pages.
+
+### 97. Plain-language text on equipment and test pages
+- `eyedepartment.html`, `dentaldepartment.html`, and fundus-photography, eye-pressure-test, yag-laser-capsulotomy, perimetry-test, corneal-topography.
+
+### 98. Patient-friendly rewrite of eight long clinic pages
+- `octangioenglish.html` rewritten to patient level; jargon explained on cataract-surgery-packages, cataract-surgery, lasik-treatment, contact-lens-clinic, keratoconus-c3r-treatment, pterygium-treatment, iol-types-guide. Old insurer list replaced with GIC wording on 8 pages.
+
+### 99. Philosophy page additions
+- `thoughts.html`: "The Great Equaliser", humility lines, On Patients lines and "On Seeing", all approved by the owner.
+
+### 100. Marketing for four books
+- Books: Sherlock's Eye Clinic (B0GX2SPV68), OphthalMIND (B0HJ8GB9WY), The Eye Court – Ophthal Adalat (B0HKHK1PW2), Ophthal GITA (B0HKJZTYJF).
+- New pages: `sherlocks-eye-clinic.html`, `ophthalmind.html`, `eye-court-ophthal-adalat.html`, `ophthal-gita.html`, hub `learn-ophthalmology-differently-books.html`; 8 cover/thumb images; sidebar card, menu item, footer titles, topic boxes on 50+ pages; mykindlebooks, chooser, decoded-series, author pages; books.json.
+- Content flags for the owner: OphthalMIND 4.25 (Purkyně was Czech) and 15.1/15.10 (Assad out of power since Dec 2024); not used on the site.
+- Tools: tools/bk/ (build_books.py, promote.py [idempotent], register.py).
+
+### 101. Sidebar Google search removed
+- Google Programmable Search script and box removed from all blog pages (including ivdosage.html) and stray boxes on exclusive.html and firstgenetics.html. Navbar search tested.
+
+### 102. ivdosage.html brought up to date and checked (owner's go-ahead)
+- All sitewide changes applied (menu, link style, store script, sidebar card and counts, GIC footer line, footer book list incl. OptomDecoded and the four new books).
+- Content review: all listed doses checked and found consistent with standard references. Added "Other intravitreal agents": clindamycin 1 mg/0.1 mL (toxoplasmosis, with dexamethasone 400 µg) and methotrexate 400 µg/0.1 mL (vitreoretinal lymphoma; off-label uveitis/PVR), with two sources (Soheilian 2011; Frenkel 2008). "practicing" → "practising"; last updated November 2026.
+
+### Delivery (23 Nov 2026 b)
+- `sadbhaav-pages-2026-11-23b.zip` (final re-send): 748 pages (24 new) + sitemap.xml + _NEW-PAGES.txt.
+- `sadbhaav-images-2026-11-23b.zip`: 10 loose images (2 GIC + 8 book).
+- `sadbhaav-css-js-data-2026-11-23b.zip`: js/amazon-store.js (new), site-search/search-index.json, book-carousel/books.json + COPY-THESE-FILES.txt.
+
+## Done after the 23 Nov (b) delivery; delivered 24 Nov 2026
+
+### 103. ivdosage.html: more drug tables (owner's request)
+- Intrastromal (intracorneal) section rewritten: voriconazole, amphotericin B, natamycin 10 µg, fluconazole 0.2%, cefuroxime 1 mg; moxifloxacin listed with no agreed dose; MALIN.
+- New tables: intraocular gases and tamponades; intracameral anaesthetic, mydriatics, dyes and tPA; periocular, sub-Tenon and intralesional (including OSSN); local anaesthetic blocks.
+- Added rows: subconjunctival cefazolin and gentamicin; tPA, pegcetacoplan, avacincaptad pegol, fluocinolone implants, triamcinolone for vitrectomy. Sources added (PIVOT, Hillier 2019; Hillenkamp 2010; Labetoulle 2016 and others).
+
+### 104. Top-bar fix
+- Misplaced blog-entry cards removed from the top bar of `revise-ophthalmology.html` (Flashcard Review) and `opticslectures.html`; the links were re-added in the page body. Header div balance checked on all pages.
+
+### 105. MD/MS/DNB theory question bank answered (owner's request, 23–24 Nov 2026)
+- Source: the owner's "RPC MD Exam Question Bank" PDF (667 questions, 15 subspecialties).
+- 15 new pages `md-ophthalmology-theory-questions-<section>.html`: basic-sciences (56), optics-refraction (37), instruments-investigations (42), cornea (90), lens-cataract (54), glaucoma (56), uvea (34), retina (71), ocular-trauma (18), neuro-ophthalmology (48), strabismus-paediatrics (45), oculoplasty-orbit (48), ocular-oncology (18), systemic-disease (25), community-ophthalmology (25).
+- All 667 questions open on tap (details/summary) with a model answer outline written fresh. Each has HIGH-YIELD and DNB/UNIV tags and "Revise from:" links to existing blog pages (auto-matched, then hand-checked with overrides). Each page has FAQPage JSON-LD (checked: no duplicate keys) and links to all 15 sections.
+- `rpcqbank.html`: box listing all 15 sections with question counts.
+- Registered: sitemap, search index, dashboard (573 pages), sidebar counts on all blog pages, book promotion (sidebar and menu).
+- Tools: tools/qb/ (parse.py, dsl.py, build_qb.py, overrides.py, ans/*.txt, ans_gl.py). After rebuilding any section page, run tools/bk/promote.py again.
+- For the owner to skim: answers that quote current figures (NBVIS 2015–19, NPCBVI targets, disability matrix, recent drug approvals) were checked against the site's own pages where possible. The answers are outlines, not word-for-word answers.
+
+### 106. 60 new questions added to the question bank (owner approved the list, 24 Nov 2026)
+- 60 likely future questions on topics missing from the 667 (checked against the full list): BS 57–59, OP 38–39, IN 43–45, CO 91–93, LC 55–58, GL 57–61, UV 35–38, RE 72–78, TR 19–22, NO 49–53, SQ 46–48, OL 49–51, ON 19–22, SY 26–31, CM 26–29. Numbers continue after the old ones so existing codes do not change; each sits under its topic heading and carries a green NEW tag (site and PDF).
+- Answer outlines written for all 60 (tools/qb/ans/*.txt), with revision links; all 15 pages rebuilt (727 questions, all with outlines); search index and dashboard titles refreshed; rpcqbank.html box and download link updated.
+- `images/rpc-md-exam-question-bank.pdf` rebuilt in the original design (tools/qb/make_pdf.py, ReportLab, Carlito/Caladea; two passes for contents page numbers): 53 pages, 727 questions, 302 high-yield, 60 new; link on rpcqbank.html now `?v=20261124`. The PDF was sent to the owner on 24 Nov 2026 as a loose file for the images folder.
+- The PDF's last page and legend say NEW questions are editorial additions, not from past papers.
+
+### 107. Natural remedies page (owner's request, 24 Nov 2026)
+- New blog page `natural-remedies-for-eyes-evidence.html` (for residents, practitioners and patients): pineapple and floaters (Horng 2019, single-arm, no control; later enzyme-capsule studies from the same group): verdict unproven; evidence table grading 16 remedies (outdoor time, AREDS2, lid hygiene proven; omega-3 DREAM, bilberry, ginkgo, eye exercises, cannabis unproven or not advised; manuka honey drops, tea tree oil, saffron, nicotinamide some evidence); harmful home remedies (traditional eye medicines, kitchen honey, rose water, kajal); practitioner section on interactions and appraising studies; FAQ; 14 sources.
+- Content file /home/claude/work/g7-natural.html; built with tools/build_generic.py; registered (dashboard 574), promoted; links added from eye-health-guides-for-patients.html (tile), eye-myths-and-facts.html (new myth row) and floaters.html (clinic page: one paragraph).
+- Note for the owner: floaters.html (clinic page) has old, awkward text ("excessive eye use", "Malignany floaters"); offered a patient-friendly rewrite.
+
+### 108. Old patient articles rewritten (owner: "look for other such pages and rewrite them", 24 Nov 2026)
+- Found by the old disclaimer line ("These all details in just for basic information"): 8 English clinic articles rewritten in plain, accurate, patient-friendly language (no important details dropped), with a new disclaimer line: floaters, eyedonation, myopia, atropinemyopia, contactlenscare, ifeye, eyefacts, tvwatch. Images kept.
+- Corrections made: floaters (no "excess eye use" cause; PVD, red flags, treatment); eye donation (who can and cannot donate, 4–6 hours, family steps, NOTTO helpline 1800-11-4770 and notto.abdm.gov.in; Gujarat eye bank table de-duplicated, malformed numbers and old e-mails removed, note to confirm numbers); myopia (under-correction myth, current myopia control options); atropine (ATOM2 and LAMP; strength 0.01–0.05% chosen by doctor; at least 2 years with 6-monthly review, not "till 20–21 years"); contact lenses (water and sleeping rules, case care, red-eye warning); intermittent fasting (evidence mostly animal/small studies; cautions for diabetes and glaucoma drops); eye facts (removed wrong facts: women's peripheral vision, eyes "fully formed by 7", 1–1.5 hour dark adaptation, dog field of view, crying statistics; largest eye now colossal squid); TV (modern distance guide 1.5–2.5× diagonal, WHO screen time for under-5s, removed "optic nerve over-exertion", radiation and haemorrhoid claims).
+- Titles/H1/meta updated on atropinemyopia, ifeye, tvwatch. tools/rewrite_old.py holds the content (one-shot script; the old disclaimer marker is gone, so it cannot be re-run as is).
+- Not changed: the Gujarati versions of these articles (atropinemyopiagujarati, tvwatchgujarati and others) still carry some of the old statements; they need a Gujarati rewrite and a native-speaker check.
+
+### 109. Twelve new patient pages (owner: "all twelve", 24 Nov 2026)
+- 11 new blog patient pages (hub misc, audience H), built by tools/patient12.py: eye-symptom-checker (interactive tick-box triage: emergency / today / within a week / routine; inline JS, no alerts, tested), how-often-eye-check-adults (AAO intervals, diabetes, glaucoma family history, high myopia, steroids, hydroxychloroquine), medicines-that-affect-eyes (13 drug groups incl. tamsulosin, topiramate, blood thinners, semaglutide), eyes-and-ageing-whats-normal (incl. Charles Bonnet, falls and home lighting), caring-for-parent-after-eye-surgery (giving drops, sample timetable, warning signs, phone script), living-with-one-eye (depth, driving, protecting the good eye), diabetes-eye-action-plan (fill-in "my numbers" table), pregnancy-and-your-eyes (pre-eclampsia signs; myopia not an indication for caesarean), screens-children-family-plan (WHO under-5, 2 hours outdoors, printable agreement), questions-before-eye-surgery (cataract and LASIK/SMILE/PRK/ICL checklist, neutral), eye-care-while-travelling (drops in hand luggage, time zones, lenses, climate, help abroad).
+- Topic 11 (prescriptions): no duplicate page; the existing clinic page how-to-read-glasses-prescription.html gained "Prescriptions from other countries" (OD/OS, plus/minus cylinder transposition, 20/20 = 6/6 = 1.0, near/intermediate, monocular PD, BC/DIA) and "Using a prescription abroad or online"; meta description updated.
+- Tiles added on eye-health-guides-for-patients.html (new "Plan and protect" group plus tiles in existing groups). Registered (dashboard 585), promoted. Checks: broken links 0, JSON-LD 2,338 blocks with no duplicate properties.
+
+### Delivery 24 Nov 2026 (entries 103–109)
+- sadbhaav-ALL-2026-11-24.zip sent: 1-pages (776 root files: 51 new pages, 724 updated, sitemap.xml), 2-images (11 loose files incl. rpc-md-exam-question-bank.pdf), 3-css-js-data (js/amazon-store.js, book-carousel/books.json, site-search/search-index.json, with COPY-THESE-FILES.txt), README-FIRST.txt.
+
+### 110. Home page banner fix (24 Nov 2026, after the main delivery)
+- The banner photo images/banner-4.jpeg has words printed in it ("Sadbhaav Eye & Dental Clinic", "Dedicated to Your Smile, Devoted to Your Sight"), which clashed with the page heading. On index.html and index-gujarati.html the photo now sits in its own blurred layer (div.hero-photo, blur 16px) under a darker brown overlay; inline style id="hero-home-fix" (no shared CSS changed). Sent as sadbhaav-pages-2026-11-24b-hero.zip.
+- Better long-term fix: owner to send the same photo without words, then the blur can be reduced.
+
+### 111. Same banner fix on inner clinic pages (24 Nov 2026)
+- banner-2.jpg (19 dental pages incl. dentaldepartment), banner-3.jpg (126 eye pages incl. eyedepartment) and banner-4.jpeg (aboutus.html) also carry printed words. CSS-only fix appended to css/clinic-refresh.css: heroes whose inline style names banner-2/3/4 get a blurred ::before copy of the photo (inherit, blur 16px) under a darker overlay. clinic-refresh.css tag bumped to ?v=20261124 on all 190 pages that load it. Sent as sadbhaav-banner-fix-2026-11-24c.zip (190 pages + css).
+- Other hero photos (banner-1, rpcrounds, netragyan, patientzone, dentalgyan, contactuscover, clinicupdates, Edits.001) not changed; add them to the selector if they also have printed words. Clean photos without words from the owner would allow removing the blur.
+
+### 112. Home page: couple photo and video removed (24 Nov 2026)
+- Removed the left half of the "Why Patients Trust Us" section on index.html (photo images/IMG_0036.jpg with the YouTube play button youtu.be/TbzLnAqnXaA). The section is now one full-width rounded panel with the four reasons side by side (two per row on tablets, stacked on phones). Magnific-popup files kept (js/main.js still calls them). The Gujarati home page did not have this block. Sent as sadbhaav-home-2026-11-24d.zip (index.html; replaces the one in the 24b zip). IMG_0036.jpg can stay on the server or be deleted by the owner.
+
+### 113. Clinic pages polish (owner approved #1–6, #9–11, 24 Nov 2026)
+- Counters (index, aboutus, gallery): real numbers in the HTML, class `cnum` (no count-up from 0; years uses `exp-years` so it updates each year). Counter labels now cream on orange; "+" white.
+- eyedepartment/dentaldepartment: H1 now "Eye Department: cataract, LASIK, glaucoma, retina and children's eye care" / "Dental Department: root canals, implants, braces and children's dentistry"; doctor named in the subtitle ("Led by…"). "All Types of Dental Treatment available with latest technology" removed. Page titles unchanged (SEO).
+- Duplicate GIC sidebar card removed on 71 pages that also have the GIC band (GIC still in hero strip, band and footer).
+- "Your first visit" panels (time, dilating drops, what to bring, good to know; dental: what to bring, tell the dentist, costs) on eyedepartment, dentaldepartment and the two your-visit pages, with gallery photos Edits.006/017/019 (eye) and 006/041/037 (dental).
+- "How to reach us" panel (address, finding the building, free basement parking, wheelchair help by phone, timings, Google Maps directions button, photos Edits.001/006/007) on contactus.html (#how-to-reach) and both your-visit pages. Lift not mentioned (not confirmed).
+- your-visit-eye/dental: wrong subtitle (IOL comparison) replaced; dental page had the eye services link list, now the dental list.
+- "Medically reviewed by Dr Dhaval Patel… / Dr Dhara Patel… Last reviewed: November 2026" line on 105 English clinic patient pages (not on hubs, locality, pricing, contact or Gujarati/Hindi pages).
+- Mobile: header brand given side margin; eyeinformation.html brand text fixed; 21 Gujarati pages' header brand shortened to "Sadbhaav Eye & Dental Clinic" (the long "નેત્ર-જ્ઞાન - …" pushed MENU to a second line). No sideways scrolling on any of the 191 clinic pages at 375 px.
+- clinic-refresh.css ?v=20261124b on 190 pages. Sent as sadbhaav-clinic-polish-2026-11-24e.zip. Script: tools/clinic_polish.py.
+- For the owner: check that the gallery photos used look right in the small panels.
+- Owner confirmed: Palladium has 2 basement parking levels and 3 lifts. "Take any of the building's three lifts to the second floor" added on contactus and both your-visit pages (sadbhaav-lifts-2026-11-24f.zip).
+
+### Combined delivery 24 Nov 2026, 16:10
+- Owner had not uploaded anything since the morning, so one bundle `sadbhaav-ALL-2026-11-24-FINAL.zip` (all files changed since `base/`: 777 root files incl. 51 new pages and sitemap.xml, 11 images, 4 css/js/data files incl. css/clinic-refresh.css) replaces every zip sent on 24 Nov. Checked that every file from the earlier zips is in it with current content. Refresh `base/` after the owner confirms the upload.
+
+### 114. Evening work, 24 Nov 2026 (owner approved #1–#7 and the technician series)
+- **Owner's images folder received** (images.zip, 1,249 files) and merged into both the working copy and `base/`.
+- **Banners cleaned:** printed words painted out of banner-2.jpg, banner-3.jpg and banner-4.jpeg (flat background, no AI); blur removed from clinic-refresh.css and from the home page inline style; banner URLs now `?v=20261124`.
+- **Title cards replaced by CSS (owner's "heading images" question):** on 353 blog pages the 1200×630 title-card picture at the top (navy, teal or purple, repeating the H1) is replaced by a CSS title bar (`.rpc-titlebar` in section-themes.css: "RPC Rounds" + section). Pictures stay on the server for WhatsApp/Facebook previews (og:image). About 28 MB of image loading removed from page views. Done in HTML/CSS, not JavaScript (better for Google and speed).
+- **Lighter photos:** 45 large images recompressed (max width 1600 px, JPEG quality 82; logo.png quantised), 19.5 MB to 6.6 MB; drawing charts (Corneal_Drawing_Chart, fundusdrawing) kept original for printing.
+- **Image filename case fixes** (GitHub Pages is case-sensitive): eyepersonsgujarati (Ophthalmologist/Optician/Optometrist .jpeg), atropinemyopiagujarati (Atropinemyopia1.jpeg), glaucomagujarati (.PNG). The mbbs-ophthalmology-spotters and -instruments pages reference spot-*/inst-* photos that do not exist yet; they hide themselves (onerror) until the owner adds photos.
+- **#1 Seven treatment pages rewritten** for patients (tools/treat7.py): glaucoma, retina, diabetic retinopathy, squint, oculoplasty, neuro-ophthalmology, dry eye. Main text replaced (types, tests explained, each treatment explained, what to expect, same-day warning box, living with it, GIC line); FAQ accordions and JSON-LD kept. Fixed: glaucoma self-link, "NEI" attribution corrected to the LiGHT trial, dry-eye English page linked to the Gujarati guide.
+- **#2 Gujarati rewrites** (tools/guj3.py): floatersgujarati, atropinemyopiagujarati (title/H1/meta now "low-dose", 0.01–0.05%, at least 2 years, not to age 21), tvwatchgujarati (meta). Need a native-speaker read.
+- **#3 Six new Gujarati/Hindi pages** (clinic leaflet template, tools/gh6.py): eye-symptom-checker-gujarati/-hindi (interactive, translated), caring-for-parent-after-eye-surgery-gujarati/-hindi, diabetes-eye-action-plan-gujarati/-hindi. Added to leaflet strips, patient-leaflets.html, sitemap, search index; English pages link to them (hreflang).
+- **#4 Six printable A4 leaflet PDFs** (tools/leaflets.py, Chrome print, Noto fonts, QR code): leaflet-after-eye-surgery-care(-gujarati/-hindi).pdf and leaflet-your-first-visit(-gujarati/-hindi).pdf in images/. Linked from patient-leaflets.html (new section), caring-for-parent pages, after-cataract-surgery-care, your-visit pages, contactus.
+- **WHO screen-time wording corrected** on screens-children-family-plan and tvwatch: under 1 no screens; 1 year no sitting screen time; 2–4 years up to 1 hour.
+- **#7 Accuracy pass (current to 24 Nov 2026):** myopia-control-2026 (SYD-101: FDA CRL Oct 2025, advisory committee 30 Oct 2026, approved in EU/UK as Ryjunea); amd.html and RE theory answer (Duravyu missed primary end point in LUGANO and LUCIA, 2026); weight-loss page (oral semaglutide Dec 2025, orforglipron/Foundayo Apr 2026 approved); ophthalmology-exams-abroad (FRCSEd Oct 2026 orals were the last of the old pathway). Other "investigational/expected" statements checked and still true.
+- **New technician series** (tools/techpages.py; optometry teal; audience T): ophthalmic-technician-career-guide, ophthalmic-technician-exam-guide (AIIMS CRE etc., syllabus, 12-week plan), ophthalmic-technician-mock-test (40 original MCQs, scoring script), eye-ot-assistant-guide (asepsis, instrument care/TASS, phaco and microscope set-up, safety checklist, emergencies, BMW colours), ophthalmic-technician-viva-practical. Tiles on optometry.html (#tech) and mock-tests.html; registered (dashboard 590).
+- **Dashboard codes fixed:** patient pages had use-code H (which means "High-yield lists"); now F. register.py now also updates existing entries.
+- **Warning for future sessions:** tools/qb/build_qb.py uses an old template (old CSS tag, old page count, no title bar). After rebuilding a theory page, re-apply current CSS tags and counts, or edit the HTML directly as done on 24 Nov.
+- CSS tags now: section-themes.css?v=20261124c (787 pages), clinic-refresh.css?v=20261124c (196 pages).
+- **Delivered:** sadbhaav-ALL-2026-11-24-evening.zip (788 root files incl. 11 new pages and sitemap; 54 images; css x2 + search index).
+
+### 115. Technician curriculum, exams page and mock tests 2–5 (24 Nov 2026, night)
+- New: ophthalmic-technician-curriculum.html (12 modules M1–M12 over two years: topics, logbook skills, links to existing site pages, mock per module, internship section); ophthalmic-technician-exams-india-world.html (India: AIIMS CRE, state boards with the GSSSB Ophthalmic Assistant example (261 posts, advt 344/202526, result Oct 2026), MoHFW RRs 2024, ESIC/railways/defence, private hospitals, NCAHP Act; USA/Canada: IJCAHPO COA/COT/COMT/OSA/ROUB/CDOS/CRT, CSOMP, CCOA; UK: AHCS register for Ophthalmic Science Practitioners, degrees and apprenticeships; Gulf: authority Prometric exams, SCFHS Optometry Technician blueprint 150 MCQs/3 h; Australia/NZ; others).
+- Mock tests 2–5 (40 original MCQs each; data in tools/techmocks.py): 2 basic sciences and drugs, 3 optics/refraction/dispensing/CL/low vision, 4 instruments and investigations, 5 diseases/emergencies/children/OT/community. Option order shuffled with a fixed seed (answers no longer cluster on B). Mock 1 renamed "Mock Test 1 (Mixed)". Total 200 MCQs.
+- All 11 technician pages rebuilt with the new series bar; tiles on optometry.html and mock-tests.html updated; registered (dashboard 596).
+- Delivered as sadbhaav-ALL-2026-11-24-night.zip (replaces the evening zip, which the owner had not uploaded): 794 root files incl. 17 new pages; 54 images; 3 css/data files.
+
+### 116. Careers in eye care: hub plus 8 role guides and an artificial-eye patient page (24 Nov 2026, late night)
+- tools/careers.py: eye-care-careers.html (hub: 12 roles compared on training, time, work and credentials abroad), ophthalmic-nurse-career-guide (GNM/B.Sc + experience or INC post basic specialty diploma; NCLEX + CRNO after 2 years/4,000 h; NMC; AHPRA), orthoptist-career-guide (HCPC; C.O. after 2-year fellowship and AOC exams; Australian Orthoptic Board; India via optometry), optician-dispensing-career-guide (GOC/FBDO, ABO-NCLE, Certificate IV), ocularist-artificial-eye-career-guide (apprenticeship ~10,000 h; NEBO BCO), eye-bank-technician-career-guide (counselling, retrieval within 4–6 h, MK medium, specular; EBAA CEBT; Indian certificate courses), ophthalmic-photographer-imaging-career-guide (OPS CRA and OCT-C; UK ophthalmic imaging apprenticeship), low-vision-rehabilitation-career-guide (ACVREP CLVT/CVRT/COMS; Indian guidelines 2024; RCI special education), eye-care-support-roles-careers (vision centres and camps, scribes, counsellors, equipment engineers, COE), artificial-eye-care-patients (patient page).
+- Each role page: key points, role, training table by country, skills checklist, practice Q&A, disclaimer. Career bar links all roles.
+- Links: optometry.html (#careers tile group), eye-health-guides-for-patients (artificial eye tile), living-with-one-eye, ophthalmic-technician-career-guide (hand edit; re-add if techpages.py is rebuilt). Registered (dashboard 606).
+- Delivered as sadbhaav-ALL-2026-11-24-final-night.zip (replaces the evening and night zips); superseded by the study-courses zip (entry 117), which was itself superseded by the nursing-course zip (entry 118).
+
+### 117. Study courses and mock tests for the 8 eye-care fields (24 Nov 2026)
+- 16 new pages, built with tools/study.py from the data in tools/study_data.py. Each field has a `<slug>-study-course.html` page (10 modules with topics, recommended references, a practical logbook, a 12-week plan) and a `<slug>-mock-test.html` page (30 original MCQs with shuffled options and explanations). The slugs are ophthalmic-nurse, orthoptics, optician, ocularist, eye-bank, ophthalmic-imaging, low-vision and eye-care-support. They are linked from each role page (careers.py adds a "Study course and mock test" block), the eye-care-careers hub and mock-tests.html. They are registered as aud T and the dashboard now has 622 pages. After a rebuild, run promote.py and fix the "Filter all N pages" text, because the template carries 487. Delivered in sadbhaav-ALL-2026-11-24-study-courses.zip, which replaces final-night: 820 root files (43 new pages), 54 images and 3 css/data files.
+
+### 118. Full study course, field 1 of 8: ophthalmic nursing (24–25 Nov 2026)
+- The owner asked for "almost full syllabus coverage" for all 8 fields, in the order #1 to #8 (nurse, orthoptist, optician, ocularist, eye bank, imaging, low vision, support roles), because he plans DECODED-style books for these fields later. Entry 117 was only an outline; each field now gets a full course, one field per working session.
+- Ophthalmic nursing: 10 module notes pages, `ophthalmic-nursing-m1-…` to `-m10-…`. They are mapped to the CRNO content outline from the NCBORN candidate handbook (I Ocular conditions 15%, II Pharmacology 20%, III Nursing assessment 20%, IV Clinical and perioperative 35%, V Professional 10%), with Indian practice added: BMW Rules 2016, the national ROP criteria (≤34 weeks or ≤2,000 g, first examination within 30 days), the 2017 blindness definition, NPCBVI and the RPwD Act.
+- Each module page has: key points, notes with tables, the exam area it covers, 5 practice questions, an 8-question self-test and prev/next links.
+- Also built: mock tests 2–4 (40 MCQs each, on conditions and pharmacology; assessment, triage and trauma; perioperative and professional), `ophthalmic-nurse-viva-osce.html` (9 OSCE checklists, 25 viva questions), and a new `ophthalmic-nurse-study-course.html` hub with module tiles, all mocks, a syllabus coverage map, references, logbook and a 12-week plan. The old mock is now titled "Mock Test 1 (Mixed)". In total: 230 MCQs.
+- Method for fields 2–8: write tools/fields/<field>.py (CFG plus module files and a mocks file), run `python3 -I tools/build_field.py <field>`, add the field key to `FULL` in tools/study.py (so study.py does not overwrite the hub), then register the files from /tmp/field_files.txt, run promote.py, fix the CSS tags, run check.py, and do a spelling scan. tools/fieldbuild.py is generic.
+- Dashboard: 636 pages. Delivered as sadbhaav-ALL-2026-11-25-nursing-course.zip (834 root files incl. 57 new pages; 54 images; 3 css/data files), which replaces all earlier 24 Nov zips.
+- Fields 2–8 followed in entry 119.
+
+### 119. Full study courses for fields 2–8 (25 Nov 2026; owner: "continue..finish whole course")
+- Built in the owner's order with tools/fieldbuild.py. Each field has: 10 module notes pages (`<prefix>-m1-…` to `-m10-…`, each with key points, notes and tables, 5 practice questions and an 8-question self-test), 2 new 40-question mocks (`<mock>-2`, `-3`; the old 30-question mock is now "Mock 1 (Mixed)"), a viva and OSCE page with skill checklists and viva Q&A, and a rebuilt course hub with module tiles, syllabus coverage map, references, logbook and 12-week plan.
+  - Orthoptics (prefix `orthoptics`): mapped to the BIOS 2023 framework domains.
+  - Dispensing optician (`dispensing-optician`, hub optician-study-course.html): FBDO/ABO subject areas.
+  - Ocularist (`ocularist`): ASO/NEBO areas.
+  - Eye bank (`eye-bank`): THOA 2011 / Rules 2014, EBAI and EBAA standards.
+  - Ophthalmic imaging (`ophthalmic-imaging`): OPS CRA/OCT-C areas.
+  - Low vision (`low-vision`): ACVREP CLVT areas and the Indian 2024 guidelines.
+  - Support roles (`eye-care-support`): NPCBVI, BMW Rules, NABH, biomedical engineering.
+- Corrections made while writing: slab-off adds base-up prism to the more minus lens (not "removes"); acrylic shrinkage is about 21% for pure monomer and 6–7% for dough; Australian orthoptists register with the Australian Orthoptic Board (not AHPRA); ISO 21987 numbers softened to "roughly".
+- Totals for all 8 fields: 113 course pages, of which 98 are new since entry 117. The nursing course has 230 MCQs; each of the other 7 has 190 (30 + 80 mock questions plus 80 self-test questions).
+- Career pages: careers.py tiles now describe the full courses. In mock-tests.html the 8 field tiles now point to the course hubs.
+- Dashboard: 727 pages. CSS tag 20261124c is on all 924 blog pages.
+- Rebuild note: careers.py and study.py rebuild with the old template, so afterwards sed "Filter all 487 pages" to the current count. Do the same after any field rebuild. tools/finish_field.sh <field> builds one field and runs all the steps.
+- Delivered as sadbhaav-ALL-2026-11-25-all-courses.zip: 925 root files (148 new pages), 54 images and 3 css/data files. It replaces all earlier 24–25 Nov zips.
+- For the owner: have field experts skim the courses before any DECODED books are built on them. Priorities: nursing M5/M8, the optician calculations, the eye bank storage times and contraindications, and the low vision law/benefits sections.
+
+### 120. "Allied Eye Care" section under For You (25 Nov 2026, owner's request)
+- New hub `allied-eye-care.html` (tools/allied_hub.py). It shows 9 field tiles (technician plus the 8 fields), an "at a glance" table (course, mocks, viva and career guide per field), careers and exams tiles, and shared resources.
+- Menu: "Allied Eye Care (technicians, nurses &amp; more)" added under For You, after Optometrists, on all 729 blog pages. It is also added to NAVFIX in tools/build_generic.py, so future builds include it.
+- tools/allied_label.py (idempotent) relabels 142 allied pages. The audience line now reads "For: Allied eye-care staff" and the breadcrumb (HTML and JSON-LD) goes Blog › Allied Eye Care instead of Optometrists. The teal theme stays. Run it after any rebuild of field courses, techpages.py or careers.py.
+- Pointers to the new hub added on optometry.html (above #tech) and eye-care-careers.html (hand edit; re-add if careers.py is rebuilt).
+- Dashboard: 728 pages. Delivered as sadbhaav-ALL-2026-11-25-allied-section.zip, which replaces all earlier zips.
+
+### 121. IOL calculator arrow steps (25 Nov 2026)
+- On iol-power-calculator-srkt-holladay-hoffer-haigis.html the biometry inputs used step="any", so the spinner moved by 1. row() now takes a step argument. AL, ACD, LT, WTW, K1 and K2 move by 0.01 (owner’s choice, updated the same day); CCT by 1 µm; Target by 0.25 D. Typed values with more decimals (e.g. 23.47) still work. Tested in the browser: arrows step correctly, no JS errors, results compute. Sent as sadbhaav-iol-calculator-steps-2026-11-25.zip, to upload after the allied-section bundle.
+
+### 122. Home page: "15+ years" counter removed (25 Nov 2026, owner's request)
+- Removed the single-counter band on index.html ("15+ Years in Ophthalmology since AIIMS, 2011 (Dr. Dhaval Patel)"). The owner felt it highlighted only one doctor. The "Meet Your Doctors" cards still show both doctors equally (Dhaval: 15+ years via `exp-years`; Dhara: 3000+ root canals via `rct-count`). JS is safe and there are no errors. Sent as sadbhaav-home-2026-11-25.zip, to upload after the allied-section bundle.
+- Owner approved: the heading "Qualified Doctors from AIIMS" is now "Qualified Eye and Dental Specialists" on index.html and aboutus.html. Re-sent sadbhaav-home-2026-11-25.zip (index + aboutus).
+
+### 123. Blog home (ophthalmology.html) brush-up (25 Nov 2026, owner's request)
+- Hero subheading is now "Ophthalmology Blog for Residents, Fellows and Eye-Care Teams".
+- Welcome paragraph: "more than 480 pages" is now "more than 700 pages", and it mentions the Allied Eye Care section and the patient guides.
+- "Choose your path": new tile "Allied eye-care staff" (6 tiles in all).
+- "Latest Updates for Residents & Fellows" renamed to "Latest Updates". Fixed invalid markup (the Diagnostics Lab div sat inside a <p>). Three new notes: the Allied Eye Care section (links to all 9 courses and careers), the MD/MS/DNB theory question bank (rpcqbank.html) and the new patient guides.
+- Content grid: new "Allied Eye Care" tile after Revise Ophthalmology, with an original teal title card images/allied-eye-care.jpg (1200×630, no dates or counts). It is also the og/twitter/JSON-LD image of allied-eye-care.html; this was a hand edit, so re-apply it if allied_hub.py is rebuilt.
+- Checks clean; no JS errors on desktop or mobile. Sent as sadbhaav-blog-home-2026-11-25.zip, to upload after the allied-section bundle.
+
+### 124. Site-wide audit after the allied work (25 Nov 2026; owner asked "anything else missed?")
+- Stale counts fixed. start-here.html: 480 → "over 700 pages". dr-dhaval-patel.html: 480 → 700. about-rpc-rounds.html: 390 → 700 pages, "16 free timed tests" → "more than 50", flashcards 1,100 → 1,200 (the deck has 1,234 cards from 238 pages). The meta and JSON-LD description and the search-index entry changed from "390+ guides" to "700+ guides … and courses for allied eye-care staff".
+- start-here.html: the patient note now points to the patient guides; the optometry note dropped its outdated "24 pages"; new lines for allied staff and MBBS students.
+- about-rpc-rounds.html "What is inside": new rows for Allied Eye Care, the MD/MS/DNB question bank, the Diagnostics Lab, and Patient guides and leaflets. "Mapped to exams" now includes allied staff. The author line lists the whole Decoded series and OptomDecoded.
+- Flip cards: 122 new pages (course modules, mocks, viva, hubs, allied hub) had placeholder cards ("Covers", "Format" …). These are now real revision cards: module practice Q&A, sample mock questions with answers, viva Q&A, and credential facts on the hub. Fixed in fieldbuild.py, study.py and allied_hub.py, then all pages rebuilt. A detector now finds 0 placeholder pages.
+- New audience code "A" = Allied eye-care staff. Dashboard filter: A 142, T (optometrists) 66. AUDL updated. register.py NEW entries now use 'A'. build_generic AUD['A'] links to allied-eye-care.html. fieldbuild, study, allied_hub, techpages(_add) and careers now build with aud 'A'. eye-care-careers.html is 'AT'.
+- allied_label.py globs tightened: ophthalmic-imaging-devices-compared.html (a resident page) was matched but left unchanged; it is now excluded. The script also sets data-aud="A" and updates the dashboard.
+- Checks: broken links 0, JSON-LD parse errors 0, CSS tag current everywhere, dashboard tested in the browser.
+- Delivered as sadbhaav-ALL-2026-11-25-FINAL.zip: 926 root files (149 new), 55 images, 3 css/data files. It replaces every zip from 24–25 Nov, including the small ones for the IOL calculator, home and blog home.
+
+### 125. iNotes 2027 series, all 9 volumes (25 Nov 2026, owner sent covers and ASINs)
+- ASINs: Basic Science & Optics B0HJT7PGT4, Cornea & Refractive B0HJSZGK5Y, Lens B0HJTS5WP2, Glaucoma B0HJT7FTPW (these four were already listed); new: Retina B072Q8TKCR, Uvea B08D6V8QRR, Strabismus B071FY3RM4, Neuro-Ophthalmology B072M7HX9N, Instruments & Investigations B071WH2PRJ (second edition; the others are third editions).
+- Covers: the owner's 2027 covers, resized to 1000 px. The four existing files were replaced (inotesbasicscience/cornea/lens/glaucoma.jpg); five are new (inotesretina/uvea/strabismus/neuro/instruments.jpg). The printed edition and year are on the owner's own covers.
+- book-carousel/books.json: all 9 iNotes 2027 entries, with subtitle "Ophthalmology Postgraduate Exam Notes (third/second edition, fully revised for 2027)".
+- inotes.html is now the series page. Title "iNotes 2027 Series (9 Volumes) and Free iNotes Downloads", H1 "iNotes: 2027 Series and Free Editions" (the dashboard and search index were updated too). New #inotes-2027 cover grid (9 covers, affiliate disclosure) and heading #free-2013. In the "Current Edition" columns of the free-download tables, Retina, Uvea, Strabismus and Instruments now link to their own volumes instead of Ophthalmology Explorer. Typos fixed (less then, organized).
+- Topic pages (tools/inotes2027.py, idempotent): the "exam-ready deep dive" box switched from Ophthalmology Explorer to the matching new volume on 61 pages (retina 21, strabismus 9, neuro 11, instruments 11, uvea 7), with a link to the series. leukocoria.html and rbgenetics.html were reverted to Explorer (paediatric oncology). "Most Commons" boxes and the existing Lens/Glaucoma/Cornea/Basic Science boxes are untouched. "Cornea and Refractive" is renamed "Cornea & Refractive" sitewide.
+- dr-dhaval-patel.html: the four iNotes lines are replaced by one "iNotes 2027" line naming all nine volumes.
+- Delivered as sadbhaav-ALL-2026-11-25-FINAL-2.zip, which replaces FINAL and every earlier zip.
+
+### 126. Owner's 12-item list, 30 Nov 2026: items 1, 2, 4, 12
+- **iNotes image:** new combined cover image images/inotes-2027-series.jpg (9 covers, no added text) replaces images/inotes.png on downloads.html, ophthalmology.html, inotes.html (hero, og and twitter image) and image-check.html.
+- **rpcround.wordpress.com** removed everywhere (about-rpc-rounds.html, ophthalmology.html). No "wordpress" text remains in html, json, xml or js.
+- **RPC question bank linking:** rpcqbank.html now has a tile at the start of the #exams grid on for-pg-residents.html, a menu item "MD/MS/DNB Theory Question Bank" under Exam Prep on all pages (also in NAVFIX in build_generic.py), and notes on ophthalmology-theory-short-notes.html and ophthalmology-exam-resources.html.
+- **IOL calculator (iol-power-calculator-srkt-holladay-hoffer-haigis.html):**
+  - Prints on one page (tested on A4 and Letter, including the child box and the post-refractive option). A beforeprint script hides everything outside #iolcalc, and print CSS scales the report (zoom 0.7) with 8 mm margins.
+  - Paediatric box: the age field now takes half years. Under 10 years it shows the Wilson "rule of 7" target (under 1 year: +6 to +10 D or aphakia per IATS; 7 years and over: plano to +0.5 D) with a button that copies the target to both eyes, and the Dahan implant power per eye (80% of the SRK/T emmetropic power under 2 years, 90% from 2 to 8 years). It prints with the report. Values match paediatric-cataract-iol-power-calculation.html.
+
+### 127. Six new or rebuilt pages (items 3, 6, 7, 8, 10; 30 Nov 2026). Built with tools/batchb.py, content in /home/claude/work/b1–b6.
+- femtosecond-laser-cataract-surgery-pros-cons.html: for surgeons, with FEMCAT, FACT, EUREQUO and Cochrane evidence. Includes an "Our view (Dr Dhaval Patel)" box saying the laser is not worth the cost for routine cases, and links to the existing patient leaflet femto-laser-cataract-surgery-worth-it.html.
+- dysphotopsia-after-cataract-surgery.html: rebuilt at the same address. Covers why a miotic helps positive and dilation helps negative dysphotopsia (Holladay–Simpson), how to use brimonidine or low-dose pilocarpine, dilation as a test, surgery and the fellow eye. FAQPage schema re-added.
+- keratometry-in-every-patient.html: for residents, ophthalmologists, optometrists, opticians and allied staff (audience POTA).
+- digital-vision-chart-features-guide.html: features described generically, naming Cyberchart (AKAS) and Aurochart (Aurolab) only as examples.
+- cataract-surgery-corneal-opacities.html, plus the tips hub difficult-cataract-surgery-tips.html, which links to existing pages for each situation.
+- Linked from lens.html, opticslectures.html, optometry.html, for-pg-residents.html, for-practising-ophthalmologists.html, allied-eye-care.html and optician-study-course.html.
+- Rebuild note: after re-running batchb.py, set section-themes.css to ?v=20261124c and "Filter all N pages" to the current count; re-add the FAQPage JSON-LD on the dysphotopsia page (it was a hand edit).
+
+### 128. Retinoscopy simulator (item 5, 30 Nov 2026)
+- retinoscopy-simulator-practice.html with js/retinoscopy-sim.js?v=20261130 (standalone; does not use the DXLAB engine).
+- "Neutralise a case" mode: 36 cases. The pointer or finger sweeps the streak; the user sets working distance (50, 66.7, 75 or 100 cm), cycloplegia (none, cyclopentolate or atropine), streak axis and trial lens, records the gross reading per meridian and checks sphere, cylinder and axis. Plus-cylinder answers are accepted.
+- "Judge the reflex" mode: unlimited random drill (movement, next lens, net calculation, scissors or dull reflex).
+- Simulation details:
+  - Accommodation without cycloplegia, with a fluctuating reflex in children.
+  - Undilated pupils are small.
+  - Break and skew in oblique astigmatism; scissors and dull reflexes.
+  - A teaching model, not a ray trace.
+- All 36 cases verified solvable.
+- Linked from diagnostics-lab.html (new tile), retinoscopy-tips.html, for-pg-residents.html, optometry.html, opticslectures.html and allied-eye-care.html.
+- Dashboard: 734 pages.
+
+### Delivery 30 Nov 2026: sadbhaav-ALL-2026-11-30-FINAL-3.zip
+- Changed files compared with the 24 Nov afternoon upload. It replaces FINAL-2 and contains:
+  - 933 root files: 155 new pages, 777 updated pages and the sitemap;
+  - 62 images;
+  - 5 css/js/data files, including js/retinoscopy-sim.js.
+- Owner has not yet confirmed whether FINAL-2 was uploaded. Once FINAL-3 is uploaded, refresh the baseline before the next "changed files only" delivery.
+- Items 9 (internationalisation) and 11 (Muthusamy Virtual University videos) were answered with proposals and are waiting for the owner's decision.
+
+### 129. OphthTech Decoded (owner published it, ASIN B0HQYBNSG9, 30 Nov 2026)
+- New pages:
+  - `ophthtech-decoded.html`: book page with Book JSON-LD, which exams it covers, chapters, FAQ and free study material.
+  - Four free sample mocks `ophthtech-decoded-sample-mock-test-1..4.html` (50 questions each), taken from the book's own mocks:
+    - 1: COA format, every 4th question, 45 minutes;
+    - 2: COT format, every 4th question from Q3, 45 minutes;
+    - 3: India and Gulf format, odd questions, 60 minutes;
+    - 4: imaging CRA/OCT-C style, odd questions, 60 minutes.
+  - Mock text is converted to British spelling (US→UK list and -ize→-ise, keeping "Organization"). Each topic links to a revision page.
+- Images: images/ophthtech-decoded-cover.jpg (600×960), -thumb.jpg (200×320) and ophthtech-decoded.jpg (1200×630 share image). All come from the owner's cover.
+- books.json: new entry, category "Allied eye care".
+- Tools:
+  - tools/ophthtech_parse.py parses the PDF text (pdftotext). All 600 mock questions parsed with keys matching.
+  - tools/build_ophthtech.py uses the optom-decoded pages as templates.
+  - tools/ophthtech_common.py holds the promo box, sidebar card and marketing functions.
+- Linked from:
+  - decoded-series (table row and promo), mykindlebooks (promo #ophthtech-decoded), mock-tests (new section #technician-certification);
+  - which-exam-book-chooser (button and card 9, table row), dr-dhaval-patel (with OptomDecoded, which was missing), about-rpc-rounds;
+  - the author line and footer book list on all pages.
+
+### 130. Book cards by audience (owner agreed, 30 Nov 2026)
+- tools/audience_books.py (idempotent; run after any rebuild of optometry or allied pages):
+  - A pages (146): the sidebar shows only the OphthTech card; the body promo and top strip are OphthTech.
+  - AT (eye-care-careers): OphthTech and OptomDecoded.
+  - T pages and teal PT pages (45): only the OptomDecoded sidebar card; the Learn-differently, Decoded-series and OKAT cards are removed.
+- Mixed-audience pages (POT, POTA and others) and doctors' pages are unchanged.
+- promo.py only re-adds the Learn-differently card where the Decoded-series card exists, so it does not undo this.
+- When the nursing and other allied books arrive: give each allied field its own book (field-based mapping in audience_books.py), with OphthTech for technicians and imaging.
+
+### 131. Internationalisation (owner approved item 9, 30 Nov 2026)
+- New hub `eye-care-exams-worldwide.html` (tools/batchc.py, audience POTA). It is a table of regions (International, UK and Ireland, USA and Canada, Europe, Australia and NZ, Gulf, India) by roles (ophthalmologists, medical students, optometrists, technicians and allied), linking to existing guides, mocks and books. It also explains the "India-specific" label.
+- Menu: "Exams Worldwide (by region and role)" is the first item under Exam Prep on all pages (741).
+- build_generic NAVFIX:
+  - New entry added.
+  - sitefix now checks all new lines and repeats three times, so dependent entries apply.
+  - This fixed the missing "MD/MS/DNB Theory Question Bank" menu item on the 8 pages built with build_generic this week, which went out without it in FINAL-3.
+- "India-specific" note (p.rpc-region) under the audience line on 51 pages, in two wordings:
+  - exams: OKAT, NEET-PG, MS/DNB, theory question bank, practical case kit, technician recruitment;
+  - law and administration: NMC, NCAHP, RPwD and disability, telemedicine, certificates, clinic set-up, mediclaim, IOL models in India, ROP calculator, driving standards and others.
+- Blog home:
+  - The welcome line now says "in India and worldwide".
+  - New "Where are you training?" strip (#where-training) with region links.
+  - "Working abroad?" became "Studying outside India?", linking to the hub.
+- Pointers to the hub on international-students, international-ophthalmology-exams, ophthalmology-exams-abroad, for-pg-residents, optometry, allied-eye-care and start-here. ophthalmology-exams-abroad.html has new anchors #europe and #gulf.
+- editorial-policy.html: new bullet "Written for readers everywhere".
+- mock-tests.html is retitled "Free Ophthalmology Mock Tests: FRCOphth, ICO, OKAP, ABO, FEBO, OKAT, NEET-PG, DNB and More", with the search index and dashboard updated.
+- Dashboard: 740 pages. Checks clean; JSON-LD has no duplicate properties.
+
+### Delivery 30 Nov 2026 (evening): sadbhaav-ALL-2026-11-30-FINAL-4.zip
+- Replaces FINAL-3. Contents: 939 root files (161 new pages, 777 updated, sitemap), 65 images, and 5 css/js/data files (books.json, search index, retinoscopy-sim.js, 2 css).
+- Baseline is still the 24 Nov upload until the owner confirms an upload.
+- Item 11 (MVU): the owner will send the topic list.
+
+### 132. Toric IOL rotation planner (owner sent a draft tool modelled on astigmatismfix.com, 30 Nov 2026; delivered in FINAL-5)
+- Review of the owner's draft: its vector maths treated the toric marks as the IOL's steep (power) meridian. Marks show the IOL's flat meridian, which is aligned with the steep corneal meridian. Result: wrong best axis and direction. Example: marks 30° short of the ideal axis gave "rotate 15° the wrong way, residual 1.50 D" instead of "+30°, residual 0".
+- New page `toric-iol-rotation-calculator.html` (tools/batchc.py, content /home/claude/work/c2-toric.html, inline JS):
+  - Inputs: refraction in either cylinder form (cylinder entered with its sign), vertex conversion of each meridian to the corneal plane, eye.
+  - Uses the IOL-plane cylinder and ratio.
+  - Outputs:
+    - best axis and shortest rotation, with the equivalent turn the other way (e.g. 21° CCW = 159° CW);
+    - predicted refraction back at the spectacle plane;
+    - a partial-rotation table;
+    - the toric power that would have fully corrected the eye (flags a power error if ≥0.75 D different);
+    - a TABO diagram, copy summary, and a one-page printout.
+  - Verified against a forward model in 5 cases (including the 0/180 wrap and plus-cylinder entry).
+- Linked: a "More IOL tools" strip above the IOL calculator (outside #iolcalc, so it does not print), plus notes on sia-toric-calculator, toric-iol-pearls, eye-calculators and iolcalculators. Registered (dashboard).
+- Owner liked the explanation, so it was added to the page:
+  - a new section "Understand the fundamentals" (#tr-fund) covering six ideas: what the marks show, double-angle vectors, misalignment with a % table, the plus-cylinder rule, axis vs power error, and 180° symmetry; plus a worked example and common mistakes;
+  - a "Show the working" panel in the results (details #tWorkBox) that explains each step with the user's own numbers. The power verdict has three grades: within 0.25 D, up to 0.5 D, above 0.5 D.
+- Delivered in sadbhaav-ALL-2026-11-30-FINAL-5.zip (replaces FINAL-4): 940 root files (162 new, 777 updated, sitemap), 65 images, 5 css/js/data files.
+
+### 133. Nine more clinical tools (owner: "go for all", 30 Nov 2026)
+- Built with tools/batchd.py. Content is in /home/claude/work/d1–d9; the shared CSS and helper are in work/tk-css.html (TK object: print-to-one-page, formatting, copy).
+- New js/iol-formulas.js holds the IOLF module copied from the IOL calculator (not linked from it; the calculator keeps its inline copy).
+- New pages:
+  - `refractive-surprise-iol-exchange-piggyback-calculator.html`:
+    - piggyback lens power: 1.5 × the spherical equivalent for hyperopic misses, 1.3 × for myopic misses, up to ±7 D (Hill);
+    - exchange power from biometry: back-solves this eye's SRK/T A-constant from the actual outcome and recalculates;
+    - otherwise a rule of thumb of 1.5 D IOL per 1 D of refraction;
+    - a laser option and a table of causes to check first.
+  - `second-eye-iol-power-adjustment-calculator.html`:
+    - 50% of the first-eye prediction error (Aristodemou 2011; Covert 2010; Zhang 2019);
+    - works from rows copied from the second-eye printout, so it is formula-agnostic;
+    - warns when the K difference is over 0.60 D or the first-eye error is over 1.5 D.
+  - `personalised-iol-constant-optimisation-calculator.html`:
+    - zero-mean-error optimisation per formula (SRK/T A, Holladay 1 SF, Hoffer Q pACD via the A-based conversion, Haigis a0 only when ACD is given);
+    - reports mean absolute error and % within ±0.50/±1.00 D before and after;
+    - example data is invented and recovers its true constant (119.2).
+  - `paediatric-cycloplegic-eye-drops-guide.html`: regimens by age, each with its source:
+    - UK product information: cyclopentolate not recommended under 3 months; 1% from 3 months to 12 years;
+    - US/AOA: 0.5% under 1 year; AAO: Cyclomydril under 6 months;
+    - atropine 1% twice daily for 3 days, not on the day;
+    - precautions (brain disorders, prematurity, heart disease) and toxicity signs.
+  - `keratoconus-progression-cross-linking-checker.html`:
+    - Global Consensus 2-of-3 domains, Kmax ≥1 D, mean K ≥0.75 D, pachymetry down ≥2%, cylinder ≥1 D, SE ≥0.5 D;
+    - posterior steepening is a tick box (no invented threshold);
+    - approximate Amsler-Krumeich stage and a cross-linking screen (400 µm rule).
+  - `glaucoma-target-iop-calculator.html`:
+    - AAO: at least 25% for POAG, 20% for treated OHT/suspect (OHTS); 30% for NTG (CNTGS);
+    - stricter 30% or 40% steps are labelled a teaching heuristic;
+    - field projection uses Hodapp-Parrish-Anderson stages;
+    - links to the official OHTS risk calculator. I did not rebuild the OHTS-EGPS model, because its coefficients could not be verified.
+  - `strabismus-surgery-dosage-calculator.html`:
+    - Parks-based table with Wright modifications (IntechOpen chapter), interpolated to 0.5 mm;
+    - the bilateral LR resection column for ET was left out (the 25Δ value is a likely typo in the source);
+    - +1 mm MR for adult divergence-insufficiency ET (PEDIG 2024);
+    - notes that tables differ by about 0.5 mm (strabismus-measurement-reference gives 6.0 mm vs 5.5 mm for MR resection at 30Δ).
+  - `ptosis-surgery-procedure-selector.html`: AAO EyeNet grades (levator function good ≥8, fair 5–7, poor 0–4 mm; ptosis mild 1–2, moderate 3–4, severe >4 mm), the phenylephrine test, and red flags (myasthenia, third nerve, Horner, CPEO, mechanical, exposure, amblyopia).
+  - `dry-eye-diagnosis-checker-tfos-dews.html`:
+    - TFOS DEWS III 2025 (OSDI-6 ≥4) and DEWS II (OSDI ≥13 / DEQ-5 ≥6);
+    - signs: NIBUT <10 s, osmolarity ≥308 or a difference >8, staining (>5 corneal, >9 conjunctival, lid margin);
+    - questionnaires are not reproduced.
+- Linking:
+  - eye-calculators.html has new tiles in three sections, including the toric planner.
+  - The IOL calculator's "More IOL tools" strip now lists 9 tools.
+  - Pointer notes on keratoconus, blepharoptosis, strabismus-measurement-reference, cycloplegic-refraction-children, artificial-tears-guide, cct-and-iop, glaucoma-staging, blurred-vision-after-cataract, sulcus-iol-power, biometry-checklist, iol-a-constant-reference and immediate-sequential-bilateral pages.
+  - No note on the clinic page dry-eye-treatment.html.
+- Dashboard: 750 pages. Checks clean, JSON-LD has no duplicate properties, all tools browser-tested with no JS errors.
+- Delivered in sadbhaav-ALL-2026-11-30-FINAL-6.zip (replaces FINAL-5): 949 root files (171 new, 777 updated, sitemap), 65 images, 6 css/js/data files (new js/iol-formulas.js).
+- Owner has not uploaded anything since 24 Nov (said on 30 Nov he will upload once the day's work is final).
+
+### 134. Subspecialty landing pages simplified (owner's request, 30 Nov 2026)
+- Owner found the hubs confusing (syllabus, picture-card grid and complete index on one page) and the card pictures uneven. New layout on all 10 hubs (lens, glaucoma, retina, cornea, uvea, neurophthalmology, pediatricophthalmology, oculoplasty, opticslectures, misc):
+  - a jump bar “On this page”: Start here / Revise by syllabus / All N pages / Tools and calculators (when the hub has a tools group);
+  - “Start here” with 6 hand-picked text-only tiles;
+  - the syllabus checklist folded (“Show the N topics and tick them off”; tick-box saving still works);
+  - the picture-card grid removed (141 cards in all); the pictures stay on the server;
+  - the complete index kept as the one full list, with a “find a page” filter box.
+- Indexes brought up to date from the dashboard: 69 missing pages added (e.g. lens: the new IOL tools, femto, difficult-cataract tips; also KC checker, target IOP, dry eye, ptosis, strabismus, paeds drops, retinoscopy simulator and others). Totals: lens 65, glaucoma 43, retina 87, cornea 64, uvea 26, neuro 41, paeds 53, oculoplasty 33, optics 86, misc 176.
+- Typo “Posterior Capsulat Tear” fixed on lens, chop, iridectomy and phacotips.
+- Tools: tools/hub_layout.py (layout; idempotent, marker <!--hub-start-->; START picks per hub) and tools/hub_index_sync.py (adds dashboard pages missing from each index, by subspecialty code, grouped by first use code; misc only takes hand-listed pages). Run hub_index_sync.py after registering new pages. Backups of the old hubs: /home/claude/bak-hubs/.
+- Browser-tested desktop and 390 px: no sideways scroll, all jump links resolve, filter works, no JS errors. JSON-LD clean.
+- Delivered in sadbhaav-ALL-2026-11-30-FINAL-7.zip (replaces FINAL-6): 949 root files (171 new, 777 updated, sitemap), 65 images, 6 css/js/data files.
+
+### 135. Quiz look unified, "Learn for fun" menu, search box cleanup (owner, 30 Nov 2026, night)
+- **Allied mocks:** the 30 field mocks (technician 1–5, nursing 1–4, and mocks 1–3 for orthoptics, optician, ocularist, eye bank, imaging, low vision, support) used a simple inline checker (coloured left border only). They now use js/mocktest.js like the other 32 mocks: start screen, timer (1 minute per question), navigator, flags, Practice mode, green/red answers, explanations. Questions are taken from the page HTML; all answer keys checked against the "Answer:" lines. No topic tags exist, so js/mocktest.js now hides the topic table when a mock has only one topic. mocktest.js ?v=20261130 on all 62 mock pages.
+- **Module self-tests (80 pages):** same checker kept, but options are now boxed and, on "Check my score", the correct option turns green and a wrong choice red; explanations open under missed questions; reset clears all (inline <style id="tq-style">).
+- Tool: tools/mock_unify.py (idempotent; backups in /home/claude/bak-mocks/). Run it after any rebuild with fieldbuild.py, study.py or techpages.py, because those builders still write the old checker.
+- **Menu:** Eye Riddles, Fun with Eyes and Cases, Puzzles & Verse Books moved from Exam Prep to Learn, under a new header "Learn for fun" after Ophthalmology Explorer (751 pages). tools/menu_fun.py (idempotent), also called from build_generic.sitefix. Thesis Topics is still the last Exam Prep item (could move to For You › PG residents later).
+- **Google search box:** the sidebar Programmable Search script and box (removed on 23 Nov) had come back on 188 pages built from an older template since 24 Nov (27 of them already uploaded). Removed again; build_generic.sitefix now strips it.
+- Checks: broken links 0, JSON-LD clean, mock data valid on 62 pages; browser-tested timed and practice modes, self-test colours and reset, 390 px phone width; no JS errors.
+- Delivered in sadbhaav-ALL-2026-11-30-FINAL-8.zip (replaces FINAL-7): 949 root files (171 new, 777 updated, sitemap), 65 images, 7 css/js/data files (incl. js/mocktest.js).
+
+### 136. Theory pages made distinct; "Why I keep writing" (owner, 30 Nov 2026, night). QUEUED, not yet in a zip (FINAL-8 not uploaded; owner will ask for the final zip)
+- Menu (751 pages, via tools/menu_fun.py RENAME, also applied by build_generic.sitefix): "Theory Short Notes" is now "Theory: 40 Most-Asked Short Notes (start here)"; "MD/MS/DNB Theory Question Bank" is now "Theory: RPC Past Questions (727, with outlines)".
+- ophthalmology-theory-short-notes.html: the note wrongly said the question bank has questions "from university and DNB papers"; it is now "how this page fits": start here, then the RPC (AIIMS) MD past questions (727 plus 60 likely new). A "Past RPC questions on this" link (p.sn-pq) under each of the 9 section headings goes to the matching md-ophthalmology-theory-questions-* page with its count.
+- rpcqbank.html: "Short of time?" box (#short-of-time) pointing to the 40 short notes.
+- ophthalmology-exam-resources.html: same wrong wording fixed; now points to both pages in order.
+- about-rpc-rounds.html: new section "Why I keep writing" (#why-i-write) after "Why RPC?", in Dr Patel's voice: emails from residents who passed MD/MS/DNB and practising doctors helped with clinic cases, from India and other countries; most found the site by chance; why it stays free; invites feedback to drdpatel87@gmail.com. No numbers. Suggested to the owner: add "read in N countries" only from Google Analytics figures, and short real quotes (first name and role) only with the writers' permission.
+- Checks: broken links 0; pages render, no JS errors.
+
+### 137. OKAT Decoded bestseller marketing; "more than 50 countries" (owner, 30 Nov 2026, night). QUEUED, not yet in a zip
+- Evidence: owner's screenshot (30 Nov 2026), Amazon India Kindle Store, Bestsellers in Medical Entrance Exam eBooks, Top 100 bestsellers: Vol 1 #1, Vol 3 #2, Vol 2 #4. Ranks change hourly, so every claim is either the standing fact "#1 bestseller in Amazon India's Medical Entrance Exam eBooks" or dated "In November 2026 …". No ranks in images. Not added to Book JSON-LD.
+- tools/okat_bestseller.py (idempotent; adds <style id="okat-best"> with the amber .okat-best badge and .okat-bestbox):
+  - sidebar OKAT card on 559 pages: "#1 Bestseller" badge, "All 3 volumes in the top 4 of Amazon India's Medical Entrance Exam eBooks";
+  - okat-decoded.html: #bestseller box ("Readers chose it", the November ranks), badges on the three volume cards (#1, Top 4, #2), meta/og/twitter descriptions start "Amazon India #1 bestseller.", last updated November 2026;
+  - mykindlebooks (#okat-decoded promo badge and top-four line), which-exam-book-chooser card badge, aios-okat-exam-guide sentence, decoded-series table badge, dr-dhaval-patel Books row, about-rpc-rounds author line, the three OKAT sample mocks (badge line + link), blog home "Thank you, residents" note (#okat-bestseller-note) in Latest Updates.
+  - book-carousel/books.json: OKAT Decoded was missing from the catalogue; the three volumes added (Vol 1 first in the list so it rotates in the floating widget; Vols 2–3 after FEBO Decoded), subtitles mention the bestseller ranks.
+- "Read in more than 50 countries" (owner: 50–60): about-rpc-rounds "Why I keep writing" and the blog home welcome line.
+- Checks: broken links 0; books.json valid; pages render, phone width OK, no JS errors.
+
+### 138. Retinoscopy simulator: prescription entry redesigned (owner, 30 Nov 2026, night). QUEUED
+- The "Your prescription" row wrapped badly (the "Cyl" label at the end of one line, its box on the next). Now a boxed panel (.rs-rx): heading, then three equal columns with labels above the boxes: Sphere (D), Cylinder (D), Axis (°); a live "Reads as: −1.25 / −0.75 × 90°" line (DS when cylinder is 0) and "Minus or plus cylinder: both are accepted". Same input ids, so checking logic unchanged. Fits on one line at 390 px.
+- js/retinoscopy-sim.js ?v=20261130b. Browser-tested desktop and phone; Check works; no JS errors.
+
+### 139. Surgery Simulator and six clinic simulators (owner: "go for all", 30 Nov 2026, night). QUEUED, not yet in a zip
+- Two shared scripts (one download each, cached across pages): js/surgsim.js (SURGSIM, 11 modules, ~108 KB) and js/clinicsim.js (CLINSIM, 6 modules, ~64 KB), ?v=20261130. Source parts in /home/claude/work (surgsim-core.js, clinicsim-core.js, m-*.js, c-*.js), assembled by tools/build_sims.py. Core includes a generic step-by-step drill engine (proc) and a single-best-answer drill (quiz). All drawings original (canvas/SVG); all pages say they are teaching models.
+- 18 new pages (tools/batche.py; content generated inline): hub surgery-simulator.html; capsulorhexis-simulator (6 cases; tear follows pull with outward drift that grows with distance from the tear front and falling OVD; runout >5 mm; scoring of diameter, roundness, centration, 6 mm optic overlap, outside-in closure; trypan, decompression, pupil ring), phaco-fluidics-surge-simulator (live peristaltic/venturi model: bottle, flow, vacuum, tubing compliance, tip bore, wound leak; IOP/vacuum chart and chamber depth; surge report with fixes), cataract-incision-architecture-simulator (seal, prolapse, oar-locking, Descemet risk, typical SIA ranges; wound drill), phaco-nucleus-management-simulator (4 cases), hydrodissection-simulator (wave, decompression, capsular block; posterior polar: hydrodelineation only), iol-insertion-orientation-simulator (Z = right way up, S = upside down, verified against Healio/Devgan and BU Phaco Primer; sulcus 3-piece, 0.5–1.0 D less unless optic capture, as on the PCR page), toric-iol-alignment-simulator (cyclotorsion; residual = 2C sin θ), posterior-capsule-rupture-simulator (3 cases incl. dropped nucleus), msics-steps-simulator, trabeculectomy-steps-simulator, intravitreal-injection-simulator (click the site: 3.5–4.0 mm pseudophakic, 4.0 mm phakic, inferotemporal preferred, avoid 3/9 o’clock; asepsis drill), rapd-swinging-flashlight-simulator (8 cases incl. cataract, Horner, third nerve palsy with reverse RAPD, bilateral symmetric; ND-filter grading), cover-test-simulator (9 cases; cover–uncover, alternate cover, prism bar; Hirschberg reflex fixed), goldmann-applanation-tonometry-simulator (7 cases: thick/thin mires, unequal semicircles, pulsation, astigmatism > 3 D, post-LASIK), focimeter-lensometer-simulator (6 lenses incl. oblique cyl and prism; plus-cyl answers accepted), gonioscopy-grading-practice (9 angles: Shaffer, deepest structure, finding; PAS, PXF/Sampaolesi, PDS, recession, NVA), fundus-grading-dr-rop-practice (9 DR fundi with 4-2-1 rule and DME; 6 ROP zone diagrams with ETROP type 1/2 decisions; drawings are left eyes).
+- Bugs caught in testing and fixed: IOL Z/S drawing initially reversed; iris wedge artefact; IVI quadrant name mismatch; eye labels on fundus/ROP corrected to left eye; gonio answer always first (now rotated).
+- Linking: Learn menu item "Surgery Simulator (rhexis, phaco, PCR and more)" after First 6 Months Track (769 pages; menu_fun.py, also via sitefix); 7 new Diagnostics Lab tiles; blog home note (#sim-new-note); pointer notes (#sim-ptr) on phaco-steps-beginners, phaco-machine-settings-fluidics, posterior-capsule-rupture-management, manual-small-incision-cataract-surgery, intravitreal-injection-protocol, gonioscopy-grading, diabetic-retinopathy-guide, rop, tonometers-compared, strabismus-measurement-reference, wet-lab-drills, wet-lab-training-guide, for-pg-residents; hub indexes synced (lens +10, glaucoma +4, retina +3, paeds +2, neuro +1, optics +1). Registered: dashboard 768, sitemap, search index; promote.py; okat_bestseller.py re-run for the new pages; CSS tag 20261124c.
+- Checks: broken links 0; JSON-LD clean; us-spelling 21 (new one is the 2003 Wilkinson paper title "macular edema", as on the DR calculator); every module browser-tested (scripted runs: ideal and careless rhexis, surge presets, all drills completed, RAPD grading, cover/prism, applanation errors, focimeter, gonio, DR/ROP), no JS errors, 390 px without sideways scroll.
+
+### 140. Surgery Simulator batch 2: suturing, retina and lasers, oculoplasty, pterygium, DMEK/DSAEK, strabismus (owner: "go ahead for all", 30 Nov 2026, late night). QUEUED
+- 15 new modules in js/surgsim.js (now ~206 KB; parts work/m-suture.js, m-retina.js, m-laser.js, m-oculo.js, m-other.js) and 15 pages (tools/batchf.py, which imports batche.py and also rebuilds the hub):
+  - Suturing: corneal-laceration-suturing-simulator (click entry/exit; checks crossing, equal bites, length by position [~1 mm central, 1.5–2 mm peripheral], perpendicularity, 90% depth, visual axis, limbus-first in corneoscleral wounds; Seidel test with leak streams; bury knots), keratoplasty-suturing-simulator (16 interrupted; cardinal order 12, 6, 3, 9; spacing; tension → estimated astigmatism and steep axis), lid-laceration-repair-simulator (drill: globe first, grey line first, partial-thickness tarsus, long ends away from cornea; canalicular laceration within ~24–48 h over a stent).
+  - Retina: retinal-detachment-surgery-choice-simulator (4 cases: pneumatic, buckle, PPV with oil for PVR, giant tear), vitrectomy-steps-simulator (8 steps incl. infusion check), macular-hole-surgery-simulator, retinal-laser-prp-barrage-simulator (burns placed by click/patterns; power titration; macula 3 mm, disc 0.5 mm, vessels, overlap, quadrant counts; barrage coverage around a horseshoe tear), yag-capsulotomy-lpi-slt-laser-simulator (YAG energy/focus/pits/opening ≥3.5 mm; LPI site, patency, argon pre-treatment for thick irides; SLT titration below bubbles, ~50 spots/180°).
+  - Oculoplasty: entropion-ectropion-surgery-simulator (6 cases incl. trachomatous trichiasis → BLTR, medial spindle, cicatricial graft, paralytic), ptosis-surgery-simulator (choice by levator function/phenylephrine + levator advancement steps), lacrimal-dcr-surgery-simulator (CNLDO, external DCR, acute dacryocystitis), chalazion-evisceration-enucleation-simulator.
+  - Others: pterygium-surgery-simulator (CAU, limbus to limbus, glue/sutures; recurrent with cautious MMC), dmek-dsaek-simulator (inferior PI, orientation before air), strabismus-surgery-steps-simulator (recession and resection; partial-thickness scleral bites).
+- Fixed in testing: paracentral wound moved off the visual axis; PK astigmatism scaling; vitrectomy section (retina arc, port positions, gas bubble no longer implies supine); ectropion drawing (exposed conjunctiva shown below the globe); lid labels contrast; donor-site label; a stray phrase in a ptosis history; two citations corrected (one dropped as unverifiable).
+- Hub surgery-simulator.html rebuilt with sections: Cataract, Suturing, Retina and lasers, Oculoplasty, Cornea/glaucoma/strabismus (26 tiles; title and description updated). Blog home note and for-pg-residents note updated (26 simulators). Pointer notes (#sim-ptr2) on 18 topic pages (oculartrauma, iofb-adnexal-trauma, keratoplasty-types, retinal-detachment-guide, vitrectomy-dyes-triamcinolone-guide, macular-hole-staging, pco-yag-iol-dislocation, slt-first-line-light-trial, blepharoptosis, ptosis-surgery-procedure-selector, facial-palsy-blepharospasm, congenital-nasolacrimal-duct-obstruction, nasolacrimal, enucleation-evisceration-exenteration, pterygium-surgery-residents, strabismus-surgery-basics, strabismus-surgery-dosage-calculator, diabetic-retinopathy-guide). Clinic pages are not linked except chalazion.html, labelled "(patient page)".
+- Registered (dashboard 783; Filter all 783 on 784 pages), promote.py, okat_bestseller.py re-run, hub indexes synced (oculoplasty +6, cornea +5, retina +4, lens/glaucoma/paeds +1). Checks: broken links 0; JSON-LD clean; us-spelling 21 (unchanged); every module played through with scripts; all 15 pages load without JS errors and fit 390 px.
+
+### Delivery 30 Nov 2026 (late night): sadbhaav-ALL-2026-11-30-FINAL-9.zip
+- Replaces FINAL-8 and every earlier zip; contains entries 134–140. Changed files compared with the 24 Nov afternoon upload: 982 root files (204 new pages, 777 updated, sitemap), 65 images, 9 css/js/data files (new js/surgsim.js and js/clinicsim.js; updated js/mocktest.js, js/retinoscopy-sim.js, books.json, search index, 2 css). Tools: tools/make_bundle.py <outdir>.
+- Baseline is still the 24 Nov upload until the owner confirms this upload; then refresh base/ to the working copy.
+
+### 141. iNotes 2027: Oculoplasty added; series now 10 volumes (owner, 1 Dec 2026). QUEUED
+- ASIN B071WH568D, third edition; owner's cover resized to images/inotesoculoplasty.jpg. tools/inotes_oculo.py (idempotent).
+- books.json entry after Neuro-Ophthalmology (amazon.in, tag dhavalb20-21). inotes.html: Oculoplasty card in the cover grid; "9 Volumes" → "10 Volumes" in the title, meta and heading; "nine subspecialty volumes" → "ten" in the descriptions (also search index and dashboard title). dr-dhaval-patel.html names ten volumes, including oculoplasty.
+- images/inotes-2027-series.jpg rebuilt with all ten covers (two rows of five, no added text); its references now carry ?v=20261201 (inotes.html incl. og/twitter image, downloads.html, ophthalmology.html).
+- The "exam-ready deep dive" box on 16 oculoplasty topic pages now points to the Oculoplasty volume (was the general Explorer book).
+
+### 142. Rhexis simulator fixed: it ran out almost at once (owner, 1 Dec 2026). QUEUED
+- Cause: each mouse move let the tear chase the pointer for up to 40 steps (2.4 mm), and the outward bias stopped it ever reaching the pointer, so one twitch could carry the tear to the periphery.
+- New model: the tear advances only as far as the forceps moves (max 0.5 mm per move); it keeps its own heading and curls round the centre; the pull steers it; the capsule carries it slightly outside the line of the pull (more for young or pressurised capsules, a grasp far from the tear front, long pulls without regrasping, a shallow chamber), and past about 3.7 mm it runs away. Pulling sideways or backwards does not propagate the tear; a fresh regrasp re-aims the flap (rescue works). Hand jitter smoothed. Regrasp allowed within about 1.3 mm. Graded warnings at 3.3 mm (drifting) and 4.2 mm (periphery).
+- Tested with scripted human-like hands: tracing the 5.5 mm ring completes every case (young capsule a little large); aiming slightly inside gives ideal results; sloppy or outward pulls run out; the white cataract runs out unless decompressed; rescue from both warnings works; clockwise and anticlockwise both work.
+
+### 143. Lid laceration repair rebuilt as a hands-on simulator (owner: "does not seem natural", 1 Dec 2026). QUEUED
+- New work/m-lid.js. Front (surgeon's) view of the right lower lid with lashes, grey line, meibomian orifices, tarsal plate under the skin, punctum and a gaping full-thickness wound. Check the globe and canaliculus first; choose margin (6-0 silk vertical mattress), tarsal (absorbable, partial or full thickness) or skin (7-0 nylon) sutures; click entry and exit. Each suture closes the wound locally; unequal heights leave a step; wrong layer or bite length flagged; order checked; margin suture ends long or short; "one week later" shows a smooth margin or a notch, with a scored table.
+- Case 2 has a 0.7 mm step to correct; case 3 (canalicular laceration) stays as a decision drill with a new matching drawing (5 steps, incl. finding the cut ends and pericanalicular sutures). Page description and lead updated on lid-laceration-repair-simulator.html (and in batchf.py).
+
+### 144. Review of all 26 surgical simulators (owner: "check all surgical tool once by yourself", 1 Dec 2026). QUEUED
+- Answer position: in every decision drill and quiz the correct option is never shown first and its position rotates (surgsim and clinicsim cores; before, step 1 of case 1 and other combinations showed it first, and the IVI quiz always did).
+- Drawings made more natural: PRP fundus vessels now smooth tapered arcades (the vessel-hit check uses the same curves); YAG capsule with Elschnig pearls and fibrosis and round openings; PK view shows iris and pupil through a clear graft and hazy host rim, clock labels readable; toric legend moved into the caption; IVI clock labels readable; nucleus drawn as one shaded disc (no crosshair), no crack lines after removal; PCR steps that place an IOL now show it; trabeculectomy cornea shows the iris; retinal detachments with curved, folded borders; macular hole gas drawn with a fluid level against the macula when face down; external eye figures (entropion/ectropion, ptosis, lacrimal, chalazion, evisceration) redrawn with lashes from the lid margins, puncta, caruncle, crease and brow, lacrimal system overlay with block, probe, massage, incision, bone window and ostium; pterygium and squint redrawn as the surgical field (vascular pterygium with cap, bare sclera, sutured autograft; striated rectus muscles at 5.5/6.9 mm with tendon, hook, locking sutures, old insertion). Light labels in all drill drawings get a dark halo (readable on sclera).
+- Behaviour: YAG credits a cruciate opening (flaps retract) and flags an opening over 4.6 mm; hydrodissection traps fluid mainly after the wave crosses, so the cue to decompress is clear (about 1.3 s to react; less with PXF).
+- js/surgsim.js and js/clinicsim.js rebuilt; ?v=20261130 → 20261201 on the 32 pages that load them. All 32 modules load without JS errors; checks: broken links 0, sitemap 0, JSON-LD clean.
+
+### 145. Eye Nurse Decoded marketed on nursing pages (owner sent the listing and cover, ASIN B0GX33F84L, 1 Dec 2026). QUEUED
+- New book page eye-nurse-decoded.html (tools/build_eyenurse.py, built from the OphthTech page; text in work/eyenurse-body.html, British spelling, chapter names converted from the book's US spelling): what is inside, 14 chapters, who it is for, how it pairs with the free nursing course (#free-course), series note (OphthTech Decoded, OptomDecoded), independence disclaimer. Book JSON-LD (ASIN, first edition 2027). Images from the owner's cover: eye-nurse-decoded-cover.jpg (600×960), -thumb.jpg (200×320), eye-nurse-decoded.jpg (1200×630 share image, no added text). books.json entry after OphthTech (category Allied eye care). No sample mocks (the book text was not supplied).
+- tools/eyenurse_common.py + audience_books.py (idempotent): the 17 nursing pages (ophthalmic-nurs*) and the book page show Eye Nurse Decoded instead of OphthTech in the body promo, top strip and sidebar card; allied-eye-care, eye-care-careers and eye-ot-assistant-guide show both allied books; author line and footer book list on all pages ("Eye Nurse Decoded (nurses)").
+- tools/eyenurse_pages.py (idempotent): decoded-series table row and promo; mykindlebooks promo (#eye-nurse-decoded); which-exam-book-chooser button, card 10 and table row; dr-dhaval-patel books row and list; mock-tests promo after the allied field tiles; blog home note (#eye-nurse-note); pointer line (p.en-ptr) on the nursing course hub and career guide.
+- Registered (dashboard 784; register.py NEW, Z / Q,H / A), sitemap, search index. Checks: broken links 0, JSON-LD clean, no JS errors, 390 px fits.
+
+### 146. YAG capsulotomy: one shot now opens a linear tear (owner: "opening is much bigger even with a single shot", 1 Dec 2026). QUEUED
+- Each shot splits the taut capsule into a linear rent (about 2.7 mm by 1 mm at 1.5 mJ; longer with energy). A shot on the line of an existing rent extends it; a shot fired within 1.4 mm of the previous one tears towards it (ring technique); otherwise it splits radially. Capsule cut free inside a closed ring of tears drops back and counts as open. Caption explains this.
+- Tested: a cross of 4 shots opens about 4 mm (enough); a ring of 10 shots frees the centre (4.0 mm); scattered or incomplete patterns do not. js/surgsim.js rebuilt (tag 20261201 unchanged: nothing uploaded since).
+
+### 147. Strabismus and ocular motility simulator, 19 cases (owner's idea, 1 Dec 2026). QUEUED
+- New CLINSIM module work/c-motility.js (in js/clinicsim.js, tag 20261201) and page strabismus-motility-syndromes-simulator.html (tools/batchg.py, imports batche.py; hub paeds, audience POTA; registered P,N / I,A,V; dashboard 785).
+- Face with two eyes that follow a penlight (mouse, finger or a nine-gaze grid). Each case sets per-eye muscle limits and additions (abduction/adduction, elevation and depression in abduction and adduction, oblique overaction, baseline deviations, V pattern, head-tilt effect, ptosis and lid retraction, lid lag, proptosis, enophthalmos, retraction on adduction, pupils, nystagmus); both eyes get the same command (Hering's law) and a solver lets either eye fix, so secondary deviations appear. Tools: distance/near (with NPC), penlight (pupil reactions, corneal reflex), cover each eye (see-through occluder; phorias, DVD), fixing eye, head tilt, lift lids, glasses, +3.00 add, ice pack, and "Measure in this gaze" (alternate prism cover result).
+- Cases: Duane 1 and 2, Brown, monocular elevation deficit, pupil-involving third nerve palsy, fourth nerve palsy (three-step test), sixth nerve palsy, INO, ocular myasthenia (fatigable ptosis), thyroid eye disease, trapdoor floor fracture, Möbius, Parinaud, infantile ET (cross-fixation, DVD), refractive accommodative ET, high AC/A ET, intermittent XT, convergence insufficiency, V-pattern ET with IO overaction. Each has 3 steps (diagnosis, key sign or test, management) with explanations and a list of signs at the end; titles describe the complaint, not the diagnosis; correct option never first.
+- Links: Diagnostics Lab tile; surgery-simulator clinic list (also in batche.CT); blog home and for-pg-residents simulator notes; pointer notes (p#sim-ptr3) on 20 pages (cnpalsies, ino, myasthenia-gravis-eye, thyroid-eye-disease, convergence-insufficiency-excess, diplopia-approach, esotropia-exotropia-types, ocular-motility-made-easy, osce-paediatric-strabismus, practical-exam-case-squint, strabismus, strabismuslectures, strabismus-measurement-reference, strabismus-surgery-basics, mbbs-squint-amblyopia, orthoptics-m5, orthoptics-m6, orthoptics-study-course, cover-test-simulator, strabismus-surgery-steps-simulator); tools/motility_links.py (idempotent). Hub indexes synced (paeds, neuro).
+- Tested: all 19 cases played through, no JS errors, desktop and 390 px; checks clean (broken links 0, JSON-LD clean).
+- Possible additions later: skew deviation, bilateral fourth nerve palsy, A pattern with SO overaction, divergence insufficiency, CPEO, superior oblique myokymia.
+
+### 148. OPD Simulator hub, slit-lamp simulator (18 cases) and fundus 90D/20D simulator (18 cases) (owner's idea, 1 Dec 2026). QUEUED
+- New CLINSIM modules work/c-slitlamp.js and work/c-funduscopy.js (in js/clinicsim.js, tag 20261201 unchanged: nothing uploaded since).
+- **Slit lamp** (slit-lamp-examination-simulator.html; hub cornea; registered C,U,L,G / I,A,V; POTA): diffuse light, a movable slit beam (optic section, AC cells and flare, van Herick, corneal thickness, lens layers), cobalt blue with fluorescein, retroillumination; lid eversion, dilation (refused in angle closure), phenylephrine 10%, corneal sensation, IOP. Cases: bacterial and adenoviral conjunctivitis, VKC, subconjunctival haemorrhage, episcleritis, scleritis, acute anterior uveitis, granulomatous uveitis, acute angle closure, bacterial, fungal and HSV keratitis, abrasion, keratoconus, nuclear cataract, PSC, PXF, traumatic hyphaema.
+- **Fundus** (fundus-examination-90d-20d-simulator.html; hub retina; registered R,N,G / I,A,V; POTA): look around a drawn fundus through a 90D (posterior pole) or 20D (wide field; periphery needs scleral depression); image inverted as in clinic, with an "upright view" learning aid and a mini-map; 90D slit beam (Watzke–Allen, elevation), red-free, centre on disc or fovea. Cases: PDR, DMO, dry AMD with GA, wet AMD, CRVO, BRVO, CRAO, macular hole, CSR, RD with horseshoe tear, papilloedema, glaucomatous disc, malignant hypertension, RP, toxoplasmosis, choroidal melanoma, CMV retinitis, normal fundus.
+- Each case: 3 steps (diagnosis, key sign or test, management) with explanations and a list of signs; titles describe the complaint; correct option never first.
+- **OPD Simulator hub** opd-simulator.html (hub misc; Z / A,I; POTA): tiles in examination order (refraction; pupils and motility incl. the strabismus simulator; slit lamp, tonometry, gonioscopy; fundus and DR/ROP grading; Diagnostics Lab), suggested order for new residents, link to the Surgery Simulator. Learn menu item "OPD Simulator (slit lamp, fundus, squint and more)" after Surgery Simulator on all pages (tools/menu_fun.py, also applied by sitefix).
+- Links (tools/opd_links.py, idempotent): Diagnostics Lab tiles and hub note; surgery-simulator clinic list and hub line; blog home and for-pg-residents simulator notes; pointer notes (p#sim-ptr4) on 39 doctor/student pages (red eye, conjunctivitis/VKC, uveitis, scleritis, keratitis, keratoconus, angle closure, cataract, PXF; examination lenses, indirect/direct ophthalmoscopy, DR, hypertensive retinopathy, AMD, RVO, macular hole, RD, papilloedema, POAG, CSCR, toxoplasmosis, CMV, naevus vs melanoma). Clinic pages skipped.
+- Tools: tools/batchh.py (pages). Dashboard 788 pages. Checks: broken links 0, sitemap 0, us-spelling 21 (baseline), JSON-LD clean; all 36 new cases played through with no JS errors; desktop and 390 px fit.
+
+### 149. OPD Simulator batch 2: watering eye, ptosis, lid lumps, orbit, dry eye, bedside neuro-ophthalmology (owner: "nothing missed", 1 Dec 2026). QUEUED
+- Six new CLINSIM modules (js/clinicsim.js, tag 20261201 unchanged: nothing uploaded since) on a shared engine work/c-opdkit.js (case shell with tool rows, findings log, 3-step questions with the answer never first; original face and eye drawing in millimetres). Parts: c-lacrimal.js, c-ptosis.js, c-lidlumps.js, c-orbit.js, c-dryeye.js, c-neurobed.js.
+- **Watering eye** (watering-eye-syringing-probing-simulator.html; oculo; O / I,A,V; POTA), 11 cases: CNLDO (probing under anaesthesia: hard stop, rotate 90°, "give" at the valve of Hasner, fluorescein to the nose), PANDO with chronic dacryocystitis, acute dacryocystitis (syringing refused), lacrimal sac tumour (bloody tears, mass above the medial canthal tendon), common canalicular block, punctal stenosis, canaliculitis (granules), medial ectropion, lacrimal pump failure, reflex watering from MGD, partial NLDO (Jones I negative, Jones II positive). Interactive syringing: choose punctum, dilate, vertical 2 mm then pull the lid laterally before going horizontal, hard or soft stop, saline flow animation (throat, same or other punctum, content colour).
+- **Ptosis** (ptosis-examination-simulator.html; oculo; O,N), 11 cases: involutional (phenylephrine, Hering), congenital (lid lag on downgaze, brow-held LF), Marcus Gunn, Horner (dim light, apraclonidine reversal, carotid dissection), pupil-involving third nerve palsy, ocular myasthenia (60 s upgaze fatigue, Cogan twitch, ice), CPEO (ECG for Kearns–Sayre), BPES (FOXL2, ovarian insufficiency), TED pseudoptosis, dermatochalasis, plexiform neurofibroma. Close-up with a millimetre ruler; the user enters MRD1 and levator function for each eye and checks them (±1 mm and ±2 mm).
+- **Lid lumps and lid position** (eyelid-lumps-lid-position-simulator.html; oculo; O), 11 cases: chalazion, stye, nodular BCC, sebaceous gland carcinoma, xanthelasma, molluscum with follicular conjunctivitis, involutional entropion, trachomatous trichiasis (Arlt line), floppy eyelid (OSA), infantile haemangioma (propranolol), keratoacanthoma. Eversion view, palpation, loupe, laxity, staining, nodes.
+- **Proptosis and orbit** (proptosis-orbit-examination-simulator.html; oculo; O,N), 12 cases: active TED (CAS), dysthyroid optic neuropathy, orbital vs preseptal cellulitis, direct CCF, cavernous venous malformation, lacrimal gland pleomorphic adenoma, dermoid, idiopathic orbital inflammation, rhabdomyosarcoma, orbital varix (Valsalva), pseudoproptosis (high myopia). Views: front, from above, Hertel mirror with parallax to remove; user records Hertel readings (±1 mm).
+- **Dry eye work-up** (dry-eye-workup-simulator.html; cornea; C), 9 cases: MGD, Sjögren, neurotrophic keratopathy, exposure (post-blepharoplasty lagophthalmos), Demodex, preservative toxicity, conjunctivochalasis, SLK, ocular mucous membrane pemphigoid. TBUT stopwatch (blink, watch for dry spots, stop), Schirmer strip animation and reading, fluorescein and lissamine green patterns, meibomian expression (click the lid), sensation, closure, fornix, upper conjunctiva.
+- **Bedside neuro-ophthalmology** (neuro-ophthalmology-bedside-examination-simulator.html; neuro; N), 11 cases: optic neuritis, pituitary (bitemporal), occipital stroke (homonymous, macula spared), NAION, arteritic AION (GCA), ethambutol toxicity (centrocaecal), IIH (enlarged blind spots), Adie pupil (dilute pilocarpine), wet AMD vs optic nerve (photostress, Amsler), LHON, functional tubular field (1 m vs 2 m). Interactive confrontation field (click points; true defect shown after the case), Amsler grid as the patient sees it, original pseudo-isochromatic practice plate (not a test plate).
+- OPD hub (batchh.py) rebuilt: new section "3. Lids, tears and orbit", dry eye under slit lamp, bedside neuro under pupils; title and description updated; suggested order updated.
+- Links (tools/opd_links2.py, idempotent): pointer notes p#sim-ptr5 on 28 doctor/student pages (lacrimal, ptosis, myasthenia, facial palsy, eyelid tumours, entropion and chalazion simulators, TED, Hertel, orbital cellulitis, orbital fracture, proptosis case, dry eye pages, optic neuritis, NAION/AAION, fields, papilloedema, pupils, MBBS and OSCE oculoplasty pages); Diagnostics Lab tiles; surgery-simulator clinic list; blog home and for-pg-residents notes. Clinic pages skipped.
+- Tools: tools/batchi.py (pages). Registered (dashboard 794). Checks: broken links 0, us-spelling 21 (baseline), JSON-LD clean; all 65 new cases played through with no JS errors (and the earlier 55 re-run); desktop and 390 px fit (the readings boxes were made narrower for phones).
+
+### 150. Explore modes (retinoscopy, cover test) and children's eye examination simulator (owner, 1 Dec 2026, after comparing with the AAO retinoscopy simulator). QUEUED
+- AAO pages used only as a topic checklist (retinoscopy, basic and complex strabismus simulators, ROP case training); nothing copied. The AAO interactive listing page itself would not load.
+- **Retinoscopy (js/retinoscopy-sim.js, now ?v=20261201; backup /home/claude/bak-retsim-20261201.js):** three tabs: "1. Explore" (new, default), "2. Practise: neutralise 36 cases", "3. Test: quick reflex drill". Explore: sliders for the patient's sphere, cylinder and axis plus 7 presets (myope, hyperope, emmetrope, with-the-rule, oblique, keratoconus scissors, dense cataract), trial lenses and working distance; a live coloured label (with: add plus / against: add minus / neutral, near or far from neutral); a far-point diagram for the tested meridian (far point in front, behind or at infinity; between you and the patient = against, beyond = with, at the peephole = neutral). Bigger pupil view (canvas 640×480, wider column); an on-canvas dial to turn the streak by dragging (all modes). Page "How to use" updated (hand edit).
+- **Cover test (work/c-cover.js; backup /home/claude/bak-c-cover.js):** "1. Explore" (set tropia or phoria, direction, deviating eye, size, alternating) with a plain-language note explaining each movement; "2. Practise: 9 patients" as before. New simultaneous prism cover test button (prism over the deviating eye as the fixing eye is covered; measures the tropia only). Page text and batche.py updated.
+- **Children's eye examination** (childrens-eye-examination-simulator.html; tools/batchj.py; hub paeds; P,R / I,A,V; POTA), new module work/c-paeds.js, 10 cases: retinoblastoma (leukocoria + esotropia), bilateral congenital cataract, primary congenital glaucoma (corneal diameter on a ruler, haze, Haab striae, IOP), anisometropic amblyopia (Brückner asymmetry, fixation preference), strabismic amblyopia (Hirschberg), pseudostrabismus (epicanthus), ROP zone II stage 3 plus (type 1, treat), ROP zone II stage 2 no plus (review), aggressive ROP zone I, Leber congenital amaurosis (nystagmus, oculodigital sign, ERG). Tools: Brückner red reflex view, penlight Hirschberg, covers, original grating cards (0.32–26 cpd, baby looks to the stripes when resolved), cornea close-up with ruler, ROP fundus with zone overlay.
+- OPD hub: tile added (section 2 renamed "Pupils, eye movements and children's eyes"); suggested order mentions the Explore mode and children's cases. Links (tools/opd_links3.py): pointer notes p#sim-ptr6 on 8 pages (rop, leukocoria, MBBS paediatric, amblyopia, patching, orthoptics M2, OSCE paediatric strabismus, paediatric cataract IOL); Diagnostics Lab tile; surgery-simulator list; blog home and for-pg-residents notes.
+- Registered (dashboard 795). Checks: broken links 0, us-spelling 21, JSON-LD clean; all 10 new cases played through; retinoscopy explore tested (neutralising a −2.00 D myope at 66.7 cm with −0.50 D; dial turns the streak); cover explore and SPCT tested; desktop and 390 px fit; no JS errors.
+
+### 151. Refractive surgery: phakic IOL planner and simulator; LASIK, PRK, SMILE and SILK simulator (owner, 1 Dec 2026: "we use all of them"). QUEUED
+- **Shared hands-on step runner** (taskSim in work/m-phakic.js; also used by m-kerato.js): procedure/lens selector, step kinds (decision, buttons with timers, click targets, drags with pause detection), progress list, tips at the end, complications quiz tab.
+- **Phakic IOL surgery simulator** (phakic-iol-icl-ipcl-surgery-simulator.html; M.phakic in js/surgsim.js, tag 20261201 unchanged): lens choice ICL EVO/EVO+, IPCL, Eyecryl Phakic (each spherical or toric) and iris-claw Artisan/Verisyse. PC lenses: selection criteria, loading, injection speed (fast injection can flip the lens), orientation-mark check (EVO: leading right/trailing left), tucking each footplate (IPCL six contact points) without touching the optic, toric rotation by dragging to the planned axis (±5°), viscoelastic removal and iridotomy decision (central port/hole), vault grading on a drawn OCT (low/ideal/high with management). Iris-claw: selection (ACD ≥ 3.2 mm US labelling), miosis, 5.2–6.2 mm tunnel, insertion, mid-peripheral enclavation by clicking (too central/peripheral flagged), iridotomy and sutures. Quiz: 6 complications.
+- **LASIK, PRK, SMILE and SILK simulator** (lasik-prk-smile-silk-surgery-simulator.html; M.kerato): LASIK microkeratome (confirm suction, one smooth pass – stopping flagged, lift from the side opposite the hinge, ablation with eye-tracker jump to pause, replace flap, striae/gutters), femtosecond LASIK (docking, OBL), PRK (alcohol and brush-off coverage, MMC decision, bandage lens, no anaesthetic drops home), SMILE (suction loss rule, incision, anterior plane first, posterior plane, extraction, completeness check), SILK (biconvex lenticule, post-docking centration/cyclotorsion on ELITA, minimal dissection). Live cross-section with flap/cap, ablation/lenticule, residual bed and PTA (Munnerlyn estimate; CCT 540, −5.00 D, 6.5 mm zone). Quiz: 10 complications (striae, DLK vs pressure-induced interface fluid, buttonhole, free cap, ingrowth, ectasia, haze, suction loss, retained lenticule, why KLEx). Page teaching section: procedure comparison table and tips.
+- **Phakic IOL planner** (phakic-iol-planner.html; tools/batchk.py, content work/k1-phakic.html): lens selector with sizes, power ranges, optics, iridotomy needs; checks age, stability, ACD against the lens minimum (ICL 3.0 mm US labelling, 2.8 mm elsewhere; IPCL/Eyecryl about 2.8 mm, check insert; iris-claw 3.2 mm), endothelial count (below 2000 stop; ICL age-related minimums quoted from labelling), angle, mesopic pupil vs optic (>1 mm larger flagged), other disease; corneal-plane refraction by meridian; sizing principles (manufacturer calculators); vault grading tool. Comparison table of the four lenses.
+- No new corneal planner: the existing refractive-surgery-calculator.html already covers ablation depth, RSB and PTA for LASIK, PRK and SMILE; it is linked instead (pointer note added).
+- Surgery Simulator hub: new "Refractive surgery" section (4 tiles) before Clinic test simulators (hand edit; do not re-run batchf.py, which would overwrite later hub edits). Pointer notes p#sim-ptr7 on refractive-surgery-residents, refractive-surgery-calculator, topography-keratoconus-screening, post-refractive-iol-calculation; blog home and for-pg-residents simulator notes. Clinic pages (lasik-treatment, phakic-iol-icl, lasik-vs-icl) not touched.
+- Registered (dashboard 798). Checks: broken links 0, us-spelling 21, JSON-LD clean; every lens and procedure played through by script; desktop and 390 px fit; no JS errors.
+- Facts (see below) checked against: EVO/EVO+ FDA SSED and DFU (sizes, powers, optic, marks, port), Visian TICL DFU (ACD 3.0 mm, ECD table), ESCRS report (IPCL 13 sizes 11–14 mm, +15 to −30 D, cyl to 12 D), Eyecryl reports (12.0–13.5 mm, −3 to −23 D, 4.65–5.50 mm optic), Artisan FDA DFU (ACD 3.2 mm, 8.5 mm, 5/6 mm optic), Santhiago PTA 40%, EyeWiki RSB 300 µm, Sachdev SILK study.
+
+
+### Delivery 1 Dec 2026: sadbhaav-ALL-2026-12-01-FINAL-10.zip
+- Replaces FINAL-9 and every earlier zip; contains entries 134–151. Changed files compared with the 24 Nov afternoon upload: 1-pages.zip 997 root files (219 new pages, the rest updated, sitemap.xml, _NEW-PAGES.txt), 2-images.zip 69 loose images, 3-css-js-data.zip 9 files (css/clinic-refresh.css, css/section-themes.css, js/clinicsim.js, js/surgsim.js, js/retinoscopy-sim.js, js/mocktest.js, js/iol-formulas.js, book-carousel/books.json, site-search/search-index.json) with COPY-THESE-FILES.txt; README-FIRST.txt. Built with tools/make_bundle.py into /home/claude/out-final10/.
+- Final checks before packing: broken links 0, sitemap 0, all simulator scripts rebuilt from work/ parts; cache tags 20261201 on all 44 pages loading surgsim/clinicsim.
+- Owner is uploading FINAL-10 (1 Dec 2026, 16:23) and asked that future zips contain only changes made after it. base/ refreshed to the working copy the same day (previous baseline kept in base_prev/). Next delivery = files changed after FINAL-10.
+
+
+## After FINAL-10 (baseline = FINAL-10, 1 Dec 2026)
+
+### 152. Kindle Store on Amazon.in closing: notices and automatic switch (owner, 1 Dec 2026). QUEUED
+- Facts (Amazon India announcement, 1 Dec 2026): Amazon.in sells Kindle eBooks until 26 Feb 2027; from 27 Feb 2027 customers in India buy only on Amazon.com, paying with an internationally enabled credit/debit card or an Amazon.com gift card (UPI and other local methods not accepted); Kindle Unlimited stops renewing and new memberships close on 27 Jan 2027 and KU and Prime Reading end in India after 26 Feb 2027; bought eBooks stay in libraries. Owner: Indian KU income is small, not a concern.
+- Static note (div.kin-note) after the lead on 17 book pages: decoded-series-ophthalmology-exam-books, okat, febo, fico, frcophth, okap-abo (wording has no UK/US spelling differences), optom, ophthtech, eye-nurse decoded pages, mykindlebooks, inotes, which-exam-book-chooser, learn-ophthalmology-differently-books, sherlocks-eye-clinic, ophthalmind, eye-court-ophthal-adalat, ophthal-gita. The "until 26 February 2027" sentence carries data-kin-until and hides itself from 27 Feb 2027. Blog home: Latest Updates note #kindle-india-note (also data-kin-until, hides itself after the date).
+- js/amazon-store.js (backup /home/claude/bak-amazon-store-20261201.js), tag ?v=20261123 → 20261201 on 764 pages (and in build_generic.py): for readers whose time zone is India, adds a short note under the first Kindle link in the page body on pages without the static note (before the date: buy on Amazon.in, UPI works, books stay; after: buy on Amazon.com, how to pay). From 27 Feb 2027 00:00 IST, Kindle links (ASIN B0…) on Amazon.in are sent to Amazon.com with the US tag (dhavalb20-20), or hidden where an Amazon.com button sits beside them. Elements with data-kin-until are hidden after the date.
+- book-carousel/book-carousel.js (backup /home/claude/bak-book-carousel-20261201.js): bcwKindleUrl() sends India readers' carousel links to Amazon.com after the date. Tag ?v=20261106 → 20261201 on all 994 pages that load it (and in the builders), so the next zip will contain almost every page.
+- Tested with time zones India/US/UK and a simulated date of 1 Mar 2027: India now → Amazon.in + note; India after → Amazon.com only (carousel too), "until" text hidden; UK/US unchanged. Checks: broken links 0, us-spelling 21.
+- Review in March 2027: remove the static "until" sentences permanently and consider switching books.json and page links to Amazon.com for India.
+
+### 153. Kindle links for countries whose Amazon store has no Kindle shop (queued 1 Dec 2026)
+- js/site-extras.js (tag ?v=20261106 → 20261201 on all 995 pages that load it): Amazon.ae, .sa, .sg, .eg, .pl, .se, .com.tr and .com.be do not sell Kindle eBooks. For readers in those countries (UAE, Oman, Saudi Arabia, Singapore, Egypt, Poland, Sweden, Turkey, Belgium), Kindle links (ASIN B0…) now go to Amazon.com with the US tag (dhavalb20-20). Equipment and product search links still go to the local store. Links that end up on Amazon.com without a tag (e.g. Qatar, Kuwait, Bahrain, which already defaulted to .com) now get the US tag too.
+- Tested by time zone: Dubai, Riyadh, Singapore, Stockholm → Kindle on .com with US tag, products on local store; Qatar → .com with tag; Berlin → .de unchanged; Kolkata → .in unchanged. No page errors.
+- Owner decision (1 Dec 2026): no direct UPI sales and no Indian paperbacks for now (books too long); plans Google Play Books (INR pricing) soon. KDP data Jan–Nov 2026: November was the best month (about $97 in sales), India about half of it from full-price OKAT/Explorer purchases; Indian KU page reads high in volume but low in value. Recheck KDP by marketplace in March–April 2027.
+
+### Delivery 1 Dec 2026 (evening): sadbhaav-ALL-2026-12-01-FINAL-11.zip
+- Only changes after FINAL-10 (entries 152–153): 1-pages.zip 995 root pages (no new pages; script tags only, plus the Kindle notes on 17 book pages and the blog home), 3-css-js-data.zip (js/amazon-store.js, js/site-extras.js, book-carousel/book-carousel.js) with COPY-THESE-FILES.txt; no images. Checks before packing at baseline (broken links 0, sitemap 0, us-spelling 21).
+- After the owner uploads it, refresh base/ to the working copy.
+
+### 154. IOL vision simulator with eye conditions (owner, 2 Dec 2026, after seeing madhavinetralaya.com/iol-simulator.html). QUEUED
+- Their page was used only as an idea (three strips on one road photo, cataract stages and 8 lens types, day/night, far/middle/near); nothing copied. Ours uses no photo: the scene is drawn in code.
+- New clinic page iol-vision-simulator.html (tools/build_ivs.py, built from iol-types-guide.html; text in work/ivs-body.html; CSS work/ivs-css.html). New js/iol-vision-sim.js?v=20261202 = work/ivs-scene.js + work/ivs-engine.js (rebuild: cat the two parts).
+- Scene: driver's view of an Ahmedabad-style road (shops, auto-rickshaw, car ahead, oncoming traffic, median, street lamps, green gantry sign "Sabarmati / Gandhinagar / Motera Stadium"), dashboard with speedometer, radio/AC screen, mirror, steering wheel, and a phone with a short message (near). Day and night versions; night light sources list for halos.
+- Options per strip (3): healthy eye; cataract (early, intermediate, advanced, mature; shown with distance glasses); monofocal, enhanced monofocal, monovision, EDOF non-diffractive, EDOF diffractive, bifocal, trifocal; astigmatism 0.75–3.50 D with axis and a "toric version" tick box. Depth blur per layer, contrast, haze and yellowing, night halos (rings for bifocal/trifocal/diffractive EDOF, starbursts and veil for cataract), directional smear for uncorrected astigmatism. Far/Middle/Near zoom; draggable dividers (keyboard too).
+- Eye conditions: diabetic retinopathy without DMO (no change, explained), DMO (central blur and distortion), vitreous haemorrhage (dark red clouds), after PRP (dimmer periphery), early AMD, geographic atrophy (washed patches), wet AMD (dark patch, distortion), early, moderate (arcuate fading, nasal step) and advanced glaucoma (central island; shown as fading, not black). Gaze ring per strip; tap to move.
+- Results table per strip (far, middle, near, night, centre and side vision), glasses-likely line, condition text, and advice: "usually not advised" for light-splitting lenses with DMO, bleeding, advanced/wet AMD or moderate/advanced glaucoma; cataract + condition = only the cataract part can be cleared. 7 ready-made examples.
+- Page text: how to use, what a lens can and cannot change, lens table, conditions, toric, limits, 5 FAQs (FAQPage JSON-LD), MedicalWebPage + BreadcrumbList; WhatsApp/phone CTA. Reviewed line December 2026.
+- Links (tools/ivs_links.py, idempotent): pointer box after the lead on iol-types-guide, cataract-surgery, cataract-surgery-packages, cataract-surgery-faq, diabetic-retinopathy-treatment, glaucoma-treatment, retina-treatment; blog pages questions-before-eye-surgery and eye-health-guides-for-patients labelled "(patient page)"; eyedepartment list item; sitemap and search index.
+- Tested: all 198 lens x condition x day/night combinations render without errors; examples, zoom views and dividers checked on desktop and 390 px (no sideways scroll). Checks at baseline (broken links 0, sitemap 0, us-spelling 21); JSON-LD has no duplicate properties.
+- Possible next steps: Gujarati/Hindi version; replacing the drawn scene with the owner's own photo of a local road (needs separate far/near photos, or a depth mask).
+
+### 155. Refractive surprise analyser: cataract (IOL) and LASIK/PRK/SMILE (owner, 2 Dec 2026). QUEUED
+- 154 follow-up: "Enhanced monofocal" in the IOL vision simulator relabelled "Advanced (enhanced) monofocal lens" (option, description and page table).
+- New blog calculator refractive-surprise-analyser-cataract-lasik-prk.html (tools/batchl.py, content work/e1-postop.html with tk-css; uses js/iol-formulas.js; hubs lens and cornea; registered L,C / K,A; PO). Two tabs.
+- IOL tab: prediction error for the lens actually implanted (SRK/T, Holladay 1, Hoffer Q, Haigis, SRK II, or the printout prediction), same lens with the other formulas (+ Wang–Koch row for long eyes), back-solved A-constant and the power that would have hit the target, axial length or K error that would explain the miss, pattern causes (wrong lens for errors of 1.5 D or more, previous myopic/hyperopic LASIK, RK, sulcus without power reduction, capsular block, CME, early refraction, K change). Astigmatism by vectors: keratometry + 0.30 D ATR posterior cornea (Koch 2012 average) + SIA − toric at corneal plane (ratio 0.69 default), against the refraction at the corneal plane; verdict "toric indicated" (expected 1.0 D or more; 0.75 borderline) with the toric size that would have been usual; for toric lenses, best fit of rotation (direction and degrees) or toric power scale; double-angle plot. Fixes: exchange power (if SE off by 0.75 D or more), piggyback rule, laser, toric rotation (links to the exchange/piggyback and toric rotation calculators), glasses.
+- LASIK/PRK/SMILE tab: attempted vs achieved SE and %, Alpins vectors (TIA, SIA, difference vector, correction index, angle of error), Munnerlyn depth estimate (SMILE + 15 µm), residual bed/stroma and PTA now and after an enhancement. Causes: too early (PRK 3 months, others 1), regression (high correction, small zone, epithelial thickening from post-op pachymetry), ectasia (myopic drift with topography change, rising cylinder or risky tissue numbers: no enhancement), nuclear sclerosis, pseudomyopia, over-minused manifest (cycloplegic), age response, early PRK overshoot, steroids/PISK, interface haze, dry eye, axis error (about 90° = plus/minus transposition), cylinder under/over-correction, decentration. Enhancement advice by procedure (flap lift or PRK on flap; repeat PRK with MMC; PRK on cap or CIRCLE after SMILE) with RSB ≥300 µm and PTA ≤40% checks.
+- Six worked examples (hyperopic surprise, rotated toric, no toric; myopic regression, axis error, overcorrection). Rotation maths checked by hand (19° anticlockwise fits the example). Teaching tables of causes for both.
+- Links (tools/surprise_links.py, idempotent): notes p#ps-ptr on the exchange/piggyback, toric rotation, second-eye, post-refractive IOL, refractive surgery calculator and refractive-surgery-residents pages; first tile in the IOL group of eye-calculators.html; first item in the IOL calculator's "More IOL tools" strip. Dashboard 799 (sidebar counts updated on 800 pages).
+- Checks: broken links 0, us-spelling 21, JSON-LD clean, no JS errors, desktop and 390 px.
+
+### Delivery 2 Dec 2026: sadbhaav-ALL-2026-12-02-FINAL-12.zip
+- All changes after FINAL-10 (entries 152–155); replaces FINAL-11. 1-pages.zip: 998 root files (2 new pages: iol-vision-simulator.html, refractive-surprise-analyser-cataract-lasik-prk.html; sitemap; _NEW-PAGES.txt). 3-css-js-data.zip: book-carousel.js, js/amazon-store.js, js/iol-vision-sim.js (new), js/site-extras.js, site-search/search-index.json. No images. After the owner confirms the upload, refresh base/ to the working copy.
+
+### Planned for next week (owner, 2 Dec 2026; from the madhavinetralaya.com review)
+- "My Surgery Plan" builder (EN/GU/HI): surgery date and toggles (both eyes, premium lens, GA, diabetes) give a dated plan of drops (weekly taper), bathing, check-ups and second eye; tick off, WhatsApp share, .ics calendar, print; stored only in the browser. Other procedures too (injection, YAG, pterygium, LASIK/ICL). Needs from the owner: his post-cataract drop regimen and taper, check-up days, bathing/hair-wash advice, gap before the second eye, list of procedures.
+- On the same page: surgery-day walkthrough and a medicines check (blood thinners, tamsulosin/prostate, diabetes, BP, heart).
+- "Our equipment, explained" page: needs the owner's list of machines.
+- "Rate your visit" Google review button (link https://g.page/SadbhaavEyeDentalClinic?share is only on 404.html now): owner to decide (NMC review pending).
+- Not to copy: AI chat assistant (needs a server; medical-advice risk), "best eye doctor"/city-comparison pages (comparative claims), their cost page (ours is fuller).
+
+### 156. Menu fix on eyedepartment.html (owner, 2 Dec 2026, after uploading FINAL-12)
+- ivs_links.py had inserted the IOL Vision Simulator link as a bare <li> after the Eye dropdown, so it showed in the navbar. Removed; the link now sits in the "Explore our eye services" paragraph. Script fixed. Sent as sadbhaav-fix-2026-12-02-eyedepartment.zip. Owner has uploaded FINAL-12, so base/ refreshed to the working copy (baseline = FINAL-12 + this fix).
+
+### 157. IOL Vision Simulator card in the sidebar of all eye clinic pages (owner, 2 Dec 2026)
+- tools/ivs_sidebar.py (idempotent): card "See what a new lens changes" with a small original three-strip icon, text and button, placed right after the WhatsApp card at the top of the sidebar on 70 eye pages (53 English, 16 Gujarati, 1 Hindi; Gujarati/Hindi text says the simulator is in English). Dental pages, 404 and the simulator page excluded. Text colours set with !important (the theme forces white headings in .cr-side-card). Gujarati and Hindi card text to be read by a native speaker.
+- Sent as sadbhaav-2026-12-02-simulator-sidebar.zip (70 pages). base/ refreshed after packing.
+
+### 158. Softer, more natural night halos in the IOL vision simulator (owner, 2 Dec 2026)
+- Halos are drawn on their own layer as soft rings (radial-gradient bands) with a faint blue/orange colour fringe, much lower intensity (trifocal rings 0.13 and 0.085; bifocal 0.18; diffractive EDOF 0.06), then blurred 1.3 px and added with "lighter". Every light keeps a bright core and normal bloom; cataract starbursts fade along their length. js/iol-vision-sim.js?v=20261202b (iol-vision-simulator.html; build_ivs.py updated).
+- Owner asked about using a real photo like madhavinetralaya.com: their image cannot be used (copyright). Option for later: owner's own day and night photos from the driver's seat (phone held at eye level, dashboard and a phone in view); I would mark far/middle/near regions by hand. Not started.
+- Sent as sadbhaav-2026-12-02-softer-halos.zip (page + js file, loose). base/ refreshed.
+
+## Still open
+- **Google Play Books:** owner will bring Google Play editions of both the Indian and international books soon (OKAT etc. would need to leave KDP Select first). When live, add "Google Play" buttons on the book pages for India readers.
+- **Next delivery:** only files changed after FINAL-10 (1 Dec 2026), in a new zip when the owner asks.
+- Optional ideas offered with the 12 pages: printable leaflets and Gujarati/Hindi versions of the new patient pages; eye bank numbers on eyedonation.html still to be confirmed by the owner.
+- **Suggestions given to the owner (23 Nov):** resubmit sitemap and request indexing for the five book pages in Search Console; add website links to the Amazon book descriptions in KDP; optional weekly "case of the week" on the blog home; patient-friendly rewrite of the remaining clinic pages.
+- **Allied eye-care DECODED series (owner, 25 Nov 2026):** books for technician, nursing, orthoptics, dispensing, ocularistry, eye banking, imaging, low vision and support roles are being written in a separate project. The owner will hand them over here in a few weeks, after his review, for marketing on the site (book pages, links from the matching study course hubs and career guides, affiliate tags). Add each book only once it is live with its ASIN; no "coming soon" text before then.
+- **Practical Eye Care series (8 books):** owner will publish in about a month. Add each only when live with its ASIN; no "coming soon" text before then.
+- **FAICO Decoded series:** books ready, not published; owner will do this later. Add each book only once live, with its ASIN.
+- **Four books:** owner to correct OphthalMIND 4.25 and 15.1/15.10 in the next Kindle revision.
+- **GIC:** Gujarati/Hindi band text translation if wanted; native-speaker check of the GIC sentence on cataractpackages.html.
+- **Patient-friendly text, possible next pages:** glaucoma-treatment, retina-treatment, diabetic-retinopathy-treatment, squint-treatment, oculoplasty-treatment, neuro-ophthalmology, dry-eye-treatment.
+- Offered, not done: "practicing" → "practising" in the author box on about 499 pages.
+- Possible future book suggested: "Ophthalmology for UKMLA and USMLE" for medical students.
+- Suggested to the owner: set country-specific Kindle prices in KDP for US, UK and Canada.
+- Owner plans Kindle books later (Landmark Trials, OSCE with drawings, Instruments Atlas).
+- Owner to click-test the external tool links on eye-calculators.html, the Amazon search links, and the IOL calculator with a few real (anonymised) biometry printouts.
+- MVU (item 11): waiting for the owner's topic list. Allied books for nursing and other fields: owner will send in a few weeks (see entry 130 for the sidebar mapping).
+- Owner to check the paediatric IOL box wording and the "Our view" text on the femto page.
+- Older items from the handover still apply: NMC advertising guideline review, native-speaker checks (Gujarati, French, Portuguese, Swahili), Search Console "Validate fix", Diagnostics Lab corrections, disability calculator check.
+
+## Session 7 Dec 2026 (new baseline: owner's zip sadbhaav-website-2026-12-07-no-images.zip)
+
+### 159. Review fixes (owner, 7 Dec 2026). QUEUED
+- refractive-surprise-analyser-cataract-lasik-prk.html: site-extras.js and book-carousel.js tags ?v=20261106 → ?v=20261201 (the only page left on the old tags, so it missed the Kindle switch).
+- "practicing" → "practising" on all 499 pages (author box on 497, Dr Dhara Patel's line); "practiced" → "practised" twice on nobelprize.html. Owner chose British spelling on all pages here, US-aimed pages included. us-spelling stays 21.
+- Owner: ignore the "Best Ophthalmology Blog" title for now.
+
+### 160. From Autorefraction to Prescription (owner sent the epub, cover and KDP text, ASIN B0HL984HVR, 7 Dec 2026). QUEUED
+- Book 1 of the series "Practical Eye Care: From Machine to Decision". Add later volumes only when live with their ASIN.
+- New book page from-autorefraction-to-prescription.html (tools/build_arp.py, built from eye-nurse-decoded.html; text in work/arp-body.html, written from the book's contents and description): why this book, 10 chapters, who it is for, free tools on this site (#free-tools), Kindle India note, Book JSON-LD (ASIN, series, en-GB). Audience POTA. Images from the owner's cover (work/arp-cover-source.jpg): images/from-autorefraction-to-prescription-cover.jpg (600×960), -thumb.jpg (200×320), from-autorefraction-to-prescription.jpg (1200×630 share image). books.json entry after OptomDecoded (category Optometrists, featured).
+- tools/arp_common.py + arp_pages.py (idempotent): body promo (.arp-promo, after the existing book promo or before the cite box) on 47 refraction, optometry, practitioner and simulator pages (list TARGETS in arp_common.py); sidebar card (.sidebar-arp) first among the book cards on 41 of them (not on the 6 allied A pages, whose sidebar stays OphthTech only); author line and footer book list where Eye Nurse Decoded is listed; mykindlebooks promo (#from-autorefraction-to-prescription), dr-dhaval-patel books row and list, blog home note #arp-note. audience_books.py now re-applies ARP.market so the card survives a re-run.
+- Registered (register.py NEW: X,Z / Q,H / POTA; dashboard 800), sitemap (lastmod 2026-12-07), search index, opticslectures index (hub_index_sync).
+- Checks: broken links 0, sitemap 0, us-spelling 21, JSON-LD clean, no JS errors on the book page and sample pages at 1280 and 390 px (no sideways scroll).
+
+### 161. Amazon tags written into 9 OptomDecoded links (owner approved, 7 Dec 2026). QUEUED
+- nbeo-study-plan-on-a-budget, near-point-accommodation-convergence-npa-npc, uk-optometry-osce-guide: amazon.com/.co.uk/.ca links for B0HSMNPPMD now carry the US, UK and Canada tags in the HTML (amazon-store.js had been adding them only at load). No untagged amazon.in/.com/.co.uk/.ca links left in hrefs.
+- _config.yml now also excludes script.sh, readme.txt, prepros-6.config and scss/ (owner approved, 7 Dec 2026): they stay in the repo but are not published.
+
+### 162. Font Awesome kit replaced by self-hosted Font Awesome Free 6.7.2 (owner: kit pageview-limit emails; approved 7 Dec 2026). QUEUED
+- New folder fontawesome/ (css/all.min.css, css/v4-shims.min.css, webfonts/*.woff2 and .ttf, LICENSE.txt), from the npm package @fortawesome/fontawesome-free 6.7.2.
+- On all 997 pages the kit script (kit.fontawesome.com/8d5cac4b15.js) is replaced by two local stylesheet links (?v=20261207); the extra Font Awesome 4.7 CDN link on iol-a-constant-reference.html removed. v4-shims keeps the old names (fa fa-clock-o, fa-lightbulb-o, fa-pencil-square-o ...).
+- Tested: all 93 prefix + icon combinations used on the site render (no missing glyphs, no 404s); no JS errors on sample pages; checks at baseline. Owner can delete the kit in his Font Awesome account after upload.
+
+### 163. OKAP pages: additions after reviewing the AAO OKAP and Board Review Presentations page (owner approved all four, 7 Dec 2026). QUEUED
+- AAO page = free topic slide decks by Dr Steven Flynn + a resident-made Anki deck; linked only, nothing copied (AAO terms forbid reproduction).
+- tools/okap_aao.py (idempotent, US spelling): "Free outside resources worth using" box (.okap-free: Flynn decks, Anki deck on the Resident Knowledge Exchange, AAO OKAP and Board Exam Resources) on okap-study-plan, abo-written-qualifying-exam-study-plan and okap-mock-test; "Free on this site" column (2–4 own pages per BCSC section) in the OKAP plan's section table; PGY-1 row in "Adjust the plan to your year" (first six months page); Key sources made clickable (AAO OKAP exam page, OKAP and Board Exam Resources, abop.org); okap-mock-test pointer to the study plan (p.okap-ptr).
+- Checks: broken links 0, us-spelling 21, no JS errors, 390 px fits.
+
+### 164. Printable consent forms in English, Gujarati and Hindi (owner, 7 Dec 2026, from the DOS consent manual "Consent Forms in Ophthalmic Practice"). QUEUED
+- New clinic pages consent-forms.html, consent-forms-gujarati.html, consent-forms-hindi.html (tools/build_consents.py; text in work/consent/en.py, gu.py, hi.py). Templates: chemical-eye-injury-first-aid / screens-gaming-eyes-gujarati / myopia-children-hindi.
+- 21 procedures chosen from the DOS list (cataract + IOL, paediatric cataract, YAG, trabeculectomy, LPI, SLT/ALT, intravitreal injection, retinal laser, FFA/ICG, VR surgery, keratoplasty, pterygium, LASIK, PRK, phakic IOL, ptosis, entropion/ectropion, probing, DCR, squint, EUA). The DOS manual was used as a checklist of procedures and risk topics only; all wording is new. Screen-only source line credits DOS; not printed.
+- Each page: procedure dropdown (grouped), patient name, age, sex, ID, eye, date (today), doctor (suggests Dr. Dhaval Patel), diagnosis and patient-specific risks; live preview; print button copies the sheet into #cf-print and prints only that (A4, 10 mm margins). URL hash selects a procedure (e.g. consent-forms.html#yag).
+- Sheet: clinic header, patient table, about, anaesthesia (by type), what it can and cannot do, risks (2 columns), other options, specific risks, 7-point consent, signature boxes (patient/guardian, witness, doctor declaration).
+- Tested: all 63 consents (21 × 3 languages) print on exactly one A4 page with long names and a filled specific-risks box; no JS errors; 390 px fits.
+- Linked from patient-leaflets.html (p.cf-ptr); sitemap; search index. Gujarati and Hindi to be checked by a native speaker; owner to review clinical wording before use.
+- Practitioner links (owner, 7 Dec 2026): tile "One-page consent forms" on for-practising-ophthalmologists (after ICD codes), desk-reference (after Informed consent) and clinic-print-tools (after the consent form generator); pointer p.cf-ptr after the lead on informed-consent-eye-surgery-practice, eye-surgery-consent-form-generator, starting-private-eye-practice-india, medico-legal-basics-eye-surgeons and (before the cite box) medical-certificates-eye-practice. Labelled "(patient page)". tools/consent_links.py.
+
+### 165. "Practise hands-on" interlinking by audience (owner, 7 Dec 2026: "if I want to practise OCT I have to find where it is"). QUEUED
+- tools/practice_links.py (idempotent; tool list T, audience groups GROUPS/SIDE): 
+  - Sidebar box .rs-practice ("Practise hands-on", 6–8 links) right after "Start exploring" on all 801 blog pages, chosen by the page's audience: doctors/residents (Diagnostics Lab, OCT, fields, OPD sim, surgery sim, IOL calculator, biometry practice, retinoscopy); optometry (retinoscopy, subjective refraction, focimeter, cover test, OPD, OCT, fields, optometry mocks); allied (retinoscopy, focimeter, applanation, OPD, OCT, biometry, technician mocks); MBBS (direct ophthalmoscopy, RAPD, OPD, spotters, MBBS mocks, OSCE). A page never links to itself.
+  - Tile section #practise (.practise-hub) near the top of for-pg-residents, for-practising-ophthalmologists, optometry, allied-eye-care, medical-students and the blog home, grouped by task (read tests, examine, operate, calculate the IOL, test yourself; tailored per audience).
+- Checks: broken links 0, us-spelling 21; desktop and 390 px.
+
+### 166. The Eye Doctor's Quick Guides: patient books (owner, 7 Dec 2026). QUEUED
+- Book 1 Kids, Screens & Short-Sightedness (ASIN B0HV3KY8SS), Book 2 Cataract Surgery (ASIN B0HV3GP315). tools/build_quickguides.py (idempotent; strips and re-inserts its own blocks, marked `<!--/qg-->` and `sidebar-qg`).
+- Owner: promotion only, no page of their own and no footer link. A first version had a series page (eye-doctors-quick-guides.html) and a sitewide "Books for Patients" footer link; both are removed again by the script (page, share images, footer and author-line links, sitemap and search entries).
+- Images: images/kids-screens-short-sightedness-{cover,thumb}.jpg, images/cataract-surgery-quick-guide-{cover,thumb}.jpg. Sources in _dev/work/quickguides/.
+- Book box (dark .book-promo .qg-promo; GU/HI text says the book is in English; cover and buttons go to Amazon with tags; "More books by Dr Patel" goes to mykindlebooks.html#quick-guides) on 35 patient pages: cataract (cataract-surgery, -faq, -packages, cataractpackages, after-cataract-surgery-care, iol-types-guide, blurred-vision-after-cataract-surgery, iol-vision-simulator, femto-laser-cataract-surgery-worth-it, caring-for-parent-after-eye-surgery[-gujarati/-hindi], eye-drop-timetable, cataractgujarati, cataract-hindi, after-cataract-hindi); children (myopia, atropinemyopia[gujarati], red-light-therapy-myopia-children/-gujarati/-hindi, childrens-first-glasses, child-eye-test-age-guide, pediatric-eye-checkup, screens-children-family-plan, myopia-control-2026, eye-care-for-gamers-esports-digital-eye-strain, myopia-children-hindi, screens-gaming-eyes-gujarati/-hindi, tvwatchgujarati); both books on patient-leaflets, patientzone, eye-health-guides-for-patients. Sidebar card (to Amazon) on the blog-theme ones. amazon-store.js added where missing.
+- My Books: series box #quick-guides; books.json: 2 entries at the top of "Patients" (featured); dr-dhaval-patel.html patient book list (with Amazon links).
+- Owner fixes the Cataract Surgery KDP disclaimer himself. Gujarati and Hindi box text needs a native-speaker read.
+- Checks: broken links 0, us-spelling 21, JSON-LD clean, no JS errors, desktop and 390 px.
+
+### 167. "See your glasses power": patient vision simulator (owner, 7 Dec 2026: "one and only on our site"). QUEUED
+- New clinic page glasses-power-vision-simulator.html (tools/build_pvs.py, from the chemical-injury leaflet template; FAQPage JSON-LD) and engine js/power-vision-sim.js?v=20261207c (drawn scenes, no images, no network).
+- Inputs: SPH/CYL/AXIS for each eye (left copies right until changed), age, reading distance (33/40/50/65 cm), light (day/dim), reading sample language (English: Tagore, Gitanjali 35; Gujarati: Narsinh Mehta, Vaishnav Jan To; Hindi: Kabir dohas; all public domain). Look with both eyes / right / left. Wearing: none, distance glasses, reading glasses, bifocal/progressive (the last two from age 40, add by age).
+- Optics: age-based accommodation (Hofstetter minimum, floor 0.5 D), meridional blur along the cylinder axis (elliptical Gaussian, rotated), blur x1.5 in dim light, binocular = clearer eye. Outputs: blurred road scene and reading page with a drag slider to compare with clear vision, a plain-language explanation (myopia, hypermetropia, astigmatism, presbyopia, anisometropia with amblyopia note for children, natural monovision), approximate Snellen, and an "In focus" bar showing the range of distances that look sharp.
+- Linked (p.pvs-ptr) from how-to-read-glasses-prescription, myopia, childrens-first-glasses, night-blur-sudden-glasses-number-change, child-eye-test-age-guide, presbyopia-eye-drops, lasik-treatment, iol-vision-simulator, patient-leaflets, eye-health-guides-for-patients, screens-children-family-plan; card on patientzone; sitemap + search.
+- Checks: broken links 0, us-spelling 21, no JS errors, desktop and 390 px.
+
+### 168. Goldmann three-mirror lens simulator (owner, 7 Dec 2026: "Goldmann 3 mirror test tool in OPD exam tools"). QUEUED
+- New module CLINSIM.threemirror (_dev/work/c-threemirror.js), assembled into js/clinicsim.js by the new tools/build_clinicsim.py (same output as build_sims.py for the older modules; the new page loads clinicsim.js?v=20261207, other pages unchanged).
+- New page three-mirror-goldmann-lens-simulator.html (tools/build_threemirror.py, from the 90D/20D fundus simulator page; POTA; registered in the dashboard via bk/register.py, so the sidebar page counts moved to 801).
+- Simulator: a right eye drawn as an upright map with ora, pars plana, vortex ampullae, long ciliary nerves and the angle (iris to cornea). Rotate the lens (drag, slider, arrows); the central lens (upright posterior pole) and the 73°, 67° and 59° mirrors each show the opposite side, flipped along the mirror's line; a map shows what each mirror covers. 10 cases with a find-it task and MCQs: horseshoe tear, lattice, dialysis + angle recession, pars planitis snowbank, PDR NVE/PRP planning, NVA after CRVO, retinoschisis, RRD with Lincoff, angle foreign body, PAS. Plus an 8-question "Mirror rules" drill. Page: key points, lens table, technique, mistakes, flip cards, sources.
+- Links: pointer p.tm-ptr on fundus 90D/20D simulator, gonioscopy-grading(-practice), indirect-ophthalmoscopy-scleral-depression, ophthalmic-examination-lenses, slitlamplaserlens, slit-lamp-examination-technique, opd-simulator; tile on diagnostics-lab; list item on surgery-simulator; "tml" in practice_links.py (Examine groups on the doctor and optometry hubs); sitemap + search.
+- Checks: broken links 0, us-spelling 21, JSON-LD clean, no JS errors, desktop and 390 px; all 11 finds reachable.
+
+### 169. Retinal laser simulator expanded to 7 cases (owner, 7 Dec 2026: "PRP and retinal laser barrage practice tool pages"). QUEUED
+- The PRP and barrage simulator already existed (retinal-laser-prp-barrage-simulator.html, SURGSIM.prp, 3 cases). Same URL, now retitled "Retinal Laser Simulator: PRP, Barrage, Demarcation and Focal Macular Laser Practice".
+- _dev/work/m-laser.js M.prp: 4 new cases. Sectoral PRP for an ischaemic superotemporal BRVO with NVE (flame haemorrhages, cotton wool spots, dilated vein; penalises crossing the raphe or going nasal). PRP fill-in (old pigmented scars inferiorly; penalises re-treating scars). Demarcation laser round a shallow localised detachment reaching the ora (line on attached retina, 20 sectors round the back and sides; burns on detached retina fail). Focal macular laser for centre-sparing CSMO (macular view, 12 leaking microaneurysms in an exudate ring and one inside 500 µm that must be left; 50/100/200 µm; hot above 1.15 x ideal).
+- New tools/build_surgsim.py assembles js/surgsim.js from _dev/work (verified byte-identical to the previous build before the change). surgsim.js?v=20261207 on all 28 pages that load it.
+- tools/build_retlaser.py (idempotent): page title, meta, key points, how to use, what it teaches, mistakes, flip cards, 3 more key sources (BVOS 1986, ETDRS report 1, DRCR.net 2007), dateModified and sitemap lastmod 2026-12-07; title in retina hub index, search index and batchf.py; surgery-simulator tile text; pointer p.rl-ptr on 11 pages (lasers, lasers-in-ophthalmology-made-easy, lasercomplications, retinal-vein-occlusion, landmark-trials-retinal-vein-occlusion, dme-oct-biomarkers, retinal-detachment-surgery-guide, practical-exam-case-retinal-detachment, slitlamplaserlens, three-mirror simulator, YAG/LPI/SLT simulator).
+- Checks: broken links 0, JSON-LD clean, no JS errors, desktop and 390 px; good and bad plays of each new case graded as expected. us-spelling 23 (was 21): the 2 new hits are the original US spellings inside the cited paper titles.
+- Owner: clinical review of the new case thresholds and wording.
+
+### 170. Seven new procedure practice tools (owner, 7 Dec 2026: "if you can build all, go for all"). QUEUED
+- New SURGSIM modules in _dev/work: m-pq.js (shared case engine: question stages plus hands-on canvas stages, answer order shuffled per case, retry per step), m-block.js, m-rop.js, m-cfb.js, m-endo.js, m-cyclo.js, m-ahmed.js, m-rgp.js; added to tools/build_surgsim.py; js/surgsim.js?v=20261207.
+- New pages (tools/build_procsims.py, idempotent, built from the retinal laser simulator page; key points, how to use, technique, mistakes, flip cards, key sources, related posts, audience line, hub breadcrumb):
+  - ocular-anaesthesia-block-simulator.html (PO, Lens & Cataract): front view entry site + side view of the orbit (globe, cone, optic nerve); needle type, first pass, upward angle, depth, volume; perforation, optic nerve, apex, intraconal vs extraconal, sub-Tenon's arc. 5 cases incl. AL 29.5 staphyloma, warfarin, retrobulbar with brainstem anaesthesia question.
+  - rop-laser-treatment-simulator.html (PO, Paediatric): ETROP type 1/2 decisions; drag-to-laser on a fundus map; coverage of avascular retina (skip areas), ridge and posterior burns, power. 4 cases incl. A-ROP (anti-VEGF).
+  - corneal-foreign-body-removal-simulator.html (POT, Ocular Trauma): instrument, needle angle and bevel; burr rust ring (healthy cornea touched counted; central case accepts a remnant); Seidel-positive and subtarsal cases.
+  - endophthalmitis-tap-and-inject-simulator.html (PO, Retina): EVS decisions; vancomycin 1 mg/0.1 ml and ceftazidime 2 mg/0.1 ml dilution steps; tap site 3.5/4 mm, quadrant, needle, volume; bleb case.
+  - cyclodiode-laser-simulator.html (PO, Glaucoma): G-probe applications around the limbus, power/duration, pops (reduce 250 mW), extent, 3/9 o'clock sparing; 3 cases.
+  - ahmed-valve-glaucoma-drainage-device-simulator.html (PO, Glaucoma): plate quadrant and distance between the recti; priming; tube entry, angle, length and bevel on an angle cross-section; sulcus tube after PK.
+  - rgp-contact-lens-fitting-simulator.html (POT, Cornea): live fluorescein pattern from the BOZR (sag model with edge lift); spherical, with-the-rule and keratoconus cases; tear lens power.
+- Registered in the dashboard (bk/register.py; sidebar counts now 808), search index, sitemap (lastmod 2026-12-07); hub indexes synced with hub_index_sync.py (this also added the three-mirror simulator to the retina and glaucoma hub indexes).
+- Surgery-simulator tiles (cataract, retina and lasers, cornea/glaucoma sections). Pointers (p.pq-ptr-<module>) on 29 pages, e.g. ocular-anaesthesia, rop, endophthalmitis-guide, ophthalmic-emergencies, glaucoma-drug-delivery-migs, contact-lens-calculator, keratoconus.
+- Checks: broken links 0, JSON-LD clean, no JS errors, desktop and 390 px; every hands-on stage driven with good and bad attempts in Playwright. us-spelling 24: the new hit is "anesthesia" inside the cited Stevens 1992 paper title.
+- Owner: clinical review of the thresholds, doses and wording (blocks, ROP, endophthalmitis doses especially).
+
+### 171. One page for all simulators, linked from every sidebar (owner, 7 Dec 2026: "simulators in side bar which leads to simulator page ... from vision to final treatments"). QUEUED
+- New page eye-simulators.html (tools/build_simhub.py, idempotent, from the surgery-simulator page; POTA; General & Miscellaneous breadcrumb): all 73 simulators and practice tools in clinical order: see what the patient sees, refraction and contact lenses, examination, investigations, IOL choice, lasers and injections, clinic procedures and emergencies, then surgery by subspecialty; "More ways to practise" links. The script asserts that every *simulator*.html page is listed, so a future simulator cannot be missed.
+- Sidebar: an "All simulators" tile (first, full width) in "Start exploring" on every blog page (810 pages).
+- surgery-simulator.html: key point now says 37 simulators; a note links to the new page.
+- Registered in the dashboard (809 pages), search index, sitemap (priority 0.9). Search index: removed " | RPC Rounds" / " | Sadbhaav ..." suffixes from 97 titles so results read cleanly.
+- Checks: broken links 0, JSON-LD clean, no JS errors, desktop and 390 px.
+- Follow-up (owner: "that hub also includes simulators for students and doctors"): eye-simulators.html now opens with a line saying who each part is for, and a "Most used by learners" section of 12 tiles (visual fields, OCT, rhexis, phaco fluidics, nucleus, YAG/LPI/SLT, retinal laser, slit lamp, retinoscopy, 90D/20D, biometry, intravitreal injection) before the full list. The patient section is labelled "(for patients)".
+
+## 172. Practical Eye Care books 2 to 5 placed by content (Amazon only)
+- From Printout to Diagnosis (B0HMRSBGJV, OCT), From Biometry to the Right IOL (B0GX33VX5M), From Grey Scale to Decision (B0HQYYPLZY, visual fields), From Corneal Map to Decision (B0HSP6FG1P, topography). Placement chosen from each epub's chapter list.
+- Book box (cover, blurb, 5 Amazon stores, "The whole series") on 54 matching practitioner pages and tools; sidebar card on blog-theme ones. Series box on My Books (#practical-eye-care), Diagnostics lab, and Simulators hub. Author page list, book carousel (books.json, Optometrists, featured).
+- No separate pages or footer links. Covers: images/<slug>-cover.jpg and -thumb.jpg.
+- Script: _dev/tools/build_pec.py (idempotent). Checks at baseline.
+
+## 173. "−" and "+" step buttons on every simulator slider
+- Owner: on the Goldmann tonometer dial "placing + and - on either end of bar so that user can precisely do +/- thing", and the same on every similar bar.
+- New shared js/range-steps.js: wraps every input type=range with a − button before and a + button after. One tap moves one step of the slider's own step size (Goldmann dial 0.5 mmHg, PRP power 10 mW, YAG energy 0.1 mJ, retinoscopy lenses 0.25 D/0.25 D, etc.). Hold repeats; Enter/Space work on the focused button; the slider keeps its arrow keys. Fires input/change so each simulator updates. Buttons grey out at min/max. Picks up sliders created later (new steps, new cases).
+- Skipped: the three-mirror lens rotation slider (it already has ⟲/⟳ step buttons) and the drag-to-compare splitters in the glasses power simulator. Opt out with class no-steps or data-steps="off".
+- Loaded on the 53 pages that run clinicsim, surgsim or the retinoscopy simulator: _dev/tools/add_range_steps.py (idempotent; re-run after adding a simulator page).
+- Tested: Goldmann dial by click, hold and keyboard; all 53 pages at 1280 and 390 px, no JS errors, no sideways scroll.
+
+## 174. Cashless Help Desk for eye hospitals (insurer and TPA forms, emails, helplines)
+- Owner: one page with all cashless pre-auth and claim forms, each company's cashless email, plus other needs; company list = his GIC account list (names only; no representatives, personal emails or onboarding status published).
+- New page cashless-help-desk-insurance-forms-india.html (for practising ophthalmologists and allied/insurance desk): 43 companies (32 insurers incl. 4 public sector, 11 TPAs), current names, duplicates merged (Bajaj Allianz→Bajaj General, Future Generali→Generali Central, Reliance→IndusInd General, Hizuno→Zuno, Safeway→Health Assist, PHS=Paramount).
+- Each card: pre-auth and claim form PDFs and/or official forms page, published cashless/claims email with Copy, helpline (tel links), and the official source of the contact. Contacts found for 35 of 43; others say so. Search plus Insurers/TPAs filter.
+- Cashless email builder (client-side only, nothing stored or sent): fills To with the company's address, makes subject and body, ticks documents; copy buttons and mailto.
+- IRDAI standard forms, 1-hour/3-hour rules (Master Circular 29 May 2024), cataract/eye checklist and deductions.
+- 9 rows lack an official PDF: they point to the IRDAI standard form until the owner adds images/cashless/<key>-preauth.pdf / -claim.pdf (list: _dev/work/cashless/pdfs-to-add.txt); re-run _dev/tools/build_cashless.py.
+- Data: _dev/work/cashless/links.txt and contacts.txt. Linked from cashless-facilities.html (doctors' note), starting-private-eye-practice-india.html, for-practising-ophthalmologists.html and allied-eye-care.html tiles; registered (dashboard, search, sitemap).
+- Checks clean; tested search, filter, builder and copy at 1280 and 390 px.
+
+## 175. Cashless forms hosted on the site (images/cashless/)
+- Owner: host all cashless forms locally with a link to the latest copy at the source; supply the PDFs in an images folder.
+- Cloud egress blocks insurer/TPA/KR hosts, so the 71-form download ran on the owner's Mac (Remote Control): 69 downloaded to ~/Downloads/sadbhaav-cashless/images/cashless/ (+ images-cashless.zip, report.txt). Official source first, KR copy as fallback.
+- Not obtained: irdai-standard-preauth.pdf (irdai.gov.in SSL failure), indusind-claim-b.pdf (official link gone, no copy).
+- Downloaded but NOT linked (wrong form): zk-preauth.pdf (FHPL form), star-claim.pdf (records consent letter, not claim form), volo-claim.pdf (page from a policy wording). Several others are the plain IRDAI standard form (acko, fhpl, medsave, ericson, volo preauth; digit and oriental claim): kept, as insurers accept the standard form.
+- Page: 66 forms now download the local copy (download attribute) with a small "latest" link to the official source where one exists (38). List in _dev/work/cashless/hosted.txt; re-run _dev/tools/build_cashless.py after changes.
+
+## 176. Cashless Help Desk: "Hard copy" field on every card
+- Owner: some companies want couriered hard copies, others accept soft copies; add Yes/No and courier address.
+- Each card now has a Hard copy line: "Soft copy accepted" (Care, Aditya Birla, Go Digit, SBI General), "Originals asked" (HDFC ERGO, Zurich Kotak), or "Not confirmed" for the other 37 where the official site does not say. Addresses shown only where an official page gives one, flagged "confirm before posting" (SBI health office, HDFC address on claim form). Source linked per line.
+- Data: _dev/work/cashless/hardcopy.txt (key|no/originals|detail|address|source); add rows as the owner confirms with companies, then re-run build_cashless.py.
+
+## 177. Cashless Help Desk: six more tools (owner: "all of them")
+- Section menu (sticky chips) to jump between parts.
+- Discharge and enhancement email builder (mode toggle; approved/final/revised amounts; enhancement reasons; documents; To filled from the company's published email; mailto; nothing stored).
+- Replies to 8 common insurer queries (premium/toric IOL, OCT before anti-VEGF, day care without 24 h, VA justification, biometry, PED duration, second eye, deductions), each with Copy.
+- Package rates: indicative, explains hospital agreements/policy sub-limits/co-pay; CGHS table from the older schedule (Jaipur list, 1 Feb 2024) clearly marked superseded on 13 Oct 2025 with the revision rules (OM 3 Oct 2025: X-city semi-private base, Y −10%, Z −20%, non-NABH −15%); PM-JAY note (41 ophthalmology packages, pre-auth mandatory, IOL barcode).
+- Day care definition (IRDAI standard), proportionate deduction exceptions, co-pay, sub-limits, waiting periods, non-payable items, documents collected from hospital (master circular 2024).
+- Grievance path: written reasons → insurer GRO → Bima Bharosa → Insurance Ombudsman (30 days no reply, within 1 year, up to Rs 50 lakh, free; cioins.co.in) → consumer commission.
+- Printable one-page claim file cover sheet (fields + 18-item checklist; prints only the sheet, tested to 1 A4 page).
+- Logic in _dev/tools/cashless_extra.py, imported by build_cashless.py. Checks clean; 1280/390 no overflow, no JS errors.
+- To verify with official CGHS site when reachable: current (Oct 2025) eye procedure rates.
+
+## 178. Cashless Help Desk: "A lighter note: dating or marriage?"
+- Owner idea: reimbursement is like dating, cashless like marriage with the insurer; light-hearted, professional, not insulting practitioners or insurers.
+- New section #lighter (and menu chip): 8-row comparison table, 6 "tips for a happy marriage" coping tips, closing line of respect for all parties. In _dev/tools/cashless_extra.py (lighter()). Checks clean; 1280/390 fine.

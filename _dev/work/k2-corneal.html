@@ -1,0 +1,57 @@
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul>
+<li>Screen first: tomography and topography decide more than any number. An abnormal cornea rules out LASIK, PRK, SMILE and SILK.</li>
+<li>Ablation depth roughly equals the correction × optical zone² ÷ 3 (Munnerlyn); real lasers differ.</li>
+<li>LASIK limits: residual stromal bed of at least about 300 µm, and percent tissue altered (flap + ablation ÷ thickness) under 40%.</li>
+<li>Very high myopia, thin corneas or suspicious tomography: think phakic IOL or surface ablation instead.</li></ul></div>
+<p class="lead">Enter an eye’s refraction and corneal thickness to see the tissue each procedure would remove and leave behind, the main ectasia risk numbers, and which options make sense.</p>
+<div class="tk" id="cr">
+<div class="tk-card"><p class="tk-h">1. Patient</p><div class="tk-grid">
+<div><label for="crAge">Age (years)</label><input id="crAge" type="number" value="26"></div>
+<div><label for="crS">Sphere (D)</label><input id="crS" type="number" step="0.25" value="-5.00"></div>
+<div><label for="crC">Cylinder (D, minus)</label><input id="crC" type="number" step="0.25" value="-0.75"></div>
+<div><label for="crCCT">Thinnest / central thickness (µm)</label><input id="crCCT" type="number" value="530"></div>
+<div><label for="crTopo">Topography / tomography</label><select id="crTopo"><option value="n">Normal</option><option value="s">Suspicious (asymmetric bow tie, inferior steepening, abnormal posterior elevation or epithelial pattern)</option><option value="a">Abnormal (keratoconus or ectasia)</option></select></div>
+<div><label for="crStab">Stable for 1 year or more?</label><select id="crStab"><option value="1">Yes</option><option value="0">No</option></select></div></div></div>
+<div class="tk-card"><p class="tk-h">2. Plan</p><div class="tk-grid">
+<div><label for="crOZ">Optical zone (mm)</label><input id="crOZ" type="number" step="0.1" value="6.5"></div>
+<div><label for="crFlap">LASIK flap (µm)</label><input id="crFlap" type="number" value="110"></div>
+<div><label for="crCap">SMILE / SILK cap (µm)</label><input id="crCap" type="number" value="120"></div>
+<div><label for="crEpi">Epithelium removed in PRK (µm)</label><input id="crEpi" type="number" value="50"></div></div>
+<div class="tk-btns"><button type="button" class="tk-b pri" id="crGo">Compare procedures</button></div></div>
+<div class="tk-card" id="crOut" aria-live="polite"></div></div>
+<script>
+(function(){function $(i){return document.getElementById(i)}function v(i){var x=parseFloat($(i).value);return isNaN(x)?null:x}function tag(c,t){return '<span class="tk-tag tk-'+c+'">'+t+'</span>'}
+ $('crGo').onclick=function(){var age=v('crAge'),S=v('crS'),C=v('crC')||0,cct=v('crCCT'),oz=v('crOZ')||6.5,fl=v('crFlap')||110,cap=v('crCap')||120,ep=v('crEpi')||50,topo=$('crTopo').value,stab=$('crStab').value==='1';
+  if(S==null||cct==null){$('crOut').innerHTML='<p class="tk-err">Enter the sphere and thickness.</p>';return}
+  var maxM=Math.min(S,S+C),hyp=S>0;var D=Math.abs(maxM),depth=Math.round(D*oz*oz/3);
+  var rows=[],flags=[];
+  var L_rsb=cct-fl-depth,L_pta=(fl+depth)/cct*100;
+  var P_rsb=cct-ep-depth;
+  var K_len=depth+15,K_rsb=cct-cap-K_len,K_pta=(cap+K_len)/cct*100;
+  function grade(rsb,pta,isL){if(topo==='a')return tag('bad','No');if(topo==='s')return tag('bad','Avoid');if(rsb<250||(isL&&pta>=40))return tag('bad','High risk');if(rsb<300||(isL&&pta>=35))return tag('warn','Borderline');return tag('ok','Within limits')}
+  rows.push('<tr><td><b>LASIK</b></td><td>flap '+fl+' + ablation ~'+depth+'</td><td>'+L_rsb+'</td><td>'+L_pta.toFixed(0)+'%</td><td>'+grade(L_rsb,L_pta,true)+'</td></tr>');
+  rows.push('<tr><td><b>PRK</b></td><td>epithelium '+ep+' (regrows) + ablation ~'+depth+'</td><td>'+P_rsb+' (residual stroma)</td><td>–</td><td>'+grade(P_rsb+60,0,false)+'</td></tr>');
+  rows.push('<tr><td><b>SMILE / SILK</b></td><td>cap '+cap+' + lenticule ~'+K_len+'</td><td>'+K_rsb+'</td><td>'+K_pta.toFixed(0)+'% (for comparison)</td><td>'+(hyp?tag('warn','Check platform'):grade(K_rsb,K_pta-5,false))+'</td></tr>');
+  if(topo!=='n')flags.push(tag('bad','Tomography')+' '+(topo==='a'?'Keratoconus or ectasia: no laser vision correction. Consider cross-linking for progression and a phakic IOL (if suitable) for refraction.':'Suspicious cornea: avoid LASIK; review with repeat tomography and epithelial mapping; surface ablation only in selected stable cases, or a phakic IOL.'));
+  if(!stab)flags.push(tag('bad','Stability')+' Refraction not stable: wait.');
+  if(age!=null&&age<21)flags.push(tag('warn','Age')+' Under 21: refraction may still change; young age adds to ectasia risk.');
+  if(D>10)flags.push(tag('warn','High myopia')+' Over 10 D: tissue removal is large and quality of vision falls; a phakic IOL is often better.');
+  if(hyp)flags.push(tag('warn','Hyperopia')+' Hyperopic treatments steepen the centre; available ranges depend on the laser. Lenticule procedures here are described for myopia and myopic astigmatism.');
+  if(cct<480)flags.push(tag('warn','Thin cornea')+' Under about 480 µm: be cautious; surface ablation or a phakic IOL may be safer.');
+  $('crOut').innerHTML='<p class="tk-h">Result</p><p>Munnerlyn estimate for the most myopic meridian ('+maxM.toFixed(2)+' D) over a '+oz+' mm zone: about <b>'+depth+' µm</b> (real ablation profiles vary by laser; transition zones add depth).</p>'+
+   '<div class="table-responsive"><table class="tk-t"><tr><th>Procedure</th><th>Tissue (µm)</th><th>Residual bed (µm)</th><th>PTA</th><th>On these numbers</th></tr>'+rows.join('')+'</table></div>'+(flags.length?'<p style="margin-top:8px">'+flags.join('<br>')+'</p>':'')+
+   '<p class="tk-small">Residual bed: aim for at least about 300 µm (250 µm was the historical minimum). PTA = (flap + ablation) ÷ thickness; 40% or more is linked with ectasia after LASIK in eyes with normal topography. For SMILE and SILK the PTA here is shown only for comparison: the 40% threshold was derived for LASIK. Teaching tool; not a substitute for the laser’s planning software.</p>'};})();
+</script>
+<h2 id="choose" class="grad-section">Which procedure for which eye?</h2>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th></th><th>LASIK</th><th>PRK</th><th>SMILE</th><th>SILK</th></tr></thead><tbody>
+<tr><td>How</td><td>Flap (microkeratome or femtosecond), excimer ablation under the flap</td><td>Epithelium removed, excimer ablation on the surface</td><td>Femtosecond lenticule removed through a small incision (VisuMax)</td><td>Femtosecond biconvex lenticule removed through a small incision (ELITA)</td></tr>
+<tr><td>Recovery</td><td>Fast</td><td>Slower; painful for a few days</td><td>Fast</td><td>Fast</td></tr>
+<tr><td>Good for</td><td>Most normal corneas; hyperopia and mixed astigmatism</td><td>Thinner corneas, basement membrane disease, contact sports, flap concerns</td><td>Myopia and myopic astigmatism; dry eye or contact sports concerns</td><td>Myopia and myopic astigmatism</td></tr>
+<tr><td>Typical problems</td><td>Flap striae, DLK, epithelial ingrowth, flap displacement, ectasia</td><td>Pain, delayed healing, haze (reduced with mitomycin C)</td><td>Suction loss, cap tears, retained lenticule, harder enhancements</td><td>As for other lenticule procedures</td></tr></tbody></table></div>
+<h2 id="tips" class="grad-section">Practical tips</h2>
+<ul><li><b>Screening:</b> tomography (front and back surface, pachymetry map), epithelial thickness where available, and a family history of keratoconus. Stop contact lenses before measuring.</li>
+<li><b>LASIK:</b> confirm suction before every pass; make one smooth pass; keep a finger on the pause during ablation; check gutters and striae before the patient leaves.</li>
+<li><b>PRK:</b> short, contained alcohol exposure; mitomycin C for deeper ablations; bandage lens and good pain control; never give anaesthetic drops to take home.</li>
+<li><b>SMILE and SILK:</b> centre on the patient’s fixation; know the suction-loss rules; find the lenticule edge before each plane; always check the lenticule is complete.</li>
+<li><b>Everyone:</b> dry eye treatment before surgery; realistic expectations for night vision; review on day 1.</li></ul>
+<p>Practise the steps in the <a href="lasik-prk-smile-silk-surgery-simulator.html">LASIK, PRK, SMILE and SILK surgery simulator</a>. For eyes outside corneal limits, see the <a href="phakic-iol-planner.html">phakic IOL planner</a>.</p>

@@ -1,0 +1,204 @@
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>Enter the post-operative refraction and the toric IOL's current axis (its alignment marks). Open <em>Show the working</em> to see each step with your own numbers. The planner finds the axis that leaves the least astigmatism, the shortest rotation, and the predicted refraction.</li><li>The marks show the IOL's flat meridian, which belongs on the steep corneal meridian. Rule of thumb: rotate the marks <strong>towards the plus-cylinder axis</strong> of the refraction.</li><li>Each degree of misalignment loses about 3.3% of the toric effect; 30° loses all of it.</li><li>If the lens is already within about 5° of the best axis, rotation will not help: look for wrong keratometry, posterior corneal astigmatism, incision effect or a wrong toric power.</li><li>Re-rotate early, ideally in the first one to three weeks, before the capsular bag fibroses.</li></ul></div>
+
+<p class="lead">Residual astigmatism after toric IOL surgery has two possible causes: the lens is on the wrong axis, or it has the wrong power for this cornea. This planner separates the two. It works out how much astigmatism the eye would have without the IOL's cylinder, then places the IOL against it. It shows the best axis, the size and direction of rotation, the refraction to expect, and whether a different toric power would have been needed.</p>
+
+<div id="trc" class="trc">
+<div class="trc-card trc-in">
+ <p class="trc-h">1. Post-operative manifest refraction (at the spectacle plane)</p>
+ <div class="trc-grid">
+  <div><label for="tEye">Eye</label><select id="tEye"><option value="Right eye (OD)">Right (OD)</option><option value="Left eye (OS)">Left (OS)</option></select></div>
+  <div><label for="tSph">Sphere (D)</label><input id="tSph" type="number" step="0.25" placeholder="+0.50" inputmode="decimal"></div>
+  <div><label for="tCyl">Cylinder (D)</label><input id="tCyl" type="number" step="0.25" placeholder="−1.50" inputmode="decimal"></div>
+  <div><label for="tAx">Axis (°)</label><input id="tAx" type="number" step="1" min="0" max="180" placeholder="30" inputmode="numeric"></div>
+  <div><label for="tVd">Vertex distance (mm)</label><input id="tVd" type="number" step="1" min="0" max="20" value="12" inputmode="numeric"></div>
+ </div>
+ <p class="trc-small">Type the cylinder with its sign: −1.50 for minus-cylinder form, +1.50 for plus-cylinder form. Both work.</p>
+ <p class="trc-h" style="margin-top:12px">2. Toric IOL</p>
+ <div class="trc-grid">
+  <div><label for="tIA">Current IOL axis: the marks (°)</label><input id="tIA" type="number" step="1" min="0" max="180" placeholder="60" inputmode="numeric"></div>
+  <div><label for="tIC">IOL cylinder, IOL plane (D)</label><input id="tIC" type="number" step="0.25" min="0.5" placeholder="3.00" inputmode="decimal"></div>
+  <div><label for="tR">IOL plane to corneal plane ratio</label><input id="tR" type="number" step="0.01" min="1" max="2" value="1.46" inputmode="decimal"></div>
+ </div>
+ <p class="trc-small">Measure the axis of the marks at the slit lamp with the pupil dilated (rotate the slit beam to the marks, or use an imaging device). Cylinder power: from the lens label, at the IOL plane (for example T5 = 3.00 D). The ratio is about 1.46 for an average eye: higher in short eyes with shallow chambers, lower in long eyes. If you know the corneal-plane cylinder, enter it with ratio 1.</p>
+ <div class="trc-btns"><button type="button" class="trc-b pri" id="tGo">Calculate</button><button type="button" class="trc-b" id="tEx">Load example</button><button type="button" class="trc-b" id="tClr">Clear</button></div>
+ <div id="tErr" class="trc-err" role="alert"></div>
+</div>
+
+<div id="tOut" class="trc-card" style="display:none" aria-live="polite">
+ <div class="trc-res">
+  <div>
+   <p class="trc-big" id="tHead"></p>
+   <span class="trc-tag" id="tVer"></span>
+   <p id="tDet" style="margin:.6em 0 0"></p>
+   <p id="tAlt" class="trc-small" style="margin:.5em 0 0"></p>
+  </div>
+  <div id="tDia"></div>
+ </div>
+ <div class="table-responsive"><table class="trc-t"><thead><tr><th></th><th>Now</th><th>After best rotation</th></tr></thead><tbody id="tTbl"></tbody></table></div>
+ <details class="trc-work" id="tWorkBox"><summary>Show the working: step by step, with your numbers</summary><ol id="tWork"></ol></details>
+ <p class="trc-h" style="margin-top:12px">Partial rotation</p>
+ <p class="trc-small" style="margin-top:0">Predicted residual cylinder if the lens ends up short of, or past, the target.</p>
+ <div class="table-responsive"><table class="trc-t"><thead><tr><th>IOL axis</th><th>Rotation</th><th>Residual cylinder</th><th>Predicted refraction</th></tr></thead><tbody id="tSteps"></tbody></table></div>
+ <div class="trc-btns trc-noprint"><button type="button" class="trc-b" id="tCopy">Copy summary for notes</button><button type="button" class="trc-b" id="tPrint">Print</button></div>
+</div>
+</div>
+
+<h2 id="tr-fund" class="grad-section">Understand the fundamentals</h2>
+<p>Six ideas explain every answer this planner gives. If they are clear, you can sense-check any rotation calculator, or plan a simple rotation at the slit lamp without one.</p>
+<h3 class="h5 mt-3">1. The marks show the IOL's flat meridian</h3>
+<p>A toric IOL has extra cylinder power in one meridian. The dots or lines on the optic mark the meridian at 90° to that power: the lens's flat meridian. We place the marks on the <strong>steep</strong> corneal meridian, so the lens's extra power falls on the <strong>flat</strong> corneal meridian and evens the eye out. Mixing these up (treating the marks as the power meridian) sends a calculator 90° wrong in its sums, and it then gives the wrong axis and often the wrong direction.</p>
+<h3 class="h5 mt-3">2. Astigmatism adds as vectors, at double the angle</h3>
+<p>A cylinder at 0° and one at 180° are the same thing, and two equal cylinders 90° apart cancel. Ordinary angles do not behave like that, so calculators double the axis (0° and 180° become 0° and 360°, the same point; 90° apart becomes 180° apart, opposite). In this "double-angle" space, cylinders add and subtract like arrows. That is how the planner combines the cornea, the IOL and the refraction correctly.</p>
+<h3 class="h5 mt-3">3. Misalignment leaves a new astigmatism, at a new axis</h3>
+<p>A toric that is off axis by an angle θ leaves a residual cylinder of about 2 × sin θ × its power, at an oblique axis. That is why each degree costs roughly 3.3% of the correction, and why at 30° the toric does nothing useful (the residual equals the full amount, only on a different axis). Beyond 30° it is worse than a non-toric lens.</p>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th>Misalignment</th><th>5°</th><th>10°</th><th>15°</th><th>20°</th><th>30°</th><th>40°</th></tr></thead><tbody><tr><td>Residual cylinder, as % of the toric's cylinder</td><td>17%</td><td>35%</td><td>52%</td><td>68%</td><td>100%</td><td>129%</td></tr></tbody></table></div>
+<h3 class="h5 mt-3">4. The rule of thumb: rotate towards the plus-cylinder axis</h3>
+<p>When the only problem is the axis, the residual refraction's plus-cylinder axis lies on the side the marks need to move towards (it lies twice as far away as the target, so do not rotate all the way to it). Example: marks at 60°, ideal axis 90°; the refraction shows plus cylinder at about 120°, so you rotate the marks up, towards 120°, and stop at 90°. A minus-cylinder axis is 90° away from the plus-cylinder axis, so convert first.</p>
+<h3 class="h5 mt-3">5. Axis problem or power problem?</h3>
+<p>Take the IOL's cylinder away on paper (vector subtraction) and you see the astigmatism the eye really needed corrected. If its size matches the lens, the fault is only the axis, and rotation can fix it completely. If the size differs, part of the error is power (keratometry error, posterior corneal astigmatism, incision effect or the IOL-to-cornea ratio), and no rotation will remove that part. This is why the planner shows both the best axis and the toric power the eye actually needed.</p>
+<h3 class="h5 mt-3">6. A toric looks the same after 180°</h3>
+<p>Because a cylinder repeats every 180°, the needed rotation is never more than 90° one way. The same axis can be reached by turning the other way by 180° minus that angle, which is handy because most single-piece IOLs turn most easily clockwise.</p>
+
+<h3 class="h5 mt-3">Worked example (the "Load example" case)</h3>
+<ol>
+<li>Right eye, toric T5 (3.00 D at the IOL plane), marks at 70°. Refraction +0.75 / −1.50 × 35.</li>
+<li>Minus cylinder at 35° means plus cylinder at 125°: the eye still has 1.50 D of astigmatism, steep at 125°.</li>
+<li>The lens gives 3.00 ÷ 1.46 = 2.05 D at the corneal plane, adding power along 160° (90° from its marks at 70°).</li>
+<li>Take that away as vectors: without the IOL, the eye would have 2.09 D of astigmatism, steep at 91°. So the marks belong at about 91°.</li>
+<li>From 70° to 91° is 21° counterclockwise, towards the plus-cylinder axis (125°), as the rule of thumb predicts. (Or 159° clockwise.)</li>
+<li>Residual: 2.09 − 2.05 = 0.04 D at the corneal plane, about 0.03 D in the spectacles. The power was right; only the axis was wrong, so this is a good case to re-rotate.</li>
+</ol>
+
+<h3 class="h5 mt-3">Common mistakes</h3>
+<ul>
+<li>Reading the axis of the marks with an undilated pupil, or by eye without the slit-beam protractor.</li>
+<li>Mixing minus- and plus-cylinder axes (they differ by 90°).</li>
+<li>Using the IOL-plane cylinder as if it were the corneal-plane value (forgetting the ratio).</li>
+<li>Rotating on a refraction taken on a dry, irregular surface, or in the first days, before it is stable.</li>
+<li>Rotating when the real fault is power: the residual will not go away.</li>
+</ul>
+
+<h2 id="tr-how" class="grad-section">How the planner works</h2>
+<ol>
+<li><strong>Refraction to the corneal plane.</strong> Each principal meridian of the refraction is moved from the spectacle plane to the corneal plane (vertex distance), because the toric power is also expressed at the corneal plane.</li>
+<li><strong>Astigmatism as vectors.</strong> Cylinders are converted to double-angle vectors, so powers and axes add correctly (Holladay, Alpins).</li>
+<li><strong>Removing the IOL.</strong> The IOL's cylinder (IOL-plane power divided by the ratio) acts in the meridian 90° from its marks. Subtracting it from the residual gives the astigmatism the eye would have without the IOL's cylinder: in effect, the true corneal target.</li>
+<li><strong>Best axis.</strong> The marks belong on the steep meridian of that target. The predicted residual is the difference between the target and the IOL's cylinder; it is zero only when the IOL power was right.</li>
+<li><strong>Shortest rotation.</strong> A toric IOL looks the same after 180°, so the planner always gives the rotation under 90°, and also shows the equivalent clockwise turn.</li>
+<li><strong>Back to the spectacle plane.</strong> The predicted refraction is converted back with the same vertex distance. The spherical equivalent hardly changes with rotation.</li>
+</ol>
+
+<h2 id="tr-notes" class="grad-section">Clinical notes</h2>
+<ul>
+<li><strong>Direction:</strong> counterclockwise means the axis number increases (TABO scale), as seen from in front of the patient. This is the same from a superior or temporal seat, because turning your viewpoint around the eye does not reverse the direction of rotation.</li>
+<li><strong>Clockwise is often easier.</strong> Single-piece IOLs with C-loop haptics are usually dialled clockwise. A toric repeats every 180°, so 20° counterclockwise gives the same axis as 160° clockwise.</li>
+<li><strong>Before rotating:</strong> repeat the refraction, measure the axis again with the pupil dilated, and compare with the preoperative plan and topography. A dry ocular surface or irregular cornea gives an unreliable refraction.</li>
+<li><strong>Timing:</strong> most rotation happens in the first hours to days. Re-rotate once the refraction is stable, ideally within one to three weeks, before fibrosis. Late rotation is possible but harder.</li>
+<li><strong>Rotation will not fix it</strong> when the lens is already within about 5° of the best axis, or when the predicted residual stays above about 0.50 D. Then the toric power was wrong for the eye (keratometry error, posterior corneal astigmatism, incision effect). Options: spectacles, laser enhancement, limbal relaxing incisions, or IOL exchange or piggyback.</li>
+<li><strong>Check the ratio:</strong> it depends on the effective lens position. The planner shows the toric power that would have fully corrected the eye, so you can see whether exchange makes sense.</li>
+</ul>
+<p>Related tools and pages: <a href="iol-power-calculator-srkt-holladay-hoffer-haigis.html">IOL power calculator</a>, <a href="sia-toric-calculator.html">SIA and toric planning calculator</a>, <a href="toric-iol-pearls.html">toric IOL pearls</a>, <a href="posterior-corneal-astigmatism.html">posterior corneal astigmatism</a>, <a href="lricalculator.html">limbal relaxing incisions</a>.</p>
+<p class="trc-small">For learning and planning support. The surgeon is responsible for confirming the refraction, the axis and the decision. Nothing you type is stored or sent.</p>
+
+<style>
+.trc{font-size:16px}.trc *{box-sizing:border-box}.trc-card{background:#f5f8fb;border:1px solid #d6dee6;border-radius:10px;padding:14px;margin:12px 0;color:#1c2733}
+.trc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.trc label{display:block;font-size:.85rem;color:#5b6b7b;margin-bottom:3px}
+.trc input,.trc select{width:100%;padding:8px 10px;font-size:1rem;border:1px solid #c9d4df;border-radius:8px;background:#fff;color:#1c2733}
+.trc-h{font-weight:700;margin:0 0 8px;color:#1D4E89}.trc-small{font-size:.86rem;color:#5b6b7b;margin:8px 0 0}
+.trc-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.trc-b{padding:8px 14px;font-size:.95rem;border-radius:8px;border:1px solid #1D4E89;background:#fff;color:#1D4E89;cursor:pointer}.trc-b.pri{background:#1D4E89;color:#fff}
+.trc-err{color:#b3261e;margin:8px 0 0;font-weight:600}.trc-res{display:grid;grid-template-columns:1fr 240px;gap:14px;align-items:center}@media(max-width:640px){.trc-res{grid-template-columns:1fr}}
+.trc-big{font-size:1.3rem;font-weight:700;color:#1D4E89;margin:0}.trc-tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:600;color:#fff;margin-top:6px}
+.trc-ok{background:#1f7a4d}.trc-warn{background:#b26a00}.trc-bad{background:#b3261e}
+.trc-t{border-collapse:collapse;width:100%;margin-top:8px;font-size:.95rem;background:#fff}.trc-t th,.trc-t td{border:1px solid #d6dee6;padding:5px 8px;text-align:left}.trc-t th{color:#5b6b7b;font-size:.85rem}.trc-t tr.best td{background:#eaf3ec;font-weight:600}
+.trc-work{margin:12px 0 4px;background:#fff;border:1px solid #d6dee6;border-radius:8px;padding:8px 12px}.trc-work summary{cursor:pointer;font-weight:700;color:#1D4E89}.trc-work ol{margin:8px 0 0;padding-left:1.3em}.trc-work li{margin:5px 0}[data-theme=dark] .trc-work{background:#1d2430;border-color:#3a4a5e}
+.trc svg{width:100%;max-width:240px;height:auto;display:block;margin:0 auto}
+[data-theme=dark] .trc-card{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}[data-theme=dark] .trc-t{background:#1d2430}[data-theme=dark] .trc-t th,[data-theme=dark] .trc-t td{border-color:#3a4a5e}
+@page{margin:10mm}@media print{.trc-ph{display:none!important}#tOut{zoom:.85}body *{visibility:hidden}#tOut,#tOut *{visibility:visible}#tOut{position:absolute;left:0;top:0;width:100%}.trc-noprint{display:none!important}}
+</style>
+<script>
+var TORIC=(function(){
+ function n180(a){a=a%180;if(a<0)a+=180;return a}
+ function rad(d){return d*Math.PI/180}
+ function V(mag,mer){return {x:mag*Math.cos(rad(2*mer)),y:mag*Math.sin(rad(2*mer))}}
+ function mag(v){return Math.hypot(v.x,v.y)}
+ function mer(v){return mag(v)<1e-9?0:n180(Math.atan2(v.y,v.x)*90/Math.PI)}
+ function toC(P,d){return P/(1-d*P)} function toS(P,d){return P/(1+d*P)}
+ // Rx (any cyl sign) -> principal meridian powers of the correcting lens
+ function rxMer(s,c,a){if(c>0){s=s+c;c=-c;a=n180(a+90)}return {a:n180(a),p1:s,p2:s+c}} // p1 along axis a, p2 along a+90
+ // corneal-plane correction: SE and eye astigmatism vector (power excess along steep meridian)
+ function corr(s,c,a,d){var m=rxMer(s,c,a),q1=toC(m.p1,d),q2=toC(m.p2,d);
+  // correction less power along a+90 (q2<q1) => eye has excess power along a+90
+  return {se:(q1+q2)/2,E:V(q1-q2,m.a+90)}}
+ // eye astig vector + SE at corneal plane -> spectacle Rx (minus cyl)
+ function toRx(se,E,d){var m=mag(E),st=mer(E);var q1=se+m/2,q2=se-m/2; // q1 along flat (st+90), q2 along steep
+  var p1=toS(q1,d),p2=toS(q2,d);return {s:p1,c:p2-p1,a:n180(st+90),m:p1-p2}}
+ function plan(o){var d=o.vd/1000,R=corr(o.s,o.c,o.a,d),c=o.ic/o.r,th=n180(o.ia);
+  var I=function(t){return V(c,t+90)}; // IOL power along meridian 90 deg from the marks
+  var i0=I(th),K={x:R.E.x-i0.x,y:R.E.y-i0.y};
+  var best=mag(K)<1e-9?th:mer(K);
+  var dl=n180(best-th+90)-90;if(dl<=-90)dl+=180;
+  function at(t){var it=I(t);var E={x:K.x+it.x,y:K.y+it.y};return toRx(R.se,E,d)}
+  return {Rm:mag(R.E),Rst:mer(R.E),se:R.se,c:c,th:th,best:best,delta:dl,K:mag(K),Kst:mer(K),need:mag(K)*o.r,now:at(th),after:at(best),at:at}}
+ return {plan:plan,n180:n180,rad:rad};
+})();
+(function(){
+ function $(i){return document.getElementById(i)}
+ function f(x){if(Math.abs(x)<0.005)x=0;return (x>0?'+':'')+x.toFixed(2)}
+ function r25(x){return Math.round(x*4)/4}
+ function rx(R){var c=r25(R.c),s=r25(R.s);if(Math.abs(c)<0.25)return f(r25(R.s+R.c/2))+' DS';return f(s)+' / '+f(c)+' × '+(Math.round(R.a)||180)}
+ function ax(a){a=Math.round(a)%180;return a<=0?a+180:a}
+ function dia(th,best,dl){var cx=120,cy=112,R=92,P=Math.PI/180;
+  function ln(t,col,dash,w){var x=Math.cos(t*P)*R,y=-Math.sin(t*P)*R;return '<line x1="'+(cx-x)+'" y1="'+(cy-y)+'" x2="'+(cx+x)+'" y2="'+(cy+y)+'" stroke="'+col+'" stroke-width="'+w+'"'+(dash?' stroke-dasharray="6 5"':'')+'/>'}
+  var s='<svg viewBox="0 0 240 240" role="img" aria-label="Current and target IOL axis, TABO scale, examiner view"><defs><marker id="tah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1D4E89"/></marker></defs>';
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="#fff" stroke="#c9d4df" stroke-width="2"/>'+ln(0,'#e3e9ef',0,1)+ln(90,'#e3e9ef',0,1);
+  [[0,'0'],[90,'90'],[180,'180']].forEach(function(q){var x=cx+Math.cos(q[0]*P)*(R+11),y=cy-Math.sin(q[0]*P)*(R+11)+4;s+='<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="10" fill="#5b6b7b">'+q[1]+'</text>'});
+  s+=ln(th,'#b3261e',1,3);if(Math.abs(dl)>=1){s+=ln(best,'#1D4E89',0,3);var r2=60,a1=th*P,a2=(th+dl)*P;
+   s+='<path d="M'+(cx+r2*Math.cos(a1))+' '+(cy-r2*Math.sin(a1))+' A'+r2+' '+r2+' 0 0 '+(dl>0?0:1)+' '+(cx+r2*Math.cos(a2))+' '+(cy-r2*Math.sin(a2))+'" fill="none" stroke="#1D4E89" stroke-width="2.5" marker-end="url(#tah)"/>'}
+  return s+'<text x="120" y="232" text-anchor="middle" font-size="10.5" fill="#5b6b7b">red dashed: marks now · blue: target</text></svg>'}
+ var last='';
+ function calc(){$('tErr').textContent='';
+  var o={s:parseFloat($('tSph').value),c:parseFloat($('tCyl').value),a:parseFloat($('tAx').value),vd:parseFloat($('tVd').value),ia:parseFloat($('tIA').value),ic:parseFloat($('tIC').value),r:parseFloat($('tR').value)};
+  if([o.s,o.c,o.a,o.ia,o.ic,o.r].some(isNaN)){$('tErr').textContent='Please fill in the refraction, the IOL axis, the IOL cylinder and the ratio.';return}
+  if(isNaN(o.vd))o.vd=12;
+  if(Math.abs(o.c)>8||o.a<0||o.a>180||o.ia<0||o.ia>180){$('tErr').textContent='Check the values: cylinder up to 8 D, axes 0 to 180°.';return}
+  if(o.ic<=0||o.r<1||o.r>2){$('tErr').textContent='IOL cylinder must be above 0 and the ratio between 1.0 and 2.0.';return}
+  var p=TORIC.plan(o),d=Math.round(p.delta),A0=ax(p.th),A1=ax(p.best),head,ver,cls,det;
+  var mNow=p.now.m,mAft=p.after.m,gain=mNow-mAft;
+  if(Math.abs(o.c)<0.25){head='No meaningful astigmatism to correct';ver='Nothing to do';cls='trc-ok';det='The refraction shows less than 0.25 D of cylinder.'}
+  else if(Math.abs(p.delta)<5){head='The IOL is already within '+Math.abs(d)+'° of the best axis';ver='Not a rotation problem';cls='trc-warn';det='Rotating would lower the cylinder by only '+Math.max(0,gain).toFixed(2)+' D. The residual comes from the toric power, not the axis: check keratometry, posterior corneal astigmatism, incision effect and the refraction.'}
+  else{head='Rotate '+Math.abs(d)+'° '+(d>0?'counterclockwise':'clockwise')+': from '+A0+'° to '+A1+'°';
+   if(mAft<=0.5&&gain>=0.5){ver='Good candidate for re-rotation';cls='trc-ok'}else if(gain<0.5){ver='Little benefit';cls='trc-warn'}else{ver='Partial benefit only';cls='trc-bad'}
+   det='Predicted residual cylinder falls from '+mNow.toFixed(2)+' D to '+mAft.toFixed(2)+' D (spectacle plane).'+(mAft>0.5?' The toric power does not match the eye, so rotation alone will not remove it.':'')}
+  var alt=(Math.abs(p.delta)>=5&&Math.abs(o.c)>=0.25)?'Same axis by the other route: '+(180-Math.abs(d))+'° '+(d>0?'clockwise':'counterclockwise')+'. Direction as seen from in front of the patient (TABO).':'';
+  var needT=p.need, diff=needT-o.ic;
+  alt+=(alt?' ':'')+'Toric power that would fully correct this eye: about '+needT.toFixed(2)+' D at the IOL plane (current lens '+o.ic.toFixed(2)+' D'+(Math.abs(diff)>=0.75?'; a difference this large suggests the power, not only the axis, needs attention':'')+').';
+  $('tHead').textContent=head;var v=$('tVer');v.textContent=ver;v.className='trc-tag '+cls;$('tDet').textContent=det;$('tAlt').textContent=alt;
+  $('tDia').innerHTML=dia(p.th,p.best,p.delta);
+  $('tTbl').innerHTML='<tr><td>IOL axis (marks)</td><td>'+A0+'°</td><td>'+A1+'°</td></tr><tr><td>Residual cylinder</td><td>'+mNow.toFixed(2)+' D</td><td>'+mAft.toFixed(2)+' D</td></tr><tr><td>Predicted refraction</td><td>'+rx(p.now)+'</td><td>'+rx(p.after)+'</td></tr><tr><td>IOL cylinder at corneal plane</td><td colspan="2">'+p.c.toFixed(2)+' D (ratio '+o.r.toFixed(2)+')</td></tr><tr><td>Astigmatism to correct (corneal plane)</td><td colspan="2">'+p.K.toFixed(2)+' D, steep meridian '+ax(p.Kst)+'°</td></tr>';
+  var rows='',step=Math.abs(p.delta)>=20?5:(Math.abs(p.delta)>=8?2:1),sg=p.delta>=0?1:-1,lim=Math.abs(p.delta)+2*step,list=[];
+  for(var k=0;k<=lim+1e-6;k+=step)list.push(k);if(list.indexOf(Math.round(Math.abs(p.delta)))<0)list.push(Math.round(Math.abs(p.delta)));list.sort(function(a,b){return a-b});
+  list.forEach(function(k){var isB=Math.abs(k-Math.abs(Math.round(p.delta)))<0.5,t=isB?p.best:TORIC.n180(p.th+sg*k),R=isB?p.after:p.at(t);rows+='<tr'+(isB?' class="best"':'')+'><td>'+ax(t)+'°</td><td>'+(k===0?'none':k+'° '+(sg>0?'CCW':'CW'))+'</td><td>'+R.m.toFixed(2)+' D</td><td>'+rx(R)+'</td></tr>'});
+  $('tSteps').innerHTML=rows;
+  var plusAx=ax(p.Rst),dir=d>0?'counterclockwise (axis numbers go up)':'clockwise (axis numbers go down)';
+  var W=[];
+  W.push('<b>Read the refraction.</b> '+rx(p.now)+' means the eye still has '+p.Rm.toFixed(2)+' D of astigmatism at the corneal plane (after the '+o.vd+' mm vertex correction), with its steep meridian at '+plusAx+'°. In plus-cylinder form that is the axis of the plus cylinder: '+plusAx+'°.');
+  W.push('<b>What the IOL is doing.</b> The lens adds '+o.ic.toFixed(2)+' D at the IOL plane ÷ '+o.r.toFixed(2)+' = '+p.c.toFixed(2)+' D at the corneal plane. Its extra power acts in the meridian 90° from the marks, so with the marks at '+A0+'° it adds power along '+ax(p.th+90)+'°.');
+  W.push('<b>Take the IOL away (on paper).</b> Subtracting the lens’s cylinder from the residual astigmatism, as vectors, shows what the eye would have without it: '+p.K.toFixed(2)+' D, steep at '+ax(p.Kst)+'°. This is the astigmatism the toric has to cancel.');
+  W.push('<b>Where the marks belong.</b> The marks (the lens’s flat meridian) go on that steep meridian, so the lens’s power lands on the flat meridian and cancels it. Best axis: '+A1+'°.'+(Math.abs(p.delta)>=1?' From '+A0+'° that is '+Math.abs(d)+'° '+dir+'. Check: the marks move towards the plus-cylinder axis ('+plusAx+'°), as the rule of thumb says.':''));
+  W.push('<b>What is left.</b> At the best axis the residual is the difference in size: '+p.K.toFixed(2)+' − '+p.c.toFixed(2)+' = '+Math.abs((+p.K.toFixed(2))-(+p.c.toFixed(2))).toFixed(2)+' D at the corneal plane, about '+p.after.m.toFixed(2)+' D in the spectacles. '+(function(e){return e<=0.25?'The power was right; only the axis was wrong.':(e<=0.5?'The power was slightly off (the eye needed about '+p.need.toFixed(2)+' D at the IOL plane, not '+o.ic.toFixed(2)+' D), but the axis is the main problem.':'The power does not match: the eye needed about '+p.need.toFixed(2)+' D at the IOL plane, not '+o.ic.toFixed(2)+' D. Rotation cannot remove this part.')})(Math.abs(p.K-p.c)));
+  W.push('<b>Spherical equivalent.</b> Rotation moves cylinder, not sphere: the spherical equivalent stays at about '+f(r25(p.now.s+p.now.c/2))+' D.');
+  $('tWork').innerHTML=W.map(function(x){return '<li>'+x+'</li>'}).join('');
+
+  last=$('tEye').value+' toric IOL re-rotation plan. Refraction '+rx(p.now)+' (as measured: '+o.s+' / '+o.c+' × '+o.a+'), IOL '+o.ic.toFixed(2)+' D at marks '+A0+'°. '+head+'. Predicted '+rx(p.after)+' (residual cyl '+mAft.toFixed(2)+' D). '+ver+'.';
+  $('tOut').style.display='block'}
+ $('tGo').onclick=calc;
+ ['tSph','tCyl','tAx','tVd','tIA','tIC','tR','tEye'].forEach(function(i){$(i).addEventListener('change',function(){if($('tOut').style.display==='block')calc()})});
+ $('tEx').onclick=function(){$('tEye').value='Right eye (OD)';$('tSph').value='0.75';$('tCyl').value='-1.50';$('tAx').value='35';$('tVd').value='12';$('tIA').value='70';$('tIC').value='3.00';$('tR').value='1.46';calc()};
+ $('tClr').onclick=function(){['tSph','tCyl','tAx','tIA','tIC'].forEach(function(i){$(i).value=''});$('tVd').value='12';$('tR').value='1.46';$('tOut').style.display='none';$('tErr').textContent=''};
+ $('tPrint').onclick=function(){window.print()};
+ window.addEventListener('beforeprint',function(){var el=$('tOut');if(el.style.display==='none')return;while(el&&el!==document.body){Array.prototype.forEach.call(el.parentNode.children,function(x){if(x!==el&&x.tagName!=='SCRIPT'&&x.tagName!=='STYLE')x.classList.add('trc-ph')});el=el.parentNode}});
+ window.addEventListener('afterprint',function(){Array.prototype.forEach.call(document.querySelectorAll('.trc-ph'),function(x){x.classList.remove('trc-ph')})});
+ $('tCopy').onclick=function(){var b=$('tCopy');function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy summary for notes'},1500)}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(last).then(ok,function(){});else{var t=document.createElement('textarea');t.value=last;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}};
+})();
+</script>

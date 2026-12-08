@@ -1,0 +1,7 @@
+# key | status (no / originals / unknown) | detail | address | source
+care|no|Scanned documents can be uploaded on the Care portal or app; original paid receipts may still be asked for.||https://www.careinsurance.com/health-insurance/health-insurance-claim
+abhi|no|Upload accepted. Courier is needed only if the documents are not uploaded.||https://www.adityabirlahealthinsurance.com/claim/reimbursement-claim
+digit|no|Online submission; non-network cashless documents go by email.||https://www.godigit.com/health-insurance/file-a-claim
+sbi|no|Claims can be submitted on the website or by email to sbig.health@sbigeneral.in; the checklist asks for original claim form and discharge summary.|Health Vertical Office: SBI General Insurance, 9th Floor, Westport, Pan Card Club Road, Baner, Pune 411045 (the page does not say it receives claim documents: confirm first)|https://www.sbigeneral.in/claim/health
+hdfc|originals|The claim form asks for the original documents at submission.|Address printed on the claim form: HDFC ERGO, Stellar IT Park, Tower 1, 5th Floor, C-25, Sector 62, Noida 201301 (confirm before posting)|https://www.hdfcergo.com/docs/default-source/downloads/claim-forms/health_suraksha_claim_form.pdf
+zk|originals|Reimbursement: submit the original documents and claim form within 30 days of discharge. No postal address is published.||https://www.zurichkotak.com/services/claims/health-insurance-claim

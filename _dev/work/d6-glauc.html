@@ -1,0 +1,69 @@
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>Target IOP is an estimate that you set, review and lower if the disease still progresses.</li><li>AAO Preferred Practice Pattern: set an initial target at least 25% below the untreated (baseline) IOP in primary open-angle glaucoma; about 20% in a glaucoma suspect or ocular hypertensive once treatment is chosen (based on OHTS).</li><li>Normal-tension glaucoma: the Collaborative Normal-Tension Glaucoma Study used a 30% reduction.</li><li>Choose a lower target for advanced damage, damage near fixation, fast progression, a young patient with a long life expectancy, or disc haemorrhages.</li><li>For ocular hypertension, use the official OHTS–EGPS calculator to estimate the 5-year risk of glaucoma.</li></ul></div>
+
+<p class="lead">Enter the untreated IOP, the diagnosis and, if you have them, the visual field mean deviation and its rate of change. The planner gives the starting target pressure, shows stricter options, and projects the field to the end of the patient's expected life so you can see whether the target is strict enough.</p>
+
+<div id="gt" class="tk">
+<div class="tk-card">
+ <div class="tk-grid">
+  <div><label for="gDx">Diagnosis</label><select id="gDx"><option value="oht">Ocular hypertension / glaucoma suspect (treating)</option><option value="poag" selected>Primary open-angle glaucoma</option><option value="ntg">Normal-tension glaucoma</option><option value="pxf">Pseudoexfoliative or pigmentary glaucoma</option></select></div>
+  <div><label for="gIOP">Untreated (baseline) IOP, mmHg</label><input id="gIOP" type="number" step="0.5" placeholder="26" inputmode="decimal"></div>
+  <div><label for="gAge">Age (years)</label><input id="gAge" type="number" step="1" placeholder="58" inputmode="numeric"></div>
+  <div><label for="gLife">Expected years of life (estimate)</label><input id="gLife" type="number" step="1" placeholder="25" inputmode="numeric"></div>
+  <div><label for="gMD">Visual field MD now (dB)</label><input id="gMD" type="number" step="0.1" placeholder="-5.5" inputmode="decimal"></div>
+  <div><label for="gSl">MD rate (dB per year, e.g. −0.8)</label><input id="gSl" type="number" step="0.1" placeholder="-0.8" inputmode="decimal"></div>
+  <div><label for="gCCT">Central corneal thickness (µm)</label><input id="gCCT" type="number" step="1" placeholder="530" inputmode="numeric"></div>
+ </div>
+ <div class="tk-chk" style="margin-top:8px"><label><input type="checkbox" id="gFix"> Field loss threatens fixation (within the central 10°)</label><label><input type="checkbox" id="gDH"> Disc haemorrhage</label><label><input type="checkbox" id="gOne"> Only eye, or the fellow eye is badly damaged</label></div>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="gGo">Plan target</button><button type="button" class="tk-b" id="gEx">Load example</button><button type="button" class="tk-b" id="gClr">Clear</button></div>
+ <div id="gErr" class="tk-err" role="alert"></div>
+</div>
+<div id="gOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="gt-why" class="grad-section">How the target is chosen</h2>
+<ol>
+<li><strong>Start from the untreated IOP.</strong> Use the mean of several untreated readings; a single high reading exaggerates the reduction you achieve later.</li>
+<li><strong>Apply the evidence-based starting reduction:</strong> 20% (treated ocular hypertension, OHTS), at least 25% (primary open-angle glaucoma, AAO), about 30% (normal-tension glaucoma, CNTGS).</li>
+<li><strong>Make it stricter</strong> when the stakes are higher: advanced damage, threat to fixation, fast progression, a long life ahead, disc haemorrhages, an only eye.</li>
+<li><strong>Check it against the rate.</strong> If the projected field at the end of life is severe, the target is probably not low enough.</li>
+<li><strong>Review it at every visit</strong> and lower it if the disc, nerve fibre layer or field still worsens.</li>
+</ol>
+<h2 id="gt-cct" class="grad-section">Corneal thickness and the OHTS–EGPS risk</h2>
+<p>A thin cornea makes Goldmann tonometry read low and is itself a risk factor for conversion from ocular hypertension to glaucoma (in OHTS, risk was highest with a corneal thickness of 555 µm or less). Correction formulas for IOP are unreliable, so use thickness as a risk factor rather than "correcting" the pressure. For ocular hypertension, the validated OHTS–EGPS model estimates the 5-year risk from age, IOP, corneal thickness, vertical cup-to-disc ratio and pattern standard deviation: use the <a href="https://ohts.wustl.edu/risk/" target="_blank" rel="noopener">official OHTS risk calculator</a>.</p>
+<p>Related: <a href="glaucoma-staging-progression-calculator.html">glaucoma staging and progression rate calculator</a>, <a href="cct-and-iop.html">CCT and IOP</a>, <a href="disc-haemorrhage-glaucoma.html">disc haemorrhage</a>, <a href="glaucoma.html">glaucoma</a>.</p>
+<p class="tk-small">Decision support for learning. Targets are individual and must be reviewed over time. Nothing you type is stored or sent.</p>
+
+<script>
+(function(){
+ function $(i){return document.getElementById(i)} var f=TK.f;
+ function stage(md){return md>-6?'early':md>=-12?'moderate':'severe'}
+ function calc(){$('gErr').textContent='';var dx=$('gDx').value,iop=TK.n('gIOP'),age=TK.n('gAge'),life=TK.n('gLife'),md=TK.n('gMD'),sl=TK.n('gSl'),cct=TK.n('gCCT');
+  if(isNaN(iop)||iop<8||iop>70){$('gErr').textContent='Enter the untreated IOP (mmHg).';return}
+  var base=dx==='oht'?20:dx==='ntg'?30:25,src=dx==='oht'?'20%: AAO POAG Suspect PPP, based on OHTS':dx==='ntg'?'30%: Collaborative Normal-Tension Glaucoma Study':'at least 25%: AAO POAG PPP';
+  var strict=[],why=[];
+  var st=isNaN(md)?null:stage(md);
+  if(st==='moderate')why.push('moderate field loss (MD '+md+' dB)');if(st==='severe')why.push('severe field loss (MD '+md+' dB)');
+  if($('gFix').checked)why.push('threat to fixation');if($('gDH').checked)why.push('disc haemorrhage');if($('gOne').checked)why.push('only or better eye at risk');
+  if(!isNaN(sl)&&sl<=-1)why.push('fast progression ('+sl+' dB/year)');
+  if(!isNaN(life)&&life>=25)why.push('long life expectancy ('+life+' years)');
+  if(!isNaN(md)&&!isNaN(sl)&&!isNaN(life)&&md>=-12&&md+sl*life<-12)why.push('projected to reach severe field loss within the expected lifetime');
+  var pct=base;if(why.length){pct=Math.max(base,why.length>=2||st==='severe'?40:30)}
+  var t0=iop*(1-base/100),t1=iop*(1-pct/100);
+  var h='<p class="tk-big">Starting target: '+Math.floor(t0)+' mmHg or lower</p><span class="tk-tag tk-info">'+base+'% below '+iop+' mmHg ('+src+')</span>';
+  if(pct>base)h+='<p style="margin:.6em 0 0"><b>Consider a stricter target: about '+Math.floor(t1)+' mmHg ('+pct+'% reduction)</b>, because of '+why.join(', ')+'.</p>';
+  h+='<div class="table-responsive"><table class="tk-t"><thead><tr><th>Reduction</th><th>Target (mmHg)</th><th>When it fits</th></tr></thead><tbody>';
+  [[20,'Treated ocular hypertension (OHTS)'],[25,'Primary open-angle glaucoma, starting point (AAO)'],[30,'Normal-tension glaucoma (CNTGS); moderate damage or added risk'],[40,'Advanced damage, threat to fixation, fast progression, young patient']].forEach(function(r){h+='<tr'+(r[0]===pct?' class="best"':'')+'><td>'+r[0]+'%</td><td>'+Math.floor(iop*(1-r[0]/100))+'</td><td>'+r[1]+'</td></tr>'});
+  h+='</tbody></table></div>';
+  if(!isNaN(md)&&!isNaN(sl)&&!isNaN(life)){var end=md+sl*life,yrs=sl<0?(-12-md)/sl:Infinity;
+   h+='<p class="tk-h" style="margin-top:12px">Field projection</p><p>At '+sl+' dB/year, MD goes from '+md+' dB ('+stage(md)+') to about '+end.toFixed(1)+' dB ('+stage(end)+') over '+life+' years.'+(end<-12&&md>=-12?' It would reach severe loss (below −12 dB) in about '+Math.max(0,yrs).toFixed(0)+' years: <b>the target should be low enough to slow this rate.</b>':end<-12?' <b>Already severe: aim to stop further loss.</b>':' This rate is unlikely to cause severe loss in the expected lifetime.')+'</p>'}
+  if(!isNaN(cct))h+='<p>Corneal thickness '+cct+' µm'+(cct<=555?': thin. Goldmann readings may underestimate the true IOP, and thin corneas carry a higher risk of conversion and progression.':cct>=590?': thick. Goldmann may overestimate IOP; do not under-treat clear damage because of this.':': average range.')+'</p>';
+  if(dx==='oht')h+='<p>For ocular hypertension, estimate the 5-year risk with the <a href="https://ohts.wustl.edu/risk/" target="_blank" rel="noopener">official OHTS–EGPS calculator</a> before deciding to treat.</p>';
+  h+='<details class="tk-work"><summary>Show the working</summary><ol><li>Baseline '+iop+' mmHg × (1 − '+base/100+') = '+t0.toFixed(1)+' mmHg, rounded down to '+Math.floor(t0)+'.</li>'+(pct>base?'<li>Added risk factors ('+why.length+'): '+why.join('; ')+'. A stricter reduction of '+pct+'% gives '+t1.toFixed(1)+' mmHg.</li>':'<li>No added risk factors entered, so the starting reduction stands.</li>')+'<li>The stricter steps (30% with one added risk factor, 40% with two or more or severe loss) are a teaching heuristic, not a guideline number: set the final target clinically.</li><li>Stages use Hodapp-Parrish-Anderson mean deviation bands: early better than −6 dB, moderate −6 to −12 dB, severe worse than −12 dB.</li></ol></details>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" onclick="window.print()">Print</button></div>';
+  $('gOut').innerHTML=h;$('gOut').style.display='block'}
+ $('gGo').onclick=calc;
+ $('gEx').onclick=function(){$('gDx').value='poag';var v={gIOP:26,gAge:58,gLife:25,gMD:-5.5,gSl:-0.8,gCCT:530};for(var k in v)$(k).value=v[k];['gFix','gDH','gOne'].forEach(function(i){$(i).checked=false});calc()};
+ $('gClr').onclick=function(){['gIOP','gAge','gLife','gMD','gSl','gCCT'].forEach(function(i){$(i).value=''});$('gOut').style.display='none'};
+ TK.ph('gOut');
+})();
+</script>

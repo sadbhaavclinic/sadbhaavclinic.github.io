@@ -1,0 +1,9 @@
+images/cashless/goodhealth-preauth.pdf	Good Health Insurance TPA	pre-authorisation (cashless request) form	missing
+images/cashless/goodhealth-claim.pdf	Good Health Insurance TPA	claim form (Part A and B)	missing
+images/cashless/healthassist-claim.pdf	Health Assist Insurance TPA (formerly Safeway)	claim form (Part A and B)	missing
+images/cashless/medsave-preauth.pdf	Medsave Health Insurance TPA	pre-authorisation (cashless request) form	missing
+images/cashless/medsave-claim.pdf	Medsave Health Insurance TPA	claim form (Part A and B)	missing
+images/cashless/national-preauth.pdf	National Insurance Company	pre-authorisation (cashless request) form	missing
+images/cashless/newindia-preauth.pdf	The New India Assurance	pre-authorisation (cashless request) form	missing
+images/cashless/phs-preauth.pdf	Paramount Health Services and Insurance TPA (PHS)	pre-authorisation (cashless request) form	missing
+images/cashless/phs-claim.pdf	Paramount Health Services and Insurance TPA (PHS)	claim form (Part A and B)	missing

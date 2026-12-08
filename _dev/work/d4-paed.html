@@ -1,0 +1,79 @@
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>Cyclopentolate is the standard cycloplegic for children; atropine is stronger but has about seven times the rate of side effects.</li><li>Strength by age differs between guidance: the UK product information gives cyclopentolate 1% from 3 months and does not recommend it under 3 months; US guidance favours 0.5% in infants under 1 year and 1% after.</li><li>Use the weakest effective regimen in premature and low-weight infants, Down syndrome and children with brain disorders or seizures.</li><li>Press on the tear sac for 2–3 minutes after each drop, watch infants for 30 minutes, and know the warning signs of toxicity.</li><li>Dark irides need more time (and sometimes a second drop): peak cycloplegia is about 20–60 minutes in dark eyes and 10–30 minutes in light eyes.</li></ul></div>
+
+<p class="lead">Enter the child's age, weight and any risk factors. The guide shows commonly used cycloplegic regimens for that age, with the source of each, the precautions that apply, and the signs that mean "stop and get help". It does not replace your unit's protocol or the product label.</p>
+
+<div id="pd" class="tk">
+<div class="tk-card">
+ <div class="tk-grid">
+  <div><label for="pAge">Age</label><input id="pAge" type="number" step="1" min="0" placeholder="18" inputmode="numeric"></div>
+  <div><label for="pUnit">Unit</label><select id="pUnit"><option value="m">months</option><option value="y">years</option></select></div>
+  <div><label for="pWt">Weight (kg)</label><input id="pWt" type="number" step="0.1" placeholder="10" inputmode="decimal"></div>
+  <div><label for="pWhy">Purpose</label><select id="pWhy"><option value="ref">Cycloplegic refraction</option><option value="et">Refraction in esotropia or high hyperopia (strongest cycloplegia)</option><option value="fun">Dilated fundus examination only</option></select></div>
+ </div>
+ <div class="tk-chk" style="margin-top:10px"><p class="tk-h" style="margin:6px 0">Risk factors</p>
+  <label><input type="checkbox" id="rPre"> Born premature or current low weight for age</label>
+  <label><input type="checkbox" id="rCns"> Down syndrome, cerebral palsy, seizures or another brain disorder</label>
+  <label><input type="checkbox" id="rHrt"> Heart disease or fast heart rate</label>
+  <label><input type="checkbox" id="rLight"> Very light (blue) irides</label>
+  <label><input type="checkbox" id="rDark"> Dark brown irides</label>
+  <label><input type="checkbox" id="rPrev"> Previous reaction to dilating drops</label>
+ </div>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="pGo">Show regimen</button><button type="button" class="tk-b" id="pClr">Clear</button></div>
+ <div id="pErr" class="tk-err" role="alert"></div>
+</div>
+<div id="pOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="pd-agents" class="grad-section">The agents compared</h2>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th>Agent</th><th>Cycloplegia</th><th>Duration</th><th>Main use in children</th></tr></thead><tbody>
+<tr><td>Tropicamide 1%</td><td>Weakest</td><td>Hours</td><td>Dilation for fundus examination; an option where stronger drugs are risky (for example some children with brain disorders)</td></tr>
+<tr><td>Cyclopentolate 0.5% / 1%</td><td>Good, standard</td><td>About 24 hours</td><td>Routine cycloplegic refraction</td></tr>
+<tr><td>Cyclopentolate–phenylephrine combinations (low strength)</td><td>Moderate</td><td>Hours</td><td>Young infants and ROP screening, per unit protocol</td></tr>
+<tr><td>Atropine 0.5% / 1%</td><td>Strongest</td><td>Pupil up to about 2 weeks; focusing back in about 3 days</td><td>Accommodative esotropia, high hyperopia, very dark irides, failed cyclopentolate</td></tr>
+</tbody></table></div>
+
+<h2 id="pd-safe" class="grad-section">Giving drops safely</h2>
+<ul>
+<li>One drop is enough: the eye holds only a fraction of a drop, and the rest drains into the nose and is absorbed.</li>
+<li>Press on the inner corner of the eye (over the tear sac) for 2–3 minutes after each drop and wipe away the excess.</li>
+<li>Do not repeat drops "to be sure" without checking: most toxicity comes from repeated dosing.</li>
+<li>Keep atropine bottles away from children at home; a swallowed bottle is dangerous.</li>
+<li>Tell parents what to expect: large pupils, glare, blurred near vision, flushed face.</li>
+</ul>
+<p>Related: <a href="cycloplegic-refraction-children.html">cycloplegic refraction in children</a>, <a href="retinoscopy-simulator-practice.html">retinoscopy simulator</a>, <a href="rop-screening-calculator.html">ROP screening calculator</a>, <a href="eye-emergency-drug-dose-calculator.html">eye emergency drug doses</a>.</p>
+<p class="tk-small">A teaching summary of published product information and guidance; strengths and availability vary by country. Follow your local protocol and the product label. Nothing you type is stored or sent.</p>
+
+<script>
+(function(){
+ function $(i){return document.getElementById(i)}
+ function calc(){$('pErr').textContent='';var a=TK.n('pAge'),u=$('pUnit').value,wt=TK.n('pWt'),why=$('pWhy').value;
+  if(isNaN(a)||a<0){$('pErr').textContent='Enter the child’s age.';return}
+  var m=u==='y'?a*12:a; var pre=$('rPre').checked,cns=$('rCns').checked,hrt=$('rHrt').checked,lt=$('rLight').checked,dk=$('rDark').checked,prev=$('rPrev').checked;
+  var R=[],C=[],h='';
+  var ageTxt=m<24?Math.round(m)+' months':(m/12).toFixed(m%12?1:0)+' years';
+  if(m<3){R.push(['Young infant (under 3 months)','Use the lowest-strength combination drops in your neonatal or ROP unit protocol (for example cyclopentolate 0.2% with phenylephrine 1%, where available). The UK product information does not recommend cyclopentolate under 3 months; US guidance suggests combination drops (Cyclomydril) under about 6 months.','UK SmPC (Minims); AAO guidance as reported in Clinical Optometry 2020']);}
+  else if(m<12){R.push(['Cyclopentolate 0.5% (US, AOA guidance)','1 drop in each eye; may repeat once after 5–10 minutes only if needed. Examine after 30–60 minutes.','AOA guideline; US prescribing information (infants: 1 drop of 0.5%)']);
+   R.push(['Cyclopentolate 1% (UK product information)','1 drop in each eye for children from 3 months to 12 years.','UK SmPC (Minims cyclopentolate)']);
+   if(m<6)R.push(['Under 6 months: consider combination drops','Cyclopentolate–phenylephrine combination (Cyclomydril) is suggested under 6 months in US guidance.','AAO guidance as reported in Clinical Optometry 2020'])}
+  else{R.push(['Cyclopentolate 1%','1 drop in each eye; a second drop after 5–10 minutes if the pupils are dark or the response is poor. Examine after 30–60 minutes.','UK SmPC; US prescribing information; AOA guideline']);}
+  if(why==='et'&&m>=3)R.push(['Atropine (strongest cycloplegia)','Atropine 1% (or 0.5% in younger children in some units) twice a day for 3 days before the visit, not on the day. Use only when full cycloplegia is essential (accommodative esotropia, high hyperopia, very dark irides, failed cyclopentolate).','NHS patient leaflets (for example Royal Berkshire 2024, Aneurin Bevan); Springer study used 0.5% under 2.5 years']);
+  if(why==='fun')R.push(['Dilation only','Tropicamide 1% (with phenylephrine 2.5% in older children, per protocol) is enough for most fundus examinations and is the least toxic.','Clinical Optometry 2020 review']);
+  if(cns)C.push('Brain disorders, Down syndrome or seizures: stronger reactions to anticholinergic drops are more likely. Use the lowest effective strength; tropicamide 1% may be used. Cyclopentolate product information cautions against use in children with brain disorders predisposed to seizures.');
+  if(pre||(!isNaN(wt)&&m<12&&wt<5))C.push('Premature or low weight: modify the dose (weaker strengths, single drops), occlude the tear sac, observe for at least 30 minutes, and in small infants consider holding feeds for about 4 hours (risk of feeding intolerance).');
+  if(hrt)C.push('Heart disease or tachycardia: anticholinergic drops can raise the heart rate; use the weakest effective regimen and avoid atropine unless essential.');
+  if(lt)C.push('Light irides respond more strongly and faster (peak about 10–30 minutes): one drop is usually enough.');
+  if(dk)C.push('Dark irides respond more slowly (peak about 20–60 minutes) and may need a second drop of cyclopentolate, or atropine in resistant cases.');
+  if(prev)C.push('Previous reaction: record what happened; consider tropicamide only, a lower strength, or a non-cycloplegic method, and discuss with the family.');
+  if(m<12)C.push('Infants: observe for 30 minutes after the drops.');
+  h+='<p class="tk-big">'+ageTxt+(isNaN(wt)?'':' · '+wt+' kg')+'</p>';
+  h+='<div class="table-responsive"><table class="tk-t"><thead><tr><th>Regimen</th><th>How to give it</th><th>Source</th></tr></thead><tbody>'+R.map(function(r){return '<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td><td class="tk-small" style="margin:0">'+r[2]+'</td></tr>'}).join('')+'</tbody></table></div>';
+  if(C.length)h+='<p class="tk-h" style="margin-top:12px">Precautions for this child</p><ul>'+C.map(function(c){return '<li>'+c+'</li>'}).join('')+'</ul>';
+  h+='<div class="dr-flag" style="margin-top:10px"><strong>Stop and get medical help if the child develops:</strong> flushed hot skin or fever, fast heart rate, very dry mouth, restlessness, confusion, hallucinations or unusual behaviour, unsteadiness, unusual drowsiness, or a seizure. Atropine side effects are mostly flushing and fever; with cyclopentolate, drowsiness is the commonest.</div>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" onclick="window.print()">Print for the notes</button></div>';
+  $('pOut').innerHTML=h;$('pOut').style.display='block'}
+ $('pGo').onclick=calc;
+ ['pAge','pUnit','pWt','pWhy','rPre','rCns','rHrt','rLight','rDark','rPrev'].forEach(function(i){$(i).addEventListener('change',function(){if($('pOut').style.display==='block')calc()})});
+ $('pClr').onclick=function(){$('pAge').value='';$('pWt').value='';['rPre','rCns','rHrt','rLight','rDark','rPrev'].forEach(function(i){$(i).checked=false});$('pOut').style.display='none'};
+ TK.ph('pOut');
+})();
+</script>

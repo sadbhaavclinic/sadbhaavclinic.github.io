@@ -1,0 +1,97 @@
+<style>
+.tk{font-size:16px}.tk *{box-sizing:border-box}.tk-card{background:#f5f8fb;border:1px solid #d6dee6;border-radius:10px;padding:14px;margin:12px 0;color:#1c2733}
+.tk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tk label{display:block;font-size:.85rem;color:#5b6b7b;margin-bottom:3px}
+.tk input,.tk select,.tk textarea{width:100%;padding:8px 10px;font-size:1rem;border:1px solid #c9d4df;border-radius:8px;background:#fff;color:#1c2733}
+.tk textarea{font-family:ui-monospace,Consolas,monospace;font-size:.9rem;min-height:150px}
+.tk-h{font-weight:700;margin:0 0 8px;color:#1D4E89}.tk-small{font-size:.86rem;color:#5b6b7b;margin:8px 0 0}
+.tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tk-b{padding:8px 14px;font-size:.95rem;border-radius:8px;border:1px solid #1D4E89;background:#fff;color:#1D4E89;cursor:pointer}.tk-b.pri{background:#1D4E89;color:#fff}
+.tk-err{color:#b3261e;margin:8px 0 0;font-weight:600}.tk-big{font-size:1.25rem;font-weight:700;color:#1D4E89;margin:0 0 6px}
+.tk-tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:600;color:#fff;margin:2px 0}.tk-ok{background:#1f7a4d}.tk-warn{background:#b26a00}.tk-bad{background:#b3261e}.tk-info{background:#1D4E89}
+.tk-t{border-collapse:collapse;width:100%;margin-top:8px;font-size:.95rem;background:#fff}.tk-t th,.tk-t td{border:1px solid #d6dee6;padding:5px 8px;text-align:left;vertical-align:top}.tk-t th{color:#5b6b7b;font-size:.85rem}.tk-t tr.best td{background:#eaf3ec;font-weight:600}
+.tk-work{margin:12px 0 4px;background:#fff;border:1px solid #d6dee6;border-radius:8px;padding:8px 12px}.tk-work summary{cursor:pointer;font-weight:700;color:#1D4E89}.tk-work ol,.tk-work ul{margin:8px 0 0;padding-left:1.3em}.tk-work li{margin:5px 0}
+.tk-chk label{display:flex;gap:8px;align-items:flex-start;color:#1c2733;font-size:.95rem;margin:4px 0}.tk-chk input{width:auto;margin-top:4px}
+[data-theme=dark] .tk-card,[data-theme=dark] .tk-work{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}[data-theme=dark] .tk-t{background:#1d2430}[data-theme=dark] .tk-t th,[data-theme=dark] .tk-t td{border-color:#3a4a5e}[data-theme=dark] .tk-chk label{color:#e8edf3}
+@page{margin:10mm}@media print{.tk-ph{display:none!important}.tk-noprint{display:none!important}.tk-out{zoom:.85}}
+</style>
+<script>
+var TK={ph:function(id){window.addEventListener('beforeprint',function(){var el=document.getElementById(id);if(!el||el.style.display==='none')return;while(el&&el!==document.body){Array.prototype.forEach.call(el.parentNode.children,function(x){if(x!==el&&x.tagName!=='SCRIPT'&&x.tagName!=='STYLE')x.classList.add('tk-ph')});el=el.parentNode}});window.addEventListener('afterprint',function(){Array.prototype.forEach.call(document.querySelectorAll('.tk-ph'),function(x){x.classList.remove('tk-ph')})})},
+ f:function(x,d){d=d==null?2:d;if(Math.abs(x)<Math.pow(10,-d)/2)x=0;return (x>0?'+':'')+x.toFixed(d)},
+ n:function(id){var v=parseFloat(document.getElementById(id).value);return v},
+ copy:function(btn,txt){function ok(){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,function(){});else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}}};
+</script>
+
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>Dry eye needs two things: symptoms and a sign of lost tear-film or ocular-surface balance.</li><li>TFOS DEWS III (2025): screen symptoms with the OSDI-6 (positive at 4 or more), then confirm with one of: non-invasive breakup time under 10 seconds, osmolarity 308 mOsm/L or more in either eye (or a difference over 8 between eyes), or ocular surface staining.</li><li>Staining counts as positive with more than 5 corneal spots, more than 9 conjunctival spots, or lid-margin staining at least 2 mm long and 25% wide.</li><li>TFOS DEWS II (2017) used the OSDI (13 or more) or DEQ-5 (6 or more) for symptoms, with the same signs.</li><li>Before labelling dry eye, rule out its mimics: allergic or infective conjunctivitis, lid disease, drug toxicity, neuropathic pain.</li></ul></div>
+
+<p class="lead">Enter the questionnaire score you recorded and the test results. The checker applies the TFOS DEWS III criteria (and shows the DEWS II equivalent), says whether the diagnosis is met, and points to the subtype to look for next. Use the official questionnaires; this page does not reproduce them.</p>
+
+<div id="de" class="tk">
+<div class="tk-card">
+ <p class="tk-h">1. Symptoms</p>
+ <div class="tk-grid">
+  <div><label for="dQ">Questionnaire used</label><select id="dQ"><option value="osdi6">OSDI-6 (DEWS III)</option><option value="osdi">OSDI, 12 items (DEWS II)</option><option value="deq5">DEQ-5 (DEWS II)</option></select></div>
+  <div><label for="dS">Score</label><input id="dS" type="number" step="0.1" placeholder="6" inputmode="decimal"></div>
+ </div>
+ <p class="tk-h" style="margin-top:12px">2. Signs (worse eye)</p>
+ <div class="tk-grid">
+  <div><label for="dBut">Non-invasive breakup time (s)</label><input id="dBut" type="number" step="0.1" placeholder="7.5" inputmode="decimal"></div>
+  <div><label for="dFBut">Fluorescein breakup time (s, if no NIBUT)</label><input id="dFBut" type="number" step="0.5" inputmode="decimal"></div>
+  <div><label for="dOR">Osmolarity, right (mOsm/L)</label><input id="dOR" type="number" step="1" placeholder="301" inputmode="numeric"></div>
+  <div><label for="dOL">Osmolarity, left (mOsm/L)</label><input id="dOL" type="number" step="1" placeholder="312" inputmode="numeric"></div>
+  <div><label for="dCo">Corneal fluorescein spots</label><input id="dCo" type="number" step="1" placeholder="3" inputmode="numeric"></div>
+  <div><label for="dCj">Conjunctival lissamine green spots</label><input id="dCj" type="number" step="1" placeholder="12" inputmode="numeric"></div>
+ </div>
+ <div class="tk-chk" style="margin-top:8px"><label><input type="checkbox" id="dLm"> Lid-margin staining at least 2 mm long and 25% of the margin width</label></div>
+ <p class="tk-h" style="margin-top:12px">3. Clues to the subtype (optional)</p>
+ <div class="tk-chk"><label><input type="checkbox" id="xMGD"> Meibomian gland dysfunction (capped glands, poor expression, dropout)</label><label><input type="checkbox" id="xAq"> Low tear meniscus or Schirmer test 5 mm or less in 5 minutes</label><label><input type="checkbox" id="xBl"> Incomplete blinking or lid closure</label><label><input type="checkbox" id="xSys"> Dry mouth, joint disease or rash (possible Sjögren syndrome)</label></div>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="dGo">Check</button><button type="button" class="tk-b" id="dEx">Load example</button><button type="button" class="tk-b" id="dClr">Clear</button></div>
+ <div id="dErr" class="tk-err" role="alert"></div>
+</div>
+<div id="dOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="de-order" class="grad-section">Test in the right order</h2>
+<ol>
+<li>Symptom questionnaire.</li>
+<li>Non-invasive tests first: breakup time without fluorescein, tear meniscus, osmolarity.</li>
+<li>Then fluorescein: breakup time (if no non-invasive device) and corneal staining.</li>
+<li>Then lissamine green: conjunctival and lid-margin staining.</li>
+<li>Last, the invasive tests: Schirmer, meibomian gland expression.</li>
+</ol>
+<p>Doing the less invasive tests first stops one test from changing the next.</p>
+<h2 id="de-mimic" class="grad-section">Conditions that mimic dry eye</h2>
+<ul><li>Allergic conjunctivitis (itching, papillae), infective conjunctivitis and blepharitis</li><li>Drop toxicity (preserved glaucoma drops)</li><li>Conjunctivochalasis, floppy eyelid syndrome, lagophthalmos</li><li>Neuropathic ocular pain (symptoms much worse than signs)</li><li>Contact lens discomfort</li></ul>
+<p>Related: <a href="artificial-tears-guide.html">artificial tears guide</a>, <a href="dry-eye-treatment.html">dry eye treatment (patient page)</a>, <a href="autologous-serum-eye-drops-preparation.html">autologous serum drops</a>.</p>
+<p class="tk-small">Criteria from the TFOS DEWS III Diagnostic Methodology report (Am J Ophthalmol 2025) and TFOS DEWS II (Ocul Surf 2017). Questionnaires are copyrighted by their owners; use the official versions. Nothing you type is stored or sent.</p>
+
+<script>
+(function(){
+ function $(i){return document.getElementById(i)}
+ function calc(){$('dErr').textContent='';var q=$('dQ').value,s=TK.n('dS'),nb=TK.n('dBut'),fb=TK.n('dFBut'),or=TK.n('dOR'),ol=TK.n('dOL'),co=TK.n('dCo'),cj=TK.n('dCj'),lm=$('dLm').checked;
+  if(isNaN(s)){$('dErr').textContent='Enter the symptom questionnaire score.';return}
+  var cut=q==='osdi6'?4:q==='osdi'?13:6,qn=q==='osdi6'?'OSDI-6':q==='osdi'?'OSDI':'DEQ-5',sym=s>=cut;
+  var S=[];
+  var but=!isNaN(nb)?nb:fb, butLab=!isNaN(nb)?'Non-invasive breakup time':'Fluorescein breakup time';
+  if(!isNaN(but))S.push([butLab+' '+but+' s',but<10,'under 10 s']);
+  var osm=NaN,osmT='';if(!isNaN(or)||!isNaN(ol)){var mx=Math.max(isNaN(or)?0:or,isNaN(ol)?0:ol),df=(!isNaN(or)&&!isNaN(ol))?Math.abs(or-ol):0;S.push(['Osmolarity '+(isNaN(or)?'–':or)+' / '+(isNaN(ol)?'–':ol)+' mOsm/L'+(df?' (difference '+df+')':''),mx>=308||df>8,'308 or more in either eye, or a difference over 8'])}
+  var stain=(!isNaN(co)&&co>5)||(!isNaN(cj)&&cj>9)||lm;if(!isNaN(co)||!isNaN(cj)||lm)S.push(['Ocular surface staining: cornea '+(isNaN(co)?'–':co)+', conjunctiva '+(isNaN(cj)?'–':cj)+(lm?', lid margin positive':''),stain,'corneal over 5, conjunctival over 9, or lid margin']);
+  var sign=S.some(function(x){return x[1]});
+  var dx=sym&&sign;
+  var h='<p class="tk-big">'+(dx?'Dry eye disease: criteria met':(sym?'Symptoms positive, no confirming sign yet':(sign?'Signs present without symptoms':'Criteria not met')))+'</p>';
+  h+='<span class="tk-tag '+(sym?'tk-warn':'tk-ok')+'">'+qn+' '+s+' (positive at '+cut+' or more)</span> <span class="tk-tag '+(sign?'tk-warn':'tk-ok')+'">Homeostasis signs: '+S.filter(function(x){return x[1]}).length+' of '+S.length+' tested</span>';
+  h+='<div class="table-responsive"><table class="tk-t"><thead><tr><th>Sign</th><th>Positive when</th><th>Result</th></tr></thead><tbody>'+S.map(function(x){return '<tr'+(x[1]?' class="best"':'')+'><td>'+x[0]+'</td><td>'+x[2]+'</td><td>'+(x[1]?'Positive':'Negative')+'</td></tr>'}).join('')+'</tbody></table></div>';
+  var nx=[];
+  if(!dx&&sym&&!sign)nx.push('Symptoms without signs: complete the tests not yet done, repeat on another day, and think of mimics, especially neuropathic pain if symptoms are much worse than signs.');
+  if(!dx&&!sym&&sign)nx.push('Signs without symptoms: this does not meet the definition of dry eye disease (which requires symptoms), but watch it, especially before cataract or refractive surgery, contact lens fitting, or with reduced corneal sensation.');
+  var ev=$('xMGD').checked,aq=$('xAq').checked;
+  if(dx){if(ev&&aq)nx.push('Mixed evaporative and aqueous-deficient picture: treat both (lid care and meibomian treatment plus tear supplements, then anti-inflammatory treatment).');else if(ev)nx.push('Evaporative dry eye from meibomian gland dysfunction is the commonest type: warm compresses and lid hygiene, lipid-containing drops, and in-office treatments if needed.');else if(aq)nx.push('Aqueous-deficient picture: screen for Sjögren syndrome and other systemic causes; tear supplements, anti-inflammatory drops and punctal plugs.');else nx.push('Sub-classify next: look at the meibomian glands, tear meniscus or Schirmer test, and blinking.')}
+  if($('xBl').checked)nx.push('Incomplete blinking or lid closure: blinking exercises, treat lagophthalmos, check for floppy eyelid syndrome.');
+  if($('xSys').checked)nx.push('Possible Sjögren syndrome: refer for serology (anti-Ro/SSA, anti-La/SSB) and a rheumatology opinion.');
+  if(nx.length)h+='<ul>'+nx.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" onclick="window.print()">Print</button></div>';
+  $('dOut').innerHTML=h;$('dOut').style.display='block'}
+ $('dGo').onclick=calc;
+ $('dEx').onclick=function(){$('dQ').value='osdi6';var v={dS:6,dBut:7.5,dOR:301,dOL:312,dCo:3,dCj:12};for(var k in v)$(k).value=v[k];$('dFBut').value='';$('dLm').checked=false;$('xMGD').checked=true;['xAq','xBl','xSys'].forEach(function(i){$(i).checked=false});calc()};
+ $('dClr').onclick=function(){['dS','dBut','dFBut','dOR','dOL','dCo','dCj'].forEach(function(i){$(i).value=''});['dLm','xMGD','xAq','xBl','xSys'].forEach(function(i){$(i).checked=false});$('dOut').style.display='none'};
+ TK.ph('dOut');
+})();
+</script>

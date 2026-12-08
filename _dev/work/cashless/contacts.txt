@@ -1,0 +1,36 @@
+# key | cashless email (as published) | helpline | source url
+star|support@starhealth.in|1800 425 2255 · 044 6900 6900|https://www.starhealth.in/contact/
+care|customerfirst@careinsurance.com|1800 102 4488|https://www.careinsurance.com/health-insurance-claim-center.html
+niva||1860 500 8888|https://transactions.nivabupa.com/pages/doc/claim_form/pre-auth-claim-form.pdf
+icicil|ihealthcare@icicilombard.com|1800 2666|https://ilhc.icicilombard.com/il-health-care-contact-us.html
+hdfc|care@hdfcergo.com|022 6234 6234|https://www.hdfcergo.com/documents/downloads/claimforms/PRE_AUT_1.pdf
+bajaj|careforyou@bajajgeneral.com|1800 209 5858|https://general.bajajallianz.com/Corp/content/health/health_claim_forms/ReimbursementFormA+B2016.pdf
+abhi||022 6225 7600|https://www.adityabirlahealthinsurance.com/assets/pdf/Preauthorization-Form.pdf
+liberty|Preauth@Libertyinsurance.in|020 6712 5757|https://www.libertyinsurance.in/Docx/Cashless%20Preauthorization%20Request%20Form.pdf
+sompo|healthserve@universalsompo.com|1800 200 4030|https://www.universalsompo.com/assets/file/claims/part-c-cashless-request-form.pdf
+mediassist|cashless@mediassist.in|1800 425 9449 (fax 1800 425 9559)|https://www.royalsundaram.in/claims/health-insurance-claims
+mdindia||1800 233 1166 (fax 1860 233 4449)|https://mdindiaonline.com/pdf/IRDA%20-%20Pre%20Auth%20Form.pdf
+healthassist||1800 102 5671|https://safewaytpa.in/documents/4_PRE_AUTHFORM-IRDA.pdf
+digit|nonnetworkhospital.cashless@godigit.com (non-network hospitals)||https://www.godigit.com/health-insurance/file-a-claim
+iffco|support@iffcotokio.co.in|1800 103 5499|https://www.iffcotokio.co.in/health-insurance/claims
+generali|GCI.Health@generalicentral.com|1800 103 8889 · 1800 209 1016|https://www.generalicentralinsurance.com/health-insurance/health-claim-process
+zk|care@zurichkotak.com|1800 2120|https://www.zurichkotak.com/services/claims/health-insurance-claim
+manipal|customercare@manipalcigna.com|1800 102 4462|https://www.manipalcigna.com/downloads/claims
+royal|care@royalsundaram.in|1860 258 0000 · 1860 425 0000|https://www.royalsundaram.in/claims/health-insurance-claims
+phs|al.request@paramounttpa.com|022 6834 2424|https://www.royalsundaram.in/claims/health-insurance-claims
+tata|customersupport@tataaig.com|022 6489 8282 · SMS "GetCashless" to 7428192242 (non-network)|https://www.tataaig.com/claims-process
+zuno||1800 12000|https://www.hizuno.com/claims
+magma||1800 266 3202|https://www.magmainsurance.com/downloads
+raheja|customercare@rahejaqbe.com|1800 102 7723|https://www.rahejaqbe.com/claims/health-claims
+galaxy|anywherecashless@galaxyhealth.com|1800 203 0007|https://www.galaxyhealth.com/claims/cashless-everywhere
+narayana|support@narayanahealth.insurance|+91 98210 34071 · 1800 2030 234 (senior citizens)|https://www.narayanahealth.insurance/cashless-claim
+shriram|chd@shriramgi.com|1800 300 30000 · 1800 103 3009|https://www.shriramgi.com/claims
+kshema|info@kshema.co|1800 572 3013|https://kshema.co/en/health/kshema-group-health-insurance-policy
+volo|cashless@volohealthtpa.com|1800 202 022|https://www.rahejaqbe.com/claims/health-claims
+vidal|help@vidalhealthtpa.com|1800 425 7878 · 080 2800 4114|https://www.rahejaqbe.com/claims/health-claims
+healthindia|customersupport@healthindiatpa.com|1800 220 102|https://www.rahejaqbe.com/claims/health-claims
+newindia|customercare.ho@newindia.co.in (escalation)|1800 209 1415|https://www.newindia.co.in/contact-us
+indusind|services@indusindinsurance.com|+91 22 4890 3009 (on admission) · 022 6593 4188|https://www.indusindinsurance.com/health-insurance-claims
+acko||Cashless is handled by FHPL TPA: see the Family Health Plan card.|https://www.acko.com/health-insurance/list-of-tpa-for-acko/
+sbi|sbig.health@sbigeneral.in|1800 210 3366 · 1800 210 6366|https://www.sbigeneral.in/claim/health
+goodhealth||1860 425 3232|https://ilhc.icicilombard.com/PDF/Good_Health_TPA_Insurance_TPA_Ltd.pdf

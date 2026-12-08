@@ -1,0 +1,47 @@
+<style id="ivs-style">
+#ivs{--a:#C9530C;--ad:#A7430A;--br:#5B2410;--ln:#EFDCCB;--sand:#FBEFE4;font-family:Roboto,Arial,sans-serif;color:#2B211C}
+#ivs .ivs-bar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+#ivs .ivs-seg{display:inline-flex;background:var(--sand);border:1px solid var(--ln);border-radius:999px;padding:3px}
+#ivs .ivs-seg button{border:0;background:transparent;padding:7px 16px;border-radius:999px;font-weight:600;color:var(--br);font-size:15px;cursor:pointer}
+#ivs .ivs-seg button[aria-pressed=true]{background:var(--a);color:#fff}
+#ivs .ivs-stage{position:relative;border-radius:14px;overflow:hidden;background:#222;touch-action:pan-y;line-height:0}
+#ivs canvas{width:100%;height:auto;display:block;cursor:crosshair}
+#ivs .ivs-div{position:absolute;top:0;bottom:0;width:44px;margin-left:-22px;background:transparent;border:0;padding:0;cursor:ew-resize;touch-action:none}
+#ivs .ivs-div span{position:absolute;top:50%;left:50%;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:#fff;border:3px solid var(--a);box-shadow:0 2px 8px rgba(0,0,0,.35)}
+#ivs .ivs-div span:before{content:"\2039\00a0\203A";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:bold 20px/1 Arial;color:var(--br)}
+#ivs .ivs-div:focus-visible span{outline:3px solid #1d4e89}
+#ivs .ivs-badges .ivs-num{position:absolute;top:10px;transform:translateX(-50%)}
+#ivs .ivs-num{display:inline-flex;width:30px;height:30px;border-radius:50%;align-items:center;justify-content:center;font-weight:700;color:#fff;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3);font-size:15px;line-height:1}
+#ivs .n0{background:#b9770e}#ivs .n1{background:#1f6f78}#ivs .n2{background:#c0392b}
+#ivs .ivs-busy{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.65);color:#fff;font-size:13px;padding:4px 10px;border-radius:999px;line-height:1.4}
+#ivs .ivs-chips{display:flex;margin-top:6px;gap:0}
+#ivs .ivs-chips span{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:13px;font-weight:600;color:#fff;padding:5px 8px;border-right:2px solid #fff;min-width:0}
+#ivs .ivs-chips .c0{background:#b9770e}#ivs .ivs-chips .c1{background:#1f6f78}#ivs .ivs-chips .c2{background:#c0392b}
+#ivs .ivs-hint{font-size:14px;color:#6B5D55;margin:8px 0}
+#ivs .ivs-presets{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 14px}
+#ivs .ivs-presets span{font-weight:700;color:var(--br);margin-right:4px}
+#ivs .ivs-presets button{border:1px solid var(--ln);background:#fff;color:var(--ad);border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer}
+#ivs .ivs-presets button:hover{background:var(--sand)}
+#ivs .ivs-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){#ivs .ivs-cards{grid-template-columns:1fr}}
+#ivs .ivs-card{border:1px solid var(--ln);border-radius:14px;padding:12px;background:#fff;box-shadow:0 6px 24px rgba(91,36,16,.06);font-size:15px}
+#ivs .ivs-card-h{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+#ivs select{max-width:100%;border:1px solid #d9c3b0;border-radius:8px;padding:6px 8px;font-size:15px;background:#fff;color:#2B211C}
+#ivs .ivs-card-h select{flex:1;font-weight:600}
+#ivs .ivs-row{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:6px 0;font-size:14px;color:#6B5D55}
+#ivs .ivs-row label{display:flex;gap:6px;align-items:center;margin:0}
+#ivs .ivs-row[hidden],#ivs [hidden]{display:none!important}
+#ivs .ivs-dis{width:100%}
+#ivs .ivs-tab{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+#ivs .ivs-tab th{font-weight:500;color:#6B5D55;padding:4px 6px 4px 0;border-bottom:1px solid #f3e6da;text-align:left}
+#ivs .ivs-tab td{font-weight:700;padding:4px 0;border-bottom:1px solid #f3e6da;text-align:right}
+#ivs td.ok{color:#1e7b45}#ivs td.mid{color:#a26a00}#ivs td.bad{color:#b23a1d}
+#ivs .ivs-sum{margin:6px 0;line-height:1.5}
+#ivs .ivs-adv p{margin:6px 0;padding:7px 9px;border-radius:8px;line-height:1.45;font-size:14px}
+#ivs .ivs-dis-t{background:#f4f6f9}
+#ivs .ivs-warn{background:#fdecea;border-left:4px solid #c0392b}
+#ivs .ivs-note{background:#fff6e5;border-left:4px solid #d68910}
+#ivs .ivs-info{background:#eef6f1;border-left:4px solid #1e7b45}
+#ivs .ivs-more{font-size:14px;margin:6px 0 0}
+#ivs .ivs-more a{color:var(--ad);text-decoration:underline}
+</style>

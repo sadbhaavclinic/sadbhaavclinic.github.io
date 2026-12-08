@@ -1,0 +1,103 @@
+<style>
+.tk{font-size:16px}.tk *{box-sizing:border-box}.tk-card{background:#f5f8fb;border:1px solid #d6dee6;border-radius:10px;padding:14px;margin:12px 0;color:#1c2733}
+.tk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tk label{display:block;font-size:.85rem;color:#5b6b7b;margin-bottom:3px}
+.tk input,.tk select,.tk textarea{width:100%;padding:8px 10px;font-size:1rem;border:1px solid #c9d4df;border-radius:8px;background:#fff;color:#1c2733}
+.tk textarea{font-family:ui-monospace,Consolas,monospace;font-size:.9rem;min-height:150px}
+.tk-h{font-weight:700;margin:0 0 8px;color:#1D4E89}.tk-small{font-size:.86rem;color:#5b6b7b;margin:8px 0 0}
+.tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tk-b{padding:8px 14px;font-size:.95rem;border-radius:8px;border:1px solid #1D4E89;background:#fff;color:#1D4E89;cursor:pointer}.tk-b.pri{background:#1D4E89;color:#fff}
+.tk-err{color:#b3261e;margin:8px 0 0;font-weight:600}.tk-big{font-size:1.25rem;font-weight:700;color:#1D4E89;margin:0 0 6px}
+.tk-tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:600;color:#fff;margin:2px 0}.tk-ok{background:#1f7a4d}.tk-warn{background:#b26a00}.tk-bad{background:#b3261e}.tk-info{background:#1D4E89}
+.tk-t{border-collapse:collapse;width:100%;margin-top:8px;font-size:.95rem;background:#fff}.tk-t th,.tk-t td{border:1px solid #d6dee6;padding:5px 8px;text-align:left;vertical-align:top}.tk-t th{color:#5b6b7b;font-size:.85rem}.tk-t tr.best td{background:#eaf3ec;font-weight:600}
+.tk-work{margin:12px 0 4px;background:#fff;border:1px solid #d6dee6;border-radius:8px;padding:8px 12px}.tk-work summary{cursor:pointer;font-weight:700;color:#1D4E89}.tk-work ol,.tk-work ul{margin:8px 0 0;padding-left:1.3em}.tk-work li{margin:5px 0}
+.tk-chk label{display:flex;gap:8px;align-items:flex-start;color:#1c2733;font-size:.95rem;margin:4px 0}.tk-chk input{width:auto;margin-top:4px}
+[data-theme=dark] .tk-card,[data-theme=dark] .tk-work{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}[data-theme=dark] .tk-t{background:#1d2430}[data-theme=dark] .tk-t th,[data-theme=dark] .tk-t td{border-color:#3a4a5e}[data-theme=dark] .tk-chk label{color:#e8edf3}
+@page{margin:10mm}@media print{.tk-ph{display:none!important}.tk-noprint{display:none!important}.tk-out{zoom:.85}}
+</style>
+<script>
+var TK={ph:function(id){window.addEventListener('beforeprint',function(){var el=document.getElementById(id);if(!el||el.style.display==='none')return;while(el&&el!==document.body){Array.prototype.forEach.call(el.parentNode.children,function(x){if(x!==el&&x.tagName!=='SCRIPT'&&x.tagName!=='STYLE')x.classList.add('tk-ph')});el=el.parentNode}});window.addEventListener('afterprint',function(){Array.prototype.forEach.call(document.querySelectorAll('.tk-ph'),function(x){x.classList.remove('tk-ph')})})},
+ f:function(x,d){d=d==null?2:d;if(Math.abs(x)<Math.pow(10,-d)/2)x=0;return (x>0?'+':'')+x.toFixed(d)},
+ n:function(id){var v=parseFloat(document.getElementById(id).value);return v},
+ copy:function(btn,txt){function ok(){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,function(){});else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}}};
+</script>
+
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>Surgical tables (Parks, with later modifications) link the angle in prism dioptres to millimetres of recession or resection; they are averages, not rules.</li><li>Esotropia: bilateral medial rectus recession, or one-eye medial rectus recession with lateral rectus resection. Exotropia: bilateral lateral rectus recession, or one-eye lateral rectus recession with medial rectus resection.</li><li>Do relatively more medial rectus surgery when the near angle is larger, and more lateral rectus surgery when the distance angle is larger.</li><li>Adult divergence-insufficiency esotropia often needs about 1 mm more medial rectus recession per muscle than the tables (PEDIG).</li><li>Beyond about 50Δ, consider three or four muscles; avoid large lateral rectus recessions when there is lateral incomitance.</li></ul></div>
+
+<p class="lead">Enter the deviation and the procedure. The tool reads the standard table (Parks-based numbers with Kenneth Wright's modifications), interpolates between rows to the nearest 0.5 mm, and lists the adjustments to consider. Every surgeon adjusts tables to their own results: treat these as a starting point to discuss with your consultant.</p>
+
+<div id="sq" class="tk">
+<div class="tk-card">
+ <div class="tk-grid">
+  <div><label for="qDev">Deviation type</label><select id="qDev"><option value="et">Esotropia</option><option value="xt">Exotropia</option></select></div>
+  <div><label for="qPD">Angle to correct (prism dioptres)</label><input id="qPD" type="number" step="1" min="10" max="60" placeholder="30" inputmode="numeric"></div>
+  <div><label for="qProc">Procedure</label><select id="qProc"><option value="bi">Bilateral (two muscles, both eyes)</option><option value="rr">Recess–resect (one eye)</option></select></div>
+ </div>
+ <div class="tk-chk" style="margin-top:8px">
+  <label><input type="checkbox" id="qNear"> Near angle clearly larger than distance angle</label>
+  <label><input type="checkbox" id="qDist"> Distance angle clearly larger than near angle</label>
+  <label><input type="checkbox" id="qDI"> Adult divergence-insufficiency esotropia</label>
+  <label><input type="checkbox" id="qInc"> Lateral incomitance (exotropia smaller in side gaze)</label>
+  <label><input type="checkbox" id="qRe"> Re-operation or residual deviation after previous surgery</label>
+  <label><input type="checkbox" id="qNoFus"> No potential for fusion (for example a blind eye)</label>
+ </div>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="qGo">Show dose</button><button type="button" class="tk-b" id="qClr">Clear</button></div>
+ <div id="qErr" class="tk-err" role="alert"></div>
+</div>
+<div id="qOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="sq-table" class="grad-section">The tables</h2>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th rowspan="2">Angle</th><th colspan="1">Esotropia: both eyes</th><th colspan="2">Esotropia: one eye</th><th colspan="2">Exotropia: both eyes</th><th colspan="2">Exotropia: one eye</th></tr><tr><th>MR recession OU</th><th>MR recession</th><th>LR resection</th><th>LR recession OU</th><th>MR resection OU</th><th>LR recession</th><th>MR resection</th></tr></thead><tbody>
+<tr><td>15Δ</td><td>3.0</td><td>3.0</td><td>3.5</td><td>4.0</td><td>3.0</td><td>4.0</td><td>3.0</td></tr>
+<tr><td>20Δ</td><td>3.5</td><td>3.5</td><td>4.0</td><td>5.0</td><td>4.0</td><td>5.0</td><td>4.0</td></tr>
+<tr><td>25Δ</td><td>4.0</td><td>4.0</td><td>5.0</td><td>6.0</td><td>5.0</td><td>6.0</td><td>4.5</td></tr>
+<tr><td>30Δ</td><td>4.5</td><td>4.5</td><td>5.5</td><td>7.0</td><td>5.5</td><td>6.5</td><td>5.0</td></tr>
+<tr><td>35Δ</td><td>5.0</td><td>5.0</td><td>6.0</td><td>7.5</td><td>6.0</td><td>7.0</td><td>5.5</td></tr>
+<tr><td>40Δ</td><td>5.5</td><td>5.5</td><td>6.5</td><td>8.0</td><td>6.5</td><td>7.5</td><td>6.0</td></tr>
+<tr><td>50Δ</td><td>6.0</td><td>6.0</td><td>7.0</td><td>9.0</td><td>7.0</td><td>8.5</td><td>6.5</td></tr>
+</tbody></table></div>
+<p class="tk-small">Millimetres from the muscle insertion. Source: table derived from Parks with Kenneth Wright's personal modifications (in "Principles of Strabismus Surgery for Common Horizontal and Vertical Strabismus Types", IntechOpen). Surgeons and centres vary: other published versions differ by about 0.5 mm in places (for example bilateral medial rectus resection for 30Δ exotropia is 5.5 mm here and 6.0 mm in some tables; see the <a href="strabismus-measurement-reference.html">strabismus measurement reference</a>).</p>
+
+<h2 id="sq-adj" class="grad-section">Adjusting the dose</h2>
+<ul>
+<li><strong>Near–distance disparity:</strong> more surgery on the medial recti when the near angle is larger (convergence excess, convergence insufficiency), more on the lateral recti when the distance angle is larger (divergence excess).</li>
+<li><strong>Re-operations:</strong> scarring and previous recession change the response; reduce lateral rectus resection for residual esotropia after a large medial rectus recession (6 mm or more).</li>
+<li><strong>No fusion potential:</strong> a small residual esotropia is more stable and cosmetically acceptable than a consecutive exotropia, so many surgeons do slightly less.</li>
+<li><strong>Adults with divergence-insufficiency esotropia:</strong> PEDIG found that a dose about 1 mm greater than Parks's tables per medial rectus was a reasonable strategy.</li>
+<li><strong>Intermittent exotropia in children:</strong> some surgeons aim for a small initial overcorrection, because exotropia tends to drift back.</li>
+</ul>
+<p>Related: <a href="esotropia-exotropia-types.html">esotropia and exotropia types</a>, <a href="strabismus-measurement-reference.html">strabismus measurement reference</a>, <a href="convergence-insufficiency-excess.html">convergence insufficiency and excess</a>, <a href="newcastle.html">Newcastle control score</a>.</p>
+<p class="tk-small">For learning and planning discussion only. Surgical doses must be decided by the operating surgeon. Nothing you type is stored or sent.</p>
+
+<script>
+(function(){
+ function $(i){return document.getElementById(i)}
+ var PD=[15,20,25,30,35,40,50];
+ var T={et:{bi:[['Medial rectus recession, both eyes',[3,3.5,4,4.5,5,5.5,6]]],rr:[['Medial rectus recession',[3,3.5,4,4.5,5,5.5,6]],['Lateral rectus resection',[3.5,4,5,5.5,6,6.5,7]]]},
+        xt:{bi:[['Lateral rectus recession, both eyes',[4,5,6,7,7.5,8,9]],['(alternative) Medial rectus resection, both eyes',[3,4,5,5.5,6,6.5,7]]],rr:[['Lateral rectus recession',[4,5,6,6.5,7,7.5,8.5]],['Medial rectus resection',[3,4,4.5,5,5.5,6,6.5]]]}};
+ function interp(arr,x){if(x<=PD[0])return arr[0];if(x>=PD[PD.length-1])return arr[arr.length-1];for(var i=0;i<PD.length-1;i++){if(x>=PD[i]&&x<=PD[i+1]){return arr[i]+(x-PD[i])*(arr[i+1]-arr[i])/(PD[i+1]-PD[i])}}}
+ function r05(x){return Math.round(x*2)/2}
+ function calc(){$('qErr').textContent='';var dev=$('qDev').value,pd=TK.n('qPD'),pr=$('qProc').value;
+  if(isNaN(pd)||pd<10){$('qErr').textContent='Enter the angle in prism dioptres (10 or more).';return}
+  var rows=T[dev][pr],notes=[],h='';
+  if(pd<15)notes.push('Below 15Δ the tables are least reliable; small angles may be better observed or treated with prisms or orthoptic exercises.');
+  if(pd>50)notes.push('Above 50Δ the table stops: consider surgery on three or four muscles, or larger doses from your own outcomes.');
+  if($('qNear').checked)notes.push(dev==='et'?'Near angle larger: favour bilateral medial rectus recession (consider posterior fixation or augmented recession for high AC/A).':'Near angle larger (convergence insufficiency type): favour medial rectus resection.');
+  if($('qDist').checked)notes.push(dev==='xt'?'Distance angle larger (divergence excess): favour bilateral lateral rectus recession.':'Distance angle larger (divergence insufficiency): lateral rectus resection or larger medial rectus recession.');
+  if($('qDI').checked&&dev==='et')notes.push('Adult divergence-insufficiency esotropia: PEDIG found that about 1 mm more medial rectus recession per muscle than the tables was a reasonable strategy.');
+  if($('qInc').checked&&dev==='xt')notes.push('Lateral incomitance: avoid large lateral rectus recessions; consider recess–resect or a smaller recession.');
+  if($('qRe').checked)notes.push('Re-operation: response is less predictable. For residual esotropia after a large medial rectus recession (6 mm or more), lower the lateral rectus resection numbers.');
+  if($('qNoFus').checked)notes.push('No fusion potential: many surgeons aim slightly less, accepting a small residual esotropia rather than risking consecutive exotropia.');
+  h+='<p class="tk-big">'+(dev==='et'?'Esotropia':'Exotropia')+' '+pd+'Δ: '+(pr==='bi'?'bilateral surgery':'recess–resect, one eye')+'</p>';
+  h+='<div class="table-responsive"><table class="tk-t"><thead><tr><th>Muscle</th><th>Table value</th><th>Suggested (nearest 0.5 mm)</th></tr></thead><tbody>';
+  rows.forEach(function(r){var v=interp(r[1],pd),adj=v;if($('qDI').checked&&dev==='et'&&/Medial rectus recession/.test(r[0]))adj=v+1;h+='<tr><td>'+r[0]+'</td><td>'+v.toFixed(2)+' mm</td><td><b>'+r05(adj).toFixed(1)+' mm</b>'+(adj!==v?' (+1 mm, divergence insufficiency)':'')+'</td></tr>'});
+  h+='</tbody></table></div>';
+  if(notes.length)h+='<ul>'+notes.map(function(n){return '<li>'+n+'</li>'}).join('')+'</ul>';
+  h+='<p class="tk-small">Measured from the insertion. Interpolated between the table rows (15, 20, 25, 30, 35, 40, 50Δ).</p>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" onclick="window.print()">Print</button></div>';
+  $('qOut').innerHTML=h;$('qOut').style.display='block'}
+ $('qGo').onclick=calc;
+ ['qDev','qPD','qProc','qNear','qDist','qDI','qInc','qRe','qNoFus'].forEach(function(i){$(i).addEventListener('change',function(){if($('qOut').style.display==='block')calc()})});
+ $('qClr').onclick=function(){$('qPD').value='';['qNear','qDist','qDI','qInc','qRe','qNoFus'].forEach(function(i){$(i).checked=false});$('qOut').style.display='none'};
+ TK.ph('qOut');
+})();
+</script>

@@ -1,0 +1,139 @@
+<style>
+.bx-wrap{border:1px solid #c9d6e3;border-radius:6px;background:#fff;font-size:13.5px;color:#1f2d3d;margin:14px 0}
+.bx-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;background:#1D4E89;color:#fff;padding:8px 12px;border-radius:6px 6px 0 0}
+.bx-head b{font-size:15px;letter-spacing:.3px}.bx-head input{background:#fff;border:0;border-radius:3px;padding:2px 6px;font-size:13px;width:150px}
+.bx-set{display:flex;flex-wrap:wrap;gap:8px 14px;padding:8px 12px;background:#f4f8fc;border-bottom:1px solid #d5e3f3}
+.bx-set label{font-size:12px;color:#4A5868;display:block;margin:0}.bx-set input,.bx-set select{width:110px;padding:2px 4px;font-size:13px;border:1px solid #b9c9da;border-radius:3px}
+.bx-set .bx-wide input{width:190px}.bx-chk{font-size:12.5px;align-self:end}.bx-chk input{width:auto!important;margin-right:4px;vertical-align:-2px}
+.bx-eyes{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.bx-eye{padding:8px 10px;border-right:1px solid #d5e3f3}.bx-eye:last-child{border-right:0}
+.bx-eh{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px;padding:4px 8px;border-radius:4px;margin-bottom:6px}
+.bx-od .bx-eh{background:#e8f1fb;color:#1D4E89}.bx-os .bx-eh{background:#eaf6ef;color:#1e6b3a}
+.bx-eh select{font-size:12px;font-weight:400;padding:1px 3px}
+.bx-sec{font-size:11.5px;text-transform:uppercase;letter-spacing:.6px;color:#5f6b7a;margin:8px 0 3px;font-weight:700}
+.bx-m{width:100%;border-collapse:collapse}.bx-m td{border-bottom:1px solid #eef2f6;padding:2px 4px;white-space:nowrap}
+.bx-m td:first-child{color:#4A5868;width:38%}.bx-m input{width:70px;padding:1px 4px;font-size:13px;border:1px solid #c9d6e3;border-radius:3px;text-align:right}
+.bx-m .ax{width:56px}.bx-m .ro{font-weight:600}
+.bx-f{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bx-fb{border:1px solid #d5e3f3;border-radius:4px;overflow:hidden}.bx-fb.bx-sug{border-color:#7bb38c}
+.bx-ft{background:#f4f8fc;padding:3px 6px;font-weight:700;font-size:12.5px;display:flex;justify-content:space-between}.bx-sug .bx-ft{background:#eaf6ef}
+.bx-fc{font-size:11px;color:#5f6b7a;padding:1px 6px}
+.bx-p{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.bx-p th{font-size:11px;color:#5f6b7a;font-weight:600;padding:1px 6px;text-align:right}
+.bx-p td{padding:1px 6px;text-align:right;font-size:13px}.bx-p tr.hit td{background:#fff3c4;font-weight:700}
+.bx-fe{border-top:1px solid #eef2f6;padding:2px 6px;font-size:12px}
+.bx-warn{border-left:4px solid #c77700;background:#fff8ec;padding:6px 10px;margin:8px 0;font-size:13px}.bx-warn ul{margin:2px 0 0 16px;padding:0}
+.bx-tor{font-size:12.5px;margin-top:6px;border:1px solid #d5e3f3;border-radius:4px;padding:5px 7px;background:#fbfdff}
+.bx-foot{padding:6px 12px;border-top:1px solid #d5e3f3;font-size:12px;color:#5f6b7a}
+.bx-btn{border:1px solid #1D4E89;background:#1D4E89;color:#fff;border-radius:4px;padding:5px 11px;font-size:13px;cursor:pointer;margin:6px 6px 0 0}.bx-btn.bx-g{background:#fff;color:#1D4E89}
+.cx-ok{color:#1e7b3a;font-weight:600}.cx-bad{color:#b3261e;font-weight:600}.cx-mid{color:#9a5b00;font-weight:600}
+@media(max-width:760px){.bx-eyes{grid-template-columns:1fr}.bx-eye{border-right:0;border-bottom:1px solid #d5e3f3}}
+@media(max-width:420px){.bx-f{grid-template-columns:1fr}}
+@media print{body *{visibility:hidden}#iolcalc,#iolcalc *{visibility:visible}#iolcalc{position:absolute;left:0;top:0;width:100%;font-size:11px}#iolcalc .bx-noprint{display:none}.bx-eyes{grid-template-columns:1fr 1fr!important}#iolcalc input,#iolcalc select{border:0!important;background:transparent!important}}
+</style>
+<div class="bx-wrap" id="iolcalc">
+<div class="bx-head"><b>Biometry and IOL calculation</b><span><input id="bxName" type="text" placeholder="Patient name or ID (optional)" aria-label="Patient name or ID"> &nbsp;<span id="bxDate"></span></span></div>
+<div class="bx-set">
+ <div class="bx-wide"><label for="bxModel">IOL model</label><input id="bxModel" type="text" value="" placeholder="e.g. hydrophobic acrylic, 1-piece"></div>
+ <div><label for="ioA">A-constant (SRK/T)</label><input id="ioA" type="number" step="0.01" value="119.00" inputmode="decimal"></div>
+ <div><label for="ioA0">Haigis a0</label><input id="ioA0" type="number" step="0.001" value="" placeholder="from A" inputmode="decimal"></div>
+ <div><label for="ioA1">a1</label><input id="ioA1" type="number" step="0.001" value="" placeholder="0.4" inputmode="decimal"></div>
+ <div><label for="ioA2">a2</label><input id="ioA2" type="number" step="0.001" value="" placeholder="0.1" inputmode="decimal"></div>
+ <div><label for="ioSIA">SIA (D)</label><input id="ioSIA" type="number" step="0.01" value="0.30" inputmode="decimal"></div>
+ <div><label for="bxIncSite">Incision</label><select id="bxIncSite"><option value="temporal">Temporal</option><option value="superior">Superior</option><option value="custom">Custom meridian</option></select></div>
+ <div id="bxIncWrap" style="display:none"><label for="ioInc">Meridian (&deg;)</label><input id="ioInc" type="number" step="1" value="" inputmode="decimal"></div>
+ <div><label for="ioAge">Age (years)</label><input id="ioAge" type="number" step="1" value="" inputmode="decimal"></div>
+ <div class="bx-chk"><input type="checkbox" id="ioWK"><label for="ioWK" style="display:inline">Wang-Koch for AL &gt; 25 mm</label></div>
+ <div class="bx-chk"><input type="checkbox" id="ioPost"><label for="ioPost" style="display:inline">Previous LASIK, PRK, SMILE or RK</label></div>
+</div>
+<div class="bx-eyes">
+ <div class="bx-eye bx-od" data-eye="od"></div>
+ <div class="bx-eye bx-os" data-eye="os"></div>
+</div>
+<div class="bx-foot"><span id="bxNote"></span>
+ <div class="bx-noprint"><button type="button" class="bx-btn" id="ioPrint">Print report</button><button type="button" class="bx-btn bx-g" id="ioCopy">Copy summary for notes</button><button type="button" class="bx-btn bx-g" id="bxCopyEye">Copy right-eye values to left</button><button type="button" class="bx-btn bx-g" id="bxClear">Clear both eyes</button></div>
+ <p style="margin:6px 0 0">For learning and cross-checking only. Base surgical decisions on your biometer's software and validated online calculators, with lens constants optimised for your IOL. Nothing is stored or sent.</p></div>
+</div>
+<script>
+{{ENGINE}}
+(function(){
+var EYES={od:{n:'OD',full:'Right eye',d:{AL:'23.50',ACD:'3.20',LT:'4.50',CCT:'540',WTW:'11.9',K1:'43.50',K1A:'180',K2:'44.50',T:'0'}},
+          os:{n:'OS',full:'Left eye',d:{AL:'23.45',ACD:'3.18',LT:'4.52',CCT:'545',WTW:'11.9',K1:'43.60',K1A:'5',K2:'44.40',T:'0'}}};
+var ORDER=['srkt','hol1','hq','haigis'];
+function $(i){return document.getElementById(i)}
+function num(i){var e=$(i);if(!e)return NaN;var x=parseFloat(e.value);return isNaN(x)?NaN:x}
+function f2(x){return (x>0?'+':(x<0?'':' '))+x.toFixed(2)}
+function axisNorm(a){a=a%180;if(a<0)a+=180;return a}
+function vec(c,ax){var t=2*ax*Math.PI/180;return [c*Math.cos(t),c*Math.sin(t)]}
+function unvec(x,y){var c=Math.sqrt(x*x+y*y);return [c,axisNorm(Math.atan2(y,x)*90/Math.PI)]}
+function orient(ax){ax=axisNorm(ax);if(ax>=60&&ax<=120)return'WTR';if(ax<=30||ax>=150)return'ATR';return'oblique'}
+function sulcus(P){if(P>27.5)return P-1.5;if(P>17.5)return P-1.0;if(P>9.5)return P-0.5;return P}
+function rec(L){if(L<22)return['hq','haigis'];if(L<=24.5)return['srkt','hol1','hq','haigis'];if(L<=26)return['srkt','hol1','haigis'];return['srkt','haigis']}
+function recTxt(L){if(L<22)return'Short eye: Hoffer Q and Haigis usually do best of these.';if(L<=24.5)return'Average eye: the four formulas perform similarly.';if(L<=26)return'Medium-long eye: SRK/T, Holladay 1 and Haigis perform well.';return'Long eye: SRK/T and Haigis do best; consider Wang-Koch and a slightly myopic target.'}
+function row(lbl,id,unit,val,extra){return '<tr><td>'+lbl+'</td><td><input id="'+id+'" type="number" step="any" value="'+val+'" inputmode="decimal" aria-label="'+lbl+'"> '+unit+(extra||'')+'</td></tr>'}
+function buildEye(k){var E=EYES[k],p='bx'+k,d=E.d;
+ var h='<div class="bx-eh"><span>'+E.n+' <span style="font-weight:400;font-size:12.5px">'+E.full+'</span></span><select id="'+p+'Lens" aria-label="Lens status"><option>Phakic</option><option>Pseudophakic</option><option>Aphakic</option></select></div>';
+ h+='<div class="bx-sec">Biometric values</div><table class="bx-m">'+row('AL',p+'AL','mm',d.AL)+row('ACD',p+'ACD','mm',d.ACD,' <span style="font-size:11px;color:#5f6b7a">(epithelium)</span>')+row('LT',p+'LT','mm',d.LT)+row('CCT',p+'CCT','&micro;m',d.CCT)+row('WTW',p+'WTW','mm',d.WTW)+'</table>';
+ h+='<div class="bx-sec">Keratometry</div><table class="bx-m">'+row('K1 (flat)',p+'K1','D',d.K1,' @ <input id="'+p+'K1A" class="ax" type="number" step="1" value="'+d.K1A+'" inputmode="decimal" aria-label="K1 axis">&deg;')
+  +'<tr><td>K2 (steep)</td><td><input id="'+p+'K2" type="number" step="any" value="'+d.K2+'" inputmode="decimal" aria-label="K2 (steep)"> D @ <span class="ro" id="'+p+'K2A"></span>&deg;</td></tr>'
+  +'<tr><td>&Delta;K</td><td class="ro" id="'+p+'DK"></td></tr><tr><td>Mean K (SE)</td><td class="ro" id="'+p+'MK"></td></tr></table>';
+ h+='<div class="bx-sec">Target refraction</div><table class="bx-m">'+row('Target',p+'T','D',d.T)+'</table>';
+ h+='<div class="bx-sec">IOL calculation</div><div id="'+p+'Out"></div>';
+ return h}
+['od','os'].forEach(function(k){document.querySelector('.bx-eye[data-eye="'+k+'"]').innerHTML=buildEye(k)});
+var dt=new Date();$('bxDate').textContent=dt.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
+function incMeridian(k){var s=$('bxIncSite').value;if(s==='custom'){return num('ioInc')}if(s==='superior')return 90;return k==='od'?180:0}
+function eyeData(k){var p='bx'+k;return{L:num(p+'AL'),ACD:num(p+'ACD'),K1:num(p+'K1'),K1A:num(p+'K1A'),K2:num(p+'K2'),T:num(p+'T')}}
+var summary={};
+function calcEye(k,c,warnG){var p='bx'+k,e=eyeData(k),out=$(p+'Out'),warn=[];summary[k]='';
+ var K1=e.K1,K2=e.K2,L=e.L;var a2=isNaN(e.K1A)?NaN:axisNorm(e.K1A+90);$(p+'K2A').textContent=isNaN(a2)?'–':(Math.round(a2)||180);
+ if(!(K1>30&&K1<60)||!(K2>30&&K2<60)){$(p+'DK').textContent='–';$(p+'MK').textContent='–'}else{var cyl=Math.abs(K2-K1),st=K2>=K1?a2:e.K1A;$(p+'DK').textContent='-'+cyl.toFixed(2)+' D @ '+(isNaN(st)?'–':((Math.round(axisNorm(st))||180)+'°'));$(p+'MK').textContent=((K1+K2)/2).toFixed(2)+' D ('+(337.5/((K1+K2)/2)).toFixed(2)+' mm)'}
+ if(!(L>14&&L<40)||!(K1>30&&K1<60)||!(K2>30&&K2<60)){out.innerHTML='<p style="color:#5f6b7a;font-size:12.5px">Enter AL and both K readings for this eye.</p>';return null}
+ var T=isNaN(e.T)?0:e.T,K=(K1+K2)/2,ACD=e.ACD;
+ if($('ioPost').checked)warn.push('<span class="cx-bad">Previous corneal refractive surgery: standard formulas give a hyperopic surprise. Do not use these results; see <a href="post-refractive-iol-calculation.html">post-refractive methods</a>.</span>');
+ if(L<21||L>26.5)warn.push('AL '+L.toFixed(2)+' mm is outside 21–26.5 mm: confirm the scan.');
+ if(K<41||K>47)warn.push('Mean K '+K.toFixed(2)+' D is outside 41–47 D: repeat keratometry.');
+ if(isNaN(ACD))warn.push('No ACD: Haigis needs measured ACD.');else if(ACD<2.2||ACD>4.2)warn.push('ACD '+ACD.toFixed(2)+' mm is unusual.');
+ if(Math.abs(K2-K1)>6)warn.push('Corneal cylinder above 6 D: check for keratoconus or error.');
+ var wk=$('ioWK').checked&&L>25;if(L>25&&!$('ioWK').checked)warn.push('Long eye: consider the Wang-Koch adjustment.');
+ var r=rec(L),html='<div class="bx-f">',emme={};
+ ORDER.forEach(function(fk){var F=IOLF.F[fk];var Lk=L;if(wk&&IOLF.WK[fk])Lk=IOLF.WK[fk][0]*L+IOLF.WK[fk][1];
+  var cst=fk==='srkt'?'A '+c.A.toFixed(2):fk==='hol1'?'SF '+c.sf.toFixed(2):fk==='hq'?'pACD '+c.pacd.toFixed(2):'a0 '+c.a0.toFixed(2)+' a1 '+c.a1+' a2 '+c.a2;
+  var P=F.f(Lk,K,c,T,ACD),P0=F.f(Lk,K,c,0,ACD),isR=r.indexOf(fk)>-1;
+  html+='<div class="bx-fb'+(isR?' bx-sug':'')+'"><div class="bx-ft"><span>'+F.n+'</span>'+(isR?'<span class="cx-ok" title="Suits this axial length">&#10003;</span>':'')+'</div><div class="bx-fc">'+cst+(wk&&IOLF.WK[fk]?' · AL '+Lk.toFixed(2):'')+'</div>';
+  if(isNaN(P)){html+='<p style="padding:3px 6px;font-size:12px;color:#5f6b7a">Not available'+(fk==='haigis'?' (needs ACD)':'')+'</p></div>';return}
+  var base=Math.round(P*2)/2,rows=[];for(var dd=-1.5;dd<=1.5001;dd+=0.5){var I=base+dd;rows.push([I,IOLF.refFor(F.f,Lk,K,c,I,ACD)])}
+  var best=rows.slice().sort(function(a,b){var da=Math.abs(a[1]-T)+(a[1]>T?0.06:0),db=Math.abs(b[1]-T)+(b[1]>T?0.06:0);return da-db})[0];
+  html+='<table class="bx-p"><tr><th>IOL (D)</th><th>Ref (D)</th></tr>'+rows.map(function(o){return'<tr'+(o[0]===best[0]?' class="hit"':'')+'><td>'+o[0].toFixed(1)+'</td><td>'+(isNaN(o[1])?'–':f2(o[1]))+'</td></tr>'}).join('')+'</table>';
+  html+='<div class="bx-fe">Emme. IOL: <b>'+P0.toFixed(2)+'</b> D</div></div>';
+  emme[fk]=best;});
+ html+='</div><p style="font-size:12px;margin:4px 0 0">'+recTxt(L)+' Highlighted row: power closest to target '+f2(T)+' D.</p>';
+ var keys=Object.keys(emme).filter(function(x){return r.indexOf(x)>-1});if(keys.length>1){var ps=keys.map(function(x){return emme[x][0]});var spread=Math.max.apply(null,ps)-Math.min.apply(null,ps);if(spread>0.5)warn.push('<span class="cx-mid">Suited formulas differ by '+spread.toFixed(1)+' D: re-check biometry.</span>')}
+ var ch=emme.srkt?emme.srkt[0]:NaN;if(!isNaN(ch))html+='<p style="font-size:12px;margin:3px 0 0">Sulcus (3-piece, no optic capture): about '+sulcus(ch).toFixed(1)+' D for '+ch.toFixed(1)+' D in the bag.</p>';
+ // toric
+ if(!isNaN(e.K1A)){var cylA=Math.abs(K2-K1),steep=K2>=K1?a2:axisNorm(e.K1A),S=num('ioSIA'),inc=incMeridian(k),cv=vec(cylA,steep),x=cv[0],y=cv[1];
+  if(S>0&&!isNaN(inc)){var sv=vec(S,axisNorm(inc+90));x+=sv[0];y+=sv[1]}
+  var net=unvec(x,y),nc=net[0],nax=Math.round(net[1])%180||180,o=orient(nax),lim=o==='ATR'?0.75:1.0,iolCyl=nc*1.46;
+  var tt='<div class="bx-tor"><b>Toric check:</b> corneal '+cylA.toFixed(2)+' D @ '+(Math.round(steep)%180||180)+'&deg;; after incision '+nc.toFixed(2)+' D @ '+nax+'&deg; ('+o+'). ';
+  if(nc>=lim){tt+='<span class="cx-ok">Toric IOL preferred</span> (IOL-plane cylinder about '+iolCyl.toFixed(2)+' D, axis about '+nax+'&deg;). Confirm with the Barrett Toric calculator.';summary[k+'t']=' Toric: '+nc.toFixed(2)+' D @ '+nax+' ('+o+').'}
+  else if(nc>=lim-0.25){tt+='<span class="cx-mid">Borderline</span>: low-power toric or <a href="lricalculator.html">LRIs</a>.'}else tt+='Non-toric IOL reasonable.';
+  html+=tt+'</div>';}
+ if(warn.length)html='<div class="bx-warn"><b>Check:</b><ul>'+warn.map(function(w){return'<li>'+w+'</li>'}).join('')+'</ul></div>'+html;
+ out.innerHTML=html;
+ summary[k]=EYES[k].n+': AL '+L.toFixed(2)+', K '+K1.toFixed(2)+'/'+K2.toFixed(2)+', ACD '+(isNaN(ACD)?'-':ACD.toFixed(2))+', target '+f2(T)+'; '+Object.keys(emme).map(function(x){return IOLF.F[x].n+' '+emme[x][0].toFixed(1)+' ('+f2(emme[x][1])+')'}).join(', ')+'.'+(summary[k+'t']||'');
+ return{L:L,K:K};}
+function calc(){var A=num('ioA');if(!(A>110&&A<125)){$('bxNote').innerHTML='<span class="cx-bad">Enter an A-constant between 110 and 125.</span>';return}
+ var c=IOLF.consts(A);if($('ioA0').value!==''&&!isNaN(num('ioA0'))){c.a0=num('ioA0');c.a1=isNaN(num('ioA1'))?0.4:num('ioA1');c.a2=isNaN(num('ioA2'))?0.1:num('ioA2');c.a0est=false}
+ summary.odt='';summary.ost='';var od=calcEye('od',c),os=calcEye('os',c),notes=[];
+ var age=num('ioAge');if(age>0&&age<10)notes.push('<span class="cx-bad">Child under 10: see <a href="paediatric-cataract-iol-power-calculation.html">paediatric IOL power</a> for undercorrection targets.</span>');
+ if(od&&os){var dl=Math.abs(od.L-os.L),dk=Math.abs(od.K-os.K);if(dl>0.3)notes.push('<span class="cx-mid">AL differs by '+dl.toFixed(2)+' mm between eyes (more than 0.3 mm): re-measure unless anisometropia explains it.</span>');if(dk>0.9)notes.push('<span class="cx-mid">Mean K differs by '+dk.toFixed(2)+' D between eyes (more than 0.9 D): re-measure.</span>');if(dl<=0.3&&dk<=0.9)notes.push('<span class="cx-ok">Interocular check passed</span> (AL difference '+dl.toFixed(2)+' mm, K difference '+dk.toFixed(2)+' D).')}
+ notes.push('Constants: A '+c.A.toFixed(2)+', SRK/T ACD '+c.acd.toFixed(2)+', Holladay SF '+c.sf.toFixed(2)+', Hoffer pACD '+c.pacd.toFixed(2)+', Haigis a0 '+c.a0.toFixed(2)+(c.a0est?' (estimated from A)':'')+'.');
+ $('bxNote').innerHTML=notes.join(' ');}
+document.getElementById('iolcalc').addEventListener('input',calc);document.getElementById('iolcalc').addEventListener('change',calc);
+$('bxIncSite').addEventListener('change',function(){$('bxIncWrap').style.display=this.value==='custom'?'':'none'});
+$('ioPrint').addEventListener('click',function(){window.print()});
+$('ioCopy').addEventListener('click',function(){var t='Biometry and IOL calculation (RPC Rounds, for cross-checking)'+($('bxModel').value?' · IOL '+$('bxModel').value:'')+' · A '+num('ioA')+'. '+[summary.od,summary.os].filter(Boolean).join(' ');try{navigator.clipboard.writeText(t);this.textContent='Copied'}catch(e){window.prompt('Copy this summary',t)}});
+$('bxCopyEye').addEventListener('click',function(){['AL','ACD','LT','CCT','WTW','K1','K2','T'].forEach(function(f){$('bxos'+f).value=$('bxod'+f).value});var a=num('bxodK1A');$('bxosK1A').value=isNaN(a)?'':Math.round(axisNorm(180-a))||180;calc()});
+$('bxClear').addEventListener('click',function(){['od','os'].forEach(function(k){['AL','ACD','LT','CCT','WTW','K1','K1A','K2'].forEach(function(f){$('bx'+k+f).value=''});$('bx'+k+'T').value='0'});calc()});
+calc();
+})();
+</script>

@@ -16,6 +16,46 @@
   "featured": true
  },
  {
+  "title": "From Autorefraction to Prescription",
+  "subtitle": "A practical handbook of clinical refraction",
+  "cover": "images/from-autorefraction-to-prescription-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HL984HVR?tag=dhavalb20-21",
+  "category": "Optometrists",
+  "featured": true
+ },
+ {
+  "title": "From Printout to Diagnosis",
+  "subtitle": "A Practical Handbook of Optical Coherence Tomography (Practical Eye Care: From Machine to Decision, book 2)",
+  "cover": "images/from-printout-to-diagnosis-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HMRSBGJV?tag=dhavalb20-21",
+  "category": "Optometrists",
+  "featured": true
+ },
+ {
+  "title": "From Biometry to the Right IOL",
+  "subtitle": "A Practical Handbook of Biometry and IOL Planning (Practical Eye Care: From Machine to Decision, book 3)",
+  "cover": "images/from-biometry-to-the-right-iol-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0GX33VX5M?tag=dhavalb20-21",
+  "category": "Optometrists",
+  "featured": true
+ },
+ {
+  "title": "From Grey Scale to Decision",
+  "subtitle": "A Practical Handbook of Visual Field Testing (Practical Eye Care: From Machine to Decision, book 4)",
+  "cover": "images/from-grey-scale-to-decision-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HQYYPLZY?tag=dhavalb20-21",
+  "category": "Optometrists",
+  "featured": true
+ },
+ {
+  "title": "From Corneal Map to Decision",
+  "subtitle": "A Practical Handbook of Corneal Topography and Tomography (Practical Eye Care: From Machine to Decision, book 5)",
+  "cover": "images/from-corneal-map-to-decision-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HSP6FG1P?tag=dhavalb20-21",
+  "category": "Optometrists",
+  "featured": true
+ },
+ {
   "title": "OphthTech Decoded: Ophthalmic Technician, Assistant and Imaging",
   "subtitle": "Certification exam edition: 3,140 original MCQs, 78 OSCE stations and 375 viva questions",
   "cover": "images/ophthtech-decoded-cover.jpg",
@@ -238,6 +278,22 @@
   "amazonUrl": "https://www.amazon.in/dp/B0HH9YTYBN?tag=dhavalb20-21",
   "category": "Medical Students",
   "featured": false
+ },
+ {
+  "title": "Kids, Screens & Short-Sightedness",
+  "subtitle": "The Eye Doctor's Quick Guides, Book 1. A plain-language guide for parents on myopia in children: two hours of daylight, screen habits by age and the treatments that slow it",
+  "cover": "images/kids-screens-short-sightedness-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HV3KY8SS?tag=dhavalb20-21",
+  "category": "Patients",
+  "featured": true
+ },
+ {
+  "title": "Cataract Surgery",
+  "subtitle": "The Eye Doctor's Quick Guides, Book 2. A plain-language guide for patients and families: choosing the lens, getting ready, the day of surgery, eye drops and recovery",
+  "cover": "images/cataract-surgery-quick-guide-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HV3GP315?tag=dhavalb20-21",
+  "category": "Patients",
+  "featured": true
  },
  {
   "title": "Beyond the Blindfold",

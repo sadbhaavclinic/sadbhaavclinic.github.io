@@ -1,0 +1,44 @@
+# key | name | type | preauth | claim | page   (blank = none found)
+star|Star Health and Allied Insurance|ins|||https://www.starhealth.in/claims/
+care|Care Health Insurance (formerly Religare)|ins|https://cms.careinsurance.com/cms/public/uploads/download_center/pre-authorization-form.pdf||https://www.careinsurance.com/health-insurance-claim-forms.html
+niva|Niva Bupa Health Insurance (formerly Max Bupa)|ins|https://transactions.nivabupa.com/pages/doc/claim_form/pre-auth-claim-form.pdf|https://transactions.nivabupa.com/pages/doc/claim_form/ReimbursementClaimForm.pdf|https://transactions.nivabupa.com/pages/downloads.aspx
+icicil|ICICI Lombard General Insurance|ins|https://www.icicilombard.com/docs/default-source/default-document-library/download-pre-authorisation-form.pdf|https://www.icicilombard.com/docs/default-source/downloads/claim_form_ihealthcare.pdf|https://ilhc.icicilombard.com/claims.html
+hdfc|HDFC ERGO General Insurance|ins|https://www.hdfcergo.com/documents/downloads/claimforms/PRE_AUT_1.pdf||https://www.hdfcergo.com/download/claim-form/health
+bajaj|Bajaj General Insurance (formerly Bajaj Allianz)|ins|https://general.bajajallianz.com/Corp/content/health/health_claim_forms/cashless_request_form.pdf|https://general.bajajallianz.com/Corp/content/claim/Reimbursement_claim_intimation_form.pdf|https://general.bajajallianz.com/BagicCorp/bajaj_home/claims/claim_form.jsp
+abhi|Aditya Birla Health Insurance|ins|https://www.adityabirlacapital.com/healthinsurance/assets/pdf/Preauthorization-Form.pdf|https://www.adityabirlacapital.com/healthinsurance/assets/pdf/Claim-Form-Part-A.pdf ; https://www.adityabirlacapital.com/healthinsurance/assets/pdf/Claim-Form-Part-B.pdf|
+tata|Tata AIG General Insurance|ins||https://www.tataaig.com/s3/all_medicare_c73ac3dea5.pdf|https://www.tataaig.com/claims-process
+chola|Cholamandalam MS General Insurance|ins||https://www.cholainsurance.com/documents/d/guest/chola-ms-reimbursement-claim-form|https://www.cholainsurance.com/claim-forms
+generali|Generali Central Insurance (formerly Future Generali)|ins||https://www.generalicentralinsurance.com/downloads/health-insurance/health-total/claim-forms/health-total-claim-form.pdf|https://www.generalicentralinsurance.com/customer-service/downloads
+digit|Go Digit General Insurance|ins|https://cdn.godigit.com/GO_DIGIT_GENERAL_INSURANCE_CASHLESS_FORM.pdf||https://www.godigit.com/health-insurance/file-a-claim
+iffco|IFFCO-Tokio General Insurance|ins|https://www.iffcotokio.co.in/content/dam/iffcotokio/iffco-pdf/sites/default/files/download_forms/Health%20Cashless%20Request%20Form_4.pdf|https://www.iffcotokio.co.in/content/dam/iffcotokio/pdfs/health-claim-form-2.pdf|https://www.iffcotokio.co.in/claims/claim-forms
+indusind|IndusInd General Insurance (formerly Reliance General)|ins||https://www.reliancegeneral.co.in/Downloads/Health_(TPA)_Claim_FormA.pdf ; https://www.reliancegeneral.co.in/Downloads/Health_(TPA)_Claim_FormB.pdf|https://transact.indusindinsurance.com/insurance/claims/claim-page-health.aspx
+zk|Zurich Kotak General Insurance (formerly Kotak General)|ins||https://www.zurichkotak.com/docs/default-source/default-document-library/health-insurance---claim-form---part-a36b8a7d8ab7a60adacbfff0000d284de.pdf?sfvrsn=64c2c7ab_0 ; https://cms.zurichkotak.com/uploads/Health_Insurance_Part_B_Claim_Form_ZK_v1_24_25_23072024_bc038c95fa.pdf|https://www.zurichkotak.com/services/claims/health-insurance-claim
+manipal|ManipalCigna Health Insurance|ins|||https://www.manipalcigna.com/downloads/claims
+royal|Royal Sundaram General Insurance|ins||https://grouphealth.royalsundaram.in/HBPortal/EmpDownloads/NewClaimFrom.pdf|https://www.royalsundaram.in/claims/health-insurance-claims
+sbi|SBI General Insurance|ins||https://content.sbigeneral.in/uploads/62163b48adc94f18bf154a1f12557f45.pdf|https://www.sbigeneral.in/claim/claims-form-download
+sompo|Universal Sompo General Insurance|ins|https://www.universalsompo.com/assets/file/claims/part-c-cashless-request-form.pdf|https://www.universalsompo.com/assets/file/claims/ig-health-claim.pdf|https://www.universalsompo.com/claims/claims-forms/
+zuno|Zuno General Insurance (formerly Edelweiss General)|ins|||https://www.hizuno.com/downloads
+acko|Acko General Insurance|ins||https://acko-cms.ackoassets.com/Claim_Form_Acko_Group_Health_Insurance_Policy_f0ae948b40.pdf|https://www.acko.com/download/
+liberty|Liberty General Insurance|ins|https://www.libertyinsurance.in/Docx/Cashless%20Preauthorization%20Request%20Form.pdf||https://www.libertyinsurance.in/customer-support/download-forms.html
+magma|Magma General Insurance (formerly Magma HDI)|ins||https://www.magmainsurance.com/documents/5553002/5571063/Claim_Form_part_B+Group+Health+Insurance.pdf/54a685f7-8fde-75bb-26d8-509e8257a4a2?t=1713326426328|https://www.magmainsurance.com/downloads
+navi|Navi General Insurance|ins|||https://navi.com/insurance/downloads/other-documents
+raheja|Raheja QBE General Insurance|ins|https://www.rahejaqbe.com/uploads/images/health-claim/pdf/Cashless_Hospitalisation_Form.pdf|https://www.rahejaqbe.com/uploads/images/health-qube-super-saver-plan/pdf/download/Retail_Health_Claim_Form.pdf|https://www.rahejaqbe.com/claims/health-claims
+newindia|The New India Assurance|psu||https://www.newindia.co.in/cms/24b38b03-6b17-42e8-b047-43c7784c6528/Claim_Form.pdf?guest=true|
+national|National Insurance Company|psu||https://nationalinsurance.nic.co.in/en/file/claim-formpdf-1|
+oriental|The Oriental Insurance Company|psu|||https://csc.orientalinsurance.org.in/download-claim-form
+united|United India Insurance|psu|||https://uiic.co.in/en/claims/claim-forms
+mediassist|Medi Assist Insurance TPA|tpa|https://t.mediassist.in/Resource/Guide/CASHLESS_FORM.pdf|https://t.mediassist.in/Resource/PolicyDocs/Reimbursement_ClaimForm.pdf|https://blog.mediassist.in/download-medi-assist-claim-forms/
+mdindia|MDIndia Health Insurance TPA|tpa|https://mdindiaonline.com/pdf/IRDA%20-%20Pre%20Auth%20Form.pdf||https://mdindiaonline.com/staticpages/Static_DownloadForms.aspx
+vidal|Vidal Health Insurance TPA|tpa|||https://www.vidalhealthtpa.com/vidalhealthtpa/downloads.html
+phs|Paramount Health Services and Insurance TPA (PHS)|tpa|||
+fhpl|Family Health Plan Insurance TPA (FHPL)|tpa||https://www.fhpl.net/Forms/REIMBURSEMENT%20CLAIM%20FORM.pdf|https://www.fhpl.net/Main/OnlinePreAuthorization
+ericson|Ericson Insurance TPA|tpa|||https://www.ericsontpa.com/Downloads.aspx
+volo|Volo Health Insurance TPA (formerly East West Assist)|tpa|||https://www.volohealthtpa.com/checklist
+healthassist|Health Assist Insurance TPA (formerly Safeway)|tpa|https://safewaytpa.in/documents/4_PRE_AUTHFORM-IRDA.pdf||
+healthindia|Health India Insurance TPA|tpa|||https://healthindiatpa.com/Download_forms.aspx
+goodhealth|Good Health Insurance TPA|tpa|||
+medsave|Medsave Health Insurance TPA|tpa|||
+galaxy|Galaxy Health Insurance|ins|||https://www.galaxyhealth.com/claims/cashless-everywhere
+narayana|Narayana Health Insurance|ins|||https://www.narayanahealth.insurance/cashless-claim
+shriram|Shriram General Insurance|ins||https://cdn.shriramgi.com/webassets/download/claim/47bafbd9-69a3-4ae8-8189-52d608574341_REIMBURSEMENT%20CLAIM%20FORM%20-%20INDEMNITY%20PRODUCTS%20%20(1).pdf|https://www.shriramgi.com/claims
+kshema|Kshema General Insurance|ins|||https://kshema.co/en/claim

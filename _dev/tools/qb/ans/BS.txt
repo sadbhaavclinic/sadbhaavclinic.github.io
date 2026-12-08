@@ -1,0 +1,580 @@
+@@ 1
+# Development of the eye
+- Optic vesicle (neuroectoderm, day 22–25) evaginates from the forebrain; induces the lens placode from surface ectoderm.
+- Optic vesicle invaginates to form the double-layered optic cup: outer layer → RPE, inner layer → neurosensory retina; the optic (choroidal) fissure closes by week 7.
+- Surface ectoderm: lens, corneal and conjunctival epithelium, lacrimal gland, lid skin. Neural crest: corneal stroma and endothelium, trabecular meshwork, iris stroma, sclera, choroid stroma. Mesoderm: extraocular muscles, vascular endothelium.
+- Hyaloid artery and tunica vasculosa lentis regress by birth; macula matures after birth (fovea by about 4 years).
+# Developmental anomalies (retinal and others)
+- Optic cup: anophthalmia, microphthalmos, coloboma (failed fissure closure), optic pit, morning glory disc, retinal dysplasia.
+- Neural crest: Axenfeld–Rieger, Peters anomaly, congenital glaucoma, sclerocornea.
+- Vascular: persistent fetal vasculature, Bergmeister papilla, Mittendorf dot, persistent pupillary membrane.
+- Lens: congenital cataract, lenticonus, coloboma of the lens.
+- Retina: foveal hypoplasia (albinism, aniridia), myelinated nerve fibres, ROP (incomplete vascularisation).
+@@ 2
+# Embryology
+- Failure of closure of the optic (embryonic) fissure in weeks 5–7; inferonasal position.
+# Clinical types
+- Iris (keyhole pupil), ciliary body, lens notch, choroid–retina (white bare sclera with pigmented margins), optic disc; complete or partial; uni- or bilateral.
+- Typical (inferonasal) vs atypical (other meridians, other causes).
+# Associations
+- Microphthalmos and orbital cyst; CHARGE (coloboma, heart defects, choanal atresia, retarded growth, genital and ear anomalies; CHD7 gene); trisomy 13, cat-eye syndrome, Goldenhar, PAX2 (renal coloboma syndrome).
+# Complications
+- Retinal detachment (breaks at the coloboma margin, often hard to see); choroidal neovascularisation at the edge; amblyopia, nystagmus, field defects (superior).
+# Management
+- Refraction and amblyopia therapy; tinted or iris-printed contact lenses for photophobia; prophylactic laser along the margin is debated.
+- RD: vitrectomy with laser along the coloboma margin and silicone oil.
+- Genetic counselling and systemic evaluation.
+@@ 9
+# Development
+- Primary vitreous (hyaloid system), secondary vitreous (definitive, avascular collagen), tertiary vitreous (zonules).
+# Anatomy and attachments
+- About 4 mL, 80% of globe volume; cortex and central vitreous; Cloquet’s canal.
+- Attachments: vitreous base (strongest, straddling the ora serrata), optic disc margin, macula, along retinal vessels, Wieger’s ligament (to the posterior lens capsule, Berger’s space).
+# Composition and metabolism
+- 98–99% water; type II collagen fibrils and hyaluronan; ascorbate, low protein; ageing causes liquefaction (synchysis) and collapse (syneresis) leading to posterior vitreous detachment.
+# Clinical examination
+- Slit lamp with a +90 D or contact lens; indirect ophthalmoscopy; B-scan ultrasound (opacities, PVD, haemorrhage); OCT for vitreomacular interface; Weiss ring for PVD.
+@@ 11
+# Pigmented epithelia of the eye
+- RPE (retina), pigmented ciliary epithelium (outer layer), iris pigment epithelium (posterior two layers): all from the outer layer of the optic cup.
+# RPE: structure
+- Single layer of hexagonal cells, apical microvilli interdigitate with photoreceptor outer segments, basal infoldings on Bruch’s membrane, tight junctions (outer blood–retinal barrier), melanosomes and lipofuscin.
+# RPE: functions
+- Phagocytosis of shed outer segments; visual cycle (11-cis retinal regeneration; RPE65); transport of nutrients and ions, pumping fluid out of the subretinal space (keeps retina attached); absorbing stray light; secreting growth factors (VEGF, PEDF); immune privilege.
+# Clinical significance
+- AMD, RPE65-associated Leber congenital amaurosis (voretigene gene therapy), Best disease, CSCR, retinitis pigmentosa, RPE tears, CHRPE, drug toxicity (hydroxychloroquine).
+@@ 12
+# Blood–aqueous barrier
+- Tight junctions of the non-pigmented ciliary epithelium and iris vascular endothelium.
+# Blood–retinal barrier
+- Inner: tight junctions of retinal capillary endothelium (with pericytes). Outer: RPE tight junctions.
+# In health
+- Maintain clear media, protein-poor aqueous, immune privilege, stable retinal environment.
+# In disease
+- Breakdown: uveitis (flare, cells), diabetes (macular oedema), CRVO, surgery (CME), trauma; fluorescein leakage on angiography.
+# Drugs and barriers
+- Barriers limit systemic drugs reaching the eye: lipophilic, small, unbound drugs penetrate better (fluoroquinolones, linezolid, voriconazole); inflamed eyes allow more entry.
+- Hence intravitreal, periocular and implant delivery; steroids and anti-VEGF stabilise a broken barrier.
+@@ 13
+# Rods and cones
+- Rods (about 120 million): rhodopsin, scotopic vision, high sensitivity, peripheral; peak density about 20° from fixation.
+- Cones (about 6 million): three opsins (S, M, L), photopic and colour vision, central (fovea only cones).
+- Electron microscopy: outer segment (stacked discs in rods, folded membrane in cones), connecting cilium, inner segment (ellipsoid with mitochondria, myoid), nucleus, synaptic terminal (rod spherule, cone pedicle).
+# Photochemistry (phototransduction)
+- Light isomerises 11-cis retinal to all-trans → activated rhodopsin (metarhodopsin II) → transducin → phosphodiesterase → cGMP falls → cation channels close → hyperpolarisation → reduced glutamate release.
+- Visual cycle regenerates 11-cis retinal in the RPE (RPE65) or via Müller cells for cones.
+# Dark and light adaptation
+- Dark adaptation curve: cone limb (about 7–10 min), rod–cone break, rod limb (about 30 min).
+- Influences: pre-adapting light intensity, vitamin A status, age, pupil size, retinal disease (RP, congenital stationary night blindness, fundus albipunctatus), drugs.
+@@ 26
+# Classification
+- Corticosteroids; antimetabolites (methotrexate, azathioprine, mycophenolate); T-cell inhibitors (calcineurin inhibitors: cyclosporine, tacrolimus); alkylating agents (cyclophosphamide, chlorambucil); biologics (anti-TNF: adalimumab, infliximab; anti-IL-6: tocilizumab; anti-CD20: rituximab); immunomodulators (interferon alfa).
+# Cyclosporine
+- Inhibits calcineurin and IL-2 production by T cells; systemic in uveitis (Behçet, VKH); topical 0.05–0.1% in dry eye and vernal keratoconjunctivitis; nephrotoxicity and hypertension systemically.
+# Role in eye disease
+- Non-infectious uveitis: steroid-sparing (methotrexate, mycophenolate), adalimumab (VISUAL trials), JIA uveitis (methotrexate, adalimumab).
+- Scleritis (necrotising: cyclophosphamide, rituximab), ocular cicatricial pemphigoid, Mooren’s ulcer, thyroid eye disease (mycophenolate, tocilizumab), high-risk keratoplasty.
+- Monitoring: blood counts, liver and renal function; screen for TB and hepatitis before biologics.
+@@ 27
+# Types
+- Intravitreal injections; biodegradable implants (dexamethasone 0.7 mg); non-biodegradable (fluocinolone 0.19 mg, 0.18 mg; port delivery system for ranibizumab); sustained-release glaucoma implants (bimatoprost SR); periocular depots (sub-Tenon triamcinolone); encapsulated cell technology (ciliary neurotrophic factor).
+# Indications
+- Macular oedema (diabetes, vein occlusion, uveitis), neovascular AMD, posterior uveitis, endophthalmitis, CMV retinitis, glaucoma.
+# Limitations
+- Invasive (endophthalmitis, RD, haemorrhage), cataract and IOP rise with steroids, implant migration into the AC in aphakia, cost, repeated procedures, variable release kinetics.
+@@ 30
+# Classification
+- By potency and route: topical (prednisolone acetate 1%, dexamethasone 0.1%, difluprednate 0.05%, loteprednol and fluorometholone as “soft” steroids), periocular, intravitreal (triamcinolone, dexamethasone and fluocinolone implants), systemic (prednisolone, IV methylprednisolone).
+# Indications
+- Uveitis, scleritis, post-operative inflammation, allergic eye disease, corneal graft rejection, macular oedema, optic neuritis (IV), giant cell arteritis, thyroid eye disease, traumatic and inflammatory conditions.
+# Complications
+- Ocular: raised IOP (steroid responders), posterior subcapsular cataract, delayed healing, infection (HSV, fungal), ptosis, CSCR.
+- Systemic: diabetes, hypertension, osteoporosis, peptic ulcer, adrenal suppression, mood change, infection; taper after prolonged use.
+@@ 37
+# Mitomycin C
+- Alkylating antibiotic; cross-links DNA; acts throughout the cell cycle; about 100 times more potent than 5-FU.
+- Uses: trabeculectomy (0.2–0.4 mg/mL), pterygium excision, PRK haze prophylaxis (0.02%), ocular surface squamous neoplasia (0.02–0.04% drops), DCR.
+- Side effects: thin avascular blebs, leaks, hypotony, blebitis, scleral melt, limbal stem cell deficiency, endothelial toxicity.
+# 5-Fluorouracil
+- Pyrimidine analogue; blocks thymidylate synthase; S-phase specific.
+- Uses: trabeculectomy and bleb needling (5 mg subconjunctival), ocular surface squamous neoplasia (1% drops).
+- Side effects: corneal epithelial toxicity, punctate keratitis, wound leaks.
+@@ 38
+# Mechanism
+- Botulinum toxin A cleaves SNAP-25 and blocks acetylcholine release at the neuromuscular junction; effect begins in 2–3 days, lasts about 3 months.
+# Preparation
+- 100-unit vial reconstituted with preservative-free saline (for example 2.5 mL gives 4 U per 0.1 mL); use within the time stated in the product information.
+# Indications
+- Blepharospasm, hemifacial spasm, strabismus (sixth nerve palsy, small-angle and infantile esotropia), protective ptosis for corneal exposure, lacrimal gland hypersecretion, cosmetic.
+# Contraindications
+- Myasthenia gravis and Lambert–Eaton, pregnancy and breastfeeding, infection at site, aminoglycoside use, allergy.
+# Adverse effects
+- Ptosis, diplopia, lagophthalmos and exposure keratitis, ectropion, dry eye, bruising; antibody formation with frequent high doses.
+@@ 40
+# Phototoxicity
+- Light-induced retinal damage: photochemical (blue light; solar and operating-microscope maculopathy), thermal, mechanical; worse with photosensitisers (psoralens, tetracyclines).
+# Ocular toxicity of systemic drugs
+- Ethambutol: optic neuropathy (dose-related; central scotoma, red-green defect); isoniazid: optic neuritis; rifabutin: uveitis.
+- Hydroxychloroquine and chloroquine: bull’s-eye maculopathy; screen at baseline then yearly after 5 years (earlier if risk), keep dose ≤ 5 mg/kg real weight; SD-OCT and 10-2 fields.
+- Sildenafil: blue-tinged vision, possible NAION.
+- Amiodarone: vortex keratopathy, optic neuropathy. Corticosteroids: cataract, glaucoma. Tamoxifen: crystalline retinopathy. Topiramate: bilateral angle closure. Vigabatrin: field constriction. Isotretinoin: dry eye, night blindness. Pentosan polysulfate: maculopathy. MEK inhibitors: serous retinopathy.
+@@ 44
+# Types (Gell and Coombs)
+- Type I (IgE, immediate): seasonal and perennial allergic conjunctivitis, VKC, AKC (partly), drug allergy.
+- Type II (cytotoxic antibody): ocular cicatricial pemphigoid, Mooren’s ulcer (partly).
+- Type III (immune complex): scleritis and peripheral ulcerative keratitis in rheumatoid arthritis, marginal keratitis, Stevens–Johnson (partly).
+- Type IV (delayed, T cell): phlyctenulosis, contact dermatoblepharitis, corneal graft rejection, sympathetic ophthalmia.
+# Management
+- Remove the trigger; cold compresses; mast cell stabilisers and dual-action antihistamines (olopatadine); short steroid courses; cyclosporine or tacrolimus in VKC and AKC; systemic immunosuppression for scleritis and pemphigoid.
+@@ 48
+# Stains
+- Gram (bacteria), KOH 10% wet mount and calcofluor white (fungi, Acanthamoeba cysts), Giemsa (inclusion bodies, eosinophils), Ziehl–Neelsen (acid-fast, Nocardia modified).
+# Culture media
+- Blood and chocolate agar, Sabouraud dextrose agar (fungi), non-nutrient agar with E. coli overlay (Acanthamoeba), brain-heart infusion, thioglycolate (anaerobes), Löwenstein–Jensen (mycobacteria).
+# Molecular and serological
+- PCR: viral (HSV, VZV, CMV), fungal, Acanthamoeba; aqueous and vitreous taps; rapid but contamination risk.
+- ELISA: antibodies and antigens (toxoplasma, toxocara, chlamydia).
+# Conjunctival impression cytology
+- Cellulose acetate paper picks up surface cells: goblet cell density, squamous metaplasia (Nelson grading), limbal stem cell deficiency (goblet cells on the cornea), ocular surface neoplasia.
+@@ 50
+# Importance
+- Diagnosis, prognosis, genetic counselling, prenatal and pre-implantation testing, and gene therapy.
+# Methods
+- Karyotype, targeted panels, whole-exome and genome sequencing, mitochondrial DNA testing.
+# Important blinding disorders
+- Retinoblastoma (RB1; two-hit hypothesis), retinitis pigmentosa (RHO and others), Leber congenital amaurosis (RPE65: voretigene neparvovec), Leber hereditary optic neuropathy (mtDNA 11778, 3460, 14484), congenital glaucoma (CYP1B1), aniridia (PAX6; WAGR), Stargardt (ABCA4), corneal dystrophies (TGFBI), POAG (myocilin), AMD (CFH, ARMS2).
+# Critical note
+- Genetic testing is costly, variants of uncertain significance are common, and gene therapy reaches only a few disorders; counselling must accompany testing.
+@@ 55
+# Limbal stem cells
+- Located in the palisades of Vogt; deficiency causes conjunctivalisation of the cornea.
+- Treatment: conjunctival-limbal autograft, keratolimbal allograft, cultivated limbal epithelial transplantation (CLET), simple limbal epithelial transplantation (SLET, developed in India), cultivated oral mucosal epithelium (COMET).
+# Retinal applications
+- RPE cell sheets from embryonic or induced pluripotent stem cells for AMD; photoreceptor replacement and retinal organoids (experimental).
+# Others
+- Corneal endothelial cell injection therapy, trabecular meshwork and optic nerve regeneration (research).
+# Concerns
+- Tumour formation, immune rejection, ethics, unproven commercial “stem cell” clinics.
+@@ 3
+# Embryology
+- Iris stroma from neural crest; pigment epithelium, sphincter and dilator from neuroectoderm (optic cup rim); pupillary membrane (tunica vasculosa lentis) regresses by the 8th month.
+# Aniridia
+- PAX6 mutation; iris stump, foveal hypoplasia, nystagmus, keratopathy, cataract, glaucoma; WAGR screening for Wilms tumour in sporadic cases.
+# Coloboma
+- Failure of closure of the embryonic fissure (5th–7th week), inferonasal; typical (with choroidal and optic disc coloboma) or atypical; associations: CHARGE, Patau, cat-eye syndrome.
+# Persistent pupillary membrane
+- Strands from the collarette; usually no treatment; laser or surgery if obstructing vision.
+# Peters anomaly
+- Central corneal opacity with posterior defect (Descemet and endothelium), iridocorneal adhesions (type 1) or lens adhesion (type 2); PAX6, FOXC1, PITX2; Peters plus syndrome.
+# Management
+- Refraction and amblyopia treatment, tinted or iris contact lenses, optical iridectomy or keratoplasty (Peters), glaucoma surveillance, genetic counselling, systemic evaluation.
+@@ 4
+# Anterior segment of the newborn
+- Cornea: horizontal diameter about 9.5–10.5 mm (over 11 mm suggests congenital glaucoma), clearer by 2 weeks; steeper curvature.
+- Anterior chamber shallow; angle not fully developed; iris pale blue (pigmentation develops in the first year); pupil small (immature dilator).
+- Lens more spherical; hyperopia about +2 D; axial length about 16.5–17 mm.
+- Lacrimal secretion limited for first weeks; nasolacrimal duct may be blocked.
+# Clinical significance
+- Congenital glaucoma detection (corneal size, Haab striae), ROP-related anterior segment changes, IOL power choices in infants (rapid axial growth), difficult dilatation, congenital NLDO.
+# Fundus in the newborn
+- Pale disc, poorly developed foveal reflex (fovea matures by 4–6 years), retinal haemorrhages after vaginal delivery (common, resolve within weeks; distinguish from abusive head trauma), peripheral avascular retina in preterm babies.
+@@ 5
+# Persistent pupillary membrane
+- Remnant of the anterior tunica vasculosa lentis; fine iris strands arising from the collarette crossing the pupil, sometimes attached to the lens (with anterior capsular cataract).
+# Significance
+- Usually visually insignificant; large membranes may cause amblyopia; distinguish from posterior synechiae (which arise from the pupil margin).
+# Management
+- Observation; dilatation and amblyopia therapy; Nd:YAG laser lysis or surgical excision for dense central membranes.
+@@ 6
+# Microphthalmos
+- Axial length 2 standard deviations below normal for age (under 20 mm in adults); simple (normal structure) or complex (with coloboma, cataract, PFV); associations: CHARGE, fetal alcohol, rubella, SOX2, OTX2.
+- Management: refraction, amblyopia therapy, expanding orbital implants or conformers to stimulate orbital growth when severe.
+# Nanophthalmos
+- Small eye (axial length under 20.5 mm) with normal shape, thick sclera, high hyperopia, crowded anterior segment; MFRP and other genes.
+- Complications: angle-closure glaucoma, uveal effusion (especially after surgery), choroidal folds.
+- Management: LPI, careful lens surgery with prophylactic sclerotomies, avoid miotics, low threshold for treating angle closure.
+@@ 7
+# Morning glory anomaly
+- Large funnel-shaped excavated disc with central glial tuft and radial vessels; unilateral; associated with basal encephalocele, moyamoya disease (MRI and MRA), serous RD.
+# Optic disc pit
+- Grey oval depression usually inferotemporal on the disc; maculopathy (schisis and serous detachment) in up to half; treatment: observation, laser, vitrectomy with gas, ILM flap.
+# Optic disc coloboma
+- Glistening white excavation inferiorly due to incomplete closure of the embryonic fissure; associations: CHARGE, renal coloboma syndrome (PAX2); RD risk.
+# Others
+- Optic nerve hypoplasia (double-ring sign, septo-optic dysplasia: endocrine tests), tilted disc, peripapillary staphyloma, megalopapilla.
+@@ 8
+# Eyelid anomalies
+- Cryptophthalmos (Fraser syndrome: skin continuous over the globe), ablepharon, coloboma of the lid (Treacher Collins, Goldenhar), epicanthus, blepharophimosis (FOXL2: ptosis, telecanthus, epicanthus inversus), distichiasis, euryblepharon, congenital ptosis, entropion and epiblepharon, ankyloblepharon.
+# Corneal anomalies
+- Megalocornea (over 13 mm, X-linked, normal IOP; distinguish from buphthalmos), microcornea (under 10 mm), cornea plana, sclerocornea, Peters anomaly, posterior embryotoxon and Axenfeld–Rieger, congenital hereditary endothelial dystrophy, dermoids (Goldenhar), keratectasia.
+# Management
+- Protect cornea (cryptophthalmos, coloboma: urgent lid repair), treat amblyopia, monitor glaucoma, keratoplasty for opacities, genetic counselling.
+@@ 10
+# Genetic control of eye development
+- PAX6: master control gene for eye development (lens, cornea, iris, retina); mutations cause aniridia, Peters anomaly, foveal hypoplasia.
+- SOX2: optic cup and retina development; mutations cause anophthalmia and microphthalmia.
+- OTX2: anterior neural plate and RPE; anophthalmia, microphthalmia, pituitary problems.
+- Others: RAX (eye field), VSX2 (CHX10: microphthalmia), PITX2 and FOXC1 (Axenfeld–Rieger), PAX2 (renal coloboma), SHH (holoprosencephaly, cyclopia), MITF (RPE).
+# Relevance
+- Molecular diagnosis of congenital anomalies, genetic counselling, systemic associations (pituitary with OTX2, renal with PAX2), future gene therapy.
+@@ 14
+# Layers of the retina (outer to inner)
+- RPE, photoreceptor outer and inner segments, external limiting membrane, outer nuclear layer, outer plexiform layer (Henle fibre layer at the macula), inner nuclear layer, inner plexiform layer, ganglion cell layer, nerve fibre layer, internal limiting membrane.
+# Macula
+- Area 5.5 mm diameter between the arcades with xanthophyll pigment; fovea (1.5 mm), foveola (0.35 mm: cones only, no inner layers), foveal avascular zone (about 0.5 mm), umbo.
+- High cone density, midget ganglion cell circuits (1:1), displaced inner layers, Müller cell cone.
+# Clinical relevance on OCT
+- Layer-specific diseases: ellipsoid zone loss (dystrophies, hydroxychloroquine), INL cysts (DME), Henle fibre layer haemorrhage, GCL thinning (glaucoma).
+@@ 15
+# Anterior ciliary circulation
+- Muscular arteries along the four recti (two per muscle except LR) → anterior ciliary arteries → perforate the sclera → major arterial circle of the iris (with long posterior ciliary arteries) and episcleral and conjunctival vessels.
+# Posterior ciliary circulation
+- Two long posterior ciliary arteries (horizontal meridian) to the major arterial circle; 15–20 short posterior ciliary arteries around the optic nerve to the choroid and circle of Zinn–Haller.
+# Ocular blood flow
+- Retinal: autoregulated, low flow, high oxygen extraction.
+- Choroidal: very high flow (about 85% of ocular blood flow), not well autoregulated, cools and nourishes outer retina.
+- Ocular perfusion pressure = mean arterial pressure (two-thirds) − IOP; measurement: laser Doppler, colour Doppler imaging, OCT angiography.
+# Clinical relevance
+- Anterior segment ischaemia (strabismus surgery on 3 or more recti), ciliary flush, ischaemic optic neuropathy, glaucoma perfusion.
+@@ 16
+# Anatomy of the iris
+- Anterior border layer, stroma (collagen, melanocytes, vessels), sphincter pupillae (circular, parasympathetic), dilator pupillae (myoepithelium, sympathetic), two-layered posterior pigment epithelium.
+- Collarette divides pupillary and ciliary zones; crypts; root is thinnest (iridodialysis).
+- Blood supply: major arterial circle at the root, minor circle at the collarette.
+# Function
+- Controls light entering the eye (pupil diameter 2–8 mm), increases depth of focus, reduces aberrations, part of the blood–aqueous barrier; pigment protects against stray light.
+# Clinical relevance
+- Heterochromia, iris atrophy (herpetic, ICE), transillumination defects (albinism, PDS), rubeosis, iris nodules and tumours.
+@@ 17
+# Ciliary body
+- Ring from the scleral spur to the ora serrata (6 mm): pars plicata (70–80 ciliary processes, aqueous production) and pars plana (4 mm; safe entry for vitrectomy).
+- Ciliary muscle: longitudinal (Brücke: to scleral spur), radial, circular (Müller: accommodation); parasympathetic via short ciliary nerves.
+- Double-layered epithelium (non-pigmented inner: aqueous secretion, blood–aqueous barrier; pigmented outer).
+# Functions
+- Aqueous production, accommodation, uveoscleral outflow, anchoring zonules, secretion of hyaluronic acid.
+# Ciliary ganglion
+- Parasympathetic ganglion lateral to the optic nerve about 1 cm in front of the apex.
+- Roots: motor (parasympathetic from the inferior division of the third nerve), sensory (nasociliary), sympathetic (passes through).
+- Branches: short ciliary nerves to sphincter and ciliary muscle.
+- Clinical: Adie tonic pupil, retrobulbar block, injury in orbital surgery.
+@@ 18
+# Choroid
+- Vascular layer between retina and sclera: suprachoroid, Haller (large vessels), Sattler (medium), choriocapillaris (fenestrated capillaries, lobular), Bruch’s membrane; thickest at the macula (about 250–300 µm).
+# Bruch’s membrane
+- Five layers: RPE basement membrane, inner collagenous, elastic, outer collagenous, choriocapillaris basement membrane.
+- Thickens with age (lipid deposition: drusen, AMD); breaks cause angioid streaks, lacquer cracks, CNV.
+# Functions
+- Nourishes outer retina, heat dissipation, absorbs stray light, regulates IOP and eye growth (choroidal thickness changes in myopia).
+# Clinical relevance
+- Pachychoroid disease (CSCR, PCV), choroidal thinning in myopia and ageing, choroidal tumours, choroidal detachment, EDI-OCT measurement.
+@@ 19
+# Parasympathetic supply
+- Edinger–Westphal nucleus → third nerve → ciliary ganglion → short ciliary nerves → sphincter pupillae and ciliary muscle (miosis, accommodation); lacrimal gland via facial nerve (greater petrosal) and pterygopalatine ganglion.
+# Sympathetic supply
+- Hypothalamus → ciliospinal centre (C8–T2) → superior cervical ganglion → carotid plexus → long ciliary nerves (dilator), Müller muscle, blood vessels.
+# Drugs acting on the pupil
+- Miotics: pilocarpine (muscarinic agonist), carbachol, physostigmine and echothiophate (anticholinesterases), opioids, brimonidine (mild).
+- Mydriatics: phenylephrine (alpha-1 agonist), cocaine (blocks noradrenaline reuptake), apraclonidine (in Horner), hydroxyamphetamine.
+- Cycloplegic mydriatics: atropine, homatropine, cyclopentolate, tropicamide.
+- Systemic drugs: tamsulosin (floppy iris syndrome), antihistamines and antidepressants (angle closure risk).
+@@ 20
+# Supports of the eyeball
+- Tenon’s capsule (fascia bulbi): fibrous sheath from the limbus to the optic nerve, separating the globe from orbital fat; pierced by muscles and vessels.
+- Suspensory ligament of Lockwood: hammock below the globe formed by the inferior rectus and inferior oblique sheaths with Tenon; maintains globe position after maxillectomy.
+- Check ligaments of medial and lateral recti.
+- Orbital fat, extraocular muscles and their pulleys, orbital septum.
+# Clinical relevance
+- Sub-Tenon anaesthesia and injections, Tenon cysts after glaucoma surgery, enucleation implant placement inside Tenon’s capsule, posterior Tenon in strabismus surgery, Lockwood ligament preserves globe level when floor is removed.
+@@ 21
+# Ageing changes: anterior segment
+- Lids: dermatochalasis, laxity (ectropion, entropion), ptosis (aponeurotic).
+- Conjunctiva: conjunctivochalasis, pinguecula; dry eye (meibomian gland dysfunction).
+- Cornea: arcus senilis, endothelial cell loss (about 0.6% per year), Hassall–Henle bodies, increased against-the-rule astigmatism.
+- Iris and pupil: senile miosis, iris atrophy.
+- Lens: increasing size, loss of accommodation (presbyopia), cataract, shallowing AC (angle closure risk), yellowing.
+# Posterior segment
+- Vitreous liquefaction and PVD, asteroid hyalosis.
+- Retina: drusen, RPE changes, reduced photoreceptor and ganglion cell numbers, thinner RNFL, paving-stone degeneration.
+- Choroid: thinning; Bruch’s membrane thickening.
+- Optic nerve: loss of axons; reduced dark adaptation, contrast sensitivity and colour discrimination.
+@@ 22
+# Macular pigments
+- Lutein, zeaxanthin and meso-zeaxanthin (carotenoids from diet); concentrated in the Henle fibre layer and inner retina at the fovea.
+# Functions
+- Filter blue light (peak absorption 460 nm), antioxidant protection, reduce chromatic aberration and glare, may improve contrast.
+# Measurement
+- Heterochromatic flicker photometry, autofluorescence, Raman spectroscopy.
+# In disease
+- Low levels in AMD (AREDS2: lutein and zeaxanthin replaced beta-carotene), macular telangiectasia type 2 (loss of pigment), Sjögren–Larsson syndrome, smokers; supplements raise levels.
+@@ 23
+# Visual perception
+- Light sense (threshold, dark adaptation), form sense (visual acuity, contrast sensitivity), colour sense, depth perception (stereopsis), motion perception, visual field, recognition and interpretation (higher cortical function).
+# Processing pathways
+- Parvocellular (detail, colour), magnocellular (motion, contrast), koniocellular (blue-yellow); dorsal stream (where: parietal) and ventral stream (what: temporal).
+# Evaluation
+- Acuity (Snellen, logMAR), contrast (Pelli–Robson), colour (Ishihara, Farnsworth–Munsell 100 hue, anomaloscope), dark adaptation, fields (perimetry), stereopsis tests, electrophysiology (ERG, VEP), higher visual function tests (object recognition, prosopagnosia, visual neglect).
+@@ 24
+# Protective mechanisms of the eye
+- Bony orbit and orbital rim, eyelids and blink reflex (corneal reflex, menace reflex), eyelashes, Bell phenomenon.
+- Tear film: mechanical washing, lysozyme, lactoferrin, IgA, beta-lysin, complement.
+- Conjunctiva: CALT (lymphoid tissue), normal flora, epithelial barrier, goblet cell mucins.
+- Cornea: tight epithelial junctions, rapid healing, immune privilege, avascularity.
+- Blood–ocular barriers; immune privilege and ACAID; anterior chamber-associated immune deviation.
+- Pupil (light regulation), macular pigments and lens (UV and blue filtering), antioxidants.
+@@ 25
+# Non-image-forming visual system
+- Intrinsically photosensitive retinal ganglion cells (ipRGCs; about 1–2% of ganglion cells) contain melanopsin (peak about 480 nm, blue).
+- Project via the retinohypothalamic tract to the suprachiasmatic nucleus (circadian clock), pretectal olivary nucleus (pupillary light reflex), and others.
+# Functions
+- Circadian entrainment, melatonin suppression, pupil light reflex (sustained), sleep regulation, mood, photophobia (migraine).
+# Clinical relevance
+- Blind patients without light perception may still have pupil reflexes and circadian entrainment (if ipRGCs survive) and those with enucleation get non-24-hour sleep disorder.
+- Cataract surgery and blue-filtering IOLs (sleep), chromatic pupillometry (glaucoma, LHON spares ipRGCs relatively), screen-time and light exposure advice.
+@@ 28
+# Corneal barriers
+- Epithelium (lipophilic, tight junctions: main barrier to hydrophilic drugs), stroma (hydrophilic, barrier to lipophilic drugs), endothelium (minor).
+- Ideal drug: biphasic (both lipophilic and hydrophilic: partition coefficient), small molecular weight, unionised form crosses epithelium.
+# Factors
+- Drug: concentration, molecular size, partition coefficient, pKa and pH, prodrugs (dipivefrin, latanoprost ester).
+- Formulation: viscosity agents (prolong contact), gels and ointments, suspensions, preservatives (BAK opens tight junctions), penetration enhancers, nanoparticles.
+- Ocular: tear turnover and drainage (only about 5% of drop reaches the AC), epithelial defects increase penetration, inflammation.
+- Patient: drop size (about 30–50 µL vs cul-de-sac capacity 7–10 µL), punctal occlusion, spacing drops by 5 minutes.
+@@ 29
+# Preservatives
+- Quaternary ammonium compounds: benzalkonium chloride (BAK: commonest), polyquaternium-1 (Polyquad).
+- Oxidative: sodium perborate (GenAqua), stabilised oxychloro complex (Purite).
+- Others: chlorobutanol, thiomersal (allergy), EDTA (chelating), SofZia (ionic buffered system).
+# Ocular side effects of BAK
+- Disrupts tear film lipid layer, epithelial toxicity (punctate keratopathy), goblet cell loss, conjunctival inflammation and fibrosis (reduces trabeculectomy success), allergy, possible trabecular meshwork toxicity.
+# Management
+- Preservative-free unit-dose or multidose bottles (special valve and filter systems), fixed combinations, reducing drop number, laser or surgical alternatives; contact lens wearers should avoid preserved drops.
+@@ 31
+# NSAIDs in ophthalmology
+- Inhibit cyclo-oxygenase (COX-1 and COX-2), reducing prostaglandin synthesis.
+# Agents
+- Topical: ketorolac 0.4–0.5%, diclofenac 0.1%, nepafenac 0.1% and 0.3% (prodrug), bromfenac 0.09%, flurbiprofen 0.03% (intraoperative miosis prevention).
+- Systemic: indomethacin, ibuprofen, flurbiprofen for scleritis.
+# Indications
+- Prevention of intraoperative miosis, post-operative inflammation and pain, prevention and treatment of pseudophakic CME (especially diabetics), allergic conjunctivitis (ketorolac), pain after PRK, non-necrotising scleritis and episcleritis.
+# Side effects
+- Stinging, corneal melt (especially with generic diclofenac, dry eye, diabetes, rheumatoid arthritis), delayed epithelial healing; systemic: gastric, renal, cardiovascular.
+@@ 32
+# Classes
+- Aminoglycosides (gentamicin, tobramycin, amikacin), fluoroquinolones, beta-lactams (cefazolin, ceftazidime), glycopeptides (vancomycin), macrolides (azithromycin, erythromycin), chloramphenicol, fusidic acid, polymyxin B, tetracyclines (doxycycline).
+# Fluoroquinolones
+- Inhibit DNA gyrase and topoisomerase IV; generations: ciprofloxacin and ofloxacin (2nd), levofloxacin (3rd), moxifloxacin and gatifloxacin (4th: better Gram-positive cover and penetration), besifloxacin.
+- Uses: bacterial keratitis, conjunctivitis, prophylaxis; resistance is rising (especially in MRSA).
+- Side effects: corneal precipitates (ciprofloxacin), toxicity to epithelium.
+# Intravitreal doses
+- Vancomycin 1 mg/0.1 mL, ceftazidime 2.25 mg/0.1 mL, amikacin 0.4 mg/0.1 mL, clindamycin 1 mg/0.1 mL, moxifloxacin (intracameral 0.1–0.5 mg).
+# Retinal toxicity
+- Aminoglycoside macular infarction (gentamicin worst), vancomycin-associated HORV, high-dose cefuroxime macular oedema and infarction, retinal detachment from repeated injections.
+@@ 33
+# Pharmacology
+- Antimuscarinic agents block acetylcholine at muscarinic receptors of sphincter pupillae and ciliary muscle: mydriasis and cycloplegia.
+- Phenylephrine 2.5–10%: alpha-1 agonist: mydriasis without cycloplegia.
+# Agents and duration
+- Atropine 1% (cycloplegia up to 2 weeks; ointment for children), homatropine 2% (2–3 days), cyclopentolate 1% (24 hours; refraction), tropicamide 1% (4–6 hours; weak cycloplegia).
+# Indications
+- Refraction (cycloplegic), fundus examination, uveitis (relieve spasm, prevent synechiae), after surgery, amblyopia penalisation (atropine), myopia control (low-dose atropine 0.01–0.05%), malignant glaucoma (atropine), corneal ulcers (pain).
+# Side effects
+- Local: allergy (atropine follicular conjunctivitis), angle closure, photophobia, blurred near vision.
+- Systemic: atropine toxicity (dry, hot, red, blind, mad: fever, flushing, tachycardia, delirium; antidote physostigmine), cyclopentolate CNS effects in children, phenylephrine hypertension (avoid 10% in infants and cardiac patients); punctal pressure reduces absorption.
+@@ 34
+# Oxidative stress in the eye
+- Light, high oxygen tension and metabolic activity generate reactive oxygen species; damage lens proteins (cataract), RPE and photoreceptors (AMD), trabecular meshwork and ganglion cells (glaucoma), cornea (dry eye, keratoconus).
+# Antioxidants in the eye
+- Enzymatic: superoxide dismutase, catalase, glutathione peroxidase.
+- Non-enzymatic: glutathione (lens), ascorbate (aqueous: high concentration), vitamin E, carotenoids (lutein, zeaxanthin), melanin.
+# Role in ophthalmology
+- AREDS and AREDS2 supplements reduce progression to advanced AMD by about 25% in intermediate disease.
+- Cataract prevention: no proven benefit from supplements.
+- Glaucoma: nicotinamide (vitamin B3) neuroprotection under trial; corneal cross-linking (riboflavin is a photosensitiser).
+- Dry eye: omega-3 fatty acids (DREAM: no benefit).
+@@ 35
+# Collagen shields
+- Porcine or bovine collagen shaped like a contact lens; dissolve in 12, 24 or 72 hours.
+# Uses
+- Drug delivery (soaked in antibiotics or steroids: sustained release), bandage after surgery or trauma (epithelial healing), corneal protection (dry eye, exposure), after refractive surgery.
+# Limitations
+- Discomfort, blurred vision, may dislodge, reduced oxygen; largely replaced by bandage contact lenses and sustained-release devices.
+@@ 36
+# Pulse steroid therapy
+- High-dose IV methylprednisolone (usually 500 mg–1 g daily for 3 days) followed by oral prednisolone; rapid, powerful anti-inflammatory action through non-genomic effects.
+# Indications
+- Optic neuritis (ONTT protocol: 250 mg every 6 hours for 3 days then oral 1 mg/kg for 11 days), NMOSD and MOGAD attacks, AAION from giant cell arteritis (1 g daily for 3 days), VKH (acute phase), early severe graft rejection (single dose of 500 mg), sympathetic ophthalmia, severe scleritis, thyroid eye disease (EUGOGO weekly protocol: 4.5 g cumulative), traumatic optic neuropathy (no proven benefit; CRASH showed harm in head injury).
+# Protocol and precautions
+- Baseline blood sugar, BP, electrolytes, weight, chest X-ray, TB and infection screen; give in hospital or day care; monitor glucose and BP; gastric protection.
+- Side effects: hyperglycaemia, hypertension, mood change, insomnia, infection, avascular necrosis, arrhythmia, liver injury (cumulative doses over 8 g).
+@@ 39
+# Cyanoacrylate glue
+- Butyl or octyl cyanoacrylate: polymerises on contact with moisture, strong, bacteriostatic; applied as a thin layer to a dry de-epithelialised bed and covered with a bandage contact lens.
+- Uses: corneal perforations under 2–3 mm, impending perforation (descemetocele), progressive melts; temporary measure before keratoplasty.
+- Complications: discomfort, giant papillary conjunctivitis, toxicity to tissues, glue dislodgement, infection under the glue.
+# Fibrin glue
+- Fibrinogen and thrombin mixture (Tisseel): biological, biodegradable, faster and less toxic, less tensile strength.
+- Uses: pterygium conjunctival autograft fixation (reduces surgery time and suture irritation), amniotic membrane fixation, lamellar keratoplasty, closing small perforations with tissue, LASIK epithelial ingrowth, glued IOL (scleral fixation).
+- Risks: transmission of infection (theoretical), cost.
+@@ 41
+# Anti-TNF agents
+- Adalimumab (fully human; subcutaneous every 2 weeks; approved for non-infectious intermediate, posterior and panuveitis: VISUAL I and II; JIA uveitis: SYCAMORE), infliximab (chimeric; IV; Behçet uveitis), golimumab and certolizumab (alternatives); etanercept not effective for uveitis.
+# Rituximab
+- Anti-CD20 B-cell depletion; for GPA, scleritis, OCP, refractory thyroid eye disease, NMOSD, vitreoretinal lymphoma (intravitreal).
+# Tocilizumab
+- IL-6 receptor blocker; for refractory uveitic CME, JIA uveitis, giant cell arteritis (GiACTA), thyroid eye disease.
+# Others
+- Teprotumumab (IGF-1R: thyroid eye disease), interferon alfa-2a (Behçet), eculizumab and inebilizumab (NMOSD), dupilumab (conjunctivitis as a side effect).
+# Monitoring
+- Screen for TB (IGRA, chest X-ray), hepatitis B and C, HIV; vaccinations; check blood counts and liver function; watch for infections, demyelination (anti-TNF: avoid in MS), lupus-like syndrome, malignancy risk, infusion reactions.
+@@ 42
+# Routes of drug delivery
+- Topical (drops, gels, ointments): anterior segment; about 5% reaches AC.
+- Periocular (subconjunctival, sub-Tenon, peribulbar, retrobulbar): bypass corneal barrier.
+- Intracameral and intravitreal: high local levels, posterior segment.
+- Suprachoroidal: triamcinolone (Xipere) for uveitic macular oedema.
+- Systemic: limited by blood–ocular barriers; lipophilic drugs penetrate better.
+# Sustained-release systems
+- Non-biodegradable: fluocinolone implants (Retisert, Iluvien, Yutiq), port delivery system (ranibizumab).
+- Biodegradable: dexamethasone implant (Ozurdex), bimatoprost implant (Durysta), travoprost intracameral implant (iDose).
+- Punctal plugs releasing drugs (dexamethasone insert: Dextenza), drug-eluting contact lenses.
+# Nanotechnology
+- Nanoparticles, nanomicelles (cyclosporine: Cequa), liposomes, dendrimers, niosomes: better penetration and longer residence; gene therapy vectors (AAV).
+@@ 43
+# Pro-inflammatory cytokines
+- IL-1 (fever, acute inflammation), IL-6 (acute phase, B-cell growth; uveitic CME), TNF-alpha (macrophage activation, granulomas), IL-17 and IL-23 (Th17 cells: uveitis, scleritis), IFN-gamma (Th1 response), IL-8 (neutrophil chemotaxis), VEGF (permeability and neovascularisation), MCP-1 (monocytes).
+# Role in ocular inflammation
+- Uveitis (Th1 and Th17 pathways), dry eye (IL-1, IL-6, TNF-alpha, MMP-9 in tears), allergic disease (IL-4, IL-5, IL-13: Th2), DME and RVO (VEGF, IL-6, IL-8), graft rejection, scleritis.
+# Therapeutic targets
+- Anti-TNF (adalimumab, infliximab), anti-IL-6 (tocilizumab), anti-IL-17 (secukinumab: disappointing in uveitis), anti-VEGF agents, cyclosporine and lifitegrast (T-cell), JAK inhibitors (tofacitinib, baricitinib in JIA uveitis), IL-1 blockers (anakinra).
+@@ 45
+# Ocular immune privilege
+- Reduced immune response in the eye to protect vision from inflammatory damage.
+- Mechanisms: blood–ocular barriers, absence of lymphatics in the cornea and AC, immunosuppressive aqueous (TGF-beta, alpha-MSH, VIP), Fas ligand on ocular cells (apoptosis of activated T cells), low MHC class II expression on corneal cells, complement regulatory proteins.
+# ACAID
+- Antigens introduced into the AC induce systemic tolerance: suppression of delayed-type hypersensitivity, with preserved antibody response.
+- Pathway: F4/80+ antigen-presenting cells carry antigen through the blood to the spleen, where regulatory T cells are generated (with NKT cells and B cells).
+# Clinical relevance
+- High success of corneal grafts (immune privilege), failure in vascularised or inflamed beds; sympathetic ophthalmia when privilege breaks down; tumour tolerance (uveal melanoma); gene therapy and cell transplant design.
+@@ 46
+# HLA associations
+- HLA-B27: acute anterior uveitis, ankylosing spondylitis, reactive arthritis.
+- HLA-A29: birdshot chorioretinopathy (over 95%).
+- HLA-B51: Behçet disease.
+- HLA-DR4 and DRw53: VKH, sympathetic ophthalmia.
+- HLA-B7 and DR2: presumed ocular histoplasmosis.
+- HLA-DR15: multiple sclerosis and intermediate uveitis.
+- HLA-DR8 and DR11: JIA-associated uveitis.
+- HLA-DQ7, B12: ocular cicatricial pemphigoid.
+- HLA-B*58:01 and B*15:02: severe drug reactions (SJS: allopurinol, carbamazepine).
+# Immunoglobulins in the eye
+- IgA (tears: secretory IgA), IgG (aqueous in inflammation; Goldmann–Witmer coefficient), IgE (allergic conjunctivitis), IgM (early infection).
+# Lymphocytes
+- T cells (Th1, Th2, Th17, regulatory T cells, cytotoxic CD8), B cells (plasma cells), NK cells; conjunctiva-associated lymphoid tissue (CALT).
+@@ 47
+# Apoptosis
+- Programmed, energy-dependent cell death without inflammation: cell shrinkage, chromatin condensation, DNA fragmentation, apoptotic bodies phagocytosed.
+- Pathways: intrinsic (mitochondrial: cytochrome c, Bcl-2 family) and extrinsic (death receptors: Fas, TNF), both activate caspases.
+# Role in ocular disease
+- Glaucoma (ganglion cell apoptosis), retinitis pigmentosa and inherited dystrophies (photoreceptor apoptosis), AMD (RPE), diabetic retinopathy (pericytes and endothelium), corneal keratocyte apoptosis after epithelial injury and refractive surgery (haze), immune privilege (Fas ligand), lens development (organelle loss), retinoblastoma (loss of RB1 control of the cell cycle).
+# Therapeutic relevance
+- Neuroprotection research (anti-apoptotic agents, neurotrophic factors such as CNTF), gene therapy.
+@@ 49
+# Retinoblastoma
+- Small round blue cells, Flexner–Wintersteiner rosettes, Homer Wright rosettes, fleurettes, necrosis with calcification; high-risk features: massive choroidal, post-laminar optic nerve and scleral invasion.
+# Uveal melanoma
+- Spindle A, spindle B, epithelioid cells (Callender); mixed; collar-stud shape after Bruch’s membrane break; prognostic: epithelioid cells, monosomy 3, BAP1 loss.
+# Basal cell carcinoma
+- Basaloid cells with peripheral palisading, retraction artefact, stromal mucin.
+# Sebaceous carcinoma
+- Lobules of cells with foamy, vacuolated cytoplasm; pagetoid spread into conjunctival epithelium; lipid stains (oil red O on fresh tissue), adipophilin.
+# Pterygium
+- Elastotic degeneration of subepithelial collagen (actinic), fibrovascular proliferation, Bowman layer destruction at the head.
+# Sympathetic ophthalmia
+- Diffuse granulomatous inflammation of the uvea (lymphocytes, epithelioid cells), sparing the choriocapillaris; Dalen–Fuchs nodules (between RPE and Bruch’s membrane); bilateral.
+@@ 51
+# Role of genetics in retinal disorders
+- Inherited retinal diseases: RP (over 80 genes), Stargardt (ABCA4), Best disease (BEST1), LCA (RPE65, CEP290, GUCY2D), choroideremia (CHM), X-linked retinoschisis (RS1), achromatopsia (CNGA3, CNGB3), cone-rod dystrophies.
+- Complex diseases: AMD (CFH, ARMS2/HTRA1, complement genes), diabetic retinopathy, myopia.
+- Tumours: retinoblastoma (RB1), VHL (haemangioblastoma).
+# Clinical uses
+- Molecular diagnosis confirms clinical diagnosis, guides prognosis and systemic surveillance, informs family counselling, eligibility for gene therapy (voretigene for RPE65) and trials.
+- Testing: gene panels, whole exome and genome sequencing; variant interpretation (pathogenic vs uncertain).
+@@ 52
+# Mitochondrial inheritance
+- Maternal transmission (mtDNA from the egg), heteroplasmy, threshold effect.
+- Diseases: Leber hereditary optic neuropathy (11778, 3460, 14484 mutations; young men; idebenone; gene therapy trials), chronic progressive external ophthalmoplegia, Kearns–Sayre syndrome (CPEO, pigmentary retinopathy, heart block), MELAS, NARP, maternally inherited diabetes and deafness (macular dystrophy).
+# Chromosomal disorders with ocular features
+- Trisomy 21 (Down): upslanting fissures, epicanthus, Brushfield spots, keratoconus, cataract, myopia, strabismus, nystagmus, blepharitis, NLDO.
+- Trisomy 13 (Patau): microphthalmia, coloboma, cataract, retinal dysplasia, cyclopia.
+- Trisomy 18 (Edwards): ptosis, corneal opacity, microphthalmos.
+- Turner (45,X): ptosis, strabismus, colour blindness (as in males).
+- 13q deletion: retinoblastoma; 11p13 deletion: WAGR (aniridia).
+- Cri du chat (5p): hypertelorism, strabismus.
+@@ 53
+# Principles of gene therapy
+- Gene augmentation (adding a normal copy for recessive loss-of-function mutations), gene editing (CRISPR-Cas9: EDIT-101 for CEP290), gene silencing (antisense oligonucleotides: sepofarsen), optogenetics (light-sensitive proteins into surviving cells), neurotrophic factor delivery.
+# Why the eye suits gene therapy
+- Small, accessible, immune privileged, the other eye can serve as a control, measurable outcomes (OCT, ERG, vision).
+# Vectors
+- Adeno-associated virus (AAV: commonest, safe, limited cargo about 4.7 kb), lentivirus (larger cargo), non-viral (nanoparticles); delivered subretinally (vitrectomy and bleb) or intravitreally.
+# Voretigene neparvovec (Luxturna)
+- AAV2 carrying RPE65; approved 2017 (FDA) for biallelic RPE65-mediated retinal dystrophy with viable cells; improves light sensitivity and mobility (MLMT test).
+# Pipeline
+- X-linked RP (RPGR), choroideremia (CHM), achromatopsia, LHON (ND4), anti-VEGF gene therapy for wet AMD (ixo-vec, RGX-314), complement gene therapy for GA, optogenetic therapy for advanced RP.
+@@ 54
+# Modes of inheritance
+- Autosomal dominant (50% risk to children; variable expressivity, reduced penetrance), autosomal recessive (25% risk for siblings; consanguinity common in India), X-linked recessive (carrier mothers: 50% of sons affected; daughters carriers), mitochondrial (maternal).
+# Genetic testing
+- Gene panels, exome or genome sequencing, targeted testing for family members, prenatal and pre-implantation genetic diagnosis; results: pathogenic, likely pathogenic, variant of uncertain significance.
+# Counselling process
+- Pedigree (three generations), confirm the diagnosis, explain inheritance and risks, testing options, prognosis, available treatments and trials, reproductive options, support groups; non-directive counselling.
+# Ethical issues
+- Consent (especially children: test only if it helps management), confidentiality and family disclosure, incidental findings, discrimination (employment, insurance), cost, prenatal testing decisions, data privacy.
+@@ 56
+# Induced pluripotent stem cells (iPSCs)
+- Adult cells (skin fibroblasts, blood) reprogrammed with Yamanaka factors (OCT4, SOX2, KLF4, c-MYC) into pluripotent cells; can be differentiated into RPE and photoreceptors; autologous (no rejection) or HLA-matched banks.
+# RPE transplantation
+- First autologous iPSC-RPE sheet transplant in wet AMD (Takahashi, Japan, 2014); embryonic stem cell-derived RPE patches on scaffolds for AMD (California Project, London Project); safety shown, efficacy limited.
+# Challenges
+- Tumour risk (teratoma, genetic instability), cost and time for autologous cells, immune rejection with allogeneic cells, integration and survival, surgical delivery, scaling up, regulation.
+# Other uses
+- Disease modelling (retinal organoids), drug screening, limbal stem cells (cultivated limbal epithelial transplantation), corneal endothelial cell injection (Kinoshita).
+@@ 57
+# The retinoid (visual) cycle
+- Light isomerises 11-cis retinal (bound to opsin) to all-trans retinal, triggering phototransduction (transducin → phosphodiesterase → closure of cGMP-gated channels → hyperpolarisation).
+- All-trans retinal leaves the outer segment (ABCA4 flippase helps), is reduced to all-trans retinol (RDH8) and moves to the RPE (bound to IRBP).
+- In the RPE: esterified by LRAT, isomerised by RPE65 to 11-cis retinol, oxidised (RDH5) to 11-cis retinal and returned to photoreceptors.
+- Cones also use a faster intraretinal (Müller cell) cycle.
+- Vitamin A is delivered from the liver bound to retinol-binding protein (STRA6 receptor).
+# Diseases from disruption
+- RPE65 and LRAT mutations: Leber congenital amaurosis and early-onset retinal dystrophy (no chromophore).
+- ABCA4 (Stargardt): toxic bisretinoids (A2E) accumulate as lipofuscin in the RPE.
+- RDH5: fundus albipunctatus (slow dark adaptation); RLBP1: retinitis punctata albescens, Bothnia dystrophy.
+- Vitamin A deficiency: night blindness, xerophthalmia (also after bariatric surgery and in liver disease).
+- Drugs: isotretinoin (night vision problems), fenretinide.
+# Therapeutic targets
+- Gene therapy (voretigene neparvovec for RPE65), oral synthetic chromophore (9-cis retinyl acetate, trials), visual cycle modulators to slow bisretinoid build-up (emixustat, tinlarebant), deuterated vitamin A (gildeuretinol), vitamin A supplementation for deficiency; avoid vitamin A supplements in Stargardt.
+@@ 58
+# Ocular surface microbiome
+- Low-biomass, relatively stable community on the conjunctiva and lids; core genera: Corynebacterium, Cutibacterium (Propionibacterium), coagulase-negative Staphylococcus, Streptococcus; also fungi (Malassezia) and viruses (torque teno virus); Demodex on lids.
+- Studied with culture and 16S rRNA or metagenomic sequencing (contamination is a major problem).
+# Role in health
+- Competes with pathogens, trains local immunity (IL-17 response in conjunctiva shown with Corynebacterium mastitidis in mice), maintains the barrier with tear proteins (lysozyme, lactoferrin, IgA).
+# Role in disease
+- Dysbiosis reported in dry eye, MGD and blepharitis (Demodex, Staphylococcus), contact lens wear (more skin-like flora), trachoma, Sjögren syndrome, diabetes, allergic disease; source of endophthalmitis organisms (coagulase-negative Staphylococcus) after surgery.
+- Gut–eye axis: gut dysbiosis linked with uveitis (HLA-B27 disease), AMD, glaucoma and Sjögren in studies.
+# Clinical implications
+- Povidone-iodine before surgery and avoiding unnecessary topical antibiotics (resistance, dysbiosis); lid hygiene; probiotics and diet under research.
+@@ 59
+# Oculomics
+- Use of eye images and data (fundus photographs, OCT, OCTA) with artificial intelligence to detect or predict systemic disease; the retina is the only place where microvasculature and neural tissue can be seen directly.
+# Examples
+- Cardiovascular: retinal vessel calibre and AI-estimated cardiovascular risk, “retinal age gap” predicts mortality.
+- Kidney disease and diabetes: estimate of eGFR and HbA1c from fundus images.
+- Neurodegenerative: retinal nerve fibre and ganglion cell thinning in Alzheimer and Parkinson disease, MS (OCT as a biomarker of neurodegeneration).
+- Others: anaemia (haemoglobin estimation), hypertension, age and sex, smoking status, liver disease.
+- Large datasets: UK Biobank, foundation models (RETFound).
+# Limitations
+- Mostly association and prediction studies; generalisability across populations and cameras, explainability, ethics and consent for secondary use of data, need for prospective validation before clinical use.
+# Relevance to ophthalmologists
+- Opportunistic screening during eye visits, collaboration with physicians, data privacy obligations.

@@ -1,0 +1,1 @@
+R=[('<p>Conditions like <a href="keratoconus-c3r-treatment.html">keratoconus</a>, uncontrolled diabetes, certain autoimmune disorders, or uncontrolled','<p>Conditions such as <a href="keratoconus-c3r-treatment.html">keratoconus</a> (a thin, cone-shaped cornea), uncontrolled diabetes, some autoimmune diseases (for example, rheumatoid arthritis or lupus) or uncontrolled')]

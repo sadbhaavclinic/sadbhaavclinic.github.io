@@ -1,0 +1,105 @@
+<style>
+.tk{font-size:16px}.tk *{box-sizing:border-box}.tk-card{background:#f5f8fb;border:1px solid #d6dee6;border-radius:10px;padding:14px;margin:12px 0;color:#1c2733}
+.tk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tk label{display:block;font-size:.85rem;color:#5b6b7b;margin-bottom:3px}
+.tk input,.tk select,.tk textarea{width:100%;padding:8px 10px;font-size:1rem;border:1px solid #c9d4df;border-radius:8px;background:#fff;color:#1c2733}
+.tk textarea{font-family:ui-monospace,Consolas,monospace;font-size:.9rem;min-height:150px}
+.tk-h{font-weight:700;margin:0 0 8px;color:#1D4E89}.tk-small{font-size:.86rem;color:#5b6b7b;margin:8px 0 0}
+.tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tk-b{padding:8px 14px;font-size:.95rem;border-radius:8px;border:1px solid #1D4E89;background:#fff;color:#1D4E89;cursor:pointer}.tk-b.pri{background:#1D4E89;color:#fff}
+.tk-err{color:#b3261e;margin:8px 0 0;font-weight:600}.tk-big{font-size:1.25rem;font-weight:700;color:#1D4E89;margin:0 0 6px}
+.tk-tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:600;color:#fff;margin:2px 0}.tk-ok{background:#1f7a4d}.tk-warn{background:#b26a00}.tk-bad{background:#b3261e}.tk-info{background:#1D4E89}
+.tk-t{border-collapse:collapse;width:100%;margin-top:8px;font-size:.95rem;background:#fff}.tk-t th,.tk-t td{border:1px solid #d6dee6;padding:5px 8px;text-align:left;vertical-align:top}.tk-t th{color:#5b6b7b;font-size:.85rem}.tk-t tr.best td{background:#eaf3ec;font-weight:600}
+.tk-work{margin:12px 0 4px;background:#fff;border:1px solid #d6dee6;border-radius:8px;padding:8px 12px}.tk-work summary{cursor:pointer;font-weight:700;color:#1D4E89}.tk-work ol,.tk-work ul{margin:8px 0 0;padding-left:1.3em}.tk-work li{margin:5px 0}
+.tk-chk label{display:flex;gap:8px;align-items:flex-start;color:#1c2733;font-size:.95rem;margin:4px 0}.tk-chk input{width:auto;margin-top:4px}
+[data-theme=dark] .tk-card,[data-theme=dark] .tk-work{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}[data-theme=dark] .tk-t{background:#1d2430}[data-theme=dark] .tk-t th,[data-theme=dark] .tk-t td{border-color:#3a4a5e}[data-theme=dark] .tk-chk label{color:#e8edf3}
+@page{margin:10mm}@media print{.tk-ph{display:none!important}.tk-noprint{display:none!important}.tk-out{zoom:.85}}
+</style>
+<script>
+var TK={ph:function(id){window.addEventListener('beforeprint',function(){var el=document.getElementById(id);if(!el||el.style.display==='none')return;while(el&&el!==document.body){Array.prototype.forEach.call(el.parentNode.children,function(x){if(x!==el&&x.tagName!=='SCRIPT'&&x.tagName!=='STYLE')x.classList.add('tk-ph')});el=el.parentNode}});window.addEventListener('afterprint',function(){Array.prototype.forEach.call(document.querySelectorAll('.tk-ph'),function(x){x.classList.remove('tk-ph')})})},
+ f:function(x,d){d=d==null?2:d;if(Math.abs(x)<Math.pow(10,-d)/2)x=0;return (x>0?'+':'')+x.toFixed(d)},
+ n:function(id){var v=parseFloat(document.getElementById(id).value);return v},
+ copy:function(btn,txt){function ok(){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,function(){});else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}}};
+</script>
+
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>Two measurements drive the choice: how much the lid droops (MRD1 or ptosis amount) and how well the levator works (levator function).</li><li>Levator function: good more than 8 mm, fair 5–7 mm, poor 0–4 mm. Ptosis: mild 1–2 mm, moderate 3–4 mm, severe more than 4 mm.</li><li>Good function: levator aponeurosis advancement, or Müller muscle–conjunctival resection if the lid lifts well with 2.5% phenylephrine. Fair: levator resection. Poor: frontalis sling.</li><li>Rule out myasthenia, third nerve palsy, Horner syndrome and chronic progressive external ophthalmoplegia before planning routine surgery.</li><li>Poor Bell's phenomenon, dry eye or reduced corneal sensation call for a more cautious (lower) lift.</li></ul></div>
+
+<p class="lead">Enter the lid measurements and the answers to a few safety questions. The selector suggests the usual procedure for that combination, shows why, and lists the red flags that change the plan. It is a teaching aid for planning, not a substitute for a full oculoplastic assessment.</p>
+
+<div id="pt" class="tk">
+<div class="tk-card">
+ <div class="tk-grid">
+  <div><label for="tAge">Patient</label><select id="tAge"><option value="adult">Adult</option><option value="child">Child</option></select></div>
+  <div><label for="tOn">Onset</label><select id="tOn"><option value="acq">Acquired</option><option value="cong">Congenital</option></select></div>
+  <div><label for="tMRD">MRD1 of the ptotic lid (mm)</label><input id="tMRD" type="number" step="0.5" placeholder="1.5" inputmode="decimal"></div>
+  <div><label for="tMRDn">MRD1 of the other lid (mm, if normal)</label><input id="tMRDn" type="number" step="0.5" placeholder="4.0" inputmode="decimal"></div>
+  <div><label for="tLF">Levator function (mm)</label><input id="tLF" type="number" step="1" placeholder="13" inputmode="numeric"></div>
+  <div><label for="tPh">MRD1 after 2.5% phenylephrine (mm, optional)</label><input id="tPh" type="number" step="0.5" placeholder="3.5" inputmode="decimal"></div>
+ </div>
+ <div class="tk-chk" style="margin-top:8px">
+  <label><input type="checkbox" id="fVar"> Variable ptosis, worse when tired, or double vision</label>
+  <label><input type="checkbox" id="fCN3"> Limited eye movements or a large pupil (possible third nerve palsy)</label>
+  <label><input type="checkbox" id="fHor"> Small pupil on the same side, or mild ptosis with lower lid elevation (possible Horner syndrome)</label>
+  <label><input type="checkbox" id="fCPEO"> Both lids, slowly progressive, with limited eye movements</label>
+  <label><input type="checkbox" id="fBell"> Poor Bell's phenomenon, dry eye or reduced corneal sensation</label>
+  <label><input type="checkbox" id="fVis"> (Child) the lid covers the pupil or causes a head tilt or astigmatism</label>
+  <label><input type="checkbox" id="fMass"> Lid swelling or a lump (possible mechanical ptosis)</label>
+ </div>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="tGo">Suggest procedure</button><button type="button" class="tk-b" id="tEx">Load example</button><button type="button" class="tk-b" id="tClr">Clear</button></div>
+ <div id="tErr" class="tk-err" role="alert"></div>
+</div>
+<div id="tOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="pt-meas" class="grad-section">Measuring correctly</h2>
+<ul>
+<li><strong>MRD1:</strong> distance from the upper lid margin to the corneal light reflex in primary gaze. About 4.0–4.5 mm is normal in adults.</li>
+<li><strong>Levator function:</strong> lid excursion from extreme downgaze to extreme upgaze, with a finger pressing on the brow to stop the frontalis helping. 10–15 mm is normal.</li>
+<li><strong>Phenylephrine test:</strong> one drop of 2.5% phenylephrine in the upper fornix, re-measure MRD1 after 5–10 minutes. A good lift supports Müller muscle–conjunctival resection and helps predict the final height.</li>
+<li><strong>Hering's law:</strong> lift the ptotic lid (or after the phenylephrine test) and watch the other lid. If it drops, the "normal" side may also need surgery.</li>
+<li><strong>Also record:</strong> skin crease height, lid show, Bell's phenomenon, tear film and corneal sensation, pupils and eye movements, jaw-winking (Marcus Gunn) in children.</li>
+</ul>
+<h2 id="pt-proc" class="grad-section">Procedures at a glance</h2>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th>Procedure</th><th>Typical patient</th></tr></thead><tbody>
+<tr><td>Levator aponeurosis advancement (external)</td><td>Acquired aponeurotic ptosis with good levator function; any amount of ptosis</td></tr>
+<tr><td>Müller muscle–conjunctival resection (posterior)</td><td>Mild to moderate ptosis, good levator function, good response to phenylephrine</td></tr>
+<tr><td>Fasanella–Servat</td><td>Mild ptosis with good levator function (for example Horner syndrome, mild congenital ptosis)</td></tr>
+<tr><td>Levator resection</td><td>Fair levator function (about 5–7 mm), often congenital</td></tr>
+<tr><td>Frontalis sling (silicone, fascia lata)</td><td>Poor levator function (0–4 mm): congenital myogenic ptosis, third nerve palsy, CPEO, after Marcus Gunn surgery</td></tr>
+</tbody></table></div>
+<p>Related: <a href="blepharoptosis.html">blepharoptosis</a>, <a href="practical-exam-case-ptosis.html">ptosis case for practicals</a>, <a href="gradings.html">gradings and classifications</a>.</p>
+<p class="tk-small">For learning and planning discussion; decisions rest with the operating surgeon after full assessment. Nothing you type is stored or sent.</p>
+
+<script>
+(function(){
+ function $(i){return document.getElementById(i)}
+ function calc(){$('tErr').textContent='';var mrd=TK.n('tMRD'),mn=TK.n('tMRDn'),lf=TK.n('tLF'),ph=TK.n('tPh'),child=$('tAge').value==='child',cong=$('tOn').value==='cong';
+  if(isNaN(mrd)||isNaN(lf)){$('tErr').textContent='Enter MRD1 and levator function.';return}
+  var normal=isNaN(mn)?4.25:mn,amt=Math.max(0,normal-mrd),sev=amt<=2?'mild':amt<=4?'moderate':'severe',lfc=lf>=8?'good':lf>=5?'fair':'poor';
+  var flags=[],stop=false;
+  if($('fVar').checked){flags.push('<b>Possible myasthenia gravis:</b> check fatigability, ice-pack test, antibodies and refer before surgery.');stop=true}
+  if($('fCN3').checked){flags.push('<b>Possible third nerve palsy:</b> a painful or pupil-involving palsy is an emergency (aneurysm); urgent imaging. Otherwise observe for recovery (often 6 months or more) before surgery.');stop=true}
+  if($('fHor').checked)flags.push('<b>Possible Horner syndrome:</b> confirm with pupil testing and investigate the cause (especially an acute, painful onset: carotid dissection). Surgery, if needed, is usually small (Müller muscle–conjunctival resection or Fasanella–Servat).');
+  if($('fCPEO').checked){flags.push('<b>Possible CPEO or mitochondrial disease:</b> poor Bell’s phenomenon and progressive weakness make exposure keratopathy likely; under-correct, often with a sling. Consider cardiac assessment (Kearns-Sayre).');}
+  if($('fMass').checked){flags.push('<b>Mechanical ptosis:</b> treat the lump or swelling first; biopsy anything suspicious.');stop=true}
+  var proc,why;
+  if(lfc==='poor'){proc='Frontalis sling';why='Levator function '+lf+' mm (poor, 0–4 mm): the levator cannot lift the lid enough even after resection, so the brow muscle is used'+(child?'; silicone in young children, autogenous fascia lata usually from about 3–4 years':'')+'.'}
+  else if(lfc==='fair'){proc='Levator resection';why='Levator function '+lf+' mm (fair, 5–7 mm): shortening the levator gives enough lift; the amount depends on the levator function and the droop.'}
+  else{
+   var phOK=!isNaN(ph)&&ph>=mrd+1;
+   if((sev==='mild'||sev==='moderate')&&phOK){proc='Müller muscle–conjunctival resection';why='Good levator function ('+lf+' mm), '+sev+' ptosis ('+amt.toFixed(1)+' mm) and a good phenylephrine lift (MRD1 '+mrd+' → '+ph+' mm).'}
+   else if(sev==='mild'&&(cong||$('fHor').checked)){proc='Fasanella–Servat or Müller muscle–conjunctival resection';why='Mild ptosis with good levator function.'}
+   else{proc='Levator aponeurosis advancement';why='Good levator function ('+lf+' mm) with '+sev+' ptosis ('+amt.toFixed(1)+' mm)'+(isNaN(ph)?'':(phOK?'':'; the phenylephrine lift was small, so a posterior approach is less predictable'))+'.'}}
+  if(child&&$('fVis').checked)flags.push('<b>Amblyopia risk:</b> the lid covers the visual axis or induces astigmatism or a head tilt. Treat amblyopia and do not delay surgery.');
+  if($('fBell').checked)flags.push('<b>Exposure risk:</b> plan a lower lift (aim slightly lower than the other side), lubricate, and warn about dry eye.');
+  var h='<p class="tk-big">'+(stop?'Investigate first. Usual option if surgery is later needed: ':'Suggested: ')+proc+'</p>';
+  h+='<span class="tk-tag tk-info">Ptosis '+amt.toFixed(1)+' mm ('+sev+')</span> <span class="tk-tag tk-info">Levator function '+lf+' mm ('+lfc+')</span>'+(isNaN(ph)?'':' <span class="tk-tag '+(ph>=mrd+1?'tk-ok':'tk-warn')+'">Phenylephrine lift '+(ph-mrd).toFixed(1)+' mm</span>');
+  h+='<p style="margin:.6em 0 0">'+why+'</p>';
+  if(flags.length)h+='<p class="tk-h" style="margin-top:10px">Red flags and adjustments</p><ul>'+flags.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>';
+  h+='<details class="tk-work"><summary>Show the working</summary><ol><li>Ptosis amount = MRD1 of the other lid ('+normal+' mm'+(isNaN(mn)?', assumed normal':'')+') − MRD1 of the ptotic lid ('+mrd+' mm) = '+amt.toFixed(1)+' mm: mild 1–2, moderate 3–4, severe more than 4 mm.</li><li>Levator function '+lf+' mm: good more than 8, fair 5–7, poor 0–4 mm.</li><li>Good function → advancement, or posterior (Müller) surgery if phenylephrine lifts the lid by about 1 mm or more; fair → levator resection; poor → frontalis sling.</li></ol></details>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" onclick="window.print()">Print</button></div>';
+  $('tOut').innerHTML=h;$('tOut').style.display='block'}
+ $('tGo').onclick=calc;
+ $('tEx').onclick=function(){$('tAge').value='adult';$('tOn').value='acq';$('tMRD').value='1.5';$('tMRDn').value='4';$('tLF').value='13';$('tPh').value='3.5';['fVar','fCN3','fHor','fCPEO','fBell','fVis','fMass'].forEach(function(i){$(i).checked=false});calc()};
+ $('tClr').onclick=function(){['tMRD','tMRDn','tLF','tPh'].forEach(function(i){$(i).value=''});['fVar','fCN3','fHor','fCPEO','fBell','fVis','fMass'].forEach(function(i){$(i).checked=false});$('tOut').style.display='none'};
+ TK.ph('tOut');
+})();
+</script>

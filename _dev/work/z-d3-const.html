@@ -1,0 +1,105 @@
+<style>
+.tk{font-size:16px}.tk *{box-sizing:border-box}.tk-card{background:#f5f8fb;border:1px solid #d6dee6;border-radius:10px;padding:14px;margin:12px 0;color:#1c2733}
+.tk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tk label{display:block;font-size:.85rem;color:#5b6b7b;margin-bottom:3px}
+.tk input,.tk select,.tk textarea{width:100%;padding:8px 10px;font-size:1rem;border:1px solid #c9d4df;border-radius:8px;background:#fff;color:#1c2733}
+.tk textarea{font-family:ui-monospace,Consolas,monospace;font-size:.9rem;min-height:150px}
+.tk-h{font-weight:700;margin:0 0 8px;color:#1D4E89}.tk-small{font-size:.86rem;color:#5b6b7b;margin:8px 0 0}
+.tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tk-b{padding:8px 14px;font-size:.95rem;border-radius:8px;border:1px solid #1D4E89;background:#fff;color:#1D4E89;cursor:pointer}.tk-b.pri{background:#1D4E89;color:#fff}
+.tk-err{color:#b3261e;margin:8px 0 0;font-weight:600}.tk-big{font-size:1.25rem;font-weight:700;color:#1D4E89;margin:0 0 6px}
+.tk-tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:600;color:#fff;margin:2px 0}.tk-ok{background:#1f7a4d}.tk-warn{background:#b26a00}.tk-bad{background:#b3261e}.tk-info{background:#1D4E89}
+.tk-t{border-collapse:collapse;width:100%;margin-top:8px;font-size:.95rem;background:#fff}.tk-t th,.tk-t td{border:1px solid #d6dee6;padding:5px 8px;text-align:left;vertical-align:top}.tk-t th{color:#5b6b7b;font-size:.85rem}.tk-t tr.best td{background:#eaf3ec;font-weight:600}
+.tk-work{margin:12px 0 4px;background:#fff;border:1px solid #d6dee6;border-radius:8px;padding:8px 12px}.tk-work summary{cursor:pointer;font-weight:700;color:#1D4E89}.tk-work ol,.tk-work ul{margin:8px 0 0;padding-left:1.3em}.tk-work li{margin:5px 0}
+.tk-chk label{display:flex;gap:8px;align-items:flex-start;color:#1c2733;font-size:.95rem;margin:4px 0}.tk-chk input{width:auto;margin-top:4px}
+[data-theme=dark] .tk-card,[data-theme=dark] .tk-work{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}[data-theme=dark] .tk-t{background:#1d2430}[data-theme=dark] .tk-t th,[data-theme=dark] .tk-t td{border-color:#3a4a5e}[data-theme=dark] .tk-chk label{color:#e8edf3}
+@page{margin:10mm}@media print{.tk-ph{display:none!important}.tk-noprint{display:none!important}.tk-out{zoom:.85}}
+</style>
+<script>
+var TK={ph:function(id){window.addEventListener('beforeprint',function(){var el=document.getElementById(id);if(!el||el.style.display==='none')return;while(el&&el!==document.body){Array.prototype.forEach.call(el.parentNode.children,function(x){if(x!==el&&x.tagName!=='SCRIPT'&&x.tagName!=='STYLE')x.classList.add('tk-ph')});el=el.parentNode}});window.addEventListener('afterprint',function(){Array.prototype.forEach.call(document.querySelectorAll('.tk-ph'),function(x){x.classList.remove('tk-ph')})})},
+ f:function(x,d){d=d==null?2:d;if(Math.abs(x)<Math.pow(10,-d)/2)x=0;return (x>0?'+':'')+x.toFixed(d)},
+ n:function(id){var v=parseFloat(document.getElementById(id).value);return v},
+ copy:function(btn,txt){function ok(){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,function(){});else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}}};
+</script>
+
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>Published IOL constants are averages. Your biometer, technique, incision and patients shift the result, so every surgeon should personalise constants.</li><li>Optimisation finds the constant that makes your mean prediction error zero for each formula.</li><li>Use at least 20–30 uncomplicated eyes (ideally 50 or more) with the same IOL model and biometer, refracted at least one month after surgery.</li><li>Use one eye per patient, exclude complicated cases and previous refractive surgery, and look at outliers before you exclude them.</li><li>Recheck once a year, or after any change of biometer, IOL model or technique.</li></ul></div>
+
+<p class="lead">Paste your own results and this tool works out personalised constants for SRK/T (A-constant), Holladay 1 (surgeon factor), Hoffer Q (pACD) and, if you add the anterior chamber depth, Haigis (a0). It shows how much each formula's accuracy improves with your constant.</p>
+
+<div id="oc" class="tk">
+<div class="tk-card">
+ <div class="tk-grid">
+  <div><label for="oA">Constant you used now (A-constant)</label><input id="oA" type="number" step="0.1" value="118.7" inputmode="decimal"></div>
+  <div><label for="oX">Exclude eyes with error beyond (D)</label><input id="oX" type="number" step="0.25" value="2" inputmode="decimal"></div>
+ </div>
+ <label for="oData" style="margin-top:10px">Your eyes: one per line. AL (mm), K1, K2 (D), IOL power implanted, post-op spherical equivalent, and optionally ACD (mm)</label>
+ <textarea id="oData" placeholder="23.45  43.50  44.25  21.0  -0.25  3.10&#10;24.10  42.75  43.25  20.0  -0.50&#10;..."></textarea>
+ <p class="tk-small">Separate the numbers with spaces, commas or tabs. Lines that are incomplete are ignored. Do not paste patient names or identifiers.</p>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="oGo">Optimise</button><button type="button" class="tk-b" id="oEx">Load example data</button><button type="button" class="tk-b" id="oClr">Clear</button></div>
+ <div id="oErr" class="tk-err" role="alert"></div>
+</div>
+<div id="oOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="oc-how" class="grad-section">How optimisation works</h2>
+<ol>
+<li>For each eye, the formula predicts the refraction for the lens that was actually implanted. The prediction error is the actual refraction minus that prediction.</li>
+<li>If the mean error is, say, +0.40 D (your eyes end up more hyperopic than predicted), the formula is placing the lens too far forward for your practice. The tool adjusts the constant until the mean error is zero.</li>
+<li>SRK/T, Holladay 1 and Hoffer Q each have one constant that sets the predicted lens position (A-constant, surgeon factor, pACD), so each is optimised separately. Haigis is optimised here on a0 only; full Haigis optimisation (a0, a1, a2) needs a large dataset.</li>
+<li>Accuracy is shown as mean absolute error and the percentage of eyes within ±0.50 D and ±1.00 D, before and after optimisation.</li>
+</ol>
+<h2 id="oc-good" class="grad-section">Good data in, good constants out</h2>
+<ul>
+<li>Same IOL model, same biometer, same keratometry source.</li>
+<li>Uncomplicated in-the-bag surgery, corrected distance vision 6/12 (20/40) or better, refraction at least one month after surgery.</li>
+<li>One eye per patient (the first eye), to avoid counting the same patient twice.</li>
+<li>Exclude previous refractive surgery, keratoconus, silicone oil and very short or very long eyes from a general constant.</li>
+<li>Do not exclude outliers blindly: a very large error may be a data entry mistake, or a real problem worth knowing about.</li>
+</ul>
+<p>Related: <a href="iol-a-constant-reference.html">IOL A-constant reference</a>, <a href="iol-formula-comparison.html">IOL formula comparison</a>, <a href="second-eye-iol-power-adjustment-calculator.html">second-eye adjustment</a>, <a href="refractive-surprise-iol-exchange-piggyback-calculator.html">refractive surprise planner</a>, <a href="iol-power-calculator-srkt-holladay-hoffer-haigis.html">IOL power calculator</a>.</p>
+<p class="tk-small">Calculations run in your browser; nothing is stored or sent. Formulas as published (SRK/T, Holladay 1, Hoffer Q, Haigis); the tool converts between constants with the standard relationships used by the IOL power calculator on this site.</p>
+
+<script src="js/iol-formulas.js?v=20261130"></script>
+<script>
+(function(){
+ function $(i){return document.getElementById(i)} var f=TK.f;
+ function parse(){return $('oData').value.split(/\n/).map(function(l){var p=l.trim().replace(/,/g,' ').split(/\s+/).map(parseFloat);if(p.length<5||p.slice(0,5).some(isNaN))return null;var K=(p[1]+p[2])/2;if(p[0]<18||p[0]>35||K<35||K>55)return null;return {L:p[0],K:K,P:p[3],R:p[4],acd:p.length>5&&!isNaN(p[5])?p[5]:NaN}}).filter(Boolean)}
+ function stats(e){var n=e.length,m=0,a=0,w5=0,w10=0;e.forEach(function(x){m+=x;a+=Math.abs(x);if(Math.abs(x)<=0.5)w5++;if(Math.abs(x)<=1)w10++});return {n:n,me:m/n,mae:a/n,w5:100*w5/n,w10:100*w10/n}}
+ function errs(eyes,fk,c){return eyes.map(function(e){var p=IOLF.refFor(IOLF.F[fk].f,e.L,e.K,c,e.P,e.acd);return e.R-p})}
+ function bis(fn,lo,hi){var flo=fn(lo),fhi=fn(hi);if(isNaN(flo)||isNaN(fhi)||flo*fhi>0)return NaN;for(var i=0;i<60;i++){var m=(lo+hi)/2,fm=fn(m);if(fm*flo>0){lo=m;flo=fm}else hi=m}return (lo+hi)/2}
+ function mean(a){var s=0,n=0;a.forEach(function(x){if(!isNaN(x)){s+=x;n++}});return n?s/n:NaN}
+ function calc(){$('oErr').textContent='';var A0=TK.n('oA'),X=TK.n('oX'),all=parse();if(isNaN(A0)){$('oErr').textContent='Enter the A-constant you used.';return}
+  if(all.length<5){$('oErr').textContent='Enter at least 5 complete lines (20–30 or more for a reliable constant).';return}
+  if(isNaN(X))X=99;var c0=IOLF.consts(A0);
+  var e0=errs(all,'srkt',c0),eyes=[],out=0;all.forEach(function(e,i){if(Math.abs(e0[i])<=X)eyes.push(e);else out++});
+  var rows=[],W=[];
+  ['srkt','hol1','hq'].forEach(function(fk){var before=errs(eyes,fk,c0).filter(function(x){return !isNaN(x)});
+   var Aopt=bis(function(A){return mean(errs(eyes,fk,IOLF.consts(A)))},108,128);
+   var co=IOLF.consts(Aopt),after=errs(eyes,fk,co).filter(function(x){return !isNaN(x)});
+   var lab=fk==='srkt'?['A-constant',A0.toFixed(2),Aopt.toFixed(2)]:fk==='hol1'?['Surgeon factor (SF)',c0.sf.toFixed(2),co.sf.toFixed(2)]:['pACD',c0.pacd.toFixed(2),co.pacd.toFixed(2)];
+   rows.push({n:IOLF.F[fk].n,lab:lab,b:stats(before),a:stats(after)})});
+  var withA=eyes.filter(function(e){return !isNaN(e.acd)});
+  if(withA.length>=5){var cb=IOLF.consts(A0),b4=errs(withA,'haigis',cb);var a0=bis(function(a){var c=IOLF.consts(A0);c.a0=a;return mean(errs(withA,'haigis',c))},-4,4);var ca=IOLF.consts(A0);ca.a0=a0;var af=errs(withA,'haigis',ca);
+   rows.push({n:'Haigis (a0 only, '+withA.length+' eyes with ACD)',lab:['a0',cb.a0.toFixed(3)+' (estimated)',a0.toFixed(3)],b:stats(b4),a:stats(af)})}
+  var n=eyes.length,qual=n>=50?['tk-ok','Good sample size']:n>=20?['tk-warn','Usable; more eyes will make it more stable']:['tk-bad','Too few eyes for a reliable constant'];
+  var h='<p class="tk-big">'+n+' eyes analysed'+(out?' ('+out+' excluded beyond ±'+X+' D)':'')+'</p><span class="tk-tag '+qual[0]+'">'+qual[1]+'</span>';
+  h+='<div class="table-responsive"><table class="tk-t"><thead><tr><th>Formula</th><th>Constant: now → personalised</th><th>Mean error</th><th>Mean absolute error</th><th>Within ±0.50 D</th><th>Within ±1.00 D</th></tr></thead><tbody>';
+  rows.forEach(function(r){h+='<tr><td>'+r.n+'</td><td>'+r.lab[0]+': '+r.lab[1]+' → <b>'+r.lab[2]+'</b></td><td>'+f(r.b.me)+' → '+f(r.a.me)+'</td><td>'+r.b.mae.toFixed(2)+' → <b>'+r.a.mae.toFixed(2)+'</b></td><td>'+r.b.w5.toFixed(0)+'% → <b>'+r.a.w5.toFixed(0)+'%</b></td><td>'+r.b.w10.toFixed(0)+'% → '+r.a.w10.toFixed(0)+'%</td></tr>'});
+  h+='</tbody></table></div>';
+  var sr=rows[0];W.push('With A '+A0.toFixed(1)+', SRK/T’s mean prediction error in your eyes is '+f(sr.b.me)+' D: your eyes end up '+(sr.b.me>0?'more hyperopic':'more myopic')+' than predicted on average.');
+  W.push('A '+(sr.b.me>0?'higher':'lower')+' constant moves the predicted lens position '+(sr.b.me>0?'back':'forward')+' and changes the recommended powers so that the mean error becomes zero: personalised A = '+sr.lab[2]+'.');
+  W.push('Rule of thumb check: a change of 1.0 in the A-constant changes the recommended IOL power by about 1.0 D and the refraction by roughly 0.6–0.7 D.');
+  W.push('The mean error goes to zero by design; the real gain is in the mean absolute error and the percentage within ±0.50 D. If these barely change, your constant was already close.');
+  h+='<details class="tk-work"><summary>Show the working</summary><ol>'+W.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol></details>';
+  h+='<p class="tk-small">Enter the personalised constants in your biometer or calculator for this IOL model only. Keep using them only while the biometer, IOL and technique stay the same.</p>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" id="oCopy">Copy summary</button><button type="button" class="tk-b" onclick="window.print()">Print</button></div>';
+  $('oOut').innerHTML=h;$('oOut').style.display='block';
+  var s='Personalised IOL constants from '+n+' eyes: '+rows.map(function(r){return r.n+' '+r.lab[0]+' '+r.lab[2]+' (MAE '+r.b.mae.toFixed(2)+'→'+r.a.mae.toFixed(2)+' D)'}).join('; ')+'.';
+  $('oCopy').onclick=function(){TK.copy(this,s)}}
+ $('oGo').onclick=calc;
+ $('oEx').onclick=function(){ // invented example data: 40 eyes, true constant about 119.2, refraction noise
+  var s=7,L=[];function rnd(){s=(s*9301+49297)%233280;return s/233280}
+  for(var i=0;i<40;i++){var al=21.8+rnd()*4.2,k1=41.8+rnd()*3.6,k2=k1+rnd()*1.2,K=(k1+k2)/2,acd=2.6+rnd()*1.0;var c=IOLF.consts(119.2);var p=Math.round(IOLF.F.srkt.f(al,K,IOLF.consts(118.7),-0.25)*2)/2;var r=IOLF.refFor(IOLF.F.srkt.f,al,K,c,p,0)+(rnd()-0.5)*0.6;L.push([al.toFixed(2),k1.toFixed(2),k2.toFixed(2),p.toFixed(1),(Math.round(r*4)/4).toFixed(2),acd.toFixed(2)].join('  '))}
+  $('oA').value='118.7';$('oData').value=L.join('\n');calc()};
+ $('oClr').onclick=function(){$('oData').value='';$('oOut').style.display='none';$('oErr').textContent=''};
+ TK.ph('oOut');
+})();
+</script>

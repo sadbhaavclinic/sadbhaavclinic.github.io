@@ -1,0 +1,107 @@
+<style>
+.tk{font-size:16px}.tk *{box-sizing:border-box}.tk-card{background:#f5f8fb;border:1px solid #d6dee6;border-radius:10px;padding:14px;margin:12px 0;color:#1c2733}
+.tk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tk label{display:block;font-size:.85rem;color:#5b6b7b;margin-bottom:3px}
+.tk input,.tk select,.tk textarea{width:100%;padding:8px 10px;font-size:1rem;border:1px solid #c9d4df;border-radius:8px;background:#fff;color:#1c2733}
+.tk textarea{font-family:ui-monospace,Consolas,monospace;font-size:.9rem;min-height:150px}
+.tk-h{font-weight:700;margin:0 0 8px;color:#1D4E89}.tk-small{font-size:.86rem;color:#5b6b7b;margin:8px 0 0}
+.tk-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tk-b{padding:8px 14px;font-size:.95rem;border-radius:8px;border:1px solid #1D4E89;background:#fff;color:#1D4E89;cursor:pointer}.tk-b.pri{background:#1D4E89;color:#fff}
+.tk-err{color:#b3261e;margin:8px 0 0;font-weight:600}.tk-big{font-size:1.25rem;font-weight:700;color:#1D4E89;margin:0 0 6px}
+.tk-tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:600;color:#fff;margin:2px 0}.tk-ok{background:#1f7a4d}.tk-warn{background:#b26a00}.tk-bad{background:#b3261e}.tk-info{background:#1D4E89}
+.tk-t{border-collapse:collapse;width:100%;margin-top:8px;font-size:.95rem;background:#fff}.tk-t th,.tk-t td{border:1px solid #d6dee6;padding:5px 8px;text-align:left;vertical-align:top}.tk-t th{color:#5b6b7b;font-size:.85rem}.tk-t tr.best td{background:#eaf3ec;font-weight:600}
+.tk-work{margin:12px 0 4px;background:#fff;border:1px solid #d6dee6;border-radius:8px;padding:8px 12px}.tk-work summary{cursor:pointer;font-weight:700;color:#1D4E89}.tk-work ol,.tk-work ul{margin:8px 0 0;padding-left:1.3em}.tk-work li{margin:5px 0}
+.tk-chk label{display:flex;gap:8px;align-items:flex-start;color:#1c2733;font-size:.95rem;margin:4px 0}.tk-chk input{width:auto;margin-top:4px}
+[data-theme=dark] .tk-card,[data-theme=dark] .tk-work{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}[data-theme=dark] .tk-t{background:#1d2430}[data-theme=dark] .tk-t th,[data-theme=dark] .tk-t td{border-color:#3a4a5e}[data-theme=dark] .tk-chk label{color:#e8edf3}
+@page{margin:10mm}@media print{.tk-ph{display:none!important}.tk-noprint{display:none!important}.tk-out{zoom:.85}}
+</style>
+<script>
+var TK={ph:function(id){window.addEventListener('beforeprint',function(){var el=document.getElementById(id);if(!el||el.style.display==='none')return;while(el&&el!==document.body){Array.prototype.forEach.call(el.parentNode.children,function(x){if(x!==el&&x.tagName!=='SCRIPT'&&x.tagName!=='STYLE')x.classList.add('tk-ph')});el=el.parentNode}});window.addEventListener('afterprint',function(){Array.prototype.forEach.call(document.querySelectorAll('.tk-ph'),function(x){x.classList.remove('tk-ph')})})},
+ f:function(x,d){d=d==null?2:d;if(Math.abs(x)<Math.pow(10,-d)/2)x=0;return (x>0?'+':'')+x.toFixed(d)},
+ n:function(id){var v=parseFloat(document.getElementById(id).value);return v},
+ copy:function(btn,txt){function ok(){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,function(){});else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}}};
+</script>
+
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul>
+<li>Choose the lens first: posterior chamber (ICL, IPCL, Eyecryl Phakic) or iris-claw (Artisan/Verisyse). Each has its own chamber-depth, size and pupil rules.</li>
+<li>Safety screen: stable refraction, anterior chamber depth, endothelial count for age, open angle, pupil size against the optic, no cataract, uveitis or glaucoma.</li>
+<li>Power and size for ordering always come from the manufacturer’s calculator. This page checks suitability, converts the refraction to the corneal plane and explains the numbers.</li>
+<li>After surgery, aim for a vault of about 250–750 µm and follow the endothelium for life.</li></ul></div>
+<p class="lead">A phakic IOL is a lens added in front of the natural lens. The planning is mostly about safety: is there room in the eye, will the endothelium last, and will the lens sit at a safe distance from the natural lens? Enter the measurements below to check an eye against the main published criteria for the lens you choose.</p>
+<div class="tk" id="pk">
+<div class="tk-card"><p class="tk-h">1. Lens</p><div class="tk-grid">
+<div><label for="pkL">Phakic IOL</label><select id="pkL"><option value="icl">ICL (EVO / EVO+)</option><option value="ipcl">IPCL</option><option value="eye">Eyecryl Phakic</option><option value="art">Iris-claw (Artisan / Verisyse)</option></select></div>
+<div><label for="pkT">Toric?</label><select id="pkT"><option value="0">Spherical</option><option value="1">Toric</option></select></div></div>
+<p class="tk-small" id="pkInfo"></p></div>
+<div class="tk-card"><p class="tk-h">2. Patient and refraction</p><div class="tk-grid">
+<div><label for="pkAge">Age (years)</label><input id="pkAge" type="number" value="28"></div>
+<div><label for="pkS">Sphere (D)</label><input id="pkS" type="number" step="0.25" value="-9.00"></div>
+<div><label for="pkC">Cylinder (D, minus)</label><input id="pkC" type="number" step="0.25" value="-1.50"></div>
+<div><label for="pkA">Axis (°)</label><input id="pkA" type="number" step="1" value="180"></div>
+<div><label for="pkV">Vertex distance (mm)</label><input id="pkV" type="number" step="0.5" value="12"></div>
+<div><label for="pkStab">Refraction stable 1 year or more?</label><select id="pkStab"><option value="1">Yes (change ≤ 0.50 D)</option><option value="0">No</option></select></div></div></div>
+<div class="tk-card"><p class="tk-h">3. Eye measurements</p><div class="tk-grid">
+<div><label for="pkACD">ACD, endothelium to lens (mm)</label><input id="pkACD" type="number" step="0.01" value="3.15"></div>
+<div><label for="pkCCT">Central corneal thickness (µm)</label><input id="pkCCT" type="number" value="520"></div>
+<div><label for="pkECD">Endothelial cell density (cells/mm²)</label><input id="pkECD" type="number" value="2900"></div>
+<div><label for="pkWTW">White-to-white (mm)</label><input id="pkWTW" type="number" step="0.1" value="11.7"></div>
+<div><label for="pkSTS">Sulcus-to-sulcus (mm, optional)</label><input id="pkSTS" type="number" step="0.1" value=""></div>
+<div><label for="pkPup">Mesopic pupil (mm)</label><input id="pkPup" type="number" step="0.1" value="6.2"></div>
+<div><label for="pkAng">Angle (Shaffer grade)</label><select id="pkAng"><option value="4">4</option><option value="3" selected>3</option><option value="2">2</option><option value="1">1 or closed</option></select></div>
+<div><label for="pkOth">Other eye disease</label><select id="pkOth"><option value="0">None</option><option value="cat">Cataract</option><option value="uv">Uveitis</option><option value="gl">Glaucoma</option><option value="rd">Previous RD / retinal disease</option></select></div></div>
+<div class="tk-btns"><button type="button" class="tk-b pri" id="pkGo">Check this eye</button></div></div>
+<div class="tk-card" id="pkOut" aria-live="polite"></div>
+<div class="tk-card"><p class="tk-h">4. After surgery: grade the vault</p><div class="tk-grid">
+<div><label for="pkVault">Central vault on OCT (µm)</label><input id="pkVault" type="number" value="520"></div>
+<div><label for="pkAng2">Angle after surgery</label><select id="pkAng2"><option value="open">Open</option><option value="narrow">Narrowed</option></select></div></div>
+<div class="tk-btns"><button type="button" class="tk-b" id="pkVgo">Grade the vault</button></div><div id="pkVout" aria-live="polite"></div></div>
+</div>
+<script>
+(function(){var L={icl:{n:'ICL (EVO / EVO+)',acd:3.0,acdNote:'US labelling: ACD of 3.0 mm or more from the endothelium to the lens; some regions and trials accept 2.8 mm.',optic:[4.9,6.1],sizes:'12.1, 12.6, 13.2, 13.7 mm',pow:'−3.0 to −16.0 D in the US labelling (wider elsewhere); toric cylinder +1.0 to +4.0 D (US)',pi:'Central port: no iridotomy needed.',calc:'STAAR online calculator (OCOS)'},
+ ipcl:{n:'IPCL',acd:2.8,acdNote:'Commonly 2.8 mm or more; check the current package insert.',optic:[5.0,6.0],sizes:'11.0 to 14.0 mm in 13 sizes (0.25 mm steps)',pow:'+15 to −30 D; cylinder up to 12 D (reported)',pi:'Central hole: an iridotomy is usually not needed.',calc:'Care Group calculator'},
+ eye:{n:'Eyecryl Phakic',acd:2.8,acdNote:'Commonly 2.8 mm or more; check the current package insert.',optic:[4.65,5.5],sizes:'12.0 to 13.5 mm (0.5 mm steps reported)',pow:'−3.00 to −23.00 D (reported); toric available',pi:'Central hole: an iridotomy is usually not needed.',calc:'Biotech calculator'},
+ art:{n:'Iris-claw (Artisan / Verisyse)',acd:3.2,acdNote:'US labelling: contraindicated if the anterior chamber depth is less than 3.2 mm.',optic:[5.0,6.0],sizes:'one size: 8.5 mm overall (7.5 mm paediatric model), 5 or 6 mm optic',pow:'myopia about −3 to −23.5 D, hyperopia +1 to +12 D; toric models available',pi:'Peripheral iridotomy or iridectomy needed.',calc:'Ophtec calculator'}};
+ function $(i){return document.getElementById(i)}function v(i){var x=parseFloat($(i).value);return isNaN(x)?null:x}
+ function info(){var l=L[$('pkL').value];$('pkInfo').innerHTML='<b>'+l.n+'.</b> Sizes: '+l.sizes+'. Power range: '+l.pow+'. Optic: '+l.optic[0]+'–'+l.optic[1]+' mm. '+l.pi}
+ $('pkL').onchange=info;info();
+ function tag(c,t){return '<span class="tk-tag tk-'+c+'">'+t+'</span> '}
+ $('pkGo').onclick=function(){var k=$('pkL').value,l=L[k],out=[],worst=0;function add(c,t){out.push('<tr><td>'+tag(c,{ok:'OK',warn:'Check',bad:'Stop'}[c])+'</td><td>'+t+'</td></tr>');worst=Math.max(worst,{ok:0,warn:1,bad:2}[c])}
+  var age=v('pkAge'),S=v('pkS'),C=v('pkC')||0,A=v('pkA')||180,vd=(v('pkV')||12)/1000,acd=v('pkACD'),ecd=v('pkECD'),pup=v('pkPup'),ang=+$('pkAng').value,oth=$('pkOth').value,wtw=v('pkWTW'),sts=v('pkSTS');
+  if(age<21)add('bad','Age '+age+': most labelling requires 21 years or more and a stable refraction.');else if(age>45)add('warn','Age '+age+': presbyopia and lens changes are near; discuss lens surgery as an alternative.');else add('ok','Age '+age+'.');
+  add($('pkStab').value==='1'?'ok':'bad',$('pkStab').value==='1'?'Refraction stable.':'Refraction not stable: wait and repeat.');
+  if(acd==null)add('warn','Enter the anterior chamber depth.');else if(acd<l.acd)add('bad','ACD '+acd.toFixed(2)+' mm is below '+l.acd.toFixed(1)+' mm. '+l.acdNote);else add('ok','ACD '+acd.toFixed(2)+' mm. '+l.acdNote);
+  if(ecd==null)add('warn','Enter the endothelial count.');else if(ecd<2000)add('bad','Endothelial count '+ecd+' cells/mm² is below 2000: unsuitable.');else if(age<=30&&ecd<3000&&k==='icl')add('warn','Endothelial count '+ecd+' cells/mm²: the EVO ICL labelling sets age-related minimums (for example 3875 at age 21–25 and 3425 at 26–30 for an ACD of 3.0 mm, lower with deeper chambers). Check the table in the insert.');else add('ok','Endothelial count '+ecd+' cells/mm². Check the age- and ACD-specific minimum in the insert.');
+  if(ang<3)add('bad','Angle grade '+ang+': a narrow angle is a contraindication for phakic IOLs.');else add('ok','Angle grade '+ang+'.');
+  if(pup!=null){var big=l.optic[1];if(pup>big+1)add('warn','Mesopic pupil '+pup+' mm is more than 1 mm larger than the largest optic ('+big+' mm): higher risk of halos and glare.');else add('ok','Mesopic pupil '+pup+' mm against an optic of '+l.optic[0]+'–'+l.optic[1]+' mm.')}
+  if(oth!=='0')add('bad',{cat:'Cataract: consider lens surgery instead.',uv:'Uveitis: a contraindication.',gl:'Glaucoma: a contraindication.',rd:'Retinal disease or previous detachment: examine the periphery; high myopes need a dilated retinal check and counselling.'}[oth]);
+  // refraction at the corneal plane
+  var m1=S,m2=S+C;function vtx(R){return R/(1-vd*R)}var c1=vtx(m1),c2=vtx(m2),SEc=(c1+c2)/2,cyl=c2-c1;
+  var tor=$('pkT').value==='1';if(Math.abs(C)>=1&&!tor)add('warn','Cylinder '+C.toFixed(2)+' D: a toric lens may be better.');
+  if(k!=='art'&&wtw!=null){add('ok','White-to-white '+wtw+' mm'+(sts?', sulcus-to-sulcus '+sts+' mm':'')+'. Choose the size from these and the ACD with the '+l.calc+'; sulcus-to-sulcus (UBM or long-wavelength OCT) helps when white-to-white is unreliable.')}
+  if(k==='art')add('ok','Iris-claw: one size fits all; no sizing needed.');
+  var verdict=['<span class="tk-big">Suitable on these checks</span>','<span class="tk-big" style="color:#b26a00">Possible, with points to check</span>','<span class="tk-big" style="color:#b3261e">Not suitable on these checks</span>'][worst];
+  $('pkOut').innerHTML='<p class="tk-h">Result: '+l.n+(tor?' toric':'')+'</p>'+verdict+'<table class="tk-t">'+out.join('')+'</table>'+
+   '<p style="margin-top:10px"><b>Refraction at the corneal plane</b> (vertex '+(vd*1000)+' mm): '+(c1>0?'+':'')+c1.toFixed(2)+' D and '+(c2>0?'+':'')+c2.toFixed(2)+' D in the two meridians; spherical equivalent '+(SEc>0?'+':'')+SEc.toFixed(2)+' D'+(Math.abs(cyl)>=0.25?'; cylinder '+cyl.toFixed(2)+' D at the corneal plane':'')+'. A phakic IOL’s power is not the same as this number: it depends on the corneal power and where the lens sits (van der Heijde formula), so the order must come from the '+l.calc+'.</p>'+
+   '<p class="tk-small">Teaching tool: summarised from published labelling and studies (see sources); always follow the current package insert and the manufacturer’s calculator.</p>'};
+ $('pkVgo').onclick=function(){var vt=v('pkVault'),a=$('pkAng2').value,t;if(vt==null){$('pkVout').innerHTML='<p class="tk-err">Enter the vault.</p>';return}
+  if(vt<250)t=tag('warn','Low')+' Vault '+vt+' µm (under about 250 µm). Watch the natural lens for anterior subcapsular opacity; central-port designs are more forgiving. If very low (for example under 100–150 µm) or the lens is opacifying, exchange for a larger size.';
+  else if(vt<=750)t=tag('ok','Ideal')+' Vault '+vt+' µm is within about 250–750 µm. Routine follow-up: vault, pressure, angle, lens and endothelium.';
+  else t=tag(a==='narrow'||vt>1000?'bad':'warn','High')+' Vault '+vt+' µm. '+(a==='narrow'?'With a narrowed angle: check pressure and gonioscopy/OCT; options are rotating the lens to a vertical or oblique position, or exchanging for a smaller size.':'If the angle is open and pressure normal, many surgeons observe (vault often falls over time); act if the angle narrows or pressure rises.');
+  $('pkVout').innerHTML='<p style="margin-top:8px">'+t+'</p>'};
+})();
+</script>
+<h2 id="lenses" class="grad-section">The lenses compared</h2>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th></th><th>ICL (EVO / EVO+)</th><th>IPCL</th><th>Eyecryl Phakic</th><th>Iris-claw (Artisan / Verisyse)</th></tr></thead><tbody>
+<tr><td>Position</td><td>Posterior chamber (sulcus)</td><td>Posterior chamber (sulcus)</td><td>Posterior chamber (sulcus)</td><td>Anterior chamber, clipped to the mid-peripheral iris</td></tr>
+<tr><td>Material and design</td><td>Collamer; plate haptic; central port</td><td>Hydrophilic acrylic; plate haptic with six points of contact; central hole</td><td>Hydrophilic acrylic; plate haptic; central hole</td><td>PMMA (rigid); foldable Artiflex/Veriflex version</td></tr>
+<tr><td>Sizes</td><td>12.1, 12.6, 13.2, 13.7 mm</td><td>11.0–14.0 mm (13 sizes)</td><td>12.0–13.5 mm (reported)</td><td>8.5 mm (one size)</td></tr>
+<tr><td>Optic</td><td>4.9–5.8 mm (EVO), 5.0–6.1 mm (EVO+), varies with power</td><td>About 5–6 mm (check insert)</td><td>4.65–5.50 mm</td><td>5 or 6 mm</td></tr>
+<tr><td>Minimum ACD</td><td>3.0 mm (US labelling)</td><td>About 2.8 mm (check insert)</td><td>About 2.8 mm (check insert)</td><td>3.2 mm (US labelling)</td></tr>
+<tr><td>Iridotomy</td><td>Not needed (central port)</td><td>Usually not needed</td><td>Usually not needed</td><td>Needed</td></tr>
+<tr><td>Incision</td><td>About 3 mm or less (injected)</td><td>Under 2.8–3 mm (injected)</td><td>About 3 mm (injected)</td><td>5.2–6.2 mm (rigid), about 3.2 mm (foldable)</td></tr></tbody></table></div>
+<p>Specifications change: always check the current package insert. The ICL figures are from the US labelling; the IPCL and Eyecryl figures are from published reports.</p>
+<h2 id="power" class="grad-section">How phakic IOL power is worked out</h2>
+<p>The phakic lens adds power to an eye that already has a natural lens, so its power depends on the refraction (moved to the corneal plane), the corneal power and where the lens sits in the eye (its effective position). The classic van der Heijde formula expresses this; manufacturers use their own versions in their calculators. Axial length is not needed. A rough guide: for moderate myopia the lens power is close to the corneal-plane refraction, but the difference grows with higher powers, which is why the calculator, not mental arithmetic, decides the order.</p>
+<h2 id="size" class="grad-section">How size is chosen, and why vault matters</h2>
+<p>Posterior chamber lenses must span the sulcus. Most surgeons size from white-to-white and anterior chamber depth with the manufacturer’s calculator; sulcus-to-sulcus measurement (ultrasound biomicroscopy or long-wavelength OCT) helps when the white-to-white is unreliable. Too large a lens gives a high vault (angle narrowing, pressure rise, pigment dispersion); too small a lens gives a low vault (risk of cataract with older designs, rotation of toric lenses). Iris-claw lenses are one size and are fixed to the iris instead.</p>
+<h2 id="followup" class="grad-section">Follow-up for life</h2>
+<ul><li>First hours: pressure (retained viscoelastic, pupil block).</li><li>First week: vault and toric axis.</li><li>Every year: endothelial count, vault (or lens–endothelium distance for iris-claw lenses), pressure and angle, natural lens clarity, and a dilated retinal check for high myopes.</li></ul>
+<p>Practise the operation in the <a href="phakic-iol-icl-ipcl-surgery-simulator.html">phakic IOL surgery simulator</a>, and compare with corneal options in the <a href="refractive-surgery-calculator.html">refractive surgery calculator</a> and the <a href="lasik-prk-smile-silk-surgery-simulator.html">LASIK, PRK, SMILE and SILK simulator</a>.</p>

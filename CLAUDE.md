@@ -1,0 +1,58 @@
+# sadbhaavclinic.com: working rules for Claude Code
+
+Static HTML site for Sadbhaav Eye & Dental Clinic (Dr Dhaval Patel, ophthalmology; Dr Dhara Patel, dentistry), served by GitHub Pages from this repository (custom domain in `CNAME`). The full change history is in `_dev/website-queue.md` (entries 65–158). Read the "After FINAL-10" section and "Still open" before starting.
+
+## Git
+- The owner pushes to GitHub himself. Do not push or merge unless he asks. Work on a branch; when a job is done, tell him which files changed.
+- `_dev/` holds build scripts and sources. Jekyll does not publish folders starting with `_`, and `_config.yml` also excludes `CLAUDE.md` and `_dev`. Never delete `CNAME` or `_config.yml`.
+
+## Before running any script in `_dev/tools`
+The scripts were written in a cloud workspace and use absolute paths. Recreate them once per session (run from the repo root):
+```
+mkdir -p /home/claude/site
+ln -sfn "$PWD" "/home/claude/site/sad website copy 12"
+ln -sfn "$PWD/_dev/tools" /home/claude/tools
+ln -sfn "$PWD/_dev/work" /home/claude/work
+```
+If symlinks are not possible, replace those paths in the script you need. Run Python with `-I`. Node and Playwright (Chromium) are used for checks and screenshots.
+
+## Site structure and themes
+- Clinic pages: orange/brown, `<body class="theme-clinic refresh">`, `css/clinic-refresh.css`. English, Gujarati (`*gujarati*.html`, lang="gu") and a few Hindi pages.
+- RPC Rounds blog (doctors, students, allied staff): blue, `css/section-themes.css`. Optometry and allied pages teal; MBBS pages purple.
+- Icons: Font Awesome Free 6.7.2 is self-hosted in `fontawesome/` (all.min.css + v4-shims.min.css, ?v=20261207). Do not add the Font Awesome kit script or a CDN copy back (the free kit hit its pageview limit).
+- When a CSS or JS file changes, bump its `?v=` cache tag on every page that loads it (current: section-themes.css 20261124c, clinic-refresh.css 20261124c, surgsim/clinicsim.js 20261201, amazon-store.js 20261201, site-extras.js 20261201, book-carousel.js 20261201, iol-vision-sim.js 20261202b, retinoscopy-sim.js 20261201, mocktest.js 20261130).
+
+## Contacts
+- Clinic pages: WhatsApp and callback +91 70169 12180, sadbhaavclinic@gmail.com.
+- Blog pages: no WhatsApp; drdpatel87@gmail.com.
+- Address: SF 5-6, Second Floor, Palladium Business Hub, opposite PVR Cinema, above Pantaloons, Visat-Gandhinagar Highway, Motera, Ahmedabad 382424. Free parking in Palladium's two basements; three lifts. Hours Mon–Sat 10:00–1:00 and 5:00–8:00; Sunday closed.
+- GIC empanelled (Common Empanelment No. 1016644, from 12 Nov 2026); always add "subject to policy terms and pre-authorisation"; eye care only.
+
+## Content rules
+- British spelling everywhere, except the US-aimed pages listed in `_dev/tools/check.py` (okap-abo-decoded and its sample mock, okap-study-plan, abo-written..., nbeo..., ophthalmology-rotation-guide..., usmle..., us-ophthalmology-residency...).
+- "25,000+ cataract surgeries"; never mention CFS / Centre for Sight.
+- No newsletter, "coming soon", "coming next" or "updated yearly" promises. Add a book only when it is live with its ASIN.
+- No dates or counts printed inside images. No images from the internet; drawings must be original. Never publish real patient data.
+- Third-party books, decks, websites and simulators are used only as topic checklists; all text is written fresh.
+- Clinic patient pages: plain sentences, every medical term explained; never drop important details to shorten. No doctors' notes on clinic pages. Blog pages that link to clinic pages label the link "(patient page)".
+- NMC advertising guidelines: no comparative claims ("best", "one of the few"); the owner is keeping counters, testimonials and review quotes for now and will revisit.
+- Book ranks are either a standing fact or dated ("In November 2026 …").
+- Structured data: no property may appear twice in a JSON-LD block (check after every edit).
+
+## Amazon
+- Tags: India dhavalb20-21, US dhavalb20-20, UK dhavalb2007-21, Canada dhavalb200c-20; Australia and other stores untagged. Tags only on clickable links, not in JSON-LD.
+- `js/amazon-store.js` picks the reader's store and re-adds tags; `js/site-extras.js` routes amazon.in links by country (Kindle links for ae, sa, sg, eg, pl, se, com.tr, com.be go to Amazon.com). Any page with Amazon links loads amazon-store.js.
+- Amazon.in stops selling Kindle eBooks after 26 Feb 2027; the scripts switch India readers to Amazon.com automatically. In March 2027: remove the static "until 26 February 2027" sentences and the blog home note #kindle-india-note.
+
+## Building and checking
+- Blog pages are built with `_dev/tools/build_generic.py` through the batch scripts (batche–batchl). After building: set section-themes.css to ?v=20261124c, add the page to `NEW` in `_dev/tools/bk/register.py`, then run register.py, promote.py, okat_bestseller.py <site>, hub_index_sync.py, audience_books.py.
+- Do not re-run batchf.py (it would overwrite hand edits on surgery-simulator.html).
+- Simulators: sources in `_dev/work` (c-*.js, m-*.js, *-core.js); `_dev/tools/build_sims.py` assembles js/clinicsim.js and js/surgsim.js. IOL vision simulator: `cat _dev/work/ivs-scene.js _dev/work/ivs-engine.js > js/iol-vision-sim.js`; page from `_dev/tools/build_ivs.py`.
+- Before telling the owner a job is done: `python3 -I _dev/tools/check.py .` (baseline: broken links 0, sitemap-missing 0, us-spelling 21, blog-has-whatsapp 1, cataract-count 16), a JSON-LD duplicate-key check, a browser test for JS errors, and a 390 px phone-width check.
+- New pages go in sitemap.xml and site-search/search-index.json; blog pages also in the dashboard (register.py does this).
+
+## Planned next (from the owner, 2 Dec 2026)
+- "My Surgery Plan" builder (English, Gujarati, Hindi): dated plan of drops, bathing, check-ups and second eye; tick off, WhatsApp share, calendar file, print; stored only in the browser; also injections, YAG, pterygium, LASIK/ICL. Needs from the owner: his drop regimen and taper, check-up days, bathing/hair-wash advice, gap before the second eye, list of procedures. Same page: surgery-day walkthrough and a medicines check (blood thinners, tamsulosin, diabetes, BP, heart).
+- "Our equipment, explained" page (needs the owner's machine list).
+- Optional "Rate your visit" Google review button (owner to decide).
+- Optional: owner's own day/night road photos for the IOL vision simulator.

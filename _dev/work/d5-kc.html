@@ -1,0 +1,80 @@
+<div class="key60" role="note"><p class="key60-h"><span class="fa fa-clock-o mr-1" aria-hidden="true"></span>Key points in 60 seconds</p><ul><li>The Global Consensus (2015) defines progression as a consistent change in at least two of: anterior steepening, posterior steepening, and corneal thinning (or a faster change in thickness from periphery to the thinnest point).</li><li>The most used single threshold is an increase in Kmax of 1.00 D or more within about 12 months; others include 1.00 D more cylinder, 0.50 D more myopia, or thinning.</li><li>Compare scans from the same device, taken with good quality, and repeat a borderline change before treating.</li><li>Standard (Dresden, epithelium-off) cross-linking needs a thinnest pachymetry of at least 400 µm after epithelial removal; thinner corneas need modified protocols.</li><li>Children and teenagers progress faster, so many surgeons treat them early.</li></ul></div>
+
+<p class="lead">Enter two visits from the same tomographer. The checker flags which progression criteria are met, stages the cornea, and screens for cross-linking eligibility. It is a decision aid for the clinic; the decision to treat rests on the whole picture, including symptoms, age and the scan maps themselves.</p>
+
+<div id="kc" class="tk">
+<div class="tk-card">
+ <div class="tk-grid">
+  <div><label for="kAge">Age (years)</label><input id="kAge" type="number" step="1" placeholder="17" inputmode="numeric"></div>
+  <div><label for="kMon">Months between visits</label><input id="kMon" type="number" step="1" placeholder="6" inputmode="numeric"></div>
+ </div>
+ <div class="table-responsive"><table class="tk-t" style="margin-top:10px"><thead><tr><th>Measurement</th><th>Earlier visit</th><th>Latest visit</th></tr></thead><tbody>
+  <tr><td>Kmax (D)</td><td><input id="a1" type="number" step="0.1" placeholder="52.4"></td><td><input id="a2" type="number" step="0.1" placeholder="53.8"></td></tr>
+  <tr><td>Mean K, central 3 mm (D)</td><td><input id="m1" type="number" step="0.1" placeholder="47.2"></td><td><input id="m2" type="number" step="0.1" placeholder="47.9"></td></tr>
+  <tr><td>Thinnest pachymetry (µm)</td><td><input id="t1" type="number" step="1" placeholder="468"></td><td><input id="t2" type="number" step="1" placeholder="452"></td></tr>
+  <tr><td>Manifest cylinder (D, magnitude)</td><td><input id="c1" type="number" step="0.25" placeholder="2.50"></td><td><input id="c2" type="number" step="0.25" placeholder="3.50"></td></tr>
+  <tr><td>Manifest spherical equivalent (D)</td><td><input id="s1" type="number" step="0.25" placeholder="-2.50"></td><td><input id="s2" type="number" step="0.25" placeholder="-3.25"></td></tr>
+ </tbody></table></div>
+ <div class="tk-chk" style="margin-top:8px"><label><input type="checkbox" id="kPost"> Posterior surface steeper on the device’s comparison (difference) maps</label><label><input type="checkbox" id="kScar"> Central corneal scarring</label><label><input type="checkbox" id="kHsv"> History of herpetic keratitis</label><label><input type="checkbox" id="kPreg"> Pregnant or breastfeeding</label><label><input type="checkbox" id="kSurf"> Active infection or severe ocular surface disease</label></div>
+ <div class="tk-btns"><button type="button" class="tk-b pri" id="kGo">Check</button><button type="button" class="tk-b" id="kEx">Load example</button><button type="button" class="tk-b" id="kClr">Clear</button></div>
+ <div id="kErr" class="tk-err" role="alert"></div>
+</div>
+<div id="kOut" class="tk-card tk-out" style="display:none" aria-live="polite"></div>
+</div>
+
+<h2 id="kc-crit" class="grad-section">Progression criteria in common use</h2>
+<div class="table-responsive"><table class="table table-bordered table-sm grad-table"><thead><tr><th>Source</th><th>Progression if</th></tr></thead><tbody>
+<tr><td>Global Consensus on Keratoconus (Gomes et al., 2015)</td><td>Consistent change in at least 2 of 3: steeper anterior surface, steeper posterior surface, thinning (or faster thickness change towards the thinnest point)</td></tr>
+<tr><td>Dresden protocol and many trials</td><td>Kmax increase of 1.00 D or more (often within 12 months), or worse vision reported by the patient</td></tr>
+<tr><td>Other commonly used thresholds</td><td>Manifest cylinder +1.00 D or more; spherical equivalent 0.50 D or more more myopic; mean K +0.75 D or more; thinnest pachymetry down by 2% or more</td></tr>
+</tbody></table></div>
+<p>No single number is perfect: measurement noise in Kmax is larger in advanced cones, so repeat scans and look at the maps (and the Belin ABCD progression display, if your device has it).</p>
+
+<h2 id="kc-cxl" class="grad-section">Cross-linking: who and how</h2>
+<ul>
+<li><strong>Standard epithelium-off (Dresden):</strong> thinnest pachymetry at least 400 µm after epithelial removal, to protect the endothelium from ultraviolet light.</li>
+<li><strong>Thinner corneas:</strong> hypo-osmolar riboflavin to swell the stroma, contact lens-assisted cross-linking, individualised fluence, or epithelium-on protocols, in experienced centres.</li>
+<li><strong>Usually not suitable:</strong> central scarring, previous herpetic keratitis, active infection, severe surface disease, pregnancy, very advanced cones with poor potential vision (consider keratoplasty).</li>
+<li><strong>Children:</strong> progression is faster and more frequent, so many surgeons cross-link soon after documented change, or at diagnosis in very young patients.</li>
+</ul>
+<p>Related: <a href="keratoconus.html">keratoconus</a>, <a href="topography-keratoconus-screening.html">topography for keratoconus screening</a>, <a href="corneal-topography-practice-interpretation.html">practise reading topography</a>, <a href="keratometry-in-every-patient.html">keratometry in every patient</a>.</p>
+<p class="tk-small">Decision support for learning; thresholds vary between centres and devices. Nothing you type is stored or sent.</p>
+
+<script>
+(function(){
+ function $(i){return document.getElementById(i)} var f=TK.f;
+ function d(a,b){var x=TK.n(a),y=TK.n(b);return (isNaN(x)||isNaN(y))?NaN:y-x}
+ function calc(){$('kErr').textContent='';var age=TK.n('kAge'),mo=TK.n('kMon');
+  var dK=d('a1','a2'),dM=d('m1','m2'),dT=d('t1','t2'),dC=d('c1','c2'),dS=d('s1','s2');var t1=TK.n('t1'),t2=TK.n('t2'),mk=TK.n('m2'),se2=TK.n('s2'),cy2=TK.n('c2');
+  if([dK,dM,dT,dC,dS].every(isNaN)){$('kErr').textContent='Enter at least one measurement at both visits.';return}
+  var rows=[],hits=0,ant=false,post=false,thin=false;
+  function crit(name,v,cond,txt){if(isNaN(v))return;var ok=cond(v);if(ok)hits++;rows.push('<tr'+(ok?' class="best"':'')+'><td>'+name+'</td><td>'+txt(v)+'</td><td>'+(ok?'Met':'Not met')+'</td></tr>');return ok}
+  ant=crit('Kmax +1.00 D or more',dK,function(v){return v>=1},function(v){return f(v)+' D'})||false;
+  if(crit('Mean K +0.75 D or more',dM,function(v){return v>=0.75},function(v){return f(v)+' D'}))ant=true;
+  post=$('kPost').checked;if(post){hits++;rows.push('<tr class="best"><td>Posterior surface steeper</td><td>On comparison maps</td><td>Met</td></tr>')}
+  var pct=(isNaN(dT)||isNaN(t1))?NaN:100*dT/t1;
+  thin=crit('Thinnest pachymetry down 2% or more',pct,function(v){return v<=-2},function(v){return f(dT,0)+' µm ('+f(v,1)+'%)'})||false;
+  crit('Manifest cylinder +1.00 D or more',dC,function(v){return v>=1},function(v){return f(v)+' D'});
+  crit('Spherical equivalent 0.50 D or more myopic',dS,function(v){return v<=-0.5},function(v){return f(v)+' D'});
+  var gc=(ant?1:0)+(post?1:0)+(thin?1:0);
+  var prog=gc>=2||(!isNaN(dK)&&dK>=1);
+  var young=!isNaN(age)&&age<18;
+  var h='<p class="tk-big">'+(prog?'Progression likely':(hits?'Possible progression: repeat the scan':'No progression on these numbers'))+'</p>';
+  h+='<span class="tk-tag '+(prog?'tk-bad':(hits?'tk-warn':'tk-ok'))+'">Global Consensus domains changed: '+gc+' of 3</span>'+(isNaN(mo)?'':' <span class="tk-tag tk-info">Over '+mo+' months</span>')+(young?' <span class="tk-tag tk-warn">Under 18: higher risk</span>':'');
+  h+='<div class="table-responsive"><table class="tk-t"><thead><tr><th>Criterion</th><th>Change</th><th>Result</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div>';
+  // staging (Amsler-Krumeich, simplified)
+  var st='';if(!isNaN(mk)){var ref=Math.max(Math.abs(isNaN(se2)?0:se2),isNaN(cy2)?0:cy2);var scar=$('kScar').checked;
+   if(scar||mk>55||(!isNaN(t2)&&t2<=200))st='4';else if(mk>53||(!isNaN(t2)&&t2<400)||ref>8)st='3';else if(mk>=48||ref>=5)st='2';else st='1';
+   h+='<p style="margin:.6em 0 0"><b>Amsler-Krumeich stage (approximate): '+st+'</b> <span class="tk-small">from mean K '+mk+' D, refraction and thinnest pachymetry'+(isNaN(t2)?'':' '+t2+' µm')+'.</span></p>'}
+  // CXL screen
+  var ex=[];if($('kScar').checked)ex.push('central scarring');if($('kHsv').checked)ex.push('herpetic keratitis history');if($('kPreg').checked)ex.push('pregnancy or breastfeeding');if($('kSurf').checked)ex.push('active infection or severe surface disease');
+  var cx='';if(!isNaN(t2)){cx=t2>=450?'Thinnest pachymetry '+t2+' µm: standard epithelium-off cross-linking is usually possible (stroma stays above 400 µm after removing about 50 µm of epithelium).':t2>=400?'Thinnest pachymetry '+t2+' µm: borderline. After epithelial removal the stroma may fall below 400 µm, so measure intraoperatively and use hypo-osmolar riboflavin if needed.':'Thinnest pachymetry '+t2+' µm: too thin for standard Dresden cross-linking. Consider modified protocols (hypo-osmolar riboflavin, contact lens-assisted, individualised fluence) in an experienced centre.'}
+  h+='<p class="tk-h" style="margin-top:12px">Cross-linking screen</p><ul>'+(cx?'<li>'+cx+'</li>':'<li>Enter the thinnest pachymetry to screen for cross-linking.</li>')+(ex.length?'<li><b>Caution:</b> '+ex.join(', ')+'. Cross-linking is usually avoided or postponed.</li>':'')+(prog?'<li>Documented progression: cross-linking is indicated if the cornea and patient are suitable.</li>':'<li>No clear progression: review again in 3–6 months'+(young?' (sooner in children and teenagers)':'')+', same device.</li>')+'</ul>';
+  h+='<div class="tk-btns tk-noprint"><button type="button" class="tk-b" onclick="window.print()">Print</button></div>';
+  $('kOut').innerHTML=h;$('kOut').style.display='block'}
+ $('kGo').onclick=calc;
+ $('kEx').onclick=function(){var v={kAge:17,kMon:6,a1:52.4,a2:53.8,m1:47.2,m2:47.9,t1:468,t2:452,c1:2.5,c2:3.5,s1:-2.5,s2:-3.25};for(var k in v)$(k).value=v[k];['kScar','kHsv','kPreg','kSurf'].forEach(function(i){$(i).checked=false});$('kPost').checked=true;calc()};
+ $('kClr').onclick=function(){['kAge','kMon','a1','a2','m1','m2','t1','t2','c1','c2','s1','s2'].forEach(function(i){$(i).value=''});$('kOut').style.display='none'};
+ TK.ph('kOut');
+})();
+</script>
