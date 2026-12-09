@@ -37,18 +37,15 @@
     <meta name="twitter:image" content="https://www.sadbhaavclinic.com/images/banner-4.jpeg">
 
     <!-- Warm up connections before we need them -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="fonts/fonts.css?v=20261209">
     
     <link rel="preload" as="image" href="images/banner-4.jpeg" fetchpriority="high">
 
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="css/animate.css">
     <link rel="stylesheet" href="css/magnific-popup.css">
     <link rel="stylesheet" href="css/style.css?v=20261106">
-    <link rel="stylesheet" href="css/section-themes.css?v=20261124c">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/section-themes.css?v=20261209">
     <link rel="stylesheet" href="css/clinic-refresh.css?v=20261124c">
 
     <!-- Fontawesome Kit (loaded once — remove the cdnjs link above if you keep this) -->
@@ -135,8 +132,6 @@
       gtag('config', 'G-V3DX49N7XV');
     </script>
 
-    <!-- ShareThis -->
-    <script type="text/javascript" src="https://platform-api.sharethis.com/js/sharethis.js#property=5f366fc4be0c1d00127720a2&product=sop" async></script>
   <style id="hero-home-fix">
 /* Home banner photo in its own layer */
 body.theme-clinic.refresh .hero-wrap.hero-home{position:relative;overflow:hidden;background-image:none!important}
@@ -144,6 +139,21 @@ body.theme-clinic.refresh .hero-wrap.hero-home{position:relative;overflow:hidden
 body.theme-clinic.refresh .hero-wrap.hero-home .overlay{z-index:1}
 .hero-wrap.hero-home .container{position:relative;z-index:2}
 .hero-wrap.hero-home .slider-text h1,.hero-wrap.hero-home .slider-text h2{text-shadow:0 2px 10px rgba(0,0,0,.35)}
+</style>
+<style>/* Static Google rating badge (replaced the third-party review widgets, 9 Dec 2026) */
+.g-rating-wrap{text-align:center;margin:10px 0 6px}
+.g-rating-badge{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--cr-line,#EFDCCB);border-radius:var(--cr-radius,14px);box-shadow:0 6px 24px rgba(91,36,16,.08);padding:12px 20px;color:var(--cr-ink,#2B211C);text-decoration:none;transition:box-shadow .2s,transform .2s}
+.g-rating-badge:hover,.g-rating-badge:focus{box-shadow:0 10px 30px rgba(91,36,16,.16);transform:translateY(-1px);color:var(--cr-ink,#2B211C);text-decoration:none}
+.g-rating-badge .grb-icon{flex:0 0 42px;height:42px;border-radius:50%;background:var(--cr-sand,#FBEFE4);color:var(--cr-accent,#C9530C);display:flex;align-items:center;justify-content:center;font-size:19px}
+.g-rating-badge .grb-score{font-family:"Poppins",sans-serif;font-size:30px;font-weight:700;color:var(--cr-brown,#5B2410);line-height:1}
+.g-rating-badge .grb-body{display:flex;flex-direction:column;align-items:flex-start;text-align:left;line-height:1.3}
+.g-rating-badge .grb-stars{color:#f39c12;font-size:17px;letter-spacing:1px}
+.g-rating-badge .grb-text{font-size:13px;color:var(--cr-muted,#6B5D55)}
+.g-rating-badge .grb-link{font-size:13px;font-weight:600;color:var(--cr-accent,#C9530C)}
+.social-follow{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 4px}
+.social-follow a{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid var(--cr-line,#EFDCCB);border-radius:999px;background:#fff;color:var(--cr-brown,#5B2410);font-size:14px;text-decoration:none}
+.social-follow a:hover,.social-follow a:focus{background:var(--cr-sand,#FBEFE4);color:var(--cr-accent,#C9530C);text-decoration:none}
+@media (max-width:480px){.g-rating-badge{gap:10px;padding:10px 14px}.g-rating-badge .grb-score{font-size:26px}.g-rating-badge .grb-icon{flex-basis:36px;height:36px;font-size:16px}}
 </style>
 </head>
 
@@ -712,11 +722,16 @@ body.theme-clinic.refresh .hero-wrap.hero-home .overlay{z-index:1}
         </div>
         <div class="row ftco-animate">
           <div class="col-md-12">
-            <!-- GOOGLE REVIEWS (live widget) -->
-            <script src="https://apps.elfsight.com/p/platform.js" defer></script>
-            <div class="elfsight-app-7c988644-8934-49bd-9c57-b7d6de5bac0f"></div>
+            <!-- GOOGLE RATING (static badge, no external script) -->
+            <div class="g-rating-wrap">
+              <a class="g-rating-badge" href="https://g.page/SadbhaavEyeDentalClinic?share" target="_blank" rel="noopener" aria-label="Rated 4.9 out of 5 from 536+ Google reviews. Read our reviews on Google (opens in a new tab)">
+                <span class="grb-icon" aria-hidden="true"><span class="fab fa-google"></span></span>
+                <span class="grb-score">4.9</span>
+                <span class="grb-body"><span class="grb-stars" aria-hidden="true">★★★★★</span><span class="grb-text">from 536+ Google reviews</span><span class="grb-link">Read our reviews on Google &rarr;</span></span>
+              </a>
+            </div>
 
-            <!-- Hardcoded fallback reviews: always render even if the widget above fails to load -->
+            <!-- Selected patient reviews -->
             <div class="row" style="margin-top:20px;">
               <div class="col-md-4 mb-4">
                 <div style="background:#fff;border-radius:8px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,0.08);height:100%;">

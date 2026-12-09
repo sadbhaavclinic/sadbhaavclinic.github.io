@@ -31,6 +31,7 @@ for p in pages:
         if m.group(1).replace(',','')!='25000': iss['cataract-count'].append(f"{p}: {m.group(0)}")
     blog='theme-blog' in t
     if blog and ('wa.me' in low or 'whatsapp' in low): iss['blog-has-whatsapp'].append(p)
+    if 'fonts.googleapis.com' in low or 'fonts.gstatic.com' in low or 'sharethis' in low: iss['google-fonts-or-sharethis (run selfhost_heads.py)'].append(p)
     if blog and 'sadbhaavclinic@gmail.com' in low: iss['blog-clinic-email'].append(p)
     if 'theme-clinic' in t and 'drdpatel87@gmail.com' in low: iss['clinic-blog-email'].append(p)
     for m in re.finditer(r'wa\.me/(\d+)',low):

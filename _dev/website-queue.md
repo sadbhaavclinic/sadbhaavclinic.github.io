@@ -855,3 +855,19 @@ Original baseline: owner's upload "sad-website-copy-12" of 23 Nov 2026 (695 page
 - Topic hubs via hub_index_sync.py: neurophthalmology +2 (49), pediatricophthalmology +7 (66), opticslectures +9 (98).
 - Text claims: about-rpc-rounds (800+ guides, more than 800 pages, more than 60 mock tests; 63 mock pages exist), dr-dhaval-patel and ophthalmology (more than 800 pages), for-pg-residents (Surgery Simulator 37 simulators).
 - Checks: check.py broken links 0, sitemap 0; spot-check of hubs and about page in browser: no JS errors, no overflow at 1280/390.
+
+## 182. Elfsight widgets removed; static Google rating badge (2026-12-09)
+- Owner: Elfsight free plan hit its view limit; remove all Elfsight widgets and show a 4.9 star rating badge instead (also loads faster).
+- index.html: Elfsight Google reviews widget replaced by a static badge (4.9, five stars, "from 536+ Google reviews", links to https://g.page/SadbhaavEyeDentalClinic?share in a new tab). The three hand-written review cards below it stay.
+- testimonials.html: six Elfsight widgets removed (Google reviews, Facebook, Instagram, X/Twitter, Pinterest, YouTube feeds). Replaced by the same badge plus plain icon links to the five social profiles.
+- contactus.html: commented-out Elfsight widget deleted.
+- Badge CSS is a small inline <style> block in the head of index.html and testimonials.html (classes g-rating-badge, social-follow), using the clinic-refresh colour variables; clinic-refresh.css untouched, so no ?v= bumps. No external scripts. No page loads apps.elfsight.com any more.
+- If the rating or review count changes, edit the badge on both pages and the "4.9 on Google / 536+" trust bars.
+- Checks: check.py same as before (broken links 0, sitemap-missing 0); JSON-LD no duplicate keys; Playwright 1280/390 no JS errors, no Elfsight requests.
+
+## 183. ShareThis removed, Google Fonts self-hosted, in-text links underlined site-wide (2026-12-09)
+- ShareThis script (platform-api.sharethis.com) removed from all 1,025 pages that loaded it. The 837 share boxes are now plain share links (`.share-links`): Facebook, X, LinkedIn, Copy link, plus the phone share sheet (`js/share-links.js`, no external calls). Clinic pages (32) also get a WhatsApp share link; blog pages do not, keeping the "no WhatsApp on blog pages" rule (on phones, their Share button opens the share sheet, which includes WhatsApp).
+- Google Fonts (fonts.googleapis.com / fonts.gstatic.com) replaced on 1,025 pages by `fonts/fonts.css?v=20261209` with woff2 files in `fonts/google/` (Roboto 300/400/500/700 latin + latin-ext; Poppins 500/600/700 latin, latin-ext, devanagari; SIL OFL, `fonts/google/OFL.txt`).
+- Owner reported links shown as plain text (e.g. the "New book on refraction" and "Eye Nurse Decoded" notes on the blog home). Browser audit of all 1,042 pages found about 2,300 in-text links without underline (blog .dr-note promo notes had the same colour as the text; most clinic-page paragraph links were never underlined). One rule at the end of css/section-themes.css now underlines classless links inside p, li, td, .dr-note, .faq-answer (skips nav, header strip, footer, sidebars, chips, card grids, buttons). Re-audit: 0 left in page text. section-themes.css now ?v=20261209 on every page.
+- New `_dev/tools/selfhost_heads.py` applies all of this and is safe to repeat: run it after any build. check.py now flags any page with Google Fonts or ShareThis.
+- Left as is: Google Analytics / Tag Manager and the Google Map on the contact page.

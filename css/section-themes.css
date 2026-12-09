@@ -715,3 +715,21 @@ html.big-text .text p,html.big-text .text li,html.big-text .text td,html.big-tex
 .theme-ug .rpc-titlebar-k{border-left-color:#d3b6ff}
 @media (max-width:575.98px){.rpc-titlebar{min-height:72px;padding:14px 16px}.rpc-titlebar::after{width:170px;height:170px;right:-50px}}
 @media print{.rpc-titlebar{display:none}}
+
+/* 2026-12-09: in-text links always look like links (underlined, medium weight), site-wide.
+   Covers promo notes (.dr-note), clinic paragraphs and lists, FAQ answers and tables.
+   Navigation, header strip, footer, sidebars, buttons, chips and card grids are left alone. */
+:is(p,li,td,dd,blockquote,.dr-note,.dr-flag,.faq-answer,.text) > a:is(:not([class]),[class=""]):not(nav *):not(header *):not(footer *):not(.ftco-footer *):not(.wrap *):not(.hero-wrap *):not(.navbar *):not(aside *):not([class*=sidebar] *):not(.dr-grid *):not(.rpc-tools *):not(.cr-chips *):not(.dropdown-menu *):not(.pagination *),
+:is(p,li,td,dd,.dr-note,.dr-flag,.faq-answer) > :is(b,strong,em,span) > a:is(:not([class]),[class=""]):not(nav *):not(header *):not(footer *):not(.ftco-footer *):not(.wrap *):not(.navbar *):not(aside *):not([class*=sidebar] *){text-decoration:underline;text-underline-offset:2px;font-weight:500}
+.theme-blog :is(.dr-note,.dr-flag) a:is(:not([class]),[class=""]){color:var(--brand-secondary)}
+body.theme-clinic :is(p,li,td,dd,.dr-note,.faq-answer) > a:is(:not([class]),[class=""]):not(nav *):not(header *):not(footer *):not(.ftco-footer *):not(.wrap *):not(.hero-wrap *):not(.navbar *):not(aside *):not([class*=sidebar] *):not(.cr-chips *){font-weight:600}
+.intl-card span a{text-decoration:underline;text-underline-offset:2px;font-weight:600;color:var(--brand-secondary)!important}
+
+/* 2026-12-09: self-hosted share links (replaced ShareThis) */
+.share-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 8px;font-size:14px}
+.share-links .share-label{font-weight:600;color:#555;margin-right:2px}
+.share-links a,.share-links button{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid #d9d9d9;background:#fff;color:#333!important;font-size:13.5px;line-height:1.2;text-decoration:none!important;font-weight:500;cursor:pointer;font-family:inherit}
+.share-links a:hover,.share-links button:hover{background:#f3f3f3}
+.share-links .sh-wa span{color:#1f8f4e}.share-links .sh-fb span{color:#1877F2}.share-links .sh-li span{color:#0A66C2}.share-links .sh-x span{color:#111}
+.share-links [hidden]{display:none!important}
+@media print{.share-links{display:none}}

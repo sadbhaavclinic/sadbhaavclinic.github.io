@@ -20,7 +20,9 @@ If symlinks are not possible, replace those paths in the script you need. Run Py
 - Clinic pages: orange/brown, `<body class="theme-clinic refresh">`, `css/clinic-refresh.css`. English, Gujarati (`*gujarati*.html`, lang="gu") and a few Hindi pages.
 - RPC Rounds blog (doctors, students, allied staff): blue, `css/section-themes.css`. Optometry and allied pages teal; MBBS pages purple.
 - Icons: Font Awesome Free 6.7.2 is self-hosted in `fontawesome/` (all.min.css + v4-shims.min.css, ?v=20261207). Do not add the Font Awesome kit script or a CDN copy back (the free kit hit its pageview limit).
-- When a CSS or JS file changes, bump its `?v=` cache tag on every page that loads it (current: section-themes.css 20261124c, clinic-refresh.css 20261124c, surgsim/clinicsim.js 20261201, amazon-store.js 20261201, site-extras.js 20261201, book-carousel.js 20261201, iol-vision-sim.js 20261202b, retinoscopy-sim.js 20261201, mocktest.js 20261130).
+- Fonts are self-hosted (9 Dec 2026): `fonts/fonts.css` + `fonts/google/*.woff2` (Roboto 300–700, Poppins 500–700, OFL). Share buttons are plain links (`.share-links`, `js/share-links.js`); ShareThis is gone. Do not add Google Fonts links or the ShareThis script back. After any build, run `python3 -I _dev/tools/selfhost_heads.py .` (safe to repeat); check.py flags any page that still has them. Google Analytics and the contact-page Google Map stay.
+- In-text links are underlined site-wide by one rule at the end of `css/section-themes.css` (classless links inside p, li, td, .dr-note, .faq-answer). Give a link a class only when it should not look like a text link (buttons, chips, cards).
+- When a CSS or JS file changes, bump its `?v=` cache tag on every page that loads it (current: main.js 20261208 (dropdown click fix), section-themes.css 20261209, fonts.css 20261209, share-links.js 20261209, clinic-refresh.css 20261124c, surgsim/clinicsim.js 20261201, amazon-store.js 20261201, site-extras.js 20261201, book-carousel.js 20261201, iol-vision-sim.js 20261202b, retinoscopy-sim.js 20261201, mocktest.js 20261130).
 
 ## Contacts
 - Clinic pages: WhatsApp and callback +91 70169 12180, sadbhaavclinic@gmail.com.
@@ -45,7 +47,7 @@ If symlinks are not possible, replace those paths in the script you need. Run Py
 - Amazon.in stops selling Kindle eBooks after 26 Feb 2027; the scripts switch India readers to Amazon.com automatically. In March 2027: remove the static "until 26 February 2027" sentences and the blog home note #kindle-india-note.
 
 ## Building and checking
-- Blog pages are built with `_dev/tools/build_generic.py` through the batch scripts (batche–batchl). After building: set section-themes.css to ?v=20261124c, add the page to `NEW` in `_dev/tools/bk/register.py`, then run register.py, promote.py, okat_bestseller.py <site>, hub_index_sync.py, audience_books.py.
+- Blog pages are built with `_dev/tools/build_generic.py` through the batch scripts (batche–batchl). After building: run selfhost_heads.py (sets section-themes.css to ?v=20261209, self-hosts fonts and share links), add the page to `NEW` in `_dev/tools/bk/register.py`, then run register.py, promote.py, okat_bestseller.py <site>, hub_index_sync.py, audience_books.py.
 - Do not re-run batchf.py (it would overwrite hand edits on surgery-simulator.html).
 - Simulators: sources in `_dev/work` (c-*.js, m-*.js, *-core.js); `_dev/tools/build_sims.py` assembles js/clinicsim.js and js/surgsim.js. IOL vision simulator: `cat _dev/work/ivs-scene.js _dev/work/ivs-engine.js > js/iol-vision-sim.js`; page from `_dev/tools/build_ivs.py`.
 - Before telling the owner a job is done: `python3 -I _dev/tools/check.py .` (baseline: broken links 0, sitemap-missing 0, us-spelling 21, blog-has-whatsapp 1, cataract-count 16), a JSON-LD duplicate-key check, a browser test for JS errors, and a 390 px phone-width check.
