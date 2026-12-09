@@ -5108,5 +5108,70 @@
   "title": "Visual Acuity Chart Simulator: Letter-by-Letter logMAR Scoring and Snellen Equivalents",
   "url": "visual-acuity-chart-logmar-scoring-simulator.html",
   "desc": "Point to rows on a logMAR chart, listen to the letters read and score letter by letter (each letter 0.02), give the Snellen equivalent, and test at 1 m when vision is very poor. 5 patients and a quick drill."
+ },
+ {
+  "title": "IOL Loading and Delivery Simulator: Cartridge, Injector and Preloaded Systems Step by Step",
+  "url": "iol-loading-delivery-simulator.html",
+  "desc": "Load a foldable IOL into a cartridge and deliver it: check the box, lubricate with OVD, hold the optic edge, right way up, place the haptics, close the wings, side check, plunger check, bevel and speed. Four cases including a three-piece lens, a +30 D lens and a preloaded injector, with scoring and hidden errors."
+ },
+ {
+  "title": "ICL Loading and Delivery Simulator: Orientation Marks, Cartridge Loading and Injection Without a Flip",
+  "url": "icl-loading-delivery-simulator.html",
+  "desc": "Load an implantable collamer lens step by step: check size and power, soak the foam tip, fill the cartridge, read the orientation marks (leading right, trailing left), seat it under the rails, pull it in, check the centre marks, remove air and inject slowly without a flip. Spherical and toric cases with scoring and hidden errors."
+ },
+ {
+  "title": "Scrubbing, Gowning, Gloving and Draping the Eye: Step-by-Step Theatre Sterility Simulator",
+  "url": "scrubbing-gowning-gloving-draping-simulator.html",
+  "desc": "Practise theatre sterility for eye surgery: surgical hand antisepsis, scrub time, hand position, drying, gowning, closed gloving, povidone-iodine contact time, draping the lashes and air under the drapes. Two cases with scoring and hidden contamination errors."
+ },
+ {
+  "title": "Phaco Machine and Operating Microscope Set-up Simulator: Priming, Tuning, Tip, Pedals, Eyepieces",
+  "url": "phaco-machine-microscope-setup-simulator.html",
+  "desc": "Set up the operating microscope (posture, interpupillary distance, parfocal dioptre setting, light, pedals) and the phaco machine (bottle and tubing, tip and sleeve, tip exposure, test chamber priming and tuning, flow check, pedal positions). Scored steps with hidden faults."
+ },
+ {
+  "title": "Capsular Tension Ring, Malyugin Ring and Iris Hooks Simulator: Small Pupils and Weak Zonules",
+  "url": "ctr-malyugin-ring-iris-hooks-simulator.html",
+  "desc": "Practise pupil expansion and zonular support: decide when to expand, choose the Malyugin ring size, insert and check the scrolls, place iris hooks in a diamond, choose a CTR or sutured ring by clock hours of dialysis, size and insert the ring. Three cases with scoring and hidden errors."
+ },
+ {
+  "title": "Glued IOL and Yamane Flanged Intrascleral IOL: Practical Guide and Step-by-Step Simulator",
+  "url": "glued-iol-yamane-scleral-fixation-simulator.html",
+  "desc": "Scleral fixation of an IOL when there is no capsule support: choose the lens, clear the vitreous, mark sites exactly 180° apart, make angled 30G needle tunnels, dock and externalise the haptics, make and bury the flanges (Yamane); or scleral flaps, handshake and fibrin glue (glued IOL). Scored, with hidden errors."
+ },
+ {
+  "title": "Dilution Drill: Intracameral Cefuroxime and Moxifloxacin, Mitomycin C and 5-FU",
+  "url": "intracameral-antibiotic-mmc-dilution-simulator.html",
+  "desc": "Work out real dilutions step by step: cefuroxime 1 mg in 0.1 ml from a 750 mg vial, moxifloxacin 0.5% diluted 1:1, mitomycin C 0.4 and 0.2 mg/ml from a 2 mg vial, and 5-FU 5 mg. Type your answers; labelling, checking, exposure time and cytotoxic handling are scored too."
+ },
+ {
+  "title": "Punctal Plug and Bandage Contact Lens Simulator: Choose, Size, Insert and Check the Fit",
+  "url": "punctal-plug-bandage-contact-lens-simulator.html",
+  "desc": "Practise two clinic procedures: punctal plugs (patient choice, which punctum, gauging and plug size, insertion, follow-up) and bandage contact lenses (lens choice, right way out, insertion, fit check for a tight lens, antibiotic cover and review). Scored with hidden errors."
+ },
+ {
+  "title": "Corneal Scraping and Culture Plating Simulator: Where to Scrape, C-Streaks, Media and Slides",
+  "url": "corneal-scraping-culture-simulator.html",
+  "desc": "Practise microbial keratitis sampling: anaesthetic, instrument, where to scrape (click the ulcer), C-streak plating without cutting the agar, blood, chocolate and Sabouraud agar, Gram and KOH slides, Acanthamoeba media, labelling and incubation. Two cases with scoring and hidden thinning."
+ },
+ {
+  "title": "Manual Keratometry and A-scan Biometry Technique Simulator: Mires, Drums, Spikes and Compression",
+  "url": "keratometry-a-scan-technique-simulator.html",
+  "desc": "Practise manual keratometry (eyepiece focus, positioning, mire focus, axis and drums, astigmatism and radius-to-dioptre sums) and ultrasound A-scan technique (immersion versus contact, picking the good trace, comparing eyes, silicone oil). Scored, with hidden errors."
+ },
+ {
+  "title": "Schiøtz and Rebound (iCare-type) Tonometry Simulator: Technique, Weights and Conversion Tables",
+  "url": "schiotz-rebound-tonometry-simulator.html",
+  "desc": "Practise Schiøtz indentation tonometry (zero check, cleaning, supine position, lids without pressure, adding weight for low readings, Friedenwald conversion, ocular rigidity) and rebound tonometry (no drops, new probe, probe distance, six readings, corneal thickness). Scored, with hidden errors."
+ },
+ {
+  "title": "Spectacle Measurements Simulator: Pupillary Distance, Fitting Height, Decentration and Frame Adjustment",
+  "url": "spectacle-measurements-pd-fitting-height-simulator.html",
+  "desc": "Measure the pupillary distance with a PD rule, work out near PD and decentration, take a progressive fitting height in an adjusted frame, and set pantoscopic tilt and vertex distance. The PD changes every run. Scored with typed readings."
+ },
+ {
+  "title": "Corneal Cross-linking Step-by-Step Simulator: Indication, Epithelium, Riboflavin, Thickness and UV Dose",
+  "url": "corneal-cross-linking-steps-simulator.html",
+  "desc": "Practise epi-off cross-linking for progressive keratoconus: indication, epithelial removal sparing the limbus, riboflavin soak, checking flare and thickness (hypo-osmolar riboflavin under 400 µm), UV fluence for Dresden and accelerated protocols, and aftercare. Scored, with hidden thin corneas."
  }
 ]

@@ -1,0 +1,1422 @@
+[
+ {
+  "f": "scrubbing-gowning-gloving-draping-simulator.html",
+  "tpl": "iol-insertion-orientation-simulator.html",
+  "mod": "scrub",
+  "aud": "POA",
+  "crumb": "Scrub, Gown, Glove and Drape Simulator",
+  "h1": "Scrubbing, Gowning, Gloving and Draping the Eye: Step-by-Step Theatre Sterility Simulator",
+  "title": "Scrub, Gown, Glove and Drape Simulator for Eye Surgery | RPC Rounds",
+  "desc": "Practise theatre sterility for eye surgery: surgical hand antisepsis, scrub time, hand position, drying, gowning, closed gloving, povidone-iodine contact time, draping the lashes and air under the drapes. Two cases with scoring and hidden contamination errors.",
+  "key": [
+   "Cap, mask and jewellery off before you scrub; nails short and unpolished.",
+   "Surgical scrub (chlorhexidine or povidone-iodine, about 2–5 minutes as labelled) or a surgical alcohol rub on clean, dry hands; hands above elbows throughout.",
+   "Gown touched only on the inside; closed gloving keeps skin away from the outside of gown and gloves.",
+   "Sterile zone: front, chest to waist, and sleeves; hands clasped in front. Anything touched outside it is contaminated: change it.",
+   "Povidone-iodine 5% in the conjunctival sac for about 3 minutes; drape the open lids so the lashes and lid margins are folded away."
+  ],
+  "lead": "Endophthalmitis prevention starts before the first incision. Practise the scrub, the gown and gloves, and the skin preparation and drape for an eye operation, and spot the moments when sterility is lost.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Related: the <a href=\"eye-ot-assistant-guide.html\">eye OT assistant guide</a> and <a href=\"autoclave-classes-sterilisation-indicators-ot-fogging.html\">sterilisation and autoclave classes</a>.</p>",
+  "how": [
+   "Choose a case: scrub, gown and closed gloving; or skin preparation and draping.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs hide a contaminated glove or lashes left in the field.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: from scrub sink to draped eye",
+  "tech": [
+   "<strong>Prepare</strong>: cap covering all hair, mask over nose and mouth, jewellery and watch off, nails short.",
+   "<strong>Wash</strong> hands first if visibly dirty; clean under the nails for the first scrub of the day.",
+   "<strong>Scrub</strong> with chlorhexidine or povidone-iodine for the time on the label (usually 2–5 minutes), or use a surgical alcohol hand rub on clean, dry hands as its label says.",
+   "<strong>Keep hands above elbows</strong> so water runs off at the elbows; rinse from fingertips to elbow.",
+   "<strong>Dry</strong> with a sterile towel: one end per arm, hand to elbow, never back.",
+   "<strong>Gown</strong>: lift it by the inside, let it unfold, arms in without the hands coming out of the cuffs; the circulating nurse ties the back.",
+   "<strong>Closed gloving</strong>: hands stay in the sleeves; each glove is placed on the cuff and pulled over it.",
+   "<strong>Stay sterile</strong>: hands clasped in front between chest and waist; change a glove or sleeve that touches anything non-sterile.",
+   "<strong>Skin and eye antisepsis</strong>: povidone-iodine 5% in the conjunctival sac (about 3 minutes) and 5–10% on lids and skin. If it cannot be used, aqueous chlorhexidine 0.05% (never alcoholic chlorhexidine in the eye).",
+   "<strong>Drape</strong>: adhesive drape applied to widely opened lids so lashes and margins fold under it; cut, insert the speculum, check no lashes in the field; lift the drape off the nose and mouth for air."
+  ],
+  "extra": "<p>Infection control in the wider clinic (instrument processing, autoclave classes and indicators) is covered in the <a href=\"autoclave-classes-sterilisation-indicators-ot-fogging.html\">autoclave and sterilisation guide</a>.</p>",
+  "mistakes": [
+   "Scrubbing with a ring or watch on.",
+   "Letting hands fall below the elbows.",
+   "Pushing hands out of the gown cuffs before closed gloving.",
+   "Adjusting the mask or microscope with gloved hands.",
+   "Too short a povidone-iodine contact time.",
+   "Draping a closed eye so the lashes stay in the field.",
+   "High-flow oxygen under drapes near cautery."
+  ],
+  "cards": [
+   {
+    "f": "Hands during the scrub",
+    "b": [
+     "Above the elbows",
+     "Water runs off at the elbows"
+    ]
+   },
+   {
+    "f": "Sterile zone of a gowned person",
+    "b": [
+     "Front, chest to waist; sleeves",
+     "Not back, shoulders or below waist"
+    ]
+   },
+   {
+    "f": "Povidone-iodine in the sac",
+    "b": [
+     "5%",
+     "About 3 minutes contact"
+    ]
+   },
+   {
+    "f": "Lashes at the start of surgery",
+    "b": [
+     "Under the adhesive drape",
+     "Never in the field"
+    ]
+   }
+  ],
+  "src": [
+   "World Health Organization. Global guidelines for the prevention of surgical site infection. 2nd ed. 2018",
+   "Royal College of Ophthalmologists. Ophthalmic services guidance: theatre safety and infection control",
+   "ESCRS Guidelines for the prevention and treatment of endophthalmitis following cataract surgery",
+   "Association for Perioperative Practice (AfPP). Standards and recommendations for safe perioperative practice"
+  ],
+  "related": [
+   [
+    "eye-ot-assistant-guide.html",
+    "Eye OT assistant guide"
+   ],
+   [
+    "autoclave-classes-sterilisation-indicators-ot-fogging.html",
+    "Autoclave classes and sterilisation"
+   ],
+   [
+    "endophthalmitis-guide.html",
+    "Endophthalmitis guide"
+   ],
+   [
+    "phaco-machine-microscope-setup-simulator.html",
+    "Phaco machine and microscope set-up simulator"
+   ]
+  ],
+  "analogy": [
+   "Like a clean room with one-way doors",
+   "In a clean room people move only from clean to cleaner areas, never back. Scrubbing and gowning follow the same rule: water flows from hands to elbows, towels dry from hand to elbow, gloved hands stay in front.",
+   [
+    "Clean flows to less clean, never back.",
+    "If in doubt, it is contaminated.",
+    "Change, do not wipe."
+   ],
+   "a clean room can be tested with particle counters; in theatre you rely on discipline and on colleagues speaking up."
+  ],
+  "ptr": "Practise the scrub, gown, closed gloving, povidone-iodine and draping the eye, with scoring and hidden contamination errors.",
+  "ptr_on": [
+   "eye-ot-assistant-guide",
+   "ophthalmic-nursing-m8-operating-theatre-perioperative-nursing",
+   "eye-clinic-infection-control-sterilisation-checklist",
+   "autoclave-classes-sterilisation-indicators-ot-fogging",
+   "first-six-months-ophthalmology-residency",
+   "endophthalmitis-guide"
+  ],
+  "tile": [
+   "procedures",
+   "Scrub, gown, glove and drape",
+   "Theatre sterility, povidone-iodine, lashes",
+   "end",
+   ""
+  ],
+  "reg": [
+   [
+    "Z",
+    "L"
+   ],
+   [
+    "S",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "phaco-machine-microscope-setup-simulator.html",
+  "tpl": "iol-insertion-orientation-simulator.html",
+  "mod": "setup",
+  "aud": "PO",
+  "crumb": "Phaco Machine and Microscope Set-up Simulator",
+  "h1": "Phaco Machine and Operating Microscope Set-up Simulator: Priming, Tuning, Tip, Pedals, Eyepieces",
+  "title": "Phaco Machine and Microscope Set-up Simulator | RPC Rounds",
+  "desc": "Set up the operating microscope (posture, interpupillary distance, parfocal dioptre setting, light, pedals) and the phaco machine (bottle and tubing, tip and sleeve, tip exposure, test chamber priming and tuning, flow check, pedal positions). Scored steps with hidden faults.",
+  "key": [
+   "Set the eyepiece spacing for one round binocular field, and make the microscope parfocal: focus at high zoom, then sharpen each eyepiece at low zoom.",
+   "Keep the light as low as gives a good red reflex: long cases risk phototoxicity.",
+   "Tip tightened with the wrench; sleeve ports at 3 and 9 o’clock; about 1 mm of bare tip.",
+   "Prime and tune with the test chamber full of BSS, never in air; check flow and aspiration before entering the eye.",
+   "Enter the eye in position 1 (irrigation)."
+  ],
+  "lead": "Many intraoperative problems are set-up problems: a blurred view that drifts with zoom, a tip that will not tune, a chamber that collapses, a wound that burns. Set up the microscope and the phaco machine step by step and find the hidden faults.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Next: the <a href=\"phaco-fluidics-surge-simulator.html\">phaco fluidics and surge simulator</a> and the <a href=\"phaco-machine-settings-fluidics.html\">phaco machine settings guide</a>.</p>",
+  "how": [
+   "Choose a case: operating microscope; or phaco priming and tuning.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs hide an empty test chamber or a sleeve fitted the wrong way.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: before the first case",
+  "tech": [
+   "<strong>Posture</strong>: chair so thighs are level, both feet on pedals, back straight; microscope balanced, XY centred, oculars at eye level.",
+   "<strong>Interpupillary distance</strong>: adjust until both eyes see one round field.",
+   "<strong>Parfocal setting</strong>: focus on a flat target at the highest zoom with the main focus; zoom to the lowest; sharpen each eyepiece with its own dioptre ring; note your settings.",
+   "<strong>Light</strong>: lowest that gives a good red reflex; move it off the eye when not operating.",
+   "<strong>Pedals</strong>: phaco pedal under the dominant foot, microscope pedal under the other.",
+   "<strong>Fluids</strong>: new BSS bottle, drip chamber half full, tubing unkinked, cassette seated.",
+   "<strong>Tip and sleeve</strong>: tip finger-tight then wrench-tight; sleeve with ports to the sides; about 1 mm of tip exposed.",
+   "<strong>Prime and tune</strong> with the test chamber full of BSS; then check irrigation from both ports and aspiration (chamber collapses on occlusion).",
+   "<strong>Enter</strong> in pedal position 1; never use ultrasound in an unformed chamber."
+  ],
+  "extra": "<p>Settings for each step (bottle height or IOP, vacuum, flow and power) are in the <a href=\"phaco-machine-settings-fluidics.html\">phaco machine settings guide</a>.</p>",
+  "mistakes": [
+   "Using another surgeon’s eyepiece settings.",
+   "Maximum light for the whole case.",
+   "Tip only finger-tight.",
+   "Sleeve ports facing up and down.",
+   "Tuning with an empty test chamber.",
+   "Entering the eye with no irrigation."
+  ],
+  "cards": [
+   {
+    "f": "Parfocal set-up",
+    "b": [
+     "Focus at high zoom",
+     "Then set each eyepiece at low zoom"
+    ]
+   },
+   {
+    "f": "Sleeve ports",
+    "b": [
+     "3 and 9 o’clock"
+    ]
+   },
+   {
+    "f": "Exposed phaco tip",
+    "b": [
+     "About 1 mm"
+    ]
+   },
+   {
+    "f": "Tuning",
+    "b": [
+     "Test chamber full of BSS",
+     "Never in air"
+    ]
+   }
+  ],
+  "src": [
+   "Manufacturers’ operator manuals for the phaco system and operating microscope in use",
+   "Seibel BS. Phacodynamics: Mastering the Tools and Techniques of Phacoemulsification Surgery. 4th ed. Slack 2005",
+   "American Academy of Ophthalmology. Basic and Clinical Science Course, Section 11: Lens and Cataract"
+  ],
+  "related": [
+   [
+    "phaco-machine-settings-fluidics.html",
+    "Phaco machine settings and fluidics"
+   ],
+   [
+    "phaco-fluidics-surge-simulator.html",
+    "Phaco fluidics and surge simulator"
+   ],
+   [
+    "phaco-steps-beginners.html",
+    "Phaco steps for beginners"
+   ],
+   [
+    "scrubbing-gowning-gloving-draping-simulator.html",
+    "Scrub, gown, glove and drape simulator"
+   ]
+  ],
+  "analogy": [
+   "Like a pilot’s pre-flight checklist",
+   "Pilots run the same checklist before every flight, however experienced. The microscope and phaco machine deserve the same routine, because the faults they hide show up only when you are inside the eye.",
+   [
+    "Same order, every case.",
+    "Check fluid, tip, tune, flow.",
+    "Never enter without irrigation."
+   ],
+   "a plane has a co-pilot reading the list; in theatre, the scrub nurse and you share it."
+  ],
+  "ptr": "Set up the microscope and phaco machine step by step: eyepieces, light, pedals, tip and sleeve, priming and tuning.",
+  "ptr_on": [
+   "phaco-machine-settings-fluidics",
+   "phaco-steps-beginners",
+   "phaco-fluidics-surge-simulator",
+   "eye-ot-assistant-guide",
+   "first-six-months-ophthalmology-residency"
+  ],
+  "tile": [
+   "cataract",
+   "Phaco machine and microscope set-up",
+   "Eyepieces, light, tip, priming and tuning",
+   "before",
+   "cataract-incision-architecture-simulator.html"
+  ],
+  "reg": [
+   [
+    "L"
+   ],
+   [
+    "S",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "ctr-malyugin-ring-iris-hooks-simulator.html",
+  "tpl": "iol-insertion-orientation-simulator.html",
+  "mod": "pupil",
+  "aud": "PO",
+  "crumb": "CTR, Malyugin Ring and Iris Hooks Simulator",
+  "h1": "Capsular Tension Ring, Malyugin Ring and Iris Hooks Simulator: Small Pupils and Weak Zonules",
+  "title": "CTR, Malyugin Ring and Iris Hooks Simulator | RPC Rounds",
+  "desc": "Practise pupil expansion and zonular support: decide when to expand, choose the Malyugin ring size, insert and check the scrolls, place iris hooks in a diamond, choose a CTR or sutured ring by clock hours of dialysis, size and insert the ring. Three cases with scoring and hidden errors.",
+  "key": [
+   "Malyugin-type rings: 6.25 mm for most small pupils, 7.0 mm for more room; distal scroll first, then the sides, then the near scroll.",
+   "Iris hooks: four in a diamond with one under the main incision; stretch to about 5–6.5 mm, not more.",
+   "CTR only with an intact, continuous rhexis and posterior capsule.",
+   "Up to about 4 clock hours of dialysis: standard CTR; more: a sutured ring (Cionni) or capsular tension segment.",
+   "Morcher 14C (13 mm open, 11 mm compressed) suits an average eye."
+  ],
+  "lead": "Small pupils and weak zonules turn routine cataracts into difficult ones. Practise when and how to use pupil expanders, iris hooks and capsular tension rings, and catch the errors that tear the iris or the capsule.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Device sizes and other options are in <a href=\"cataract-devices-ctr-malyugin-iris-hooks.html\">CTR, Malyugin ring and iris hooks</a>.</p>",
+  "how": [
+   "Choose a case: small pupil (Malyugin ring), floppy iris (iris hooks), or weak zonules (CTR).",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs hide a scroll that is not engaged.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: pupil and bag support",
+  "tech": [
+   "<strong>Small pupil</strong>: if the pupil is under about 4–5 mm after full dilation and intracameral mydriatic, plan a ring or hooks before the rhexis.",
+   "<strong>Ring</strong>: chamber full of cohesive OVD; injector bevel down; engage the far scroll, release the side scrolls onto the margin, then place the near scroll with a hook; check all four.",
+   "<strong>Ring removal</strong>: disengage the scrolls with a hook and retract the ring into the injector.",
+   "<strong>Iris hooks</strong>: four limbal stab wounds parallel to the iris, in a diamond with one under the main incision; stretch to about 5–6.5 mm.",
+   "<strong>CTR first check</strong>: complete, continuous rhexis and intact posterior capsule.",
+   "<strong>Which device</strong>: CTR for up to about 4 clock hours of weakness; Cionni ring or capsular tension segment fixed to the sclera for more.",
+   "<strong>Size</strong>: 14C (13/11 mm) for average eyes, 14 for small, 14A for large or myopic eyes.",
+   "<strong>Insertion</strong>: bag full of OVD, leading eyelet guided tangentially along the equator, trailing eyelet dialled in; aim so the weak area is supported."
+  ],
+  "extra": "",
+  "mistakes": [
+   "Doing a tiny rhexis through a small pupil instead of expanding it.",
+   "Leaving a ring scroll free.",
+   "Over-stretching with hooks.",
+   "Hooks without one under the main incision in floppy iris.",
+   "A CTR in a torn bag.",
+   "A standard CTR for 6 clock hours of dialysis.",
+   "Pushing the ring straight at the equator."
+  ],
+  "cards": [
+   {
+    "f": "Malyugin sizes",
+    "b": [
+     "6.25 mm",
+     "7.0 mm"
+    ]
+   },
+   {
+    "f": "Iris hooks pattern",
+    "b": [
+     "Diamond, one under the main incision"
+    ]
+   },
+   {
+    "f": "CTR contraindication",
+    "b": [
+     "Torn rhexis or posterior capsule"
+    ]
+   },
+   {
+    "f": "Dialysis over about 4 clock hours",
+    "b": [
+     "Sutured Cionni ring or capsular tension segment"
+    ]
+   }
+  ],
+  "src": [
+   "Malyugin B. Small pupil phaco surgery: a new technique. Ann Ophthalmol 2007",
+   "Hasanee K, Butler M, Ahmed IIK. Capsular tension rings and related devices: current concepts. Curr Opin Ophthalmol 2006",
+   "Chang DF, Campbell JR. Intraoperative floppy iris syndrome associated with tamsulosin. J Cataract Refract Surg 2005",
+   "Morcher GmbH. Capsular tension ring product information"
+  ],
+  "related": [
+   [
+    "cataract-devices-ctr-malyugin-iris-hooks.html",
+    "CTR, Malyugin ring and iris hooks"
+   ],
+   [
+    "difficult-cataract-surgery-tips.html",
+    "Difficult cataract surgery tips"
+   ],
+   [
+    "pseudoexfoliation-cataract-surgery.html",
+    "Pseudoexfoliation and cataract surgery"
+   ],
+   [
+    "glued-iol-yamane-scleral-fixation-simulator.html",
+    "Glued and Yamane IOL simulator"
+   ]
+  ],
+  "analogy": [
+   "Like scaffolding on a weak building",
+   "Scaffolding spreads load and holds a weak wall in shape while work goes on. A CTR does that for the bag, and a ring or hooks hold the pupil open. Too little support and the wall bulges; too much force and it cracks.",
+   [
+    "Support before you need it.",
+    "Spread the load: tangential, not head-on.",
+    "Know when scaffolding is not enough: fix it to the sclera."
+   ],
+   "scaffolding comes down cleanly; a torn sphincter or capsule stays torn."
+  ],
+  "ptr": "Practise Malyugin ring, iris hooks and capsular tension ring decisions and insertion, with scoring.",
+  "ptr_on": [
+   "cataract-devices-ctr-malyugin-iris-hooks",
+   "difficult-cataract-surgery-tips",
+   "pseudoexfoliation-cataract-surgery",
+   "phaco-steps-beginners"
+  ],
+  "tile": [
+   "cataract",
+   "CTR, Malyugin ring and iris hooks",
+   "Small pupils and weak zonules",
+   "before",
+   "posterior-capsule-rupture-simulator.html"
+  ],
+  "reg": [
+   [
+    "L"
+   ],
+   [
+    "S",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "glued-iol-yamane-scleral-fixation-simulator.html",
+  "tpl": "iol-insertion-orientation-simulator.html",
+  "mod": "sfiol",
+  "aud": "PO",
+  "crumb": "Glued and Yamane IOL Simulator",
+  "h1": "Glued IOL and Yamane Flanged Intrascleral IOL: Practical Guide and Step-by-Step Simulator",
+  "title": "Glued IOL and Yamane Scleral-Fixated IOL Simulator | RPC Rounds",
+  "desc": "Scleral fixation of an IOL when there is no capsule support: choose the lens, clear the vitreous, mark sites exactly 180° apart, make angled 30G needle tunnels, dock and externalise the haptics, make and bury the flanges (Yamane); or scleral flaps, handshake and fibrin glue (glued IOL). Scored, with hidden errors.",
+  "key": [
+   "For eyes with no capsule or sulcus support: flanged intrascleral haptics (Yamane) or glued IOL with scleral flaps and tunnels.",
+   "Use a three-piece IOL with long haptics (PVDF haptics flange well); never a single-piece acrylic.",
+   "Clear the vitreous first; mark two sites exactly 180° apart and the same distance from the limbus (about 2 mm for Yamane).",
+   "Angled, long needle tunnels and equal flanges keep the lens centred and untilted.",
+   "Bury the flanges or haptic tips: exposure is a route to endophthalmitis."
+  ],
+  "lead": "When there is no capsule left, the IOL can be fixed in the sclera without sutures. Practise the two common techniques, flanged intrascleral haptics and the glued IOL, and see how small errors in marking or flange size tilt or decentre the lens.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Before this: <a href=\"posterior-capsule-rupture-management.html\">posterior capsule rupture management</a>; after: <a href=\"pco-yag-iol-dislocation.html\">IOL dislocation</a>.</p>",
+  "how": [
+   "Choose a case: Yamane flanged intrascleral haptics; or glued IOL with scleral flaps.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs hide marks that are not opposite each other.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: flanged intrascleral (Yamane) fixation",
+  "tech": [
+   "<strong>Select</strong>: no capsular or sulcus support; healthy enough conjunctiva and sclera; plan with a vitreoretinal colleague if needed.",
+   "<strong>Lens</strong>: three-piece IOL with long, thin haptics that flange (for example PVDF), large optic.",
+   "<strong>Vitreous</strong>: complete vitrectomy so nothing is caught on the haptics.",
+   "<strong>Mark</strong> two sites exactly 180° apart, about 2 mm behind the limbus, with a degree marker.",
+   "<strong>Needles</strong>: thin-wall 30G needles through conjunctiva and sclera, angled about 20–30° to make a long intrascleral tunnel parallel to the iris.",
+   "<strong>Dock</strong>: inject the IOL; thread the leading haptic into the first needle lumen with forceps and withdraw the needle; repeat for the trailing haptic.",
+   "<strong>Flange</strong>: trim the haptic, then melt about 1 mm with a cautery to form a small mushroom-shaped flange; make both the same.",
+   "<strong>Bury</strong> each flange into its scleral tunnel under the conjunctiva; check centration and tilt."
+  ],
+  "extra": "<h3 class=\"mt-4\" style=\"color: var(--brand-accent);\">Glued IOL in brief</h3><ul><li>Two partial-thickness scleral flaps (about 2.5 × 2.5 mm) exactly 180° apart; sclerotomy under each flap about 1–1.5 mm from the limbus.</li><li>Infusion (anterior chamber maintainer or trocar) keeps the eye formed.</li><li>Externalise the leading haptic with end-gripping forceps; pass the trailing haptic hand to hand (handshake) and externalise it.</li><li>Tuck each haptic into an intrascleral tunnel made with a 26G needle at the flap edge; close flaps and conjunctiva with fibrin glue.</li></ul><h3 class=\"mt-4\" style=\"color: var(--brand-accent);\">Complications to watch</h3><ul><li>Tilt and decentration (unequal or not-opposite sites, unequal flanges).</li><li>Haptic or flange exposure, conjunctival erosion, endophthalmitis.</li><li>Cystoid macular oedema, vitreous haemorrhage, retinal detachment, pressure changes, iris capture.</li></ul><p>Other options without capsule support are an anterior chamber IOL, an iris-fixated lens, sutured scleral fixation, or leaving the eye aphakic and planning a secondary lens.</p>",
+  "mistakes": [
+   "Choosing a single-piece acrylic lens.",
+   "Working on haptics with vitreous still present.",
+   "Marks not exactly opposite or at different distances from the limbus.",
+   "Short, straight needle tunnels.",
+   "Flanges of different sizes, or too large.",
+   "Leaving a flange or haptic exposed."
+  ],
+  "cards": [
+   {
+    "f": "Yamane needle entry",
+    "b": [
+     "About 2 mm behind the limbus",
+     "Exactly 180° apart, angled tunnel"
+    ]
+   },
+   {
+    "f": "Best lens type",
+    "b": [
+     "Three-piece IOL with flangeable haptics (e.g. PVDF)"
+    ]
+   },
+   {
+    "f": "Main cause of tilt",
+    "b": [
+     "Sites not opposite or not equidistant"
+    ]
+   },
+   {
+    "f": "Glued IOL",
+    "b": [
+     "Scleral flaps, handshake, intrascleral tuck, fibrin glue"
+    ]
+   }
+  ],
+  "src": [
+   "Yamane S, Sato S, Maruyama-Inoue M, Kadonosono K. Flanged intrascleral intraocular lens fixation with double-needle technique. Ophthalmology 2017",
+   "Agarwal A, Kumar DA, Jacob S, et al. Fibrin glue-assisted sutureless posterior chamber intraocular lens implantation in eyes with deficient posterior capsules. J Cataract Refract Surg 2008",
+   "Scharioth GB, Prasad S, Georgalas I, et al. Intermediate results of sutureless intrascleral posterior chamber intraocular lens fixation. J Cataract Refract Surg 2010",
+   "American Academy of Ophthalmology. Basic and Clinical Science Course, Section 11: Lens and Cataract"
+  ],
+  "related": [
+   [
+    "posterior-capsule-rupture-management.html",
+    "Posterior capsule rupture management"
+   ],
+   [
+    "pco-yag-iol-dislocation.html",
+    "PCO, YAG and IOL dislocation"
+   ],
+   [
+    "sulcus-iol-power-adjustment.html",
+    "Sulcus IOL power adjustment"
+   ],
+   [
+    "ctr-malyugin-ring-iris-hooks-simulator.html",
+    "CTR, Malyugin ring and iris hooks simulator"
+   ]
+  ],
+  "analogy": [
+   "Like hanging a picture with two nails",
+   "A picture hangs straight only if the two nails are level and the same distance from the centre. Scleral-fixated IOLs are the same: two fixation points exactly opposite and equally far from the limbus, or the lens tilts.",
+   [
+    "Measure before you drill: mark at 180°.",
+    "Same depth, same length on both sides.",
+    "Hide the nails: bury the flanges."
+   ],
+   "a crooked picture is easy to straighten; a tilted IOL often needs another operation."
+  ],
+  "ptr": "Step through Yamane flanged intrascleral and glued IOL fixation, with scoring and hidden errors.",
+  "ptr_on": [
+   "posterior-capsule-rupture-management",
+   "pco-yag-iol-dislocation",
+   "posterior-capsule-rupture-simulator",
+   "sulcus-iol-power-adjustment",
+   "difficult-cataract-surgery-tips"
+  ],
+  "tile": [
+   "cataract",
+   "Glued and Yamane IOL",
+   "Scleral fixation without capsule support",
+   "after",
+   "posterior-capsule-rupture-simulator.html"
+  ],
+  "reg": [
+   [
+    "L",
+    "R"
+   ],
+   [
+    "S",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "intracameral-antibiotic-mmc-dilution-simulator.html",
+  "tpl": "iol-insertion-orientation-simulator.html",
+  "mod": "dilute",
+  "aud": "POA",
+  "crumb": "Intracameral and MMC Dilution Drill",
+  "h1": "Dilution Drill: Intracameral Cefuroxime and Moxifloxacin, Mitomycin C and 5-FU",
+  "title": "Intracameral Antibiotic, MMC and 5-FU Dilution Drill | RPC Rounds",
+  "desc": "Work out real dilutions step by step: cefuroxime 1 mg in 0.1 ml from a 750 mg vial, moxifloxacin 0.5% diluted 1:1, mitomycin C 0.4 and 0.2 mg/ml from a 2 mg vial, and 5-FU 5 mg. Type your answers; labelling, checking, exposure time and cytotoxic handling are scored too.",
+  "key": [
+   "1% = 10 mg/ml: 0.5% moxifloxacin = 5 mg/ml; 0.02% MMC = 0.2 mg/ml.",
+   "Cefuroxime 1 mg in 0.1 ml: 750 mg in 7.5 ml = 100 mg/ml; 0.1 ml made up to 1 ml = 10 mg/ml; inject 0.1 ml.",
+   "MMC 2 mg vial: 5 ml gives 0.4 mg/ml; 10 ml gives 0.2 mg/ml; usual exposure 1–3 minutes.",
+   "5-FU 50 mg/ml: 0.1 ml = 5 mg, injected away from the bleb.",
+   "Label every syringe, have a second person check, and discard leftover concentrate."
+  ],
+  "lead": "Most serious problems with intracameral drugs and antimetabolites come from preparation errors, often tenfold. Do the arithmetic yourself, type the answers, and practise the labelling and handling that stop mistakes.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. The doses and preparations are from the <a href=\"intracameral-drugs-preparation-guide.html\">intracameral drugs guide</a> and the <a href=\"mitomycin-c-5fu-preparation-guide.html\">MMC and 5-FU guide</a>; always follow your unit protocol.</p>",
+  "how": [
+   "Choose a case: cefuroxime, moxifloxacin, mitomycin C or 5-FU.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: one run puts an unlabelled syringe on the tray.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: safe preparation",
+  "tech": [
+   "<strong>Use a ready-made intracameral product</strong> when one exists; otherwise preservative-free drugs and diluents only.",
+   "<strong>Write the calculation down</strong> step by step: mg in, ml in, mg/ml out.",
+   "<strong>Two-step dilutions</strong>: make the first strength, then dilute a measured volume to the final strength; discard the first strength straight away.",
+   "<strong>Label</strong> each syringe immediately: drug, dose, route (\"intracameral\", \"subconjunctival\", \"cytotoxic\").",
+   "<strong>Check</strong>: a second person checks drug, strength and volume.",
+   "<strong>MMC</strong>: squeeze sponges, start the timer on contact (1–3 minutes), count sponges out, irrigate with 20–30 ml BSS, cytotoxic waste.",
+   "<strong>5-FU</strong>: 5 mg (0.1 ml of 50 mg/ml) subconjunctivally 90–180° from the bleb; keep it off the cornea."
+  ],
+  "extra": "",
+  "mistakes": [
+   "Injecting the first (stock) strength instead of the final one.",
+   "Unlabelled syringes on the tray.",
+   "Using a multi-dose, preserved bottle.",
+   "Leaving MMC on too long or leaving a sponge behind.",
+   "Injecting 5-FU into the bleb."
+  ],
+  "cards": [
+   {
+    "f": "1% equals",
+    "b": [
+     "10 mg/ml"
+    ]
+   },
+   {
+    "f": "Cefuroxime intracameral dose",
+    "b": [
+     "1 mg in 0.1 ml"
+    ]
+   },
+   {
+    "f": "MMC 2 mg vial + 5 ml",
+    "b": [
+     "0.4 mg/ml (0.04%)"
+    ]
+   },
+   {
+    "f": "5-FU 5 mg",
+    "b": [
+     "0.1 ml of 50 mg/ml"
+    ]
+   }
+  ],
+  "src": [
+   "ESCRS Endophthalmitis Study Group. Prophylaxis of postoperative endophthalmitis following cataract surgery. J Cataract Refract Surg 2007",
+   "ESCRS Guidelines for the prevention and treatment of endophthalmitis following cataract surgery",
+   "American Academy of Ophthalmology. Basic and Clinical Science Course, Section 10: Glaucoma",
+   "Manufacturers’ product information for each drug"
+  ],
+  "related": [
+   [
+    "intracameral-drugs-preparation-guide.html",
+    "Intracameral drugs guide"
+   ],
+   [
+    "mitomycin-c-5fu-preparation-guide.html",
+    "MMC and 5-FU preparation"
+   ],
+   [
+    "trabeculectomy-steps-simulator.html",
+    "Trabeculectomy simulator"
+   ],
+   [
+    "endophthalmitis-guide.html",
+    "Endophthalmitis guide"
+   ]
+  ],
+  "analogy": [
+   "Like a recipe with a decimal point",
+   "A recipe that says 1.0 g of salt is fine; 10 g ruins the dish. Eye drug doses are the same: one slip of the decimal point is a tenfold error, so write each step down and have someone check it.",
+   [
+    "mg in, ml in, mg/ml out.",
+    "Bin the stock solution once diluted.",
+    "Two people, one label."
+   ],
+   "a ruined dish is thrown away; a tenfold dose cannot be taken back out of the eye."
+  ],
+  "ptr": "Practise the dilutions with typed answers: cefuroxime, moxifloxacin, MMC and 5-FU, with labelling and handling.",
+  "ptr_on": [
+   "intracameral-drugs-preparation-guide",
+   "mitomycin-c-5fu-preparation-guide",
+   "trabeculectomy-steps-simulator",
+   "endophthalmitis-guide"
+  ],
+  "tile": [
+   "procedures",
+   "Dilution drill",
+   "Cefuroxime, moxifloxacin, MMC, 5-FU",
+   "end",
+   ""
+  ],
+  "reg": [
+   [
+    "L",
+    "G"
+   ],
+   [
+    "S",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "punctal-plug-bandage-contact-lens-simulator.html",
+  "tpl": "rgp-contact-lens-fitting-simulator.html",
+  "mod": "plugs",
+  "aud": "POT",
+  "crumb": "Punctal Plug and Bandage Lens Simulator",
+  "h1": "Punctal Plug and Bandage Contact Lens Simulator: Choose, Size, Insert and Check the Fit",
+  "title": "Punctal Plug and Bandage Contact Lens Simulator | RPC Rounds",
+  "desc": "Practise two clinic procedures: punctal plugs (patient choice, which punctum, gauging and plug size, insertion, follow-up) and bandage contact lenses (lens choice, right way out, insertion, fit check for a tight lens, antibiotic cover and review). Scored with hidden errors.",
+  "key": [
+   "Plug only after inflammation is controlled; lower punctum first; consider a collagen trial plug.",
+   "Choose the plug size the punctal gauge passes snugly: too small falls out, too large tears.",
+   "Bandage lens: silicone hydrogel, 14–14.5 mm, base curve 8.4–8.8 mm, plano.",
+   "Good fit: centred, full cover, about 0.5 mm movement; a tight lens (no movement, indentation) must be changed.",
+   "Antibiotic cover while the epithelium is open, review in 1–3 days, teach warning signs."
+  ],
+  "lead": "Punctal plugs and bandage lenses are quick clinic procedures that go wrong in predictable ways: the wrong patient, the wrong size, a tight lens, no follow-up. Practise both and catch the hidden errors.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Indications and products are in the <a href=\"bandage-contact-lens-punctal-plugs-guide.html\">bandage lens and punctal plug guide</a>.</p>",
+  "how": [
+   "Choose a case: punctal plug; or bandage lens.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs hide a tight lens, and the punctum size changes each time.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: plugs and bandage lenses",
+  "tech": [
+   "<strong>Plug patient</strong>: aqueous-deficient dry eye, inflammation controlled, no infection; trial a collagen plug if unsure.",
+   "<strong>Gauge</strong> the punctum; choose the size that passes snugly.",
+   "<strong>Insert</strong>: topical anaesthetic, dilate if needed, plug vertically into the punctum so the cap sits on the opening.",
+   "<strong>Follow up</strong> at about 4–6 weeks; warn about loss, watering and infection.",
+   "<strong>Bandage lens</strong>: silicone hydrogel for therapeutic wear, 14–14.5 mm; check it is right way out.",
+   "<strong>Insert</strong> holding both lids; check centration, cover and movement after a few blinks.",
+   "<strong>Cover and review</strong>: broad-spectrum antibiotic drops, review in 1–3 days, remove at healing or at the product’s limit."
+  ],
+  "extra": "",
+  "mistakes": [
+   "Plugging an inflamed or infected eye.",
+   "A plug that is too small or too large.",
+   "Inserting a lens inside out.",
+   "Leaving a tight bandage lens.",
+   "Steroid-only cover over an open epithelium.",
+   "No review date."
+  ],
+  "cards": [
+   {
+    "f": "First punctum to plug",
+    "b": [
+     "Lower"
+    ]
+   },
+   {
+    "f": "Trial plug",
+    "b": [
+     "Collagen (dissolvable)"
+    ]
+   },
+   {
+    "f": "Bandage lens diameter",
+    "b": [
+     "14–14.5 mm"
+    ]
+   },
+   {
+    "f": "Signs of a tight lens",
+    "b": [
+     "No movement",
+     "Conjunctival indentation"
+    ]
+   }
+  ],
+  "src": [
+   "TFOS DEWS II Management and Therapy Report. Ocul Surf 2017",
+   "Efron N. Contact Lens Practice. 3rd ed. Elsevier 2018",
+   "American Academy of Ophthalmology. Basic and Clinical Science Course, Section 8: External Disease and Cornea"
+  ],
+  "related": [
+   [
+    "bandage-contact-lens-punctal-plugs-guide.html",
+    "Bandage lenses and punctal plugs"
+   ],
+   [
+    "dry-eye-workup-simulator.html",
+    "Dry eye work-up simulator"
+   ],
+   [
+    "dry-eye-diagnosis-checker-tfos-dews.html",
+    "Dry eye diagnosis checker"
+   ],
+   [
+    "corneal-scraping-culture-simulator.html",
+    "Corneal scraping and culture simulator"
+   ]
+  ],
+  "analogy": [
+   "Like a cork and a plaster",
+   "A cork must fit the bottle neck snugly: too small and it drops in, too big and it splits the neck. A bandage lens is a plaster for the cornea: it protects, but a plaster left on a wound without checking can hide infection.",
+   [
+    "Gauge, then choose the snug size.",
+    "Check the plaster moves and breathes.",
+    "Look under it soon."
+   ],
+   "a plaster can be peeled off any time; an infection under a lens can scar the cornea in days."
+  ],
+  "ptr": "Practise punctal plug sizing and insertion and bandage lens fitting, with scoring and hidden errors.",
+  "ptr_on": [
+   "bandage-contact-lens-punctal-plugs-guide",
+   "dry-eye-workup-simulator",
+   "dry-eye-diagnosis-checker-tfos-dews"
+  ],
+  "tile": [
+   "procedures",
+   "Punctal plugs and bandage lenses",
+   "Size, insert, check the fit",
+   "end",
+   ""
+  ],
+  "reg": [
+   [
+    "C"
+   ],
+   [
+    "S",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "corneal-scraping-culture-simulator.html",
+  "tpl": "rgp-contact-lens-fitting-simulator.html",
+  "mod": "scrape",
+  "aud": "POT",
+  "crumb": "Corneal Scraping and Culture Simulator",
+  "h1": "Corneal Scraping and Culture Plating Simulator: Where to Scrape, C-Streaks, Media and Slides",
+  "title": "Corneal Scraping and Culture Plating Simulator | RPC Rounds",
+  "desc": "Practise microbial keratitis sampling: anaesthetic, instrument, where to scrape (click the ulcer), C-streak plating without cutting the agar, blood, chocolate and Sabouraud agar, Gram and KOH slides, Acanthamoeba media, labelling and incubation. Two cases with scoring and hidden thinning.",
+  "key": [
+   "Preservative-free anaesthetic; a sterile 15 blade, 26G needle or Kimura spatula at the slit lamp.",
+   "Scrape the leading edge and base of the ulcer; avoid firm scraping over a thin centre.",
+   "Plate in rows of small C-streaks without cutting the agar, a fresh scrape for each medium.",
+   "Blood, chocolate and Sabouraud agar plus a broth; Gram and KOH (or calcofluor) slides; non-nutrient agar with E. coli for Acanthamoeba.",
+   "Start empirical treatment straight after sampling."
+  ],
+  "lead": "The culture result is only as good as the scrape. Practise where to scrape, how to plate, which media to send and when to suspect Acanthamoeba, and avoid the errors that give false-negative cultures or perforate a thin cornea.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Organisms and stains are in <a href=\"ocular-microbiology.html\">ocular microbiology</a>; treatment in <a href=\"fortified-drops-keratitis.html\">fortified drops</a>.</p>",
+  "how": [
+   "Choose a case: bacterial-looking ulcer; or contact lens wearer.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs show a thin centre.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: scraping and plating",
+  "tech": [
+   "<strong>Prepare</strong>: plates at room temperature, slides labelled, preservative-free anaesthetic, slit lamp.",
+   "<strong>Scrape</strong> the leading edge and base with a sterile blade, needle or spatula; gentle over thin areas.",
+   "<strong>Slides</strong>: thin smear for Gram stain and KOH or calcofluor white.",
+   "<strong>Plates</strong>: rows of C-streaks on blood agar, chocolate agar and Sabouraud agar; broth (e.g. brain-heart infusion); a fresh scrape for each.",
+   "<strong>Acanthamoeba</strong>: non-nutrient agar with E. coli overlay; send lenses, case and solution.",
+   "<strong>Label and send</strong> at once; blood and chocolate at 35–37 °C (chocolate in CO₂), Sabouraud at 25–30 °C.",
+   "<strong>Treat</strong> empirically straight away; re-scrape or biopsy if cultures are negative and the ulcer worsens."
+  ],
+  "extra": "",
+  "mistakes": [
+   "Swabbing with a cotton bud.",
+   "Scraping clear cornea instead of the ulcer edge.",
+   "Cutting the agar.",
+   "Blood agar only (missing fungi).",
+   "Forgetting Acanthamoeba media in a lens wearer.",
+   "Waiting for results before treating."
+  ],
+  "cards": [
+   {
+    "f": "Where to scrape",
+    "b": [
+     "Leading edge and base"
+    ]
+   },
+   {
+    "f": "Plating pattern",
+    "b": [
+     "Rows of C-streaks",
+     "Do not cut the agar"
+    ]
+   },
+   {
+    "f": "Fungal medium",
+    "b": [
+     "Sabouraud agar, 25–30 °C"
+    ]
+   },
+   {
+    "f": "Acanthamoeba medium",
+    "b": [
+     "Non-nutrient agar with E. coli overlay"
+    ]
+   }
+  ],
+  "src": [
+   "American Academy of Ophthalmology. Bacterial Keratitis Preferred Practice Pattern",
+   "American Academy of Ophthalmology. Basic and Clinical Science Course, Section 8: External Disease and Cornea",
+   "Srinivasan M, et al. Corneal ulceration in South India: epidemiology and microbiology"
+  ],
+  "related": [
+   [
+    "ocular-microbiology.html",
+    "Ocular microbiology"
+   ],
+   [
+    "microbialkeratitis.html",
+    "Microbial keratitis"
+   ],
+   [
+    "fortified-drops-keratitis.html",
+    "Fortified drops for keratitis"
+   ],
+   [
+    "acanthamoeba-keratitis.html",
+    "Acanthamoeba keratitis"
+   ]
+  ],
+  "analogy": [
+   "Like collecting evidence at a crime scene",
+   "Evidence is taken from where the action is, bagged separately and labelled, before anyone cleans up. A corneal scrape is the same: from the active edge, onto each medium separately, labelled, before antibiotics wash the evidence away.",
+   [
+    "Sample the active edge.",
+    "One scrape, one medium.",
+    "Label and send at once."
+   ],
+   "detectives can return to a scene; a cornea that perforates from a deep scrape cannot be undone."
+  ],
+  "ptr": "Practise corneal scraping, C-streak plating and choosing culture media, with scoring.",
+  "ptr_on": [
+   "ocular-microbiology",
+   "microbialkeratitis",
+   "fortified-drops-keratitis",
+   "practical-exam-case-corneal-ulcer",
+   "acanthamoeba-keratitis"
+  ],
+  "tile": [
+   "procedures",
+   "Corneal scraping and culture",
+   "Where to scrape, C-streaks, media",
+   "end",
+   ""
+  ],
+  "reg": [
+   [
+    "C"
+   ],
+   [
+    "I",
+    "S",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "keratometry-a-scan-technique-simulator.html",
+  "tpl": "focimeter-lensometer-simulator.html",
+  "mod": "kerat",
+  "aud": "POTA",
+  "crumb": "Keratometry and A-scan Technique Simulator",
+  "h1": "Manual Keratometry and A-scan Biometry Technique Simulator: Mires, Drums, Spikes and Compression",
+  "title": "Manual Keratometry and A-scan Technique Simulator | RPC Rounds",
+  "desc": "Practise manual keratometry (eyepiece focus, positioning, mire focus, axis and drums, astigmatism and radius-to-dioptre sums) and ultrasound A-scan technique (immersion versus contact, picking the good trace, comparing eyes, silicone oil). Scored, with hidden errors.",
+  "key": [
+   "Focus the keratometer eyepiece first: fully out, then in until the cross-hair is sharp.",
+   "A doubled mire circle means out of focus; pluses give one meridian, minuses the other in a two-position-free (Bausch and Lomb type) instrument.",
+   "K (D) = 337.5 ÷ r (mm).",
+   "Immersion A-scan avoids corneal compression; contact scans often read 0.1–0.3 mm short.",
+   "Accept only scans with tall, steep spikes; repeat if the eyes differ by more than about 0.3 mm with similar refraction."
+  ],
+  "lead": "Optical biometers do most measurements now, but dense cataracts, poor fixation and camps still need manual keratometry and ultrasound. Practise the technique and the checks that prevent refractive surprises.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Theory in <a href=\"keratometry-slit-lamp-techniques.html\">keratometry and slit-lamp techniques</a>; printouts in <a href=\"biometry-printout-practice-interpretation.html\">biometry printout practice</a>.</p>",
+  "how": [
+   "Choose a case: manual keratometer; or A-scan.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs start with the mires out of focus, and the scan order changes.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: keratometry and A-scan",
+  "tech": [
+   "<strong>Eyepiece</strong>: turn fully out, then in until the cross-hair is just sharp.",
+   "<strong>Patient</strong>: chin and forehead in place, other eye covered, looking at the reflection of their own eye; blink before each reading.",
+   "<strong>Mires</strong>: centre and focus until the doubled circle is single; rotate to align the pluses (axis); horizontal drum for the pluses, vertical drum for the minuses.",
+   "<strong>Record</strong> both meridians with axes; note distorted mires (irregular astigmatism) and refer for topography.",
+   "<strong>A-scan</strong>: immersion if possible; the probe aligned with the visual axis; gain no higher than needed.",
+   "<strong>Good scan</strong>: tall corneal, anterior and posterior lens, retinal and scleral spikes, with a steep retinal spike.",
+   "<strong>Checks</strong>: repeat if eyes differ by more than about 0.3 mm or K by more than about 1 D without explanation; set the right velocity for silicone oil or pseudophakia."
+  ],
+  "extra": "",
+  "mistakes": [
+   "Skipping the eyepiece focus.",
+   "Reading a doubled mire.",
+   "Using only one drum.",
+   "Pressing the contact probe on the cornea.",
+   "Accepting a scan with a sloping retinal spike.",
+   "Default vitreous velocity in a silicone-oil eye."
+  ],
+  "cards": [
+   {
+    "f": "Keratometric index",
+    "b": [
+     "1.3375",
+     "K = 337.5 ÷ r"
+    ]
+   },
+   {
+    "f": "Doubled mire circle",
+    "b": [
+     "Out of focus"
+    ]
+   },
+   {
+    "f": "Contact A-scan error",
+    "b": [
+     "Corneal compression: reads short"
+    ]
+   },
+   {
+    "f": "Good retinal spike",
+    "b": [
+     "Tall and steep"
+    ]
+   }
+  ],
+  "src": [
+   "Elliott DB. Clinical Procedures in Primary Eye Care. 5th ed. Elsevier 2020",
+   "Shammas HJ. Intraocular Lens Power Calculations. Slack 2004",
+   "American Academy of Ophthalmology. Basic and Clinical Science Course, Section 3: Clinical Optics and Vision Rehabilitation"
+  ],
+  "related": [
+   [
+    "keratometry-slit-lamp-techniques.html",
+    "Keratometry and slit-lamp techniques"
+   ],
+   [
+    "biometry-checklist.html",
+    "Biometry checklist"
+   ],
+   [
+    "biometry-printout-practice-interpretation.html",
+    "Biometry printout practice"
+   ],
+   [
+    "iol-power-calculator-srkt-holladay-hoffer-haigis.html",
+    "IOL power calculator"
+   ]
+  ],
+  "analogy": [
+   "Like measuring a room with a tape",
+   "Measure a room with a slack or slanted tape and the carpet will not fit. Keratometry and A-scan are tape measures for the eye: aligned, straight and not pushed, or the IOL power is wrong.",
+   [
+    "Focus the instrument first.",
+    "Straight along the axis.",
+    "Measure twice; compare both eyes."
+   ],
+   "a carpet can be trimmed; a wrong IOL power needs glasses or another operation."
+  ],
+  "ptr": "Practise manual keratometry and A-scan technique, with typed readings and trace choice.",
+  "ptr_on": [
+   "keratometry-slit-lamp-techniques",
+   "keratometry-in-every-patient",
+   "biometry-checklist",
+   "biometry-printout-practice-interpretation",
+   "biometry-rules-of-thumb"
+  ],
+  "tile": [
+   "iol",
+   "Keratometry and A-scan technique",
+   "Mires, drums, spikes, compression",
+   "end",
+   ""
+  ],
+  "reg": [
+   [
+    "X",
+    "L"
+   ],
+   [
+    "I",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "schiotz-rebound-tonometry-simulator.html",
+  "tpl": "goldmann-applanation-tonometry-simulator.html",
+  "mod": "tono",
+  "aud": "POTA",
+  "crumb": "Schiøtz and Rebound Tonometry Simulator",
+  "h1": "Schiøtz and Rebound (iCare-type) Tonometry Simulator: Technique, Weights and Conversion Tables",
+  "title": "Schiøtz and Rebound (iCare) Tonometry Simulator | RPC Rounds",
+  "desc": "Practise Schiøtz indentation tonometry (zero check, cleaning, supine position, lids without pressure, adding weight for low readings, Friedenwald conversion, ocular rigidity) and rebound tonometry (no drops, new probe, probe distance, six readings, corneal thickness). Scored, with hidden errors.",
+  "key": [
+   "Schiøtz: check zero on the test block, clean and dry the footplate, patient lying flat looking up.",
+   "Hold the lids against the orbital rims, never press the globe; keep the instrument vertical.",
+   "A scale reading under 3: add weight (7.5 or 10 g) and repeat; convert with the Friedenwald table (5.5 g: 3 = 24.4, 4 = 20.6, 5 = 17.3 mmHg).",
+   "Low ocular rigidity (high myopia, after vitreoretinal surgery) makes Schiøtz read low.",
+   "Rebound: no anaesthetic, new probe, tip about 4–8 mm from the cornea, six readings with a good quality indicator."
+  ],
+  "lead": "Goldmann is the reference, but camps, children and bedside patients need other tonometers. Practise Schiøtz and rebound tonometry, read the scale, convert it, and learn their errors.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Goldmann technique: <a href=\"goldmann-applanation-tonometry-simulator.html\">applanation tonometry simulator</a>; comparison in <a href=\"tonometers-compared.html\">tonometers compared</a>.</p>",
+  "how": [
+   "Choose a case: Schiøtz; or rebound tonometry.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs give a low scale reading that needs more weight.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: Schiøtz and rebound tonometry",
+  "tech": [
+   "<strong>Schiøtz check</strong>: needle at 0 on the test block; plunger moves freely; footplate cleaned and dry.",
+   "<strong>Position</strong>: supine, topical anaesthetic, looking at a ceiling target or own thumb.",
+   "<strong>Apply</strong> vertically to the central cornea with the lids held at the orbital rims; read the scale.",
+   "<strong>Weight</strong>: start with 5.5 g; if the reading is under 3, use 7.5 g, then 10 g.",
+   "<strong>Convert</strong> with the Friedenwald table for that weight; record the weight, scale reading and pressure.",
+   "<strong>Rebound</strong>: new probe, no drops, forehead rest set, tip about 4–8 mm from the central cornea, perpendicular; six readings.",
+   "<strong>Interpret</strong> with corneal thickness and the disc; repeat poor-quality readings."
+  ],
+  "extra": "",
+  "mistakes": [
+   "Not checking the zero.",
+   "A wet footplate after an alcohol wipe.",
+   "Pressing on the globe while holding the lids.",
+   "Accepting readings under 3 on the scale.",
+   "Reusing rebound probes.",
+   "Holding the rebound probe too far or too close."
+  ],
+  "cards": [
+   {
+    "f": "Schiøtz 5.5 g, scale 4",
+    "b": [
+     "20.6 mmHg"
+    ]
+   },
+   {
+    "f": "Scale reading under 3",
+    "b": [
+     "Add weight and repeat"
+    ]
+   },
+   {
+    "f": "Falsely low Schiøtz",
+    "b": [
+     "Low ocular rigidity: high myopia, after VR surgery"
+    ]
+   },
+   {
+    "f": "Rebound probe distance",
+    "b": [
+     "About 4–8 mm"
+    ]
+   }
+  ],
+  "src": [
+   "Friedenwald JS. Tonometer calibration. Trans Am Acad Ophthalmol Otolaryngol 1957",
+   "Kontiola AI. A new induction-based impact method for measuring intraocular pressure. Acta Ophthalmol Scand 2000",
+   "American Academy of Ophthalmology. Basic and Clinical Science Course, Section 10: Glaucoma"
+  ],
+  "related": [
+   [
+    "tonometers-compared.html",
+    "Tonometers compared"
+   ],
+   [
+    "tonometry-for-optometrists.html",
+    "Tonometry for optometrists"
+   ],
+   [
+    "goldmann-applanation-tonometry-simulator.html",
+    "Applanation tonometry simulator"
+   ],
+   [
+    "cct-and-iop.html",
+    "CCT and IOP"
+   ]
+  ],
+  "analogy": [
+   "Like testing a tyre by pressing it",
+   "Press a tyre with your thumb and you feel its pressure, but a soft-walled tyre feels softer than it really is. Schiøtz indents the eye the same way, so a stretchy eye wall (high myopia) reads falsely low.",
+   [
+    "Same weight, same angle, every time.",
+    "Too deep a dent: add weight.",
+    "Remember the wall: rigidity matters."
+   ],
+   "a tyre gauge gives a number directly; Schiøtz needs a table and still depends on the eye wall."
+  ],
+  "ptr": "Practise Schiøtz and rebound tonometry: technique, weights, the conversion table and errors.",
+  "ptr_on": [
+   "tonometers-compared",
+   "tonometry-for-optometrists",
+   "goldmann-applanation-tonometry-simulator",
+   "cct-and-iop",
+   "congenitalglaucoma"
+  ],
+  "tile": [
+   "exam",
+   "Schiøtz and rebound tonometry",
+   "Weights, conversion table, iCare technique",
+   "after",
+   "goldmann-applanation-tonometry-simulator.html"
+  ],
+  "reg": [
+   [
+    "G"
+   ],
+   [
+    "I",
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "spectacle-measurements-pd-fitting-height-simulator.html",
+  "tpl": "focimeter-lensometer-simulator.html",
+  "mod": "specs",
+  "aud": "OTA",
+  "crumb": "Spectacle Measurements Simulator",
+  "h1": "Spectacle Measurements Simulator: Pupillary Distance, Fitting Height, Decentration and Frame Adjustment",
+  "title": "PD, Fitting Height and Frame Adjustment Simulator | RPC Rounds",
+  "desc": "Measure the pupillary distance with a PD rule, work out near PD and decentration, take a progressive fitting height in an adjusted frame, and set pantoscopic tilt and vertex distance. The PD changes every run. Scored with typed readings.",
+  "key": [
+   "Measure PD at the patient’s eye level from about 40 cm to avoid parallax.",
+   "Near PD is about 3–4 mm less than distance PD.",
+   "Monocular PDs for progressives, high powers and asymmetric faces.",
+   "Adjust the frame first, then measure fitting height from the pupil centre to the lowest edge of the lens box.",
+   "Decentration per lens = (frame PD − patient PD) ÷ 2; typical pantoscopic tilt 8–12°, vertex about 12 mm."
+  ],
+  "lead": "Accurate glasses need accurate measurements. Practise the PD rule, the near PD, the progressive fitting height and the frame adjustments that decide where the optical centres and reading zone sit.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Frame choice and boxing in <a href=\"frame-selection-spectacle-fitting.html\">frame selection and fitting</a>; lens types in the <a href=\"spectacle-lens-types-order-guide.html\">spectacle lens guide</a>.</p>",
+  "how": [
+   "Choose a case: PD with a rule; or progressives: fitting height and adjustment.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: the patient’s PD changes every run.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: measuring for glasses",
+  "tech": [
+   "<strong>PD</strong>: sit at eye level about 40 cm away; close your right eye, patient looks at your left eye, set zero on their right pupil centre; swap eyes and read at their left pupil centre.",
+   "<strong>Near PD</strong>: about 3–4 mm less, or measure with the patient looking at your nose.",
+   "<strong>Monocular PDs</strong>: pupillometer or rule from the bridge, for progressives and asymmetric faces.",
+   "<strong>Adjust the frame</strong> first: pads, temples, tilt, level.",
+   "<strong>Fitting height</strong>: natural head posture, eyes level with yours; pupil centre to the lowest inside edge of the lens box; check the design’s minimum.",
+   "<strong>Decentration</strong>: (frame PD − patient PD) ÷ 2 per lens.",
+   "<strong>Final fit</strong>: pantoscopic tilt 8–12°, vertex about 12 mm, temples bent behind the ear, lashes clear."
+  ],
+  "extra": "",
+  "mistakes": [
+   "Measuring while standing over the patient.",
+   "Halving the binocular PD for progressives on an asymmetric face.",
+   "Measuring heights in an unadjusted frame.",
+   "No pantoscopic tilt.",
+   "A loose frame that slips down the nose."
+  ],
+  "cards": [
+   {
+    "f": "Near PD",
+    "b": [
+     "About 3–4 mm less than distance PD"
+    ]
+   },
+   {
+    "f": "Frame PD (boxing)",
+    "b": [
+     "A + DBL"
+    ]
+   },
+   {
+    "f": "Decentration per lens",
+    "b": [
+     "(Frame PD − patient PD) ÷ 2"
+    ]
+   },
+   {
+    "f": "Pantoscopic tilt",
+    "b": [
+     "8–12°"
+    ]
+   }
+  ],
+  "src": [
+   "Jalie M. Ophthalmic Lenses and Dispensing. 3rd ed. Butterworth-Heinemann 2008",
+   "Brooks CW, Borish IM. System for Ophthalmic Dispensing. 3rd ed. Butterworth-Heinemann 2007",
+   "Elliott DB. Clinical Procedures in Primary Eye Care. 5th ed. Elsevier 2020"
+  ],
+  "related": [
+   [
+    "frame-selection-spectacle-fitting.html",
+    "Frame selection and fitting"
+   ],
+   [
+    "spectacle-lens-types-order-guide.html",
+    "Spectacle lens guide"
+   ],
+   [
+    "focimeter-lensometer-simulator.html",
+    "Focimeter simulator"
+   ],
+   [
+    "prentices-rule.html",
+    "Prentice’s rule"
+   ]
+  ],
+  "analogy": [
+   "Like tailoring a suit",
+   "A tailor measures the shoulders and sleeves on the person, not off the peg, and alters the jacket before marking the hem. Glasses are the same: measure PD on the face, adjust the frame, then mark the heights.",
+   [
+    "Measure the person, not the frame.",
+    "Adjust before you mark.",
+    "Check both sides: faces are not symmetrical."
+   ],
+   "a hem can be let down later; lenses cut to the wrong centres must be remade."
+  ],
+  "ptr": "Practise PD, near PD, fitting height, decentration and frame tilt with typed readings.",
+  "ptr_on": [
+   "frame-selection-spectacle-fitting",
+   "dispensing-optician-m6-frames-facial-measurements-selection",
+   "dispensing-optician-m8-fitting-adjustments-repairs-non-tolerance",
+   "spectacle-lens-types-order-guide",
+   "focimeter-lensometer-simulator",
+   "prentices-rule"
+  ],
+  "tile": [
+   "refraction",
+   "Spectacle measurements",
+   "PD, fitting height, decentration, tilt",
+   "after",
+   "focimeter-lensometer-simulator.html"
+  ],
+  "reg": [
+   [
+    "X"
+   ],
+   [
+    "A"
+   ]
+  ]
+ },
+ {
+  "f": "corneal-cross-linking-steps-simulator.html",
+  "tpl": "rgp-contact-lens-fitting-simulator.html",
+  "mod": "cxl",
+  "aud": "PO",
+  "crumb": "Corneal Cross-linking Simulator",
+  "h1": "Corneal Cross-linking Step-by-Step Simulator: Indication, Epithelium, Riboflavin, Thickness and UV Dose",
+  "title": "Corneal Cross-linking (CXL) Step-by-Step Simulator | RPC Rounds",
+  "desc": "Practise epi-off cross-linking for progressive keratoconus: indication, epithelial removal sparing the limbus, riboflavin soak, checking flare and thickness (hypo-osmolar riboflavin under 400 µm), UV fluence for Dresden and accelerated protocols, and aftercare. Scored, with hidden thin corneas.",
+  "key": [
+   "Indication: documented progression (e.g. Kmax rise of about 1 D or more, or thinning), especially in young patients.",
+   "Remove an 8–9 mm central epithelial zone; spare the limbus.",
+   "Riboflavin 0.1% every 2 minutes for about 30 minutes; confirm yellow flare in the anterior chamber.",
+   "Stroma must be at least 400 µm before UV; if thinner, swell with hypo-osmolar riboflavin or use a modified protocol.",
+   "Dresden: 3 mW/cm² for 30 minutes = 5.4 J/cm²; accelerated 9 mW/cm² for 10 minutes gives the same fluence."
+  ],
+  "lead": "Cross-linking stops keratoconus progressing, but only if done safely: enough riboflavin, enough stroma, the right dose and good aftercare. Step through an epi-off treatment and find the hidden thin cornea.",
+  "grad": "<p class=\"grad-note\"><strong>Part of</strong> <a href=\"eye-simulators.html\">All Eye Simulators</a>. Check progression with the <a href=\"keratoconus-progression-cross-linking-checker.html\">keratoconus progression checker</a>; background in <a href=\"keratoconus.html\">keratoconus</a>.</p>",
+  "how": [
+   "Choose a case: progressive keratoconus, epi-off.",
+   "Work through each step: choose, click the picture, set a slider or type a number. Each step scores 2 (right), 1 (acceptable) or 0 (wrong), with the reason.",
+   "Look at every picture: some runs show a stroma under 400 µm after soaking.",
+   "At the end you see your score, what happened, and which steps to review. Then try the <strong>Fix the problem</strong> tab."
+  ],
+  "tech_h": "Practical guide: epi-off (Dresden) cross-linking",
+  "tech": [
+   "<strong>Indication</strong>: documented progression on repeat tomography; counsel that the aim is stability, not better vision.",
+   "<strong>Anaesthesia and epithelium</strong>: topical drops, speculum, remove the central 8–9 mm epithelium, spare the limbus.",
+   "<strong>Riboflavin</strong>: 0.1% every 2 minutes for about 30 minutes.",
+   "<strong>Check</strong>: yellow flare in the anterior chamber with blue light; ultrasound pachymetry.",
+   "<strong>Thickness</strong>: at least 400 µm; if less, hypo-osmolar riboflavin to swell, re-measure, or modify the protocol.",
+   "<strong>UV</strong>: 365–370 nm; 3 mW/cm² for 30 minutes (5.4 J/cm²) or an accelerated equivalent; riboflavin continues during UV.",
+   "<strong>Aftercare</strong>: bandage lens, antibiotic drops, pain relief, review until healed; steroid usually after the epithelium heals; follow topography for stability."
+  ],
+  "extra": "",
+  "mistakes": [
+   "Treating a stable cornea without documented progression.",
+   "Scraping to the limbus.",
+   "Too short a riboflavin soak.",
+   "Irradiating a stroma under 400 µm.",
+   "Wrong fluence arithmetic.",
+   "No antibiotic cover after epi-off."
+  ],
+  "cards": [
+   {
+    "f": "Minimum stromal thickness",
+    "b": [
+     "400 µm before UV"
+    ]
+   },
+   {
+    "f": "Dresden UV",
+    "b": [
+     "3 mW/cm² × 30 min = 5.4 J/cm²"
+    ]
+   },
+   {
+    "f": "Saturation check",
+    "b": [
+     "Yellow flare in the anterior chamber"
+    ]
+   },
+   {
+    "f": "Thin stroma",
+    "b": [
+     "Hypo-osmolar riboflavin to swell"
+    ]
+   }
+  ],
+  "src": [
+   "Wollensak G, Spoerl E, Seiler T. Riboflavin/ultraviolet-A–induced collagen crosslinking for the treatment of keratoconus. Am J Ophthalmol 2003",
+   "Hafezi F, et al. Corneal collagen crosslinking with riboflavin and ultraviolet A to treat induced keratectasia after laser in situ keratomileusis. J Cataract Refract Surg 2007",
+   "Gomes JAP, et al. Global consensus on keratoconus and ectatic diseases. Cornea 2015"
+  ],
+  "related": [
+   [
+    "keratoconus.html",
+    "Keratoconus"
+   ],
+   [
+    "keratoconus-progression-cross-linking-checker.html",
+    "Keratoconus progression checker"
+   ],
+   [
+    "corneal-topography-practice-interpretation.html",
+    "Corneal topography practice"
+   ],
+   [
+    "refractive-surgery-residents.html",
+    "Refractive surgery for residents"
+   ]
+  ],
+  "analogy": [
+   "Like starching a shirt collar",
+   "Starch soaks into the fabric and heat sets it stiff. Riboflavin soaks into the stroma and UV light sets new cross-links. Too little starch or too much heat and the collar scorches; too thin a fabric and it burns through.",
+   [
+    "Soak fully before the heat.",
+    "Check the fabric is thick enough.",
+    "Set the dose; do not guess."
+   ],
+   "a scorched collar is replaced; a damaged endothelium is not."
+  ],
+  "ptr": "Step through epi-off corneal cross-linking: riboflavin, thickness check and UV dose, with scoring.",
+  "ptr_on": [
+   "keratoconus",
+   "keratoconus-progression-cross-linking-checker",
+   "corneal-topography-practice-interpretation",
+   "refractive-surgery-residents"
+  ],
+  "tile": [
+   "cornea",
+   "Corneal cross-linking",
+   "Riboflavin, 400 µm rule, UV dose",
+   "end",
+   ""
+  ],
+  "reg": [
+   [
+    "C"
+   ],
+   [
+    "S",
+    "A"
+   ]
+  ]
+ }
+]

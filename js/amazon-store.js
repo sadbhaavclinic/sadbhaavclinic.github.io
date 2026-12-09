@@ -126,7 +126,14 @@
     n.textContent = after
       ? "Readers in India: Kindle eBooks are now sold on Amazon.com. Pay with a credit or debit card enabled for international payments, or an Amazon.com gift card (UPI does not work). Your existing Kindle books stay in your library."
       : "Readers in India: Amazon.in stops selling Kindle eBooks after 26 February 2027. Until then you can buy here as usual, including with UPI, and the book stays in your Kindle library afterwards. From 27 February, Kindle eBooks for India are sold only on Amazon.com (international card or Amazon.com gift card).";
-    var a = K.filter(function (x) { return x.closest(".text") && !x.closest(".sidebar-box,aside,nav,header,footer"); })[0] || K[0], host = a.closest("p,li,div,td") || a.parentNode;
+    var a = K.filter(function (x) { return x.closest(".text") && !x.closest(".sidebar-box,aside,nav,header,footer,.bp-covers"); })[0] || K[0], host = a.closest("p,li,div,td") || a.parentNode;
+    if (host && host.tagName === "LI" && host.parentNode) host = host.parentNode; // after the list, not inside it
+    // Never drop the note into a flex or grid row (e.g. a book-promo box): that adds a column and squeezes the text.
+    while (host && host.parentNode && host.parentNode !== document.body) {
+      var d = getComputedStyle(host.parentNode).display;
+      if (d.indexOf("flex") < 0 && d.indexOf("grid") < 0) break;
+      host = host.parentNode;
+    }
     if (host && host.parentNode) host.parentNode.insertBefore(n, host.nextSibling);
   }
   function start() {
