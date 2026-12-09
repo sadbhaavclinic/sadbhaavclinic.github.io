@@ -834,3 +834,24 @@ Original baseline: owner's upload "sad-website-copy-12" of 23 Nov 2026 (695 page
 ## 178. Cashless Help Desk: "A lighter note: dating or marriage?"
 - Owner idea: reimbursement is like dating, cashless like marriage with the insurer; light-hearted, professional, not insulting practitioners or insurers.
 - New section #lighter (and menu chip): 8-row comparison table, 6 "tips for a happy marriage" coping tips, closing line of respect for all parties. In _dev/tools/cashless_extra.py (lighter()). Checks clean; 1280/390 fine.
+
+## 179. Cashless PDFs added to images/cashless (2026-12-08)
+- 66 verified PDFs (all of hosted.txt) copied into images/cashless/, so the page's local download links resolve.
+- Excluded wrong downloads: zk-preauth (FHPL form), star-claim (consent letter), volo-claim (policy page).
+- Ready-to-copy set + zip for the owner: project files sadbhaav/cashless-pdfs/images/cashless and images-cashless.zip.
+
+## 180. Thirteen binocular vision, refraction and clinic-test simulators (2026-12-08)
+- Built only for topics that had an article but no hands-on tool (audit: retinoscopy, focimeter, cover test, Hess, motility, Prentice calculator etc. already existed, not duplicated).
+- New pages: maddox-rod-maddox-wing-simulator, worth-four-dot-bagolini-simulator, stereopsis-test-simulator-titmus-tno-lang, synoptophore-simulator, parks-three-step-test-simulator, duochrome-test-simulator, jackson-cross-cylinder-simulator, subjective-refraction-binocular-balance-simulator, prism-simulator-prescribing-decentration (links to refraction-calculators.html#prism for Prentice), npa-npc-accommodation-simulator, fusional-reserves-prism-bar-simulator, contrast-sensitivity-test-simulator, visual-acuity-chart-logmar-scoring-simulator.
+- Shared script js/bvsim.js (BVSIM), assembled from _dev/work/bv-*.js by _dev/tools/build_bvsims.py (idempotent; also does sitemap, search index, dashboard entries, hub tiles and counts, and one "Practise it" box per related article on 26 articles).
+- eye-simulators.html: new "Binocular vision and orthoptic tests" section; refraction and exam groups extended; count 73 -> 86. build_simhub.py updated to match (dry-checked, not run).
+- NOT done: sidebar "All simulators: 73 hands-on tools" tile on ~824 blog pages still says 73 (running build_simhub.py would bump it sitewide). Sidebar dashboard counts not bumped (register.py not run).
+- Checks: check.py broken links 0, sitemap-missing 0, no findings on new pages; JSON-LD no duplicate keys; Playwright 1280/390 no JS errors, no sideways scroll.
+
+## 181. Site-wide counts brought up to date (2026-12-09)
+- Owner asked to update all page/tool/mock counts on every page.
+- Sidebar counts on 824 pages (register.py count pass only): dashboard 823 pages; subjects N 49, P 67, X 99; use tags Viva 423, Calculators 133.
+- "All simulators" sidebar tile 73 -> 86 on every page, and surgery-simulator count, via build_simhub.py. WARNING: build_simhub.py rebuilds eye-simulators.html from its template and drops the book promo and analogy box; the earlier hub was restored. Restore eye-simulators.html after any future run.
+- Topic hubs via hub_index_sync.py: neurophthalmology +2 (49), pediatricophthalmology +7 (66), opticslectures +9 (98).
+- Text claims: about-rpc-rounds (800+ guides, more than 800 pages, more than 60 mock tests; 63 mock pages exist), dr-dhaval-patel and ophthalmology (more than 800 pages), for-pg-residents (Surgery Simulator 37 simulators).
+- Checks: check.py broken links 0, sitemap 0; spot-check of hubs and about page in browser: no JS errors, no overflow at 1280/390.
