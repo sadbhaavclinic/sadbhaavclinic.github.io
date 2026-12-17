@@ -1,0 +1,130 @@
+<p class="lead">A personal surgical logbook for residents and an outcome audit for practising surgeons, in one page. Log each case in under a minute; the page counts your cases by procedure and role, and for cataract surgery works out your posterior capsule rupture (PCR) rate, vision and refractive outcomes against published audit standards.</p>
+<div class="dr-note"><p class="mb-0"><b>Your data stays on this device.</b> Cases are saved only in this browser (local storage) and are never sent anywhere. <b>Do not enter patient names, phone numbers or hospital numbers</b>: use your own code if you need to trace a case. Export a CSV file regularly as a backup; clearing browser data deletes the log.</p></div>
+<div class="dr-tool dr-note" id="lbTool">
+<div class="cx-tabs" role="tablist"><button type="button" class="on" data-p="lbAdd">Add a case</button><button type="button" data-p="lbList">My cases <span id="lbN"></span></button><button type="button" data-p="lbSum">Logbook summary</button><button type="button" data-p="lbAud">Cataract audit</button><button type="button" data-p="lbData">Backup</button></div>
+
+<div class="cx-pane on" id="lbAdd">
+<div class="cx-grid"><div><label for="fDate">Date</label><input id="fDate" type="date"></div><div><label for="fEye">Eye</label><select id="fEye"><option>RE</option><option>LE</option></select></div>
+<div style="flex-basis:220px"><label for="fProc">Procedure</label><select id="fProc"></select></div>
+<div style="flex-basis:220px"><label for="fRole">Your role</label><select id="fRole"><option value="O">Observed</option><option value="A">Assisted</option><option value="PS">Performed under supervision</option><option value="P">Performed independently</option></select></div>
+<div><label for="fRef">Your case code (no names)</label><input id="fRef" type="text" maxlength="20" placeholder="e.g. OT-14"></div><div><label for="fSup">Supervisor initials</label><input id="fSup" type="text" maxlength="12"></div></div>
+<fieldset class="cx-fs" id="fCat" style="margin-top:10px"><legend>Cataract details (for the audit)</legend>
+<div class="cx-grid"><div><label for="fPre">Pre-op best vision</label><select id="fPre" class="va"></select></div><div><label for="fTgt">Target refraction (SE, D)</label><input id="fTgt" type="number" step="0.01" value="-0.25"></div>
+<div><label for="fCo">Ocular co-pathology</label><select id="fCo"><option value="0">None</option><option value="1">Yes (e.g. AMD, glaucoma, DR, amblyopia)</option></select></div>
+<div><label for="fIntra">Intra-operative complication</label><select id="fIntra"><option value="">None</option><option value="PCRV">PCR with vitreous loss</option><option value="PCR">PCR without vitreous loss</option><option value="ZD">Zonular dialysis</option><option value="DN">Dropped nucleus or fragment</option><option value="IT">Iris trauma or prolapse</option><option value="WB">Wound burn</option><option value="DD">Descemet detachment</option><option value="SR">Suprachoroidal haemorrhage</option><option value="OT">Other</option></select></div></div>
+<p class="cx-small" style="margin:8px 0 4px">Outcome (fill in at the final visit, usually 2 to 6 weeks; you can edit the case later):</p>
+<div class="cx-grid"><div><label for="fSph">Post-op sphere (D)</label><input id="fSph" type="number" step="0.25"></div><div><label for="fCyl">Post-op cylinder (D)</label><input id="fCyl" type="number" step="0.25"></div><div><label for="fPost">Post-op best vision</label><select id="fPost" class="va"></select></div>
+<div><label for="fPostC">Post-operative complication</label><select id="fPostC"><option value="">None</option><option value="EN">Endophthalmitis</option><option value="CME">Cystoid macular oedema</option><option value="IOP">Raised IOP needing treatment</option><option value="CO">Corneal oedema beyond 1 month</option><option value="IOL">IOL decentration or dislocation</option><option value="RD">Retinal detachment</option><option value="UV">Uveitis beyond 1 month</option><option value="OT">Other</option></select></div></div>
+</fieldset>
+<div class="cx-grid" style="margin-top:6px"><div style="flex-basis:100%"><label for="fNote">Note (optional, no patient details)</label><input id="fNote" type="text" maxlength="120"></div></div>
+<p style="margin:10px 0 0"><button type="button" class="cx-btn pri" id="fSave">Save case</button><button type="button" class="cx-btn cx-hide" id="fCancel">Cancel edit</button> <span id="fMsg" class="cx-small" aria-live="polite"></span></p>
+</div>
+
+<div class="cx-pane" id="lbList"><div class="cx-grid" style="margin-bottom:8px"><div><label for="lbFilt">Show</label><select id="lbFilt"><option value="">All procedures</option></select></div><div><label for="lbPend">Outcome</label><select id="lbPend"><option value="">All cases</option><option value="1">Cataract cases still missing an outcome</option></select></div></div><div id="lbTable" class="cx-scroll"></div></div>
+<div class="cx-pane" id="lbSum"><div class="cx-grid" style="margin-bottom:8px"><div><label for="sFrom">From</label><input id="sFrom" type="date"></div><div><label for="sTo">To</label><input id="sTo" type="date"></div></div><div id="lbSumOut" class="cx-scroll cx-print"></div><p class="cx-noprint" style="margin:8px 0 0"><button type="button" class="cx-btn" data-print="lbSumOut">Print summary</button></p></div>
+<div class="cx-pane" id="lbAud"><div class="cx-grid" style="margin-bottom:8px"><div><label for="aFrom">From</label><input id="aFrom" type="date"></div><div><label for="aTo">To</label><input id="aTo" type="date"></div><div><label for="aRole">Cases where I was</label><select id="aRole"><option value="PSP">Operating surgeon (supervised or independent)</option><option value="P">Independent only</option></select></div><div><label for="aProc">Cataract type</label><select id="aProc"><option value="">All cataract</option></select></div></div><div id="lbAudOut" class="cx-print"></div><p class="cx-noprint" style="margin:8px 0 0"><button type="button" class="cx-btn" data-print="lbAudOut">Print audit</button></p></div>
+<div class="cx-pane" id="lbData"><p>Back up your log as a CSV file that opens in Excel or Google Sheets. To move to a new phone or computer, export here and import there.</p>
+<p><button type="button" class="cx-btn pri" id="dExp">Export CSV</button><label class="cx-btn" style="display:inline-block;font-weight:400">Import CSV <input type="file" id="dImp" accept=".csv,text/csv" style="display:none"></label><button type="button" class="cx-btn warn" id="dClr">Delete all cases</button> <span id="dMsg" class="cx-small" aria-live="polite"></span></p>
+<p class="cx-small">Import adds cases from a file exported by this page and skips any it already has.</p></div>
+</div>
+<script>(function(){function $(i){return document.getElementById(i);}function q(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
+var KEY='rpc-surgical-logbook-v1',ROLE={O:'Observed',A:'Assisted',PS:'Performed under supervision',P:'Performed independently'};
+var PROC=[['Cataract',['Phacoemulsification','Manual small incision cataract surgery (MSICS)','Extracapsular cataract extraction (ECCE)','Paediatric cataract surgery','Secondary IOL (scleral fixated, ACIOL, glued)']],['Cornea and refraction',['Pterygium excision with graft','Penetrating keratoplasty','DALK','DMEK / DSAEK','Corneal or corneoscleral tear repair','Corneal cross-linking','LASIK / PRK / SMILE','Phakic IOL (ICL)']],['Glaucoma',['Trabeculectomy','Glaucoma drainage device','MIGS','Laser peripheral iridotomy','Selective laser trabeculoplasty','Cyclodiode / cyclophotocoagulation']],['Retina',['Intravitreal injection','PRP / retinal laser','ROP laser','Pars plana vitrectomy','Scleral buckle']],['Oculoplasty and orbit',['Chalazion incision and curettage','Ptosis surgery','DCR','Entropion / ectropion repair','Lid laceration repair','Lid tumour excision and reconstruction','Evisceration / enucleation','Probing and syringing']],['Strabismus',['Strabismus surgery','Botulinum toxin injection']],['Laser and minor',['Nd:YAG capsulotomy','Anterior chamber tap / vitreous tap and inject','Other']]];
+var CAT=PROC[0][1],VA=['6/5','6/6','6/7.5','6/9','6/12','6/18','6/24','6/36','6/60','CF','HM','PL','NPL'],FIELDS=['id','date','eye','proc','role','ref','sup','pre','tgt','co','intra','sph','cyl','post','postc','note'];
+var cases=[],edit=null;
+function load(){try{cases=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){cases=[];}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(cases));return true;}catch(e){return false;}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function isCat(p){return CAT.indexOf(p)>=0;}
+function vaIdx(v){return VA.indexOf(v);}
+function opts(){var h='';PROC.forEach(function(g){h+='<optgroup label="'+g[0]+'">'+g[1].map(function(p){return '<option>'+esc(p)+'</option>';}).join('')+'</optgroup>';});$('fProc').innerHTML=h;$('lbFilt').innerHTML='<option value="">All procedures</option>'+h;$('aProc').innerHTML='<option value="">All cataract</option>'+CAT.map(function(p){return '<option>'+esc(p)+'</option>';}).join('');
+ q('select.va').forEach(function(s){s.innerHTML='<option value="">Not recorded</option>'+VA.map(function(v){return '<option>'+v+'</option>';}).join('');});}
+function today(){return new Date().toISOString().slice(0,10);}
+function resetForm(){edit=null;$('fDate').value=today();['fRef','fNote','fSph','fCyl'].forEach(function(i){$(i).value='';});['fPre','fPost','fIntra','fPostC'].forEach(function(i){$(i).value='';});$('fCo').value='0';$('fTgt').value='-0.25';$('fSave').textContent='Save case';$('fCancel').classList.add('cx-hide');toggleCat();}
+function toggleCat(){$('fCat').style.display=isCat($('fProc').value)?'':'none';}
+function num(i){var v=parseFloat($(i).value);return isNaN(v)?'':v;}
+function saveCase(){var c={id:edit||('c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)),date:$('fDate').value||today(),eye:$('fEye').value,proc:$('fProc').value,role:$('fRole').value,ref:$('fRef').value.trim(),sup:$('fSup').value.trim(),note:$('fNote').value.trim()};
+ if(isCat(c.proc)){c.pre=$('fPre').value;c.tgt=num('fTgt');c.co=$('fCo').value;c.intra=$('fIntra').value;c.sph=num('fSph');c.cyl=num('fCyl');c.post=$('fPost').value;c.postc=$('fPostC').value;}
+ if(edit){cases=cases.map(function(x){return x.id===edit?c:x;});}else cases.push(c);
+ var ok=save();$('fMsg').textContent=ok?(edit?'Case updated.':'Case saved. Total '+cases.length+'.'):'Could not save: browser storage is full or blocked.';setTimeout(function(){$('fMsg').textContent='';},3000);
+ var keep={proc:c.proc,role:c.role,sup:c.sup,eye:c.eye};resetForm();$('fProc').value=keep.proc;$('fRole').value=keep.role;$('fSup').value=keep.sup;toggleCat();render();}
+function startEdit(id){var c=cases.filter(function(x){return x.id===id;})[0];if(!c)return;edit=id;$('fDate').value=c.date;$('fEye').value=c.eye;$('fProc').value=c.proc;$('fRole').value=c.role;$('fRef').value=c.ref||'';$('fSup').value=c.sup||'';$('fNote').value=c.note||'';
+ $('fPre').value=c.pre||'';$('fTgt').value=c.tgt===''||c.tgt==null?'':c.tgt;$('fCo').value=c.co||'0';$('fIntra').value=c.intra||'';$('fSph').value=c.sph===''||c.sph==null?'':c.sph;$('fCyl').value=c.cyl===''||c.cyl==null?'':c.cyl;$('fPost').value=c.post||'';$('fPostC').value=c.postc||'';
+ $('fSave').textContent='Update case';$('fCancel').classList.remove('cx-hide');toggleCat();show('lbAdd');}
+var pendingDel=null;
+function del(id,btn){if(pendingDel!==id){pendingDel=id;btn.textContent='Sure?';setTimeout(function(){if(pendingDel===id){pendingDel=null;btn.textContent='Delete';}},3000);return;}cases=cases.filter(function(x){return x.id!==id;});save();pendingDel=null;render();}
+function hasOutcome(c){return c.post&&c.sph!==''&&c.sph!=null;}
+function renderList(){var f=$('lbFilt').value,p=$('lbPend').value,L=cases.filter(function(c){return(!f||c.proc===f)&&(!p||(isCat(c.proc)&&!hasOutcome(c)));}).sort(function(a,b){return a.date<b.date?1:-1;});
+ if(!L.length){$('lbTable').innerHTML='<p>No cases yet. Add your first case on the first tab.</p>';return;}
+ $('lbTable').innerHTML='<table class="cx-res cx-wide"><tr><th>Date</th><th>Eye</th><th>Procedure</th><th>Role</th><th>Code</th><th>Outcome</th><th></th></tr>'+L.map(function(c){var o=isCat(c.proc)?(hasOutcome(c)?esc(c.post)+(c.intra?' · <span class="cx-bad">'+esc(c.intra)+'</span>':''):'<span class="cx-mid">pending</span>'):'';return '<tr><td style="white-space:nowrap">'+esc(c.date)+'</td><td>'+esc(c.eye)+'</td><td>'+esc(c.proc)+'</td><td>'+esc(c.role)+'</td><td>'+esc(c.ref)+'</td><td>'+o+'</td><td style="white-space:nowrap"><button type="button" class="cx-btn" data-e="'+c.id+'">Edit</button><button type="button" class="cx-btn warn" data-d="'+c.id+'">Delete</button></td></tr>';}).join('')+'</table>';
+ q('[data-e]',$('lbTable')).forEach(function(b){b.addEventListener('click',function(){startEdit(b.getAttribute('data-e'));});});q('[data-d]',$('lbTable')).forEach(function(b){b.addEventListener('click',function(){del(b.getAttribute('data-d'),b);});});}
+function inRange(c,a,b){return(!a||c.date>=a)&&(!b||c.date<=b);}
+function renderSum(){var a=$('sFrom').value,b=$('sTo').value,L=cases.filter(function(c){return inRange(c,a,b);}),R=['O','A','PS','P'];
+ if(!L.length){$('lbSumOut').innerHTML='<p>No cases in this period.</p>';return;}
+ var h='<h3 style="font-size:18px;margin:0 0 6px">Surgical logbook summary'+(a||b?' ('+(a||'start')+' to '+(b||'today')+')':'')+'</h3><table class="cx-res cx-wide"><tr><th>Procedure</th><th>Observed</th><th>Assisted</th><th>Supervised</th><th>Independent</th><th>Total</th></tr>',T={O:0,A:0,PS:0,P:0};
+ PROC.forEach(function(g){var rows='';g[1].forEach(function(p){var n={O:0,A:0,PS:0,P:0},t=0;L.forEach(function(c){if(c.proc===p){n[c.role]++;t++;}});if(t){R.forEach(function(r){T[r]+=n[r];});rows+='<tr><td>'+esc(p)+'</td>'+R.map(function(r){return '<td>'+(n[r]||'')+'</td>';}).join('')+'<td><b>'+t+'</b></td></tr>';}});if(rows)h+='<tr><th colspan="6" style="background:#f4f8fc">'+g[0]+'</th></tr>'+rows;});
+ h+='<tr><th>All</th>'+R.map(function(r){return '<th>'+T[r]+'</th>';}).join('')+'<th>'+L.length+'</th></tr></table><p class="cx-small" style="margin:6px 0 0">Generated '+new Date().toLocaleDateString('en-GB')+' from a personal log. Verify against the department register before submitting for certification.</p>';
+ $('lbSumOut').innerHTML=h;}
+function pct(a,b){return b?(100*a/b):null;}
+function f1(x){return x==null?'–':x.toFixed(1)+'%';}
+function flag(v,std,higherBetter){if(v==null)return '';var ok=higherBetter?v>=std:v<=std;return ' <span class="'+(ok?'cx-ok':'cx-bad')+'">'+(ok?'meets':'below')+' standard</span>';}
+function renderAud(){var a=$('aFrom').value,b=$('aTo').value,rr=$('aRole').value,pp=$('aProc').value;
+ var L=cases.filter(function(c){return isCat(c.proc)&&inRange(c,a,b)&&(rr==='P'?c.role==='P':(c.role==='P'||c.role==='PS'))&&(!pp||c.proc===pp);});
+ if(!L.length){$('lbAudOut').innerHTML='<p>No cataract cases where you were the operating surgeon in this period.</p>';return;}
+ var n=L.length,pcr=L.filter(function(c){return c.intra==='PCRV'||c.intra==='PCR';}).length,pcrv=L.filter(function(c){return c.intra==='PCRV';}).length,dn=L.filter(function(c){return c.intra==='DN';}).length,intra=L.filter(function(c){return c.intra;}).length,en=L.filter(function(c){return c.postc==='EN';}).length,postc=L.filter(function(c){return c.postc;}).length;
+ var R=L.filter(function(c){return c.sph!==''&&c.sph!=null&&c.tgt!==''&&c.tgt!=null;}),pe=R.map(function(c){return (c.sph+(c.cyl===''||c.cyl==null?0:c.cyl)/2)-c.tgt;});
+ var w05=pe.filter(function(x){return Math.abs(x)<=0.5;}).length,w1=pe.filter(function(x){return Math.abs(x)<=1;}).length,mae=pe.length?pe.reduce(function(s,x){return s+Math.abs(x);},0)/pe.length:null,me=pe.length?pe.reduce(function(s,x){return s+x;},0)/pe.length:null;
+ var V=L.filter(function(c){return c.post;}),V0=V.filter(function(c){return c.co==='0';}),V1=V.filter(function(c){return c.co==='1';});
+ function good(arr,lim){return arr.filter(function(c){return vaIdx(c.post)<=vaIdx(lim);}).length;}
+ var same=V.filter(function(c){return c.pre;}),sb=same.filter(function(c){return vaIdx(c.post)<=vaIdx(c.pre);}).length;
+ var row=function(a,b,c){return '<tr><th>'+a+'</th><td>'+b+'</td><td class="cx-small">'+c+'</td></tr>';};
+ var h='<h3 style="font-size:18px;margin:0 0 6px">Cataract outcome audit: '+n+' eye'+(n>1?'s':'')+(a||b?' ('+(a||'start')+' to '+(b||'today')+')':'')+'</h3><div class="cx-scroll"><table class="cx-res cx-wide"><tr><th>Measure</th><th>Your result</th><th>Standard</th></tr>';
+ h+=row('Posterior capsule rupture (any)',pcr+' / '+n+' = '+f1(pct(pcr,n))+flag(pct(pcr,n),1.92,false),'1.92% or less (Cataract National Dataset); UK national rate 0.69% in 2023&ndash;24');
+ h+=row('PCR with vitreous loss',pcrv+' / '+n+' = '+f1(pct(pcrv,n)),'');
+ h+=row('Dropped nucleus or fragment',dn+' / '+n,'');
+ h+=row('Any intra-operative complication',intra+' / '+n+' = '+f1(pct(intra,n))+flag(pct(intra,n),4.64,false),'4.64% or less');
+ h+=row('Endophthalmitis',en+' / '+n+(en?' <span class="cx-bad">review every case</span>':''),'Rare: published rates are well under 1 in 1,000 with intracameral antibiotics');
+ h+=row('Any post-operative complication',postc+' / '+n+' = '+f1(pct(postc,n))+flag(pct(postc,n),14.4,false),'14.4% or less');
+ h+=row('Within ±0.50 D of target (SE)',R.length?w05+' / '+R.length+' = '+f1(pct(w05,R.length))+flag(pct(w05,R.length),55,true):'no refractions yet','55% or more (older UK standard; good modern series reach 70% to 80%)');
+ h+=row('Within ±1.00 D of target (SE)',R.length?w1+' / '+R.length+' = '+f1(pct(w1,R.length))+flag(pct(w1,R.length),85,true):'–','85% or more (modern series often above 90%)');
+ h+=row('Mean error and mean absolute error',me==null?'–':(me>=0?'+':'')+me.toFixed(2)+' D and '+mae.toFixed(2)+' D','A mean error far from 0 suggests your IOL constant needs adjusting');
+ h+=row('6/12 or better, no co-pathology',V0.length?good(V0,'6/12')+' / '+V0.length+' = '+f1(pct(good(V0,'6/12'),V0.length))+flag(pct(good(V0,'6/12'),V0.length),94.6,true):'–','94.6% or more');
+ h+=row('6/6 or better, no co-pathology',V0.length?good(V0,'6/6')+' / '+V0.length+' = '+f1(pct(good(V0,'6/6'),V0.length))+flag(pct(good(V0,'6/6'),V0.length),52.3,true):'–','52.3% or more');
+ h+=row('6/12 or better, with co-pathology',V1.length?good(V1,'6/12')+' / '+V1.length+' = '+f1(pct(good(V1,'6/12'),V1.length))+flag(pct(good(V1,'6/12'),V1.length),82,true):'–','82% or more');
+ h+=row('Vision same or better than before surgery',same.length?sb+' / '+same.length+' = '+f1(pct(sb,same.length))+flag(pct(sb,same.length),95,true):'–','95% or more');
+ h+='</table></div><p class="cx-small" style="margin:6px 0 0">Standards from the Royal College of Ophthalmologists model cataract audit (Cataract National Dataset). Rates are not adjusted for case complexity, so a surgeon who takes on harder cases will look worse; under about 50 cases, one complication changes the rate a lot. '+(n<50?'<b>You have '+n+' cases: read the rates with caution.</b> ':'')+'Spherical equivalent = sphere + half the cylinder.</p>';
+ if(Math.abs(me||0)>=0.25&&R.length>=20)h+='<div class="dr-note" style="margin:8px 0 0"><p class="mb-0">Your mean error is '+(me>=0?'+':'')+me.toFixed(2)+' D over '+R.length+' eyes. Consider personalising your IOL constant with the <a href="personalised-iol-constant-optimisation-calculator.html">IOL constant optimiser</a>.</p></div>';
+ $('lbAudOut').innerHTML=h;}
+function render(){$('lbN').textContent='('+cases.length+')';renderList();renderSum();renderAud();}
+function show(id){q('.cx-tabs button',$('lbTool')).forEach(function(b){b.classList.toggle('on',b.getAttribute('data-p')===id);});q('.cx-pane',$('lbTool')).forEach(function(p){p.classList.toggle('on',p.id===id);});}
+function csvCell(v){v=v==null?'':String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}
+function exportCsv(){var rows=[FIELDS.join(',')].concat(cases.map(function(c){return FIELDS.map(function(f){return csvCell(c[f]);}).join(',');}));var blob=new Blob([rows.join('\n')],{type:'text/csv'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='surgical-logbook-'+today()+'.csv';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);$('dMsg').textContent='Exported '+cases.length+' cases.';}
+function parseCsv(t){var out=[],row=[],cur='',inq=false;for(var i=0;i<t.length;i++){var ch=t[i];if(inq){if(ch==='"'){if(t[i+1]==='"'){cur+='"';i++;}else inq=false;}else cur+=ch;}else if(ch==='"')inq=true;else if(ch===','){row.push(cur);cur='';}else if(ch==='\n'||ch==='\r'){if(ch==='\r'&&t[i+1]==='\n')i++;row.push(cur);out.push(row);row=[];cur='';}else cur+=ch;}if(cur||row.length){row.push(cur);out.push(row);}return out;}
+function importCsv(file){var r=new FileReader();r.onload=function(){var rows=parseCsv(String(r.result)),hd=rows.shift()||[],added=0,have={};cases.forEach(function(c){have[c.id]=1;});
+ if(hd.indexOf('proc')<0||hd.indexOf('date')<0){$('dMsg').textContent='This file was not exported by this page.';return;}
+ rows.forEach(function(rw){if(rw.length<3)return;var c={};hd.forEach(function(h,i){if(FIELDS.indexOf(h)>=0)c[h]=rw[i]===undefined?'':rw[i];});['tgt','sph','cyl'].forEach(function(k){if(c[k]!==''&&c[k]!=null&&!isNaN(parseFloat(c[k])))c[k]=parseFloat(c[k]);else c[k]='';});if(!c.id)c.id='c'+Math.random().toString(36).slice(2,10);if(!ROLE[c.role]||!c.proc)return;if(have[c.id])return;have[c.id]=1;cases.push(c);added++;});
+ save();render();$('dMsg').textContent='Imported '+added+' new cases.';};r.readAsText(file);}
+var clr=0;
+opts();load();resetForm();render();
+$('fProc').addEventListener('change',toggleCat);$('fSave').addEventListener('click',saveCase);$('fCancel').addEventListener('click',resetForm);
+q('.cx-tabs button',$('lbTool')).forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-p'));render();});});
+['lbFilt','lbPend'].forEach(function(i){$(i).addEventListener('change',renderList);});['sFrom','sTo'].forEach(function(i){$(i).addEventListener('change',renderSum);});['aFrom','aTo','aRole','aProc'].forEach(function(i){$(i).addEventListener('change',renderAud);});
+q('[data-print]').forEach(function(b){b.addEventListener('click',function(){q('.cx-print').forEach(function(e){e.classList.remove('cx-print');});$(b.getAttribute('data-print')).classList.add('cx-print');window.print();});});
+$('dExp').addEventListener('click',exportCsv);$('dImp').addEventListener('change',function(e){if(e.target.files[0])importCsv(e.target.files[0]);e.target.value='';});
+$('dClr').addEventListener('click',function(){if(!clr){clr=1;$('dClr').textContent='Click again to delete all '+cases.length+' cases';setTimeout(function(){clr=0;$('dClr').textContent='Delete all cases';},4000);return;}cases=[];save();clr=0;$('dClr').textContent='Delete all cases';render();$('dMsg').textContent='All cases deleted.';});
+})();</script>
+
+<h2 class="mt-4">Why keep your own log and audit</h2>
+<ul>
+<li><b>Residents:</b> the NMC competency-based PG curriculum asks for a logbook of procedures observed, assisted and performed. A running tally shows the gaps early (for example, enough phaco but too few independent MSICS or lid procedures), so you can ask for the right cases in time.</li>
+<li><b>Practising surgeons:</b> a personal audit is part of good practice and revalidation abroad, and gives honest numbers for consent discussions (see <a href="informed-consent-eye-surgery-practice.html">informed consent in eye surgery practice</a>).</li>
+<li><b>Refractive outcomes:</b> a mean error that stays on one side of zero usually means the IOL constant, not your surgery, needs adjusting.</li>
+</ul>
+<h3 class="mt-4" style="color: var(--brand-accent);">How to audit fairly</h3>
+<ul>
+<li>Log every case, including the difficult ones and the ones you would rather forget. An audit that leaves out complications is worthless.</li>
+<li>Record the outcome at a fixed time (for example 4 weeks) with a proper refraction, not an autorefractor reading alone.</li>
+<li>Count PCR as any break in the posterior capsule, with or without vitreous loss, and include zonular dialysis needing vitrectomy separately.</li>
+<li>Compare yourself with your own last year as well as the standard: the trend matters more than one number.</li>
+</ul>
+<p>Learn to prevent and manage the commonest complication in <a href="posterior-capsule-rupture-management.html">posterior capsule rupture management</a> and the <a href="posterior-capsule-rupture-simulator.html">PCR simulator</a>. For theatre records, use the printable <a href="eye-clinic-registers-logs-printable.html">operation theatre and IOL registers</a>.</p>

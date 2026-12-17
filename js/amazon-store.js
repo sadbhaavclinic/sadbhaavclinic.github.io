@@ -8,6 +8,7 @@
      Until then a short note tells them to buy Kindle editions on Amazon.in (UPI works); from
      27 February 2027 (India time) Kindle links (ASINs starting B0) go to Amazon.com with the US tag
      and the note explains how to pay. Elements marked data-kin-until are hidden from that date.
+   - Adds a "Read a free sample" button (Amazon's Kindle preview) to each row of Kindle buy buttons.
    No cookies, no tracking, nothing is sent anywhere. */
 (function () {
   var S = {
@@ -19,6 +20,7 @@
   };
   function storeOf(host) {
     host = (host || "").toLowerCase();
+    if (/^read\./.test(host)) return null; // Kindle sample reader, not a store
     if (/amazon\.co\.uk$/.test(host)) return "uk";
     if (/amazon\.com\.au$/.test(host)) return "au";
     if (/amazon\.ca$/.test(host)) return "ca";
@@ -136,12 +138,38 @@
     }
     if (host && host.parentNode) host.parentNode.insertBefore(n, host.nextSibling);
   }
+  /* "Read a free sample": Amazon's own Kindle preview (first pages of the book, free, no sign-in),
+     added once to each row of buy buttons for a single Kindle book. */
+  function samples() {
+    var c = guess(), inIndia = c === "in" && Date.now() < SWITCH;
+    var L = document.querySelectorAll('a.bp-btn[href*="/dp/B0"], a.ov-btn[href*="/dp/B0"], a.book-card-btn[href*="/dp/B0"]');
+    for (var i = 0; i < L.length; i++) {
+      var a = L[i], row = a.parentNode;
+      if (!row || row.getAttribute("data-kp") || !storeOf(a.hostname) || a.closest(".sidebar-box,aside,nav,header,footer")) continue;
+      row.setAttribute("data-kp", "1");
+      var asins = {}, B = row.querySelectorAll('a[href*="/dp/B0"]');
+      for (var j = 0; j < B.length; j++) { var m = /\/dp\/(B0[A-Z0-9]{8})/i.exec(B[j].href); if (m) asins[m[1].toUpperCase()] = 1; }
+      var k = Object.keys(asins);
+      if (k.length !== 1) continue;
+      var s = document.createElement("a");
+      s.href = "https://" + (inIndia ? "read.amazon.in" : "read.amazon.com") + "/kp/embed?asin=" + k[0] +
+        "&preview=newtab&linkCode=kpe&tag=" + (inIndia ? S["in"].tag : S.us.tag);
+      s.target = "_blank"; s.rel = "noopener sponsored";
+      s.textContent = "Read a free sample";
+      s.title = "Read the first pages free in your browser (Amazon Kindle preview, no sign-in)";
+      if (/\bbp-btn\b/.test(a.className)) s.className = "bp-btn bp-ghost kp-sample";
+      else if (/\bov-btn\b/.test(a.className)) s.className = "ov-btn kp-sample";
+      else { s.className = "book-card-btn kp-sample"; s.setAttribute("style", "background:#fff;color:var(--brand-accent,#b26a00)!important;border:1px solid currentColor;margin-top:6px"); }
+      row.appendChild(s);
+    }
+  }
   function start() {
     run();
+    try { samples(); } catch (e) {}
     try { kindleNote(guess()); } catch (e) {}
     if (window.MutationObserver) {
       var t;
-      new MutationObserver(function () { clearTimeout(t); t = setTimeout(repair, 150); })
+      new MutationObserver(function () { clearTimeout(t); t = setTimeout(function () { repair(); try { samples(); } catch (e) {} }, 150); })
         .observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ["href"] });
     }
   }

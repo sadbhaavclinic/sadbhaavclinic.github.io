@@ -5273,5 +5273,280 @@
   "title": "Surgical Logbook and Cataract Outcome Audit: Log Cases, PCR Rate and Refractive Outcomes",
   "url": "surgical-logbook-cataract-outcome-audit.html",
   "desc": "Free private surgical logbook for ophthalmology residents and a cataract outcome audit for surgeons: log cases by role, then see PCR rate, vision and refraction within 0.5 D and 1 D against RCOphth standards. Data stays in your browser."
+ },
+ {
+  "title": "Traumatic Macular Hole: Causes, OCT, Spontaneous Closure, When to Operate and Surgery (with Quiz)",
+  "url": "traumatic-macular-hole.html",
+  "desc": "Traumatic macular hole after blunt or laser injury: how it forms, the examination checklist, OCT measurements, spontaneous closure rates and predictors, when to observe and when to operate, vitrectomy with ILM peel or inverted flap, prognosis, counselling, an observe-or-operate decision helper and a 10-question quiz."
+ },
+ {
+  "title": "Blunt Eye Injury of the Retina: Commotio Retinae, Choroidal Rupture and Retinal Dialysis (with Quiz)",
+  "url": "commotio-retinae-choroidal-rupture-retinal-dialysis.html",
+  "desc": "Posterior segment injuries after a blunt blow: commotio retinae and Berlin oedema on OCT, direct and indirect choroidal rupture and late CNV, retinal dialysis and vitreous base avulsion, sclopetaria and other injuries, the examination and follow-up plan, and an 8-question quiz."
+ },
+ {
+  "title": "Traumatic Cataract and Lens Subluxation: Signs, Timing of Surgery, Zonular Support and IOL Choice (with Quiz)",
+  "url": "traumatic-cataract-lens-subluxation.html",
+  "desc": "Traumatic cataract and subluxated or dislocated lenses: Vossius ring and rosette cataract, signs of zonular damage, Marfan and homocystinuria look-alikes, when to operate, CTR, segments and hooks, IOL choice without capsule support, children and amblyopia, and an 8-question quiz."
+ },
+ {
+  "title": "Angle Recession Glaucoma: Gonioscopy, Risk After Eye Injury, Follow-up and Treatment (with Quiz)",
+  "url": "angle-recession-glaucoma.html",
+  "desc": "Angle recession after blunt eye injury: what tears, gonioscopy signs compared with cyclodialysis and iridodialysis, glaucoma risk and the 180-degree rule, fellow-eye risk, lifelong follow-up, drops to use and avoid, SLT, trabeculectomy with MMC and tubes, and an 8-question quiz."
+ },
+ {
+  "title": "Laser Pointer and Solar Retinopathy: Light Injuries of the Macula, OCT Signs, Look-alikes and Prevention (with Quiz)",
+  "url": "laser-pointer-solar-retinopathy.html",
+  "desc": "Light injuries of the macula: laser pointer burns (laser classes, green lasers, children), solar and eclipse retinopathy, welding arc and operating microscope injury, OCT signs, look-alikes such as MacTel and AMN, management of holes, haemorrhage and CNV, prevention, and a 7-question quiz."
+ },
+ {
+  "title": "Cystoid Macular Oedema After Cataract Surgery (Irvine-Gass): Risk, PREMED Prevention, Diagnosis and Treatment (with Quiz)",
+  "url": "cystoid-macular-oedema-after-cataract-surgery.html",
+  "desc": "Pseudophakic cystoid macular oedema (Irvine-Gass syndrome): timing, risk factors, prevention from the ESCRS PREMED trial for diabetic and non-diabetic eyes, OCT and FFA diagnosis, telling it from diabetic macular oedema, a stepwise treatment ladder and a 7-question quiz."
+ },
+ {
+  "title": "Polypoidal Choroidal Vasculopathy (PCV): Signs, ICG and OCT Criteria, EVEREST II, PLANET and Treatment (with Quiz)",
+  "url": "polypoidal-choroidal-vasculopathy-pcv.html",
+  "desc": "Polypoidal choroidal vasculopathy in Indian and Asian patients: clinical signs, ICG angiography, the 2020 OCT-based criteria without ICG, the pachychoroid link, anti-VEGF treat-and-extend, PDT combination (EVEREST II, PLANET), submacular haemorrhage displacement and a 6-question quiz."
+ },
+ {
+  "title": "Steroid-Induced Glaucoma: Responders, Which Steroids Raise Pressure, Monitoring and Treatment (with Quiz)",
+  "url": "steroid-induced-glaucoma.html",
+  "desc": "Steroid-induced pressure rise and glaucoma: Armaly and Becker responders, high-risk groups including children with VKC, relative risk of drops, injections and implants (triamcinolone, Ozurdex, fluocinolone), a monitoring plan, stopping and switching, SLT, depot excision and surgery, and a 7-question quiz."
+ },
+ {
+  "title": "Toxic Optic Neuropathy: Ethambutol Screening, Methanol Poisoning and Other Drugs (with Quiz)",
+  "url": "toxic-optic-neuropathy-ethambutol-methanol.html",
+  "desc": "Toxic and nutritional optic neuropathy: the common pattern, ethambutol dose and risk, onset, OCT signs and a screening plan for TB patients, methanol poisoning from illicit liquor and its emergency treatment, linezolid, amiodarone, B12 and tobacco-alcohol amblyopia, and a 7-question quiz."
+ },
+ {
+  "title": "Vitreous Haemorrhage: Causes, B-scan Work-up and When to Operate (with Quiz)",
+  "url": "vitreous-haemorrhage-causes-work-up.html",
+  "desc": "Vitreous haemorrhage work-up: causes from diabetic retinopathy and PVD tears to vein occlusion, Eales and Terson syndrome, history and examination, B-scan signs of PVD, tear and detachment, management by situation including DRCR Protocol AB, and a 7-question quiz."
+ },
+ {
+  "title": "Rhino-Orbital-Cerebral Mucormycosis: Signs, Staging, Amphotericin, Debridement and Orbital Exenteration Decisions (with Quiz)",
+  "url": "rhino-orbital-cerebral-mucormycosis.html",
+  "desc": "Rhino-orbital-cerebral mucormycosis for eye doctors: risk factors (diabetes, steroids), early signs, the Honavar staging, MRI and nasal biopsy, liposomal amphotericin B, surgical debridement, TRAMB and exenteration decisions, differential diagnosis and a 6-question quiz."
+ },
+ {
+  "title": "Neovascular Glaucoma: Causes, Stages, Anti-VEGF, PRP and Surgery (with Quiz)",
+  "url": "neovascular-glaucoma.html",
+  "desc": "Neovascular glaucoma: causes (diabetic retinopathy, vein occlusion, ocular ischaemic syndrome), stages from rubeosis to closed angle, gonioscopy, treating pressure and cause together with anti-VEGF and PRP, tube surgery, cyclophotocoagulation and a 6-question quiz."
+ },
+ {
+  "title": "Malignant Glaucoma (Aqueous Misdirection) and Plateau Iris: The Flat Chamber, Diagnosis and Treatment (with Quiz)",
+  "url": "malignant-glaucoma-plateau-iris.html",
+  "desc": "A practical guide to the shallow or flat anterior chamber after eye surgery, aqueous misdirection (malignant glaucoma) with cycloplegics, YAG hyaloidotomy and vitrectomy-irido-zonulo-hyaloidectomy, plateau iris configuration and syndrome with iridoplasty, and a 6-question quiz."
+ },
+ {
+  "title": "Acute Retinal Necrosis (ARN): Recognition, PCR, Antivirals and Retinal Detachment Risk (with Quiz)",
+  "url": "acute-retinal-necrosis.html",
+  "desc": "Acute retinal necrosis: American Uveitis Society criteria, peripheral necrotising retinitis with vasculitis, differential diagnosis (CMV, PORN, toxoplasma, syphilis), aqueous PCR, intravenous or oral antivirals with intravitreal ganciclovir or foscarnet, prophylactic laser debate, detachment risk and a 6-question quiz."
+ },
+ {
+  "title": "Macular Telangiectasia Type 2 (MacTel): OCT Signs, Staging, Look-alikes and Treatment (with Quiz)",
+  "url": "macular-telangiectasia-type-2.html",
+  "desc": "Macular telangiectasia type 2 for clinicians: types of MacTel, greying of the temporal parafovea, crystals, right-angle venules, OCT cavities and ellipsoid loss, blue-light reflectance, neovascular stage, telling it from diabetic and vein occlusion changes, the revakinagene taroretcel implant and a 6-question quiz."
+ },
+ {
+  "title": "Intraoperative Floppy Iris Syndrome (IFIS) and Tamsulosin: Prediction, Prevention and Surgical Steps (with Quiz)",
+  "url": "intraoperative-floppy-iris-syndrome-tamsulosin.html",
+  "desc": "Intraoperative floppy iris syndrome in cataract surgery: tamsulosin and other alpha-blockers, why stopping does not help, grading, preoperative planning, intracameral phenylephrine and epinephrine, viscoelastic strategy, low-flow settings, iris hooks and rings, and a 6-question quiz."
+ },
+ {
+  "title": "Suprachoroidal Haemorrhage in Eye Surgery: Risk Factors, What to Do on the Table, and Drainage (with Quiz)",
+  "url": "suprachoroidal-haemorrhage-eye-surgery.html",
+  "desc": "Expulsive and delayed suprachoroidal haemorrhage in cataract, glaucoma and vitreoretinal surgery: risk factors, prevention, recognising it on the table, immediate closure, pressure control, B-scan follow-up, timing of drainage and vitrectomy, and a 6-question quiz."
+ },
+ {
+  "title": "TASS vs Endophthalmitis After Cataract Surgery: How to Tell Them Apart and What to Do (with Quiz)",
+  "url": "tass-vs-endophthalmitis.html",
+  "desc": "Toxic anterior segment syndrome versus infective endophthalmitis after cataract surgery: timing, limbus-to-limbus corneal oedema, pain, vitreous involvement, causes of TASS in instrument cleaning and intracameral drugs, treatment, a cluster investigation checklist and a 6-question quiz."
+ },
+ {
+  "title": "Adenoviral Conjunctivitis and Epidemic Keratoconjunctivitis (EKC): Signs, Infection Control and Treatment (with Quiz)",
+  "url": "adenoviral-conjunctivitis-ekc.html",
+  "desc": "Adenoviral conjunctivitis and epidemic keratoconjunctivitis: syndromes, follicles and preauricular nodes, pseudomembranes, subepithelial infiltrates, differential diagnosis, supportive care, when to use povidone-iodine and steroid, clinic infection control and a 6-question quiz."
+ },
+ {
+  "title": "Transient Vision Loss and Amaurosis Fugax: History, Causes and Urgent Stroke Work-up (with Quiz)",
+  "url": "transient-vision-loss-amaurosis-fugax.html",
+  "desc": "Transient monocular and binocular vision loss: the history that sorts the causes, amaurosis fugax as a TIA, giant cell arteritis, papilloedema obscurations, ocular causes, urgent stroke work-up with carotid imaging, and a 6-question quiz."
+ },
+ {
+  "title": "Coats Disease: Signs, Shields Staging, Imaging and Treatment (with Quiz)",
+  "url": "coats-disease.html",
+  "desc": "Coats disease in children and young adults: telangiectasia, light-bulb aneurysms and exudation, Shields staging, telling it from retinoblastoma, widefield angiography, laser, cryotherapy, anti-VEGF and surgery, and a 5-question quiz."
+ },
+ {
+  "title": "X-Linked Retinoschisis: Foveal Schisis, ERG, RS1 Gene and Management (with Quiz)",
+  "url": "x-linked-retinoschisis.html",
+  "desc": "X-linked retinoschisis in boys: spoke-wheel foveal schisis on OCT, peripheral schisis, the electronegative ERG, RS1 genetics, differential diagnosis, carbonic anhydrase inhibitors, amblyopia care, managing vitreous haemorrhage and detachment, and a 5-question quiz."
+ },
+ {
+  "title": "Lamellar Macular Hole, Pseudohole and Vitreomacular Traction: OCT Definitions and Management (with Quiz)",
+  "url": "lamellar-macular-hole-vitreomacular-traction.html",
+  "desc": "OCT definitions from the International Vitreomacular Traction Study and the 2020 lamellar hole consensus: vitreomacular adhesion and traction, lamellar macular hole, epiretinal membrane foveoschisis and pseudohole, observation, pneumatic vitreolysis and vitrectomy, and a 5-question quiz."
+ },
+ {
+  "title": "Pachychoroid Spectrum: Pachyvessels, CSCR, Pachychoroid Neovasculopathy and PCV (with Quiz)",
+  "url": "pachychoroid-spectrum.html",
+  "desc": "The pachychoroid spectrum explained: thick choroid and pachyvessels on OCT and ICG, pachychoroid pigment epitheliopathy, central serous chorioretinopathy, pachychoroid neovasculopathy and PCV, telling it from AMD, and a 5-question quiz."
+ },
+ {
+  "title": "Giant Retinal Tear: Risk Factors, Vitrectomy with PFCL, Tamponade and the Fellow Eye (with Quiz)",
+  "url": "giant-retinal-tear.html",
+  "desc": "Giant retinal tears of 90 degrees or more: risk factors (high myopia, Stickler syndrome, trauma), signs, vitrectomy with perfluorocarbon liquid, lens management, silicone oil or gas, PVR risk, prophylaxis for the fellow eye and a 5-question quiz."
+ },
+ {
+  "title": "Retinal Vasculitis Work-up: Signs, Infectious and Non-infectious Causes, Tests and Treatment (with Quiz)",
+  "url": "retinal-vasculitis-work-up.html",
+  "desc": "A stepwise approach to retinal vasculitis: sheathing and leakage on widefield FFA, occlusive and non-occlusive patterns, tuberculosis, syphilis, Behçet, sarcoidosis and Eales disease, targeted tests, steroids, immunosuppression, laser for ischaemia and a 5-question quiz."
+ },
+ {
+  "title": "PAMM and Acute Macular Neuroretinopathy (AMN): OCT Signs, Causes and Work-up (with Quiz)",
+  "url": "pamm-acute-macular-neuroretinopathy.html",
+  "desc": "Paracentral acute middle maculopathy and acute macular neuroretinopathy: OCT bands in the middle and outer retina, en face patterns, links with vein and artery occlusion, sickle cell, viral illness and vasopressors, systemic work-up and a 5-question quiz."
+ },
+ {
+  "title": "Radiation Retinopathy: Signs, Risk Factors, Anti-VEGF and Steroid Treatment (with Quiz)",
+  "url": "radiation-retinopathy.html",
+  "desc": "Radiation retinopathy and optic neuropathy after plaque brachytherapy, proton beam or head and neck radiotherapy: timing, dose and risk factors, signs, OCT angiography, anti-VEGF, steroid implants, laser and a 5-question quiz."
+ },
+ {
+  "title": "Retinal Arterial Macroaneurysm: Multilevel Haemorrhage, Exudation, Tests and Treatment (with Quiz)",
+  "url": "retinal-arterial-macroaneurysm.html",
+  "desc": "Retinal arterial macroaneurysm in older hypertensive patients: the hourglass multilevel haemorrhage, exudative and haemorrhagic forms, FFA and ICG, look-alikes such as melanoma and PCV, observation, laser, anti-VEGF and displacement of submacular blood, and a 5-question quiz."
+ },
+ {
+  "title": "Silicone Oil in the Eye: Types, Complications, Removal and Refraction (with Quiz)",
+  "url": "silicone-oil-complications-removal.html",
+  "desc": "Silicone oil tamponade for retinal surgeons and general ophthalmologists: 1000 and 5000 centistoke and heavy oils, emulsification, raised pressure, keratopathy, cataract, unexplained vision loss, timing and technique of removal, refraction and biometry with oil, and a 5-question quiz."
+ },
+ {
+  "title": "Endogenous Endophthalmitis: Candida, Klebsiella, Source Search and Treatment (with Quiz)",
+  "url": "endogenous-endophthalmitis.html",
+  "desc": "Endogenous bacterial and fungal endophthalmitis: settings (lines, diabetes, liver abscess, drug use), Candida and Klebsiella, signs, blood cultures and source search, systemic antifungals, intravitreal doses, early vitrectomy and a 5-question quiz."
+ },
+ {
+  "title": "ICE Syndrome (Iridocorneal Endothelial Syndrome): Variants, Specular Microscopy, Glaucoma and Corneal Oedema (with Quiz)",
+  "url": "iridocorneal-endothelial-ice-syndrome.html",
+  "desc": "Iridocorneal endothelial syndrome: essential iris atrophy, Chandler and Cogan-Reese variants, hammered-silver endothelium, ICE cells on specular microscopy, high peripheral anterior synechiae, differential diagnosis, tube surgery and endothelial keratoplasty, and a 5-question quiz."
+ },
+ {
+  "title": "Juvenile Open-Angle Glaucoma (JOAG): Myocilin, Diagnosis in Young Myopes and Treatment (with Quiz)",
+  "url": "juvenile-open-angle-glaucoma.html",
+  "desc": "Juvenile open-angle glaucoma from 3 to 40 years: MYOC genetics and family screening, comparison with primary congenital glaucoma, work-up in myopic eyes, medical treatment, trabeculectomy with mitomycin C, angle surgery and tubes, and a 5-question quiz."
+ },
+ {
+  "title": "Uveitic Glaucoma: Mechanisms, Herpetic and Posner-Schlossman Uveitis, Drops and Surgery (with Quiz)",
+  "url": "uveitic-glaucoma.html",
+  "desc": "Raised pressure and glaucoma in uveitis: open- and closed-angle mechanisms, iris bombé, steroid response, herpetic uveitis, Posner-Schlossman syndrome, Fuchs uveitis and JIA, which drops to use and avoid, timing of surgery and tubes, and a 5-question quiz."
+ },
+ {
+  "title": "Ghost Cell Glaucoma and Other Glaucomas from Blood in the Eye (with Quiz)",
+  "url": "ghost-cell-glaucoma.html",
+  "desc": "Ghost cell glaucoma after vitreous haemorrhage: what ghost cells are, timing, khaki cells and pseudohypopyon, comparison with hyphaema-related, haemolytic and haemosiderotic glaucoma, medical treatment, anterior chamber washout and vitrectomy, and a 5-question quiz."
+ },
+ {
+  "title": "Mooren Ulcer and Peripheral Ulcerative Keratitis: Work-up, Conjunctival Resection and Immunosuppression (with Quiz)",
+  "url": "mooren-ulcer-peripheral-ulcerative-keratitis.html",
+  "desc": "Mooren ulcer as a diagnosis of exclusion among peripheral ulcerative keratitis: clinical types, systemic vasculitis work-up, look-alikes such as Terrien degeneration and marginal keratitis, the treatment ladder from steroid to conjunctival resection and immunosuppression, perforation care and a 5-question quiz."
+ },
+ {
+  "title": "Band Keratopathy: Causes, Systemic Work-up and EDTA Chelation Step by Step (with Quiz)",
+  "url": "band-keratopathy-edta-chelation.html",
+  "desc": "Calcific band keratopathy: ocular causes (JIA uveitis, phthisis, silicone oil), systemic causes (hypercalcaemia, kidney disease), when to check calcium and phosphate, disodium EDTA chelation steps, aftercare, PTK and recurrence, and a 5-question quiz."
+ },
+ {
+  "title": "Limbal Stem Cell Deficiency: Signs, Staging and SLET, CLAU and Allograft Treatment (with Quiz)",
+  "url": "limbal-stem-cell-deficiency-slet.html",
+  "desc": "Limbal stem cell deficiency for clinicians: causes (chemical burns, SJS, aniridia, contact lenses), slit-lamp signs, impression cytology, partial versus total and unilateral versus bilateral disease, simple limbal epithelial transplantation (SLET), CLAU, CLET and allografts, and a 5-question quiz."
+ },
+ {
+  "title": "Demodex Blepharitis: Cylindrical Dandruff, Diagnosis and Treatment with Tea Tree Oil, Ivermectin and Lotilaner (with Quiz)",
+  "url": "demodex-blepharitis.html",
+  "desc": "Demodex blepharitis in the eye clinic: the two mite species, cylindrical dandruff, lash sampling, links with chalazia, rosacea and dry eye, lid hygiene, tea tree oil, ivermectin, lotilaner 0.25%, how long to treat, and a 5-question quiz."
+ },
+ {
+  "title": "Exposure Keratopathy and Lagophthalmos: Facial Palsy, ICU Eye Care, Tarsorrhaphy and Gold Weights (with Quiz)",
+  "url": "exposure-keratopathy-lagophthalmos.html",
+  "desc": "Exposure keratopathy from facial palsy, proptosis, lid scarring and sedation: measuring lagophthalmos, Bell phenomenon and corneal sensation, the treatment ladder from lubricants and taping to botulinum ptosis, tarsorrhaphy and gold weights, ICU eye care and a 5-question quiz."
+ },
+ {
+  "title": "Bullous Keratopathy (Pseudophakic and Fuchs): Risk Factors, Medical Care and Endothelial Keratoplasty (with Quiz)",
+  "url": "bullous-keratopathy-pseudophakic.html",
+  "desc": "Pseudophakic bullous keratopathy and endothelial failure: cell-count thresholds, risk factors before, during and after cataract surgery, hypertonic saline and bandage lenses, DMEK and DSAEK, newer endothelial therapies, comfort options for blind painful eyes, and a 5-question quiz."
+ },
+ {
+  "title": "Contact Lens Keratitis: Pseudomonas, Acanthamoeba, First-Visit Steps and Prevention (with Quiz)",
+  "url": "contact-lens-keratitis.html",
+  "desc": "Microbial keratitis in contact lens wearers: risk factors (overnight wear, water exposure, case hygiene), organisms, culturing the ulcer, lens and case, first-line antibiotics, steroid evidence from SCUT, why not to patch, prevention advice and a 5-question quiz."
+ },
+ {
+  "title": "Dropped Nucleus After Cataract Surgery: What to Do on the Table, IOL Choice and Vitrectomy Timing (with Quiz)",
+  "url": "dropped-nucleus-after-cataract-surgery.html",
+  "desc": "Posteriorly dislocated lens fragments: first steps when the nucleus drops, why not to chase, anterior vitrectomy and IOL options, when and how vitreoretinal surgery is done with fragmatome and perfluorocarbon liquid, aftercare and a 5-question quiz."
+ },
+ {
+  "title": "UGH Syndrome (Uveitis-Glaucoma-Hyphaema): IOL Chafing, UBM and IOL Exchange (with Quiz)",
+  "url": "ugh-syndrome-uveitis-glaucoma-hyphaema.html",
+  "desc": "Uveitis-glaucoma-hyphaema syndrome after cataract surgery: sulcus single-piece IOLs and other causes, intermittent blur and microhyphaema, transillumination defects, UBM and AS-OCT, prevention, medical stopgaps and IOL repositioning or exchange, and a 5-question quiz."
+ },
+ {
+  "title": "Descemet Membrane Detachment After Cataract Surgery: AS-OCT Diagnosis and Descemetopexy (with Quiz)",
+  "url": "descemet-membrane-detachment-descemetopexy.html",
+  "desc": "Descemet membrane detachment after cataract surgery: causes at the incision, describing planar and scrolled detachments on AS-OCT, when to observe, descemetopexy with air, SF6 or C3F8 step by step, pupil block risk, endothelial keratoplasty when it fails, and a 5-question quiz."
+ },
+ {
+  "title": "Capsular Block Syndrome: Intraoperative, Early and Late Forms, Myopic Shift and YAG Treatment (with Quiz)",
+  "url": "capsular-block-syndrome.html",
+  "desc": "Capsular block syndrome in cataract surgery: the intraoperative hydrodissection form, early postoperative myopic shift from trapped viscoelastic, late liquefied after-cataract, diagnosis with AS-OCT, the differential of a shallow chamber, YAG treatment and a 5-question quiz."
+ },
+ {
+  "title": "IOL Opacification: Calcification of Hydrophilic Lenses, Glistenings and IOL Exchange (with Quiz)",
+  "url": "iol-opacification-calcification.html",
+  "desc": "Opacification of the intraocular lens itself: primary and secondary calcification of hydrophilic acrylic IOLs after air or gas, glistenings and nanoglistenings in hydrophobic acrylic, silicone oil on silicone lenses, telling it from PCO, IOL choice before keratoplasty or vitrectomy, exchange and a 5-question quiz."
+ },
+ {
+  "title": "Carotid-Cavernous Fistula: Direct and Dural Types, Red Eye Clues, Imaging and Endovascular Treatment (with Quiz)",
+  "url": "carotid-cavernous-fistula.html",
+  "desc": "Carotid-cavernous fistula for eye doctors: Barrow types, direct traumatic versus spontaneous dural fistulas, corkscrew episcleral vessels, raised pressure and blood in Schlemm canal, sixth nerve palsy, CT and catheter angiography, endovascular closure and a 5-question quiz."
+ },
+ {
+  "title": "Migraine Visual Aura and the Eye Clinic: Telling It from TIA, Retinal Migraine and Red Flags (with Quiz)",
+  "url": "migraine-visual-aura-eye.html",
+  "desc": "Migraine aura in the eye clinic: fortification spectra and scintillating scotoma, why it affects both eyes, aura without headache in older adults, retinal migraine, comparison with TIA, amaurosis and ocular causes, examination, red flags and a 5-question quiz."
+ },
+ {
+  "title": "Cerebral (Cortical) Visual Impairment in Children: Causes, Behaviours, Assessment and Support (with Quiz)",
+  "url": "cortical-visual-impairment-children.html",
+  "desc": "Cerebral visual impairment in children: causes around birth and later, typical visual behaviours (movement, colour, clutter, lower field), assessment with refraction, functional vision, VEP and MRI, practical support at home and school, and a 5-question quiz."
+ },
+ {
+  "title": "Orbital Tumours in Adults and Children: Clues by Age, Imaging and When to Biopsy (with Quiz)",
+  "url": "orbital-tumours-adults-children.html",
+  "desc": "Orbital tumours by age: dermoid, infantile haemangioma, rhabdomyosarcoma, optic nerve glioma and neuroblastoma in children; cavernous venous malformation, lymphoma, meningioma, metastases and lacrimal gland tumours in adults; examination, CT and MRI, biopsy rules and a 5-question quiz."
+ },
+ {
+  "title": "Post-Traumatic Endophthalmitis: Risk Factors, Bacillus, Prophylaxis and Treatment After Open Globe Injury (with Quiz)",
+  "url": "post-traumatic-endophthalmitis.html",
+  "desc": "Endophthalmitis after open globe injury: risk factors (IOFB, rural injury, delayed repair, lens breach), Bacillus cereus and fungi, prevention with early repair, systemic fluoroquinolones and intravitreal antibiotics, treatment with early vitrectomy and a 5-question quiz."
+ },
+ {
+  "title": "Retinal Haemorrhages in Abusive Head Trauma: Patterns, Differential Diagnosis and Documentation (with Quiz)",
+  "url": "abusive-head-trauma-retinal-haemorrhages.html",
+  "desc": "Retinal findings in abusive head trauma in infants: patterns strongly linked to abuse, haemorrhagic macular retinoschisis, birth haemorrhages and other mimics, dilated examination and photographic documentation, working with the child protection team, and a 5-question quiz."
+ },
+ {
+  "title": "Dengue and the Eye: Maculopathy, Foveolitis, Haemorrhages and Other Tropical Fevers (with Quiz)",
+  "url": "dengue-and-the-eye.html",
+  "desc": "Eye involvement in dengue: timing with thrombocytopenia, subconjunctival and retinal haemorrhages, macular oedema and foveolitis on OCT, uveitis and optic neuropathy, when steroids are used, eye signs of chikungunya, malaria, leptospirosis and scrub typhus, and a 5-question quiz."
+ },
+ {
+  "title": "HLA-B27 Acute Anterior Uveitis: Signs, Spondyloarthritis Link, Treatment and Preventing Flares (with Quiz)",
+  "url": "hla-b27-acute-anterior-uveitis.html",
+  "desc": "HLA-B27-associated acute anterior uveitis: alternating painful attacks, fibrin and hypopyon, links with ankylosing spondylitis, reactive arthritis, psoriasis and IBD, intensive topical treatment, subconjunctival steroid, complications, rheumatology referral and anti-TNF therapy, and a 5-question quiz."
  }
 ]
