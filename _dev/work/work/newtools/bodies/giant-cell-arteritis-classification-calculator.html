@@ -1,0 +1,40 @@
+<p class="lead">Giant cell arteritis (GCA) can blind both eyes within days, so the eye doctor is often the first to act. This calculator scores the 2022 American College of Rheumatology and EULAR classification criteria from your history, examination, blood tests and imaging, and lists the urgent next steps. Tick what applies; the score updates at once.</p>
+<div class="dr-tool dr-note">
+<div class="cx-chk" style="margin-bottom:8px"><input type="checkbox" id="gAge" checked><label for="gAge"><b>Entry criterion:</b> age 50 years or more at diagnosis</label></div>
+<fieldset class="cx-fs"><legend>Clinical</legend>
+<div class="cx-chk"><input type="checkbox" id="g1" data-p="2"><label for="g1">Morning stiffness in shoulders or neck (+2)</label></div>
+<div class="cx-chk"><input type="checkbox" id="g2" data-p="3"><label for="g2">Sudden loss of vision (+3)</label></div>
+<div class="cx-chk"><input type="checkbox" id="g3" data-p="2"><label for="g3">Jaw or tongue claudication (+2)</label></div>
+<div class="cx-chk"><input type="checkbox" id="g4" data-p="2"><label for="g4">New temporal headache (+2)</label></div>
+<div class="cx-chk"><input type="checkbox" id="g5" data-p="2"><label for="g5">Scalp tenderness (+2)</label></div>
+<div class="cx-chk"><input type="checkbox" id="g6" data-p="2"><label for="g6">Abnormal temporal artery: absent or weak pulse, tender or hard, cord-like artery (+2)</label></div>
+</fieldset>
+<fieldset class="cx-fs"><legend>Laboratory, imaging and biopsy</legend>
+<div class="cx-grid"><div><label for="gEsr">Highest ESR (mm/h)</label><input id="gEsr" type="number" min="0" placeholder="e.g. 70"></div><div><label for="gCrp">Highest CRP (mg/L)</label><input id="gCrp" type="number" min="0" step="0.1" placeholder="e.g. 25"></div></div>
+<p class="cx-small" style="margin:4px 0">ESR 50 mm/h or more, or CRP 10 mg/L or more, scores +3 (counted once). CRP in mg/dL? Multiply by 10.</p>
+<div class="cx-chk"><input type="checkbox" id="g7" data-p="5"><label for="g7">Positive temporal artery biopsy, or halo sign on temporal artery ultrasound (+5)</label></div>
+<div class="cx-chk"><input type="checkbox" id="g8" data-p="2"><label for="g8">Bilateral axillary artery involvement on imaging (+2)</label></div>
+<div class="cx-chk"><input type="checkbox" id="g9" data-p="2"><label for="g9">FDG-PET activity throughout the aorta (+2)</label></div>
+</fieldset>
+<div id="gOut" aria-live="polite"></div>
+</div>
+<script>(function(){function $(i){return document.getElementById(i);}var ids=['gAge','g1','g2','g3','g4','g5','g6','g7','g8','g9','gEsr','gCrp'];
+function calc(){var s=0;for(var k=1;k<=9;k++){var e=$('g'+k);if(e.checked)s+=+e.getAttribute('data-p');}
+ var esr=parseFloat($('gEsr').value),crp=parseFloat($('gCrp').value),lab=(esr>=50)||(crp>=10);if(lab)s+=3;
+ var vis=$('g2').checked,h;
+ if(!$('gAge').checked){h='<p class="cx-score cx-mid">Entry criterion not met</p><p>The 2022 criteria apply only from age 50. GCA under 50 is very rare: look hard for another cause (for example, other vasculitis, infection, or non-arteritic disease).</p>';}
+ else{var ok=s>=6;h='<p class="cx-score">Score '+s+' / 25 &rarr; <span class="'+(ok?'cx-bad':'cx-mid')+'">'+(ok?'Meets the classification threshold for GCA (6 or more)':'Below the classification threshold (needs 6)')+'</span></p>';
+  h+=ok?'<p>Treat as GCA unless another diagnosis is clearly better. Start steroids now if not already started, and confirm with biopsy or ultrasound.</p>':'<p>A score under 6 does <b>not</b> rule out GCA. These are classification criteria for research, tested on patients already diagnosed by specialists. If you still suspect GCA clinically, treat first and confirm.</p>';
+  h+='<div class="dr-note" style="margin:8px 0 0"><p class="mb-1"><b>Next steps (BSR 2020 guideline):</b></p><ul style="margin:0">'+(vis?'<li class="cx-bad">Visual loss or amaurosis fugax: give IV methylprednisolone 500 mg to 1 g daily for up to 3 days, then oral prednisolone. Same-day admission or physician review.</li>':'<li>No visual symptoms: start oral prednisolone 40 to 60 mg daily on the same day (60 mg is usual with jaw claudication).</li>')+'<li>Do not wait for the biopsy to start steroids. Temporal artery ultrasound within 1 week, or biopsy (at least 1 cm of artery) within 2 weeks of starting steroids.</li><li>Check the other eye, the optic discs (chalky pale swelling, AAION), visual fields and look for cilioretinal artery or central retinal artery occlusion.</li><li>Start bone protection, check blood sugar and BP, consider gastric protection, and refer to rheumatology for steroid-sparing treatment (for example tocilizumab) if relapses occur.</li></ul></div>';}
+ $('gOut').innerHTML=h;}
+ids.forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc);});calc();})();</script>
+
+<h2 class="mt-4">Why the eye doctor needs this score</h2>
+<p>Patients with GCA often reach the eye clinic first with transient blur, double vision or sudden loss of vision from arteritic anterior ischaemic optic neuropathy (AAION). The second eye can be lost within days if steroids are delayed. The score helps you document the reasons for urgent treatment and helps the physician decide on long-term care.</p>
+<h3 class="mt-4" style="color: var(--brand-accent);">Classification is not diagnosis</h3>
+<ul>
+<li>The 2022 ACR/EULAR criteria were built to make research groups uniform (sensitivity about 87%, specificity about 95% in the validation set). They assume you have already excluded mimics such as non-arteritic ischaemic optic neuropathy, other vasculitis, infection and cancer.</li>
+<li>A normal ESR or CRP occurs in a small number of true GCA cases. A negative biopsy does not exclude GCA, because the artery can be involved in skip areas.</li>
+<li>Occult GCA can cause visual loss with no headache or systemic symptoms. Think of it in any patient over 50 with AAION, central retinal artery occlusion or new double vision.</li>
+</ul>
+<p>Read more in <a href="gca.html">giant cell arteritis: the emergency you can't miss</a>, compare the optic neuropathies in <a href="optic-neuritis-vs-naion-vs-aaion.html">optic neuritis vs NAION vs AAION</a>, and see the trials in <a href="landmark-trials-neuro-ophthalmology.html">landmark trials in neuro-ophthalmology</a>.</p>

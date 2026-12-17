@@ -1,0 +1,40 @@
+<p class="lead">Should this patient with ocular hypertension start drops? The pooled Ocular Hypertension Treatment Study and European Glaucoma Prevention Study (OHTS&ndash;EGPS) model estimates the 5-year risk of developing primary open-angle glaucoma from five baseline findings. This page uses the published points version of that model, so you can see which factor drives the risk.</p>
+<div class="dr-tool dr-note">
+<p class="cx-small" style="margin:0 0 8px">Enter <b>untreated</b> values. Use the <b>average of the right and left eyes</b> for IOP, CCT, cup-disc ratio and PSD, as the model was built that way.</p>
+<div class="cx-grid"><div><label for="hAge">Age (years)</label><input id="hAge" type="number" min="18" max="100" value="58"></div><div><label for="hIop">Untreated IOP (mmHg)</label><input id="hIop" type="number" step="0.5" value="25"></div><div><label for="hCct">Central corneal thickness (µm)</label><input id="hCct" type="number" step="1" value="545"></div><div><label for="hCd">Vertical cup-disc ratio</label><input id="hCd" type="number" step="0.05" min="0" max="1" value="0.45"></div>
+<div><label for="hFm">Perimeter</label><select id="hFm"><option value="h">Humphrey: PSD (dB)</option><option value="o">Octopus: loss variance (dB²)</option></select></div><div><label for="hPsd" id="hPsdL">Pattern standard deviation (dB)</label><input id="hPsd" type="number" step="0.05" value="1.9"></div></div>
+<div id="hOut" aria-live="polite" style="margin-top:10px"></div></div>
+<script>(function(){function $(i){return document.getElementById(i);}function n(i){var v=parseFloat($(i).value);return isNaN(v)?null:v;}
+function up(v,c){var p=0;for(var i=0;i<c.length;i++){if(v>=c[i])p=i+1;}return p;}
+function calc(){var a=n('hAge'),i=n('hIop'),c=n('hCct'),d=n('hCd'),s=n('hPsd'),oc=$('hFm').value==='o';
+ $('hPsdL').textContent=oc?'Octopus loss variance (dB²)':'Pattern standard deviation (dB)';
+ if([a,i,c,d,s].some(function(x){return x===null;})){$('hOut').innerHTML='Fill in all five values.';return;}
+ var pa=up(a,[45,55,65,75]),pi=up(i,[22,24,26,28]),pc=c>600?0:c>575?1:c>550?2:c>525?3:4,pd=up(d,[0.3,0.4,0.5,0.6]),ps=up(s,oc?[3.24,4.0,5.76,7.84]:[1.8,2.0,2.4,2.8]),t=pa+pi+pc+pd+ps;
+ var risk=t<=6?'4% or less':t<=8?'about 10%':t<=10?'about 15%':t<=12?'about 20%':'33% or more',cls=t<=6?'cx-ok':t<=10?'cx-mid':'cx-bad';
+ var r=function(a,b,p){return '<tr><th>'+a+'</th><td>'+b+'</td><td style="text-align:center"><b>'+p+'</b></td></tr>';};
+ var h='<div class="cx-scroll"><table class="cx-res cx-wide"><tr><th>Factor</th><th>Value</th><th>Points</th></tr>'+r('Age',a+' years',pa)+r('IOP',i+' mmHg',pi)+r('CCT',c+' µm',pc)+r('Vertical C/D',d,pd)+r(oc?'Loss variance':'PSD',s+(oc?' dB²':' dB'),ps)+'<tr><th>Total</th><td></td><td style="text-align:center"><b>'+t+' / 20</b></td></tr></table></div>';
+ h+='<p class="cx-score">Estimated 5-year risk of POAG without treatment: <span class="'+cls+'">'+risk+'</span></p>';
+ var adv=t<=6?'Low risk: most clinicians would monitor without treatment, with a disc, OCT and field review every 12 to 24 months.':t<=10?'Intermediate risk: discuss the pros and cons of treatment. Weigh life expectancy, the other eye, family history, how reliably the patient can follow up and their own wishes. If not treating, review every 6 to 12 months.':'High risk: treatment is usually offered (drops or selective laser trabeculoplasty), aiming for about a 20% IOP reduction, as in OHTS.';
+ var big=[[pa,'age'],[pi,'IOP'],[pc,'thin cornea'],[pd,'cup-disc ratio'],[ps,'field index']].filter(function(x){return x[0]>=3;}).map(function(x){return x[1];});
+ h+='<p style="margin:0">'+adv+'</p>'+(big.length?'<p class="cx-small" style="margin:6px 0 0">Biggest contributors here: '+big.join(', ')+'.</p>':'');
+ $('hOut').innerHTML=h;}
+['hAge','hIop','hCct','hCd','hFm','hPsd'].forEach(function(x){$(x).addEventListener('input',calc);$(x).addEventListener('change',calc);});calc();})();</script>
+
+<h2 class="mt-4">How the points work</h2>
+<div class="cx-scroll"><table class="cx-res cx-wide"><tr><th>Points</th><th>Age (years)</th><th>IOP (mmHg)</th><th>CCT (µm)</th><th>Vertical C/D</th><th>Humphrey PSD (dB)</th></tr>
+<tr><td>0</td><td>under 45</td><td>under 22</td><td>over 600</td><td>under 0.3</td><td>under 1.8</td></tr>
+<tr><td>1</td><td>45 to 54</td><td>22 to under 24</td><td>576 to 600</td><td>0.3 to under 0.4</td><td>1.8 to under 2.0</td></tr>
+<tr><td>2</td><td>55 to 64</td><td>24 to under 26</td><td>551 to 575</td><td>0.4 to under 0.5</td><td>2.0 to under 2.4</td></tr>
+<tr><td>3</td><td>65 to 74</td><td>26 to under 28</td><td>526 to 550</td><td>0.5 to under 0.6</td><td>2.4 to under 2.8</td></tr>
+<tr><td>4</td><td>75 or more</td><td>28 or more</td><td>525 or less</td><td>0.6 or more</td><td>2.8 or more</td></tr></table></div>
+<p style="margin-top:8px">Total 0&ndash;6: 4% or less over 5 years; 7&ndash;8: about 10%; 9&ndash;10: about 15%; 11&ndash;12: about 20%; 13 or more: 33% or more. Octopus users score loss variance instead of PSD (cut-offs 3.24, 4.0, 5.76 and 7.84 dB²).</p>
+
+<h2 class="mt-4">Before you trust the number</h2>
+<ul>
+<li><b>Who it fits:</b> adults with ocular hypertension (untreated IOP roughly 22 to 32 mmHg), open angles on gonioscopy, normal discs and normal, reliable fields. It does not apply to established glaucoma, angle closure, pigment dispersion or pseudoexfoliation, which carry higher risk of their own.</li>
+<li><b>Who was studied:</b> mainly white and African-American participants in OHTS and European participants in EGPS. South Asian patients were not studied separately, so treat the result as a guide, not a precise figure.</li>
+<li><b>Not in the model but still important:</b> family history of glaucoma, disc haemorrhage, myopia, a thin or abnormal RNFL on OCT, a single-eye patient, poor access to follow-up, and life expectancy. A disc haemorrhage during follow-up was a strong extra risk factor in OHTS (several times higher risk).</li>
+<li><b>Measure well:</b> repeat IOP on more than one visit, take CCT from both eyes, and use a reliable baseline field (the first field is often not reliable: repeat it).</li>
+<li><b>What treatment achieved:</b> in OHTS, lowering IOP by about 20% cut the 5-year glaucoma rate from about 9.5% to 4.4%.</li>
+</ul>
+<div class="dr-note"><p class="mb-0">Decided to treat? Set the goal with the <a href="glaucoma-target-iop-calculator.html">glaucoma target IOP calculator</a>, then pick drops from the <a href="glaucoma-medications-chart.html">glaucoma medications chart</a>. For the background, read <a href="poag-ocular-hypertension.html">POAG and ocular hypertension</a> and <a href="cct-and-iop.html">CCT and IOP</a>.</p></div>

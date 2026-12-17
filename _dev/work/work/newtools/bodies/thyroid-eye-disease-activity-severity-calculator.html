@@ -1,0 +1,79 @@
+<p class="lead">Every thyroid eye disease (TED) visit asks two questions: is it <b>active</b>, and how <b>severe</b> is it? The answers decide between watching, steroids or other immunosuppression, and surgery. Tick the findings below to get the Clinical Activity Score (CAS), the EUGOGO severity grade and the usual next step, with a line you can copy into the notes.</p>
+<div class="dr-tool dr-note">
+<div class="cx-tabs" role="tablist"><button type="button" class="on" data-v="7" id="tCas7">First visit (CAS out of 7)</button><button type="button" data-v="10" id="tCas10">Follow-up (CAS out of 10)</button></div>
+<fieldset class="cx-fs"><legend>Activity: Clinical Activity Score</legend>
+<div class="cx-chk"><input type="checkbox" class="tc"  id="c1"><label for="c1">Spontaneous pain behind the eye (orbital pain)</label></div>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c2"><label for="c2">Pain on trying to look up, down or sideways</label></div>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c3"><label for="c3">Redness of the eyelids</label></div>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c4"><label for="c4">Diffuse redness of the conjunctiva (at least one quadrant)</label></div>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c5"><label for="c5">Swelling of the eyelids</label></div>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c6"><label for="c6">Inflammation of the caruncle or plica</label></div>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c7"><label for="c7">Conjunctival oedema (chemosis)</label></div>
+<div id="tFU" class="cx-hide"><p class="cx-small" style="margin:6px 0 2px">Change since the last visit 1 to 3 months ago:</p>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c8"><label for="c8">Proptosis increased by 2 mm or more</label></div>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c9"><label for="c9">Eye movement reduced by 8° or more in any direction</label></div>
+<div class="cx-chk"><input type="checkbox" class="tc" id="c10"><label for="c10">Vision reduced by one Snellen line or more</label></div></div>
+</fieldset>
+<fieldset class="cx-fs"><legend>Severity: EUGOGO</legend>
+<div class="cx-grid"><div><label for="sLid">Upper lid retraction</label><select id="sLid"><option value="0">None</option><option value="1">Under 2 mm</option><option value="2">2 mm or more</option></select></div>
+<div><label for="sSoft">Soft tissue involvement</label><select id="sSoft"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate or severe</option></select></div>
+<div><label for="sDip">Diplopia (Gorman score)</label><select id="sDip"><option value="0">None</option><option value="1">Intermittent: only when tired or on waking</option><option value="2">Inconstant: only at extremes of gaze</option><option value="3">Constant: straight ahead or reading</option></select></div></div>
+<div class="cx-grid" style="margin-top:8px"><div><label for="sHR">Hertel, right eye (mm)</label><input id="sHR" type="number" step="0.5" placeholder="e.g. 21"></div><div><label for="sHL">Hertel, left eye (mm)</label><input id="sHL" type="number" step="0.5" placeholder="e.g. 19"></div><div><label for="sULN">Upper limit of normal you use (mm)</label><input id="sULN" type="number" step="0.5" value="20"></div></div>
+<p class="cx-small" style="margin:4px 0 6px">Normal exophthalmometry values differ with ethnicity, sex and the instrument. Put in the upper limit for your own population; EUGOGO grades proptosis by how far it is above that limit.</p>
+<div class="cx-chk"><input type="checkbox" id="sExpMild"><label for="sExpMild">Corneal exposure that settles with lubricants</label></div>
+<p class="cx-small" style="margin:6px 0 2px"><b>Sight-threatening signs</b> (any one makes it urgent):</p>
+<div class="cx-chk"><input type="checkbox" class="st" id="d1"><label for="d1">Dysthyroid optic neuropathy: unexplained drop in vision or colour vision, new RAPD, disc swelling or field defect</label></div>
+<div class="cx-chk"><input type="checkbox" class="st" id="d2"><label for="d2">Corneal breakdown: ulcer or severe exposure keratopathy not settling with lubricants</label></div>
+<div class="cx-chk"><input type="checkbox" class="st" id="d3"><label for="d3">Globe subluxation (eye pops in front of the lids)</label></div>
+</fieldset>
+<fieldset class="cx-fs"><legend>Risk factors to act on</legend>
+<div class="cx-chk"><input type="checkbox" id="r1"><label for="r1">Smoker</label></div>
+<div class="cx-chk"><input type="checkbox" id="r2"><label for="r2">Thyroid levels not controlled (hyper- or hypothyroid)</label></div>
+<div class="cx-chk"><input type="checkbox" id="r3"><label for="r3">Radioactive iodine planned or recent</label></div>
+</fieldset>
+<div id="tOut" aria-live="polite"></div>
+<p style="margin:8px 0 0"><button type="button" class="cx-btn" id="tCopy">Copy a line for the notes</button> <span id="tMsg" class="cx-small"></span></p>
+</div>
+<script>(function(){function $(i){return document.getElementById(i);}var mode=7,line='';
+function q(s){return Array.prototype.slice.call(document.querySelectorAll(s));}
+function calc(){
+ var cas=0;for(var k=1;k<=mode;k++){if($('c'+k).checked)cas++;}var act=cas>=(mode===7?3:4);
+ var hr=parseFloat($('sHR').value),hl=parseFloat($('sHL').value),uln=parseFloat($('sULN').value)||20,mx=Math.max(isNaN(hr)?-99:hr,isNaN(hl)?-99:hl),above=mx>-99?mx-uln:null;
+ var lid=+$('sLid').value,soft=+$('sSoft').value,dip=+$('sDip').value,sight=q('.st').some(function(e){return e.checked;});
+ var why=[],sev;
+ if(sight){sev=3;q('.st').forEach(function(e){if(e.checked)why.push(['dysthyroid optic neuropathy','corneal breakdown','globe subluxation'][+e.id.slice(1)-1]);});}
+ else{if(lid==2)why.push('lid retraction 2 mm or more');if(soft==2)why.push('moderate or severe soft tissue involvement');if(above!==null&&above>=3)why.push('proptosis '+above.toFixed(1)+' mm above normal');if(dip>=2)why.push(dip==2?'inconstant diplopia':'constant diplopia');
+  if(why.length)sev=2;else if(lid||soft||dip||$('sExpMild').checked||(above!==null&&above>0)){sev=1;}else sev=0;}
+ var SN=['No significant features','Mild','Moderate to severe','Sight-threatening'],SC=['cx-ok','cx-ok','cx-mid','cx-bad'];
+ var asym=(!isNaN(hr)&&!isNaN(hl)&&Math.abs(hr-hl)>=2)?'<p class="cx-mid" style="margin:4px 0 0">Asymmetry of '+Math.abs(hr-hl).toFixed(1)+' mm between the eyes: worth imaging if not done, to exclude another orbital cause.</p>':'';
+ var h='<div class="cx-scroll"><table class="cx-res"><tr><th>Clinical Activity Score</th><td><b>'+cas+' / '+mode+'</b> &rarr; <span class="'+(act?'cx-bad':'cx-ok')+'">'+(act?'Active':'Inactive')+'</span> <span class="cx-small">(active if '+(mode===7?'3 or more of 7':'4 or more of 10')+')</span></td></tr><tr><th>EUGOGO severity</th><td><span class="'+SC[sev]+'">'+SN[sev]+'</span>'+(why.length?' <span class="cx-small">('+why.join('; ')+')</span>':'')+'</td></tr>'+(above!==null?'<tr><th>Proptosis</th><td>Worse eye '+mx+' mm: '+(above>0?above.toFixed(1)+' mm above':'within')+' your upper limit of '+uln+' mm</td></tr>':'')+'</table></div>'+asym;
+ var s=[];
+ if(sev==3){s.push('<b class="cx-bad">Urgent.</b> Same-day oculoplastic or orbital review.');
+  if($('d1').checked)s.push('Dysthyroid optic neuropathy: very high-dose IV methylprednisolone (for example 500 mg to 1 g on 3 consecutive or alternate days, repeated the following week). If vision does not respond within about 2 weeks, or worsens, urgent orbital decompression.');
+  if($('d2').checked)s.push('Corneal breakdown: intensive lubrication, moisture chamber, treat infection, and lid closure (tarsorrhaphy) or decompression if needed.');
+  if($('d3').checked)s.push('Globe subluxation: reposition, protect the cornea, and plan urgent decompression.');}
+ else if(sev==2&&act){s.push('Active moderate-to-severe disease: first-line EUGOGO 2021 treatment is IV methylprednisolone 4.5 g over 12 weeks (500 mg weekly for 6 weeks, then 250 mg weekly for 6 weeks) with mycophenolate for 24 weeks. Check liver function, blood sugar, BP and hepatitis status first; keep the total steroid dose under 8 g per course.');
+  s.push('If the response is poor: a higher steroid dose (7.5 g), orbital radiotherapy with steroids (especially for diplopia), teprotumumab, tocilizumab, rituximab, or ciclosporin or azathioprine with oral steroids, chosen with an endocrinologist.');}
+ else if(sev==2){s.push('Inactive moderate-to-severe disease: plan rehabilitative surgery once stable and inactive for about 6 months, in this order: orbital decompression, then strabismus surgery, then eyelid surgery.');if(dip)s.push('Meanwhile, Fresnel prisms can help diplopia.');}
+ else if(sev==1){s.push('Mild disease: lubricants, sunglasses, head-up sleeping and prisms if needed. '+(act?'For mild, active disease of short duration, a 6-month course of selenium (sodium selenite 100 µg twice daily) is advised by EUGOGO, especially where selenium intake is low.':'Review regularly; surgery only if it affects daily life.'));}
+ else s.push('No significant eye findings now. Review if symptoms change.');
+ s.push('Review activity again in 1 to 3 months'+(act?' while active.':', sooner if new pain or redness.'));
+ if($('r1').checked)s.push('Smoking makes TED worse and weakens treatment: advise stopping at every visit.');
+ if($('r2').checked)s.push('Ask the physician to restore and keep normal thyroid levels promptly; both high and low levels worsen TED.');
+ if($('r3').checked)s.push('Radioactive iodine can trigger or worsen TED: ask for oral steroid cover, particularly in smokers or with any active eye disease; avoid it in active moderate-to-severe disease.');
+ h+='<div class="dr-note" style="margin:8px 0 0"><p class="mb-1"><b>Usual next step</b></p><ul style="margin:0">'+s.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul></div>';
+ $('tOut').innerHTML=h;
+ line='TED: CAS '+cas+'/'+mode+' ('+(act?'active':'inactive')+'); EUGOGO '+SN[sev].toLowerCase()+(why.length?' ('+why.join('; ')+')':'')+(!isNaN(hr)||!isNaN(hl)?'; Hertel R '+(isNaN(hr)?'-':hr)+' L '+(isNaN(hl)?'-':hl)+' mm':'')+'; diplopia Gorman '+dip+'.';}
+q('.cx-tabs button').forEach(function(b){b.addEventListener('click',function(){mode=+b.getAttribute('data-v');q('.cx-tabs button').forEach(function(x){x.classList.toggle('on',x===b);});$('tFU').classList.toggle('cx-hide',mode===7);calc();});});
+q('.dr-tool input,.dr-tool select').forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc);});calc();
+$('tCopy').addEventListener('click',function(){var done=function(){$('tMsg').textContent='Copied.';setTimeout(function(){$('tMsg').textContent='';},2000);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(line).then(done,function(){$('tMsg').textContent=line;});}else{$('tMsg').textContent=line;}});})();</script>
+
+<h2 class="mt-4">Scoring tips</h2>
+<ul>
+<li>Score CAS on the <b>worse eye</b>, one point per feature, in good light before drops. Photographs at each visit make redness and swelling easier to compare.</li>
+<li>CAS measures inflammation, not damage. A long-standing, white, quiet eye with big proptosis can score 0 and still be moderate to severe.</li>
+<li>Use the same exophthalmometer, ideally the same examiner, at every visit. A rise of 2 mm or more is a real change.</li>
+<li>Check vision, colour vision (Ishihara), pupils and fields <b>at every visit</b>: optic neuropathy can occur with little proptosis when the orbital apex is crowded.</li>
+<li>Soft tissue involvement is graded on lid and conjunctival swelling and redness: mild if barely noticeable, moderate to severe if obvious. The EUGOGO atlas photographs are the standard reference.</li>
+</ul>
+<p>Learn the disease in <a href="thyroid-eye-disease.html">thyroid eye disease: activity, severity and treatment</a>, practise Hertel measurement in the <a href="proptosis-orbit-examination-simulator.html">proptosis and orbit examination simulator</a>, and read motility with the <a href="hess-chart-practice-interpretation.html">Hess chart practice cases</a>. Hertel technique: <a href="hertel-exophthalmometry.html">Hertel exophthalmometry</a>.</p>

@@ -1,0 +1,37 @@
+<p class="lead">The Ocular Trauma Score (OTS) turns six findings at the first examination into a likely vision at 6 months. Use it to give the patient and family a realistic, evidence-based expectation early, and to record the prognosis in the casualty notes. Tick what you find and the score updates at once.</p>
+<div class="dr-tool dr-note"><div class="cx-grid"><div style="flex-basis:100%"><label for="oVA">Initial visual acuity in the injured eye (at presentation)</label><select id="oVA"><option value="60">No perception of light (NPL)</option><option value="70">Perception of light or hand movements (PL / HM)</option><option value="80">1/200 to 19/200 (worse than 6/60, better than hand movements)</option><option value="90" selected>20/200 to 20/50 (6/60 to 6/15)</option><option value="100">20/40 or better (6/12 or better)</option></select></div></div>
+<p class="cx-small" style="margin:8px 0 2px">Findings at presentation (tick all that apply):</p>
+<div class="cx-chk"><input type="checkbox" id="oRup"><label for="oRup">Globe rupture (full-thickness wound from blunt force) &minus;23</label></div>
+<div class="cx-chk"><input type="checkbox" id="oEnd"><label for="oEnd">Endophthalmitis &minus;17</label></div>
+<div class="cx-chk"><input type="checkbox" id="oPerf"><label for="oPerf">Perforating injury (entry and exit wound) &minus;14</label></div>
+<div class="cx-chk"><input type="checkbox" id="oRD"><label for="oRD">Retinal detachment &minus;11</label></div>
+<div class="cx-chk"><input type="checkbox" id="oAPD"><label for="oAPD">Relative afferent pupillary defect (RAPD) &minus;10</label></div>
+<div id="oOut" aria-live="polite" style="margin-top:10px"></div>
+<p style="margin:8px 0 0"><button type="button" class="cx-btn" id="oCopy">Copy a line for the notes</button> <span id="oMsg" class="cx-small"></span></p>
+</div>
+<script>(function(){function $(i){return document.getElementById(i);}
+var P=[[73,17,7,2,1],[28,26,18,13,15],[2,11,15,28,44],[1,2,2,21,74],[0,1,2,5,92]],L=['NPL','PL / HM','1/200 to 19/200','20/200 to 20/50','20/40 or better'],ids=['oVA','oRup','oEnd','oPerf','oRD','oAPD'],line='';
+function calc(){var r=+$('oVA').value,d=[['oRup',23,'rupture'],['oEnd',17,'endophthalmitis'],['oPerf',14,'perforating injury'],['oRD',11,'retinal detachment'],['oAPD',10,'RAPD']],f=[];
+ d.forEach(function(x){if($(x[0]).checked){r-=x[1];f.push(x[2]);}});
+ var c=r<=44?1:r<=65?2:r<=80?3:r<=91?4:5,p=P[c-1],cls=c<=2?'cx-bad':c==3?'cx-mid':'cx-ok';
+ var h='<p class="cx-score">Raw score '+r+' &rarr; <span class="'+cls+'">OTS category '+c+'</span></p><p class="cx-small" style="margin:0 0 6px">Estimated chance of each vision at 6 months (Kuhn et al. 2002):</p>';
+ p.forEach(function(v,i){h+='<div class="cx-bar"><b>'+L[i]+'</b><span class="cx-track"><span class="cx-fill" style="width:'+v+'%"></span></span><span style="min-width:38px;text-align:right">'+v+'%</span></div>';});
+ var good=p[3]+p[4];h+='<p style="margin:10px 0 0">In plain words: about <b>'+good+' in 100</b> eyes like this reach 6/60 or better, and about <b>'+p[4]+' in 100</b> reach 6/12 or better'+(p[0]>=20?'; about '+p[0]+' in 100 end with no light perception':'')+'.</p>';
+ $('oOut').innerHTML=h;line='Ocular Trauma Score: raw '+r+', category '+c+' (initial VA '+L[[60,70,80,90,100].indexOf(+$('oVA').value)]+(f.length?'; '+f.join(', '):'; no deductions')+'). Predicted 6-month VA 20/40 or better '+p[4]+'%, NPL '+p[0]+'%.';}
+ids.forEach(function(i){$(i).addEventListener('change',calc);});calc();
+$('oCopy').addEventListener('click',function(){var done=function(){$('oMsg').textContent='Copied.';setTimeout(function(){$('oMsg').textContent='';},2000);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(line).then(done,function(){$('oMsg').textContent=line;});}else{$('oMsg').textContent=line;}});})();</script>
+
+<h2 class="mt-4">How to use the score well</h2>
+<ul>
+<li><b>Use the vision at presentation</b>, before any surgery, with the best correction you can manage in casualty (pinhole if no glasses). Record it even when it is only light perception.</li>
+<li><b>Rupture and perforating</b> follow the Birmingham Eye Trauma Terminology (BETT): a rupture is a full-thickness wound from blunt force, usually where the wall is thinnest; a perforating injury has both an entry and an exit wound from one object. A penetrating injury (entry only) or an intraocular foreign body carries no deduction of its own.</li>
+<li><b>Retinal detachment</b> is scored when you see it or when B-scan ultrasound shows it. If media are opaque, scan gently only after the globe is closed, or with no pressure on an open globe.</li>
+<li><b>RAPD</b> can be checked with the reverse (swinging flashlight) method when one pupil is distorted or cannot be seen.</li>
+<li>The score works for <b>open and closed globe injuries</b>. In children, a paediatric version (POTS) exists; the adult OTS still gives a useful estimate.</li>
+<li>OTS predicts the outcome correctly in roughly 4 out of 5 eyes. Use it to counsel and document, never to decide that an eye is not worth repairing: primary repair is almost always attempted.</li>
+</ul>
+<h3 class="mt-4" style="color: var(--brand-accent);">How the score is built</h3>
+<div class="cx-scroll"><table class="cx-res cx-wide"><tr><th>Initial vision</th><th>Raw points</th></tr><tr><td>NPL</td><td>60</td></tr><tr><td>PL or HM</td><td>70</td></tr><tr><td>1/200 to 19/200</td><td>80</td></tr><tr><td>20/200 to 20/50</td><td>90</td></tr><tr><td>20/40 or better</td><td>100</td></tr></table></div>
+<p style="margin-top:8px">Subtract 23 for rupture, 17 for endophthalmitis, 14 for perforating injury, 11 for retinal detachment and 10 for RAPD. Raw score 0&ndash;44 = OTS 1, 45&ndash;65 = OTS 2, 66&ndash;80 = OTS 3, 81&ndash;91 = OTS 4, 92&ndash;100 = OTS 5.</p>
+<div class="dr-note"><p class="mb-0"><b>Medico-legal tip:</b> write the OTS, the initial vision and what you told the family in the notes on the day of injury. It shows the prognosis was explained before treatment began. See <a href="medico-legal-basics-eye-surgeons.html">medico-legal basics for eye surgeons</a>.</p></div>
+<p>Learn the classification in <a href="openglobe.html">open globe injury: the BETT classification</a>, manage the first hour with <a href="eye-injury-emergency-treatment.html">eye injury emergency treatment</a> (patient page), and practise the repair in the <a href="corneal-laceration-suturing-simulator.html">corneal laceration suturing simulator</a>.</p>

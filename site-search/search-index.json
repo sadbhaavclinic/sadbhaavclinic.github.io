@@ -635,9 +635,9 @@
   "desc": "Monofocal, multifocal, EDOF &amp; trifocal IOL lenses explained honestly by Dr. Dhaval Patel, MD (AIIMS New Delhi), at Sadbhaav Eye &amp; De"
  },
  {
-  "title": "IOL Calculators Compared: Barrett Universal II, Kane, EVO, Toric",
+  "title": "Online IOL Calculators: Barrett, Kane, EVO and Toric",
   "url": "iolcalculators.html",
-  "desc": "Online IOL Calculator Tools - notes and tips on RPC Rounds, a free ophthalmology blog for residents and fellows."
+  "desc": "Our free SRK/T, Holladay 1, Hoffer Q and Haigis calculator, with links to Barrett Universal II, Kane, EVO, Hill-RBF and the Barrett Toric Calculator."
  },
  {
   "title": "Iridotomy vs Iridectomy: Types, Indications and Laser",
@@ -763,11 +763,6 @@
   "title": "Understanding Myopia",
   "url": "myopia.html",
   "desc": "Understanding myopia (near-sightedness) — who it affects, why it progresses, and how to manage it, from Sadbhaav Eye Clinic, Ahmedabad."
- },
- {
-  "title": "Congenital NLD Obstruction: When to Wait, When to Act",
-  "url": "nasolacrimal.html",
-  "desc": "CNLDO for residents: conservative management, the PEDIG probing-timing evidence, and the stepwise escalation when probing fails — RPC Rounds"
  },
  {
   "title": "નેત્ર-જ્ઞાન",
@@ -975,11 +970,6 @@
   "desc": "Sample consent forms for VR surgery, cataract surgery and casualty procedures, plus other useful printouts that residents can adapt for their own unit."
  },
  {
-  "title": "How to Prepare for Cataract & LASIK Surgery",
-  "url": "procedure-preparation-checklist.html",
-  "desc": "A complete preparation checklist for cataract surgery and LASIK, from Dr. Dhaval Patel, MD (AIIMS New Delhi), at Sadbhaav Eye & Dental Clini"
- },
- {
   "title": "Pterygium Treatment in Ahmedabad",
   "url": "pterygium-treatment.html",
   "desc": "Pterygium treatment and surgery in Ahmedabad by Dr. Dhaval Patel, MD (AIIMS New Delhi). Conjunctival autograft surgery at Sadbhaav Eye & Den"
@@ -1143,11 +1133,6 @@
   "title": "Uvea and Uveitis Notes: Topics and Syllabus",
   "url": "uvea.html",
   "desc": "Uvea for residents: a 17-topic checklist plus notes on uveitis work-up, VKH, Behcet disease, Eales disease and masquerade syndromes."
- },
- {
-  "title": "Uveitis Classification: SUN Criteria and Causes",
-  "url": "uveitis.html",
-  "desc": "SUN anatomical classification and grading of uveitis, causes of unilateral, granulomatous and panuveitis, and key fluorescein angiography findings."
  },
  {
   "title": "Ophthalmology Videos",
@@ -1405,11 +1390,6 @@
   "desc": "Optic neuritis vs NAION vs arteritic AION compared: age, pain, onset, disc appearance, field defects, tests, treatment and prognosis, plus r"
  },
  {
-  "title": "Optic Disc Drusen vs Papilloedema: How to Tell Them Apart",
-  "url": "disc-drusen-vs-papilloedema.html",
-  "desc": "Optic disc drusen vs papilloedema: clinical differences, and when to use autofluorescence, B-scan ultrasound, enhanced-depth OCT and angiogr"
- },
- {
   "title": "Retinoscopy: With vs Against Movement, Neutrality, Working Distance",
   "url": "retinoscopy-tips.html",
   "desc": "Retinoscopy tips for residents: with vs against movement, neutrality, working distance correction with examples, finding astigmatism, and co"
@@ -1553,11 +1533,6 @@
   "title": "Biometry Check Before Cataract Surgery: When to Recheck and Which Formula",
   "url": "biometry-checklist.html",
   "desc": "Pre-surgery biometry checklist: when to recheck axial length and K, formula choice by axial length, silicone oil, sulcus IOL, toric planning and theatre safety."
- },
- {
-  "title": "Electrophysiology Reference Card: ERG, EOG and VEP Patterns",
-  "url": "electrophysiology-reference.html",
-  "desc": "Electrophysiology quick card: which test answers which question, ISCEV full-field ERG steps, negative ERG causes, EOG in Best disease and VEP interpretation."
  },
  {
   "title": "FFA and ICG Angiography Patterns: Quick Reference Card",
@@ -3252,7 +3227,7 @@
  {
   "title": "IOL Power Calculator: SRK/T, Holladay 1, Hoffer Q and Haigis Side by Side, with Toric IOL Suggestion",
   "url": "iol-power-calculator-srkt-holladay-hoffer-haigis.html",
-  "desc": "Free IOL power calculator: SRK/T, Holladay 1, Hoffer Q and Haigis side by side, expected refraction for nearby powers, toric IOL suggestion, sulcus power, checks."
+  "desc": "Free IOL power calculator: SRK/T, Holladay 1, Hoffer Q and Haigis side by side, toric IOL suggestion and sulcus power, plus links to Barrett, Kane, EVO and Hill-RBF."
  },
  {
   "title": "Mediclaim Files for Eye Surgery: Documents, Bill Break-up and Case-by-Case Checklist for Cashless and Reimbursement Claims (India)",
@@ -4615,7 +4590,7 @@
   "desc": "Study courses, mock tests, viva checklists and career guides for allied eye-care professionals: ophthalmic technicians, nurses, orthoptists, dispensing opticians, ocularists, eye bank staff, imaging specialists, low vision workers and support staff."
  },
  {
-  "title": "Femto Cataract Surgery (FLACS): Pros, Cons and the Evidence. Is It Worth the Cost?",
+  "title": "Femto Cataract Surgery (FLACS) for Surgeons: Evidence, Pros and Cons, and How to Counsel Patients",
   "url": "femtosecond-laser-cataract-surgery-pros-cons.html",
   "desc": "An honest, evidence-based look at femtosecond laser-assisted cataract surgery (FLACS) for surgeons: what the laser does, FEMCAT, FACT and registry results, real advantages, drawbacks, cost, the few cases where it helps, and how to counsel patients."
  },
@@ -5268,5 +5243,35 @@
   "title": "Optic Disc Simulator: Cup-Disc Ratio, ISNT, Disc Size, DDLS",
   "url": "optic-disc-cup-disc-ratio-glaucoma-simulator.html",
   "desc": "Practise judging the optic disc in glaucoma: estimate the vertical cup-disc ratio, judge disc size, find the narrowest rim, check the ISNT rule, spot notches, disc haemorrhages and peripapillary atrophy, and stage the disc with DDLS, with instant feedback on random drawn discs."
+ },
+ {
+  "title": "Ocular Trauma Score (OTS) Calculator: Visual Prognosis After an Eye Injury",
+  "url": "ocular-trauma-score-calculator.html",
+  "desc": "Free Ocular Trauma Score calculator: enter the initial vision and findings (rupture, endophthalmitis, perforating injury, retinal detachment, RAPD) to get the OTS category and the chance of each vision at 6 months."
+ },
+ {
+  "title": "Ocular Hypertension Risk Calculator: OHTS-EGPS 5-Year Risk of Glaucoma",
+  "url": "ocular-hypertension-glaucoma-risk-calculator.html",
+  "desc": "Estimate the 5-year risk of primary open-angle glaucoma in ocular hypertension with the OHTS-EGPS points system: age, IOP, central corneal thickness, cup-disc ratio and PSD, with advice on when to treat."
+ },
+ {
+  "title": "Giant Cell Arteritis Calculator: 2022 ACR/EULAR Classification Score and Urgent Next Steps",
+  "url": "giant-cell-arteritis-classification-calculator.html",
+  "desc": "Score the 2022 ACR/EULAR classification criteria for giant cell arteritis (age, symptoms, ESR or CRP, biopsy, ultrasound and imaging) and see the urgent steroid, biopsy and eye checks for the eye clinic."
+ },
+ {
+  "title": "Thyroid Eye Disease Calculator: Clinical Activity Score, EUGOGO Severity and Next Step",
+  "url": "thyroid-eye-disease-activity-severity-calculator.html",
+  "desc": "Free thyroid eye disease calculator: score the Clinical Activity Score (7 or 10 points), grade EUGOGO severity from lid retraction, soft tissue, proptosis and diplopia, and see the usual next step."
+ },
+ {
+  "title": "Uveitis Immunosuppression Planner: Screening Before Treatment and Blood Test Calendar",
+  "url": "uveitis-immunosuppression-monitoring-planner.html",
+  "desc": "Plan steroid-sparing treatment for uveitis: pre-treatment screening (TB, hepatitis, TPMT), usual doses of methotrexate, mycophenolate, azathioprine, ciclosporin, tacrolimus, adalimumab and infliximab, and a printable blood test calendar."
+ },
+ {
+  "title": "Surgical Logbook and Cataract Outcome Audit: Log Cases, PCR Rate and Refractive Outcomes",
+  "url": "surgical-logbook-cataract-outcome-audit.html",
+  "desc": "Free private surgical logbook for ophthalmology residents and a cataract outcome audit for surgeons: log cases by role, then see PCR rate, vision and refraction within 0.5 D and 1 D against RCOphth standards. Data stays in your browser."
  }
 ]

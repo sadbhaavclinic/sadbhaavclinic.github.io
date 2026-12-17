@@ -614,7 +614,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/nobelprize.html</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -854,12 +854,6 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/uvea.html</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.sadbhaavclinic.com/uveitis.html</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1153,14 +1147,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.sadbhaavclinic.com/procedure-preparation-checklist.html</loc>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.sadbhaavclinic.com/iol-types-guide.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1208,7 +1196,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/amd.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1328,12 +1316,6 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/microbialkeratitis.html</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.sadbhaavclinic.com/nasolacrimal.html</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1526,7 +1508,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/thyroid-eye-disease.html</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1699,12 +1681,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.sadbhaavclinic.com/disc-drusen-vs-papilloedema.html</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.sadbhaavclinic.com/retinoscopy-tips.html</loc>
     <lastmod>2026-10-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -1766,7 +1742,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/geographic-atrophy-complement-inhibitors.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1802,7 +1778,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/presbyopia-eye-drops.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1826,7 +1802,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/ai-in-ophthalmology.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1874,12 +1850,6 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/biometry-checklist.html</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.sadbhaavclinic.com/electrophysiology-reference.html</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2516,7 +2486,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/poag-ocular-hypertension.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2606,7 +2576,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/inherited-retinal-dystrophies.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6293,5 +6263,41 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/ocular-trauma-score-calculator.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/ocular-hypertension-glaucoma-risk-calculator.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/giant-cell-arteritis-classification-calculator.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/thyroid-eye-disease-activity-severity-calculator.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/uveitis-immunosuppression-monitoring-planner.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/surgical-logbook-cataract-outcome-audit.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

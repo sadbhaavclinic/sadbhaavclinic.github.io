@@ -22,7 +22,7 @@ If symlinks are not possible, replace those paths in the script you need. Run Py
 - Icons: Font Awesome Free 6.7.2 is self-hosted in `fontawesome/` (all.min.css + v4-shims.min.css, ?v=20261207). Do not add the Font Awesome kit script or a CDN copy back (the free kit hit its pageview limit).
 - Fonts are self-hosted (9 Dec 2026): `fonts/fonts.css` + `fonts/google/*.woff2` (Roboto 300–700, Poppins 500–700, OFL). Share buttons are plain links (`.share-links`, `js/share-links.js`); ShareThis is gone. Do not add Google Fonts links or the ShareThis script back. After any build, run `python3 -I _dev/tools/selfhost_heads.py .` (safe to repeat); check.py flags any page that still has them. Google Analytics and the contact-page Google Map stay.
 - In-text links are underlined site-wide by one rule at the end of `css/section-themes.css` (classless links inside p, li, td, .dr-note, .faq-answer). Give a link a class only when it should not look like a text link (buttons, chips, cards).
-- When a CSS or JS file changes, bump its `?v=` cache tag on every page that loads it (current: main.js 20261208 (dropdown click fix), section-themes.css 20261209, fonts.css 20261209, share-links.js 20261209, clinic-refresh.css 20261124c, surgsim/clinicsim.js 20261201, amazon-store.js 20261201, site-extras.js 20261201, book-carousel.js 20261201, iol-vision-sim.js 20261202b, retinoscopy-sim.js 20261201, mocktest.js 20261130).
+- When a CSS or JS file changes, bump its `?v=` cache tag on every page that loads it (current: main.js 20261208 (dropdown click fix), section-themes.css 20261209, fonts.css 20261209, share-links.js 20261209, clinic-refresh.css 20261124c, surgsim/clinicsim.js 20261201, amazon-store.js 20261209b, site-extras.js 20261201, book-carousel.js 20261201, iol-vision-sim.js 20261202b, retinoscopy-sim.js 20261201, mocktest.js 20261130).
 
 ## Contacts
 - Clinic pages: WhatsApp and callback +91 70169 12180, sadbhaavclinic@gmail.com.
@@ -43,7 +43,8 @@ If symlinks are not possible, replace those paths in the script you need. Run Py
 
 ## Amazon
 - Tags: India dhavalb20-21, US dhavalb20-20, UK dhavalb2007-21, Canada dhavalb200c-20; Australia and other stores untagged. Tags only on clickable links, not in JSON-LD.
-- `js/amazon-store.js` picks the reader's store and re-adds tags; `js/site-extras.js` routes amazon.in links by country (Kindle links for ae, sa, sg, eg, pl, se, com.tr, com.be go to Amazon.com). Any page with Amazon links loads amazon-store.js.
+- `js/amazon-store.js` picks the reader's store and re-adds tags; `js/site-extras.js` routes amazon.in links by country (Kindle links for ae, sa, sg, eg, pl, se, com.tr, com.be go to Amazon.com). Any page with Amazon links loads amazon-store.js. It also adds a "Read a free sample" button (Amazon Kindle preview, read.amazon.com/kp/embed, read.amazon.in for India readers until 26 Feb 2027) to every row of `.bp-btn`, `.ov-btn` or `.book-card-btn` buy buttons for a single Kindle book.
+- Readers abroad: `ophthalmology-books-outside-india.html` lists the books by exam and region with all five store buttons, a which-store table and buying FAQ (built by `_dev/tools/make_intl_books.py` from which-exam-book-chooser.html; hand edits are fine after that). Add new exam books there too. Book JSON-LD: `url` is the book's page on this site and `sameAs` lists the five Amazon stores (`_dev/tools/book_ld.py`).
 - Amazon.in stops selling Kindle eBooks after 26 Feb 2027; the scripts switch India readers to Amazon.com automatically. In March 2027: remove the static "until 26 February 2027" sentences and the blog home note #kindle-india-note.
 
 ## Building and checking
@@ -54,6 +55,11 @@ If symlinks are not possible, replace those paths in the script you need. Run Py
 - Simulators: sources in `_dev/work` (c-*.js, m-*.js, *-core.js); `_dev/tools/build_sims.py` assembles js/clinicsim.js and js/surgsim.js. IOL vision simulator: `cat _dev/work/ivs-scene.js _dev/work/ivs-engine.js > js/iol-vision-sim.js`; page from `_dev/tools/build_ivs.py`.
 - Before telling the owner a job is done: `python3 -I _dev/tools/check.py .` (baseline: broken links 0, sitemap-missing 0, us-spelling 21, blog-has-whatsapp 1, cataract-count 16), a JSON-LD duplicate-key check, a browser test for JS errors, and a 390 px phone-width check.
 - New pages go in sitemap.xml and site-search/search-index.json; blog pages also in the dashboard (register.py does this).
+
+## Retired pages (merged 16 Dec 2026; now redirect stubs, keep them)
+procedure-preparation-checklist → pre-operative-guide; nasolacrimal → congenital-nasolacrimal-duct-obstruction; electrophysiology-reference → electrophysiology-made-easy; uveitis → uveitis-made-easy; disc-drusen-vs-papilloedema → papilledema. They are out of the sitemap, search index and dashboard. Some older build scripts in `_dev/tools` still name these slugs; if you re-run one, point its links at the new page.
+
+- Six clinical tools (16 Dec 2026): ocular-trauma-score-calculator, ocular-hypertension-glaucoma-risk-calculator, giant-cell-arteritis-classification-calculator, thyroid-eye-disease-activity-severity-calculator, uveitis-immunosuppression-monitoring-planner, surgical-logbook-cataract-outcome-audit. Built from hydroxychloroquine-dose-calculator.html as template by `_dev/work/newtools/make.py <site>` (page text in `_dev/work/newtools/bodies/`, settings in pages.json); `link.py <site>` adds hub tiles, pointer boxes (class rpc-newtool), dashboard, sitemap and search entries. Both scripts read `/tmp/gen/`: change that path if you re-run them. The logbook keeps cases only in the browser (localStorage key rpc-surgical-logbook-v1).
 
 ## Planned next (from the owner, 2 Dec 2026)
 - "My Surgery Plan" builder (English, Gujarati, Hindi): dated plan of drops, bathing, check-ups and second eye; tick off, WhatsApp share, calendar file, print; stored only in the browser; also injections, YAG, pterygium, LASIK/ICL. Needs from the owner: his drop regimen and taper, check-up days, bathing/hair-wash advice, gap before the second eye, list of procedures. Same page: surgery-day walkthrough and a medicines check (blood thinners, tamsulosin, diabetes, BP, heart).
