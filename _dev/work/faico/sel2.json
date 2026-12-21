@@ -1,0 +1,3222 @@
+{
+ "_Cataract_and_Phaco_Surgery": [
+  {
+   "q": "A 3-week-old infant with jaundice, vomiting on milk feeds and E. coli sepsis has bilateral central oil-droplet lens opacities. The best ocular management is:",
+   "o": [
+    "Immediate bilateral lensectomy",
+    "Urgent galactose-free diet; observe the lenses, as early cataract may reverse",
+    "Topical steroids",
+    "No dietary change"
+   ],
+   "a": 1,
+   "e": "Classic galactosaemia (GALT deficiency) causes galactitol accumulation. Early dietary treatment can reverse the cataract and prevent death.",
+   "w": "A — Often reversible with diet. C — Topical steroids do not treat galactosaemia. D — Lethal systemic risk.",
+   "p": "Oil droplet + E. coli sepsis = galactosaemia → diet.",
+   "t": "1. The Lens: Anatomy, Physiology & Cataractogenesis",
+   "tag": "CA-1.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A hypermature cataract with a deep AC, IOP 46 mmHg, open angles and white floating particles in the aqueous is most likely:",
+   "o": [
+    "Phacoanaphylactic uveitis",
+    "Pigment dispersion",
+    "Phacomorphic glaucoma",
+    "Phacolytic glaucoma; control IOP and remove the lens promptly"
+   ],
+   "a": 3,
+   "e": "In phacolytic glaucoma, high-molecular-weight protein leaks through an intact hypermature capsule. Protein and macrophages clog the open angle, raising IOP. Control IOP and remove the lens promptly.",
+   "w": "A — Follows capsule rupture with granulomatous inflammation. B — Different cause. C — AC is deep.",
+   "p": "Deep AC + white cells + hypermature = phacolytic.",
+   "t": "1. The Lens: Anatomy, Physiology & Cataractogenesis",
+   "tag": "CA-1.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient had pars plana vitrectomy with silicone oil 6 months ago and now has a cataract. Optical biometry fails, and ultrasound in phakic mode gives 31.2 mm. The best approach is:",
+   "o": [
+    "Use 31.2 mm uncorrected",
+    "Use the fellow eye length",
+    "Avoid an IOL",
+    "Use the silicone oil velocity (about 980 m/s) correction for the vitreous segment and adjust IOL power for planned oil removal"
+   ],
+   "a": 3,
+   "e": "Ultrasound travels slower in silicone oil, making the eye appear longer. Corrected lengths and optical biometry where possible avoid hyperopic surprise.",
+   "w": "A — Falsely long. B — May differ. C — An IOL can still be used with corrected biometry.",
+   "p": "Silicone oil → correct ultrasound velocity.",
+   "t": "2. Preoperative Evaluation & Patient Selection",
+   "tag": "CA-2.2",
+   "typ": "Data"
+  },
+  {
+   "q": "A 72-year-old with dense bilateral cataracts and 6/60 vision has a normal B-scan, no RAPD and a clear Maddox rod line, but the history notes past “eye problems”. The best counselling is:",
+   "o": [
+    "Advise waiting until 6/120",
+    "Refuse surgery",
+    "Good improvement is likely but not guaranteed; underlying macular or optic disease cannot be fully excluded until after surgery",
+    "Guarantee 6/6"
+   ],
+   "a": 2,
+   "e": "Indirect tests of visual potential (B-scan, pupils, Maddox rod, PAM, photostress) are reassuring but imperfect through dense media.",
+   "w": "A — Unnecessary delay. B — Investigations are reassuring. D — Not certain.",
+   "p": "Dense cataract: reassure with indirect tests, avoid guarantees.",
+   "t": "2. Preoperative Evaluation & Patient Selection",
+   "tag": "CA-2.3",
+   "typ": "Case"
+  },
+  {
+   "q": "Using the vergence formula, increasing corneal power by 1 D (keeping all else equal) changes the IOL power needed by about:",
+   "o": [
+    "−3 D",
+    "0 D",
+    "+1 D",
+    "−1 D (roughly 1:1 at the cornea), whereas 1 mm of axial length changes it by about 2.5–3 D"
+   ],
+   "a": 3,
+   "e": "Errors in K have a near 1:1 effect. Errors in AL have a larger effect. ELP errors of 1 mm cause about 1.5 D error. This is why third- and later-generation formulas focus on ELP prediction.",
+   "w": "A — It is the AL effect. B — Corneal power matters. C — A steeper cornea needs less IOL power.",
+   "p": "1 D K error ≈ 1 D IOL error. 1 mm AL ≈ 2.5–3 D.",
+   "t": "3. Biometry & IOL Power Calculation",
+   "tag": "CA-3.1",
+   "typ": "Data"
+  },
+  {
+   "q": "Three days after toric IOL implantation, refraction is −0.25/−2.00 × 30 and the IOL axis is 20° from target. The best management is:",
+   "o": [
+    "Wait 6 months",
+    "Exchange for a non-toric IOL",
+    "Use a back-calculator and reposition the IOL to the calculated axis within the next 1–3 weeks",
+    "LRI immediately"
+   ],
+   "a": 2,
+   "e": "A 20° rotation loses most of the correction and causes residual cylinder. A back-calculator finds the best axis, and repositioning within 1–3 weeks before fibrosis corrects it.",
+   "w": "A — Fibrosis. B — Unnecessary. D — Repositioning is simpler.",
+   "p": "Toric rotation → back-calculate and reposition early.",
+   "t": "3. Biometry & IOL Power Calculation",
+   "tag": "CA-3.4",
+   "typ": "Case"
+  },
+  {
+   "q": "A 62-year-old professional truck driver who drives at night wants spectacle independence. Macula and cornea are healthy. The best IOL strategy is:",
+   "o": [
+    "ACIOLs",
+    "Bilateral near targets",
+    "Diffractive trifocal IOLs",
+    "Monofocal or enhanced monofocal IOLs targeted for distance, possibly with mini-monovision after counselling"
+   ],
+   "a": 3,
+   "e": "Night drivers have little tolerance for photic phenomena. Mini-monovision gives some near while preserving distance.",
+   "w": "A — Inappropriate. B — Distance loss. C — Night haloes.",
+   "p": "Night drivers → avoid diffractive multifocals.",
+   "t": "4. Intraocular Lenses",
+   "tag": "CA-4.2",
+   "typ": "Case"
+  },
+  {
+   "q": "Nine years after uneventful phaco, a 76-year-old with pseudoexfoliation has an inferiorly dislocated IOL–capsule complex visible in the pupil. The vitreous is formed. The best management is:",
+   "o": [
+    "Pilocarpine",
+    "ACIOL over the complex",
+    "Observation",
+    "Anterior vitrectomy and scleral suture fixation of the complex (e.g. Gore-Tex or 9-0 polypropylene), or exchange for an intrascleral-fixated three-piece IOL"
+   ],
+   "a": 3,
+   "e": "Late in-the-bag dislocation is strongly linked to PXF. Repositioning or exchange restores vision and prevents further dislocation.",
+   "w": "A — Not definitive. B — The complex must be addressed. C — Progressive dislocation.",
+   "p": "PXF late dislocation → refixate or exchange.",
+   "t": "4. Intraocular Lenses",
+   "tag": "CA-4.4",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient has new ptosis 2 months after cataract surgery. The most likely cause is:",
+   "o": [
+    "Myasthenia",
+    "Horner syndrome",
+    "Levator aponeurosis dehiscence from lid speculum stretch, oedema or anaesthetic injection",
+    "Third nerve palsy"
+   ],
+   "a": 2,
+   "e": "Postoperative ptosis often improves over 6 months. Persistent ptosis needs aponeurotic repair. Avoid excessive speculum force.",
+   "w": "A — Myasthenia is less likely than aponeurotic dehiscence. B — Horner syndrome after cataract surgery is uncommon. D — Third nerve palsy after cataract surgery is uncommon.",
+   "p": "Post-cataract ptosis: aponeurosis.",
+   "t": "5. Anaesthesia, Incisions, OVDs & the Operating Theatre",
+   "tag": "CA-5.1",
+   "typ": "Case"
+  },
+  {
+   "q": "Twelve hours after uneventful phaco, a patient has diffuse limbus-to-limbus corneal oedema, a fibrinous AC reaction, a dilated unreactive pupil and no pain. Two other patients from the same list have similar findings. The most likely diagnosis is:",
+   "o": [
+    "Toxic anterior segment syndrome; intensive topical steroids, IOP control and investigation of cleaning and solutions",
+    "Pseudophakic CME",
+    "Infectious endophthalmitis",
+    "Retained lens fragment"
+   ],
+   "a": 0,
+   "e": "TASS appears within 12–48 hours with diffuse oedema. A cluster points to a shared toxic agent.",
+   "w": "B — Later and posterior. C — Usually 2–7 days with pain and vitritis. D — Not cluster or diffuse.",
+   "p": "Early painless diffuse oedema cluster = TASS.",
+   "t": "5. Anaesthesia, Incisions, OVDs & the Operating Theatre",
+   "tag": "CA-5.4",
+   "typ": "Case"
+  },
+  {
+   "q": "During quadrant removal with a venturi machine at vacuum 450 mmHg and bottle height 70 cm, the chamber collapses whenever a fragment clears the tip and the posterior capsule bounces forward. The best adjustment is:",
+   "o": [
+    "Increase vacuum",
+    "Lower the vacuum limit, raise infusion (bottle or active IOP target) and check the incision for leakage",
+    "Increase ultrasound",
+    "Lower the bottle"
+   ],
+   "a": 1,
+   "e": "Post-occlusion surge occurs when outflow exceeds inflow at occlusion break. Balancing vacuum and inflow restores stability.",
+   "w": "A — Worsens surge. C — More ultrasound does not stop surge. D — Less inflow.",
+   "p": "Surge → lower vacuum, raise inflow.",
+   "t": "6. Phacoemulsification: Physics & the Machine",
+   "tag": "CA-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A post-vitrectomy eye shows extreme chamber deepening with reverse pupillary block and patient pain on instrument entry. The best adjustment is:",
+   "o": [
+    "Raise bottle height",
+    "Lower bottle height and lift the iris edge with a second instrument to break reverse block",
+    "Increase vacuum",
+    "Add more OVD"
+   ],
+   "a": 1,
+   "e": "Fluid trapped behind the iris pushes it back against the lens. Lifting the iris equalises pressure and reduces discomfort.",
+   "w": "A — Worsens. C — Not the problem. D — Not the solution.",
+   "p": "Deep chamber + pain post-vitrectomy = reverse pupillary block.",
+   "t": "6. Phacoemulsification: Physics & the Machine",
+   "tag": "CA-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "In a posterior polar cataract with a dense central posterior plaque, the safest nucleus approach is:",
+   "o": [
+    "Hydrodelineation only (no hydrodissection), slow-motion phaco with low fluidics and minimal rotation, and viscodissection of the epinucleus",
+    "Routine settings",
+    "High vacuum chop",
+    "Vigorous hydrodissection and rotation"
+   ],
+   "a": 0,
+   "e": "Posterior polar cataracts may have a thin or absent posterior capsule. Avoiding fluid pressure behind the nucleus reduces rupture.",
+   "w": "B — High rupture risk. C — Rupture risk. D — Capsule rupture.",
+   "p": "Posterior polar → no hydrodissection.",
+   "t": "7. Phacoemulsification Technique",
+   "tag": "CA-7.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A nucleus will not rotate after hydrodissection. The best step is:",
+   "o": [
+    "Repeat hydrodissection in another quadrant with gentle decompression, rather than forcing rotation",
+    "Convert to ECCE immediately",
+    "Force rotation with the chopper",
+    "Proceed without rotation"
+   ],
+   "a": 0,
+   "e": "Two-handed rotation reduces zonular stress. In PXF, use extra care. Viscodissection can also free a stuck nucleus.",
+   "w": "B — It is premature. C — It stresses zonules. D — It makes phaco unsafe.",
+   "p": "Stuck nucleus: repeat hydrodissection.",
+   "t": "7. Phacoemulsification Technique",
+   "tag": "CA-7.3",
+   "typ": "Case"
+  },
+  {
+   "q": "Three months after superior MSICS, a patient has 2.5 D new ATR astigmatism with an uncomfortable bleb-like elevation at the tunnel and a positive Seidel. The best management is:",
+   "o": [
+    "Observation",
+    "Resuture the wound to close the leak and reduce the astigmatism",
+    "YAG capsulotomy",
+    "Toric spectacles only"
+   ],
+   "a": 1,
+   "e": "Wound gape causes flattening of the incision meridian and leakage. Resuturing closes the leak and reduces ATR.",
+   "w": "A — Ongoing leak and infection risk. C — YAG capsulotomy does not correct wound-related astigmatism. D — Ignores the leak.",
+   "p": "Leaking MSICS wound → resuture.",
+   "t": "8. MSICS, ECCE & Other Techniques",
+   "tag": "CA-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 9-year-old with tall stature, arachnodactyly and aortic root dilatation has superotemporally subluxated lenses with the lens edge crossing the pupil and 6/36 vision with glasses. The best management is:",
+   "o": [
+    "Pilocarpine",
+    "Observation",
+    "Lensectomy-vitrectomy with aphakic correction or a scleral- or iris-fixated IOL, with amblyopia treatment",
+    "ICCE"
+   ],
+   "a": 2,
+   "e": "Marfan syndrome causes upward subluxation. When the lens edge bisects the pupil and correction fails, surgery prevents amblyopia.",
+   "w": "A — Not definitive. B — Amblyopia risk. D — Inappropriate.",
+   "p": "Marfan with edge in pupil → lensectomy.",
+   "t": "9. The Difficult Cataract",
+   "tag": "CA-9.2",
+   "typ": "Case"
+  },
+  {
+   "q": "Five days after PCR, a patient has a dropped nuclear fragment in the vitreous, IOP 34 mmHg on treatment and AC inflammation. The best plan is:",
+   "o": [
+    "Anterior chamber washout only",
+    "Refer for pars plana vitrectomy and lensectomy within 1–2 weeks (sooner for uncontrolled IOP), with steroids and IOP control meanwhile",
+    "Observe for 3 months",
+    "Steroids alone indefinitely"
+   ],
+   "a": 1,
+   "e": "A dropped fragment with high IOP and inflammation needs pars plana vitrectomy and lensectomy, usually within 1–2 weeks. IOP and inflammation are treated meanwhile.",
+   "w": "A — Does not remove the fragment. C — Inflammation and glaucoma. D — Fragment remains.",
+   "p": "Dropped nucleus → PPV within 1–2 weeks.",
+   "t": "10. Intraoperative Complications",
+   "tag": "CA-10.1",
+   "typ": "Case"
+  },
+  {
+   "q": "Day 4 after phaco, a 70-year-old has pain, hand movements vision, hypopyon and dense vitritis. The best initial management according to EVS is:",
+   "o": [
+    "Vitreous tap and intravitreal vancomycin 1 mg plus ceftazidime 2.25 mg, with immediate vitrectomy reserved for light perception vision",
+    "Immediate PPV for all",
+    "Topical antibiotics and steroids only",
+    "IV antibiotics as main treatment"
+   ],
+   "a": 0,
+   "e": "EVS: tap-and-inject for hand movements or better; vitrectomy for light perception only. Many surgeons now vitrectomise earlier with modern small-gauge systems.",
+   "w": "B — EVS showed benefit only at LP. C — Inadequate. D — No added benefit.",
+   "p": "EVS: HM+ → tap/inject; LP → PPV.",
+   "t": "11. Postoperative Complications",
+   "tag": "CA-11.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 3-year-old needs bilateral cataract surgery. The adult emmetropic IOL power is 26 D. The best target refraction is:",
+   "o": [
+    "About +4 D hyperopia, to allow for expected myopic shift with growth",
+    "+10 D",
+    "Emmetropia",
+    "−2 D myopia"
+   ],
+   "a": 0,
+   "e": "Using the rule of 7 (age + target ≈ 7), a 3-year-old targets about +4 D. Spectacles correct the residual hyperopia.",
+   "w": "B — Too hyperopic; amblyopia risk. C — Later high myopia. D — Becomes high myopia.",
+   "p": "Rule of 7 for paediatric IOL target.",
+   "t": "12. Paediatric Cataract & Lens Disorders",
+   "tag": "CA-12.1",
+   "typ": "Data"
+  },
+  {
+   "q": "A competent 80-year-old with dense bilateral cataracts and 3/60 vision refuses surgery after full explanation. The family asks the surgeon to proceed anyway. The correct approach is:",
+   "o": [
+    "Sedate and operate",
+    "Operate with family consent",
+    "Respect the patient’s informed refusal, document the discussion, and offer ongoing support and review",
+    "Discharge from care"
+   ],
+   "a": 2,
+   "e": "Autonomy means a competent adult’s refusal must be respected. Samira Kohli and other rulings reinforce informed consent.",
+   "w": "A — Unethical and illegal. B — Not valid for a competent adult. D — Care should continue.",
+   "p": "Competent refusal = respect and document.",
+   "t": "13. Cataract Services, Outcomes, Ethics & Trials",
+   "tag": "CA-13.1",
+   "typ": "Case"
+  }
+ ],
+ "_Comprehensive_Ophthalmology": [
+  {
+   "q": "Retinoscopy at 67 cm neutralises at +1.00 D in the 90° meridian and at −1.00 D in the 180° meridian. The net refraction in minus-cylinder form is:",
+   "o": [
+    "−2.50 / +2.00 × 90",
+    "−0.50 / −2.00 × 90",
+    "−0.50 / −2.00 × 180",
+    "+1.00 / −2.00 × 180"
+   ],
+   "a": 1,
+   "e": "Subtracting the working distance (1.50 D): the 90° meridian is −0.50 D and the 180° meridian is −2.50 D. In minus-cylinder form the sphere is the least minus (−0.50), the cylinder is the difference (−2.00), and the cylinder axis lies along the meridian that carries the sphere power, here 90°.",
+   "w": "A — The sphere and cylinder have been combined incorrectly. C — The axis is wrong; the more minus power lies in the 180° meridian, so the cylinder axis is 90°. D — The working distance has not been subtracted.",
+   "p": "Write the least minus meridian as the sphere; the cylinder axis is that meridian.",
+   "t": "1. Clinical Examination, Refraction & Low Vision",
+   "tag": "CO-1.2",
+   "typ": "Data"
+  },
+  {
+   "q": "A 45-year-old emmetrope with an amplitude of accommodation of 4 D wants to read comfortably at 33 cm. Using the rule of keeping half the amplitude in reserve, the reading add needed is:",
+   "o": [
+    "+0.50 D",
+    "+2.00 D",
+    "+3.00 D",
+    "+1.00 D (3 D needed, 2 D available comfortably)"
+   ],
+   "a": 3,
+   "e": "The working distance of 33 cm needs 3 D. Half of 4 D (2 D) is used comfortably, so the add is 3 − 2 = 1 D. Amplitude falls with age (Duane curve), reaching about 1 D by 60.",
+   "w": "A — It is too little. B — It is too much. C — It ignores available accommodation.",
+   "p": "Add = demand − half amplitude.",
+   "t": "1. Clinical Examination, Refraction & Low Vision",
+   "tag": "CO-1.3",
+   "typ": "Data"
+  },
+  {
+   "q": "A patient with unilateral upper lid retraction and lid lag on downgaze most likely has:",
+   "o": [
+    "Third nerve palsy",
+    "Horner syndrome",
+    "Thyroid eye disease (Dalrymple and von Graefe signs)",
+    "Myasthenia"
+   ],
+   "a": 2,
+   "e": "Overaction of Müller muscle and levator fibrosis retract the lid, so it lags on downgaze. Unilateral TED is common. Check thyroid function and antibodies (TRAb). Smoking cessation is important.",
+   "w": "A — It causes ptosis. B — It causes ptosis. D — It usually causes ptosis.",
+   "p": "Lid retraction + lag: TED.",
+   "t": "2. Lids, Lacrimal System & Orbit",
+   "tag": "CO-2.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with orbital cellulitis and diabetic ketoacidosis has black necrotic nasal turbinates. The likely diagnosis is:",
+   "o": [
+    "Rhino-orbito-cerebral mucormycosis, needing urgent debridement and IV amphotericin B",
+    "Bacterial cellulitis",
+    "Aspergillosis",
+    "Allergic sinusitis"
+   ],
+   "a": 0,
+   "e": "Mucormycosis surged in India during COVID-19, linked with steroids and diabetes. Orbital exenteration may be needed. Retrobulbar amphotericin (TRAMB) is used in some cases.",
+   "w": "B — It does not cause black necrosis. C — It is less acute. D — It is not necrotic.",
+   "p": "DKA + black eschar: mucormycosis.",
+   "t": "2. Lids, Lacrimal System & Orbit",
+   "tag": "CO-2.4",
+   "typ": "Case"
+  },
+  {
+   "q": "A woman with rheumatoid arthritis and severe dry eye develops a sudden paracentral corneal melt with no infiltrate. Besides urgent rheumatology input, the immediate ocular priority is:",
+   "o": [
+    "Protect the globe: lubrication, bandage contact lens or cyanoacrylate glue for thinning, and avoid topical NSAIDs",
+    "Penetrating keratoplasty as the first step",
+    "Topical NSAIDs to reduce the inflammation",
+    "Intensive preserved artificial tears hourly"
+   ],
+   "a": 0,
+   "e": "Sterile corneal melts in rheumatoid arthritis signal active systemic vasculitis and carry a risk of mortality. Systemic immunosuppression is needed. Locally, preservative-free lubrication, oral doxycycline (anti-collagenase), bandage lenses, tissue adhesive and, if needed, tectonic grafting protect the eye.",
+   "w": "B — Grafting an inflamed, dry eye without systemic control usually fails. C — Topical NSAIDs can accelerate corneal melting in dry eyes. D — Preservatives are toxic at this frequency.",
+   "p": "Rheumatoid corneal melt = systemic vasculitis: treat the patient, protect the eye.",
+   "t": "3. Conjunctiva, Cornea & Ocular Surface",
+   "tag": "CO-3.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with discrete granular stromal deposits plus lattice lines plans to have LASIK. A TGFBI mutation (R124H) is found. The advice is:",
+   "o": [
+    "Corneal cross-linking first",
+    "Proceed with LASIK",
+    "PRK is always safe",
+    "Avoid LASIK, because granular corneal dystrophy type 2 (Avellino) worsens markedly after it"
+   ],
+   "a": 3,
+   "e": "Granular corneal dystrophy type 2 (Avellino) comes from the TGFBI R124H mutation and shows both granular and lattice-like deposits. After LASIK, deposits build up rapidly in the flap interface and reduce vision. Genetic testing helps in suspicious cases.",
+   "w": "A — CXL does not treat stromal dystrophy. B — LASIK triggers rapid deposit growth in the interface. C — Recurrence also occurs after PRK.",
+   "p": "Avellino (TGFBI R124H) = avoid LASIK.",
+   "t": "3. Conjunctiva, Cornea & Ocular Surface",
+   "tag": "CO-3.5",
+   "typ": "Case"
+  },
+  {
+   "q": "Three days after uneventful phacoemulsification with a target of plano, a patient’s refraction is −2.5 D. The anterior chamber is slightly shallower than in the fellow eye, and clear fluid separates the IOL optic from the posterior capsule. The best management is:",
+   "o": [
+    "Nd:YAG laser capsulotomy to release the trapped fluid",
+    "Hyperosmotic agents and cycloplegia",
+    "Observe; the myopia will resolve as the cornea clears",
+    "Exchange the IOL for one of lower power"
+   ],
+   "a": 0,
+   "e": "In capsular block syndrome, the capsulorhexis edge seals against the optic and traps viscoelastic or fluid behind it, pushing the IOL forward and causing a myopic shift, sometimes with raised IOP. An Nd:YAG opening in the peripheral posterior capsule (or the anterior capsule beyond the optic edge) releases the fluid. A late form, with milky fluid in the bag, appears months to years after surgery.",
+   "w": "B — These treat aqueous misdirection or angle closure, not fluid trapped in the capsular bag. C — The shift is caused by the IOL’s position, not corneal oedema. D — The IOL power is correct; it has been pushed forward by fluid trapped in the bag.",
+   "p": "Unexpected early myopia plus fluid behind the optic means capsular block, not the wrong IOL.",
+   "t": "4. Cataract & Lens Surgery",
+   "tag": "CO-4.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient on tamsulosin has billowing iris during phaco despite pupil devices. The best step is:",
+   "o": [
+    "Lower flow and bottle height, inject dispersive OVD, intracameral phenylephrine or epinephrine, and use iris hooks or rings",
+    "Raise flow",
+    "Ignore it",
+    "Increase vacuum"
+   ],
+   "a": 0,
+   "e": "IFIS iris loses tone, so lower fluidics, dispersive OVD and intracameral alpha-agonists help it stop billowing. Hooks or rings are effective. Intracameral drugs restore tone.",
+   "w": "B — It worsens iris prolapse. C — It risks iris damage. D — It worsens it.",
+   "p": "IFIS: low flow, OVD, intracameral drugs.",
+   "t": "4. Cataract & Lens Surgery",
+   "tag": "CO-4.7",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with POAG has progression despite IOP of 15 mmHg on two drugs. The best step is:",
+   "o": [
+    "Accept progression",
+    "Add a third drug always",
+    "Reassess target IOP (lower it), check adherence and consider SLT, MIGS or trabeculectomy",
+    "Stop drops"
+   ],
+   "a": 2,
+   "e": "Target IOP depends on stage, rate of progression and life expectancy. Check for other causes (NTG mimics, disc haemorrhages).",
+   "w": "A — It risks vision loss. B — Surgery may be better. D — It raises IOP.",
+   "p": "Progression at target: lower target.",
+   "t": "5. Glaucoma",
+   "tag": "CO-5.3",
+   "typ": "Case"
+  },
+  {
+   "q": "In neovascular glaucoma with open angle and new vessels, the best first treatment is:",
+   "o": [
+    "Trabeculectomy alone",
+    "Laser iridotomy",
+    "Pilocarpine",
+    "Intravitreal anti-VEGF to regress vessels, plus PRP for the ischaemia, and IOP control"
+   ],
+   "a": 3,
+   "e": "Anti-VEGF works within days. PRP gives lasting effect. Tube surgery or cyclophotocoagulation suits closed angles.",
+   "w": "A — It often fails without regression. B — It is not the mechanism. C — It worsens inflammation.",
+   "p": "NVG: anti-VEGF + PRP.",
+   "t": "5. Glaucoma",
+   "tag": "CO-5.5",
+   "typ": "Case"
+  },
+  {
+   "q": "In BRVO with macular oedema, the BRVO study (laser) and BRAVO (ranibizumab) changed practice because:",
+   "o": [
+    "Anti-VEGF gave faster and greater acuity gain than laser, which became second-line",
+    "Observation was best",
+    "Laser was better",
+    "Both were equal"
+   ],
+   "a": 0,
+   "e": "Treatment timing matters: wait for haemorrhages to clear for laser. Ischaemic BRVO may need sector laser for neovascularisation.",
+   "w": "B — Treatment helped. C — Anti-VEGF was better. D — Anti-VEGF was better.",
+   "p": "BRVO macular oedema: anti-VEGF first.",
+   "t": "6. Medical Retina",
+   "tag": "CO-6.3",
+   "typ": "Data"
+  },
+  {
+   "q": "Pneumatic retinopexy suits:",
+   "o": [
+    "Inferior breaks",
+    "A single break or breaks within one clock hour in the superior two-thirds of the retina, in a phakic eye with good positioning",
+    "Multiple breaks across the fundus",
+    "PVR"
+   ],
+   "a": 1,
+   "e": "The PIVOT trial showed better vision and less metamorphopsia with pneumatic retinopexy than vitrectomy in suitable eyes.",
+   "w": "A — They cannot be tamponaded easily. C — They need vitrectomy or buckle. D — It needs vitrectomy.",
+   "p": "Pneumatic: superior single break.",
+   "t": "7. Surgical Retina for the Comprehensive Ophthalmologist",
+   "tag": "CO-7.2",
+   "typ": "Data"
+  },
+  {
+   "q": "A 4-year-old girl has oligoarticular JIA, is ANA-positive and was diagnosed 1 year ago. The recommended uveitis screening interval is:",
+   "o": [
+    "Every 12 months",
+    "Only when the eye becomes red",
+    "Every 3 months",
+    "Every 6 months"
+   ],
+   "a": 2,
+   "e": "JIA-associated uveitis is typically chronic, bilateral and asymptomatic, so screening is essential. The highest risk is oligoarticular or RF-negative polyarticular JIA, ANA-positive, onset before 7 years and within 4 years of diagnosis, and it needs screening every 3 months. Complications include band keratopathy, cataract, glaucoma and CME.",
+   "w": "A — This is for low-risk groups. B — JIA uveitis is typically white and silent. D — This is for moderate risk.",
+   "p": "JIA, ANA-positive, onset before 7, within 4 years of diagnosis: screen every 3 months.",
+   "t": "8. Uveitis & Scleritis",
+   "tag": "CO-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with papilloedema and normal MRI but abnormal MRV showing a filling defect in the transverse sinus has:",
+   "o": [
+    "IIH",
+    "Malignant hypertension",
+    "Cerebral venous sinus thrombosis, needing anticoagulation",
+    "Optic neuritis"
+   ],
+   "a": 2,
+   "e": "Thrombosis in a venous sinus blocks CSF drainage and raises pressure, mimicking IIH on MRI. Risk factors include pregnancy, oral contraceptives, dehydration and thrombophilia. Treat urgently to prevent stroke.",
+   "w": "A — It requires normal MRV. B — Malignant hypertension causes retinopathy with very high BP, not an MRV filling defect. D — Optic neuritis is usually unilateral with pain and no venous sinus defect.",
+   "p": "Papilloedema + MRV defect: CVST.",
+   "t": "9. Neuro-Ophthalmology",
+   "tag": "CO-9.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 5-year-old with anisometropic amblyopia (6/36 right, 6/6 left) is given full spectacles. The next step after 16 weeks of glasses alone is:",
+   "o": [
+    "Patch immediately on day 1",
+    "Stop glasses",
+    "Wait until age 10",
+    "Start patching or atropine if acuity has stopped improving, since refractive adaptation alone often gives several lines of gain"
+   ],
+   "a": 3,
+   "e": "PEDIG showed many children improve with glasses alone over 16–18 weeks. Older children (up to teenage) may still improve with treatment. Dichoptic therapy is an alternative.",
+   "w": "A — Glasses alone first may suffice. B — They are essential. C — It reduces benefit.",
+   "p": "Amblyopia: glasses first, then occlusion.",
+   "t": "10. Paediatric Ophthalmology & Strabismus",
+   "tag": "CO-10.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with an open globe injury needs:",
+   "o": [
+    "Pressure patch",
+    "Topical drops",
+    "B-scan ultrasound with pressure",
+    "A rigid shield (no patch), nil by mouth, IV antibiotics, tetanus cover and urgent repair"
+   ],
+   "a": 3,
+   "e": "CT excludes intraocular foreign bodies. Primary repair within 24 hours reduces endophthalmitis. Prophylactic intravitreal antibiotics may be considered with IOFB.",
+   "w": "A — It may extrude contents. B — Avoid them. C — Avoid pressure.",
+   "p": "Open globe: shield, antibiotics, repair.",
+   "t": "11. Ocular Trauma & Emergencies",
+   "tag": "CO-11.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A Chinese woman has taken hydroxychloroquine for 8 years. Her 10-2 field and central OCT are normal. To screen properly, the next step is:",
+   "o": [
+    "Perform an EOG only",
+    "Add 24-2 or 30-2 fields and wider-field OCT, because Asian patients often show a pericentral pattern",
+    "Stop hydroxychloroquine immediately",
+    "Stop screening, because the results are normal"
+   ],
+   "a": 1,
+   "e": "AAO guidance (2016, revised 2020) recommends a dose of 5 mg/kg/day or less of real body weight, a baseline exam, then annual screening after 5 years (sooner with risk factors). Asian patients often develop pericentral toxicity beyond the 10-2 area, so use wider fields and OCT. mfERG and FAF are supportive.",
+   "w": "A — The EOG is not a recommended screening test. C — There is no evidence of toxicity yet. D — The pericentral pattern may be missed.",
+   "p": "HCQ in Asian patients: test pericentrally (24-2 or 30-2, wide OCT).",
+   "t": "12. Ocular Pharmacology & Systemic Disease",
+   "tag": "CO-12.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A child with poor vision, nystagmus and normal-looking fundi has an extinguished ERG. The likely diagnosis is:",
+   "o": [
+    "Cortical visual impairment",
+    "Leber congenital amaurosis, with genetic testing (for example RPE65 for gene therapy eligibility)",
+    "Albinism",
+    "Optic nerve hypoplasia"
+   ],
+   "a": 1,
+   "e": "An extinguished ERG in a nystagmic infant points to a severe photoreceptor disease. The oculodigital sign (eye poking) is common. Voretigene neparvovec treats RPE65 disease.",
+   "w": "A — ERG would be normal. C — ERG is usually normal. D — ERG would be normal.",
+   "p": "Extinguished ERG in infant: LCA.",
+   "t": "13. Investigations & Imaging",
+   "tag": "CO-13.5",
+   "typ": "Case"
+  },
+  {
+   "q": "In a trial, 20% of untreated patients progress, compared with 10% of treated patients. The number needed to treat to prevent one progression is:",
+   "o": [
+    "2",
+    "10",
+    "50",
+    "5"
+   ],
+   "a": 1,
+   "e": "Absolute risk reduction = 20% − 10% = 10% (0.1). NNT = 1 ÷ ARR = 10. Relative risk reduction is 50%, which sounds larger. Reporting NNT and ARR gives a clearer picture of clinical benefit.",
+   "w": "A — It uses relative risk. C — It is a calculation error. D — It uses the wrong difference.",
+   "p": "NNT = 1 ÷ ARR.",
+   "t": "14. Community Ophthalmology, Ethics & Practice",
+   "tag": "CO-14.1",
+   "typ": "Data"
+  },
+  {
+   "q": "The port delivery system for ranibizumab is:",
+   "o": [
+    "A biodegradable steroid implant",
+    "A topical drop",
+    "A refillable intravitreal implant inserted surgically, continuously releasing ranibizumab and refilled every few months",
+    "An oral tablet"
+   ],
+   "a": 2,
+   "e": "The system reduces injection burden but requires surgery and carries risks of endophthalmitis, conjunctival erosion and vitreous haemorrhage.",
+   "w": "A — Not this. B — Not this. D — Not this.",
+   "p": "Port delivery: refill, don’t re-inject.",
+   "t": "15. Landmark Trials & Recent Advances",
+   "tag": "CO-15.2",
+   "typ": "Recall"
+  }
+ ],
+ "_Cornea_and_Ocular_Surface": [
+  {
+   "q": "In Gullstrand’s schematic eye, the anterior and posterior corneal surfaces have powers of about:",
+   "o": [
+    "+48.8 D and −5.9 D, giving a total corneal power of about +43 D",
+    "+43 D and 0 D",
+    "+60 D and −17 D",
+    "+40 D and +3 D"
+   ],
+   "a": 0,
+   "e": "The anterior surface (air–cornea, n 1.000 to 1.376) provides most refraction. The posterior surface (cornea–aqueous, 1.376 to 1.336) is a minus lens. A keratometric index of 1.3375 applied to anterior curvature approximates total power by assuming a fixed posterior-to-anterior ratio, which fails after refractive surgery and in keratoconus.",
+   "w": "B — The posterior surface has negative power. C — These values are too large. D — The posterior surface is minus, not plus.",
+   "p": "Cornea: anterior +48.8 D, posterior −5.9 D, total about +43 D.",
+   "t": "1. Corneal Anatomy, Physiology & Investigations",
+   "tag": "CN-1.1",
+   "typ": "Data"
+  },
+  {
+   "q": "A conjunctival lesion at the limbus shows thickened hyper-reflective epithelium with an abrupt transition on high-resolution AS-OCT. After 3 months of topical 5-FU, OCT shows normal epithelial thickness. The interpretation is:",
+   "o": [
+    "Pterygium",
+    "Persistent OSSN",
+    "Resolution of ocular surface squamous neoplasia",
+    "Recurrence"
+   ],
+   "a": 2,
+   "e": "High-resolution OCT acts as an optical biopsy for OSSN and confirms resolution. Treatment usually continues one cycle beyond clinical resolution.",
+   "w": "A — OCT features differ. B — The epithelium has normalised. D — Not shown.",
+   "p": "OCT normalisation = OSSN resolution.",
+   "t": "1. Corneal Anatomy, Physiology & Investigations",
+   "tag": "CN-1.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 40-year-old woman with dry eye has collarettes at lash bases and lid margin erythema. Microscopy of an epilated lash shows mites. The best specific treatment is:",
+   "o": [
+    "Oral steroids",
+    "Topical antibiotics only",
+    "Punctal plugs",
+    "Lotilaner 0.25% drops (or tea tree oil lid scrubs)"
+   ],
+   "a": 3,
+   "e": "Demodex causes blepharitis, and lotilaner kills mites by paralysing them. Lotilaner eradicated Demodex in Saturn trials. Lid hygiene supports treatment.",
+   "w": "A — Oral steroids do not treat Demodex. B — They do not kill mites. C — Not specific.",
+   "p": "Collarettes = Demodex; lotilaner.",
+   "t": "2. Ocular Surface Disease & Dry Eye",
+   "tag": "CN-2.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 72-year-old woman has progressive inferior fornix shortening, symblepharon and oral erosions. Conjunctival biopsy shows linear IgG at the basement membrane. G6PD is normal. Disease is progressing over 3 months. The best treatment is:",
+   "o": [
+    "Topical steroids alone",
+    "Observation",
+    "Fornix reconstruction now",
+    "Systemic immunosuppression, such as mycophenolate or cyclophosphamide, or rituximab if rapid"
+   ],
+   "a": 3,
+   "e": "Ocular MMP needs systemic treatment to halt scarring. Rituximab and IVIG are used for rapidly progressive disease.",
+   "w": "A — Not enough. B — Progression continues. C — Surgery during activity worsens scarring.",
+   "p": "Progressive ocular MMP → systemic immunosuppression first.",
+   "t": "2. Ocular Surface Disease & Dry Eye",
+   "tag": "CN-2.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 25-year-old soft contact lens wearer has a 6 mm central ulcer with mucopurulent discharge, ring abscess and hypopyon. Gram stain shows Gram-negative rods. Culture confirms Pseudomonas sensitive to ciprofloxacin. After 72 hours of improvement on fortified antibiotics, the role of topical steroids is:",
+   "o": [
+    "Must be started before antibiotics",
+    "Contraindicated in all bacterial ulcers",
+    "Optional; SCUT showed no overall benefit, though some subgroups with severe central ulcers may benefit",
+    "Mandatory for all"
+   ],
+   "a": 2,
+   "e": "SCUT found steroids after 48 hours did not improve overall acuity but may help severe central non-Nocardia ulcers. Never start before organism control.",
+   "w": "A — Dangerous. B — They are not harmful in non-Nocardia ulcers. D — No overall benefit.",
+   "p": "SCUT: steroids optional after 48 h; avoid in Nocardia.",
+   "t": "3. Infectious Keratitis",
+   "tag": "CN-3.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 28-year-old with adenoviral keratoconjunctivitis 4 weeks ago has multiple subepithelial infiltrates reducing vision to 6/12. The best treatment is:",
+   "o": [
+    "Low-dose topical steroid (or cyclosporine) tapered slowly",
+    "Aciclovir",
+    "PRK immediately",
+    "Antibiotics"
+   ],
+   "a": 0,
+   "e": "Infiltrates are immune and recur when steroids stop abruptly. Cyclosporine or tacrolimus help steroid-dependent cases.",
+   "w": "B — Not active against adenovirus. C — PRK is not first-line for active adenoviral infiltrates. D — Not bacterial.",
+   "p": "Adenoviral SEIs affecting vision → slow steroid taper or cyclosporine.",
+   "t": "3. Infectious Keratitis",
+   "tag": "CN-3.4",
+   "typ": "Case"
+  },
+  {
+   "q": "A 28-year-old Indian man has a painful bilateral peripheral ulcer with an overhanging central edge. ANCA, RF, ANA, hepatitis C and syphilis serology are negative. Topical steroids and conjunctival resection fail. The next step is:",
+   "o": [
+    "Penetrating keratoplasty",
+    "Observation",
+    "Antibiotics only",
+    "Systemic immunosuppression such as methotrexate, mycophenolate or cyclophosphamide"
+   ],
+   "a": 3,
+   "e": "Bilateral aggressive Mooren ulcer in young patients needs early systemic immunosuppression. Grafts are reserved for perforation.",
+   "w": "A — Grafts melt in active Mooren ulcer. B — It progresses. C — Not infective.",
+   "p": "Bilateral Mooren in the young → systemic immunosuppression early.",
+   "t": "4. Non-Infectious Keratitis & Degenerations",
+   "tag": "CN-4.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 6-year-old with bilateral pseudodendrites unresponsive to aciclovir has painful hyperkeratotic plaques on the palms and soles. Serum tyrosine is markedly raised. The treatment is:",
+   "o": [
+    "A low-tyrosine and low-phenylalanine diet",
+    "Higher-dose antivirals",
+    "Corneal graft",
+    "Topical steroids"
+   ],
+   "a": 0,
+   "e": "Tyrosinaemia affects the cornea. Richner–Hanhart syndrome is caused by tyrosine aminotransferase deficiency. Corneal lesions resolve with diet.",
+   "w": "B — It is not HSV. C — A corneal graft is not needed for tyrosinaemia keratopathy. D — Not curative.",
+   "p": "Bilateral pseudodendrites + palmoplantar keratosis = tyrosinaemia II.",
+   "t": "4. Non-Infectious Keratitis & Degenerations",
+   "tag": "CN-4.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 22-year-old from a consanguineous family has bilateral diffuse stromal haze extending to the limbus, central thickness 450 µm and 6/36 vision. The best keratoplasty is:",
+   "o": [
+    "PTK",
+    "DMEK",
+    "Penetrating keratoplasty, as deposits involve Descemet membrane and endothelium",
+    "DALK"
+   ],
+   "a": 2,
+   "e": "Macular dystrophy is recessive (CHST6) and affects endothelium. PK gives better clarity, although DALK is sometimes chosen to avoid rejection.",
+   "w": "A — Deposits are full-thickness. B — The stroma is the main problem. D — It leaves diseased endothelium and deep deposits.",
+   "p": "Macular dystrophy: endothelium involved → often PK.",
+   "t": "5. Corneal Dystrophies",
+   "tag": "CN-5.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 58-year-old woman had DMEK for Fuchs dystrophy 6 months ago with 6/6 vision. The fellow eye has guttae, CCT 560 µm and no symptoms. The best advice is:",
+   "o": [
+    "Avoid cataract surgery forever",
+    "PK in the fellow eye",
+    "Immediate DMEK in the fellow eye",
+    "Monitor the fellow eye with pachymetry and tomography; operate when oedema or symptoms develop"
+   ],
+   "a": 3,
+   "e": "Fuchs is bilateral. Fuchs is bilateral but often asymmetric. Tomographic signs of subclinical oedema guide timing.",
+   "w": "A — Cataract surgery remains possible with careful planning. B — Excessive. C — Not needed without symptoms or oedema.",
+   "p": "Asymptomatic fellow Fuchs eye → monitor with tomography.",
+   "t": "5. Corneal Dystrophies",
+   "tag": "CN-5.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A keratoconus patient with Kmax 70 D and central scarring needs:",
+   "o": [
+    "ICRS",
+    "CXL alone",
+    "Keratoplasty (DALK preferred), as lenses and CXL will not restore vision",
+    "Glasses"
+   ],
+   "a": 2,
+   "e": "Advanced cones need surgery. DALK avoids endothelial rejection. Post-graft astigmatism may need sutures adjustments, lenses or refractive surgery.",
+   "w": "A — It suits clear corneas with lower Kmax. B — It does not treat scarring. D — They are not enough.",
+   "p": "Advanced KC with scar: DALK.",
+   "t": "6. Corneal Ectasia",
+   "tag": "CN-6.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 28-year-old with a family history of keratoconus requests LASIK. Tomography is normal in both eyes but corneal biomechanics (Corvis CBI) are abnormal. The best advice is:",
+   "o": [
+    "Proceed with SMILE as fully safe",
+    "No refractive surgery ever",
+    "Avoid LASIK; consider PRK with caution or a phakic IOL",
+    "Proceed with LASIK"
+   ],
+   "a": 2,
+   "e": "Biomechanics can be abnormal early. Abnormal biomechanics may show subclinical disease before tomography. Integrated indices (TBI) improve screening.",
+   "w": "A — Ectasia still occurs. B — Lens-based options exist. D — Biomechanical abnormality raises ectasia risk.",
+   "p": "Family history + abnormal biomechanics → avoid LASIK.",
+   "t": "6. Corneal Ectasia",
+   "tag": "CN-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 35-year-old with bilateral total LSCD after SJS has severe dry eye (Schirmer 0 mm), keratinised lid margins and bilateral NPL-free light perception with good projection. The most suitable option for vision is:",
+   "o": [
+    "KLAL",
+    "Osteo-odonto-keratoprosthesis (or Boston KPro type II)",
+    "Penetrating keratoplasty",
+    "Bilateral SLET"
+   ],
+   "a": 1,
+   "e": "OOKP is the most durable option for end-stage dry keratinised surfaces. A healthy tooth and buccal mucosa are needed.",
+   "w": "A — Fails in dry keratinised eyes. C — Fails. D — No healthy donor eye.",
+   "p": "Bilateral end-stage dry SJS → OOKP.",
+   "t": "7. Limbal Stem Cells & Ocular Surface Reconstruction",
+   "tag": "CN-7.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with a Boston KPro stops topical antibiotics and the bandage lens falls out. A week later there is pain, hypopyon and vitritis. The diagnosis is:",
+   "o": [
+    "Endophthalmitis, a major KPro risk",
+    "Sterile uveitis only",
+    "Retroprosthetic membrane",
+    "Glaucoma"
+   ],
+   "a": 0,
+   "e": "Lifelong antibiotic prophylaxis and bandage lenses reduce endophthalmitis and melt. Treat with vitreous tap and intravitreal antibiotics.",
+   "w": "B — Infection must be assumed. C — Not painful with hypopyon. D — Not this picture.",
+   "p": "KPro + stopped prophylaxis + hypopyon = endophthalmitis.",
+   "t": "7. Limbal Stem Cells & Ocular Surface Reconstruction",
+   "tag": "CN-7.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 55-year-old after PK has a central graft that was oedematous from day 1 with no inflammation and has not cleared at 6 weeks. The diagnosis and management are:",
+   "o": [
+    "HSV endotheliitis; antivirals",
+    "Primary graft failure; regraft",
+    "Rejection; steroids",
+    "Wait 1 year"
+   ],
+   "a": 1,
+   "e": "Donor tissue may be non-viable. Primary graft failure reflects non-viable donor endothelium. Eye banks track these cases.",
+   "w": "A — Not suggested. C — No inflammation and no clear interval. D — It will not clear.",
+   "p": "Never-clear graft = primary graft failure.",
+   "t": "8. Keratoplasty",
+   "tag": "CN-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "Eight months after PK for keratoconus, a patient has redness and blur with KPs on the graft only and IOP 40 mmHg. HSV history is present. The best management is:",
+   "o": [
+    "Regraft",
+    "Treat as possible rejection and herpetic endotheliitis together: intensive steroids with oral antiviral cover",
+    "Steroids alone",
+    "Antivirals alone"
+   ],
+   "a": 1,
+   "e": "HSV endotheliitis and rejection can coexist or mimic each other. Aqueous PCR helps but treatment should not wait.",
+   "w": "A — Premature. C — Risk of herpetic flare. D — Rejection would progress.",
+   "p": "Grafted eye with HSV history + KPs → steroids + antivirals.",
+   "t": "8. Keratoplasty",
+   "tag": "CN-8.4",
+   "typ": "Case"
+  },
+  {
+   "q": "A 4-year-old has an inferotemporal limbal yellow-white mass with hairs, ear tags and a lid coloboma. Refraction shows 4 D of astigmatism in that eye. The best plan is:",
+   "o": [
+    "Radiotherapy",
+    "Spectacle correction and amblyopia therapy, with lamellar excision if cosmetic or visual indications",
+    "Observation without glasses",
+    "Full-thickness PK first"
+   ],
+   "a": 1,
+   "e": "Dermoids cause astigmatism. Goldenhar limbal dermoids cause astigmatic amblyopia. Excision does not always remove the astigmatism.",
+   "w": "A — Radiotherapy is not used for limbal dermoids. C — Amblyopia will develop. D — Rarely needed.",
+   "p": "Limbal dermoid → treat amblyopia first.",
+   "t": "9. Conjunctival & Corneal Tumours",
+   "tag": "CN-9.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 40-year-old has an iron foreign body retained in the lens for 6 months with reduced ERG b-wave and brown iris. The diagnosis and plan are:",
+   "o": [
+    "Steroids only",
+    "Normal; no action",
+    "Chalcosis; observe",
+    "Siderosis bulbi; remove the foreign body with lens surgery promptly"
+   ],
+   "a": 3,
+   "e": "Iron toxicity causes heterochromia, pigmentary retinopathy and progressive ERG loss. Early removal preserves retinal function.",
+   "w": "A — Not definitive. B — ERG decline shows toxicity. C — Iron causes siderosis.",
+   "p": "Iron IOFB + falling ERG → urgent removal.",
+   "t": "10. Ocular Surface Trauma",
+   "tag": "CN-10.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old woman with unexplained bilateral band keratopathy, kidney stones and fatigue has serum calcium 3.0 mmol/L and high PTH. The best plan is:",
+   "o": [
+    "Observation",
+    "Refer for treatment of primary hyperparathyroidism, then EDTA chelation if needed",
+    "PK",
+    "EDTA only"
+   ],
+   "a": 1,
+   "e": "Band keratopathy reflects calcium. Band keratopathy may be the first sign of hypercalcaemia. Treat the cause before chelation.",
+   "w": "A — Hypercalcaemia is harmful. C — PK does not treat hypercalcaemia. D — The cause will cause recurrence.",
+   "p": "Band keratopathy → check calcium; treat the cause.",
+   "t": "11. Systemic Disease & Paediatric Cornea",
+   "tag": "CN-11.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A daily-wear soft lens user has 2+ upper tarsal papillae, mucus and lens decentration. The lenses are monthly hydrogels with poor cleaning. The best plan is:",
+   "o": [
+    "Stop lenses briefly, use mast cell stabiliser, then refit with daily disposables",
+    "Long-term topical steroid",
+    "Switch to extended wear",
+    "Excise the papillae"
+   ],
+   "a": 0,
+   "e": "Contact lens papillary conjunctivitis is driven by deposits and mechanical trauma. Daily disposables remove deposits, and a short break with anti-allergic drops settles it.",
+   "w": "B — Risks glaucoma and cataract. C — Worsens GPC. D — Excising papillae is not needed for GPC.",
+   "p": "CLPC → rest + mast cell stabiliser + daily disposables.",
+   "t": "12. Contact Lenses, Conjunctival Surgery & Eye Banking",
+   "tag": "CN-12.3",
+   "typ": "Case"
+  }
+ ],
+ "_Glaucoma": [
+  {
+   "q": "A 55-year-old Asian woman had a patent laser iridotomy for primary angle-closure suspect. Gonioscopy still shows appositional closure over 270°, with a flat iris plane and a deep central chamber. UBM is most likely to show:",
+   "o": [
+    "A closed iridotomy",
+    "A large posterior chamber with a deep sulcus",
+    "Iris bombé",
+    "Anteriorly rotated ciliary processes with no ciliary sulcus, holding the peripheral iris against the meshwork"
+   ],
+   "a": 3,
+   "e": "This is plateau iris syndrome. Anterior segment OCT cannot see behind the iris pigment epithelium, so it cannot show the ciliary body. UBM is needed to confirm anteriorly placed processes. Options include pilocarpine, argon laser peripheral iridoplasty and lens extraction, with or without endocyclophotocoagulation (“phaco-ECP plasty”).",
+   "w": "A — The iridotomy has been shown to be patent. B — A deep sulcus would let the iris fall back. C — Iris bombé would resolve after a patent iridotomy.",
+   "p": "Closed after patent PI → UBM → plateau iris.",
+   "t": "1. Anatomy, Physiology & Aqueous Dynamics",
+   "tag": "GL-1.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old male professional trumpet player has normal-tension glaucoma progressing at IOP 13 mmHg. What advice is most appropriate?",
+   "o": [
+    "High-resistance wind instruments cause large IOP spikes through Valsalva; discuss playing technique and duration, and lower the target IOP",
+    "No effect on IOP",
+    "Wind instruments lower IOP",
+    "He must stop playing permanently"
+   ],
+   "a": 0,
+   "e": "Playing high-resistance instruments (trumpet, oboe) raises intrathoracic pressure and episcleral venous pressure. Studies associate long playing hours with field loss. Treatment should still aim for a lower target IOP.",
+   "w": "B — Playing high-resistance instruments raises IOP substantially. C — They raise it. D — The decision is shared; modifying practice may be enough.",
+   "p": "Trumpet = Valsalva = IOP spike.",
+   "t": "1. Anatomy, Physiology & Aqueous Dynamics",
+   "tag": "GL-1.2",
+   "typ": "Case"
+  },
+  {
+   "q": "Ocular pulse amplitude by dynamic contour tonometry is 7 mmHg in the right eye and 2.5 mmHg in the left. The right eye has dilated episcleral vessels and IOP 26 mmHg. What is the likely cause?",
+   "o": [
+    "A carotid–cavernous fistula, raising pulsatile flow and venous pressure on the right",
+    "Right carotid stenosis",
+    "Right corneal oedema",
+    "Measurement artefact"
+   ],
+   "a": 0,
+   "e": "High-flow fistulae transmit arterial pulsation into the orbit, raising OPA, IOP and episcleral venous pressure. Carotid stenosis lowers OPA. MRI or CT angiography and catheter angiography confirm the fistula.",
+   "w": "B — Stenosis reduces OPA on the affected side. C — Oedema does not raise pulse amplitude. D — A consistent asymmetry with venous signs is significant.",
+   "p": "High OPA: think CCF.",
+   "t": "2. Clinical Evaluation: Tonometry, Gonioscopy & the Optic Disc",
+   "tag": "GL-2.1",
+   "typ": "Data"
+  },
+  {
+   "q": "A child with recurrent urinary infections has bilateral excavated discs with absent central vessels and multiple cilioretinal vessels emerging from the disc margin. Which gene and investigation are most relevant?",
+   "o": [
+    "CYP1B1; gonioscopy",
+    "OPA1; electroretinography",
+    "PAX2; renal ultrasound and renal function tests for papillorenal syndrome",
+    "PAX6; screening for Wilms tumour"
+   ],
+   "a": 2,
+   "e": "Papillorenal (renal coloboma) syndrome combines optic disc dysplasia (“vacant” disc) with renal hypoplasia. Early detection of kidney disease is crucial. The discs can be mistaken for glaucomatous cupping.",
+   "w": "A — CYP1B1 causes congenital glaucoma. B — OPA1 causes dominant optic atrophy. D — PAX6 is linked to aniridia and WAGR.",
+   "p": "Vacant disc + kidneys = PAX2.",
+   "t": "2. Clinical Evaluation: Tonometry, Gonioscopy & the Optic Disc",
+   "tag": "GL-2.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old with migraine has a homonymous right superior quadrantanopia on a 24-2. The discs look glaucomatous with cupping. What does the field pattern indicate?",
+   "o": [
+    "Lens rim artefact",
+    "Glaucoma, because the discs are cupped",
+    "Migraine aura that needs no tests",
+    "A post-chiasmal lesion such as a left temporal lobe lesion, needing neuroimaging, whatever the disc appearance"
+   ],
+   "a": 3,
+   "e": "A homonymous superior quadrantanopia (“pie in the sky”) points to the Meyer loop in the temporal lobe. Glaucoma and neurological disease can coexist. Always look at meridian respect.",
+   "w": "A — Lens rim causes a ring, not a quadrantanopia. B — Homonymous defects respecting the vertical meridian are not glaucomatous. C — A fixed field defect needs imaging.",
+   "p": "Homonymous defect → imaging.",
+   "t": "3. Perimetry",
+   "tag": "GL-3.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient has a dense superior arcuate defect in the right eye. The left eye shows a matching inferior arcuate defect. Discs are normal and IOP is 15 mmHg. What is the most important consideration?",
+   "o": [
+    "Lens rim artefact in both eyes",
+    "Bilateral non-glaucomatous causes, such as ischaemic or compressive optic neuropathy, or artefact, need to be excluded",
+    "Glaucoma, because arcuate defects are always glaucomatous",
+    "Cataract"
+   ],
+   "a": 1,
+   "e": "Arcuate defects with normal discs are unusual in glaucoma. Consider ischaemic optic neuropathy, drusen, branch retinal artery occlusion, compressive or demyelinating lesions, and functional loss. Repeat and investigate.",
+   "w": "A — Lens rim causes a ring, not arcuate defects. C — Normal discs make glaucoma unlikely. D — Cataract causes diffuse depression.",
+   "p": "Arcuate defects + normal discs → look elsewhere.",
+   "t": "3. Perimetry",
+   "tag": "GL-3.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient switches from Cirrus to Spectralis because the clinic replaces its device. Previous average RNFL was 80 µm; the new device reads 86 µm. What should be done?",
+   "o": [
+    "Conclude the RNFL has improved",
+    "Establish a new baseline on the new device; values from different devices cannot be compared directly",
+    "Stop using OCT",
+    "Average the two values"
+   ],
+   "a": 1,
+   "e": "Devices differ in scan geometry, segmentation and databases. Progression analysis is device-specific. Record the change in the notes so it is not misread.",
+   "w": "A — Device differences explain the change. C — A new baseline restores comparability. D — This mixes different scales.",
+   "p": "New device = new baseline.",
+   "t": "4. Imaging & Structure–Function",
+   "tag": "GL-4.1",
+   "typ": "Case"
+  },
+  {
+   "q": "In converting a field threshold of 25 dB to linear units (1/Lambert), why might a change from 30 to 25 dB reflect more ganglion cell loss than a change from 15 to 10 dB?",
+   "o": [
+    "Lower dB values always mean more cells lost per dB",
+    "dB is a linear scale",
+    "Both changes are equal in linear terms",
+    "It does not; the same dB change at higher sensitivity represents a much larger linear change in sensitivity"
+   ],
+   "a": 3,
+   "e": "30 dB is ten times more sensitive than 20 dB. A 5 dB drop near normal sensitivity represents a large linear loss; near 10 dB, the same dB drop represents a small linear change. This underlies the curvilinear structure–function curve.",
+   "w": "A — The log scale compresses linear change at lower sensitivities. B — dB is logarithmic. C — They differ by an order of magnitude.",
+   "p": "dB compresses early loss.",
+   "t": "4. Imaging & Structure–Function",
+   "tag": "GL-4.2",
+   "typ": "Data"
+  },
+  {
+   "q": "A 62-year-old pseudophakic patient is considered for omidenepag isopropyl. Which concern is most relevant?",
+   "o": [
+    "Omidenepag has been associated with macular oedema in pseudophakic or aphakic eyes and is restricted in such eyes in some regions",
+    "It is contraindicated in phakic eyes",
+    "It causes iris darkening like PGAs",
+    "It is a β-blocker"
+   ],
+   "a": 0,
+   "e": "Omidenepag increases both trabecular and uveoscleral outflow. Its interaction with tafluprost increases inflammation. It is an option for patients intolerant of PGA periocular changes.",
+   "w": "B — Concerns relate to pseudophakic and aphakic eyes. C — Omidenepag does not act on FP receptors and causes less pigmentation. D — It is an EP2 receptor agonist.",
+   "p": "Omidenepag: CME risk in pseudophakes.",
+   "t": "5. Primary Open-Angle Glaucoma, NTG & Ocular Hypertension",
+   "tag": "GL-5.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with progressing NTG needs IOP of about 8–10 mmHg. Which intervention is most likely to achieve this?",
+   "o": [
+    "Adding a fourth drop",
+    "Trabeculectomy with mitomycin C",
+    "Canal-based MIGS",
+    "SLT alone"
+   ],
+   "a": 1,
+   "e": "Trabeculectomy drains aqueous to the subconjunctival space, bypassing episcleral venous pressure. It can achieve IOP of 8–10 mmHg; discuss hypotony and infection risks carefully.",
+   "w": "A — This adds little. C — Canal MIGS rarely reaches single digits because of the episcleral venous floor. D — SLT has a modest effect at low IOP.",
+   "p": "Single-digit target: trab + MMC.",
+   "t": "5. Primary Open-Angle Glaucoma, NTG & Ocular Hypertension",
+   "tag": "GL-5.3",
+   "typ": "Case"
+  },
+  {
+   "q": "In a pseudophakic eye with an anterior chamber IOL and no peripheral iridotomy, the eye develops iris bombé and high IOP. What is the mechanism and treatment?",
+   "o": [
+    "Malignant glaucoma; vitrectomy",
+    "Pseudophakic pupil block; perform a laser iridotomy",
+    "Open-angle glaucoma; SLT",
+    "Steroid response; stop steroids"
+   ],
+   "a": 1,
+   "e": "Without a peripheral iridectomy, the IOL can block aqueous flow at the pupil. AC IOLs and some sulcus IOLs can block the pupil. Peripheral iridotomy prevents it.",
+   "w": "A — The chamber is deep centrally with bombé, typical of pupil block. C — The angle is closed. D — Bombé indicates pupil block.",
+   "p": "AC IOL without PI: pupil block.",
+   "t": "6. Primary Angle-Closure Disease",
+   "tag": "GL-6.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 66-year-old with an acute attack is allergic to sulphonamides. Which systemic approach is safest to lower IOP?",
+   "o": [
+    "Hyperosmotic agent (mannitol IV, or oral isosorbide or glycerol if not diabetic), plus topical drugs and early laser",
+    "Methazolamide",
+    "Atropine",
+    "Acetazolamide"
+   ],
+   "a": 0,
+   "e": "Topical β-blockers, α-agonists and (with caution) topical CAIs can still be used. Laser or paracentesis may be needed if IOP stays high.",
+   "w": "B — Methazolamide is also a sulfonamide. C — Atropine worsens pupil block. D — Acetazolamide is a sulfonamide and is contraindicated.",
+   "p": "Sulfa allergy: avoid systemic CAIs.",
+   "t": "6. Primary Angle-Closure Disease",
+   "tag": "GL-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "After phaco with a sulcus single-piece IOL, a patient has intermittent hyphaema, raised IOP and mild uveitis. What is the most appropriate definitive treatment?",
+   "o": [
+    "Laser iridotomy",
+    "More topical steroids indefinitely",
+    "IOL exchange or repositioning into the bag, as this is UGH syndrome from IOL–iris chafing",
+    "Trabeculectomy"
+   ],
+   "a": 2,
+   "e": "Sulcus single-piece acrylic lenses have thick, square-edged haptics that rub the iris. Ultrasound biomicroscopy shows contact. Three-piece IOLs are preferred for the sulcus.",
+   "w": "A — It does not address chafing. B — This does not address the cause. D — It does not address the cause.",
+   "p": "UGH: fix the IOL.",
+   "t": "7. Secondary Glaucomas",
+   "tag": "GL-7.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with a Boston type 1 keratoprosthesis has progressive cupping. What is the best approach to IOP?",
+   "o": [
+    "Digital palpation and imaging-based monitoring, with early or concurrent tube placement because glaucoma is very common and IOP is hard to measure",
+    "Ignore IOP because the KPro protects the nerve",
+    "SLT as the main treatment",
+    "Goldmann tonometry through the optic"
+   ],
+   "a": 0,
+   "e": "Glaucoma affects most KPro patients. Many surgeons place a tube at the time of KPro surgery. Fields, OCT and photographs monitor progression.",
+   "w": "B — Glaucoma is a leading cause of vision loss after KPro. C — Access and efficacy are limited. D — Accurate tonometry is not possible through the KPro.",
+   "p": "KPro: glaucoma common, tube early.",
+   "t": "7. Secondary Glaucomas",
+   "tag": "GL-7.3",
+   "typ": "Case"
+  },
+  {
+   "q": "Which genetic finding is most relevant for a family with two children affected by PCG?",
+   "o": [
+    "A dominant MYOC variant",
+    "A mitochondrial variant",
+    "No genetic cause is ever found",
+    "Biallelic CYP1B1 variants, with each parent a carrier and a 25% risk for each future child"
+   ],
+   "a": 3,
+   "e": "Genetic testing allows counselling and early examination of future infants. Prenatal testing can be discussed.",
+   "w": "A — MYOC causes JOAG with dominant inheritance. B — PCG is not mitochondrial. C — CYP1B1 is common in India.",
+   "p": "Two affected siblings: think CYP1B1.",
+   "t": "8. Childhood Glaucoma",
+   "tag": "GL-8.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 3-year-old has a unilateral red eye with hyphaema, raised IOP and an orange iris mass. Yellow skin papules are present. What is the diagnosis?",
+   "o": [
+    "Trauma",
+    "Juvenile xanthogranuloma with iris involvement",
+    "Retinoblastoma",
+    "PCG"
+   ],
+   "a": 1,
+   "e": "JXG iris lesions bleed spontaneously. Topical or periocular steroids usually work. Skin lesions regress spontaneously.",
+   "w": "A — There is no history of trauma. C — Retinoblastoma causes a white fundus mass. D — PCG does not cause hyphaema or iris masses.",
+   "p": "Iris mass + skin papules = JXG.",
+   "t": "8. Childhood Glaucoma",
+   "tag": "GL-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with POAG on latanoprost and timolol has elevated IOP after starting systemic oral steroids for asthma. What is the best approach?",
+   "o": [
+    "Stop latanoprost",
+    "Ignore it",
+    "Add more timolol",
+    "Recognise systemic steroid-induced IOP rise; review steroid need with the physician and escalate glaucoma therapy without adding β-blockers to an asthmatic"
+   ],
+   "a": 3,
+   "e": "Systemic steroids can raise IOP. In asthma, timolol should already be avoided. Inhaled steroids carry lower risk.",
+   "w": "A — Latanoprost is not the cause. B — IOP rise risks damage. C — Timolol is risky in asthma.",
+   "p": "Systemic steroids raise IOP too.",
+   "t": "9. Medical Therapy",
+   "tag": "GL-9.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient on warfarin needs LPI. What is the best approach?",
+   "o": [
+    "Stop warfarin for a month without consulting the physician",
+    "Refuse LPI",
+    "Check INR, consider argon or 532 nm pre-treatment to reduce bleeding, and proceed if INR is within therapeutic range",
+    "Use very high YAG energy"
+   ],
+   "a": 2,
+   "e": "Anticoagulation increases bleeding from the iris. Sequential laser reduces bleeding. Coordination with the physician is best for very high INR.",
+   "w": "A — Stopping risks thrombosis. B — Iridotomy can usually be done safely. D — This increases bleeding.",
+   "p": "Anticoagulated: pre-treat, check INR.",
+   "t": "10. Laser Procedures",
+   "tag": "GL-10.1",
+   "typ": "Case"
+  },
+  {
+   "q": "Six weeks after Baerveldt implantation with an absorbable ligature, IOP suddenly falls from 26 to 4 mmHg with a shallow chamber. What has happened?",
+   "o": [
+    "Hypertensive phase",
+    "Endophthalmitis",
+    "The ligature has dissolved, opening the tube before the capsule was fully mature",
+    "Tube blockage"
+   ],
+   "a": 2,
+   "e": "Hypotony after ligature release usually settles within days. Viscoelastic reformation or cycloplegia helps if the chamber is very shallow.",
+   "w": "A — That is a rise. B — It does not explain a sudden fall. D — IOP would rise, not fall.",
+   "p": "Ligature release: transient hypotony.",
+   "t": "11. Glaucoma Surgery",
+   "tag": "GL-11.2",
+   "typ": "Case"
+  },
+  {
+   "q": "Which trial result is most relevant to an Indian surgeon deciding between LPI and lens extraction for a 60-year-old with PACG and early cataract?",
+   "o": [
+    "OHTS",
+    "LiGHT",
+    "EAGLE, which showed lens extraction gave better outcomes",
+    "ZAP"
+   ],
+   "a": 2,
+   "e": "EAGLE compared lens extraction with LPI in angle closure. EAGLE supports lens extraction in PACG. Indian surgeons must consider skill, cost and follow-up.",
+   "w": "A — OHTS studied OHT. B — LiGHT studied open-angle disease. D — ZAP studied PACS, not PACG.",
+   "p": "PACG: EAGLE supports lens out.",
+   "t": "12. Landmark Trials, Epidemiology & Public Health",
+   "tag": "GL-12.1",
+   "typ": "Case"
+  }
+ ],
+ "_Neuro-Ophthalmology": [
+  {
+   "q": "A 67-year-old has sudden bilateral homonymous upper quadrantanopias that meet at the horizontal meridian and mimic an altitudinal defect. The lesion lies in:",
+   "o": [
+    "Both optic nerves",
+    "The chiasm",
+    "Both upper calcarine banks",
+    "Both lower calcarine banks"
+   ],
+   "a": 3,
+   "e": "The lower calcarine bank serves the superior field, so bilateral lower-bank infarcts give bilateral upper quadrantanopias that can mimic altitudinal loss. A step at the vertical meridian shows its homonymous origin.",
+   "w": "A — This would give RAPDs and disc changes. B — This gives bitemporal loss. C — These give inferior defects.",
+   "p": "Bilateral lower calcarine banks → bilateral superior quadrantanopias.",
+   "t": "1. Anatomy, Examination & Investigations",
+   "tag": "NO-1.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 40-year-old woman with headache has an LP opening pressure of 24 cm H2O measured sitting up. The interpretation is:",
+   "o": [
+    "High, confirming IIH",
+    "Unreliable; it must be measured in the lateral decubitus position with legs extended",
+    "Normal, ruling out IIH",
+    "Low, suggesting CSF leak"
+   ],
+   "a": 1,
+   "e": "Opening pressure must be measured lying on the side with legs extended and the patient relaxed. Sedation, sitting and Valsalva all distort readings.",
+   "w": "A — Sitting readings are not valid. C — Sitting raises the reading, and the result is invalid. D — It is not low.",
+   "p": "Measure LP opening pressure lateral decubitus, legs extended.",
+   "t": "1. Anatomy, Examination & Investigations",
+   "tag": "NO-1.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 38-year-old has optic neuritis with severe pain and a painful sinus. CT shows sphenoid sinus opacification with bone erosion. The concern is:",
+   "o": [
+    "Sphenoid sinusitis or mucocoele causing compressive or infective optic neuropathy, possibly fungal",
+    "Typical MS optic neuritis",
+    "LHON",
+    "NAION"
+   ],
+   "a": 0,
+   "e": "Sphenoid disease lies next to the optic canal and can mimic optic neuritis. Steroids without diagnosis risk worsening invasive fungal disease.",
+   "w": "B — Bone erosion is not typical. C — This is painless. D — This is painless.",
+   "p": "Optic neuropathy + sphenoid erosion = image and drain; avoid blind steroids.",
+   "t": "2. Optic Neuritis & Inflammatory Optic Neuropathies",
+   "tag": "NO-2.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old had 60 Gy to a skull base tumour 14 months ago and now has sudden painless loss in the left eye, then the right 3 weeks later. MRI shows enhancing optic nerves and chiasm. The diagnosis is:",
+   "o": [
+    "Optic neuritis",
+    "NAION",
+    "Tumour recurrence",
+    "Radiation-induced optic neuropathy"
+   ],
+   "a": 3,
+   "e": "Radiation optic neuropathy peaks around 12–18 months and is usually above 50 Gy. Bevacizumab and hyperbaric oxygen have limited, uncertain benefit.",
+   "w": "A — The history fits radiation. B — NAION does not enhance and is rarely sequential this fast. C — Enhancement pattern and timing favour radiation injury.",
+   "p": "Painless loss 1–1.5 years after over 50 Gy with enhancement = RON.",
+   "t": "2. Optic Neuritis & Inflammatory Optic Neuropathies",
+   "tag": "NO-2.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 74-year-old with suspected GCA has a negative left temporal artery biopsy of 2.5 cm. Ultrasound shows bilateral halo signs and axillary artery involvement. The diagnosis is:",
+   "o": [
+    "GCA, with large-vessel involvement",
+    "NAION",
+    "PMR alone",
+    "Atherosclerosis"
+   ],
+   "a": 0,
+   "e": "Skip lesions and large-vessel GCA can give a negative temporal biopsy. EULAR recommends ultrasound as a first-line test in fast-track clinics.",
+   "w": "B — The vascular findings fit GCA. C — Vessel inflammation is present. D — Halo signs indicate inflammation.",
+   "p": "Negative biopsy + halo sign = GCA still likely.",
+   "t": "3. Ischaemic, Compressive, Toxic & Hereditary Optic Neuropathies",
+   "tag": "NO-3.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 45-year-old with MDR-TB on linezolid for 4 months has bilateral painless central loss with disc hyperaemia. The best management is:",
+   "o": [
+    "Continue and add steroids",
+    "Stop or reduce linezolid with the TB team",
+    "Start idebenone",
+    "Observe"
+   ],
+   "a": 1,
+   "e": "Linezolid inhibits mitochondrial protein synthesis and causes optic and peripheral neuropathy with prolonged use. Recovery after stopping is often good.",
+   "w": "A — The drug must be addressed. C — This is not LHON. D — Loss may become permanent.",
+   "p": "Prolonged linezolid → optic neuropathy; often reversible.",
+   "t": "3. Ischaemic, Compressive, Toxic & Hereditary Optic Neuropathies",
+   "tag": "NO-3.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 25-year-old woman with refractory IIH has bilateral transverse sinus stenosis with a pressure gradient of 15 mmHg on venography. Medical treatment has failed. The next option is:",
+   "o": [
+    "Observation",
+    "Bilateral optic nerve sheath fenestration only",
+    "Venous sinus stenting",
+    "Steroids"
+   ],
+   "a": 2,
+   "e": "Stenting relieves the venous outflow gradient and lowers ICP in selected patients. Lifelong antiplatelet therapy is needed at first.",
+   "w": "A — Medical treatment has failed. B — Stenting addresses the cause. D — They are not recommended long term.",
+   "p": "Refractory IIH + sinus gradient → stenting.",
+   "t": "4. Optic Disc Swelling & Congenital Disc Anomalies",
+   "tag": "NO-4.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 25-year-old has a temporal grey disc pit and a serous macular detachment that has persisted for 6 months with 6/24 vision. The best treatment is:",
+   "o": [
+    "Anti-VEGF",
+    "Steroids",
+    "Pars plana vitrectomy with posterior hyaloid separation, with or without gas and laser",
+    "Observation for another year"
+   ],
+   "a": 2,
+   "e": "Vitrectomy with hyaloid separation is the main treatment, sometimes with inner retinal fenestration or ILM flap. Recovery can be slow.",
+   "w": "A — This is not neovascular. B — They do not help. D — Long-term detachment damages the fovea.",
+   "p": "Pit maculopathy → vitrectomy.",
+   "t": "4. Optic Disc Swelling & Congenital Disc Anomalies",
+   "tag": "NO-4.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 30-year-old woman 1 month postpartum has headache, a bitemporal defect, diabetes insipidus and a homogeneously enhancing thickened stalk. Prolactin is mildly raised. The likely diagnosis is:",
+   "o": [
+    "Lymphocytic hypophysitis",
+    "Germinoma",
+    "Sheehan syndrome",
+    "Prolactinoma"
+   ],
+   "a": 0,
+   "e": "Hypophysitis is pituitary inflammation. Hypophysitis presents peripartum and may respond to steroids. Checkpoint inhibitors can also cause hypophysitis.",
+   "w": "B — It is less likely given the postpartum timing. C — There was no haemorrhage. D — Prolactin is only mildly raised.",
+   "p": "Postpartum + stalk thickening + DI = lymphocytic hypophysitis.",
+   "t": "5. Chiasm, Retrochiasmal Pathways & Cortical Vision",
+   "tag": "NO-5.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 30-year-old claiming NPL in the right eye has full stereo of 60 seconds on Randot and no RAPD. The best management is:",
+   "o": [
+    "Accuse the patient of lying",
+    "Explain that tests show the eye is working and vision should recover, with follow-up",
+    "Order urgent MRI",
+    "Prescribe glasses for NPL"
+   ],
+   "a": 1,
+   "e": "Positive signs, such as stereo and absent RAPD, prove vision. A supportive explanation helps recovery.",
+   "w": "A — It is unhelpful. C — Positive signs show function. D — Glasses cannot treat claimed NPL with normal function.",
+   "p": "Prove function with positive tests, then reassure.",
+   "t": "5. Chiasm, Retrochiasmal Pathways & Cortical Vision",
+   "tag": "NO-5.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 40-year-old has a dilated left pupil that does not constrict with 1% pilocarpine. The patient works as a nurse and has normal motility and lids. The cause is:",
+   "o": [
+    "Adie pupil",
+    "Horner syndrome",
+    "Third nerve palsy",
+    "Pharmacological mydriasis"
+   ],
+   "a": 3,
+   "e": "Atropine-like drugs block muscarinic receptors so pilocarpine cannot act. Ask about patches, inhalers and plants.",
+   "w": "A — It would constrict to dilute pilocarpine. B — The pupil is small in Horner. C — The pupil would constrict to 1% pilocarpine.",
+   "p": "No response to 1% pilocarpine = pharmacological block or iris damage.",
+   "t": "6. The Pupil",
+   "tag": "NO-6.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 3-year-old has a new left Horner syndrome, no trauma history and normal iris colours. The most important test is:",
+   "o": [
+    "MRI from head to pelvis or chest and abdomen imaging with urine VMA/HVA for neuroblastoma",
+    "Cocaine drops only",
+    "Ptosis surgery",
+    "Reassurance"
+   ],
+   "a": 0,
+   "e": "Acquired Horner in children can be the first sign of neuroblastoma. Normal iris colour suggests acquired onset.",
+   "w": "B — Diagnosis must lead to a cause. C — Not first. D — Neuroblastoma is a risk.",
+   "p": "Acquired paediatric Horner → screen for neuroblastoma.",
+   "t": "6. The Pupil",
+   "tag": "NO-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old has a complete left third nerve palsy for 18 months with no recovery. Exotropia is 60 prism dioptres. The best surgical option is:",
+   "o": [
+    "Ptosis surgery first",
+    "Small recession only",
+    "Large LR recession or LR disinsertion with MR resection, or nasal transposition of the LR, then ptosis surgery",
+    "No surgery"
+   ],
+   "a": 2,
+   "e": "Third palsy surgery aims for primary gaze alignment. Transposition or periosteal fixation of LR are useful in complete palsy.",
+   "w": "A — It causes diplopia and exposure. B — It undercorrects large deviations. D — Alignment can be improved.",
+   "p": "Complete III palsy: squint first, ptosis second.",
+   "t": "7. Ocular Motor Cranial Nerve Palsies",
+   "tag": "NO-7.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 60-year-old woman has a red eye with corkscrew vessels, IOP 30 mmHg, mild proptosis and a right sixth nerve palsy. There was no trauma. The likely diagnosis is:",
+   "o": [
+    "Thyroid eye disease",
+    "Conjunctivitis",
+    "Direct CCF",
+    "Dural (indirect) carotid–cavernous fistula"
+   ],
+   "a": 3,
+   "e": "Dural CCFs are low-flow, often spontaneous, in older women. Treat endovascularly if vision or IOP is threatened.",
+   "w": "A — It does not cause corkscrew vessels. B — Corkscrew vessels and IOP rise fit CCF. C — It usually follows trauma and is high-flow.",
+   "p": "Spontaneous red eye + corkscrew vessels + IOP rise in older woman = dural CCF.",
+   "t": "7. Ocular Motor Cranial Nerve Palsies",
+   "tag": "NO-7.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 14-year-old has headache, upgaze palsy, light–near dissociation and lid retraction. MRI shows a pineal mass and hydrocephalus. Serum and CSF AFP and β-hCG are raised. The likely diagnosis is:",
+   "o": [
+    "Pineocytoma",
+    "Pineal cyst",
+    "Germ cell tumour (non-germinomatous) of the pineal region",
+    "Glioma"
+   ],
+   "a": 2,
+   "e": "Pineal germ cell tumours present with Parinaud syndrome. Raised markers suggest non-germinomatous types, which need chemotherapy and radiotherapy.",
+   "w": "A — It does not raise markers. B — It does not raise markers. D — Markers are typically normal.",
+   "p": "Pineal mass + Parinaud + raised AFP/hCG = germ cell tumour.",
+   "t": "8. Supranuclear & Internuclear Eye Movement Disorders",
+   "tag": "NO-8.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 68-year-old with Parkinson disease complains of blur when reading. Near exophoria is 14 Δ with a remote near point. Vertical saccades are normal. The diagnosis is:",
+   "o": [
+    "PSP",
+    "INO",
+    "Convergence insufficiency of Parkinson disease",
+    "Bilateral sixth palsy"
+   ],
+   "a": 2,
+   "e": "Parkinson disease affects vergence. Convergence insufficiency is common in Parkinson disease and causes reading diplopia. Base-in prisms help.",
+   "w": "A — Vertical saccades would be slowed. B — It causes adduction weakness on lateral gaze. D — It causes esotropia.",
+   "p": "Parkinson + near diplopia = convergence insufficiency.",
+   "t": "8. Supranuclear & Internuclear Eye Movement Disorders",
+   "tag": "NO-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 45-year-old with oscillopsia has horizontal jerk nystagmus that reverses direction every 2 minutes. MRI shows a cerebellar nodulus lesion. The best drug is:",
+   "o": [
+    "Lithium",
+    "Baclofen",
+    "4-aminopyridine",
+    "Gabapentin"
+   ],
+   "a": 1,
+   "e": "PAN is a cerebellar disorder. PAN reflects loss of nodulus/uvula inhibition of velocity storage. Baclofen restores GABA-B inhibition.",
+   "w": "A — It causes nystagmus. C — It is for downbeat nystagmus. D — It is for pendular nystagmus.",
+   "p": "PAN = nodulus; baclofen.",
+   "t": "9. Nystagmus & Other Abnormal Eye Movements",
+   "tag": "NO-9.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 55-year-old smoker has proximal leg weakness, dry mouth and mild ptosis. Strength improves briefly after exercise, and repetitive stimulation shows a 200% increment. The next step is:",
+   "o": [
+    "Pyridostigmine alone",
+    "Chest CT for small cell lung cancer and VGCC antibody testing",
+    "Observation",
+    "Thymectomy"
+   ],
+   "a": 1,
+   "e": "Lambert–Eaton is presynaptic. Lambert–Eaton shows post-exercise facilitation and a large increment at high-rate stimulation. 3,4-diaminopyridine treats symptoms.",
+   "w": "A — It does not address cancer. C — A tumour must be sought. D — Thymectomy does not treat Lambert–Eaton.",
+   "p": "Increment over 100% after exercise = LEMS; search for SCLC.",
+   "t": "10. Neuromuscular Junction Disorders & Myopathies",
+   "tag": "NO-10.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old has orthostatic headache and bilateral sixth nerve palsies. MRI shows pachymeningeal enhancement and descent of the cerebellar tonsils. There was no LP. The diagnosis is:",
+   "o": [
+    "Spontaneous intracranial hypotension",
+    "Meningitis",
+    "Chiari malformation",
+    "IIH"
+   ],
+   "a": 0,
+   "e": "CSF leaks lower pressure. SIH arises from spinal CSF leaks. Epidural blood patch or targeted repair treats it.",
+   "w": "B — No fever. C — Enhancement and orthostatic headache suggest SIH. D — Headache is orthostatic and pressure is low.",
+   "p": "Orthostatic headache + pachymeningeal enhancement = SIH.",
+   "t": "11. Headache, Facial Pain & Facial Nerve Disorders",
+   "tag": "NO-11.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 5-year-old with a morning glory disc has transient weakness of the right arm when crying. MRA shows bilateral distal ICA narrowing with collaterals. The best management is:",
+   "o": [
+    "Anticoagulation alone",
+    "Steroids",
+    "Observation",
+    "Neurosurgical revascularisation (e.g. EDAS) for moyamoya"
+   ],
+   "a": 3,
+   "e": "Moyamoya narrows cerebral arteries. Moyamoya in children causes TIAs triggered by hyperventilation. Indirect revascularisation reduces stroke risk.",
+   "w": "A — Not definitive. B — Not effective. C — Strokes may follow.",
+   "p": "Morning glory disc + TIA → moyamoya → revascularisation.",
+   "t": "12. Vascular Disease, Emergencies, Paediatric Neuro-ophthalmology & Practice",
+   "tag": "NO-12.1",
+   "typ": "Case"
+  }
+ ],
+ "_Oculoplasty_and_Orbit": [
+  {
+   "q": "A 65-year-old has left ptosis with MRD1 1 mm, levator function 14 mm and a high crease. After 2.5% phenylephrine, MRD1 rises to 3.5 mm and the right lid drops by 1 mm. Which plan is best?",
+   "o": [
+    "Observation",
+    "Frontalis sling",
+    "Bilateral assessment for Hering-unmasked right ptosis; left (and possibly right) Müller muscle–conjunctival resection or external levator advancement",
+    "Left surgery only without discussing the right"
+   ],
+   "a": 2,
+   "e": "Phenylephrine stimulates Müller muscle. A good phenylephrine response predicts MMCR success. Hering’s law unmasks contralateral ptosis.",
+   "w": "A — The ptosis is significant. B — LF is good. D — The right ptosis may appear after surgery.",
+   "p": "Phenylephrine test → MMCR + check Hering.",
+   "t": "1. Anatomy, Examination & Imaging of the Lids, Lacrimal System & Orbit",
+   "tag": "OP-1.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 70-kg patient receives 40 mL of 2% lidocaine with adrenaline for bilateral upper blepharoplasty and develops a seizure. Which statement is correct?",
+   "o": [
+    "It is an allergy; give antihistamine only",
+    "The dose (800 mg) exceeded the safe limit (~490 mg); manage airway, give benzodiazepines and 20% lipid emulsion",
+    "The dose was safe",
+    "Continue surgery"
+   ],
+   "a": 1,
+   "e": "Calculate mg from % (1% = 10 mg/mL). Lipid emulsion is the antidote for severe LAST.",
+   "w": "A — It is LAST. C — 2% = 20 mg/mL; 40 mL = 800 mg. D — It is an emergency.",
+   "p": "% × 10 = mg/mL.",
+   "t": "1. Anatomy, Examination & Imaging of the Lids, Lacrimal System & Orbit",
+   "tag": "OP-1.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 40-year-old using pilocarpine and timolol for 15 years has inferior forniceal shortening and symblepharon. The likely diagnosis and step are:",
+   "o": [
+    "Trachoma",
+    "Drug-induced pseudopemphigoid; switch to preservative-free or alternative therapy (consider SLT or surgery)",
+    "Ignore",
+    "MMP; immunosuppression always"
+   ],
+   "a": 1,
+   "e": "Some glaucoma drops cause conjunctival scarring that mimics pemphigoid. Pseudopemphigoid usually stabilises when the drug is stopped.",
+   "w": "A — No history. C — It may progress. D — It is drug-related.",
+   "p": "Long-term drops → pseudopemphigoid.",
+   "t": "2. Eyelid Malpositions",
+   "tag": "OP-2.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with paralytic ectropion after Bell palsy has exposure keratopathy. Early management includes:",
+   "o": [
+    "Observation without lubrication",
+    "Gold weight in all cases at once",
+    "Lubrication, taping, and a temporary tarsorrhaphy or botulinum-induced ptosis, before permanent surgery once recovery stops",
+    "Immediate lateral tarsal strip"
+   ],
+   "a": 2,
+   "e": "Most Bell palsy cases recover within months. Permanent options include upper lid loading (gold or platinum), lateral canthoplasty and medial canthoplasty.",
+   "w": "A — It risks ulceration. B — It is for persistent lagophthalmos. D — Recovery may still occur.",
+   "p": "Paralytic ectropion: protect first, wait for recovery.",
+   "t": "2. Eyelid Malpositions",
+   "tag": "OP-2.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A young woman with ptosis and TED is found to have fluctuating diplopia. Which test is most important before planning strabismus or lid surgery?",
+   "o": [
+    "MG assessment (antibodies, ice test, SFEMG)",
+    "Orbital ultrasound",
+    "Repeat TSH only",
+    "No test"
+   ],
+   "a": 0,
+   "e": "MG and thyroid disease share autoimmunity. MG coexists with autoimmune thyroid disease more often than chance.",
+   "w": "B — It is not diagnostic. C — It does not exclude MG. D — MG must be excluded.",
+   "p": "TED + ptosis → test for MG.",
+   "t": "3. Ptosis",
+   "tag": "OP-3.1",
+   "typ": "Case"
+  },
+  {
+   "q": "An 80-year-old with severe CPEO ptosis, poor Bell’s and weak orbicularis is unfit for surgery. Which option is safest?",
+   "o": [
+    "Large levator resection",
+    "Frontalis sling to full height",
+    "No help",
+    "Ptosis crutch glasses with lubrication"
+   ],
+   "a": 3,
+   "e": "Patients with high exposure risk can be helped without surgery. Crutches avoid surgical exposure risks.",
+   "w": "A — Exposure risk. B — Exposure risk. C — Crutches help.",
+   "p": "High-risk myogenic ptosis → crutches.",
+   "t": "3. Ptosis",
+   "tag": "OP-3.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 60-year-old has a lid nodule with lashes growing through it, unchanged for 20 years, and a pale brown colour. The best management is:",
+   "o": [
+    "Chemotherapy",
+    "Reassurance or excisional biopsy if cosmetically desired",
+    "Radiotherapy",
+    "Urgent wide excision"
+   ],
+   "a": 1,
+   "e": "A soft, raised, flesh-coloured lid lesion present for years is usually an intradermal naevus. Intradermal naevi are common benign lesions.",
+   "w": "A — It is irrelevant. C — It is irrelevant. D — It is likely benign.",
+   "p": "Lashes through + stable = benign.",
+   "t": "4. Eyelid Tumours & Eyelid Reconstruction",
+   "tag": "OP-4.1",
+   "typ": "Case"
+  },
+  {
+   "q": "After Mohs excision of a lower lid BCC, a 70-year-old has a full-thickness defect of 60% of the lid with a lax upper lid. The patient is monocular (other eye blind). Which reconstruction is best?",
+   "o": [
+    "One-stage free tarsal (or hard palate) graft with a myocutaneous advancement or Tenzel flap, avoiding occlusion of the only seeing eye",
+    "Hughes flap",
+    "Skin graft alone",
+    "Direct closure"
+   ],
+   "a": 0,
+   "e": "Two-stage flaps occlude the eye for weeks. Avoid two-stage occlusive flaps in monocular patients and children.",
+   "w": "B — It occludes the only eye for weeks. C — Full thickness needs two lamellae. D — The defect is too large.",
+   "p": "Monocular → one-stage reconstruction.",
+   "t": "4. Eyelid Tumours & Eyelid Reconstruction",
+   "tag": "OP-4.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with gustatory tearing after facial palsy wants treatment. Which dose and site are used?",
+   "o": [
+    "Into the orbicularis",
+    "Into the levator",
+    "Punctal plugs",
+    "Botulinum toxin (about 2.5–5 units) into the palpebral lobe of the lacrimal gland"
+   ],
+   "a": 3,
+   "e": "Botulinum to the lacrimal gland reduces tear secretion in gustatory tearing. Ptosis and diplopia are possible side effects.",
+   "w": "A — It weakens closure. B — It causes ptosis. C — They worsen tearing.",
+   "p": "Crocodile tears → lacrimal botox.",
+   "t": "5. The Lacrimal System",
+   "tag": "OP-5.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with severe Sjögren dry eye has persistent keratopathy despite lubricants and cyclosporine. Temporary plugs improved symptoms without watering. The next step is:",
+   "o": [
+    "DCR",
+    "Permanent punctal occlusion by thermal cautery (or punctal plugs long term)",
+    "Stop all drops",
+    "Lacrimal gland excision"
+   ],
+   "a": 1,
+   "e": "Temporary plugs relieve dry eye but often fall out, so permanent closure may be offered. A successful plug trial predicts benefit from permanent occlusion.",
+   "w": "A — It worsens dry eye. C — It worsens dry eye. D — It worsens dry eye.",
+   "p": "Plug trial success → cautery.",
+   "t": "5. The Lacrimal System",
+   "tag": "OP-5.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with mucormycosis has extensive orbital necrosis with no light perception and cavernous sinus spread. Which statement about exenteration is correct?",
+   "o": [
+    "Never exenterate",
+    "Exenterate all cases",
+    "Exenteration may be life-saving to reduce fungal load in extensive orbital disease, decided by a multidisciplinary team",
+    "TRAMB is enough for all"
+   ],
+   "a": 2,
+   "e": "Uncontrolled orbital mucormycosis can spread to the brain, so radical surgery may be needed. Decisions balance survival and morbidity.",
+   "w": "A — It may be life-saving. B — Limited disease may avoid it. D — It is for limited disease.",
+   "p": "Extensive orbital mucor → consider exenteration.",
+   "t": "6. Orbital Infection, Inflammation & Sino-Orbital Disease",
+   "tag": "OP-6.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 45-year-old has painless progressive enophthalmos of 3 mm and hypoglobus with no trauma. CT shows a small, opacified maxillary sinus with inward-bowing walls and a downward-sagging orbital floor. The diagnosis and treatment are:",
+   "o": [
+    "Silent sinus syndrome; endoscopic uncinectomy/maxillary antrostomy ± orbital floor implant",
+    "Blowout fracture; floor repair only",
+    "TED; steroids",
+    "Observation"
+   ],
+   "a": 0,
+   "e": "Silent sinus syndrome is enophthalmos from a collapsed maxillary sinus. Chronic maxillary atelectasis pulls the floor down.",
+   "w": "B — There is no trauma. C — There is enophthalmos. D — It progresses.",
+   "p": "Painless hypoglobus + small sinus = SSS.",
+   "t": "6. Orbital Infection, Inflammation & Sino-Orbital Disease",
+   "tag": "OP-6.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with TED has proptosis and the globe suddenly prolapses in front of the lids with pain. Which management is correct?",
+   "o": [
+    "Topical steroids only",
+    "Immediate manual repositioning of the globe, lubrication and planning orbital decompression",
+    "Wait for spontaneous return",
+    "Antibiotics only"
+   ],
+   "a": 1,
+   "e": "A globe pushed in front of the lids must be put back quickly to protect the nerve. Globe subluxation can stretch the optic nerve.",
+   "w": "A — Insufficient. C — Ischaemia risk. D — It is mechanical.",
+   "p": "Globe luxation → reposition + decompress.",
+   "t": "7. Thyroid Eye Disease",
+   "tag": "OP-7.1",
+   "typ": "Case"
+  },
+  {
+   "q": "Dysthyroid optic neuropathy is treated first with:",
+   "o": [
+    "Radiotherapy alone",
+    "Observation",
+    "Lid surgery",
+    "IV methylprednisolone (high dose) and urgent orbital decompression if no response within 1–2 weeks"
+   ],
+   "a": 3,
+   "e": "Signs include reduced colour vision, RAPD and field loss. Apical crowding on CT confirms. Teprotumumab may help but evidence in DON is limited.",
+   "w": "A — It is too slow. B — It risks vision loss. C — Lid surgery does not treat optic neuropathy.",
+   "p": "DON: IV steroids, then decompression.",
+   "t": "7. Thyroid Eye Disease",
+   "tag": "OP-7.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with a high-flow traumatic CCF has falling vision, IOP 40 mmHg and severe chemosis. Which is the priority?",
+   "o": [
+    "Urgent endovascular closure of the fistula, with IOP-lowering treatment meanwhile",
+    "Observation",
+    "Steroids",
+    "Trabeculectomy"
+   ],
+   "a": 0,
+   "e": "A high-flow direct fistula threatens vision, so it needs urgent closure. Direct CCFs rarely close spontaneously.",
+   "w": "B — Vision is threatened. C — They do not close the fistula. D — It does not address the cause.",
+   "p": "High-flow CCF + vision loss → urgent embolisation.",
+   "t": "8. Orbital Tumours & Vascular Lesions",
+   "tag": "OP-8.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 2-year-old has bilateral proptosis, raccoon eyes and an adrenal mass with MYCN amplification. Which statement is correct?",
+   "o": [
+    "Low-risk disease",
+    "It is rhabdomyosarcoma",
+    "High-risk neuroblastoma requiring intensive multimodal therapy (chemotherapy, surgery, stem cell transplant, immunotherapy)",
+    "Observation"
+   ],
+   "a": 2,
+   "e": "Neuroblastoma that has spread to the orbit is stage 4 disease and needs intensive treatment. Anti-GD2 immunotherapy has improved survival.",
+   "w": "A — MYCN amplification is high-risk. B — Adrenal mass indicates neuroblastoma. D — It is aggressive.",
+   "p": "MYCN amplified = high-risk NB.",
+   "t": "8. Orbital Tumours & Vascular Lesions",
+   "tag": "OP-8.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with NOE fracture has telecanthus with intercanthal distance of 42 mm and epiphora. Which repair is needed?",
+   "o": [
+    "Lateral tarsal strip",
+    "Observation",
+    "Botox",
+    "Open reduction with transnasal canthopexy and lacrimal assessment (DCR if NLDO persists)"
+   ],
+   "a": 3,
+   "e": "NOE fractures displace the medial canthal tendon and widen the eyes apart. Early repair of NOE fractures gives better results.",
+   "w": "A — It is lateral. B — It worsens. C — It is irrelevant.",
+   "p": "NOE → transnasal canthopexy.",
+   "t": "9. Orbital & Adnexal Trauma",
+   "tag": "OP-9.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 55-year-old has a blind painful eye after old trauma with dense cataract and no fundus view. The surgeon plans evisceration. Which pre-operative test is mandatory?",
+   "o": [
+    "B-scan ultrasound (± MRI) to exclude an occult intraocular tumour such as melanoma",
+    "Schirmer test",
+    "Hertel",
+    "Visual fields"
+   ],
+   "a": 0,
+   "e": "Blind painful eyes may hide tumours. Evisceration of an eye harbouring melanoma risks orbital seeding.",
+   "w": "B — It is irrelevant. C — It is irrelevant. D — The eye is blind.",
+   "p": "Opaque blind eye → B-scan first.",
+   "t": "10. Orbital Surgery & the Anophthalmic Socket",
+   "tag": "OP-10.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 45-year-old with prominent eyes (negative vector) and lower lid fat bags wants surgery. Which technique minimises lid retraction?",
+   "o": [
+    "Transcutaneous skin–muscle excision",
+    "Aggressive fat removal",
+    "Lateral tarsal strip tightening alone",
+    "Transconjunctival fat repositioning with lateral canthal support (canthopexy) and possibly midface lift"
+   ],
+   "a": 3,
+   "e": "A lower lid behind a prominent globe needs vertical support rather than tightening. Negative vector lids need vertical support.",
+   "w": "A — It risks retraction. B — It hollows. C — It may pull the lid under the globe.",
+   "p": "Negative vector → transconjunctival + support.",
+   "t": "11. Aesthetic Oculofacial Surgery",
+   "tag": "OP-11.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A newborn has a large upper lid coloboma with an exposed cornea showing epithelial defect, limbal dermoid and preauricular tags. Which step is correct?",
+   "o": [
+    "Ptosis surgery",
+    "Wait until school age",
+    "Early lid reconstruction (direct closure or lid-sharing/rotation flap) with intensive lubrication meanwhile",
+    "Remove the dermoid first"
+   ],
+   "a": 2,
+   "e": "A lid coloboma in Goldenhar syndrome exposes the cornea, so it needs early repair. Goldenhar colobomas often need early repair.",
+   "w": "A — Ptosis surgery does not close a coloboma. B — The cornea will ulcerate. D — Corneal protection first.",
+   "p": "Exposing coloboma → repair early.",
+   "t": "12. Congenital Anomalies, Facial Dystonias & Oculoplastic Practice",
+   "tag": "OP-12.1",
+   "typ": "Case"
+  }
+ ],
+ "_Paediatric_Ophthalmology_and_Strabismus": [
+  {
+   "q": "A 3-month-old has a unilateral dense cataract, and the parents decline surgery. Which outcome is most likely?",
+   "o": [
+    "Dense deprivation amblyopia with possible strabismus and nystagmus",
+    "Spontaneous clearing",
+    "Normal vision",
+    "Glaucoma only"
+   ],
+   "a": 0,
+   "e": "A dense cataract blocks visual input during the critical period. Delayed surgery beyond the critical period gives poor vision. Counsel parents clearly.",
+   "w": "B — It does not occur. C — It is unlikely. D — It is not the main outcome.",
+   "p": "Untreated dense cataract = dense amblyopia.",
+   "t": "1. Development, Examination & Visual Assessment in Children",
+   "tag": "PS-1.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 4-year-old has bilateral +6.00 D hyperopia with −2.50 D cylinder at 180 and best-corrected vision of 6/18 in each eye. The diagnosis and management are:",
+   "o": [
+    "Unilateral amblyopia; patch one eye",
+    "Optic nerve disease; MRI",
+    "No treatment needed",
+    "Bilateral ametropic and meridional amblyopia; full-time full correction and review every 3–4 months"
+   ],
+   "a": 3,
+   "e": "Bilateral refractive amblyopia improves gradually over months to a year with glasses. Patching is not usually needed.",
+   "w": "A — It is bilateral. B — The refractive error explains it. C — Amblyopia needs correction.",
+   "p": "Bilateral high error → full-time glasses.",
+   "t": "1. Development, Examination & Visual Assessment in Children",
+   "tag": "PS-1.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 6-year-old has completed amblyopia treatment with equal acuity. Patching is stopped. Which follow-up is advised?",
+   "o": [
+    "Stop glasses",
+    "Continue full-time patching forever",
+    "Review over the next year, as recurrence occurs in about a quarter, especially if patching is stopped abruptly",
+    "Discharge immediately"
+   ],
+   "a": 2,
+   "e": "Amblyopia can return after treatment stops. PEDIG found weaning patching reduces recurrence. Glasses usually continue.",
+   "w": "A — They are often still needed. B — It is unnecessary. D — Recurrence is common.",
+   "p": "Amblyopia recurrence ~25%.",
+   "t": "2. Amblyopia",
+   "tag": "PS-2.1",
+   "typ": "Data"
+  },
+  {
+   "q": "A 4-year-old with anisometropic amblyopia has 6/12 after glasses. The parents prefer Bangerter filters. Which statement is correct?",
+   "o": [
+    "Bangerter filters are ineffective",
+    "PEDIG found Bangerter filters gave similar improvement to 2 hours of patching for moderate amblyopia, with better comfort",
+    "They are a type of surgery",
+    "They are only for adults"
+   ],
+   "a": 1,
+   "e": "Bangerter filters blur the fellow eye. Filters must be strong enough to reduce fellow-eye vision below the amblyopic eye.",
+   "w": "A — They were similar. C — They are spectacle foils. D — They are used in children.",
+   "p": "Bangerter ≈ 2 h patch.",
+   "t": "2. Amblyopia",
+   "tag": "PS-2.2",
+   "typ": "Data"
+  },
+  {
+   "q": "A 5-year-old has a right head tilt and left face turn with a left hypertropia worse in right gaze and left tilt. Vertical fusional amplitude is 10 Δ. What is the best treatment?",
+   "o": [
+    "Right SO tuck",
+    "Prism glasses only lifelong",
+    "Left inferior oblique weakening (if the deviation is larger in up-right gaze), as for congenital left SO palsy",
+    "Observation"
+   ],
+   "a": 2,
+   "e": "Congenital SO palsy causes IO overaction. Congenital SO palsy often has IO overaction. IO weakening corrects much of the deviation.",
+   "w": "A — It is the wrong eye. B — Surgery corrects head posture in children. D — Head posture causes facial asymmetry.",
+   "p": "Congenital SO palsy → weaken ipsilateral IO.",
+   "t": "3. Binocular Vision & Sensory Adaptations",
+   "tag": "PS-3.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 40-year-old has monocular diplopia in the right eye that persists with the left eye covered. Pinhole improves it. The likely cause is:",
+   "o": [
+    "An optical cause such as cataract, irregular astigmatism or tear film problem",
+    "Myasthenia",
+    "Sixth nerve palsy",
+    "Skew deviation"
+   ],
+   "a": 0,
+   "e": "Monocular diplopia comes from the eye’s optics. Monocular diplopia that improves with pinhole is optical. Neuro-imaging is not needed.",
+   "w": "B — It is binocular. C — It is binocular. D — It is binocular.",
+   "p": "Pinhole fixes monocular diplopia = optical.",
+   "t": "3. Binocular Vision & Sensory Adaptations",
+   "tag": "PS-3.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 3-year-old boy with infantile esotropia has a manifest nystagmus that dampens in adduction; he fixes with the adducted eye and turns his face toward the fixing eye. The diagnosis is:",
+   "o": [
+    "Nystagmus blockage syndrome",
+    "Sixth nerve palsy",
+    "Duane syndrome",
+    "Latent nystagmus"
+   ],
+   "a": 0,
+   "e": "Convergence damps nystagmus. Convergence dampens the nystagmus, causing esotropia. Surgery often combines MR recession with posterior fixation.",
+   "w": "B — Abduction is full on doll’s head. C — Retraction is absent. D — It appears with occlusion.",
+   "p": "ET to dampen nystagmus = NBS.",
+   "t": "4. Esotropia",
+   "tag": "PS-4.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 5-year-old with an acquired left sixth palsy also has a left facial palsy and right-sided weakness. Which structure is involved?",
+   "o": [
+    "Right pons",
+    "Left cavernous sinus",
+    "Left midbrain",
+    "Left pons (fascicles of VI and VII with corticospinal tract)"
+   ],
+   "a": 3,
+   "e": "VI and VII fascicles run together in the pons. Millard–Gubler syndrome indicates a ventral pontine lesion. Urgent imaging is needed.",
+   "w": "A — Weakness is contralateral to the lesion. B — It does not cause hemiparesis. C — It affects III.",
+   "p": "VI + VII + contralateral weakness = pons.",
+   "t": "4. Esotropia",
+   "tag": "PS-4.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 30-year-old with X(T) since childhood now has constant exotropia of 40 Δ with diplopia and asthenopia. Which statement is correct?",
+   "o": [
+    "Botulinum is first choice",
+    "Surgery can restore alignment and often binocularity, improving symptoms and quality of life",
+    "Adult surgery cannot help",
+    "Prisms alone are best"
+   ],
+   "a": 1,
+   "e": "Adult strabismus surgery improves function. Adult strabismus surgery improves function and psychosocial wellbeing. Adjustable sutures help.",
+   "w": "A — It is less effective here. C — It can. D — They are poorly tolerated for 40 Δ.",
+   "p": "Adult XT → surgery helps.",
+   "t": "5. Exotropia, Vertical Deviations & Patterns",
+   "tag": "PS-5.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 30-year-old with good stereopsis has an A-pattern esotropia with bilateral +2 SOOA. Which SO weakening method best limits torsional diplopia?",
+   "o": [
+    "Complete SO tenotomy",
+    "Graded methods such as silicone expander or split tendon lengthening",
+    "SO tuck",
+    "No weakening"
+   ],
+   "a": 1,
+   "e": "SO weakening can cause torsional diplopia. Fusion makes SO weakening risky. Graded lengthening preserves the anterior fibres.",
+   "w": "A — It risks torsional diplopia. C — It strengthens the SO. D — It does not treat the A pattern.",
+   "p": "Fusing A-pattern → graded SO weakening.",
+   "t": "5. Exotropia, Vertical Deviations & Patterns",
+   "tag": "PS-5.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 4-year-old has bilateral ptosis, up-gaze palsy, large pupils with light–near dissociation and convergence–retraction nystagmus. The likely cause is:",
+   "o": [
+    "CPEO",
+    "Bilateral III palsy",
+    "A pineal region tumour or hydrocephalus (dorsal midbrain syndrome)",
+    "Myasthenia"
+   ],
+   "a": 2,
+   "e": "Dorsal midbrain compression causes upgaze palsy. Parinaud syndrome needs urgent MRI. Germinoma is common in the pineal region.",
+   "w": "A — It is not progressive in this way. B — It does not cause convergence–retraction. D — It does not cause pupils changes.",
+   "p": "Up-gaze + LND + CRN = pineal.",
+   "t": "6. Incomitant & Special Forms of Strabismus",
+   "tag": "PS-6.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 5-year-old has absent horizontal gaze in both eyes, intact vertical gaze and progressive scoliosis. The gene and finding are:",
+   "o": [
+    "CHN1; Duane",
+    "SALL4; Okihiro",
+    "KIF21A; CFEOM1",
+    "ROBO3; horizontal gaze palsy with progressive scoliosis (failure of decussation)"
+   ],
+   "a": 3,
+   "e": "Horizontal gaze palsy is linked to scoliosis. HGPPS results from uncrossed corticospinal and sensory tracts. Spine surgery may be needed.",
+   "w": "A — It is not bilateral gaze palsy. B — It is limb-related. C — It affects vertical gaze.",
+   "p": "HGPPS = ROBO3.",
+   "t": "6. Incomitant & Special Forms of Strabismus",
+   "tag": "PS-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 3-year-old has periodic alternating nystagmus with albinism. Which statement is correct?",
+   "o": [
+    "It is always acquired",
+    "It needs no assessment",
+    "Congenital PAN occurs in albinism and may cause an alternating head turn; surgery may target the predominant posture",
+    "Baclofen always cures it"
+   ],
+   "a": 2,
+   "e": "Periodic alternating nystagmus changes direction. PAN direction changes every 1–2 minutes. Observe the head turn over several minutes.",
+   "w": "A — It can be congenital. B — It does. D — It is less effective in congenital.",
+   "p": "Alternating turn → PAN.",
+   "t": "7. Nystagmus & Strabismus Surgery",
+   "tag": "PS-7.1",
+   "typ": "Case"
+  },
+  {
+   "q": "An adult had right MR recession 8 years ago and now has a consecutive exotropia with limited adduction. During surgery the MR is found attached by a thin pseudotendon 4 mm behind the intended site. The diagnosis and repair are:",
+   "o": [
+    "Stretched scar; excise the scar and advance the MR with non-absorbable sutures",
+    "Normal healing; no change",
+    "Botulinum only",
+    "LR resection only"
+   ],
+   "a": 0,
+   "e": "Muscle tendons can stretch after surgery. Stretched scar causes late weakening. Non-absorbable sutures reduce recurrence.",
+   "w": "B — It is pathological. C — It is not enough. D — It ignores the cause.",
+   "p": "Pseudotendon → stretched scar.",
+   "t": "7. Nystagmus & Strabismus Surgery",
+   "tag": "PS-7.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A child with Weill–Marchesani syndrome presents with acute angle closure. Which treatment is correct?",
+   "o": [
+    "Cycloplegia, laser iridotomy and lens removal; avoid miotics",
+    "Observation",
+    "Pilocarpine",
+    "Steroids only"
+   ],
+   "a": 0,
+   "e": "A spherophakic lens moves forward and blocks the pupil. Microspherophakia causes pupil block. Lensectomy is definitive.",
+   "w": "B — It is an emergency. C — It worsens block. D — It is not enough.",
+   "p": "Microspherophakia + angle closure → avoid miotics.",
+   "t": "8. Paediatric Cataract & Aphakia",
+   "tag": "PS-8.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A child had an IOL at age 1 and is now 10 with −7 D anisometropic myopia and intolerance of contact lenses. Which option is most suitable?",
+   "o": [
+    "Laser retinopexy",
+    "Patching only",
+    "Piggyback sulcus IOL or IOL exchange (with careful biometry)",
+    "Atropine"
+   ],
+   "a": 2,
+   "e": "Children’s eyes grow and become myopic. Large myopic shifts can be managed surgically if glasses/contacts fail.",
+   "w": "A — Laser retinopexy does not correct myopia. B — It does not correct refraction. D — It does not help.",
+   "p": "Large myopic shift → piggyback/exchange.",
+   "t": "8. Paediatric Cataract & Aphakia",
+   "tag": "PS-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 5-year-old had bilateral lensectomy as an infant. IOP is now 30 mmHg with an open angle and enlarged cupping. The CGRN classification is:",
+   "o": [
+    "Primary congenital glaucoma",
+    "Glaucoma following cataract surgery",
+    "JOAG",
+    "Angle-closure glaucoma"
+   ],
+   "a": 1,
+   "e": "Glaucoma often follows childhood cataract surgery. It is the commonest secondary childhood glaucoma. Angle surgery and tubes are used.",
+   "w": "A — It is secondary. C — It is secondary. D — The angle is open.",
+   "p": "Post-lensectomy glaucoma = separate CGRN category.",
+   "t": "9. Childhood Glaucoma & Anterior Segment Anomalies",
+   "tag": "PS-9.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 16-year-old with regressed ROP presents with sudden floaters and a superotemporal retinal tear near lattice-like peripheral changes. The best management is:",
+   "o": [
+    "Observe",
+    "Vitrectomy immediately",
+    "Steroids",
+    "Laser retinopexy for the tear and lifelong peripheral monitoring"
+   ],
+   "a": 3,
+   "e": "Regressed ROP leaves peripheral weakness. Late RD after ROP may be rhegmatogenous. Prophylactic treatment helps.",
+   "w": "A — Tear may progress. B — It is not needed for a tear alone. C — They do not help.",
+   "p": "Regressed ROP → late RD.",
+   "t": "10. Retinopathy of Prematurity & Paediatric Retina",
+   "tag": "PS-10.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 3-year-old has fever, a swollen red upper lid and chemosis. Eye movements are restricted and painful. CT shows a subperiosteal abscess medially, 8 mm wide, with reduced vision. The best management is:",
+   "o": [
+    "IV antibiotics only",
+    "Oral antibiotics",
+    "Observation",
+    "Urgent surgical drainage with IV antibiotics"
+   ],
+   "a": 3,
+   "e": "Small medial abscesses in young children may resolve with antibiotics, but vision loss or large size needs drainage.",
+   "w": "A — It is large with vision loss. B — It is not enough. C — It is dangerous.",
+   "p": "SPA + vision loss → drain.",
+   "t": "11. Lids, Lacrimal, Orbit & External Eye in Children",
+   "tag": "PS-11.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 6-year-old with NF1 has new 6/18 vision in one eye and an RAPD. MRI shows an enlarged optic nerve. The best management is:",
+   "o": [
+    "Observation",
+    "Chemotherapy (carboplatin/vincristine) because of visual decline",
+    "Surgery",
+    "Radiotherapy"
+   ],
+   "a": 1,
+   "e": "Many optic pathway gliomas in NF1 stay stable, so vision rather than size guides treatment. OPG treatment is triggered by visual decline, not imaging alone.",
+   "w": "A — Vision is declining. C — It causes blindness. D — It is avoided in NF1.",
+   "p": "NF1 OPG + vision loss → chemo.",
+   "t": "12. Paediatric Neuro-Ophthalmology, Syndromes & Public Health",
+   "tag": "PS-12.1",
+   "typ": "Case"
+  }
+ ],
+ "_Refractive_Surgery": [
+  {
+   "q": "A patient after myopic LASIK with a 5.5 mm zone has night haloes. Pupil is 7 mm and spherical aberration 0.60 µm. Residual bed is 330 µm and refraction is plano. The best option is:",
+   "o": [
+    "Brimonidine as cure",
+    "Further myopic ablation with a 5 mm zone",
+    "No option exists",
+    "Topography-guided enhancement to enlarge the effective optical zone, if tissue and tomography allow"
+   ],
+   "a": 3,
+   "e": "Small zones and large pupils cause positive spherical aberration. Topography-guided treatment can enlarge the zone, and low-dose pilocarpine or brimonidine helps temporarily.",
+   "w": "A — Only temporary relief. B — Worsens haloes. C — Options exist.",
+   "p": "Small zone + big pupil haloes → topo-guided zone enlargement.",
+   "t": "1. Optics, Aberrations & Refractive Error",
+   "tag": "RF-1.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 45-year-old emmetropic presbyope wants freedom from reading glasses. The non-dominant eye tolerated a −1.25 D contact lens trial for 2 weeks. The best option is:",
+   "o": [
+    "Bilateral −1.25 D",
+    "Corneal inlay in both eyes",
+    "Full monovision −3.00 D",
+    "Mini-monovision with the non-dominant eye targeted to about −1.25 D"
+   ],
+   "a": 3,
+   "e": "A successful contact lens trial predicts surgical monovision tolerance. Mini-monovision preserves stereopsis and distance vision while giving intermediate and some near vision.",
+   "w": "A — Loses distance vision. B — Inlays in both eyes would blur distance in both. C — Not tolerated as well.",
+   "p": "Trial first; mini-monovision 1.0–1.5 D.",
+   "t": "1. Optics, Aberrations & Refractive Error",
+   "tag": "RF-1.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 40-year-old with K readings of 39.5 D in both eyes and −2.00 D myopia has no history of surgery documented. The most important next step is:",
+   "o": [
+    "Diagnose keratoconus",
+    "Proceed with LASIK",
+    "Diagnose hyperopia",
+    "Ask specifically about previous refractive surgery and check tomography for ablation patterns"
+   ],
+   "a": 3,
+   "e": "Very flat corneas in a myope suggest previous myopic ablation, which changes ectasia risk, enhancement planning and future IOL calculations.",
+   "w": "A — Flat Ks are not typical. B — May be a post-LASIK cornea. C — Refraction is myopic.",
+   "p": "K <40 D in a myope = previous ablation until proven otherwise.",
+   "t": "2. Patient Evaluation & Screening",
+   "tag": "RF-2.2",
+   "typ": "Data"
+  },
+  {
+   "q": "A 24-year-old has −6.50 D, CCT 515 µm, normal tomography and a planned 6.5 mm zone with a 110 µm femtosecond flap. Ablation depth is about 92 µm. The PTA and best advice are:",
+   "o": [
+    "PTA about 39%; borderline, so consider a thinner flap, SMILE or PRK after full counselling",
+    "PTA 60%; absolute contraindication",
+    "PTA 18%; proceed freely",
+    "PTA irrelevant with femtosecond flaps"
+   ],
+   "a": 0,
+   "e": "PTA = (110 + 92)/515 ≈ 39%, close to the 40% threshold. Young age adds risk, so a thinner flap or flapless procedure reduces it.",
+   "w": "B — Miscalculated. C — Ignores the flap. D — PTA still matters with femtosecond flaps.",
+   "p": "PTA close to 40% in young patient → reduce altered tissue.",
+   "t": "2. Patient Evaluation & Screening",
+   "tag": "RF-2.4",
+   "typ": "Data"
+  },
+  {
+   "q": "A topography-guided ablation for a highly irregular cornea after radial keratotomy is best performed as:",
+   "o": [
+    "Surface ablation, often with mitomycin C, with a cautious refractive target",
+    "LASIK with a thick flap",
+    "SMILE",
+    "Full correction of irregularity regardless of depth"
+   ],
+   "a": 0,
+   "e": "Topography-guided treatment after RK is done as surface ablation with MMC, with a limited depth.",
+   "w": "B — LASIK risks splitting RK incisions. C — SMILE does not treat irregularity. D — Full correction regardless of depth is unsafe.",
+   "p": "Post-RK: surface topo-guided.",
+   "t": "3. Excimer Laser Physics & Ablation Profiles",
+   "tag": "RF-3.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A surgeon notices more overcorrections during dry winter months. The most likely explanation is:",
+   "o": [
+    "The laser emits a different wavelength",
+    "Patients are older in winter",
+    "Lower humidity causing stromal dehydration and greater ablation",
+    "Tracker failure"
+   ],
+   "a": 2,
+   "e": "Winter air is drier, so the stromal bed loses water faster. Dry stroma ablates more per pulse, causing overcorrection. Controlling theatre humidity and timing reduces this seasonal variation.",
+   "w": "A — Wavelength is fixed. B — Age is not the explanation. D — Tracker failure is not seasonal.",
+   "p": "Dry season: over.",
+   "t": "3. Excimer Laser Physics & Ablation Profiles",
+   "tag": "RF-3.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with previous 8-incision RK and −2.50 D residual myopia with regular topography wants correction. The best option is:",
+   "o": [
+    "SMILE",
+    "PRK with mitomycin C, avoiding a flap through the incisions",
+    "LASIK with microkeratome",
+    "Further RK incisions"
+   ],
+   "a": 1,
+   "e": "RK eyes have a high haze risk after PRK, so MMC is used. Flaps can split along incisions.",
+   "w": "A — Lenticule dissection across incisions is risky. C — Incision fragmentation. D — Increases instability.",
+   "p": "Post-RK → PRK + MMC.",
+   "t": "4. Surface Ablation",
+   "tag": "RF-4.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A nurse has a 2 mm central infiltrate with a defect and anterior chamber cells on day 4 after bilateral PRK. Smear shows Gram-positive cocci in clusters. The best regimen is:",
+   "o": [
+    "Remove bandage lens, culture, and start fortified vancomycin with a fourth-generation fluoroquinolone; stop steroids temporarily",
+    "Natamycin",
+    "Observation",
+    "Continue steroid and add moxifloxacin only"
+   ],
+   "a": 0,
+   "e": "Health-care workers have higher MRSA carriage. Early post-PRK keratitis in this group should be covered with vancomycin.",
+   "w": "B — Not fungal. C — Delay is dangerous. D — MRSA may be resistant.",
+   "p": "Health worker + early post-PRK ulcer = cover MRSA.",
+   "t": "4. Surface Ablation",
+   "tag": "RF-4.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 47-year-old −4.00 D myope with a successful contact lens monovision trial (non-dominant eye −1.50 D) wants LASIK. The best plan is:",
+   "o": [
+    "Dominant eye to −1.50 D",
+    "Both eyes −1.50 D",
+    "Both eyes plano",
+    "Dominant eye to plano and non-dominant eye to about −1.25 to −1.50 D, with counselling on stereopsis and night driving"
+   ],
+   "a": 3,
+   "e": "A successful contact lens trial strongly predicts tolerance. Setting the dominant eye to plano and the other to about −1.25 to −1.50 D gives good distance and near while keeping reasonable stereopsis; night driving may need distance glasses.",
+   "w": "A — Reversed monovision. B — Poor distance vision. C — Needs readers.",
+   "p": "Monovision LASIK after a trial.",
+   "t": "5. LASIK",
+   "tag": "RF-5.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient on prednisolone 4 times daily for 3 weeks after LASIK has blurred vision and a fluid cleft in the interface on OCT. Central Goldmann IOP is 12 mmHg and peripheral 34 mmHg. The diagnosis and treatment are:",
+   "o": [
+    "Infection; lift the flap",
+    "Interface fluid syndrome; stop steroids and lower IOP",
+    "Late DLK; increase steroids",
+    "Ectasia; CXL"
+   ],
+   "a": 1,
+   "e": "Steroid-induced IOP rise forces fluid into the interface, mimicking DLK. Central applanation falsely reads low.",
+   "w": "A — No infection. C — Worsens the condition. D — Not ectasia.",
+   "p": "Interface fluid + high peripheral IOP = PISK; stop steroids.",
+   "t": "5. LASIK",
+   "tag": "RF-5.4",
+   "typ": "Case"
+  },
+  {
+   "q": "SMILE in a patient with previous corneal scars should be:",
+   "o": [
+    "Always safe",
+    "Done with high energy only",
+    "Avoided or carefully planned, because laser cuts may be incomplete",
+    "Preferred"
+   ],
+   "a": 2,
+   "e": "Scars scatter femtosecond energy, so the lenticule cuts may be incomplete or irregular. This makes dissection difficult, so SMILE is avoided or carefully planned in scarred corneas.",
+   "w": "A — It is not always safe. B — High energy is not reliable. D — It is not preferred.",
+   "p": "Scar: avoid SMILE.",
+   "t": "6. Lenticule Extraction (SMILE)",
+   "tag": "RF-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "Three months after SMILE for −3.00 D, a patient has monocular ghosting and 0.6 µm of coma. Topography shows an irregular paracentral steep island. The likely cause and treatment are:",
+   "o": [
+    "Normal healing; observe",
+    "Ectasia; CXL",
+    "Dry eye; lubricants",
+    "Retained lenticule fragment; confirm with OCT and remove through the incision or by CIRCLE"
+   ],
+   "a": 3,
+   "e": "A paracentral steep island with coma after SMILE suggests a lenticule fragment left in the interface. OCT confirms it, and it is removed through the incision or by converting the cap to a flap (CIRCLE).",
+   "w": "A — Ghosting with irregularity. B — Not progressive thinning. C — Does not explain the island.",
+   "p": "Post-SMILE irregular island = retained fragment.",
+   "t": "6. Lenticule Extraction (SMILE)",
+   "tag": "RF-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 30-year-old with stable post-LASIK ectasia after CXL has Kmax 54 D, a clear centre, intolerance of RGP lenses and 6/24 spectacle vision. Pachymetry at 6 mm is 480 µm. The next option is:",
+   "o": [
+    "LASIK enhancement",
+    "No options",
+    "Intracorneal ring segments placed deeper than the flap interface, or scleral lens fitting",
+    "PK first"
+   ],
+   "a": 2,
+   "e": "With a clear centre and RGP intolerance, ICRS can flatten and regularise the cornea, or scleral lenses can restore vision. Segments must be placed deeper than the flap interface to avoid flap complications.",
+   "w": "A — Contraindicated. B — Several exist. D — Premature.",
+   "p": "Stable ectasia + RGP intolerance → ICRS or scleral lens.",
+   "t": "7. Keratoconus, Ectasia & Cross-Linking",
+   "tag": "RF-7.2",
+   "typ": "Case"
+  },
+  {
+   "q": "Four days after epi-off CXL, a patient with a bandage lens has a 2 mm central infiltrate, pain and an epithelial defect. The best management is:",
+   "o": [
+    "Increase steroids",
+    "Repeat CXL",
+    "Remove the lens, scrape for Gram stain, culture, PCR and Acanthamoeba, and start intensive broad-spectrum antibiotics",
+    "Observe"
+   ],
+   "a": 2,
+   "e": "Central painful infiltrates after epi-off CXL are infection until proven otherwise. HSV and Acanthamoeba must be considered.",
+   "w": "A — Risky. B — Repeat CXL is inappropriate during infection. D — Infection likely.",
+   "p": "Post-CXL central infiltrate = treat as infection.",
+   "t": "7. Keratoconus, Ectasia & Cross-Linking",
+   "tag": "RF-7.4",
+   "typ": "Case"
+  },
+  {
+   "q": "A toric ICL is found rotated 15° from the intended axis with residual cylinder of 1.75 D. The best management is:",
+   "o": [
+    "Replace with a non-toric ICL",
+    "Rotate the ICL back to the intended axis in theatre",
+    "LASIK immediately",
+    "Accept and give glasses"
+   ],
+   "a": 1,
+   "e": "Each degree of rotation reduces correction by about 3.3%. Undersizing can cause repeated rotation and may need exchange.",
+   "w": "A — Unnecessary. C — Not first line. D — Simple fix possible.",
+   "p": "Toric ICL rotation → rotate back; check size.",
+   "t": "8. Phakic Intraocular Lenses",
+   "tag": "RF-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "After ICL surgery with air in the AC, a patient has a fixed dilated pupil and IOP 48 mmHg the next morning. The likely diagnosis is:",
+   "o": [
+    "Third nerve palsy",
+    "Endophthalmitis",
+    "Urrets-Zavalia syndrome after IOP spike from pupillary block or air",
+    "Normal post-dilation"
+   ],
+   "a": 2,
+   "e": "Air or viscoelastic can cause pupillary block. Ischaemic iris damage then leaves a permanently dilated pupil.",
+   "w": "A — No other signs. B — Different picture. D — IOP is high.",
+   "p": "Fixed dilated pupil after IOP spike = Urrets-Zavalia.",
+   "t": "8. Phakic Intraocular Lenses",
+   "tag": "RF-8.3",
+   "typ": "Case"
+  },
+  {
+   "q": "Three months after trifocal RLE, a patient has 6/9 distance and poor near, and is unhappy. Refraction is +0.25/−1.00 × 90, TBUT 4 s and the capsule is clear. The best first step is:",
+   "o": [
+    "Treat dry eye, then correct residual astigmatism (laser or toric approach) before considering IOL exchange",
+    "YAG capsulotomy",
+    "Reassure only",
+    "IOL exchange now"
+   ],
+   "a": 0,
+   "e": "Residual refractive error and dry eye are the commonest causes of multifocal dissatisfaction. YAG before exchange makes later exchange harder.",
+   "w": "B — Clear capsule. C — Treatable causes. D — Not first line.",
+   "p": "Unhappy multifocal → refraction, surface, PCO first.",
+   "t": "9. Refractive Lens Exchange & Presbyopia Surgery",
+   "tag": "RF-9.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A −12.00 D myope with CCT 500 µm wants surgery. The best option is:",
+   "o": [
+    "PRK",
+    "A posterior chamber phakic IOL (ICL), if ACD, endothelium and angle are suitable",
+    "RLE at age 25",
+    "LASIK"
+   ],
+   "a": 1,
+   "e": "ICL also gives better quality of vision than laser in high myopia (less induced aberration). It is reversible.",
+   "w": "A — It risks haze and regression at this level. C — It risks RD and loses accommodation. D — Tissue removal would be excessive.",
+   "p": "High myopia, thin cornea: ICL.",
+   "t": "10. Special Situations",
+   "tag": "RF-10.2",
+   "typ": "Case"
+  },
+  {
+   "q": "Seven years after microkeratome LASIK, a 52-year-old has −1.25 D regression. Tomography is stable, CCT 470 µm, OCT flap 140 µm and RSB 300 µm. The best enhancement approach is:",
+   "o": [
+    "Recut a new microkeratome flap",
+    "PRK on the flap with MMC, after excluding lens-induced myopia",
+    "Flap lift and ablation",
+    "No option"
+   ],
+   "a": 1,
+   "e": "Late flap lifts carry high ingrowth risk, especially in older patients. Nuclear sclerosis must be excluded as the cause of myopic shift.",
+   "w": "A — Fragmentation risk. C — High ingrowth risk at 7 years. D — PRK possible.",
+   "p": "Late enhancement → PRK + MMC on flap.",
+   "t": "11. Complications, Enhancements & Retreatment",
+   "tag": "RF-11.3",
+   "typ": "Case"
+  },
+  {
+   "q": "In an audit, the TIA is 2.00 D × 90 and the SIA is 1.60 D × 90. The correction index and interpretation are:",
+   "o": [
+    "0.80; undercorrection of astigmatism by 20%",
+    "1.00; perfect",
+    "1.25; overcorrection",
+    "0.20; minimal correction"
+   ],
+   "a": 0,
+   "e": "CI = SIA / TIA = 1.60/2.00 = 0.80. Nomogram adjustment may be needed if consistent across eyes.",
+   "w": "B — Not perfect. C — Inverse calculation. D — That is a different index.",
+   "p": "CI <1 = undercorrection.",
+   "t": "12. Outcomes, Ethics & Evidence",
+   "tag": "RF-12.4",
+   "typ": "Data"
+  }
+ ],
+ "_Retina_and_Vitreous": [
+  {
+   "q": "A woman 8 weeks pregnant has new metamorphopsia and suspected CNV from myopia. The best imaging is:",
+   "o": [
+    "FFA and ICGA routinely",
+    "No imaging until delivery",
+    "CT orbit",
+    "OCT and OCTA, avoiding dye unless essential"
+   ],
+   "a": 3,
+   "e": "OCT and OCTA can diagnose myopic CNV without dye. FFA is avoided in pregnancy unless essential, and treatment decisions (including anti-VEGF timing) are made with obstetric input.",
+   "w": "A — Dye is usually avoided in pregnancy. B — Imaging without dye is safe. C — CT is not useful for CNV.",
+   "p": "Pregnancy: OCT/OCTA first.",
+   "t": "1. Retinal Anatomy, Physiology & Investigations",
+   "tag": "RE-1.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 4-month-old has nystagmus, poor fixation, eye poking and a near-normal fundus. Full-field ERG is extinguished. Genetic testing identifies biallelic RPE65 mutations. What treatment is available?",
+   "o": [
+    "Vitamin A supplements alone",
+    "Anti-VEGF",
+    "No treatment exists",
+    "Voretigene neparvovec subretinal gene therapy once viable retinal cells are confirmed"
+   ],
+   "a": 3,
+   "e": "RPE65-associated LCA is treatable with voretigene, which improves light sensitivity and mobility. Early diagnosis matters because the therapy needs surviving photoreceptors.",
+   "w": "A — Supplements do not correct RPE65 deficiency. B — There is no neovascular process. C — Approved gene therapy exists.",
+   "p": "LCA + RPE65: voretigene.",
+   "t": "1. Retinal Anatomy, Physiology & Investigations",
+   "tag": "RE-1.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A diabetic with PDR has a tractional RD involving the fovea for 2 months and a combined break. The best management is:",
+   "o": [
+    "Pneumatic retinopexy",
+    "Vitrectomy with membrane dissection, endolaser and tamponade",
+    "Observation",
+    "Scleral buckle alone"
+   ],
+   "a": 1,
+   "e": "Combined tractional–rhegmatogenous RD needs vitrectomy to remove fibrovascular traction, close breaks and apply laser, often with silicone oil or gas. Pre-operative anti-VEGF 3–7 days before reduces bleeding.",
+   "w": "A — It cannot relieve traction. C — A macula-off combined RD needs surgery. D — It does not remove fibrovascular membranes.",
+   "p": "Combined TRD-RRD: vitrectomy.",
+   "t": "2. Diabetic Retinopathy",
+   "tag": "RE-2.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 60-year-old with DMO in both eyes on monthly injections stops attending for 6 months because of cost. On return, vision has fallen from 6/12 to 6/36. The most practical next step is:",
+   "o": [
+    "Discharge the patient",
+    "PRP",
+    "Resume treatment with a cost-conscious regimen (bevacizumab or biosimilar) and plan longer-acting options",
+    "Insist on monthly branded injections"
+   ],
+   "a": 2,
+   "e": "Loss to follow-up from cost is common in India. Bevacizumab, biosimilars, longer-acting agents or steroids reduce burden and help adherence.",
+   "w": "A — Treatment is still needed. B — Not for DMO. D — Cost caused the lapse.",
+   "p": "Cost barrier: cheaper or longer-acting agent.",
+   "t": "2. Diabetic Retinopathy",
+   "tag": "RE-2.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 35-year-old with CRVO has positive antiphospholipid antibodies. The best management is:",
+   "o": [
+    "Haematology referral for anticoagulation decisions, with ocular treatment of oedema",
+    "Ignore antibodies",
+    "No referral",
+    "PRP only"
+   ],
+   "a": 0,
+   "e": "Antiphospholipid syndrome causes thrombosis. Antiphospholipid syndrome needs haematology management. Ocular treatment follows the usual approach.",
+   "w": "B — Important. C — Systemic risk. D — Ocular treatment must be guided by findings.",
+   "p": "APS: haematology.",
+   "t": "3. Retinal Vascular Disease",
+   "tag": "RE-3.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 26-year-old Indian man has vitreous haemorrhage, peripheral venous sheathing and non-perfusion. QuantiFERON is positive; chest X-ray is normal. The best management includes:",
+   "o": [
+    "Observation",
+    "High-dose steroids without TB assessment",
+    "Laser to non-perfused areas, systemic steroids for active vasculitis and consideration of anti-tubercular treatment with physician input",
+    "PRP only without investigation"
+   ],
+   "a": 2,
+   "e": "Eales disease is a TB-associated occlusive periphlebitis. Treatment combines laser to ischaemic retina, steroids for active inflammation (with TB cover where indicated) and vitrectomy for non-clearing haemorrhage.",
+   "w": "A — Recurrent bleeding. B — Risk of reactivating TB. D — Active vasculitis and TB need addressing.",
+   "p": "Eales: laser + steroids ± ATT.",
+   "t": "3. Retinal Vascular Disease",
+   "tag": "RE-3.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 69-year-old with intermediate AMD has a cataract affecting vision. The best advice is:",
+   "o": [
+    "Start anti-VEGF before surgery",
+    "Do PRP first",
+    "Avoid cataract surgery",
+    "Cataract surgery is reasonable; it does not clearly increase AMD progression"
+   ],
+   "a": 3,
+   "e": "Cataract and AMD often coexist. AREDS data did not show cataract surgery accelerates AMD. Counsel about expected gain.",
+   "w": "A — Not needed without CNV. B — PRP is not needed for intermediate AMD. C — Not necessary.",
+   "p": "AMD + cataract: operate.",
+   "t": "4. Age-Related Macular Degeneration & CNV",
+   "tag": "RE-4.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 28-year-old myopic woman has multiple small yellow-white lesions at the posterior pole, photopsia and no vitritis. One lesion develops SRF and an OCTA network. The best treatment is:",
+   "o": [
+    "Antibiotics",
+    "Anti-VEGF for CNV with local or systemic anti-inflammatory therapy",
+    "Anti-VEGF alone",
+    "Observation"
+   ],
+   "a": 1,
+   "e": "PIC/MFC with CNV responds to anti-VEGF, but inflammation should be controlled with steroids or immunosuppression to reduce recurrence.",
+   "w": "A — Not infectious. C — Inflammation drives recurrence. D — CNV causes loss.",
+   "p": "PIC CNV: anti-VEGF + anti-inflammatory.",
+   "t": "4. Age-Related Macular Degeneration & CNV",
+   "tag": "RE-4.3",
+   "typ": "Case"
+  },
+  {
+   "q": "A 68-year-old has CME after cataract surgery with vitreous strands to the wound and peaked pupil. Topical NSAID and steroid fail for 3 months. The best treatment is:",
+   "o": [
+    "Observation",
+    "More topical drops for 6 months",
+    "Anterior or pars plana vitrectomy to release vitreous incarceration",
+    "PRP"
+   ],
+   "a": 2,
+   "e": "Vitreous incarceration causes traction and persistent CME. Removing vitreous from the wound treats the cause.",
+   "w": "A — Vision loss. B — Traction persists. D — PRP does not release vitreous traction.",
+   "p": "Vitreous to wound + CME: vitrectomy.",
+   "t": "5. Other Macular Disorders",
+   "tag": "RE-5.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 75-year-old cannot posture face-down after macular hole surgery because of neck arthritis. The hole is 300 µm. The best plan is:",
+   "o": [
+    "Do not operate",
+    "Laser instead",
+    "Proceed with surgery using non-supine positioning, as small and medium holes often close without strict face-down positioning",
+    "Use silicone oil always"
+   ],
+   "a": 2,
+   "e": "Trials show high closure in small and medium holes with limited positioning. Avoiding supine is often enough.",
+   "w": "A — Surgery still helps. B — Ineffective. D — Not necessary.",
+   "p": "Small hole: posturing less critical.",
+   "t": "5. Other Macular Disorders",
+   "tag": "RE-5.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old with an acute symptomatic horseshoe tear and 2 disc diameters of SRF around it is offered laser. The best advice is:",
+   "o": [
+    "Anti-VEGF",
+    "Laser alone is always sufficient",
+    "No treatment",
+    "Laser demarcation may be attempted if fluid is limited, but the patient must be warned and reviewed closely; otherwise RD repair is needed"
+   ],
+   "a": 3,
+   "e": "Laser barricade can wall off small amounts of SRF, but extensive fluid needs surgery. Close follow-up is essential.",
+   "w": "A — Anti-VEGF does not seal a retinal tear. B — Not with significant fluid. C — Risk.",
+   "p": "Tear + SRF: barricade or repair.",
+   "t": "6. Retinal Detachment",
+   "tag": "RE-6.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A woman in the third trimester with severe pre-eclampsia has bilateral serous RD. The best management is:",
+   "o": [
+    "BP control and delivery; detachments usually resolve without surgery",
+    "Scleral buckle",
+    "PRP",
+    "Vitrectomy"
+   ],
+   "a": 0,
+   "e": "Severe hypertension in pre-eclampsia damages the choroid. Choroidal ischaemia causes RPE failure. Detachments resolve after delivery with good prognosis.",
+   "w": "B — A buckle is not needed for pre-eclampsia serous RD. C — PRP has no role in pre-eclampsia detachments. D — Vitrectomy is not needed; the fluid resolves after delivery.",
+   "p": "Pre-eclampsia RD: deliver.",
+   "t": "6. Retinal Detachment",
+   "tag": "RE-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A patient with C3F8 gas must travel by road over a 2,500 m mountain pass. What advice is appropriate?",
+   "o": [
+    "Road travel is always safe",
+    "Use drops before travel",
+    "Avoid high-altitude travel until gas has absorbed, as reduced pressure expands the bubble",
+    "Lie down during travel"
+   ],
+   "a": 2,
+   "e": "Altitude by road can raise IOP like air travel. Advise avoiding high passes until absorption.",
+   "w": "A — Altitude matters. B — Not protective. D — Not protective.",
+   "p": "Gas: avoid altitude, even by road.",
+   "t": "7. Vitreoretinal Surgery",
+   "tag": "RE-7.1",
+   "typ": "Case"
+  },
+  {
+   "q": "After vitrectomy with gas, a patient develops a macular fold on OCT with distortion. The best management is:",
+   "o": [
+    "Anti-VEGF",
+    "Early vitrectomy to unfold the retina",
+    "Observation",
+    "Laser"
+   ],
+   "a": 1,
+   "e": "Residual fluid can fold the macula. Macular folds after RD repair cause severe distortion. Early surgical unfolding improves outcome.",
+   "w": "A — Anti-VEGF does not unfold a macular fold. C — Permanent damage. D — Laser cannot unfold the retina.",
+   "p": "Macular fold: repair early.",
+   "t": "7. Vitreoretinal Surgery",
+   "tag": "RE-7.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 10-year-old with regressed ROP has new floaters and a curtain. Examination shows an RRD from peripheral traction. The best treatment is:",
+   "o": [
+    "Laser alone",
+    "Anti-VEGF",
+    "Observation",
+    "Scleral buckle or vitrectomy depending on configuration"
+   ],
+   "a": 3,
+   "e": "Late RD after ROP arises from peripheral traction and atrophic breaks. Buckling is often preferred in children.",
+   "w": "A — Insufficient. B — Anti-VEGF does not repair an RD. C — Progressive.",
+   "p": "Late ROP RD: buckle.",
+   "t": "8. Paediatric Retina",
+   "tag": "RE-8.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A boy with bilateral peripheral retinoschisis and spoke-wheel foveas has vitreous haemorrhage. The best management is:",
+   "o": [
+    "Steroids",
+    "Observation for clearance, with vitrectomy if non-clearing or RD develops",
+    "Anti-VEGF",
+    "Laser to the schisis"
+   ],
+   "a": 1,
+   "e": "XLRS vessels bleed from schisis cavities. XLRS vitreous haemorrhage often clears. Surgery is for non-clearing haemorrhage or RD.",
+   "w": "A — Steroids do not clear vitreous haemorrhage. C — Anti-VEGF does not clear XLRS haemorrhage. D — Not routine.",
+   "p": "XLRS VH: observe.",
+   "t": "8. Paediatric Retina",
+   "tag": "RE-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 17-year-old with progressive ptosis, ophthalmoplegia and pigmentary retinopathy has an ECG showing bifascicular block. The best step is:",
+   "o": [
+    "Cardiology referral for pacemaker consideration",
+    "Ptosis surgery first",
+    "Vitamin supplements only",
+    "Observation"
+   ],
+   "a": 0,
+   "e": "Kearns–Sayre affects heart conduction. Kearns–Sayre syndrome conduction defects can cause sudden death. Pacemakers save lives.",
+   "w": "B — Cardiac risk first. C — Not enough. D — Risk of sudden death.",
+   "p": "KSS: pacemaker.",
+   "t": "9. Inherited Retinal Dystrophies",
+   "tag": "RE-9.1",
+   "typ": "Case"
+  },
+  {
+   "q": "After blunt trauma, a 25-year-old has a dense vitreous haemorrhage. B-scan shows an RD and a dialysis-like break. The best management is:",
+   "o": [
+    "Early vitrectomy (or buckle if suitable) to repair the RD",
+    "Observation for months",
+    "Anti-VEGF",
+    "Steroids only"
+   ],
+   "a": 0,
+   "e": "Haemorrhage can hide an RD. RD hidden by haemorrhage needs early surgery. PVR risk is higher after trauma.",
+   "w": "B — RD progresses. C — Anti-VEGF does not repair traumatic RD. D — Steroids do not repair an RD.",
+   "p": "Trauma VH + RD: early surgery.",
+   "t": "10. Posterior Segment Trauma & Endophthalmitis",
+   "tag": "RE-10.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old woman with known lung cancer has bilateral creamy choroidal lesions with SRF. She is on systemic immunotherapy. The best ocular management is:",
+   "o": [
+    "Laser to each lesion",
+    "Coordinate with oncology; systemic therapy may control lesions, with radiotherapy if vision is threatened",
+    "Observation without telling the oncologist",
+    "Enucleation"
+   ],
+   "a": 1,
+   "e": "Metastases reflect systemic disease. Choroidal metastases often respond to systemic therapy. External beam radiotherapy treats vision-threatening lesions.",
+   "w": "A — Limited. C — Coordination is needed. D — Enucleation is not needed; metastases respond to systemic therapy.",
+   "p": "Choroidal mets: oncology coordination.",
+   "t": "11. Tumours & Infectious Retinitis",
+   "tag": "RE-11.1",
+   "typ": "Case"
+  },
+  {
+   "q": "In an outbreak of illicit liquor poisoning in India, a 35-year-old has bilateral blindness, dilated pupils and disc oedema. Arterial blood gas shows severe metabolic acidosis. The immediate treatment is:",
+   "o": [
+    "Fomepizole (or ethanol), sodium bicarbonate and haemodialysis",
+    "Anti-VEGF",
+    "High-dose steroids only",
+    "Observation"
+   ],
+   "a": 0,
+   "e": "Methanol is metabolised to formic acid, which damages the optic nerve. Blocking alcohol dehydrogenase and dialysis remove the toxin.",
+   "w": "B — Anti-VEGF does not treat methanol poisoning. C — Not definitive. D — Fatal risk.",
+   "p": "Methanol: fomepizole + dialysis.",
+   "t": "12. Systemic Disease, Drug Toxicity, Trials & Public Health",
+   "tag": "RE-12.1",
+   "typ": "Case"
+  }
+ ],
+ "_Uvea_and_Ocular_Inflammation": [
+  {
+   "q": "A 27-year-old woman has bilateral intermediate uveitis, paraesthesia in one leg last year and a visual field defect. The best next investigation is:",
+   "o": [
+    "MRI brain and spine with gadolinium for demyelination",
+    "Toxocara serology",
+    "No investigation",
+    "HLA-B27"
+   ],
+   "a": 0,
+   "e": "Intermediate uveitis is associated with MS (HLA-DR15) in up to 15–20% in some series. Diagnosing MS changes therapy, since anti-TNF agents must be avoided.",
+   "w": "B — Bilateral disease with neurological symptoms points to MS. C — Neurological symptoms need imaging. D — It does not fit intermediate uveitis with neurological symptoms.",
+   "p": "Intermediate uveitis + neuro symptoms → MRI.",
+   "t": "1. Anatomy, Immunology & Investigation of Uveitis",
+   "tag": "UV-1.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 55-year-old with birdshot has stable vision, but the 30 Hz flicker implicit time has increased from 32 to 38 ms. The best interpretation is:",
+   "o": [
+    "ERG worsening suggests active disease, so treatment should be escalated",
+    "Stop treatment",
+    "It indicates glaucoma",
+    "Ignore it, as vision is stable"
+   ],
+   "a": 0,
+   "e": "Prolonged flicker implicit time is a sensitive marker of birdshot activity. Fields, ICGA and OCT complement it.",
+   "w": "B — Activity is present. C — Implicit time is an ERG measure. D — ERG changes may precede visual loss.",
+   "p": "Birdshot: watch flicker implicit time.",
+   "t": "1. Anatomy, Immunology & Investigation of Uveitis",
+   "tag": "UV-1.3",
+   "typ": "Data"
+  },
+  {
+   "q": "A 30-year-old man with AS presents with AAU and new dyspnoea, with a diastolic murmur. The best action is:",
+   "o": [
+    "Start beta-blocker drops",
+    "Treat as asthma",
+    "Refer for cardiology assessment for aortic regurgitation, as AS can cause aortitis",
+    "Ignore it"
+   ],
+   "a": 2,
+   "e": "AS causes aortitis and conduction defects. Topical beta-blockers should be avoided in heart block or asthma.",
+   "w": "A — Timolol may worsen cardiac symptoms. B — The murmur suggests a valve problem. D — It may be serious.",
+   "p": "AS + murmur = aortic regurgitation.",
+   "t": "2. Anterior Uveitis",
+   "tag": "UV-2.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 59-year-old has chronic anterior uveitis after cataract surgery. A vitrectomy sample grows C. acnes after 14 days. Inflammation recurs after intravitreal vancomycin. The best treatment is:",
+   "o": [
+    "Repeat vancomycin injection alone",
+    "Capsulectomy with IOL exchange or removal and intravitreal vancomycin",
+    "Observation",
+    "Oral steroids"
+   ],
+   "a": 1,
+   "e": "C. acnes sequesters in the capsule. Removing the capsule and often the IOL is needed for cure.",
+   "w": "A — The capsular reservoir remains. C — It persists. D — They worsen infection.",
+   "p": "Recurrent C. acnes → remove capsule ± IOL.",
+   "t": "2. Anterior Uveitis",
+   "tag": "UV-2.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 39-year-old with intermediate uveitis has IOP 30 mmHg 6 weeks after periocular triamcinolone. Medical therapy is not controlling it. The best option is:",
+   "o": [
+    "Surgical removal of the depot if accessible, plus IOP-lowering treatment",
+    "Ignore it",
+    "Repeat periocular steroid",
+    "Laser iridotomy"
+   ],
+   "a": 0,
+   "e": "Steroid response from depot injections may need depot excision. Intravitreal triamcinolone can be removed by vitrectomy if needed.",
+   "w": "B — Glaucoma risk. C — It worsens IOP. D — The angle is open.",
+   "p": "Depot steroid IOP rise → remove depot.",
+   "t": "3. Intermediate Uveitis",
+   "tag": "UV-3.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 42-year-old has intermediate uveitis and a macular hole after chronic CMO. Inflammation is controlled. The best surgery is:",
+   "o": [
+    "Observation",
+    "Laser",
+    "Vitrectomy with ILM peel or inverted flap and gas, with perioperative steroid cover",
+    "Cataract surgery alone"
+   ],
+   "a": 2,
+   "e": "Inflammation weakens healing. Uveitic macular holes close less often than idiopathic holes. Inverted flaps may improve closure.",
+   "w": "A — Spontaneous closure is unlikely. B — It does not close holes. D — It does not treat the hole.",
+   "p": "Uveitic hole: vitrectomy + flap.",
+   "t": "3. Intermediate Uveitis",
+   "tag": "UV-3.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 28-year-old woman has frosted branch angiitis bilaterally with vitritis. HIV and CMV tests are negative. The likely category is:",
+   "o": [
+    "ARN",
+    "CMV retinitis",
+    "Lymphoma",
+    "Idiopathic frosted branch angiitis, which responds well to steroids"
+   ],
+   "a": 3,
+   "e": "Idiopathic FBA affects children and young adults and responds to steroids. Secondary causes must be excluded.",
+   "w": "A — No necrosis. B — Tests are negative. C — It is less likely in a young woman.",
+   "p": "Idiopathic FBA → steroids.",
+   "t": "4. Infectious Uveitis I: Viral & Bacterial",
+   "tag": "UV-4.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 45-year-old man has TB choroiditis and was started on ATT. After 9 months, lesions are healed. He asks if he can stop prednisolone 5 mg. The best advice is:",
+   "o": [
+    "Taper slowly to stop while monitoring for recurrence",
+    "Increase the dose",
+    "Stop abruptly",
+    "Continue lifelong"
+   ],
+   "a": 0,
+   "e": "Rapid steroid withdrawal can cause relapse. Long-term steroids need slow taper. Monitor with FAF and imaging for recurrence.",
+   "w": "B — It is not needed. C — It risks adrenal insufficiency. D — It is not needed.",
+   "p": "Taper steroids slowly.",
+   "t": "4. Infectious Uveitis I: Viral & Bacterial",
+   "tag": "UV-4.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 30-year-old has typical toxoplasmosis but PCR of aqueous is negative. The best interpretation is:",
+   "o": [
+    "Repeat PCR daily",
+    "A negative PCR does not exclude ocular toxoplasmosis, especially in immunocompetent patients with typical lesions",
+    "PCR negative means not toxoplasmosis",
+    "Start steroids alone"
+   ],
+   "a": 1,
+   "e": "Toxoplasma DNA in aqueous may be scarce. Aqueous PCR sensitivity is moderate, especially in small lesions. GWC improves diagnosis.",
+   "w": "A — It is not useful. C — Sensitivity is limited. D — It is dangerous.",
+   "p": "Negative toxo PCR doesn’t exclude.",
+   "t": "5. Infectious Uveitis II: Parasitic & Fungal",
+   "tag": "UV-5.1",
+   "typ": "Data"
+  },
+  {
+   "q": "A 34-year-old HIV patient (CD4 30) has multifocal yellow choroidal lesions and pneumonia. Bronchoalveolar lavage shows Pneumocystis. The best interpretation is:",
+   "o": [
+    "It is CMV",
+    "Pneumocystis choroiditis reflects disseminated disease, often associated with aerosolised pentamidine prophylaxis",
+    "It is benign",
+    "It is toxoplasmosis"
+   ],
+   "a": 1,
+   "e": "Aerosolised pentamidine protected only the lungs. Pneumocystis choroiditis was described in patients on aerosolised pentamidine. Treat with systemic co-trimoxazole.",
+   "w": "A — CMV is retinal. C — It shows dissemination. D — Lesions are choroidal without retinitis.",
+   "p": "HIV choroidal spots → think Pneumocystis.",
+   "t": "5. Infectious Uveitis II: Parasitic & Fungal",
+   "tag": "UV-5.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 22-year-old has bilateral serous RD with disc swelling 2 weeks after starting pembrolizumab for melanoma. The best interpretation is:",
+   "o": [
+    "Retinal detachment",
+    "Metastatic melanoma",
+    "VKH-like uveitis from checkpoint inhibitor therapy",
+    "CSC"
+   ],
+   "a": 2,
+   "e": "Checkpoint inhibitors and BRAF/MEK inhibitors can cause VKH-like disease. Treat with steroids and liaise with oncology.",
+   "w": "A — It is serous. B — Imaging suggests inflammation. D — It is inflammatory.",
+   "p": "Checkpoint inhibitor → VKH-like.",
+   "t": "6. Non-Infectious Posterior & Panuveitis",
+   "tag": "UV-6.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 50-year-old from India has granulomatous uveitis, positive IGRA, hilar nodes and raised ACE. EBUS biopsy shows non-caseating granulomas, and Xpert MTB/RIF is negative. The best treatment is:",
+   "o": [
+    "No treatment",
+    "Full ATT alone",
+    "Anti-TNF immediately without TB consideration",
+    "Treat as sarcoidosis with steroids and IMT, keeping TB under review (some give TB prophylaxis)"
+   ],
+   "a": 3,
+   "e": "In TB-endemic regions, positive IGRA may reflect latent TB. Isoniazid prophylaxis is often given before biologics.",
+   "w": "A — Uveitis needs control. B — Biopsy and negative TB testing favour sarcoid. C — Latent TB must be addressed.",
+   "p": "Granulomas + negative Xpert → sarcoid.",
+   "t": "6. Non-Infectious Posterior & Panuveitis",
+   "tag": "UV-6.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 57-year-old with birdshot on adalimumab has quiet ICGA but persistent CMO. The best step is:",
+   "o": [
+    "Stop adalimumab",
+    "Observation",
+    "Add a local steroid (dexamethasone implant or periocular injection) or an IL-6 inhibitor such as tocilizumab",
+    "Laser"
+   ],
+   "a": 2,
+   "e": "CMO can persist despite systemic therapy. Persistent CMO may need local steroids. Tocilizumab helps refractory uveitic CMO.",
+   "w": "A — Choroiditis is controlled. B — CMO harms vision. D — It does not treat CMO.",
+   "p": "Persistent CMO → local steroid or tocilizumab.",
+   "t": "7. White Dot Syndromes & Choroiditis",
+   "tag": "UV-7.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 45-year-old with serpiginous has an active lesion 300 µm from the fovea. The best immediate step is:",
+   "o": [
+    "Anti-VEGF alone",
+    "High-dose IV or oral steroids, or an intravitreal steroid implant, to halt spread urgently",
+    "Laser barrier",
+    "Observation"
+   ],
+   "a": 1,
+   "e": "Lesions near the fovea threaten vision. Rapid steroid control protects the fovea. IMT reduces recurrence.",
+   "w": "A — It does not treat active choroiditis without CNV. C — It does not work. D — The fovea will be lost.",
+   "p": "Lesion near fovea → urgent steroid.",
+   "t": "7. White Dot Syndromes & Choroiditis",
+   "tag": "UV-7.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 55-year-old has bilateral retinal vasculitis with sheathing and positive HTLV-1 serology from an endemic region. Which statement is correct?",
+   "o": [
+    "HTLV-1 does not affect the eye",
+    "Treat with antivirals alone",
+    "HTLV-1 can cause uveitis and vasculitis; check for associated myelopathy and leukaemia",
+    "It is always benign"
+   ],
+   "a": 2,
+   "e": "HTLV-1 is a retrovirus endemic in some regions. HTLV-1 uveitis is common in Japan and the Caribbean. Steroids usually control it.",
+   "w": "A — It does. B — Treatment is mainly steroids. D — It may be linked to T-cell leukaemia.",
+   "p": "HTLV-1 uveitis exists.",
+   "t": "8. Retinal Vasculitis & Scleritis",
+   "tag": "UV-8.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 52-year-old with scleritis has an annular ciliochoroidal detachment on UBM and a shallow AC with IOP 40 mmHg. The best management is:",
+   "o": [
+    "Trabeculectomy",
+    "Treat the posterior scleritis with systemic steroids, cycloplegia and aqueous suppressants",
+    "Pilocarpine",
+    "Laser iridotomy alone"
+   ],
+   "a": 1,
+   "e": "Posterior scleritis can cause ciliochoroidal effusion. Ciliochoroidal effusion causes secondary angle closure. Treating the inflammation reverses it.",
+   "w": "A — It is not first-line. C — It worsens forward rotation. D — It does not address the cause.",
+   "p": "Scleritis angle closure → steroid + cycloplegia.",
+   "t": "8. Retinal Vasculitis & Scleritis",
+   "tag": "UV-8.2",
+   "typ": "Case"
+  },
+  {
+   "q": "A 2-year-old has a spontaneous hyphaema, raised IOP and an orange iris lesion. Skin shows yellow papules. The best treatment is:",
+   "o": [
+    "Enucleation",
+    "Antibiotics",
+    "Observation",
+    "Topical or periocular steroids for juvenile xanthogranuloma, with IOP control"
+   ],
+   "a": 3,
+   "e": "JXG can affect the iris in infants. Iris JXG responds to steroids. Systemic JXG is usually benign.",
+   "w": "A — It is not needed. B — It is not infective. C — Hyphaema and glaucoma threaten the eye.",
+   "p": "Infant hyphaema + orange iris = JXG.",
+   "t": "9. Paediatric Uveitis & Masquerade Syndromes",
+   "tag": "UV-9.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 35-year-old has bilateral uveitis, aortic regurgitation and interstitial keratitis with hearing loss. Syphilis tests are negative. The best systemic treatment is:",
+   "o": [
+    "Penicillin",
+    "Topical steroids alone",
+    "Observation",
+    "High-dose systemic steroids with steroid-sparing therapy for Cogan syndrome, plus cardiology input"
+   ],
+   "a": 3,
+   "e": "Cogan syndrome is an autoimmune vasculitis. Cogan syndrome with aortitis needs aggressive immunosuppression. Hearing loss may be permanent.",
+   "w": "A — Syphilis is excluded. B — They are not enough. C — Aortitis is dangerous.",
+   "p": "Cogan + aortitis → systemic IS.",
+   "t": "10. Uveitis in Systemic Disease & Immunodeficiency",
+   "tag": "UV-10.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 30-year-old with uveitis on prednisolone 60 mg has mood swings and insomnia. Which approach is best?",
+   "o": [
+    "Increase the dose",
+    "Ignore it",
+    "Stop steroids immediately",
+    "Warn and support the patient, give steroid in the morning and accelerate steroid-sparing therapy"
+   ],
+   "a": 3,
+   "e": "High-dose corticosteroids act on the brain and disturb mood and sleep. Steroid psychiatric effects are dose-related. Morning dosing reduces insomnia.",
+   "w": "A — It worsens symptoms. B — Psychosis can develop. C — It risks rebound and adrenal crisis.",
+   "p": "Steroid mood change → morning dose, taper.",
+   "t": "11. Medical Therapy of Uveitis",
+   "tag": "UV-11.1",
+   "typ": "Case"
+  },
+  {
+   "q": "A 40-year-old with intermediate uveitis needs cataract surgery. Dense vitreous opacities limit fundus view and an ERM is suspected. The best plan is:",
+   "o": [
+    "Combined phaco and pars plana vitrectomy with membrane peel and intravitreal steroid at the end",
+    "Phaco alone",
+    "Delay until opacities clear",
+    "Vitrectomy only"
+   ],
+   "a": 0,
+   "e": "Uveitic eyes often have both cataract and traction. Combined surgery clears media and treats traction. Steroid cover reduces CMO.",
+   "w": "B — It leaves the vitreous problem. C — They may not clear. D — Cataract remains.",
+   "p": "Cataract + vitreous opacities → combined.",
+   "t": "12. Complications, Surgery, Trials & Practice",
+   "tag": "UV-12.1",
+   "typ": "Case"
+  }
+ ]
+}
