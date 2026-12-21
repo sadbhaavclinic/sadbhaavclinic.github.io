@@ -4710,6 +4710,11 @@
   "desc": "An interactive capsulorhexis trainer: puncture, raise the flap and tear a continuous curvilinear capsulorhexis with your mouse or finger. Regrasp, manage OVD, rescue runouts, and get scored on size, roundness, centration and IOL overlap."
  },
  {
+  "title": "3D Capsulorhexis Simulator: Tear the Rhexis on a Curved Lens and See Why It Runs Out",
+  "url": "capsulorhexis-3d-simulator.html",
+  "desc": "A 3D capsulorhexis trainer you can turn in your hand: tear the rhexis on the curved anterior capsule, watch the flap fold, see the chamber shallow as OVD leaks, and follow a runout over the lens towards the zonules. Falls back to the 2D trainer on older devices."
+ },
+ {
   "title": "Phaco Fluidics and Surge Simulator: Bottle Height, Vacuum, Flow and Chamber Stability",
   "url": "phaco-fluidics-surge-simulator.html",
   "desc": "A live phaco fluidics simulator: set bottle height, aspiration flow, vacuum limit, pump type, tubing and tip, occlude and release the tip, and watch eye pressure, line vacuum and the chamber depth respond, including post-occlusion surge."
@@ -5548,5 +5553,140 @@
   "title": "HLA-B27 Acute Anterior Uveitis: Signs, Spondyloarthritis Link, Treatment and Preventing Flares (with Quiz)",
   "url": "hla-b27-acute-anterior-uveitis.html",
   "desc": "HLA-B27-associated acute anterior uveitis: alternating painful attacks, fibrin and hypopyon, links with ankylosing spondylitis, reactive arthritis, psoriasis and IBD, intensive topical treatment, subconjunctival steroid, complications, rheumatology referral and anti-TNF therapy, and a 5-question quiz."
+ },
+ {
+  "title": "Clinical Protocols for Eye Care: Step-by-Step Pathways with Flowcharts (Printable)",
+  "url": "clinical-protocols.html",
+  "desc": "26 step-by-step clinical protocols for eye casualty, the eye OPD and the paediatric eye clinic in India, each with a flowchart, examination checklist, treatment and doses, follow-up and a print-ready page: chemical injury, open globe, keratitis, diplopia, papilloedema, congenital cataract, ROP and more."
+ },
+ {
+  "title": "Allergic Eye Disease in Children: Clinical Protocol for SAC, PAC, VKC and AKC (Printable)",
+  "url": "allergic-eye-disease-protocol.html",
+  "desc": "A step-by-step clinic protocol for allergic eye disease in children in India: telling seasonal and perennial allergic conjunctivitis from VKC and AKC, grading, first-line drops, steroid pulses with pressure checks, cyclosporine and tacrolimus, shield ulcer, follow-up and a print-ready page."
+ },
+ {
+  "title": "Chalazion in Children and Adults: Clinical Protocol from Warm Compresses to Incision and Curettage (Printable)",
+  "url": "chalazion-protocol.html",
+  "desc": "A clinic protocol for chalazion: history and examination, when a lump needs a biopsy, warm compresses and lid hygiene, when to drain, incision and curettage under local or general anaesthesia, steroid injection in darker skin, recurrent chalazion and amblyopia risk in children, with a print-ready page."
+ },
+ {
+  "title": "Blepharokeratoconjunctivitis (BKC) in Children: Clinical Protocol with Lid Hygiene, Antibiotic Doses and Steroid Safety (Printable)",
+  "url": "blepharokeratoconjunctivitis-protocol.html",
+  "desc": "A clinic protocol for paediatric blepharokeratoconjunctivitis: recognising it behind recurrent styes, red eyes and phlyctens, grading corneal involvement, lid hygiene, oral azithromycin, erythromycin and doxycycline doses by age, low-strength steroids with pressure checks, amblyopia follow-up and a print-ready page."
+ },
+ {
+  "title": "Periocular Infantile (Capillary) Haemangioma: Clinical Protocol for Amblyopia Risk, Propranolol and PHACE (Printable)",
+  "url": "periocular-infantile-haemangioma-protocol.html",
+  "desc": "A clinic protocol for infantile haemangioma around the eye: when it threatens vision (occlusion, astigmatism, globe displacement), urgent referral by about one month of age, cycloplegic refraction, propranolol dosing and monitoring with the paediatrician, timolol for small lesions, PHACE work-up and a print-ready page."
+ },
+ {
+  "title": "Chemical Eye Injury: Emergency Protocol for Irrigation, Dua Grading, Medical Treatment and Amniotic Membrane (Printable)",
+  "url": "chemical-eye-injury-protocol.html",
+  "desc": "An emergency protocol for acid and alkali eye injury in India (lime or chuna, cement, toilet cleaners, Holi colours, battery acid): immediate irrigation to a neutral pH, sweeping the fornices, Roper-Hall and Dua grading, steroids, vitamin C, doxycycline, pressure control, amniotic membrane timing, follow-up and a print-ready page."
+ },
+ {
+  "title": "Vision Problems After Concussion: Triage Protocol for Red Flags, Convergence, Accommodation and Return to School (Printable)",
+  "url": "concussion-vision-triage-protocol.html",
+  "desc": "A triage protocol for eye and vision symptoms after concussion (mild traumatic brain injury) in children and adults: red flags that need emergency imaging, a 10-minute vision screen (acuity, pupils, motility, NPC, accommodation, saccades, VOMS), treatment of convergence insufficiency and accommodative problems, reading and screen advice and a print-ready page."
+ },
+ {
+  "title": "Congenital and Infantile Cataract: Clinical Protocol from Red Reflex Screening to Surgery Timing, Work-up and Lifelong Follow-up (Printable)",
+  "url": "congenital-cataract-protocol.html",
+  "desc": "A clinic protocol for congenital and infantile cataract in India: red reflex screening at birth and 6 weeks, when a cataract is visually significant, surgery timing for unilateral and bilateral cataract, systemic work-up, IOL or aphakic contact lens choice (IATS), amblyopia therapy, glaucoma surveillance and a print-ready page."
+ },
+ {
+  "title": "Congenital Nasolacrimal Duct Obstruction (CNLDO): Clinical Protocol for Massage, Probing Timing, Intubation and DCR (Printable)",
+  "url": "congenital-nasolacrimal-duct-obstruction-protocol.html",
+  "desc": "A clinic protocol for the watering, sticky eye in babies: confirming CNLDO and excluding congenital glaucoma, Crigler massage technique, when to probe (around 12 months, earlier with recurrent infection), office versus general anaesthesia probing, failed probing, silicone intubation, balloon dilatation and DCR, and a print-ready page."
+ },
+ {
+  "title": "Corneal Abrasion and Corneal Foreign Body: Clinical Protocol for Removal, Rust Ring, IOFB Red Flags and Follow-up (Printable)",
+  "url": "corneal-abrasion-foreign-body-protocol.html",
+  "desc": "A clinic protocol for corneal abrasion and superficial corneal or subtarsal foreign body: history that points to a penetrating injury, fluorescein and Seidel test, lid eversion, safe removal at the slit lamp, rust ring, antibiotic choice (contact lens and vegetable-matter injuries), no patching, no anaesthetic drops to take home, follow-up and a print-ready page."
+ },
+ {
+  "title": "Craniosynostosis and the Eye: Clinical Protocol for Papilloedema, Exposure, Strabismus and Amblyopia Screening (Printable)",
+  "url": "craniosynostosis-eye-protocol.html",
+  "desc": "An eye-clinic protocol for children with craniosynostosis (single-suture and syndromic: Crouzon, Apert, Pfeiffer, Saethre-Chotzen, Muenke): what to check before and after cranial surgery, papilloedema and optic atrophy from raised pressure, OCT, exposure keratopathy and proptosis, V-pattern strabismus, astigmatism and amblyopia, review intervals and a print-ready page."
+ },
+ {
+  "title": "Congenital Dacryocystocele: Clinical Protocol for the Bluish Swelling at the Inner Corner, Infection and Breathing Problems (Printable)",
+  "url": "congenital-dacryocystocele-protocol.html",
+  "desc": "A protocol for congenital dacryocystocele (amniotocele, dacryocele) in newborns: recognising the bluish medial canthal swelling, excluding encephalocele and haemangioma, checking for a nasal cyst and breathing difficulty, massage, urgent treatment of dacryocystitis with IV antibiotics, probing with endoscopic marsupialisation and a print-ready page."
+ },
+ {
+  "title": "Double Vision (Diplopia): Clinical Protocol for Monocular vs Binocular, Nerve Palsies, Imaging and Urgent Referral (Printable)",
+  "url": "diplopia-protocol.html",
+  "desc": "A step-by-step clinical protocol for adults and children with double vision: monocular versus binocular, the pinhole test, red flags (pupil-involving third nerve palsy, multiple nerves, papilloedema, GCA), when to image with CT or MR angiography, myasthenia and thyroid eye disease tests, microvascular palsies, prisms and occlusion, follow-up and a print-ready page."
+ },
+ {
+  "title": "Swollen Optic Discs and Papilloedema: Clinical Protocol for Blood Pressure, Same-Day Imaging, Lumbar Puncture and IIH (Printable)",
+  "url": "papilloedema-protocol.html",
+  "desc": "A clinical protocol for the patient with swollen optic discs: telling papilloedema from pseudopapilloedema (disc drusen) and unilateral disc swelling, blood pressure first, same-day MRI with MR venography or CT with CT venography, lumbar puncture with opening pressure, the IIH criteria, acetazolamide, weight loss, fulminant IIH, visual field and OCT monitoring and a print-ready page."
+ },
+ {
+  "title": "Unexplained Vision Loss: Clinical Protocol for the Normal-Looking Eye, from Refraction to OCT, ERG and VEP (Printable)",
+  "url": "unexplained-vision-loss-protocol.html",
+  "desc": "A step-by-step protocol for vision loss that the eye examination does not explain: repeat refraction and contrast, RAPD, colour vision, Amsler grid, OCT macula and ganglion cell layer, visual fields, pattern ERG, multifocal ERG and VEP, MRI, functional vision loss tests, occult macular dystrophy, Stargardt, cone dystrophy, LHON, retrobulbar and cortical causes, and a print-ready page."
+ },
+ {
+  "title": "Acute Red Eye: Triage Protocol for Eye Casualty, Primary Care and Optometry (Printable)",
+  "url": "acute-red-eye-triage-protocol.html",
+  "desc": "A triage protocol for the acute red eye: the five questions (vision, pain, photophobia, discharge, contact lens or trauma), slit-lamp signs that separate conjunctivitis from keratitis, uveitis, scleritis and acute angle closure, same-day, next-day and routine referral rules, safe first treatment, what not to prescribe and a print-ready page."
+ },
+ {
+  "title": "Microbial Keratitis (Corneal Ulcer): Clinical Protocol for Scraping, Smears, Fortified Drops, Natamycin and Follow-up (Printable)",
+  "url": "microbial-keratitis-protocol.html",
+  "desc": "A clinic protocol for bacterial, fungal and Acanthamoeba keratitis in India: history (farm injury, contact lens, steroids), measuring the ulcer, corneal scraping with Gram and KOH or calcofluor smears and cultures, empirical fortified cefazolin and tobramycin or moxifloxacin, natamycin 5% for filamentary fungi (MUTT), when to add steroids (SCUT), worsening ulcers, glue and therapeutic keratoplasty, and a print-ready page."
+ },
+ {
+  "title": "Preseptal and Orbital Cellulitis in Children and Adults: Clinical Protocol for Admission, CT, IV Antibiotics and Surgery (Printable)",
+  "url": "orbital-preseptal-cellulitis-protocol.html",
+  "desc": "A clinical protocol for the swollen, red eyelid: telling preseptal from orbital cellulitis (proptosis, painful or restricted eye movements, reduced vision, RAPD), the Chandler stages, when to admit and get a contrast CT, IV antibiotic choices for children and adults, ENT drainage of subperiosteal abscess, mucormycosis in diabetics, eye checks every 4–6 hours and a print-ready page."
+ },
+ {
+  "title": "Open Globe and Intraocular Foreign Body: Emergency Protocol from Shield to Primary Repair, Tetanus and Endophthalmitis Prophylaxis (Printable)",
+  "url": "open-globe-injury-protocol.html",
+  "desc": "An emergency protocol for suspected open globe injury and intraocular foreign body: signs (Seidel, peaked pupil, shallow chamber, low pressure, 360° subconjunctival haemorrhage), what not to do, a rigid shield, nil by mouth, anti-emetics, CT orbit (never MRI), tetanus, systemic antibiotic prophylaxis, primary repair within 24 hours, Ocular Trauma Score, IOFB removal timing, sympathetic ophthalmia counselling and a print-ready page."
+ },
+ {
+  "title": "Traumatic Hyphaema: Clinical Protocol for Grading, Rebleeding, Pressure Control, Sickle Cell and Washout (Printable)",
+  "url": "traumatic-hyphaema-protocol.html",
+  "desc": "A clinical protocol for traumatic hyphaema after blunt eye injury: excluding an open globe, grading by height, rest with the head raised, shield, cycloplegic and steroid drops, no aspirin or NSAIDs, pressure targets, sickle cell testing (common in tribal Gujarat and central India), rebleeding on days 2–5, washout criteria, gonioscopy and fundus checks after 4–6 weeks and a print-ready page."
+ },
+ {
+  "title": "Acute Angle Closure Crisis: Emergency Protocol for Lowering the Pressure, Laser Iridotomy and the Fellow Eye (Printable)",
+  "url": "acute-angle-closure-protocol.html",
+  "desc": "An emergency protocol for acute primary angle closure: recognising it (painful red eye, haloes, vomiting, fixed mid-dilated pupil, hazy cornea, pressure often over 50 mmHg), immediate IV or oral acetazolamide, timolol, brimonidine, steroid and pilocarpine, mannitol or glycerol, corneal indentation, laser peripheral iridotomy in both eyes, lens extraction, drug-induced and topiramate angle closure, and a print-ready page."
+ },
+ {
+  "title": "Sudden Painless Loss of Vision: Emergency Protocol for Retinal Artery Occlusion as a Stroke, Giant Cell Arteritis and Other Causes (Printable)",
+  "url": "sudden-painless-vision-loss-protocol.html",
+  "desc": "An emergency protocol for sudden painless vision loss in one eye: the causes (retinal artery and vein occlusion, vitreous haemorrhage, retinal detachment, NAION and arteritic AION, wet AMD), central retinal artery occlusion as an eye stroke with time windows and stroke work-up, same-day ESR and CRP and high-dose steroids for giant cell arteritis, temporal artery biopsy or ultrasound and a print-ready page."
+ },
+ {
+  "title": "Flashes and Floaters: Clinical Protocol for Acute PVD, Retinal Tears and Retinal Detachment Referral (Printable)",
+  "url": "flashes-floaters-retinal-detachment-protocol.html",
+  "desc": "A clinical protocol for new flashes and floaters: telephone triage, same-day or next-day dilated examination with scleral indentation, Shafer sign (tobacco dust) and vitreous haemorrhage as markers of a tear, laser or cryo for retinal tears, urgency of macula-on and macula-off retinal detachment, B-scan when there is no view, review at 4–6 weeks and the warning symptoms to give every patient, with a print-ready page."
+ },
+ {
+  "title": "Endophthalmitis After Cataract Surgery or Injection: Emergency Protocol for Tap and Inject, Intravitreal Antibiotics and Vitrectomy (Printable)",
+  "url": "post-cataract-endophthalmitis-protocol.html",
+  "desc": "An emergency protocol for acute endophthalmitis after cataract surgery or intravitreal injection: recognising it and telling it from TASS, same-day vitreous tap and intravitreal vancomycin 1 mg and ceftazidime 2.25 mg (or amikacin 0.4 mg), EVS rules for vitrectomy, early vitrectomy, fungal and chronic endophthalmitis, cluster outbreak response, prevention with povidone-iodine and intracameral antibiotics and a print-ready page."
+ },
+ {
+  "title": "Ophthalmia Neonatorum (Conjunctivitis in the Newborn): Clinical Protocol for Gonococcal, Chlamydial and Herpes Infection (Printable)",
+  "url": "ophthalmia-neonatorum-protocol.html",
+  "desc": "A clinical protocol for red, sticky eyes in the first month of life: timing clues, Gram stain, culture and PCR, same-day ceftriaxone or cefotaxime for gonococcal infection, oral erythromycin or azithromycin for chlamydia, IV aciclovir for herpes simplex, saline washes, treating the mother and partner, prophylaxis at birth and a print-ready page."
+ },
+ {
+  "title": "Retinopathy of Prematurity (ROP) Screening and Treatment: Clinical Protocol Using Indian Criteria, ICROP3 and Treatment Timing (Printable)",
+  "url": "rop-screening-protocol.html",
+  "desc": "A clinical protocol for retinopathy of prematurity in Indian neonatal units: who to screen (birth weight 1750 g or less, or under 34 weeks, and larger babies with risk factors), first examination by day 20–30 of life, examination technique, ICROP3 zones, stages and plus disease, A-ROP, follow-up intervals, treatment of type 1 ROP within 48–72 hours with laser or anti-VEGF, long follow-up after anti-VEGF and a print-ready page."
+ },
+ {
+  "title": "White Pupil (Leukocoria) in a Child: Urgent Referral Protocol for Retinoblastoma (Printable)",
+  "url": "leukocoria-retinoblastoma-protocol.html",
+  "desc": "An urgent referral protocol for a child with a white pupil, a new squint or an abnormal red reflex: retinoblastoma first, the differential (Coats disease, PFV, cataract, ROP, toxocara), what to do at the first visit, referral to an ocular oncology centre within days, examination under anaesthesia, B-scan and MRI (avoid CT), no biopsy, genetic testing and sibling screening, and a print-ready page."
  }
 ]

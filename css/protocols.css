@@ -1,0 +1,69 @@
+/* Clinical protocols (RPC Rounds), 21 Dec 2026. Flowcharts, protocol card and print/PDF layout. */
+.pp{font-size:16px}.pp *{box-sizing:border-box}
+.pp-card{background:#f5f8fb;border:1px solid #d6dee6;border-left:5px solid #1D4E89;border-radius:10px;padding:12px 14px;margin:14px 0;color:#1c2733}
+.pp-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 16px;font-size:.92rem}
+.pp-meta b{display:block;color:#5b6b7b;font-size:.78rem;text-transform:uppercase;letter-spacing:.4px}
+.pp-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pp-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;font-size:.95rem;border-radius:8px;border:1px solid #1D4E89;background:#fff;color:#1D4E89!important;cursor:pointer;text-decoration:none!important;font-weight:600;line-height:1.2}
+.pp-btn.pri{background:#1D4E89;color:#fff!important}.pp-btn:hover{filter:brightness(.95)}
+.pp-disc{font-size:.85rem;color:#5b6b7b;margin:10px 0 0}
+.pp-printhead,.pp-printfoot{display:none}
+/* flowchart */
+.pf{display:flex;flex-direction:column;align-items:center;margin:14px 0 18px;width:100%}
+.pf-n{border:2px solid #1D4E89;border-radius:10px;padding:8px 12px;background:#fff;max-width:560px;width:100%;text-align:center;font-size:.93rem;line-height:1.4;color:#1c2733}
+.pf-n strong{display:block}
+.pf-start{background:#1D4E89;color:#fff;font-weight:700}
+.pf-q{border-color:#b26a00;background:#fff6e5;border-radius:24px;font-weight:600}
+.pf-urgent{border-color:#b3261e;background:#fdecea}
+.pf-ok{border-color:#1f7a4d;background:#eaf3ec}
+.pf-info{border-style:dashed;border-color:#7a8a9a;background:#fafbfc}
+.pf-arr{width:2px;height:20px;background:#5b6b7b;position:relative;flex:none}
+.pf-arr:after{content:"";position:absolute;left:-5px;bottom:-2px;border:6px solid transparent;border-top:7px solid #5b6b7b;border-bottom:0}
+.pf-br{display:flex;flex-wrap:wrap;gap:10px;width:100%;align-items:stretch}
+.pf-col{flex:1 1 170px;display:flex;flex-direction:column;align-items:center;min-width:0;border:1px dashed #c9d4df;border-radius:10px;padding:8px 6px;background:#f9fbfd}
+.pf-col .pf-n{font-size:.88rem}
+.pf-lab{font-weight:700;font-size:.8rem;background:#5b6b7b;color:#fff;border-radius:99px;padding:2px 10px;margin-bottom:6px;text-align:center}
+.pf-key{display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;color:#5b6b7b;margin:4px 0 0}
+.pf-key span{display:inline-flex;align-items:center;gap:4px}.pf-key i{display:inline-block;width:14px;height:10px;border:2px solid #1D4E89;border-radius:3px}
+.pf-key .k-q{border-color:#b26a00;background:#fff6e5}.pf-key .k-u{border-color:#b3261e;background:#fdecea}.pf-key .k-o{border-color:#1f7a4d;background:#eaf3ec}
+@media (max-width:640px){.pf-br{flex-direction:column}.pf-col{width:100%}}
+/* checklist */
+.pp-chk{list-style:none;padding-left:0}.pp-chk li{position:relative;padding-left:26px;margin:4px 0}
+.pp-chk li:before{content:"";position:absolute;left:2px;top:4px;width:15px;height:15px;border:2px solid #1D4E89;border-radius:3px}
+/* hub */
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:10px 0 20px}
+.pp-tile{border:1px solid #d6dee6;border-radius:10px;padding:12px;background:#fff;display:flex;flex-direction:column}
+.pp-tile .pp-tt{font-size:1.05rem;font-weight:700;margin:0 0 6px;line-height:1.3;color:#1c2733;flex:none}.pp-tile .pp-tt a{text-decoration:none!important}
+.pp-tile p{font-size:.88rem;color:#4b5b6b;margin:0 0 10px;flex:1}
+.pp-tile .pp-tl{display:flex;gap:8px;flex-wrap:wrap}.pp-tile .pp-btn{padding:5px 10px;font-size:.85rem}
+.pp-tag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:99px;padding:1px 8px;margin-bottom:6px;background:#e8eef5;color:#1D4E89}
+.pp-tag.em{background:#fdecea;color:#b3261e}
+[data-theme=dark] .pp-card,[data-theme=dark] .pp-tile{background:#1d2430;color:#e8edf3;border-color:#3a4a5e}
+[data-theme=dark] .pf-n{background:#1d2430;color:#e8edf3}[data-theme=dark] .pf-start{background:#2f6db3}
+[data-theme=dark] .pf-q{background:#3a2e12}[data-theme=dark] .pf-urgent{background:#3d1c1a}[data-theme=dark] .pf-ok{background:#16301f}
+[data-theme=dark] .pf-col{background:#161c26;border-color:#3a4a5e}[data-theme=dark] .pp-btn{background:#1d2430}[data-theme=dark] .pp-btn.pri{background:#2f6db3}
+/* print and PDF: only the protocol itself */
+@media print{
+ @page{size:A4;margin:12mm 11mm 14mm}
+ html,body{background:#fff!important;color:#000!important}
+ body *{visibility:visible}
+ .wrap,#ftco-navbar,nav.navbar,footer,.ftco-footer,.sidebar,.breadcrumbs,.rpc-aud,.pp-noprint,.selftest,.rpc-cta,.cite-box,.author-box,.share-links,.related-posts,#sadbhaav-search-btn,.rpc-reader,.reader-bar,.back-to-top,#ftco-loader,.sticky-contact-bar,.rpc-save,.rpc-progress{display:none!important}
+ .text.pp-host>:not(#pp-doc):not(.s3-add){display:none!important}
+ .text.pp-host .s3-add h3{color:#000!important}
+ .ftco-section{padding:0!important}.container{max-width:none!important;width:100%!important;padding:0!important}
+ .col-lg-9{flex:0 0 100%!important;max-width:100%!important;padding:0!important}
+ h1{font-size:20pt!important;margin:0 0 6px!important;color:#1D4E89!important}
+ .pp{font-size:10.5pt}.pp h2{font-size:13pt!important;margin-top:12px!important;break-after:avoid;page-break-after:avoid}
+ .pp-printhead{display:flex;justify-content:space-between;border-bottom:2px solid #1D4E89;padding-bottom:4px;margin-bottom:8px;font-size:8.5pt;color:#1D4E89}
+ .pp-printfoot{display:block;border-top:1px solid #999;margin-top:12px;padding-top:6px;font-size:8pt;color:#333}
+ .pf-n,.pf-col,.pp-card,.dr-flag,tr,.key60{break-inside:avoid;page-break-inside:avoid}
+ .pf-br{flex-direction:row!important}
+ .pf-col{flex-basis:150px}
+ .pf{break-inside:avoid;page-break-inside:avoid}
+ .grad-section{break-after:avoid;page-break-after:avoid}
+ .rpc-toc,.toc-box,.reader-toc{display:none!important}
+ .pf-n{font-size:9pt;padding:5px 8px}.pf-col .pf-n{font-size:8.5pt}.pf-arr{height:12px}
+ *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+ a{color:#000!important;text-decoration:none!important}
+ .table-responsive{overflow:visible!important}
+}

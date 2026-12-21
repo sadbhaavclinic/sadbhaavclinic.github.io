@@ -336,6 +336,36 @@ NEW += [
  ('hla-b27-acute-anterior-uveitis.html', ['U'], ['H', 'E', 'Q'], 'POT'),
 ]
 
+NEW += [  # clinical protocols (2026-12-21), built by batchv.py
+ ('clinical-protocols.html', ['Z'], ['F', 'E'], 'POT'),
+ ('allergic-eye-disease-protocol.html', ['C', 'P'], ['F', 'H'], 'POT'),
+ ('chalazion-protocol.html', ['O', 'P'], ['F', 'S'], 'POT'),
+ ('blepharokeratoconjunctivitis-protocol.html', ['C', 'P'], ['F', 'H'], 'POT'),
+ ('periocular-infantile-haemangioma-protocol.html', ['O', 'P'], ['F', 'H'], 'PO'),
+ ('chemical-eye-injury-protocol.html', ['T', 'C'], ['F', 'E'], 'POT'),
+ ('concussion-vision-triage-protocol.html', ['N', 'T'], ['F', 'E'], 'POT'),
+ ('congenital-cataract-protocol.html', ['L', 'P'], ['F', 'S'], 'PO'),
+ ('congenital-nasolacrimal-duct-obstruction-protocol.html', ['O', 'P'], ['F', 'S'], 'POT'),
+ ('corneal-abrasion-foreign-body-protocol.html', ['C', 'T'], ['F', 'E'], 'POT'),
+ ('craniosynostosis-eye-protocol.html', ['P', 'N'], ['F', 'H'], 'PO'),
+ ('congenital-dacryocystocele-protocol.html', ['O', 'P'], ['F', 'E'], 'PO'),
+ ('diplopia-protocol.html', ['N', 'P'], ['F', 'E'], 'POT'),
+ ('papilloedema-protocol.html', ['N'], ['F', 'E', 'I'], 'POT'),
+ ('unexplained-vision-loss-protocol.html', ['N', 'R'], ['F', 'I'], 'POT'),
+ ('acute-red-eye-triage-protocol.html', ['C', 'U', 'Z'], ['F', 'E'], 'POT'),
+ ('microbial-keratitis-protocol.html', ['C'], ['F', 'E'], 'POT'),
+ ('orbital-preseptal-cellulitis-protocol.html', ['O', 'P'], ['F', 'E'], 'POT'),
+ ('open-globe-injury-protocol.html', ['T'], ['F', 'E', 'S'], 'POT'),
+ ('traumatic-hyphaema-protocol.html', ['T', 'G'], ['F', 'E'], 'POT'),
+ ('acute-angle-closure-protocol.html', ['G'], ['F', 'E'], 'POT'),
+ ('sudden-painless-vision-loss-protocol.html', ['R', 'N'], ['F', 'E'], 'POT'),
+ ('flashes-floaters-retinal-detachment-protocol.html', ['R'], ['F', 'E'], 'POT'),
+ ('post-cataract-endophthalmitis-protocol.html', ['L', 'R'], ['F', 'E', 'S'], 'PO'),
+ ('ophthalmia-neonatorum-protocol.html', ['P', 'C'], ['F', 'E'], 'PO'),
+ ('rop-screening-protocol.html', ['R', 'P'], ['F', 'E'], 'PO'),
+ ('leukocoria-retinoblastoma-protocol.html', ['P', 'R', 'O'], ['F', 'E'], 'POT'),
+]
+
 def meta(f):
     t = open(f, encoding='utf-8').read()
     title = re.search(r'<title>(.*?)</title>', t, re.S).group(1).split(' | ')[0].strip()
