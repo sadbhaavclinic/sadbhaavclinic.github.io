@@ -582,6 +582,36 @@ var CLINSIM=(function(){
     {q:'Surgery?',o:['Bilateral medial rectus recession with bilateral inferior oblique weakening; without oblique overaction, move the medial recti down (towards the apex of the V)','Lateral rectus resection only','Superior oblique tenotomy','No surgery for patterns'],a:0,e:'“MALE”: Medial recti to the Apex, Lateral recti to the Empty end of the letter.'}],
    find:['Esotropia larger in downgaze than in upgaze.','Upshoot of each eye in adduction.']}];
 
+  /* teaching map: w weak (palsy), t tight (restricts), l limited by a tight muscle elsewhere, o overacting; fd: forced duction result */
+  var NEG='Free (negative): the muscle is weak, nothing is tight.',TM=[
+   {L:{LR:'w',IO:'o'},fd:'Usually free: the limit comes from miswiring of the lateral rectus (it is supplied by a branch of the third nerve), not from a tight muscle. The medial rectus can tighten later.'},
+   {R:{MR:'w',IO:'o'},fd:'Usually free: the lateral rectus contracts with the medial rectus on adduction, which blocks adduction and pulls the globe back.'},
+   {R:{SO:'t',IO:'l'},fd:'<b>Positive:</b> resistance when you try to lift the right eye up and in. The superior oblique tendon cannot slide through the trochlea, so the inferior oblique is blocked, not weak. This separates Brown syndrome from an inferior oblique palsy.'},
+   {R:{SR:'w',IO:'w'},fd:'May be <b>positive</b> (a tight inferior rectus: recess it) or <b>free</b> (a true weakness of both elevators: transpose the horizontal recti upwards). The test decides the operation.'},
+   {R:{MR:'w',SR:'w',IR:'w',IO:'w'},fd:NEG+' The lateral rectus and superior oblique still work, so the eye rests down and out.'},
+   {R:{SO:'w',IO:'o'},fd:NEG+' The inferior oblique overacts because its antagonist is weak.'},
+   {L:{LR:'w'},fd:NEG+' If the palsy lasts for months, the medial rectus can tighten (contracture).'},
+   {R:{MR:'w'},fd:'Free: the muscle is normal. The lesion is in the medial longitudinal fasciculus, which is why convergence (a different pathway) is often spared.'},
+   {fd:'Free. No single muscle or nerve fits: the weakness varies and fatigues (neuromuscular junction).',none:'Myasthenia can mimic any muscle or nerve palsy, and the pattern changes from visit to visit.'},
+   {R:{IR:'t',SR:'l'},fd:'<b>Positive:</b> resistance when you try to lift the right eye. The enlarged, stiff inferior rectus tethers it; the superior rectus is blocked, not weak.'},
+   {R:{IR:'t',SR:'l',IO:'l'},fd:'<b>Positive:</b> resistance to passive elevation: the inferior rectus is trapped in the floor fracture, so the elevators are blocked, and down gaze is limited too (the trapped muscle cannot move freely). Urgent release in a child with a trapdoor fracture.'},
+   {R:{LR:'w',MR:'w'},L:{LR:'w',MR:'w'},fd:'Usually free at first; the medial recti can tighten later.'},
+   {R:{SR:'w',IO:'w'},L:{SR:'w',IO:'w'},fd:'Free: the muscles are normal. This is a supranuclear upgaze palsy (doll’s head movements and Bell’s phenomenon may still lift the eyes).'},
+   {R:{IO:'o'},L:{IO:'o'},none:'Infantile esotropia: all muscles work; the inferior obliques often overact later, with dissociated vertical deviation.'},
+   {none:'Comitant: every muscle works, and the deviation is the same in all directions of gaze. The cause is accommodation, not a muscle.'},
+   {none:'Comitant: every muscle works. The near deviation comes from a high AC/A ratio.'},
+   {none:'Comitant: every muscle works. Fusion control, not a muscle, is the problem.'},
+   {none:'Every muscle works. Convergence, a near reflex, is weak.'},
+   {R:{IO:'o'},L:{IO:'o'},none:'A V pattern: the inferior obliques overact, so the eyes turn up and out as they adduct and the pattern opens in upgaze.'}];
+  var TCOL={w:['#d32f2f','#fff','weak (palsy)'],t:['#7b1fa2','#fff','tight (restricts)'],l:['#f8bbd0','#6a1b4d','blocked by a tight muscle'],o:['#f9a825','#1b1b1b','overacting']},MN={LR:'lateral rectus',MR:'medial rectus',SR:'superior rectus',IR:'inferior rectus',SO:'superior oblique',IO:'inferior oblique'};
+  function muscleMap(i){var T=TM[i]||{},d=el('div',{'class':'ss-fb info'});var POS={R:[['SR','','IO'],['LR','R','MR'],['IR','','SO']],L:[['IO','','SR'],['MR','L','LR'],['SO','','IR']]};
+   var h='<b>Muscle map</b> (as you face the patient; each muscle sits in the direction where it moves the eye most, and yoke muscles share a box):<div style="display:flex;gap:14px;flex-wrap:wrap;margin:6px 0">';
+   ['R','L'].forEach(function(e){h+='<table style="border-collapse:separate;border-spacing:3px">';POS[e].forEach(function(row){h+='<tr>'+row.map(function(m){if(m==='R'||m==='L')return'<td style="text-align:center;font-size:12px;font-weight:700;padding:0 4px">'+(m==='R'?'Right eye':'Left eye')+'</td>';if(!m)return'<td></td>';var c=(T[e]||{})[m],k=c?TCOL[c]:null;
+     return'<td title="'+MN[m]+(k?': '+k[2]:'')+'" style="min-width:42px;text-align:center;border-radius:6px;padding:4px 6px;font-size:12.5px;font-weight:700;'+(k?'background:'+k[0]+';color:'+k[1]:'background:#e9eef4;color:#5f6b7a')+'">'+m+'</td>'}).join('')+'</tr>'});h+='</table>'});
+   h+='</div>';var used={};['R','L'].forEach(function(e){for(var m in(T[e]||{}))used[T[e][m]]=1});
+   h+=Object.keys(TCOL).filter(function(k){return used[k]}).map(function(k){return'<span style="display:inline-block;width:11px;height:11px;border-radius:3px;background:'+TCOL[k][0]+';margin-right:4px;vertical-align:-1px"></span>'+TCOL[k][2]}).join(' &nbsp; ');
+   var lst=[];['R','L'].forEach(function(e){for(var m in(T[e]||{}))lst.push((e==='R'?'right ':'left ')+MN[m]+': '+TCOL[T[e][m]][2])});if(lst.length)h+='<div style="margin-top:4px">'+lst.join('; ')+'.</div>';
+   if(T.none)h+='<div style="margin-top:4px">'+T.none+'</div>';d.innerHTML=h;return d}
   var wrap=el('div',{'class':'ss'});root.appendChild(wrap);var list=el('div',{'class':'ss-list'});wrap.appendChild(list);
   var g=el('div',{'class':'ss-wrap'});wrap.appendChild(g);var left=el('div');g.appendChild(left);var cv=canvas(left,W,H);
   left.appendChild(el('p',{'class':'ss-meta'},'You are facing the patient: the patient’s right eye is on your left. Move the mouse or a finger over the face to move the target (a penlight), or use the nine-gaze grid. The occluder is drawn see-through for teaching.'));
@@ -626,13 +656,16 @@ var CLINSIM=(function(){
    if(o.lift)r3.appendChild(btn('Lift the lids',st.lift,function(){st.lift=!st.lift;panel()}));
    if(o.glasses)r3.appendChild(btn('Glasses',st.glasses,function(){st.glasses=!st.glasses;st.meas='';panel()}));
    if(o.bifocal)r3.appendChild(btn('+3.00 near add',st.bif,function(){st.bif=!st.bif;st.meas='';panel()}));
-   if(o.ice)r3.appendChild(btn('Ice pack (2 min)',st.ice>0,function(){st.ice=20;st.fat=0;panel()}));pan.appendChild(r3);
+   if(o.ice)r3.appendChild(btn('Ice pack (2 min)',st.ice>0,function(){st.ice=20;st.fat=0;panel()}));
+   if(TM[st.i]&&TM[st.i].fd)r3.appendChild(btn('Forced duction test',false,function(){st.meas='<b>Forced duction test</b> (under topical anaesthesia, grasp the limbus with forceps and move the eye where it will not go): '+TM[st.i].fd;st.fdDone=true;panel()}));
+   r3.appendChild(btn(st.map?'Hide muscle map':'Show muscle map',st.map,function(){st.map=!st.map;panel()}));pan.appendChild(r3);
+   if(st.map)pan.appendChild(muscleMap(st.i));
    if(c.npc&&st.near)pan.appendChild(el('p',{'class':'ss-meta'},'Near point of convergence: '+c.npc+'.'));else if(st.near)pan.appendChild(el('p',{'class':'ss-meta'},'Near point of convergence: 6 cm.'));
    if(st.meas)pan.appendChild(el('div',{'class':'ss-fb info'},st.meas));
    // decisions
    var s=c.steps[st.si];pan.appendChild(el('div',{'class':'ss-h',style:'margin-top:10px'},st.done?'Case complete':'Step '+(st.si+1)+' of '+c.steps.length+': '+s.q));
    if(!st.done){var ob=el('div',{'class':'ss-opts'});pan.appendChild(ob);var fbx=el('div');pan.appendChild(fbx);var ord=[0,1,2,3].filter(function(k){return k!==s.a});ord.splice(1+((st.si*2+st.i)%3),0,s.a);
-    ord.forEach(function(k){var b=el('button',{'class':'ss-opt',type:'button'},s.o[k]);b.onclick=function(){if(k===s.a){b.classList.add('ok');fbx.innerHTML='<div class="ss-fb ok"><b>Correct.</b> '+s.e+'</div>';var n=el('button',{'class':'ss-b pri',type:'button'},st.si+1<c.steps.length?'Next step':'Finish');n.onclick=function(){if(st.si+1<c.steps.length)st.si++;else st.done=true;panel()};fbx.appendChild(n);[].forEach.call(ob.children,function(x){x.disabled=true})}
+    ord.forEach(function(k){var b=el('button',{'class':'ss-opt',type:'button'},s.o[k]);b.onclick=function(){if(k===s.a){b.classList.add('ok');fbx.innerHTML='<div class="ss-fb ok"><b>Correct.</b> '+s.e+'</div>';var n=el('button',{'class':'ss-b pri',type:'button'},st.si+1<c.steps.length?'Next step':'Finish');n.onclick=function(){if(st.si+1<c.steps.length)st.si++;else{st.done=true;st.map=true}panel()};fbx.appendChild(n);[].forEach.call(ob.children,function(x){x.disabled=true})}
       else{st.err++;b.classList.add('no');b.disabled=true;fbx.innerHTML='<div class="ss-fb no"><b>Not this.</b> '+((s.w&&s.w[k])||'Look again at the movements, lids and pupils, then choose again.')+'</div>'}};ob.appendChild(b)})}
    else{pan.appendChild(el('div',{'class':'ss-fb '+(st.err?'warn':'ok')},(st.err?st.err+' wrong choice'+(st.err>1?'s':'')+'. ':'No wrong choices. ')+'<b>Signs in this case:</b><ul style="margin:4px 0 0 18px">'+c.find.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'));
     var rp=el('button',{'class':'ss-b pri',type:'button'},'Repeat this case');rp.onclick=function(){reset(st.i)};pan.appendChild(rp)}}

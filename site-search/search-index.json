@@ -4740,6 +4740,11 @@
   "desc": "Step-by-step simulator for IOL insertion: open the bag with OVD, recognise an upside-down IOL (S shape) from the right orientation (Z shape), inject safely, dial the haptics in, and choose a sulcus IOL and power after a capsule tear."
  },
  {
+  "title": "3D IOL and ICL Placement Simulator: In the Bag, Sulcus, Optic Capture, Tilt and ICL Vault",
+  "url": "iol-icl-placement-3d-simulator.html",
+  "desc": "A 3D anterior segment: insert a single-piece or three-piece IOL and place it in the bag, in the sulcus, with optic capture or with split haptics; see tilt, decentration and iris chafe, then size an ICL and watch the vault and the angle."
+ },
+ {
   "title": "Toric IOL Alignment Simulator: Reference Marks, Cyclotorsion and Residual Astigmatism",
   "url": "toric-iol-alignment-simulator.html",
   "desc": "Align a toric IOL under the microscope: rotate the degree gauge to the reference marks to allow for cyclotorsion, dial the IOL to the target axis, and see the true axis error, residual cylinder and percentage of the toric effect lost."
@@ -4788,6 +4793,11 @@
   "title": "Gonioscopy Grading Practice: Shaffer Grade, Angle Structures, PAS, PXF, Pigment Dispersion and Recession",
   "url": "gonioscopy-grading-practice.html",
   "desc": "Practise gonioscopy grading on original drawings: identify the deepest visible structure, assign the Shaffer grade and recognise synechial closure, pseudoexfoliation, pigment dispersion, angle recession and neovascularisation."
+ },
+ {
+  "title": "3D Gonioscopy Simulator: Turn the Mirror, See the Angle, Indent and Grade",
+  "url": "gonioscopy-3d-simulator.html",
+  "desc": "A 3D anterior chamber angle with a gonioscopy lens: turn the mirror round the clock and see the opposite angle, view it in cross-section, indent to tell appositional from synechial closure, and grade nine cases."
  },
  {
   "title": "Fundus Grading Practice: Diabetic Retinopathy, Macular Oedema and ROP Zone, Stage and Treatment",
@@ -5053,6 +5063,11 @@
   "title": "Parks Three-Step Test Simulator: Find the Paretic Vertical Muscle Step by Step",
   "url": "parks-three-step-test-simulator.html",
   "desc": "Measure the hypertropia straight ahead, in left and right gaze and with head tilt, rule out muscles as you go and find which of the 8 cyclovertical muscles is paretic. Explore every palsy, then diagnose hidden ones."
+ },
+ {
+  "title": "3D Extraocular Muscle Simulator: Muscle Actions, Nerve Palsies, Parks Three-Step Test and Hess Chart",
+  "url": "extraocular-muscles-3d-simulator.html",
+  "desc": "Turn two 3D model eyes with all six muscles: see why each muscle’s action changes with gaze, how sixth, fourth and third nerve palsies look in nine gazes and on head tilt, read a Hess chart, and solve three-step test cases."
  },
  {
   "title": "Duochrome Test Simulator: Red-Green End Point, Accommodation and Over-Minus",

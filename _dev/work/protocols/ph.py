@@ -41,6 +41,8 @@ def page(P):
              '<p class="pp-disc pp-noprint" style="margin-top:6px">Print this protocol gives a clean A4 page with only the protocol (no menus or sidebars). To keep a PDF, choose "Save as PDF" in the print window.</p>'
              f'<p class="pp-disc">{DISC}</p></div>')
     o.append(f'<p class="lead">{P["lead"]}</p>')
+    import pextra; _prac, _quiz = pextra.html(P)  # "Practise this" box and short case quiz (21 Dec 2026)
+    if _prac: o.append(_prac)
     if P.get('flags'): o.append(flag(P['flags'][0], *P['flags'][1:]))
     o.append(f'<h2 id="pp-flow" class="grad-section">The pathway at a glance</h2>')
     o.append(flow(P['flow'], P['short'] + ' pathway'))
@@ -49,6 +51,7 @@ def page(P):
     if P.get('topic'):
         o.append(f'<p class="pp-noprint">Background, examination signs and treatment detail are on the topic page: {P["topic"]}.</p>')
     o.append('<h2 id="pp-docs" class="grad-section">Write in the notes</h2>' + chk(*P['docs']))
+    if _quiz: o.append(_quiz)
     o.append(f'<div class="pp-printfoot">{DISC} Written by Dr Dhaval Patel (MD, AIIMS New Delhi) for RPC Rounds. {VERSION}.</div>')
     o.append('</div>')
     o.append('<script>window.addEventListener("load",function(){if(location.hash==="#print")setTimeout(function(){window.print()},400)});</script>')

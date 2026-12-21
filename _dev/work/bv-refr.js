@@ -57,7 +57,7 @@
    var cyl=slider(pan,'Cylinder',-5,0,0.25,P.L[1],fmtD,function(){if(keep.get()){var d=cyl.get()-lastC;sph.set(Math.round((sph.get()-d/2)*4)/4)}lastC=cyl.get();draw()});
    var ax=slider(pan,'Axis',5,180,5,P.L[2],function(v){return v+'°'},draw);
    var ts;if(!hidden){pan.appendChild(el('div',{'class':'ss-meta'},'Patient’s true refraction: '+rxTxt(P.T[0],P.T[1],P.T[2])))}
-   var say=el('div',{'class':'ss-say'});pan.appendChild(say);var ex=el('div');pan.appendChild(ex);
+   var say=el('div',{'class':'ss-say'});pan.appendChild(say);var cr=el('div',{'class':'ss-row'});var cb=btn('Coach');cb.setAttribute('aria-pressed','true');cr.appendChild(cb);pan.appendChild(cr);var co=el('div',{'class':'ss-fb info'});pan.appendChild(co);var coachOn=true;cb.onclick=function(){coachOn=!coachOn;cb.setAttribute('aria-pressed',coachOn?'true':'false');draw()};var ex=el('div');pan.appendChild(ex);
    function blurs(){var t=pvec(P.T[0],P.T[1],P.T[2]),L=pvec(sph.get(),cyl.get(),ax.get()),p2=jp.get(),A=ax.get(),m=mode.get();
     var th1=m==='axis'?A+45:A,th2=m==='axis'?A-45:A+90;function j(th){var a=th*Math.PI/90;return [p2*Math.cos(a),p2*Math.sin(a)]}
     var dM=t.M-L.M,d0=t.J0-L.J0,d45=t.J45-L.J45;function b(th){var q=j(th);return Math.hypot(dM*0.8,Math.hypot(d0-q[0],d45-q[1])*1.6)}
@@ -75,6 +75,15 @@
      x.font='bold 22px Georgia,serif';blurText(x,'O C D',t[0],t[1]-20,1+t[2]*9,'#111');x.font='bold 15px Georgia,serif';blurText(x,'Z H N',t[0],t[1]+16,1+t[2]*9,'#111');x.textBaseline='alphabetic';
      x.fillStyle='#1D4E89';x.font='bold 13px system-ui,sans-serif';x.fillText('Position '+t[3],t[0],t[1]+52)});
     var d=B.b1-B.b2,txt;if(Math.abs(d)<0.03)txt='One and two look the same.';else txt=(d<0?'One':'Two')+' is better'+(Math.abs(d)>0.25?', clearly.':', just.');say.textContent=txt;
+    // coach: what this answer means and what to change next (it reads only the patient's answer, never the hidden prescription)
+    [mode.row,ax.row,cyl.row,sph.row].forEach(function(r){r.style.boxShadow='';r.style.borderRadius=''});function hl(r){if(coachOn){r.style.boxShadow='0 0 0 3px #f9a825';r.style.borderRadius='8px'}}
+    var ct='',eq=Math.abs(d)<0.03,p1=d<0,big=Math.abs(d)>0.25;
+    if(mode.get()==='axis'){if(eq){ct='<b>Equal:</b> the axis is right. Now check the power: choose <b>Power (on axis)</b>.';hl(mode.row)}
+     else{var red=p1?B.th1:B.th2,step=big?15:5,na=((A+(p1?step:-step))%180+180)%180||180;ct='<b>'+(p1?'One':'Two')+' is better:</b> its red dots (minus axis) sit at '+(((red%180)+180)%180||180)+'°. Turn the cylinder axis towards them by about '+step+'° (to '+na+'°), then ask again. '+(big?'A clear preference: take a bigger step.':'Only just better: small steps now.');hl(ax.row)}}
+    else{var cv0=cyl.get();if(eq){ct='<b>Equal:</b> the cylinder power is right. Recheck the best sphere, then finish.';hl(sph.row)}
+     else if(p1){ct='<b>One is better</b> (red dots, the minus axis, lie along the cylinder axis): add −0.25 D of cylinder'+(keep.get()?' (the sphere moves +0.25 D for each −0.50 D added, keeping the spherical equivalent).':'.');hl(cyl.row)}
+     else{ct=cv0>-0.26?'<b>Two is better with almost no cylinder left:</b> take the cylinder out; this eye may need none.':'<b>Two is better</b> (white dots, the plus axis, lie along the cylinder axis): reduce the cylinder by 0.25 D.';hl(cyl.row)}}
+    co.style.display=coachOn?'':'none';co.innerHTML='<span class="ss-meta" style="display:block">Coach: next step</span>'+ct;
     var h='<p class="ss-meta" style="margin:6px 0 0">';if(mode.get()==='axis')h+='Axis: turn the cylinder axis towards the red dots (minus axis) of the better position, 5–15° at a time, until the two look the same.';
     else h+='Power: red dots on the axis better = add −0.25 D cylinder; white dots better = reduce the cylinder. Keep the spherical equivalent: +0.25 D sphere for each −0.50 D of cylinder added.';
     h+=' Before each check, make sure the best sphere is right (the target should be clear and the round letters equally blurred in both positions when the lens is right).</p>';

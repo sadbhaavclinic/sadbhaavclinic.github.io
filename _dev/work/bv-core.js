@@ -3,7 +3,7 @@
    Modules: maddox, worth, stereo, synopt, duochrome, jcc, prism. */
 var BVSIM=(function(){
  var CSS='.ss{font-size:16px;color:#1b2a3a}.ss *{box-sizing:border-box}'
- +'.ss .ss-wrap{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:900px){.ss .ss-wrap{grid-template-columns:minmax(300px,480px) 1fr}}'
+ +'.ss .ss-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.ss-wrap>*{min-width:0}.ss select{max-width:100%}@media(min-width:900px){.ss .ss-wrap{grid-template-columns:minmax(300px,480px) 1fr}}'
  +'.ss canvas{width:100%;height:auto;border-radius:12px;background:#0c0f14;display:block;touch-action:none}'
  +'.ss .ss-panel{border:1px solid #d5e3f3;border-radius:10px;padding:10px 12px;background:#fff}'
  +'.ss .ss-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}'

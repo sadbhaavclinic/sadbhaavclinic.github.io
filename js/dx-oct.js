@@ -14,7 +14,7 @@ var DXO=(function(){
  function zone(x,m){if(m.x0==null)return 1;var w=m.soft||0.15;if(x<m.x0-w||x>m.x1+w)return 0;if(x>=m.x0&&x<=m.x1)return 1;return x<m.x0?1-(m.x0-x)/w:1-(x-m.x1)/w}
  function dome(x,m){var d=Math.abs(x-m.x)/m.w;if(d>=1)return 0;return m.h*(m.peak?Math.pow(1-d,1.6):Math.sqrt(1-d*d))}
  var REF={vit:6,RNFL:215,GCL:105,IPL:165,INL:70,OPL:160,ONL:55,ELM:140,IS:85,OS:225,IZ:140,RPE:245,cho:115};
- function bscan(c,W,H){var cv=document.createElement('canvas');cv.width=W;cv.height=H;var ctx=cv.getContext('2d'),img=ctx.createImageData(W,H),d=img.data,r=rng(c.seed||5);
+ function bscan(c,W,H){var cv=document.createElement('canvas');cv.width=W;cv.height=H;var ctx=cv.getContext('2d'),img=ctx.createImageData(W,H),d=img.data,r=rng(c.seed||5),LAB=new Uint8Array(W*H),Lc;
   var sy=H/760,BM0=520,choT=c.choroid||270,VES=[];for(var q=0;q<70;q++){var tt=0.2+r()*0.75;VES.push([-3+r()*6,tt,0.06+tt*0.2,0.04+tt*0.12])}
   for(var px=0;px<W;px++){var x=-3+6*px/(W-1),th=layers(x,c),M=c.mods||[];
    var bm=BM0+(c.staph?c.staph*x*x*-1:0)+(c.tilt||0)*x;
@@ -43,41 +43,41 @@ var DXO=(function(){
    if(vmt){var lift=dome(x,{x:c.fovea||0,w:vmt.w,h:vmt.h,peak:true}),il0=ilm,sp=photoBot-il0;bands.forEach(function(b){b[1]-=lift*(photoBot-b[1])/sp;b[2]-=lift*(photoBot-b[2])/sp});ilm-=lift}
    if(erm){var wav=erm.k*Math.sin(x*9+1)*8;ilm+=wav;bands[bands.length-1][1]+=wav}
    if(lam>0){var cut=lam*(seq[7][1]+seq[6][1]+seq[5][1]+seq[4][1]*0.7);bands=bands.map(function(b){return[b[0],Math.max(b[1],ilm+cut),b[2]]});ilm+=cut}
-   for(var py=0;py<H;py++){var z=py/sy,v;
+   for(var py=0;py<H;py++){var z=py/sy,v;Lc=0;
     if(z<ilm){v=REF.vit;
-     M.forEach(function(m){if(m.t==='hyaloid'){var hz=m.y0+(m.curve||0)*x*x;if(Math.abs(z-hz)<3&&(m.x0==null||(x>m.x0&&x<m.x1)))v=150}
-      if(m.t==='operculum'&&Math.abs(x-(c.fovea||0))<m.w&&z>m.y&&z<m.y+m.h)v=150});
-     if(vmt){var vy=ilm-((Math.abs(x-(c.fovea||0))<vmt.w*1.2)?0:200);if(Math.abs(x-(c.fovea||0))>vmt.w*0.15){var hy=ilm-4-Math.pow(Math.max(0,Math.abs(x-(c.fovea||0))-vmt.w*0.15),0.7)*120;if(Math.abs(z-hy)<2.5)v=170}}
+     M.forEach(function(m){if(m.t==='hyaloid'){var hz=m.y0+(m.curve||0)*x*x;if(Math.abs(z-hz)<3&&(m.x0==null||(x>m.x0&&x<m.x1))){v=150;Lc=CODE.hya}}
+      if(m.t==='operculum'&&Math.abs(x-(c.fovea||0))<m.w&&z>m.y&&z<m.y+m.h){v=150;Lc=CODE.oper}});
+     if(vmt){var vy=ilm-((Math.abs(x-(c.fovea||0))<vmt.w*1.2)?0:200);if(Math.abs(x-(c.fovea||0))>vmt.w*0.15){var hy=ilm-4-Math.pow(Math.max(0,Math.abs(x-(c.fovea||0))-vmt.w*0.15),0.7)*120;if(Math.abs(z-hy)<2.5){v=170;Lc=CODE.hya}}}
      if(lamM&&lamM.lhep&&lx>lamM.w*0.7&&lx<lamM.w*2.4&&z>ilm-24*Math.sin(Math.PI*(lx-lamM.w*0.7)/(lamM.w*1.7)))v=125;
-     if(erm){var gap=(Math.sin(x*5.3+0.7)>0.55)?6:0,top=ilm-6-gap-(erm.th||8);if(z>top&&z<ilm-gap)v=245}}
-    else if(z<photoBot&&!(hole&&Math.abs(x-(c.fovea||0))<holeW*(0.45+0.8*(z-ilm)/(photoBot-ilm)))){v=REF.vit;for(var i=0;i<bands.length;i++){var b=bands[i];if(z>=b[1]&&z<b[2]){v=REF[b[0]];if(b[0]==='OS')v=REF.OS*(1-0.9*ezLoss);if(b[0]==='IS'||b[0]==='ELM')v=REF[b[0]]*(1-0.6*ezLoss);break}}
+     if(erm){var gap=(Math.sin(x*5.3+0.7)>0.55)?6:0,top=ilm-6-gap-(erm.th||8);if(z>top&&z<ilm-gap){v=245;Lc=CODE.erm}}}
+    else if(z<photoBot&&!(hole&&Math.abs(x-(c.fovea||0))<holeW*(0.45+0.8*(z-ilm)/(photoBot-ilm)))){v=REF.vit;for(var i=0;i<bands.length;i++){var b=bands[i];if(z>=b[1]&&z<b[2]){v=REF[b[0]];Lc=CODE[b[0]];if(b[0]==='OS')v=REF.OS*(1-0.9*ezLoss);if(b[0]==='IS'||b[0]==='ELM')v=REF[b[0]]*(1-0.6*ezLoss);break}}
      if(Math.abs(z-ilm)<4)v=Math.max(v,230);
-     if(lamM&&lx>lamM.w*0.55&&lx<lamM.w*1.9){var Lo=bands.filter(function(b){return b[0]==='OPL'})[0];if(Lo&&z>Lo[1]+(Lo[2]-Lo[1])*0.35&&z<Lo[2]+6)v=10}
+     if(lamM&&lx>lamM.w*0.55&&lx<lamM.w*1.9){var Lo=bands.filter(function(b){return b[0]==='OPL'})[0];if(Lo&&z>Lo[1]+(Lo[2]-Lo[1])*0.35&&z<Lo[2]+6){v=10;Lc=CODE.lam}}
      /* cysts */
-     cyst.forEach(function(q){var L=bands.filter(function(b){return b[0]===q[0]})[0];if(L){var mid=Math.max((L[1]+L[2])/2,ilm+12+q[1]/2);if(Math.abs(z-mid)<q[1]/2&&z>ilm+10&&z<photoBot-8)v=8}});
+     cyst.forEach(function(q){var L=bands.filter(function(b){return b[0]===q[0]})[0];if(L){var mid=Math.max((L[1]+L[2])/2,ilm+12+q[1]/2);if(Math.abs(z-mid)<q[1]/2&&z>ilm+10&&z<photoBot-8){v=8;Lc=CODE.irf}}});
      /* exudates */
-     M.forEach(function(m){if(m.t==='hex'){m.list.forEach(function(q){var L=bands.filter(function(b){return b[0]==='OPL'})[0];if(L&&Math.abs(x-q)<0.05&&Math.abs(z-L[1])<9)v=250})}
-      if(m.t==='schisis'){var L2=bands.filter(function(b){return b[0]===(m.layer||'ONL')})[0];if(L2&&zone(x,m)>0.5&&z>L2[1]&&z<L2[2]){v=(Math.abs(Math.sin(x*60))<0.25)?150:10}}
+     M.forEach(function(m){if(m.t==='hex'){m.list.forEach(function(q){var L=bands.filter(function(b){return b[0]==='OPL'})[0];if(L&&Math.abs(x-q)<0.05&&Math.abs(z-L[1])<9){v=250;Lc=CODE.hex}})}
+      if(m.t==='schisis'){var L2=bands.filter(function(b){return b[0]===(m.layer||'ONL')})[0];if(L2&&zone(x,m)>0.5&&z>L2[1]&&z<L2[2]){v=(Math.abs(Math.sin(x*60))<0.25)?150:10;Lc=CODE.sch}}
       if(m.t==='hyper'&&zone(x,m)>0){var L3=bands.filter(function(b){return(m.L||['RNFL','GCL','IPL','INL']).indexOf(b[0])>=0});L3.forEach(function(b){if(z>=b[1]&&z<b[2])v=Math.min(250,v+(m.v||90)*zone(x,m))})}});
      if(c.pseudo&&z>photoBot-10)v=Math.max(v,60)}
-    else if(z<photoBot){v=REF.vit}
-    else if(z<rpeTop){v=REF.vit;var acc=photoBot;for(var j=sub.length-1;j>=0;j--){}if(sub.some(function(s){return s[0]==='srf'}))v=10;sub.forEach(function(s){if(s[0]==='shrm'&&z>rpeTop-s[1])v=s[2]||190;if(s[0]==='vit'&&z>rpeTop-s[1])v=s[2]||200})}
-    else if(z<bm-th.RPE+0.01&&ped>0&&z<rpeTop+th.RPE){v=REF.RPE*(1-0.9*rpeLoss)}
-    else if(z<bm-th.RPE){v=pedC}
-    else if(z<bm){v=REF.RPE*(1-0.9*rpeLoss);if(c.dls&&ped>0)v=REF.RPE}
-    else if(z<bm+choT){var t=(z-bm)/choT;v=REF.cho*(1-0.25*t)+(rpeLoss*110*(1-t));for(var q=0;q<VES.length;q++){var e=VES[q];if(Math.pow((x-e[0])/e[2],2)+Math.pow((t-e[1])/e[3],2)<1){v=28;break}}}
-    else v=clamp(150-(z-bm-choT)*0.6,25,150);
+    else if(z<photoBot){v=REF.vit;Lc=CODE.hole}
+    else if(z<rpeTop){v=REF.vit;Lc=CODE.srf;if(sub.some(function(s){return s[0]==='srf'}))v=10;sub.forEach(function(s){if(s[0]==='shrm'&&z>rpeTop-s[1]){v=s[2]||190;Lc=CODE.shrm}if(s[0]==='vit'&&z>rpeTop-s[1]){v=s[2]||200;Lc=CODE.vitl}})}
+    else if(z<bm-th.RPE+0.01&&ped>0&&z<rpeTop+th.RPE){v=REF.RPE*(1-0.9*rpeLoss);Lc=CODE.RPE}
+    else if(z<bm-th.RPE){v=pedC;Lc=CODE.ped}
+    else if(z<bm){v=REF.RPE*(1-0.9*rpeLoss);Lc=CODE.RPE;if(c.dls&&ped>0)v=REF.RPE}
+    else if(z<bm+choT){Lc=CODE.cho;var t=(z-bm)/choT;v=REF.cho*(1-0.25*t)+(rpeLoss*110*(1-t));for(var q=0;q<VES.length;q++){var e=VES[q];if(Math.pow((x-e[0])/e[2],2)+Math.pow((t-e[1])/e[3],2)<1){v=28;break}}}
+    else{v=clamp(150-(z-bm-choT)*0.6,25,150);Lc=CODE.scl}
     /* ped content when elevated */
-    if(ped>0&&z>=rpeTop&&z<rpeTop+th.RPE)v=REF.RPE*(1-0.9*rpeLoss);
-    if(ped>0&&z>=rpeTop+th.RPE&&z<bm-0.01)v=c.dls&&z>bm-12?220:pedC;
+    if(ped>0&&z>=rpeTop&&z<rpeTop+th.RPE){v=REF.RPE*(1-0.9*rpeLoss);Lc=CODE.RPE}
+    if(ped>0&&z>=rpeTop+th.RPE&&z<bm-0.01){v=c.dls&&z>bm-12?220:pedC;Lc=CODE.ped}
     /* shadow artefacts */
     M.forEach(function(m){if(m.t==='shadow'&&Math.abs(x-m.x)<m.w&&z>(m.from||0))v*=0.25});
     if(z>bm&&ped>0&&pedC>140)v*=0.85;
     var n=v*(0.55+0.9*r())+(r()-0.5)*14;if(r()<0.004)n+=80;
-    var k=(py*W+px)*4,g=clamp(Math.round(n),0,255);d[k]=d[k+1]=d[k+2]=g;d[k+3]=255}}
+    var k=(py*W+px)*4,g=clamp(Math.round(n),0,255);d[k]=d[k+1]=d[k+2]=g;d[k+3]=255;LAB[py*W+px]=Lc}}
   ctx.putImageData(img,0,0);
   /* light blur for realism */
-  var cv2=document.createElement('canvas');cv2.width=W;cv2.height=H;var c2=cv2.getContext('2d');c2.filter='blur(0.8px)';c2.drawImage(cv,0,0);return cv2}
+  var cv2=document.createElement('canvas');cv2.width=W;cv2.height=H;var c2=cv2.getContext('2d');c2.filter='blur(0.8px)';c2.drawImage(cv,0,0);cv2.lab=LAB;return cv2}
  /* ---------- drawing helpers ---------- */
  function txt(ctx,s,x,y,o){o=o||{};ctx.font=(o.b?'bold ':'')+(o.s||12)+'px Arial';ctx.fillStyle=o.c||'#111';ctx.textAlign=o.a||'left';ctx.fillText(s,x,y)}
  function fundus(ctx,X,Y,S,c,mode){ctx.save();ctx.beginPath();ctx.rect(X,Y,S,S);ctx.clip();var g=ctx.createRadialGradient(X+S/2,Y+S/2,S*0.1,X+S/2,Y+S/2,S*0.7);g.addColorStop(0,'#555');g.addColorStop(1,'#1c1c1c');ctx.fillStyle=g;ctx.fillRect(X,Y,S,S);
@@ -96,7 +96,7 @@ var DXO=(function(){
   txt(ctx,'Macular cube / line scan · SIMULATED TEACHING REPORT',14,22,{b:1,s:13});txt(ctx,'Eye: '+(c.eye==='L'?'OS (left eye)':'OD (right eye)')+'   Age: '+(c.age||60)+'   Scan: horizontal line through the fovea, 6 mm   Signal strength: '+(c.ss||'8/10'),14,40);
   var P=fundus(ctx,14,56,220,c,'mac');ctx.strokeStyle='#39d353';ctx.lineWidth=2;ctx.beginPath();var fo=(c.fovea||0)*220/6*(c.eye==='L'?-1:1);ctx.moveTo(14+10,P.fy);ctx.lineTo(14+210,P.fy);ctx.stroke();ctx.fillStyle='#39d353';ctx.beginPath();ctx.moveTo(14+210,P.fy);ctx.lineTo(14+200,P.fy-5);ctx.lineTo(14+200,P.fy+5);ctx.fill();
   txt(ctx,'Infrared fundus image with scan line',14,292,{s:10.5,c:'#444'});
-  var b=bscan(c,500,240);if(c.eye==='L'){ctx.save();ctx.translate(248+500,56);ctx.scale(-1,1);ctx.drawImage(b,0,0);ctx.restore()}else ctx.drawImage(b,248,56);
+  var b=bscan(c,500,240);c.__b={lab:b.lab,x:248,y:56,w:500,h:240,flip:c.eye==='L'};if(c.eye==='L'){ctx.save();ctx.translate(248+500,56);ctx.scale(-1,1);ctx.drawImage(b,0,0);ctx.restore()}else ctx.drawImage(b,248,56);
   txt(ctx,c.eye==='L'?'N':'T',254,72,{c:'#fff',b:1});txt(ctx,c.eye==='L'?'T':'N',738,72,{c:'#fff',b:1,a:'right'});ctx.fillStyle='#fff';ctx.fillRect(728,250,2,63);txt(ctx,'200 µm',724,290,{s:9.5,c:'#fff',a:'right'});
   /* thickness map */
   var S=c.sect||{},V={};Object.keys(NORM).forEach(function(k){V[k]=Math.round(NORM[k]+(S[k]||0))});
@@ -166,6 +166,25 @@ var DXO=(function(){
   txt(ctx,'Average GCL+IPL: '+Math.round(vals.reduce(function(a,b){return a+b},0)/6)+' µm',570,140,{b:1});txt(ctx,'Minimum GCL+IPL: '+Math.round(Math.min.apply(null,vals)-4)+' µm',570,162);
   txt(ctx,'Nasal and temporal are relative',570,200,{s:10,c:'#555'});txt(ctx,'to the fovea of this eye.',570,214,{s:10,c:'#555'});
   txt(ctx,'RPC Rounds Diagnostics Lab · simulation for teaching',W-14,H-8,{a:'right',s:10,c:'#555'});return cv}
- function render(f){var cv=f.kind==='rnfl'?rnfl(f):f.kind==='gcl'?gcl(f):macula(f);return'<img src="'+cv.toDataURL('image/png')+'" alt="Simulated OCT report" style="display:block;width:100%;min-width:640px;height:auto">'}
- return{render:render};
+ /* ---------- teaching: tap to name a layer; fluid and lesions in colour ---------- */
+ var LN=[['vit','Vitreous','The gel in front of the retina; dark on OCT.'],['RNFL','Retinal nerve fibre layer','Ganglion cell axons, bright; thicker on the nasal side, towards the disc.'],['GCL','Ganglion cell layer','Ganglion cell bodies; thickest around the fovea, absent in the pit.'],['IPL','Inner plexiform layer','Synapses between bipolar and ganglion cells.'],['INL','Inner nuclear layer','Bipolar, amacrine, horizontal and Müller cell nuclei; diabetic and vein-occlusion cysts usually start here.'],['OPL','Outer plexiform layer','Synapses of photoreceptors with bipolar cells; hard exudates and some cysts sit here.'],['ONL','Outer nuclear layer (with Henle fibres)','Photoreceptor nuclei; thickest at the fovea.'],['ELM','External limiting membrane','Thin bright line of junctions between Müller cells and photoreceptors.'],['IS','Ellipsoid zone (inner segments)','The bright band of photoreceptor mitochondria; its loss means photoreceptor damage.'],['OS','Photoreceptor outer segments and interdigitation zone','Between the ellipsoid zone and the RPE.'],['RPE','RPE and Bruch’s membrane','The deepest bright band of the retina.'],['cho','Choroid','Vascular layer under the RPE, with dark vessel lumens.'],['scl','Sclera','Below the choroid.']];
+ var PN={hya:['Posterior hyaloid','The back face of the vitreous; traction where it pulls on the retina.','#66bb6a'],oper:['Operculum','The lid of tissue lifted off the hole by the vitreous.','#66bb6a'],erm:['Epiretinal membrane','A membrane on the retinal surface that wrinkles and thickens it.','#66bb6a'],lam:['Lamellar defect','Missing inner retina with the outer retina left in place.','#ef9a9a'],irf:['Intraretinal fluid (cysts)','Dark spaces within the retina: oedema.','#29b6f6'],hex:['Hard exudate','Bright dots in the outer plexiform layer that shadow the layers below.','#c6ff00'],sch:['Schisis','A split between retinal layers bridged by thin columns.','#4dd0e1'],hole:['Full-thickness hole','No retinal tissue: the gap reaches the RPE.','#ef5350'],srf:['Subretinal fluid','Dark fluid between the photoreceptors and the RPE.','#ffd54f'],shrm:['Subretinal hyperreflective material','Bright material above the RPE: blood, fibrin or new vessels.','#ba68c8'],vitl:['Vitelliform material','Yellow material under the retina, above the RPE.','#fff176'],ped:['Under the RPE','Pigment epithelial detachment or drusen: the RPE is lifted off Bruch’s membrane.','#ff8a65']};
+ var CODE={},NAME=[];LN.forEach(function(l,i){CODE[l[0]]=i;NAME[i]=l});var pk=20;Object.keys(PN).forEach(function(k){CODE[k]=pk;NAME[pk]=[k].concat(PN[k]);pk++});
+ var REG=[];
+ function teachCanvas(cv,b){var t=document.createElement('canvas');t.width=cv.width;t.height=cv.height;var x=t.getContext('2d');x.drawImage(cv,0,0);
+  var o=document.createElement('canvas');o.width=b.w;o.height=b.h;var ox=o.getContext('2d'),im=ox.createImageData(b.w,b.h),d=im.data,seen={};
+  for(var i=0;i<b.lab.length;i++){var n=NAME[b.lab[i]];if(n&&n[3]){var h=n[3];d[i*4]=parseInt(h.substr(1,2),16);d[i*4+1]=parseInt(h.substr(3,2),16);d[i*4+2]=parseInt(h.substr(5,2),16);d[i*4+3]=150;seen[n[0]]=1}}
+  ox.putImageData(im,0,0);x.save();x.scale(2,2);if(b.flip){x.translate(b.x+b.w,b.y);x.scale(-1,1);x.drawImage(o,0,0)}else x.drawImage(o,b.x,b.y);x.restore();return{url:t.toDataURL('image/png'),seen:seen}}
+ function toggle(btn){var w=btn.parentNode,R=REG[+w.getAttribute('data-k')],img=w.querySelector('img'),lg=w.querySelector('.dxo-lg'),on=btn.getAttribute('aria-pressed')!=='true';
+  if(on&&!R.t)R.t=teachCanvas(R.cv,R.f.__b);img.src=on?R.t.url:R.p;btn.setAttribute('aria-pressed',on?'true':'false');btn.textContent=on?'Hide colours':'Show fluid and lesions in colour';
+  var ks=on?Object.keys(R.t.seen):[];lg.innerHTML=on?(ks.length?ks.map(function(k){var n=PN[k];return'<span style="display:inline-block;width:11px;height:11px;background:'+n[2]+';border:1px solid #888;margin-right:4px"></span><b>'+n[0]+':</b> '+n[1]}).join('<br>'):'No fluid or lesion on this scan: the layers are in their normal places.'):'';lg.style.display=on?'':'none'}
+ function tap(e,img){var w=img.parentNode.parentNode,R=REG[+w.getAttribute('data-k')],b=R.f.__b,r=img.getBoundingClientRect(),X=(e.clientX-r.left)/r.width*760,Y=(e.clientY-r.top)/r.height*560,cap=w.querySelector('.dxo-cap'),mk=img.parentNode.querySelector('.dxo-mk');
+  var bx=X-b.x,by=Y-b.y;if(bx<0||by<0||bx>=b.w||by>=b.h){cap.innerHTML='Tap inside the scan (the grey cross-section) to name what is there.';mk.style.display='none';return}
+  if(b.flip)bx=b.w-1-bx;var n=NAME[b.lab[Math.floor(by)*b.w+Math.floor(bx)]]||NAME[0];cap.innerHTML='<b>'+n[1]+'.</b> '+n[2];mk.style.display='';mk.style.left=((e.clientX-r.left)/r.width*100)+'%';mk.style.top=((e.clientY-r.top)/r.height*100)+'%'}
+ function render(f){var cv=f.kind==='rnfl'?rnfl(f):f.kind==='gcl'?gcl(f):macula(f),url=cv.toDataURL('image/png');
+  if(f.kind==='rnfl'||f.kind==='gcl'||!f.__b)return'<img src="'+url+'" alt="Simulated OCT report" style="display:block;width:100%;min-width:640px;height:auto">';
+  var i=REG.push({f:f,cv:cv,p:url})-1,bs='border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:16px;padding:4px 12px;font-size:13.5px;cursor:pointer;margin:8px 0 0 8px';
+  return'<div data-k="'+i+'"><button type="button" aria-pressed="false" onclick="DXO.toggle(this)" style="'+bs+'">Show fluid and lesions in colour</button><div class="dxo-lg" style="display:none;font-size:14px;margin:6px 10px;line-height:1.5"></div><div class="dxo-cap" style="font-size:14px;margin:6px 10px;min-height:1.4em" aria-live="polite">Tap the scan to name a layer or what is in it.</div>'
+   +'<div style="position:relative"><img src="'+url+'" onclick="DXO.tap(event,this)" alt="Simulated OCT report. Tap the scan to name a layer." style="display:block;width:100%;min-width:640px;height:auto;cursor:crosshair"><span class="dxo-mk" style="display:none;position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border:2px solid #ffeb3b;border-radius:50%;box-shadow:0 0 0 2px rgba(0,0,0,.6);pointer-events:none"></span></div></div>'}
+ return{render:render,toggle:toggle,tap:tap};
 })();

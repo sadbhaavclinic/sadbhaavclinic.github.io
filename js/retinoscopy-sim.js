@@ -5,7 +5,7 @@ var RETSIM=(function(){
  +'.rs canvas{width:100%;height:auto;border-radius:10px;background:#111;display:block;touch-action:none;cursor:ew-resize}'
  +'.rs .rs-panel{border:1px solid #d5e3f3;border-radius:10px;padding:10px 12px;background:#fff;color:#1b2a3a}.rs .rs-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.rs .rs-row label{font-size:14px;font-weight:600;min-width:118px}.rs-rx{margin:10px 0 6px;padding:10px 12px;border:1px solid #d6e0ec;border-radius:10px;background:#f7faff}.rs-rx-h{font-size:14px;font-weight:700;margin-bottom:6px}.rs-rx-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rs-rx-f{display:flex;flex-direction:column;gap:3px;margin:0;font-weight:400}.rs-rx-f span{font-size:12.5px;color:#4a5668;font-weight:600}.rs-rx-f input{width:100%;min-width:0;padding:6px 8px;font-size:16px;border:1px solid #b9c6d6;border-radius:6px;background:#fff}.rs-rx-out{margin-top:8px;font-size:15px}.rs-rx-out b{font-size:16px}.rs-rx-note{font-size:12.5px;color:#6b7785;margin-top:2px}'
  +'.rs select,.rs input[type=number]{border:1px solid #c9d6e6;border-radius:6px;padding:4px 6px;font-size:14px;max-width:110px}.rs input[type=range]{flex:1;min-width:140px}'
- +'.rs .rs-b{border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:16px;padding:4px 11px;font-size:13px;cursor:pointer}.rs .rs-b.pri{background:#1D4E89;color:#fff}.rs .rs-b:disabled{opacity:.5;cursor:default}'
+ +'.rs .rs-b{border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:16px;padding:4px 11px;font-size:13px;cursor:pointer}.rs .rs-b.pri{background:#1D4E89;color:#fff}.rs .rs-b[aria-pressed=true]{background:#1D4E89;color:#fff}.rs .rs-pulse{box-shadow:0 0 0 3px #f9a825;animation:rsP 1.2s ease-in-out infinite}@keyframes rsP{50%{box-shadow:0 0 0 6px rgba(249,168,37,.35)}}.rs .rs-b:disabled{opacity:.5;cursor:default}'
  +'.rs .rs-lens{font-size:22px;font-weight:700;color:#1D4E89;min-width:90px;text-align:center}.rs .rs-meta{font-size:13px;color:#5f6b7a}.rs .rs-case{background:#f6f9fd;border-left:4px solid #1D4E89;padding:8px 12px;border-radius:0 8px 8px 0;margin:0 0 8px;font-size:15px}'
  +'.rs .rs-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px;margin:0 0 12px}.rs .rs-item{text-align:left;border:1px solid #d5e3f3;background:#fff;border-radius:8px;padding:7px 10px;font-size:13.5px;cursor:pointer;color:#1b2a3a}.rs .rs-item[aria-current=true]{border-color:#1D4E89;background:#eef4fb}.rs .rs-item small{display:block;color:#5f6b7a;font-size:12px}.rs .rs-item.done{border-color:#1e7a3a}'
  +'.rs table.rs-ws{border-collapse:collapse;font-size:13.5px;margin:6px 0}.rs table.rs-ws td,.rs table.rs-ws th{border:1px solid #d5e3f3;padding:3px 8px}'
@@ -61,7 +61,7 @@ var RETSIM=(function(){
   root.className='rs';
   var tabs=el('div',{'class':'rs-tabs'});var modes=[['explore','1. Explore: see how the reflex works'],['case','2. Practise: neutralise 36 cases'],['judge','3. Test: quick reflex drill']];
   var body=el('div');root.appendChild(tabs);root.appendChild(body);
-  var S={mode:'explore',ci:0,wd:1,cyc:'none',th:90,L:0,s:0,auto:true,t:0,rec:[],judge:null,score:{ok:0,n:0},ex:{age:30,acc:0,S:-2,C:0,A:180},dial:false};
+  var S={mode:'explore',ci:0,wd:1,cyc:'none',th:90,L:0,s:0,auto:true,t:0,rec:[],judge:null,score:{ok:0,n:0},ex:{age:30,acc:0,S:-2,C:0,A:180},dial:false,coach:true};
   var done={};try{done=JSON.parse(localStorage.getItem('rpc-retsim')||'{}')}catch(e){}
   modes.forEach(function(m){var b=el('button',{type:'button','aria-pressed':m[0]===S.mode},m[1]);b.onclick=function(){S.mode=m[0];[].forEach.call(tabs.children,function(x){x.setAttribute('aria-pressed',x===b)});build()};tabs.appendChild(b)});
   var cv,ctx,raf,fp,fpx;
@@ -98,8 +98,20 @@ var RETSIM=(function(){
    for(var q=0;q<12;q++){var aa=q*Math.PI/6;ctx.beginPath();ctx.moveTo(dx+Math.cos(aa)*dr*0.82,dy-Math.sin(aa)*dr*0.82);ctx.lineTo(dx+Math.cos(aa)*dr,dy-Math.sin(aa)*dr);ctx.stroke()}
    ctx.strokeStyle='#ffe9a8';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(dx-Math.cos(th)*dr*0.9,dy+Math.sin(th)*dr*0.9);ctx.lineTo(dx+Math.cos(th)*dr*0.9,dy-Math.sin(th)*dr*0.9);ctx.stroke();
    ctx.fillStyle='#ffe9a8';ctx.beginPath();ctx.arc(dx+Math.cos(th)*dr*0.9,dy-Math.sin(th)*dr*0.9,7,0,7);ctx.fill();ctx.fillStyle='#cfd8e3';ctx.font=(h*0.036)+'px sans-serif';ctx.fillText('drag to turn',dx-38,dy+dr+16);
-   if(S.mode==='explore')live(k,E);
+   if(S.mode==='explore')live(k,E);else if(S.mode==='case')coach(k,E);
   }
+  /* coach: the next step for this case, from what the reflex is doing now */
+  function coach(k,E){var c=root.querySelector('#rsCoach');if(!c)return;if(!S.coach){if(c.getAttribute('data-t')!=='off'){c.setAttribute('data-t','off');c.style.display='none';pulse(null)}return}
+   var aE=Math.abs(E),m=an(S.th+90),sk=skew(k),t,tg=null,rec=S.rec.some(function(r){return r.m===m});
+   if(k.sc){t='<b>Scissors reflex.</b> Two bands move in opposite directions: irregular astigmatism (think of keratoconus). Neutralise as well as you can and ask for corneal topography.'}
+   else if(sk){t='<b>Find a principal meridian first.</b> The band in the pupil is tilted against your streak, so you are between the two principal meridians. Turn the streak (the dial, or the Streak axis slider) until the band lines up with the streak.';tg='#rsTh'}
+   else if(aE>=0.13){var plus=E>0,big=aE>1.5;t='<b>'+(plus?'With':'Against')+' movement in the '+m+'° meridian:</b> add '+(plus?'plus':'minus')+(big?', in 1.00 D steps (a dim, slow, narrow band means you are far from neutral).':', in 0.25 D steps (a bright, fast, wide band means you are close).');tg='[data-l="'+(plus?'':'-')+(big?'1':'0.25')+'"]'}
+   else if(!rec){t='<b>Neutral in the '+m+'° meridian</b> with '+f2(S.L)+' in the trial frame. Press <b>Record neutral</b> to write it down.';tg='#rsRec'}
+   else if(S.rec.length<2){t='<b>Recorded.</b> Now turn the streak 90° (to '+an(S.th+90)+'°) to test the other principal meridian, and neutralise that one.';tg='#rsTh'}
+   else{t='<b>Both meridians recorded.</b> Net = gross − working lens (+'+W().toFixed(2)+' D). Sphere = the more plus (less minus) net power; cylinder = the difference, written as minus; axis = the meridian of the more plus power. Enter it below and press Check.';tg='#rsAS'}
+   if(S.cyc==='none'&&k.acc>=0.75&&k.age<40&&!S.rec.length)t='<b>Tip:</b> a young patient who may be accommodating: consider cycloplegia before you start (Cycloplegia menu). '+t;
+   if(c.getAttribute('data-t')!==t){c.setAttribute('data-t',t);c.style.display='';c.innerHTML='<span class="rs-meta" style="display:block;margin-bottom:2px">Coach: next step</span>'+t;pulse(tg)}}
+  function pulse(sel){[].forEach.call(root.querySelectorAll('.rs-pulse'),function(x){x.classList.remove('rs-pulse')});if(sel){var e=root.querySelector(sel);if(e)e.classList.add('rs-pulse')}}
   function live(k,E){var lv=root.querySelector('#rsLive');if(!lv)return;var aE=Math.abs(E),txt,c;
    if(aE<0.13){txt='Neutral: the pupil fills with light and does not move. This meridian is neutralised.';c='n'}
    else if(E>0){txt='With movement: the reflex moves the same way as the streak. Add plus.';c='w'}
@@ -154,7 +166,8 @@ var RETSIM=(function(){
    var k=CASES[S.ci];body.appendChild(el('div',{'class':'rs-case'},'<b>Case '+(S.ci+1)+': '+k.t+'.</b> Age '+k.age+'. '+k.h));
    var wrap=el('div',{'class':'rs-wrap'});var left=el('div');left.appendChild(canvas());left.appendChild(el('p',{'class':'rs-meta'},'Move the pointer (or your finger) left and right across the image to sweep the streak. Watch the reflex inside the pupil against the streak on the face.'));infoEl=el('p',{'class':'rs-meta'});left.appendChild(infoEl);
    var p=el('div',{'class':'rs-panel'});common(p,true);
-   var rb=el('div',{'class':'rs-row'},'<button type="button" class="rs-b pri" id="rsRec">Record neutral for this meridian</button>');p.appendChild(rb);
+   var rb=el('div',{'class':'rs-row'},'<button type="button" class="rs-b pri" id="rsRec">Record neutral for this meridian</button><button type="button" class="rs-b" id="rsCoachB" aria-pressed="'+(S.coach?'true':'false')+'">Coach</button>');p.appendChild(rb);
+   var co=el('div',{'class':'rs-fb info',id:'rsCoach'});p.appendChild(co);rb.querySelector('#rsCoachB').onclick=function(){S.coach=!S.coach;this.setAttribute('aria-pressed',S.coach?'true':'false');co.setAttribute('data-t','')};
    var ws=el('div');p.appendChild(ws);
    function wsDraw(){ws.innerHTML=S.rec.length?'<table class="rs-ws"><tr><th>Meridian</th><th>Gross</th><th>Net (gross − working lens)</th></tr>'+S.rec.map(function(r){return '<tr><td>'+r.m+'°</td><td>'+f2(r.g)+'</td><td>'+f2(r.g-r.w)+'</td></tr>'}).join('')+'</table>':'<p class="rs-meta">No meridians recorded yet.</p>'}
    wsDraw();
