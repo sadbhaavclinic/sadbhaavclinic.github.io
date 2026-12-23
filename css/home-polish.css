@@ -1,0 +1,39 @@
+/* Home page polish (23 Dec 2026). Loaded only by index.html and index-gujarati.html, after clinic-refresh.css.
+   To undo, remove the home-polish.css line from the <head> of those two pages. */
+
+/* Top bar on one line on laptops and larger */
+@media (min-width:1200px){
+  html:not(.big-text) body.theme-clinic.refresh .wrap .col-md-9{flex:0 0 83%;max-width:83%}
+  html:not(.big-text) body.theme-clinic.refresh .wrap .col-md-3{flex:0 0 17%;max-width:17%;padding-left:0}
+  html:not(.big-text) body.theme-clinic.refresh .wrap .phone{white-space:nowrap;padding-left:0!important}
+  html:not(.big-text) body.theme-clinic.refresh .wrap .phone a{font-size:11.5px;margin:0 6px 0 0!important}
+  html:not(.big-text) body.theme-clinic.refresh .wrap .social-media a{width:23px}
+}
+
+/* Shorter banner, so patients reach the content sooner */
+@media (min-width:992px){
+  body.theme-clinic.refresh .hero-home{height:500px!important;min-height:0!important}
+  body.theme-clinic.refresh .hero-home .slider-text{height:480px!important}
+}
+@media (max-width:767.98px){
+  body.theme-clinic.refresh .hero-home,body.theme-clinic.refresh .hero-home .slider-text{height:auto!important}
+  body.theme-clinic.refresh .hero-home .slider-text{padding:44px 0 60px}
+  body.theme-clinic.refresh .hero-home h1{margin-bottom:14px!important}
+}
+
+/* Four feature boxes: light cards, clear of the white strip above */
+body.theme-clinic.refresh .ftco-intro .intro{display:block!important;margin-top:0;background:#fff!important;border:1px solid var(--cr-line);border-top:3px solid var(--cr-accent);padding:24px 22px!important}
+body.theme-clinic.refresh .ftco-intro .icon{width:50px;height:50px;border-radius:14px;background:var(--cr-sand);display:flex;align-items:center;justify-content:center;margin:0 0 14px}
+body.theme-clinic.refresh .ftco-intro .icon i{font-size:21px;color:var(--cr-accent)!important}
+body.theme-clinic.refresh .ftco-intro .text{padding:0;width:100%}
+body.theme-clinic.refresh .ftco-intro .intro h2{color:var(--cr-brown);font-size:18px;margin-bottom:8px}
+body.theme-clinic.refresh .ftco-intro .intro p,body.theme-clinic.refresh .ftco-intro .intro li{color:#4a3a31;line-height:1.6;margin-bottom:8px}
+body.theme-clinic.refresh .ftco-intro .intro a:not(.btn){color:var(--cr-accent-dark)}
+body.theme-clinic.refresh .ftco-intro ul{padding-left:0;margin:0;list-style:none}
+@media (min-width:768px) and (max-width:991.98px){body.theme-clinic.refresh .ftco-intro .col-md-3{flex:0 0 50%;max-width:50%}}
+@media (max-width:767.98px){body.theme-clinic.refresh .ftco-intro .intro{display:grid!important;grid-template-columns:50px 1fr;gap:0 14px;padding:18px 16px!important}}
+
+/* Smaller gaps between sections */
+body.theme-clinic.refresh .ftco-section{padding:3.2em 0}
+body.theme-clinic.refresh .ftco-section.ftco-no-pt,body.theme-clinic.refresh .ftco-section.pt-0{padding-top:0}
+body.theme-clinic.refresh .ftco-section.ftco-no-pb,body.theme-clinic.refresh .ftco-section.pb-0{padding-bottom:0}

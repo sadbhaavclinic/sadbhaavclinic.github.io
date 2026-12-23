@@ -44,7 +44,7 @@
     
     
     <link rel="stylesheet" href="css/style.css?v=20261106">
-    <link rel="stylesheet" href="css/section-themes.css?v=20261209">
+    <link rel="stylesheet" href="css/section-themes.css?v=20261223">
 <style>
 .text .table th{background:#fdf6ec;color:var(--brand-secondary);font-weight:600}
 .text .table td,.text .table th{font-size:14.5px;line-height:1.55}
@@ -291,6 +291,8 @@
               <div class="dropdown-menu" aria-labelledby="practiceNavDropdown">
                 <a class="dropdown-item" href="eye-care-exams-worldwide.html">Exams Worldwide (by region and role)</a>
                 <a class="dropdown-item" href="mock-tests.html">Free Timed Mock Tests</a>
+                <a class="dropdown-item" href="make-my-own-test.html">Make My Own Test</a>
+                <a class="dropdown-item" href="my-progress.html">My Progress</a>
                 <a class="dropdown-item" href="spot-the-diagnosis.html">Spot the Diagnosis (226 cases)</a>
                 <a class="dropdown-item" href="viva-hot-seat.html">Viva Hot Seat (123 stations)</a>
                 <a class="dropdown-item" href="ophthalmology-osce-stations.html">OSCE Spot Stations (87 stations)</a>
@@ -367,6 +369,7 @@
 <style>.cx-grid{display:flex;flex-wrap:wrap;gap:10px 14px}.cx-grid>div{flex:1 1 150px;min-width:140px}.cx-grid label{display:block;font-size:14px;font-weight:600;margin:0 0 3px}.cx-grid input,.cx-grid select,.cx-grid textarea{width:100%;max-width:100%;border:1px solid #b9cbe0;border-radius:4px;padding:5px 7px;font-size:15px;background:#fff}.cx-chk input{width:auto!important;margin:0 6px 0 0;vertical-align:-2px}.cx-chk label{display:inline;font-weight:400;margin:0}.cx-chk{margin:4px 0}.cx-res{width:100%;border-collapse:collapse;margin-top:6px;font-size:14.5px}.cx-res th,.cx-res td{border:1px solid #d5e3f3;padding:6px 8px;background:#fff;text-align:left;vertical-align:top}.cx-res th{background:#eef4fb;width:42%}.cx-res.cx-wide th{width:auto}.cx-ok{color:#1e7b3a;font-weight:600}.cx-bad{color:#b3261e;font-weight:600}.cx-mid{color:#9a5b00;font-weight:600}.cx-tabs button,.cx-btn{border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:4px;padding:6px 10px;margin:0 6px 6px 0;font-size:14px;cursor:pointer}.cx-tabs button.on,.cx-btn.pri{background:#1D4E89;color:#fff}.cx-btn.warn{border-color:#b3261e;color:#b3261e}.cx-pane{display:none}.cx-pane.on{display:block}.cx-fs{border:1px solid #d5e3f3;border-radius:6px;padding:8px 12px 10px;margin:0 0 12px;background:#fbfdff}.cx-fs legend{font-size:15px;font-weight:700;color:#1D4E89;width:auto;padding:0 6px;margin:0}.cx-score{font-size:20px;font-weight:700;margin:4px 0}.cx-bar{display:flex;align-items:center;gap:8px;margin:3px 0;font-size:14px}.cx-bar b{display:inline-block;min-width:118px;font-weight:600}.cx-bar span.cx-track{flex:1;background:#eef2f6;border-radius:3px;height:14px;overflow:hidden}.cx-bar span.cx-fill{display:block;height:100%;background:#1D4E89}.cx-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.cx-small{font-size:13px;color:#555}.cx-hide{display:none}
 @media print{body *{visibility:hidden}.cx-print,.cx-print *{visibility:visible}.cx-print{position:absolute;left:0;top:0;width:100%}.cx-noprint{display:none!important}}</style>
 <p class="lead">A personal surgical logbook for residents and an outcome audit for practising surgeons, in one page. Log each case in under a minute; the page counts your cases by procedure and role, and for cataract surgery works out your posterior capsule rupture (PCR) rate, vision and refractive outcomes against published audit standards.</p>
+<div class="dr-note" style="font-size:15px;padding:10px 14px"><b>Trainers:</b> score each step of a resident's operation on the <a href="surgical-skill-score-sheet-eye-surgery-trainers.html">surgical skill score sheet</a>.</div>
 <div class="dr-note"><p class="mb-0"><b>Your data stays on this device.</b> Cases are saved only in this browser (local storage) and are never sent anywhere. <b>Do not enter patient names, phone numbers or hospital numbers</b>: use your own code if you need to trace a case. Export a CSV file regularly as a backup; clearing browser data deletes the log.</p></div>
 <div class="dr-tool dr-note" id="lbTool">
 <div class="cx-tabs" role="tablist"><button type="button" class="on" data-p="lbAdd">Add a case</button><button type="button" data-p="lbList">My cases <span id="lbN"></span></button><button type="button" data-p="lbSum">Logbook summary</button><button type="button" data-p="lbAud">Cataract audit</button><button type="button" data-p="lbData">Backup</button></div>
@@ -535,7 +538,7 @@ $('dClr').addEventListener('click',function(){if(!clr){clr=1;$('dClr').textConte
   <div class="rs-tiles">
     <a class="rs-sims" href="eye-simulators.html" style="grid-column:1/-1"><span class="fa fa-gamepad"></span><b>All simulators</b><small>112 hands-on tools, vision to surgery</small></a>
     <a href="start-here.html"><span class="fa fa-compass"></span><b>Start here</b><small>New reader? Begin here</small></a>
-    <a href="resident-learning-dashboard.html"><span class="fa fa-th-large"></span><b>Learning dashboard</b><small>Filter all 938 pages</small></a>
+    <a href="resident-learning-dashboard.html"><span class="fa fa-th-large"></span><b>Learning dashboard</b><small>Filter all 949 pages</small></a>
     <a href="desk-reference.html"><span class="fa fa-clipboard"></span><b>Desk reference</b><small>Charts, doses, calculators</small></a>
     <a href="mock-tests.html"><span class="fa fa-pencil-square-o"></span><b>Mock tests</b><small>Free, timed, explained</small></a>
   </div>
@@ -568,29 +571,29 @@ $('dClr').addEventListener('click',function(){if(!clr){clr=1;$('dClr').textConte
 <div class="rs-box categories">
   <h6>Subspecialties <small>pages</small></h6>
   <ul class="rs-list rs-subs">
-    <li><a href="cornea.html">Cornea</a> <span class="rs-sep">&middot;</span> <a href="refractive-surgery-residents.html">Refractive</a><a class="rs-n" href="resident-learning-dashboard.html?s=C" title="See all 109 pages in the Learning Dashboard">109</a></li>
-    <li><a href="lens.html">Lens &amp; Cataract</a><a class="rs-n" href="resident-learning-dashboard.html?s=L" title="See all 103 pages in the Learning Dashboard">103</a></li>
-    <li><a href="glaucoma.html">Glaucoma</a><a class="rs-n" href="resident-learning-dashboard.html?s=G" title="See all 71 pages in the Learning Dashboard">71</a></li>
-    <li><a href="retina.html">Retina &amp; Vitreous</a><a class="rs-n" href="resident-learning-dashboard.html?s=R" title="See all 133 pages in the Learning Dashboard">133</a></li>
-    <li><a href="uvea.html">Uvea</a><a class="rs-n" href="resident-learning-dashboard.html?s=U" title="See all 38 pages in the Learning Dashboard">38</a></li>
+    <li><a href="cornea.html">Cornea</a> <span class="rs-sep">&middot;</span> <a href="refractive-surgery-residents.html">Refractive</a><a class="rs-n" href="resident-learning-dashboard.html?s=C" title="See all 111 pages in the Learning Dashboard">111</a></li>
+    <li><a href="lens.html">Lens &amp; Cataract</a><a class="rs-n" href="resident-learning-dashboard.html?s=L" title="See all 104 pages in the Learning Dashboard">104</a></li>
+    <li><a href="glaucoma.html">Glaucoma</a><a class="rs-n" href="resident-learning-dashboard.html?s=G" title="See all 72 pages in the Learning Dashboard">72</a></li>
+    <li><a href="retina.html">Retina &amp; Vitreous</a><a class="rs-n" href="resident-learning-dashboard.html?s=R" title="See all 136 pages in the Learning Dashboard">136</a></li>
+    <li><a href="uvea.html">Uvea</a><a class="rs-n" href="resident-learning-dashboard.html?s=U" title="See all 40 pages in the Learning Dashboard">40</a></li>
     <li><a href="neurophthalmology.html">Neuro-ophthalmology</a><a class="rs-n" href="resident-learning-dashboard.html?s=N" title="See all 60 pages in the Learning Dashboard">60</a></li>
     <li><a href="pediatricophthalmology.html">Paediatrics</a> <span class="rs-sep">&middot;</span> <a href="strabismus.html">Strabismus</a><a class="rs-n" href="resident-learning-dashboard.html?s=P" title="See all 86 pages in the Learning Dashboard">86</a></li>
     <li><a href="oculoplasty.html">Oculoplasty &amp; Orbit</a><a class="rs-n" href="resident-learning-dashboard.html?s=O" title="See all 56 pages in the Learning Dashboard">56</a></li>
     <li><a href="oculartrauma.html">Ocular Trauma</a><a class="rs-n" href="resident-learning-dashboard.html?s=T" title="See all 30 pages in the Learning Dashboard">30</a></li>
     <li><a href="opticslectures.html">Optics &amp; Refraction</a><a class="rs-n" href="resident-learning-dashboard.html?s=X" title="See all 101 pages in the Learning Dashboard">101</a></li>
     <li><a href="basicsciences.html">Basic Sciences</a><a class="rs-n" href="resident-learning-dashboard.html?s=B" title="See all 51 pages in the Learning Dashboard">51</a></li>
-    <li><a href="misc.html">General &amp; Mixed</a><a class="rs-n" href="resident-learning-dashboard.html?s=Z" title="See all 351 pages in the Learning Dashboard">351</a></li>
+    <li><a href="misc.html">General &amp; Mixed</a><a class="rs-n" href="resident-learning-dashboard.html?s=Z" title="See all 355 pages in the Learning Dashboard">355</a></li>
   </ul>
   <p class="rs-k">Browse by type</p>
   <div class="rs-chips">
     <a href="resident-learning-dashboard.html?u=H">High-yield <i>249</i></a>
-    <a href="resident-learning-dashboard.html?u=V">Viva prep <i>423</i></a>
+    <a href="resident-learning-dashboard.html?u=V">Viva prep <i>425</i></a>
     <a href="resident-learning-dashboard.html?u=K">Classifications <i>65</i></a>
-    <a href="resident-learning-dashboard.html?u=I">Imaging <i>101</i></a>
-    <a href="resident-learning-dashboard.html?u=S">Surgical <i>192</i></a>
-    <a href="resident-learning-dashboard.html?u=E">Emergencies <i>73</i></a>
+    <a href="resident-learning-dashboard.html?u=I">Imaging <i>103</i></a>
+    <a href="resident-learning-dashboard.html?u=S">Surgical <i>194</i></a>
+    <a href="resident-learning-dashboard.html?u=E">Emergencies <i>78</i></a>
     <a href="resident-learning-dashboard.html?u=A">Calculators <i>165</i></a>
-    <a href="resident-learning-dashboard.html?u=Q">Quizzes <i>269</i></a>
+    <a href="resident-learning-dashboard.html?u=Q">Quizzes <i>271</i></a>
   </div>
 </div>
 <div class="rs-box">

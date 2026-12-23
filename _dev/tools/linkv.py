@@ -2,14 +2,14 @@
 # Idempotent. Usage: python3 -I linkv.py <site>
 import sys, re, os
 sys.path.insert(0, '/home/claude/work/protocols')
-import pdata1, pdata2, pdata3
+import pdata1, pdata2, pdata3, pdata4
 SITE = sys.argv[1]; os.chdir(SITE)
-ALL = pdata1.P + pdata2.P + pdata3.P
+ALL = pdata1.P + pdata2.P + pdata3.P + pdata4.P
 STY = 'font-size:15px;background:#eef3f8;border-left:4px solid #1D4E89;padding:8px 12px;border-radius:4px;margin:0 0 16px;'
 AST = 'color:var(--brand-secondary,#1D4E89);text-decoration:underline;font-weight:500'
 def box(inner): return f'<div class="pp-ptr" style="{STY}">{inner}</div><!--/pp-ptr-->'
-HUBTXT = box(f'<strong>New: clinical protocols.</strong> <a href="clinical-protocols.html" style="{AST}">{len(ALL)} step-by-step clinical protocols</a> with flowcharts, doses, follow-up and a print-ready page for each, from chemical injury and open globe to ROP screening and papilloedema.')
-HUBS = ['misc.html', 'desk-reference.html', 'for-practising-ophthalmologists.html', 'for-pg-residents.html', 'ophthalmic-emergencies.html', 'clinic-print-tools.html', 'pediatricophthalmology.html', 'oculartrauma.html']
+HUBTXT = box(f'<strong>New: clinical protocols.</strong> <a href="clinical-protocols.html" style="{AST}">{len(ALL)} step-by-step clinical protocols</a> with flowcharts, doses, follow-up and a print-ready page for each, from chemical injury and open globe to diabetic macular oedema, glaucoma suspect and ROP screening.')
+HUBS = ['misc.html', 'desk-reference.html', 'for-practising-ophthalmologists.html', 'for-pg-residents.html', 'ophthalmic-emergencies.html', 'clinic-print-tools.html', 'pediatricophthalmology.html', 'oculartrauma.html', 'retina.html', 'glaucoma.html', 'uvea.html', 'cornea.html']
 want = {h: [HUBTXT] for h in HUBS}
 for P in ALL:
     for h, _ in P['related'][:1] + [x for x in P['related'][1:] if x[0] in re.findall(r'href="([^"]+)"', P.get('topic', ''))]:

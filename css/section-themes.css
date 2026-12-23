@@ -112,13 +112,13 @@ body.theme-clinic .faq-item {
    BLOG — minor design touches
    ========================================================= */
 
-/* Journal-style serif headings */
+/* Modern headings, same font as the clinic pages (Dec 2026; was Georgia) */
 body.theme-blog h1, body.theme-blog h2, body.theme-blog h3,
 body.theme-blog h4, body.theme-blog h5,
 body.theme-blog .h1, body.theme-blog .h2, body.theme-blog .h3,
 body.theme-blog .h4, body.theme-blog .h5,
 body.theme-blog .navbar-brand {
-  font-family: Georgia, "Times New Roman", "Noto Serif", serif;
+  font-family: "Poppins", "Roboto", Arial, sans-serif;
   letter-spacing: -0.01em;
 }
 body.theme-blog .navbar-brand { font-weight: 700; }
@@ -191,7 +191,7 @@ body.theme-blog .book-box { background: #F3F7FC; }
 .dr-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; margin:18px 0 26px; }
 .dr-tile { display:block; padding:14px 16px; border:1px solid #D5E3F3; border-radius:8px; background:#fff; color:var(--brand-secondary) !important; text-decoration:none !important; transition:.2s; }
 .dr-tile:hover { border-color:var(--brand-accent); box-shadow:0 2px 10px rgba(29,78,137,.12); }
-.dr-tile strong { display:block; font-family:Georgia,serif; font-size:17px; color:var(--brand-accent); margin-bottom:4px; }
+.dr-tile strong { display:block; font-family:"Poppins","Roboto",Arial,sans-serif; font-size:15.5px; color:var(--brand-accent); margin-bottom:4px; }
 .dr-tile span { font-size:13.5px; color:#555; }
 .dr-tool label { display:block; font-size:13px; font-weight:500; margin:6px 0 2px; }
 .dr-tool input, .dr-tool select { width:100%; padding:6px 8px; border:1px solid #c9d6e6; border-radius:4px; font-size:15px; }
@@ -504,7 +504,7 @@ body.theme-blog .book-box { background: #F3F7FC; }
 /* Viva hot seat */
 .vh-tools{background:#F4F8FC;border:1px solid #D5E3F3;border-radius:10px;padding:12px 16px;margin:10px 0 16px}
 .vh-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.vh-clock{font:600 20px/1 Georgia,serif;color:#1D4E89;min-width:60px}
+.vh-clock{font:600 20px/1 Poppins,Arial,sans-serif;color:#1D4E89;min-width:60px}
 .vh-station{border-top:1px solid #e3eaf3;padding-top:4px;margin-top:18px}
 .vh-sub{font:600 12px/1 Arial,sans-serif;text-transform:uppercase;letter-spacing:.4px;color:#5A6B7E;background:#EEF2F7;border-radius:10px;padding:3px 8px;vertical-align:middle;margin-left:6px}
 .vh-img{display:block;max-width:100%;max-height:360px;border-radius:8px;margin:6px 0 10px}
@@ -554,7 +554,7 @@ body.theme-blog .book-box { background: #F3F7FC; }
 .rev-list li a{font-size:13px;margin-left:4px;white-space:nowrap}
 .rev-list li.done .rv-t{color:#6b7c8f;text-decoration:line-through}
 .rev-sum{display:block;padding:10px 14px;border:1px solid #D5E3F3;border-radius:10px;background:#fff;text-decoration:none!important;color:inherit!important}
-.rev-sum strong{display:flex;justify-content:space-between;font-family:Georgia,serif;font-size:17px;color:var(--brand-accent)}
+.rev-sum strong{display:flex;justify-content:space-between;font-family:"Poppins","Roboto",Arial,sans-serif;font-size:15.5px;color:var(--brand-accent)}
 .rev-sum .rev-sum-n{font:600 13px Arial,sans-serif;color:#1D4E89}
 .rev-sum .rev-bar{margin:6px 0 2px}
 /* viva hot seat: subspecialty filter (Nov 2026) */
@@ -579,7 +579,7 @@ body.theme-blog .book-box { background: #F3F7FC; }
 /* flashcard review (Nov 2026) */
 .fc-card{background:#fff;border:1px solid #D5E3F3;border-radius:12px;padding:18px 20px;margin:12px 0 18px;box-shadow:0 2px 8px rgba(29,78,137,.06)}
 .fc-meta{font-size:13px;color:#5f6b7a;margin:0 0 10px}
-.fc-front{font:600 21px/1.4 Georgia,serif;color:#1D4E89;min-height:60px}
+.fc-front{font:600 20px/1.4 Poppins,Arial,sans-serif;color:#1D4E89;min-height:60px}
 .fc-back{border-top:1px dashed #D5E3F3;margin-top:12px;padding-top:12px;font-size:16.5px}
 .fc-back ul{padding-left:20px;margin:0}
 .fc-btns{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
@@ -733,3 +733,27 @@ body.theme-clinic :is(p,li,td,dd,.dr-note,.faq-answer) > a:is(:not([class]),[cla
 .share-links .sh-wa span{color:#1f8f4e}.share-links .sh-fb span{color:#1877F2}.share-links .sh-li span{color:#0A66C2}.share-links .sh-x span{color:#111}
 .share-links [hidden]{display:none!important}
 @media print{.share-links{display:none}}
+
+/* =========================================================
+   BLOG: reading polish (23 Dec 2026)
+   Applies to every RPC Rounds page (blue, teal and purple).
+   To undo, delete from here to the end of the file and put
+   Georgia back in "Modern headings" near the top.
+   ========================================================= */
+body.theme-blog { font-weight: 400; color: #1E2833; }
+body.theme-blog .lead { font-weight: 400; }
+body.theme-blog h1, body.theme-blog h2, body.theme-blog h3,
+body.theme-blog h4, body.theme-blog h5,
+body.theme-blog .h1, body.theme-blog .h2, body.theme-blog .h3,
+body.theme-blog .h4, body.theme-blog .h5 { font-weight: 600; line-height: 1.3; }
+body.theme-blog .ftco-section h1 { font-size: clamp(25px, 2.7vw, 35px); font-weight: 700; line-height: 1.24; }
+body.theme-blog .ftco-section h1.icon-accent-orange { color: var(--brand-secondary) !important; }
+body.theme-blog .ftco-section .text h2 { font-size: clamp(21px, 2vw, 25px); }
+body.theme-blog .ftco-section .text h3 { font-size: clamp(18px, 1.6vw, 20px); }
+body.theme-blog .breadcrumbs { font-size: 13.5px; }
+body.theme-blog .navbar-brand { font-size: 17px; }
+/* Pale grey notes: darker */
+body.theme-blog .text-muted, body.theme-blog .rpc-aud, body.theme-blog .st-more { color: #4A5663 !important; }
+body.theme-blog .ld-n { color: #5F6B78; }
+/* "#1 Bestseller" badge: dark text on the yellow */
+body.theme-blog .okat-best { color: #1E2833 !important; }

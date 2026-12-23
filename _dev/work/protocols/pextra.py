@@ -190,6 +190,51 @@ X['acute-angle-closure-protocol.html'] = dict(
        dict(q='After the attack is broken, what about the other eye?', o=['Nothing', 'Laser iridotomy in the fellow eye too', 'Pilocarpine for life', 'Cataract surgery at once'], a=1, e='The fellow eye has a high risk of an attack.'),
        dict(q='On gonioscopy, indentation opens the angle. What does this mean?', o=['Synechial closure', 'Appositional closure: iridotomy can help', 'Angle recession', 'Pigment dispersion'], a=1, e='If indentation opens the angle there are no synechiae there.')])
 
+# ---- everyday adult protocols (23 Dec 2026)
+X['glaucoma-suspect-ocular-hypertension-protocol.html'] = dict(
+ prac=[('gonioscopy-3d-simulator.html', 'Gonioscopy 3D simulator', 'name the angle structures before you call an angle open'),
+       ('optic-disc-cup-disc-ratio-glaucoma-simulator.html', 'Optic disc simulator', 'rim loss, disc size and cup-disc ratio')],
+ quiz=[dict(q='A 52-year-old has pressures of 26 and 25 mmHg on two days, corneas of 510 µm, healthy discs and normal fields, and a mother blind from glaucoma. The angles are open. Best advice?', o=['Discharge; the fields are normal', 'Offer selective laser trabeculoplasty or a prostaglandin', 'Review in 3 years', 'Trabeculectomy'], a=1, e='Pressure of 24 mmHg or more with a thin cornea and a strong family history is a real lifetime risk, so treatment is offered.'),
+       dict(q='A 35-year-old with −8.00 D has red sectors on the OCT nerve fibre layer map. Fields are normal twice and the rims look healthy. What does this suggest?', o=['Definite advanced glaucoma', 'Myopic anatomy outside the normal database; keep a baseline and look for change', 'A brain tumour', 'Machine failure in all cases'], a=1, e='Normal databases include few high myopes. Red does not equal disease; change over time decides.'),
+       dict(q='A glaucoma suspect has a pale rim and field loss that stops at the vertical midline. Next step?', o=['Start latanoprost', 'Image the brain and optic pathway', 'Repeat the field in a year', 'Laser iridotomy'], a=1, e='Pallor beyond cupping and a vertical step point to a compressive or other neurological cause.')])
+X['diabetic-macular-oedema-protocol.html'] = dict(
+ prac=[('anti-vegf-clinic-oct-decision-simulator.html', 'Anti-VEGF clinic simulator', 'inject, extend, switch or stop from the OCT'),
+       ('oct-practice-interpretation.html', 'OCT practice', 'spot cysts, subretinal fluid and traction')],
+ quiz=[dict(q='Centre-involved macular oedema with vision 6/6 in a 50-year-old who attends reliably. What is reasonable?', o=['Watch closely and treat if vision drops', 'Vitrectomy', 'Pan-retinal laser', 'Discharge'], a=0, e='In Protocol V, starting with observation gave the same 2-year vision as starting with injections or laser in eyes with good vision.'),
+       dict(q='Vision 6/24 from centre-involved oedema. Which first drug gained most letters at one year in Protocol T?', o=['Bevacizumab', 'Ranibizumab', 'Aflibercept 2 mg', 'No difference at any vision'], a=2, e='The advantage of aflibercept was in eyes starting at about 6/15 or worse.'),
+       dict(q='A patient with a torn posterior capsule and an anterior chamber lens has persistent oedema. Which option should be avoided?', o=['Aflibercept', 'Faricimab', 'Dexamethasone implant', 'Focal laser'], a=2, e='The implant can migrate into the anterior chamber and damage the cornea.')])
+X['wet-amd-protocol.html'] = dict(
+ prac=[('anti-vegf-clinic-oct-decision-simulator.html', 'Anti-VEGF clinic simulator', 'treat and extend from the OCT'),
+       ('oct-angiography-practice-interpretation.html', 'OCT angiography practice', 'recognise new vessels under the macula')],
+ quiz=[dict(q='A 70-year-old says door frames look bent with one eye since last week. What should happen?', o=['New glasses', 'Dilated examination and OCT the same day', 'Review in 3 months', 'Vitamin tablets'], a=1, e='New distortion is wet AMD until the OCT shows otherwise; early injection protects vision.'),
+       dict(q='A 62-year-old Indian man has a large bleed, an orange nodule and a notched pigment epithelial detachment. Best confirming test?', o=['Visual field', 'ICG angiography', 'Corneal topography', 'Fluorescein stain of the cornea'], a=1, e='The picture suggests polypoidal choroidal vasculopathy, which ICG angiography shows best.'),
+       dict(q='After loading, the macula is dry and vision stable. What next in treat and extend?', o=['Stop injections', 'Inject today and lengthen the next gap by 2 to 4 weeks', 'Inject monthly for life', 'Switch drug'], a=1, e='In treat and extend you inject at each visit and lengthen the gap while the eye stays dry.')])
+X['retinal-vein-occlusion-protocol.html'] = dict(
+ prac=[('retinal-laser-prp-barrage-simulator.html', 'Retinal laser simulator', 'sectoral and pan-retinal laser'),
+       ('gonioscopy-3d-simulator.html', 'Gonioscopy 3D simulator', 'find the first new vessels in the angle')],
+ quiz=[dict(q='A central vein occlusion with vision of counting fingers and an RAPD. How often should the iris and angle be checked in the first 6 months?', o=['Every 4 weeks', 'Every 6 months', 'Only if painful', 'Once'], a=0, e='New vessels on the iris usually appear in the first 3 to 4 months in ischaemic eyes. Look before dilating.'),
+       dict(q='Which is true of pan-retinal laser in ischaemic central vein occlusion?', o=['It should be done at diagnosis in all eyes', 'It is given promptly when new vessels appear', 'It improves macular oedema', 'It is never used'], a=1, e='The Central Vein Occlusion Study supported close watching and prompt laser once iris or angle vessels appear.'),
+       dict(q='A 34-year-old has bilateral vein occlusions. Which addition to the work-up matters most?', o=['Colour vision', 'Clotting and blood protein tests with a physician', 'Contrast sensitivity', 'Corneal topography'], a=1, e='Young age and both eyes raise the chance of a clotting disorder, vasculitis or a blood protein disease.')])
+X['acute-anterior-uveitis-protocol.html'] = dict(
+ prac=[('uveitis-grading-workup-decision-simulator.html', 'Uveitis grading and work-up simulator', 'grade cells and choose tests'),
+       ('slit-lamp-examination-simulator.html', 'Slit-lamp examination simulator', 'set the beam for cells and flare')],
+ quiz=[dict(q='A 28-year-old man with a first attack of unilateral anterior uveitis has had morning back stiffness for a year. What is the most useful step besides drops?', o=['CT of the brain', 'HLA-B27 and a rheumatology referral', 'Serum ACE only', 'No further action'], a=1, e='Inflammatory back pain with acute anterior uveitis often means undiagnosed axial spondyloarthritis.'),
+       dict(q='Unilateral uveitis, pressure 38 mmHg and a patch of iris loss. Most likely cause?', o=['Sarcoidosis', 'Herpes virus', 'HLA-B27', 'Fuchs endothelial dystrophy'], a=1, e='High pressure and sectoral iris atrophy suggest herpes simplex or zoster: add an oral antiviral.'),
+       dict(q='What must be done before calling uveitis "anterior"?', o=['HLA-B27', 'A dilated examination of the vitreous and retina', 'Chest CT', 'Corneal thickness'], a=1, e='Retinal necrosis or toxoplasma can spill cells into the front of the eye.')])
+X['herpes-zoster-ophthalmicus-protocol.html'] = dict(
+ prac=[('atypical-keratitis-diagnosis-simulator.html', 'Atypical keratitis simulator', 'tell a pseudodendrite from a true dendrite'),
+       ('fundus-examination-90d-20d-simulator.html', 'Fundus examination simulator', 'look for peripheral retinal whitening')],
+ quiz=[dict(q='A 66-year-old with normal kidneys has a forehead rash since yesterday. Correct treatment?', o=['Valaciclovir 1 g three times a day for 7 to 10 days', 'Aciclovir ointment to the skin only', 'Wait for eye signs', 'Valaciclovir 1 g once a day'], a=0, e='Full-dose oral antiviral within 72 hours lowers the risk of eye complications. The 1 g daily dose is for later suppression.'),
+       dict(q='In the Zoster Eye Disease Study, one year of valaciclovir 1 g daily:', o=['Clearly met its main 12-month end point', 'Missed its main 12-month end point but showed benefit at 18 months', 'Caused harm', 'Cured nerve pain in all patients'], a=1, e='The hazard ratio at 12 months was 0.77 (not significant) and at 18 months 0.73 (significant). The authors support considering it.'),
+       dict(q='Zoster patient with falling vision, vitritis and white patches in the far retina. Action?', o=['Increase steroid drops and review in 2 weeks', 'Same-day treatment for acute retinal necrosis', 'New glasses', 'Vaccinate now'], a=1, e='Acute retinal necrosis needs urgent high-dose antiviral treatment and a retina specialist.')])
+X['corneal-graft-rejection-protocol.html'] = dict(
+ prac=[('dmek-dsaek-simulator.html', 'DMEK and DSAEK simulator', 'know what an attached lamellar graft looks like'),
+       ('slit-lamp-examination-simulator.html', 'Slit-lamp examination simulator', 'find precipitates and a rejection line')],
+ quiz=[dict(q='Three years after a full-thickness graft, a patient has redness and blur for one day, with precipitates on the graft only. First treatment?', o=['Antibiotic drops and review in a week', 'Prednisolone acetate 1% every hour, starting now', 'Lubricants', 'Immediate regraft'], a=1, e='This is endothelial rejection. Early, intensive topical steroid gives the best chance of saving the graft.'),
+       dict(q='What must be excluded before intensive steroid in a red graft?', o=['Cataract', 'Infection: infiltrate, dendrite or suture abscess', 'Astigmatism', 'Dry eye'], a=1, e='Steroid on an untreated corneal infection can destroy the graft and the eye.'),
+       dict(q='Which graft cannot have endothelial rejection?', o=['Penetrating keratoplasty', 'DSAEK', 'DMEK', 'DALK'], a=3, e='DALK keeps the patient\'s own endothelium. Stromal and epithelial rejection are still possible.')])
+
+
 def html(P):
     """HTML for the 'Practise this' box (after the lead) and the case quiz (at the end). Both are left out of print."""
     import json, html as H

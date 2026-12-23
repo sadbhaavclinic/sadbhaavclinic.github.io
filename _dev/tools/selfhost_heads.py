@@ -23,7 +23,7 @@ from urllib.parse import quote
 
 SITE = 'https://www.sadbhaavclinic.com/'
 FONTS_V = '20261209'
-THEME_V = '20261209'
+THEME_V = '20261223'
 SHARE_V = '20261209'
 
 FONT_LINK = f'<link rel="stylesheet" href="fonts/fonts.css?v={FONTS_V}">'

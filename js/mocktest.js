@@ -1,13 +1,30 @@
 /* RPC Rounds timed mock test.
    Page holds <div id="mocktest"></div> and <script type="application/json" id="mock-data">
-   {"id":"...","title":"...","minutes":50,"scoring":"plain|neet","q":[{"q":stem,"o":[4 options],"a":index,"e":explanation,"w":why-not,"p":pearl,"t":topic}]} */
-(function () {
-  var root = document.getElementById('mocktest');
-  var src = document.getElementById('mock-data');
-  if (!root || !src) return;
-  var D = JSON.parse(src.textContent);
+   {"id":"...","title":"...","minutes":50,"scoring":"plain|neet","q":[{"q":stem,"o":[4 options],"a":index,"e":explanation,"w":why-not,"p":pearl,"t":topic}]}
+   Other pages can also call window.RPCMock(rootElement, data, options):
+   options.auto starts at once ('timed' or 'practice'), options.resume continues a saved test,
+   options.onExit is called by "Make another test", options.onSave(state) replaces the usual saving. */
+window.RPCMock = function (root, D, X) {
+  X = X || {};
   var N = D.q.length, KEY = 'rpc-mock-' + D.id;
   var S; // state: {ans:[], flag:[], cur, left, practice, started, done}
+
+  /* Answer record for "My progress" and "Make my own test" (this browser only).
+     rpc-q-v1 = {questionId: [times right, times wrong, right answers in a row, day number]} */
+  function qid(q) {
+    var s = q.q + '|' + q.o[q.a], a = 5381, b = 52711;
+    for (var i = 0; i < s.length; i++) { var c = s.charCodeAt(i); a = (a * 33 ^ c) >>> 0; b = (b * 31 + c) >>> 0; }
+    return a.toString(36) + b.toString(36).slice(-3);
+  }
+  function record(q, right) {
+    try {
+      var K = 'rpc-q-v1', st = JSON.parse(localStorage.getItem(K) || '{}') || {}, id = qid(q), r = st[id] || [0, 0, 0, 0];
+      if (right) { r[0]++; r[2]++; } else { r[1]++; r[2] = 0; }
+      r[3] = Math.floor(Date.now() / 86400000);
+      st[id] = r;
+      localStorage.setItem(K, JSON.stringify(st));
+    } catch (e) {}
+  }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -21,7 +38,7 @@
     b.addEventListener('click', fn);
     return b;
   }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  function save() { if (X.onSave) { X.onSave(S); return; } try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
   function clear() { try { localStorage.removeItem(KEY); } catch (e) {} }
   function fmt(s) { s = Math.max(0, Math.round(s)); var m = Math.floor(s / 60); return m + ':' + ('0' + (s % 60)).slice(-2); }
@@ -123,6 +140,7 @@
       var b = btn('mt-opt', L(oi) + '.  ' + t, function () {
         if (S.practice && S.ans[S.cur] !== null) return;
         S.ans[S.cur] = (S.ans[S.cur] === oi && !S.practice) ? null : oi;
+        if (S.practice) record(q, oi === q.a);
         save(); draw();
       });
       b.setAttribute('aria-pressed', S.ans[S.cur] === oi ? 'true' : 'false');
@@ -166,6 +184,16 @@
     return d;
   }
 
+  /* past scores, kept even when a test is retaken: rpc-hist-v1 = [{id,t,p,d,s,n,m}] */
+  function history(right) {
+    try {
+      var K = 'rpc-hist-v1', h = JSON.parse(localStorage.getItem(K) || '[]') || [];
+      h.push({ id: D.id, t: D.title, p: location.pathname.split('/').pop() || 'index.html', d: Date.now(), s: right, n: N,
+        a: S.ans.filter(function (x) { return x !== null; }).length, m: S.practice ? 1 : 0 });
+      localStorage.setItem(K, JSON.stringify(h.slice(-200)));
+    } catch (e) {}
+  }
+
   /* ---------- results ---------- */
   function finish(timeUp) {
     clearInterval(timer);
@@ -176,7 +204,9 @@
       topics[t][1]++;
       if (S.ans[i] === q.a) { right++; topics[t][0]++; } else if (S.ans[i] !== null) wrong++;
     });
+    if (!S.practice) D.q.forEach(function (q, i) { if (S.ans[i] !== null) record(q, S.ans[i] === q.a); });
     S.done = true; S.score = right; save();
+    history(right);
     root.innerHTML = '';
     var r = el('div', 'mt-result');
     if (timeUp) r.appendChild(el('p', 'mt-v-bad', 'Time is up. Your answers have been submitted.'));
@@ -208,7 +238,9 @@
 
     var acts = el('div', 'mt-actions');
     acts.appendChild(btn('mt-btn mt-primary', 'Retake this test', function () { clear(); begin(false); }));
-    acts.appendChild(btn('mt-btn', 'Back to start', function () { start(); }));
+    if (X.onExit) acts.appendChild(btn('mt-btn', 'Make another test', function () { X.onExit(); }));
+    else acts.appendChild(btn('mt-btn', 'Back to start', function () { start(); }));
+    var mp = el('a', 'mt-btn', 'My progress'); mp.href = 'my-progress.html'; mp.style.textDecoration = 'none'; acts.appendChild(mp);
     r.appendChild(acts);
 
     r.appendChild(el('h3', 'mt-title mt-rev-h', 'Review answers'));
@@ -246,5 +278,11 @@
     root.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  start();
+  if (X.resume) { S = X.resume; exam(); }
+  else if (X.auto) begin(X.auto === 'practice');
+  else start();
+};
+(function () {
+  var root = document.getElementById('mocktest'), src = document.getElementById('mock-data');
+  if (root && src) window.RPCMock(root, JSON.parse(src.textContent));
 })();

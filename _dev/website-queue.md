@@ -1012,3 +1012,20 @@ Original baseline: owner's upload "sad-website-copy-12" of 23 Nov 2026 (695 page
 - Protocols: each of the 26 `*-protocol.html` pages (not intravitreal-injection-protocol.html) has a "Practise this in a simulator" box after the lead (links to the matching simulators) and "Test yourself: short cases" at the end (3 case MCQs with explanations, selftest.js quiz mode; 78 in all). Both are `pp-noprint`, so the printed protocol is unchanged.
 - Source: `_dev/work/protocols/pextra.py` (links and quizzes); `_dev/tools/protocol_extras.py <site>` inserts or refreshes them in place (idempotent); `ph.py` page() also adds them on a full rebuild.
 - blepharokeratoconjunctivitis-protocol.html: long title word now wraps (overflow-wrap on the h1 and citation), so the page fits at 390 px.
+
+## 202. Nine improvements: flashcards, own test, progress, journal club, cases, protocols, score sheet, leaflets, My Surgery Plan (2026-12-23)
+- Owner: "build #1 to #9 - while delivering final zip, do add above fix together.." and, for the plan, "patient adds date of surgery and the calendar builds up automatically.."
+- Flashcards: `_dev/tools/build_banks.py . --anki` rebuilds `js/flashcards.json` (3,293 cards, old ids kept), `js/qbank/` (3,721 questions) and both Anki files in images/ (needs the Python package genanki). Run it after adding pages with quizzes or flip cards. Group A = nursing and technician cards, off by default.
+- New learning pages (built by `_dev/tools/build_nine.py pages` from `_dev/work/nine/`): make-my-own-test, my-progress (backup file, restore), ophthalmology-journal-club-critical-appraisal, surgical-skill-score-sheet-eye-surgery-trainers. Mock tests and page quizzes now record answers in this browser only (`rpc-q-v1`, `rpc-hist-v1`).
+- Daily case: 100 cases (`build_nine.py cases`, text in `_dev/work/nine/cases.py`).
+- Protocols: 7 more, 33 in all (`_dev/work/protocols/pdata4.py`): glaucoma suspect, DMO, wet AMD, RVO, acute anterior uveitis, zoster, graft rejection.
+- Patient pages: 10 Gujarati and Hindi leaflets and My Surgery Plan in 3 languages (`_dev/tools/build_leaf.py`; text `_dev/work/nine/leaf_gu.py`, `leaf_hi.py`, `plan_txt.py`).
+- `js/surgery-plan.js` holds the owner's post-cataract schedule in STAGES and VISITS at the top. Change it there only; all three languages follow. Day 0 = day of surgery. The clock times are examples.
+- Hair washing now says "after the first week" on after-cataract-surgery-care, caring-for-parent (EN, GU, HI) and after-cataract-hindi, to match the discharge sheet. The three printable PDFs in images/ (leaflet-after-eye-surgery-care*) were not in the working copy: check their bathing line.
+
+## 203. Look polish: clinic home page and RPC Rounds (2026-12-23)
+- Owner asked if the theme should change; chose "do both as suggested" after before/after pictures. Colours, wording and links unchanged.
+- Home (EN, GU): NEW css/home-polish.css, one added <link> line in each page. Cards had a leftover margin-top:-70px (style.css) that put them under the white trust strip.
+- Blog: css/section-themes.css only. Poppins headings (was Georgia), body weight 400 (was 300), darker muted text, "#1 Bestseller" badge text dark on yellow (.okat-best).
+- Also re-delivered css/protocols.css and js/rhexis3d.js (with their _dev sources) from the 21 Dec FINAL-combined zip: the 23 Dec zip said it replaced that zip but left these out.
+- Final full-site zip (2026-12-23): 18 Dec full site + 21 Dec + 23 Dec updates + this item, in one package; section-themes.css tag bumped to 20261223 on all pages.

@@ -366,6 +366,20 @@ NEW += [  # clinical protocols (2026-12-21), built by batchv.py
  ('leukocoria-retinoblastoma-protocol.html', ['P', 'R', 'O'], ['F', 'E'], 'POT'),
 ]
 
+NEW += [  # 2026-12-23: seven adult protocols and four learning tools
+ ('glaucoma-suspect-ocular-hypertension-protocol.html', ['G'], ['F', 'I'], 'POT'),
+ ('diabetic-macular-oedema-protocol.html', ['R'], ['F', 'I'], 'POT'),
+ ('wet-amd-protocol.html', ['R'], ['F', 'E'], 'POT'),
+ ('retinal-vein-occlusion-protocol.html', ['R'], ['F', 'E'], 'POT'),
+ ('acute-anterior-uveitis-protocol.html', ['U'], ['F', 'E'], 'POT'),
+ ('herpes-zoster-ophthalmicus-protocol.html', ['C', 'U'], ['F', 'E'], 'POT'),
+ ('corneal-graft-rejection-protocol.html', ['C'], ['F', 'E', 'S'], 'POT'),
+ ('make-my-own-test.html', ['Z'], ['Q', 'V'], 'PTMA'),
+ ('my-progress.html', ['Z'], ['Q'], 'PTMA'),
+ ('ophthalmology-journal-club-critical-appraisal.html', ['Z'], ['R', 'V'], 'PO'),
+ ('surgical-skill-score-sheet-eye-surgery-trainers.html', ['L', 'Z'], ['S', 'F'], 'PO'),
+]
+
 def meta(f):
     t = open(f, encoding='utf-8').read()
     title = re.search(r'<title>(.*?)</title>', t, re.S).group(1).split(' | ')[0].strip()
@@ -375,7 +389,7 @@ def meta(f):
 sm = open('sitemap.xml', encoding='utf-8').read()
 for f, *_ in NEW:
     if f'/{f}</loc>' not in sm:
-        sm = sm.replace('</urlset>', f'  <url>\n    <loc>https://www.sadbhaavclinic.com/{f}</loc>\n    <lastmod>2026-11-23</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>')
+        sm = sm.replace('</urlset>', f'  <url>\n    <loc>https://www.sadbhaavclinic.com/{f}</loc>\n    <lastmod>2026-12-23</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>')
 open('sitemap.xml', 'w', encoding='utf-8').write(sm)
 # search index
 p = 'site-search/search-index.json'; si = json.load(open(p, encoding='utf-8'))

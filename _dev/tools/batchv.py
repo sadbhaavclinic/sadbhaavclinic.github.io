@@ -1,16 +1,16 @@
 # Clinical protocols section (2026-12-21): protocol pages with HTML flowcharts and a print-ready view (Print this protocol), plus the hub clinical-protocols.html.
-# Data: _dev/work/protocols/pdata1.py .. pdata3.py (helpers in ph.py, hub in hub.py). CSS: css/protocols.css.
+# Data: _dev/work/protocols/pdata1.py .. pdata4.py (helpers in ph.py, hub in hub.py). CSS: css/protocols.css.
 # Usage: python3 -I batchv.py   then add the pages to register.py NEW, run register.py, hubsync, selfhost_heads,
 #        No PDFs are hosted on the site. make_pdfs.js can make PDFs for the owner's own use (output folder given as 2nd argument).
 import sys, re, os, html
 sys.path.insert(0, '/home/claude/tools'); sys.path.insert(0, '/home/claude/work/protocols')
 import build_generic as G
-import ph, pdata1, pdata2, pdata3, hub
+import ph, pdata1, pdata2, pdata3, pdata4, hub
 SITE = '/home/claude/site/sad website copy 12'
 WORK = '/home/claude/work'
-TPL = open('/home/claude/orig/sad website copy 12/slitlamplaserlens.html', encoding='utf-8').read()
-DATE = '2026-12-21'
-ALL = pdata1.P + pdata2.P + pdata3.P
+TPL = open('/home/claude/site/sad website copy 12/slitlamplaserlens.html', encoding='utf-8').read()
+DATE = '2026-12-23'  # use file names as arguments to build only new pages; earlier protocols keep their own dates
+ALL = pdata1.P + pdata2.P + pdata3.P + pdata4.P
 ONLY = set(sys.argv[1:])
 def cards(P): return [{'f': a, 'b': [re.sub(r'<[^>]+>', '', b)]} for a, b in P['key']]
 def related_line(g, f, txt):

@@ -25,7 +25,7 @@
  function show(){if(!queue.length){$('fcCard').hidden=true;$('fcDone').hidden=false;return;}
   cur=queue[0];$('fcDone').hidden=true;$('fcCard').hidden=false;
   $('fcMeta').innerHTML='<span>'+(st.c[cur.id]?'Review':'New')+'</span> · from <a href="'+cur.p+'">'+(D.t[cur.p]||cur.p)+'</a>';
-  $('fcFront').innerHTML=cur.f;$('fcBack').innerHTML='<ul>'+cur.b.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';
+  $('fcFront').textContent=cur.f;var ul=document.createElement('ul');cur.b.forEach(function(x){var li=document.createElement('li');li.textContent=x;ul.appendChild(li);});$('fcBack').textContent='';$('fcBack').appendChild(ul);
   $('fcBack').hidden=true;$('fcRate').hidden=true;$('fcShow').hidden=false;
   for(var r=0;r<4;r++){var n=next(cur,r);$('fcI'+r).textContent=fmt(n.d-Date.now());}}
  $('fcShow').addEventListener('click',function(){$('fcBack').hidden=false;$('fcRate').hidden=false;$('fcShow').hidden=true;});
@@ -35,10 +35,10 @@
   var now=Date.now(),d=0;queue.forEach(function(c){if(st.c[c.id])d++;});stats(d,queue.length-d);show();});});
  function chips(){var s=sel();[].forEach.call(document.querySelectorAll('.fc-s'),function(b){b.setAttribute('aria-pressed',String(s.indexOf(b.dataset.s)>=0));});}
  [].forEach.call(document.querySelectorAll('.fc-s'),function(b){b.addEventListener('click',function(){var s=sel().slice(),k=b.dataset.s,i=s.indexOf(k);if(i>=0)s.splice(i,1);else s.push(k);st.sel=s;save();chips();build();show();});});
- $('fcAll').addEventListener('click',function(){st.sel=null;save();chips();build();show();});
+ $('fcAll').addEventListener('click',function(){st.sel=['C','L','G','R','U','N','P','O','T','X','B','Z','A'];save();chips();build();show();});
  $('fcNone').addEventListener('click',function(){st.sel=[];save();chips();build();show();});
  $('fcNew').value=String(st.per);$('fcNew').addEventListener('change',function(){st.per=+this.value;save();build();show();});
  $('fcReset').addEventListener('click',function(){if(!window.confirm('Reset all flashcard progress on this device?'))return;st={c:{},sel:st.sel,nd:{},per:st.per};save();build();show();});
  document.addEventListener('keydown',function(e){if(!cur||$('fcCard').hidden)return;if(e.key===' '&&!$('fcShow').hidden){e.preventDefault();$('fcShow').click();}else if(!$('fcRate').hidden&&'1234'.indexOf(e.key)>=0){document.querySelector('.fc-r[data-r="'+(+e.key-1)+'"]').click();}});
- fetch('js/flashcards.json').then(function(r){return r.json();}).then(function(d){D=d;chips();build();show();}).catch(function(){$('fcStats').textContent='Could not load the cards. Please check your connection and reload.';});
+ fetch('js/flashcards.json?v=20261223').then(function(r){return r.json();}).then(function(d){D=d;chips();build();show();}).catch(function(){$('fcStats').textContent='Could not load the cards. Please check your connection and reload.';});
 })();

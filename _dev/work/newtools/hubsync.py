@@ -9,7 +9,7 @@ LAB = {'F': 'Clinic practice &amp; forms', 'H': 'High-yield lists', 'K': 'Classi
 ORDER = ['F', 'H', 'K', 'V', 'I', 'S', 'E', 'A', 'Q', 'W', 'R']
 HUBS = {'lens.html': 'L', 'glaucoma.html': 'G', 'retina.html': 'R', 'cornea.html': 'C', 'uvea.html': None, 'neurophthalmology.html': None,
         'pediatricophthalmology.html': None, 'oculoplasty.html': None, 'oculartrauma.html': None, 'opticslectures.html': 'X', 'misc.html': 'Z'}
-MISC_ONLY = ['eye-care-exams-worldwide.html']
+MISC_ONLY = ['eye-care-exams-worldwide.html', 'make-my-own-test.html', 'my-progress.html', 'ophthalmology-journal-club-critical-appraisal.html', 'surgical-skill-score-sheet-eye-surgery-trainers.html']
 dash = open('resident-learning-dashboard.html', encoding='utf-8').read()
 D = json.loads(re.search(r'DATA=(\[.*?\]);?\n', dash, re.S).group(1))
 for f in HUBS:

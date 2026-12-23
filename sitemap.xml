@@ -3908,13 +3908,13 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/perimetry-practice-visual-field-interpretation.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/oct-practice-interpretation.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3956,7 +3956,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/hess-chart-practice-interpretation.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5504,7 +5504,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/retinoscopy-simulator-practice.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5648,7 +5648,13 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/iol-insertion-orientation-simulator.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/iol-icl-placement-3d-simulator.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5684,7 +5690,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/rapd-swinging-flashlight-simulator.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5708,7 +5714,13 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/gonioscopy-grading-practice.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/gonioscopy-3d-simulator.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5816,7 +5828,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/strabismus-motility-syndromes-simulator.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6026,7 +6038,13 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/parks-three-step-test-simulator.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/extraocular-muscles-3d-simulator.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6038,7 +6056,7 @@
   </url>
   <url>
     <loc>https://www.sadbhaavclinic.com/jackson-cross-cylinder-simulator.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6801,6 +6819,150 @@
   <url>
     <loc>https://www.sadbhaavclinic.com/faico-decoded-books.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/glaucoma-suspect-ocular-hypertension-protocol.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/diabetic-macular-oedema-protocol.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/wet-amd-protocol.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/retinal-vein-occlusion-protocol.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/acute-anterior-uveitis-protocol.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/herpes-zoster-ophthalmicus-protocol.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/corneal-graft-rejection-protocol.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/make-my-own-test.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/my-progress.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/ophthalmology-journal-club-critical-appraisal.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/surgical-skill-score-sheet-eye-surgery-trainers.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/intravitreal-injection-gujarati.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/glaucoma-eye-drops-gujarati.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/patching-lazy-eye-gujarati.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/retinal-laser-gujarati.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/retinal-detachment-surgery-gujarati.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/intravitreal-injection-hindi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/glaucoma-eye-drops-hindi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/patching-lazy-eye-hindi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/retinal-laser-hindi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/retinal-detachment-surgery-hindi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/my-surgery-plan.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/my-surgery-plan-gujarati.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sadbhaavclinic.com/my-surgery-plan-hindi.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

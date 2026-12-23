@@ -2395,7 +2395,7 @@
   "desc": "Who writes RPC Rounds, how content is reviewed and updated, disclaimer and how to report errors."
  },
  {
-  "title": "Ophthalmology Flashcards: Daily Spaced-Repetition Review of 1,000+ Cards",
+  "title": "Ophthalmology Flashcards: Daily Spaced-Repetition Review of 3,000+ Cards",
   "url": "flashcard-review.html",
   "desc": "Free ophthalmology flashcards with spaced repetition: 1,000+ high-yield cards in one daily deck, filtered by subspecialty, with progress saved on your device."
  },
@@ -4740,6 +4740,11 @@
   "desc": "Step-by-step simulator for IOL insertion: open the bag with OVD, recognise an upside-down IOL (S shape) from the right orientation (Z shape), inject safely, dial the haptics in, and choose a sulcus IOL and power after a capsule tear."
  },
  {
+  "title": "3D IOL and ICL Placement Simulator: In the Bag, Sulcus, Optic Capture, Tilt and ICL Vault",
+  "url": "iol-icl-placement-3d-simulator.html",
+  "desc": "A 3D anterior segment: insert a single-piece or three-piece IOL and place it in the bag, in the sulcus, with optic capture or with split haptics; see tilt, decentration and iris chafe, then size an ICL and watch the vault and the angle."
+ },
+ {
   "title": "Toric IOL Alignment Simulator: Reference Marks, Cyclotorsion and Residual Astigmatism",
   "url": "toric-iol-alignment-simulator.html",
   "desc": "Align a toric IOL under the microscope: rotate the degree gauge to the reference marks to allow for cyclotorsion, dial the IOL to the target axis, and see the true axis error, residual cylinder and percentage of the toric effect lost."
@@ -4788,6 +4793,11 @@
   "title": "Gonioscopy Grading Practice: Shaffer Grade, Angle Structures, PAS, PXF, Pigment Dispersion and Recession",
   "url": "gonioscopy-grading-practice.html",
   "desc": "Practise gonioscopy grading on original drawings: identify the deepest visible structure, assign the Shaffer grade and recognise synechial closure, pseudoexfoliation, pigment dispersion, angle recession and neovascularisation."
+ },
+ {
+  "title": "3D Gonioscopy Simulator: Turn the Mirror, See the Angle, Indent and Grade",
+  "url": "gonioscopy-3d-simulator.html",
+  "desc": "A 3D anterior chamber angle with a gonioscopy lens: turn the mirror round the clock and see the opposite angle, view it in cross-section, indent to tell appositional from synechial closure, and grade nine cases."
  },
  {
   "title": "Fundus Grading Practice: Diabetic Retinopathy, Macular Oedema and ROP Zone, Stage and Treatment",
@@ -5053,6 +5063,11 @@
   "title": "Parks Three-Step Test Simulator: Find the Paretic Vertical Muscle Step by Step",
   "url": "parks-three-step-test-simulator.html",
   "desc": "Measure the hypertropia straight ahead, in left and right gaze and with head tilt, rule out muscles as you go and find which of the 8 cyclovertical muscles is paretic. Explore every palsy, then diagnose hidden ones."
+ },
+ {
+  "title": "3D Extraocular Muscle Simulator: Muscle Actions, Nerve Palsies, Parks Three-Step Test and Hess Chart",
+  "url": "extraocular-muscles-3d-simulator.html",
+  "desc": "Turn two 3D model eyes with all six muscles: see why each muscle’s action changes with gaze, how sixth, fourth and third nerve palsies look in nine gazes and on head tilt, read a Hess chart, and solve three-step test cases."
  },
  {
   "title": "Duochrome Test Simulator: Red-Green End Point, Accommodation and Over-Minus",
@@ -5693,5 +5708,125 @@
   "title": "FAICO Decoded: 10 Subspecialty Books for FAICO Exam Preparation, with Free Hard Sample Questions",
   "url": "faico-decoded-books.html",
   "desc": "FAICO Decoded by Dr Dhaval Patel: ten subspecialty books of original MCQs, OSCE stations and viva questions for FAICO preparation, with 20 free hard sample questions from each."
+ },
+ {
+  "title": "Glaucoma Suspect and Ocular Hypertension: Clinical Protocol for Work-up, When to Treat and How Often to Review (Printable)",
+  "url": "glaucoma-suspect-ocular-hypertension-protocol.html",
+  "desc": "A clinic protocol for the glaucoma suspect and ocular hypertension: repeat pressure readings, corneal thickness, gonioscopy, disc and OCT, two reliable fields, risk factors, who to treat and who to watch, laser trabeculoplasty or drops first, review intervals, disc suspects that are not glaucoma, a flowchart and a print-ready page."
+ },
+ {
+  "title": "Diabetic Macular Oedema: Clinical Protocol for OCT, Choosing Injection, Steroid or Laser, and Follow-up (Printable)",
+  "url": "diabetic-macular-oedema-protocol.html",
+  "desc": "A clinic protocol for diabetic macular oedema: centre-involved or not, vision threshold for treatment, anti-VEGF choice and loading, when to switch, dexamethasone implant and laser, cataract surgery with macular oedema, blood sugar, blood pressure and kidney checks, a flowchart and a print-ready page."
+ },
+ {
+  "title": "Wet (Neovascular) AMD: Clinical Protocol for Fast Referral, Anti-VEGF Loading, Treat and Extend and Polypoidal Disease (Printable)",
+  "url": "wet-amd-protocol.html",
+  "desc": "A clinic protocol for neovascular age-related macular degeneration: distortion as a warning, referral within a week, OCT and angiography, polypoidal choroidal vasculopathy in Asian eyes, monthly loading, treat and extend, when to switch or stop, submacular haemorrhage, the fellow eye, a flowchart and a print-ready page."
+ },
+ {
+  "title": "Retinal Vein Occlusion: Clinical Protocol for Blood Tests, Macular Oedema, Ischaemia and Neovascular Glaucoma (Printable)",
+  "url": "retinal-vein-occlusion-protocol.html",
+  "desc": "A clinic protocol for branch and central retinal vein occlusion: blood pressure and blood tests, who needs clotting tests, ischaemic or not, anti-VEGF for macular oedema, steroid implant, sectoral or pan-retinal laser for new vessels, monthly gonioscopy to catch the 100-day glaucoma, a flowchart and a print-ready page."
+ },
+ {
+  "title": "Acute Anterior Uveitis: Clinical Protocol for Grading, Steroid Taper, Work-up and Referral (Printable)",
+  "url": "acute-anterior-uveitis-protocol.html",
+  "desc": "A clinic protocol for acute anterior uveitis (iritis): SUN grading, dilated examination of the back of the eye, intensive prednisolone with a written taper, cycloplegics, pressure spikes, herpetic clues, when to order HLA-B27, TB, syphilis and sarcoid tests in India, when to refer, a flowchart and a print-ready page."
+ },
+ {
+  "title": "Herpes Zoster Ophthalmicus: Clinical Protocol for Antivirals, Eye Checks, Keratitis, Uveitis and Nerve Pain (Printable)",
+  "url": "herpes-zoster-ophthalmicus-protocol.html",
+  "desc": "A clinic protocol for shingles around the eye: antiviral tablets within 72 hours, doses and kidney adjustment, Hutchinson sign, dendriform and stromal keratitis, uveitis with raised pressure, retinal necrosis and nerve palsies, one-year low-dose valaciclovir after the ZEDS trial, nerve pain, vaccination, a flowchart and a print-ready page."
+ },
+ {
+  "title": "Corneal Graft Rejection: Emergency Protocol for Recognition, Hourly Steroid, Follow-up and Prevention (Printable)",
+  "url": "corneal-graft-rejection-protocol.html",
+  "desc": "An emergency protocol for corneal graft rejection after penetrating, DALK, DSAEK and DMEK grafts: the RSVP symptoms, epithelial, stromal and endothelial signs, rejection or infection, hourly prednisolone acetate, when to use systemic methylprednisolone, pressure checks, follow-up, prevention in high-risk grafts, a flowchart and a print-ready page."
+ },
+ {
+  "title": "Make My Own Test: Build a Custom Ophthalmology MCQ Test by Subject, Length and Time",
+  "url": "make-my-own-test.html",
+  "desc": "Build your own ophthalmology or optometry test from 3,600+ free MCQs: choose the subspecialty, number of questions and time limit, practise only new questions, or bring back the ones you got wrong. Explanations for every question, no login."
+ },
+ {
+  "title": "My Progress: Mock Scores, Flashcards, Weak Subjects and Backup in One Place",
+  "url": "my-progress.html",
+  "desc": "Track your ophthalmology or optometry revision on RPC Rounds: questions answered, mock test scores, flashcards due, pages read and your weakest subjects, with a backup file to move your progress to a new phone. Private and free, no login."
+ },
+ {
+  "title": "Ophthalmology Journal Club: How to Read and Appraise a Paper, with a Fill-in Sheet",
+  "url": "ophthalmology-journal-club-critical-appraisal.html",
+  "desc": "How to run an ophthalmology journal club and appraise a paper: a one-hour plan, questions for treatment trials, diagnostic tests, cohorts and reviews, number needed to treat worked out, ten traps in eye studies, and a fill-in appraisal sheet you can save and print."
+ },
+ {
+  "title": "Surgical Skill Score Sheet for Eye Surgery Trainers: Phaco, MSICS, Pterygium, Trabeculectomy, Squint and Injections",
+  "url": "surgical-skill-score-sheet-eye-surgery-trainers.html",
+  "desc": "A step-by-step skill score sheet for eye surgery training: five clear levels for each step of phaco, MSICS, pterygium with graft, trabeculectomy, squint surgery and intravitreal injection, linked to your surgical logbook, with trends, practice tasks, printing and CSV download."
+ },
+ {
+  "title": "આંખમાં ઇન્જેક્શન (Eye Injection): માહિતી, સંભાળ અને ચેતવણીનાં લક્ષણ",
+  "url": "intravitreal-injection-gujarati.html",
+  "desc": "ડાયાબિટીસ, ઉંમરને કારણે પડદાની તકલીફ (AMD) કે નસ બંધ થવાથી આવતા પડદાના સોજા માટે આંખમાં અપાતા ઇન્જેક્શનની સરળ ગુજરાતી માહિતી: દુખાવો થાય?, કેટલાં ઇન્જેક્શન, પછીની સંભાળ અને ચેતવણીનાં લક્ષણ."
+ },
+ {
+  "title": "ઝામરનાં ટીપાં (Glaucoma Drops): પ્રકાર, આડઅસર અને સાચી રીત",
+  "url": "glaucoma-eye-drops-gujarati.html",
+  "desc": "ઝામર (ગ્લુકોમા)નાં ટીપાં વિશે સરળ ગુજરાતી માહિતી: ટીપાં શું કામ કરે છે, કયાં ટીપાંની કઈ આડઅસર, ટીપાં નાખવાની સાચી રીત, ડોઝ ચૂકી જવાય તો શું કરવું અને ક્યારે ડૉક્ટરને જણાવવું."
+ },
+ {
+  "title": "આળસુ આંખ (Lazy Eye) માટે પટ્ટી: માતા-પિતા માટે માહિતી",
+  "url": "patching-lazy-eye-gujarati.html",
+  "desc": "બાળકની આળસુ આંખ (એમ્બ્લાયોપિયા) માટે પટ્ટી કેવી રીતે, કેટલા કલાક અને કેટલા મહિના લગાવવી, બાળક પટ્ટી ન રાખે તો શું કરવું, શું ટાળવું અને કઈ ઉંમર સુધી ફાયદો થાય તેની સરળ ગુજરાતી માહિતી."
+ },
+ {
+  "title": "આંખના પડદાનું લેસર (Retinal Laser): પહેલાં, દરમિયાન અને પછી",
+  "url": "retinal-laser-gujarati.html",
+  "desc": "ડાયાબિટીસ, નસ બંધ થવી કે પડદામાં કાણા માટે થતા લેસરની સરળ ગુજરાતી માહિતી: PRP, ફોકલ અને બેરેજ લેસર, દુખાવો થાય?, કેટલી વાર, આડઅસર, પછીની સંભાળ અને ચેતવણીનાં લક્ષણ."
+ },
+ {
+  "title": "આંખનો પડદો ખસવો (Retinal Detachment): ઓપરેશન અને પછીની સંભાળ",
+  "url": "retinal-detachment-surgery-gujarati.html",
+  "desc": "આંખનો પડદો (રેટિના) ખસવાના ઓપરેશનની સરળ ગુજરાતી માહિતી: વિટ્રેક્ટોમી, બકલ, ગેસ કે સિલિકોન ઓઇલ, માથું કેવી રીતે રાખવું, વિમાન મુસાફરી કેમ નહીં, આરામ અને ચેતવણીનાં લક્ષણ."
+ },
+ {
+  "title": "आँख में इंजेक्शन (Eye Injection): जानकारी, देखभाल और चेतावनी के लक्षण",
+  "url": "intravitreal-injection-hindi.html",
+  "desc": "डायबिटीज़, उम्र से होने वाली परदे की बीमारी (AMD) या नस बंद होने से परदे की सूजन के लिए आँख में लगने वाले इंजेक्शन की आसान हिंदी जानकारी: दर्द होता है?, कितने इंजेक्शन, बाद की देखभाल और चेतावनी के लक्षण।"
+ },
+ {
+  "title": "काला मोतिया की बूँदें (Glaucoma Drops): प्रकार, दुष्प्रभाव और सही तरीका",
+  "url": "glaucoma-eye-drops-hindi.html",
+  "desc": "काला मोतिया (ग्लूकोमा) की बूँदों की आसान हिंदी जानकारी: बूँदें क्या काम करती हैं, किस दवा के क्या दुष्प्रभाव हैं, डालने का सही तरीका, खुराक छूट जाए तो क्या करें और डॉक्टर को कब बताएँ।"
+ },
+ {
+  "title": "सुस्त आँख (Lazy Eye) के लिए पट्टी: माता-पिता के लिए जानकारी",
+  "url": "patching-lazy-eye-hindi.html",
+  "desc": "बच्चे की सुस्त आँख (एम्ब्लायोपिया) के लिए पट्टी कैसे, कितने घंटे और कितने महीने लगाएँ, बच्चा पट्टी न रखे तो क्या करें, क्या न करें और किस उम्र तक फ़ायदा होता है: आसान हिंदी जानकारी।"
+ },
+ {
+  "title": "आँख के परदे का लेज़र (Retinal Laser): पहले, दौरान और बाद में",
+  "url": "retinal-laser-hindi.html",
+  "desc": "डायबिटीज़, नस बंद होने या परदे में छेद के लिए होने वाले लेज़र की आसान हिंदी जानकारी: PRP, फोकल और बैरेज लेज़र, दर्द होता है?, कितनी बार, दुष्प्रभाव, बाद की देखभाल और चेतावनी के लक्षण।"
+ },
+ {
+  "title": "आँख का परदा खिसकना (Retinal Detachment): ऑपरेशन और बाद की देखभाल",
+  "url": "retinal-detachment-surgery-hindi.html",
+  "desc": "आँख का परदा (रेटिना) खिसकने के ऑपरेशन की आसान हिंदी जानकारी: विट्रेक्टॉमी, बकल, गैस या सिलिकॉन ऑयल, सिर कैसे रखें, हवाई सफ़र क्यों नहीं, आराम और चेतावनी के लक्षण।"
+ },
+ {
+  "title": "My Surgery Plan: Eye Drop Calendar and Check-up Dates After Cataract Surgery",
+  "url": "my-surgery-plan.html",
+  "desc": "Enter the date of your cataract surgery and get your own dated eye drop calendar, check-up days and bathing advice for the clinic's 5-week schedule. Tick off drops, print it, share it on WhatsApp or add it to your phone calendar. English, Gujarati and Hindi."
+ },
+ {
+  "title": "મારો સર્જરી પ્લાન: મોતિયાના ઓપરેશન પછી ટીપાંનું કેલેન્ડર અને તપાસની તારીખો (My Surgery Plan)",
+  "url": "my-surgery-plan-gujarati.html",
+  "desc": "મોતિયાના ઓપરેશનની તારીખ નાખો અને તમારું 5 અઠવાડિયાંનું ટીપાંનું કેલેન્ડર, તપાસના દિવસ અને સ્નાનની સૂચના મેળવો. ટીપાં પર ટિક કરો, પ્રિન્ટ કરો, WhatsApp પર મોકલો અથવા ફોનના કેલેન્ડરમાં ઉમેરો."
+ },
+ {
+  "title": "मेरा सर्जरी प्लान: मोतियाबिंद ऑपरेशन के बाद बूँदों का कैलेंडर और जाँच की तारीखें (My Surgery Plan)",
+  "url": "my-surgery-plan-hindi.html",
+  "desc": "मोतियाबिंद ऑपरेशन की तारीख डालें और अपना 5 हफ़्ते का बूँदों का कैलेंडर, जाँच के दिन और नहाने की सलाह पाएँ। बूँदों पर टिक करें, प्रिंट करें, WhatsApp पर भेजें या फ़ोन के कैलेंडर में जोड़ें।"
  }
 ]

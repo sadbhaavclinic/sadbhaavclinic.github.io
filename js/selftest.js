@@ -8,6 +8,23 @@
     return e;
   }
 
+  /* Answer record for "My progress" and "Make my own test" (this browser only).
+     rpc-q-v1 = {questionId: [times right, times wrong, right answers in a row, day number]} */
+  function qid(q) {
+    var s = q.q + '|' + q.o[q.a], a = 5381, b = 52711;
+    for (var i = 0; i < s.length; i++) { var c = s.charCodeAt(i); a = (a * 33 ^ c) >>> 0; b = (b * 31 + c) >>> 0; }
+    return a.toString(36) + b.toString(36).slice(-3);
+  }
+  function record(q, right) {
+    try {
+      var K = 'rpc-q-v1', st = JSON.parse(localStorage.getItem(K) || '{}') || {}, id = qid(q), r = st[id] || [0, 0, 0, 0];
+      if (right) { r[0]++; r[2]++; } else { r[1]++; r[2] = 0; }
+      r[3] = Math.floor(Date.now() / 86400000);
+      st[id] = r;
+      localStorage.setItem(K, JSON.stringify(st));
+    } catch (e) {}
+  }
+
   function buildQuiz(box, data) {
     var answered = 0, correct = 0, total = data.length;
     var score = el("p", "st-score", "Score: 0 / " + total);
@@ -26,6 +43,7 @@
           answered++;
           var right = oi === q.a;
           if (right) correct++;
+          record(q, right);
           [].forEach.call(opts.children, function (c, ci) {
             c.disabled = true;
             if (ci === q.a) c.classList.add("st-right");
@@ -53,7 +71,7 @@
     box.appendChild(bar);
     if (!box.querySelector('.st-more')) {
       var more = el("p", "st-more");
-      more.innerHTML = 'Want a full timed test? Try the free <a href="mock-tests.html">50-question mock tests</a> for OKAT, NEET-PG, DNB/MS, FRCOphth/ICO and OKAP.';
+      more.innerHTML = 'Want a full timed test? Try the free <a href="mock-tests.html">50-question mock tests</a> for OKAT, NEET-PG, DNB/MS, FRCOphth/ICO and OKAP, or <a href="make-my-own-test.html">make your own test</a> by subspecialty.';
       box.appendChild(more);
     }
   }
