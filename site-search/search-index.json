@@ -5705,9 +5705,9 @@
   "desc": "An urgent referral protocol for a child with a white pupil, a new squint or an abnormal red reflex: retinoblastoma first, the differential (Coats disease, PFV, cataract, ROP, toxocara), what to do at the first visit, referral to an ocular oncology centre within days, examination under anaesthesia, B-scan and MRI (avoid CT), no biopsy, genetic testing and sibling screening, and a print-ready page."
  },
  {
-  "title": "FAICO Decoded: 10 Subspecialty Books for FAICO Exam Preparation, with Free Hard Sample Questions",
+  "title": "FAICO Decoded: 10 Subspecialty Books for FAICO Exam Preparation, with a Free Mock Test for Each",
   "url": "faico-decoded-books.html",
-  "desc": "FAICO Decoded by Dr Dhaval Patel: ten subspecialty books of original MCQs, OSCE stations and viva questions for FAICO preparation, with 20 free hard sample questions from each."
+  "desc": "FAICO Decoded by Dr Dhaval Patel: ten subspecialty books of original MCQs, OSCE stations and viva questions for FAICO preparation, with a free 50-question mock test from each."
  },
  {
   "title": "Glaucoma Suspect and Ocular Hypertension: Clinical Protocol for Work-up, When to Treat and How Often to Review (Printable)",
@@ -5828,5 +5828,355 @@
   "title": "मेरा सर्जरी प्लान: मोतियाबिंद ऑपरेशन के बाद बूँदों का कैलेंडर और जाँच की तारीखें (My Surgery Plan)",
   "url": "my-surgery-plan-hindi.html",
   "desc": "मोतियाबिंद ऑपरेशन की तारीख डालें और अपना 5 हफ़्ते का बूँदों का कैलेंडर, जाँच के दिन और नहाने की सलाह पाएँ। बूँदों पर टिक करें, प्रिंट करें, WhatsApp पर भेजें या फ़ोन के कैलेंडर में जोड़ें।"
+ },
+ {
+  "title": "Residency Essentials: 14 Core Ophthalmology Topics to Learn First",
+  "url": "residency-essentials.html",
+  "desc": "Fourteen core topics for new ophthalmology residents in reading order: slit lamp, indirect ophthalmoscope, OCT, visual fields, angiography, B-scan, cataract, dry eye, corneal ulcer, glaucoma, AMD, diabetic retinopathy, retinal detachment and uveitis, each with drawings, a simulator and a protocol."
+ },
+ {
+  "title": "Cataract: Diagnosis, Grading and Work-up Before Surgery (with Quiz)",
+  "url": "cataract-diagnosis-grading-work-up.html",
+  "desc": "Cataract for ophthalmology residents: types with labelled drawings, symptoms that match each type, how to grade, when cataract does not explain the vision, tests when the fundus is hidden, indications for surgery, biometry checks, counselling, post-operative visits, a model note and a quiz."
+ },
+ {
+  "title": "Dry Eye for Residents: Diagnosis, Staining Patterns and Stepwise Treatment (with Quiz)",
+  "url": "dry-eye-diagnosis-management-residents.html",
+  "desc": "Dry eye in the clinic for ophthalmology residents: a five-minute work-up in the right order, TFOS DEWS III criteria, corneal staining patterns with labelled drawings, finding the driver, mimics, a four-step treatment ladder, Sjögren red flags, a model note and a quiz."
+ },
+ {
+  "title": "Age-Related Macular Degeneration: Diagnosis, Staging and Follow-up for Residents (with Quiz)",
+  "url": "age-related-macular-degeneration-diagnosis-staging.html",
+  "desc": "AMD for ophthalmology residents: how to size drusen against a vein, the Beckman stages with labelled drawings, dry against wet AMD, which scan to order, AREDS2 and who should take it, mimics, treatment in outline, follow-up intervals, a model note and a quiz."
+ },
+ {
+  "title": "Blepharitis and Meibomian Gland Dysfunction: Six Lid Margin Patterns and Treatment (with Quiz)",
+  "url": "blepharitis-meibomian-gland-dysfunction.html",
+  "desc": "Blepharitis for ophthalmology residents: six lid margin patterns with labelled drawings, a two-minute examination, how to press the glands, lid cleaning that works, tablets and doses, corneal complications, when to biopsy, a model note and a quiz."
+ },
+ {
+  "title": "Conjunctivitis: Bacterial, Viral, Chlamydial or Allergic? Signs and Treatment (with Quiz)",
+  "url": "conjunctivitis-bacterial-viral-chlamydial-allergic.html",
+  "desc": "Conjunctivitis for ophthalmology residents: follicles against papillae, six signs with labelled drawings, a comparison table of causes, when to culture, who needs an antibiotic, gonococcal and chlamydial treatment, red flags, a model note and a quiz."
+ },
+ {
+  "title": "Marginal Keratitis, Phlycten, Thygeson, SLK, Filaments and Interstitial Keratitis (with Quiz)",
+  "url": "marginal-keratitis-phlycten-thygeson-slk.html",
+  "desc": "The small corneal inflammations residents confuse with ulcers: marginal keratitis, phlyctenular disease, Thygeson, superior limbic and filamentary keratitis, interstitial keratitis, and how to tell them from infection and peripheral ulcerative keratitis, with drawings, tables, a model note and a quiz."
+ },
+ {
+  "title": "Posterior Vitreous Detachment, Lattice and Peripheral Retinal Breaks: What to Treat (with Quiz)",
+  "url": "posterior-vitreous-detachment-lattice-peripheral-retina.html",
+  "desc": "Flashes and floaters for ophthalmology residents: posterior vitreous detachment in four drawings, six peripheral retinal lesions, which breaks need laser and which to watch, risk figures from large studies, when to review, what to tell the patient, a model note and a quiz."
+ },
+ {
+  "title": "After Cataract Surgery: What to Check on Day 1, Week 1 and Month 1 (with Quiz)",
+  "url": "post-operative-cataract-visits-day-1-week-1-month-1.html",
+  "desc": "Post-operative cataract visits for ophthalmology residents: a checklist for day 1, week 1 and month 1, six problems with labelled drawings, high pressure, corneal oedema, wound leak, endophthalmitis or TASS, poor vision by time since surgery, drops, a model note and a quiz."
+ },
+ {
+  "title": "Dacryocystitis and Canaliculitis in Adults: Diagnosis, Syringing and Treatment (with Quiz)",
+  "url": "dacryocystitis-canaliculitis-adults.html",
+  "desc": "Tear sac and canaliculus infections in adults for ophthalmology residents: where the swelling lies with a labelled drawing, acute and chronic dacryocystitis, canaliculitis that looks like conjunctivitis, how to read syringing, antibiotics, drainage, DCR timing, red flags, a model note and a quiz."
+ },
+ {
+  "title": "Incidental Fundus Findings: CHRPE, Naevus, Asteroid, Angioid Streaks and More (with Quiz)",
+  "url": "incidental-fundus-findings-guide.html",
+  "desc": "Spots and streaks found by chance in the fundus, for ophthalmology residents and practitioners: CHRPE, bear tracks, choroidal naevus, myelinated fibres, asteroid hyalosis, angioid streaks, disc drusen and old scars, with drawings, what to test, whom to refer, a model note and a quiz."
+ },
+ {
+  "title": "Minor Eye Injuries: Corneal Foreign Body, Erosion, Welder’s Flash, Traumatic Iritis (with Quiz)",
+  "url": "minor-eye-injuries-clinic-guide.html",
+  "desc": "Everyday eye injuries for ophthalmology residents and practitioners: subconjunctival haemorrhage, metal foreign body and rust ring, recurrent erosion, welder’s flash, traumatic iritis and iridodialysis, with drawings, how to exclude an open globe, removal steps, a model note and a quiz."
+ },
+ {
+  "title": "Idiopathic Intracranial Hypertension in the Eye Clinic: Papilloedema Grades, Acetazolamide and Follow-up (with Quiz)",
+  "url": "idiopathic-intracranial-hypertension-eye-clinic.html",
+  "desc": "Idiopathic intracranial hypertension (IIH) for ophthalmology residents: papilloedema grades in drawings, what must be excluded first, MRI and lumbar puncture, acetazolamide dose and cautions, weight loss, when to operate, a follow-up table, a model note and a quiz."
+ },
+ {
+  "title": "Trabeculectomy Aftercare: Six Blebs, Pressure Too Low or Too High, Suture Lysis and Leaks (with Quiz)",
+  "url": "trabeculectomy-aftercare-bleb-leak-suture-lysis.html",
+  "desc": "Trabeculectomy aftercare for ophthalmology residents: six blebs in drawings, the visit plan, a table for pressure that is too low or too high, laser suture lysis step by step, bleb leak, needling, bleb infection, a model note and a quiz."
+ },
+ {
+  "title": "Corneal Graft Follow-up: Visit Plan, Loose Sutures, Which Suture to Remove and Rejection (with Quiz)",
+  "url": "corneal-graft-follow-up-suture-removal.html",
+  "desc": "Corneal graft follow-up for ophthalmology residents: visit plan for PK, DALK, DSAEK and DMEK, six findings in drawings, loose sutures, which suture to remove and when, steroid taper, rejection against failure, glasses after a graft, a model note and a quiz."
+ },
+ {
+  "title": "Childhood Squint: Infantile and Accommodative Esotropia and Intermittent Exotropia, Plan by Type (with Quiz)",
+  "url": "childhood-squint-infantile-accommodative-intermittent.html",
+  "desc": "Childhood squint for ophthalmology residents: infantile esotropia, accommodative esotropia with and without high AC/A, and intermittent exotropia. Six patterns in drawings, glasses first, control score, timing and amount of surgery, trial results, a model note and a quiz."
+ },
+ {
+  "title": "Ectopia Lentis: Marfan Syndrome, Homocystinuria and Other Causes, Work-up and Surgery (with Quiz)",
+  "url": "ectopia-lentis-marfan-homocystinuria.html",
+  "desc": "Ectopia lentis for ophthalmology residents: six pictures of the displaced lens, Marfan syndrome against homocystinuria, which tests to order and why homocysteine comes before any anaesthetic, glasses, when to operate, a lens in the front chamber, a model note and a quiz."
+ },
+ {
+  "title": "Aniridia, Axenfeld-Rieger, Peters Anomaly and Look-alikes: Diagnosis and Lifelong Plan (with Quiz)",
+  "url": "aniridia-anterior-segment-dysgenesis.html",
+  "desc": "Aniridia, Axenfeld-Rieger syndrome, Peters anomaly, coloboma and ICE syndrome for ophthalmology residents: six drawings, the genes that matter, WT1 testing and kidney scans, glaucoma and limbal stem cell failure, a visit plan, a model note and a quiz."
+ },
+ {
+  "title": "Persistent Fetal Vasculature (PFV, PHPV): Signs, Difference from Retinoblastoma and Who to Operate (with Quiz)",
+  "url": "persistent-fetal-vasculature.html",
+  "desc": "Persistent fetal vasculature (PFV, formerly PHPV) for ophthalmology residents: anterior and posterior types in drawings, how to tell it from retinoblastoma, ultrasound signs, timing of surgery, results from published series, what to tell the parents, a model note and a quiz."
+ },
+ {
+  "title": "Albinism and Foveal Hypoplasia: Eye Signs, OCT Grades, Bleeding Risk and Practical Help (with Quiz)",
+  "url": "albinism-foveal-hypoplasia.html",
+  "desc": "Albinism and foveal hypoplasia for ophthalmology residents: iris glow, pale fundus, OCT grades and crossed nerve fibres in drawings, diagnostic criteria, Hermansky-Pudlak and Chediak-Higashi, other causes of a missing fovea, help at school, a model note and a quiz."
+ },
+ {
+  "title": "Ocular Ischaemic Syndrome: Signs, Difference from Vein Occlusion and Diabetes, and Carotid Work-up (with Quiz)",
+  "url": "ocular-ischaemic-syndrome.html",
+  "desc": "Ocular ischaemic syndrome for ophthalmology residents: fundus drawings beside central vein occlusion, a comparison table with diabetic retinopathy, angiogram signs, same-week carotid and heart work-up, treating new vessels and pressure, a model note and a quiz."
+ },
+ {
+  "title": "Gaze Palsies: INO, One-and-a-Half, Parinaud Syndrome, Skew Deviation and HINTS (with Quiz)",
+  "url": "gaze-palsies-ino-parinaud-skew.html",
+  "desc": "Gaze palsies for ophthalmology residents: INO, one-and-a-half syndrome, Parinaud syndrome and skew deviation in drawings, a ten-minute examination, HINTS for acute vertigo, skew or fourth nerve palsy, slow saccades, who needs a scan today, a model note and a quiz."
+ },
+ {
+  "title": "Bright Kids Corner: Puzzles, Maths and Science by Age, 0 to 20",
+  "url": "bright-kids-corner.html",
+  "desc": "Free puzzles, science experiments, quizzes and games for parents and children, sorted by age from birth to 20. River crossing, stick cutting and more, with answers."
+ },
+ {
+  "title": "Learning Through Play, 0 to 3 Years: Simple Ideas for Parents",
+  "url": "bright-kids-0-3-years.html",
+  "desc": "Play ideas from birth to 3 years that build early maths, science and language at home: what to try at each stage, what to say, and how to keep play safe."
+ },
+ {
+  "title": "Maths, Science and Puzzles for 3 to 5 Year Olds at Home",
+  "url": "bright-kids-3-5-years.html",
+  "desc": "What to teach a 3 to 5 year old at home: counting, shapes, patterns, first puzzles with answers, easy science experiments, a read-aloud quiz and three games."
+ },
+ {
+  "title": "Puzzles, Maths and Science for 5 to 8 Year Olds, with Answers",
+  "url": "bright-kids-5-8-years.html",
+  "desc": "Brain puzzles with hints and answers for children of 5 to 8, plus what to teach in maths and science, safe home experiments, a science quiz and playable games."
+ },
+ {
+  "title": "Logic Puzzles, Maths and Science for 8 to 12 Year Olds, with Answers",
+  "url": "bright-kids-8-12-years.html",
+  "desc": "Logic and maths puzzles with hints and answers for ages 8 to 12, what to teach at home, science experiments, a quiz and games like Hanoi and magic squares."
+ },
+ {
+  "title": "Brain Teasers, Algebra and Science for 12 to 15 Year Olds",
+  "url": "bright-kids-12-15-years.html",
+  "desc": "Brain teasers with full solutions for ages 12 to 15, how parents can help with algebra, proof and science, home investigations, a quiz and strategy games."
+ },
+ {
+  "title": "Hard Puzzles, Probability and Science Projects for 15 to 18 Year Olds",
+  "url": "bright-kids-15-18-years.html",
+  "desc": "Harder logic and probability puzzles with solutions for ages 15 to 18, ways to understand maths and physics, home science projects, a quiz and simulations."
+ },
+ {
+  "title": "Critical Thinking, Estimation and Interview Puzzles for 18 to 20",
+  "url": "bright-kids-18-20-years.html",
+  "desc": "For students of 18 to 20 and their parents: estimation and interview puzzles with solutions, money maths, how to judge evidence, projects, a quiz and simulations."
+ },
+ {
+  "title": "Free Brain Games for Kids: River Crossing, Hanoi, Sudoku and More",
+  "url": "brain-games-for-kids.html",
+  "desc": "Sixteen free brain games for children and teenagers: river crossing, stick cutting, Tower of Hanoi, two jugs, heavy coin, mini sudoku, times tables and more."
+ },
+ {
+  "title": "Year-by-Year Home Curriculum for Children, 0 to 20 Years",
+  "url": "kids-learning-plan.html",
+  "desc": "Free home learning plan with a page for each year of age: 12 monthly themes in maths, logic, science, words, EQ and AI-age skills, with questions and revision."
+ },
+ {
+  "title": "Age 3 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-3.html",
+  "desc": "Free month-by-month home curriculum for age 3: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 6 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-6.html",
+  "desc": "Free month-by-month home curriculum for age 6: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Home Learning Plan, Birth to 3 Years: 12 Steps for Parents",
+  "url": "kids-learning-plan-0-3-years.html",
+  "desc": "A free home learning plan from birth to 3 years in 12 steps: talk, first maths, play, feelings and safe habits, with questions to ask and revise."
+ },
+ {
+  "title": "Age 4 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-4.html",
+  "desc": "Free month-by-month home curriculum for age 4: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 5 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-5.html",
+  "desc": "Free month-by-month home curriculum for age 5: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 7 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-7.html",
+  "desc": "Free month-by-month home curriculum for age 7: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 8 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-8.html",
+  "desc": "Free month-by-month home curriculum for age 8: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 9 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-9.html",
+  "desc": "Free month-by-month home curriculum for age 9: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 10 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-10.html",
+  "desc": "Free month-by-month home curriculum for age 10: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 11 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-11.html",
+  "desc": "Free month-by-month home curriculum for age 11: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 12 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-12.html",
+  "desc": "Free month-by-month home curriculum for age 12: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 13 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-13.html",
+  "desc": "Free month-by-month home curriculum for age 13: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 14 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-14.html",
+  "desc": "Free month-by-month home curriculum for age 14: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 15 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-15.html",
+  "desc": "Free month-by-month home curriculum for age 15: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 16 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-16.html",
+  "desc": "Free month-by-month home curriculum for age 16: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 17 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-17.html",
+  "desc": "Free month-by-month home curriculum for age 17: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 18 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-18.html",
+  "desc": "Free month-by-month home curriculum for age 18: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Age 19 Home Learning Plan: 12 Months of Maths, Logic and EQ",
+  "url": "kids-learning-plan-age-19.html",
+  "desc": "Free month-by-month home curriculum for age 19: maths, logic, science, words, emotional skills and AI-age skills, with 36 questions, answers and revision."
+ },
+ {
+  "title": "Vedas to Vedanta: Sanatan Dharma in Simple Words",
+  "url": "sanatan-dharma-knowledge.html",
+  "desc": "Vedas, Upanishads, Ramayana, Mahabharata, Gita, 18 Puranas and Vedanta, sorted and summarised in plain English, Hindi and Gujarati."
+ },
+ {
+  "title": "The Four Vedas Explained Simply: Rig, Yajur, Sama, Atharva",
+  "url": "sanatan-vedas.html",
+  "desc": "The four Vedas in short: what each contains, its four layers, famous hymns and how they survived by memory. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Six Vedangas and Four Upavedas in Simple Words",
+  "url": "sanatan-vedangas-upavedas.html",
+  "desc": "Shiksha, Vyakarana, Chhandas, Nirukta, Jyotisha, Kalpa, and the Upavedas from Ayurveda to Arthashastra. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Principal Upanishads: Summary and Key Teaching of Each",
+  "url": "sanatan-upanishads.html",
+  "desc": "Isha to Brihadaranyaka: what each principal Upanishad teaches, the four mahavakyas and the list of 108 by Veda. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Ramayana Summary: Seven Kandas, Characters and Lessons",
+  "url": "sanatan-ramayana.html",
+  "desc": "The Ramayana in seven short parts, what each character teaches, and the many Ramayanas of India. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Mahabharata Summary: All 18 Parvas, Characters, Lessons",
+  "url": "sanatan-mahabharata.html",
+  "desc": "The Mahabharata parva by parva, what each character teaches, and the Yaksha's questions to ask at home. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Bhagavad Gita: All 18 Chapters Summarised",
+  "url": "sanatan-bhagavad-gita.html",
+  "desc": "One clear idea from each of the 18 chapters of the Gita, key shlokas, and which verses to read on a hard day. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "The 18 Puranas: Names, Shlokas and Summary of Each",
+  "url": "sanatan-puranas.html",
+  "desc": "All 18 Mahapuranas with traditional shloka counts, what each one holds and its key lesson. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Shrimad Bhagavat: Summary of the 12 Skandhas",
+  "url": "sanatan-bhagavat-purana.html",
+  "desc": "What each of the twelve skandhas tells, from Parikshit's seven days to Krishna and Uddhava. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Six Darshanas and the Eight Limbs of Yoga, Simply",
+  "url": "sanatan-six-darshanas.html",
+  "desc": "Nyaya, Vaisheshika, Sankhya, Yoga, Mimamsa and Vedanta, with Patanjali's eight limbs. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Vedanta Schools Compared: Advaita, Dvaita and More",
+  "url": "sanatan-vedanta.html",
+  "desc": "Advaita, Vishishtadvaita, Dvaita, Pushtimarg and others compared in plain words, with key terms. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Smriti and Niti Texts: Manusmriti to Panchatantra",
+  "url": "sanatan-smriti-niti.html",
+  "desc": "Smritis read honestly, and the wisdom of Vidura, Chanakya, Panchatantra and Tirukkural. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Agamas and Tantra: The Meaning of Temple Worship",
+  "url": "sanatan-agamas-tantra.html",
+  "desc": "Shaiva, Vaishnava and Shakta traditions, and the meaning of murti, garbhagriha, pradakshina and aarti. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Bhakti Saints of India: Narsinh, Mira, Kabir, Tulsi",
+  "url": "sanatan-bhakti-saints.html",
+  "desc": "Saint-poets of Gujarat, North India, Maharashtra, the South and East, and what they taught. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Dharma, Karma, Moksha: Core Ideas in Plain Words",
+  "url": "sanatan-core-ideas.html",
+  "desc": "Dharma, karma, rebirth, moksha, the four aims, gunas, yugas and the truth about 33 crore gods. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "16 Sanskars: List, Order and Meaning",
+  "url": "sanatan-16-sanskars.html",
+  "desc": "The sixteen sanskars from Garbhadhana to Antyeshti, what each means and what to keep in mind today. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Hindu Festivals and Vrats: Meaning Through the Year",
+  "url": "sanatan-festivals-vrats.html",
+  "desc": "Uttarayan to Dev Diwali, Ekadashi and other vrats: when they fall, what they teach and how to stay safe. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Hindu Deities, Dashavatara and Navadurga: Meaning",
+  "url": "sanatan-deities-avatars.html",
+  "desc": "How to read the symbols of the deities, the ten avatars of Vishnu and the nine forms of Durga. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "Daily Shlokas and Mantras With Meaning",
+  "url": "sanatan-daily-shlokas-mantras.html",
+  "desc": "Shlokas for morning, study, meals, difficulty and night, with Sanskrit text and plain meaning. In English, Hindi and Gujarati."
+ },
+ {
+  "title": "12 Jyotirlingas, Char Dham and Other Sacred Places",
+  "url": "sanatan-tirths-pilgrimage.html",
+  "desc": "Jyotirlingas with their places, Char Dham, Shakti Peeths, seven cities, seven rivers and the Kumbh. In English, Hindi and Gujarati."
  }
 ]

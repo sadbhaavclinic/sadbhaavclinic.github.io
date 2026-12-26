@@ -1,0 +1,129 @@
+title: Sixteen
+sub: Sequences, models, argument and a direction to try
+lead: The question now is less "What must I learn?" and more "What do I want to be able to do?" Offer trust in steps, and say clearly what earns the next step.
+brain: Deep focus is possible for an hour or more, if the phone is away. | They can build a model of a situation and say where it breaks. | Values become their own. They will test them on you. | Risk is highest with friends, at night and in vehicles. Rules there are love.
+goals: Uses sequences, logarithms and trigonometric graphs | Builds a simple model and lists its assumptions | Reads a research abstract | Writes a 1,000-word argument with sources | Finishes a project that others use | Manages money, sleep and travel for a normal week
+shelf: A first university-style textbook in a loved subject | A coding or design portfolio | A good newspaper from another country | Tools or lab kit for the project | A bank account with small limits
+projects: A mini research project with one mentor | A useful tool, event or product for at least ten real people | A holiday job or internship
+skip: Do not choose the subject by today's salary table alone. | Do not read their diary. Ask how they are, and be there when they answer. | Do not pay for every wish. Earning teaches better.
+schools: England's Year 12 begins A levels in three or four subjects. US Grade 11 often has algebra 2 or precalculus, physics or chemistry, and advanced courses. India's Class 11 opens streams with sets, functions, trigonometry, limits and deeper sciences or commerce and humanities. The IB Diploma starts, with six subjects, an extended essay and a course on how we know things.
+1 Sequences and sums
+M: Arithmetic and geometric: which one describes savings, which one describes interest?
+L: Prove that 0.999 ... equals 1.
+S: Dimensional analysis: check a formula by its units.
+W: Write an opening paragraph in three styles.
+H: Name your strongest value and one time you broke it.
+A: Set up a proper folder, naming and backup system.
+q 3, 6, 12, 24 ... what is the 10th term? = 1,536. 3 × 2 to the power 9.
+q Is 0.999 ... less than 1? = No, it equals 1. One third is 0.333 ..., and three times that is 0.999 ... and also 1.
+q A formula gives a distance as speed ÷ time. Can that be right? = No. The units give metres per second squared, not metres.
+2 Logs: counting zeros
+M: Log scales for sound, earthquakes and acidity.
+L: Benford's surprise: the first digits of real numbers. Test with a list of populations.
+S: pH: one step is ten times.
+W: Explain a log scale without the word logarithm.
+H: Silence in a talk: count five seconds before you fill it.
+A: Plot the same data on a normal and a log scale.
+q log₁₀ 1,000 + log₁₀ 100? = 5.
+q pH 4 against pH 6: how many times more acidic? = 100 times.
+q Someone has just told you something hard and stops talking. What do you do? = Wait. Then say, "Tell me more, if you like."
+3 Models and their edges
+M: Model the cooling of tea or the spread of a rumour with a rule for each step.
+L: "All models are wrong, but some are useful." Find an example.
+S: Predict with your model, measure, explain the gap.
+W: Write assumptions as a list before the result.
+H: What assumption about a person have you never checked?
+A: Build the rumour model in a sheet and change one number.
+q One person tells a rumour to 2 new people each hour, and each of those does the same once. How many new people hear it in hour 5? = 32. 2 to the power 5.
+q Why does the rumour model fail in the end? = People run out. Many have already heard it.
+q You think a classmate is arrogant. What else could explain the behaviour? = Shyness, tiredness, a bad day, another custom. Test it with a friendly question.
+4 Circles and waves
+M: Radians: why is a full turn 2 times pi?
+L: A rope around the Earth is made 1 m longer. How high does it lift everywhere?
+S: Interference: two speakers, loud and quiet places.
+W: Read a poem and a proof. What do they share?
+H: Boundaries: write one clear sentence you may need this month.
+A: Look inside a sound file: rate, bits, size.
+q How many radians are in 90 degrees? = Pi ÷ 2, about 1.57.
+q A rope lies tight around the Earth at the equator. You add 1 m. How high above the ground is it now, all around? = About 16 cm. 1 ÷ 2 pi, whatever the size of the ball.
+q Finish the sentence: "I care about you, and ...". = A clear limit, for example "I will not answer messages after ten at night."
+5 Conditional thinking
+M: Bayes with a table of 1,000 people.
+L: Two children, at least one is a girl. What is the chance of two girls?
+S: Screening tests: sensitivity and specificity.
+W: Explain to a worried friend what a positive screening result means.
+H: What would you say to yourself of one year ago?
+A: Simulate two children 10,000 times.
+q A family has two children and at least one is a girl. Chance that both are girls? = 1 in 3, with boys and girls equally likely. GG, GB, BG are left.
+q A disease is in 1 of 1,000 people. The test finds every case and is wrong for 5% of healthy people. You test positive. About what is your chance of being ill? = About 2%. One true case and about 50 false ones.
+q A friend had a positive screening test and is panicking. What helps? = Explain that screening only finds who needs a second test, and offer to be with them.
+6 Research, small and honest
+M: Margin of error: a poll of 1,000 people is good to about 3 points.
+L: Why does trying 20 tests find something by luck?
+S: Pre-register: write the question and the plan before the data.
+W: Read three abstracts and mark question, method, result, limit.
+H: Tell a mentor what you do not understand.
+A: Use a reference manager or a tidy list of sources.
+q A poll of 1,000 shows 51 to 49. Who leads? = Nobody for sure. The margin is about 3 points.
+q You test 20 useless foods for a link with marks, at the 5% level. How many links will you find by luck on average? = One.
+q Why do good researchers publish results that show nothing? = Otherwise only the lucky hits are seen and everybody is misled.
+7 Money with a future
+M: Compound growth: early and small against late and large.
+L: Sunk cost, opportunity cost, risk: an example of each from your life.
+S: Economics of a solar roof: when does it pay back?
+W: Compare two loan offers in plain words.
+H: Talk with your family about money without shame or show.
+A: Track every expense for 30 days, then decide one change.
+q Rule of 72: how long does money need to double at 6% a year? = About 12 years.
+q A credit card charges 3% a month. Is that 36% a year? = More, about 43%, because interest earns interest.
+q "Guaranteed 10% every month." What do you think? = It is almost surely a fraud. Real returns carry risk, and nobody can guarantee that.
+8 Rhetoric and truth
+M: Graph crimes: collect three misleading charts and redraw them.
+L: Steelman, then answer. Do it for a view you dislike.
+S: How does science change its mind? One case in detail.
+W: Write 1,000 words with a claim, sources and a counter-view.
+H: Debate an idea and protect the person.
+A: Ask an AI tool to mark your essay by a rubric. Accept or reject each point with reasons.
+q "Science was wrong before, so this could be wrong too." What is the reply? = Yes, it could. Then show better evidence. Being able to correct itself is its strength.
+q An AI tool praises your essay. What is that worth? = Little. Many tools tend to agree with you. Ask for the three weakest points instead.
+q You win the debate and your friend is hurt. What next? = Thank them for the argument, name one good point of theirs, and check that you are fine.
+9 Systems and feedback
+M: Recursion: each year 10% leave and 50 join. Where does the number settle?
+L: Draw loops: more roads, more cars, more jams?
+S: Homeostasis: how does the body hold sugar and warmth steady?
+W: Explain why a good rule had a bad side effect.
+H: Which loop are you in: bad sleep, bad day, late night?
+A: Find the smallest change that breaks a bad loop.
+q Each year 10% of members leave and 50 join. Where does the club settle? = At 500. Then 50 leave and 50 join.
+q A city pays for each dead rat to end a plague. What may happen? = People may breed rats. Rewards change behaviour in ways you did not plan.
+q Bad sleep, coffee, late night, bad sleep. Where would you cut the loop? = At one easy place, for example no caffeine after lunch, or a fixed waking time.
+10 Algorithms
+M: Sorting 1,000 cards: compare two methods by the number of steps.
+L: Eight coins, one heavier, two weighings.
+S: How does a route finder choose the shortest path?
+W: Describe an algorithm for a kitchen or a hospital queue.
+H: When is fair not the same as efficient?
+A: Write a program that solves one of this year's puzzles by trying everything.
+q Eight coins, one is heavier. How do you find it in two weighings? = Three against three. If one side is heavy, weigh one of it against another. If equal, weigh the last two.
+q You search a sorted list of 1,000 names by halving. How many looks are enough? = 10, because 2 to the power 10 is 1,024.
+q One doctor and five patients. First come first served, or most ill first? = Most ill first saves lives. Say why it can still feel unfair, and explain it to those who wait.
+11 Lead and serve
+M: Plan a project line with tasks that wait for each other. What is the shortest time?
+L: Pre-mortem: it is June and the project failed. Why?
+S: Measure your project's effect. What would have happened without it?
+W: Run a meeting with an agenda and send notes.
+H: Give praise in public and correction in private.
+A: Work openly in a team tool with clear names and dates.
+q Task A takes 3 days, B 2 days, and C 4 days after A. A and B can run together. What is the shortest time? = 7 days. A then C, with B on the side.
+q What is a pre-mortem? = You imagine that the plan has already failed and list the reasons, while you can still fix them.
+q A team member made a costly mistake. What do you say in front of everybody? = Little. Fix the problem together, talk about the cause in private, and own your part.
+12 Direction
+M: Take a mock admission or aptitude paper and study the errors only.
+L: Write the strongest case against your own plan.
+S: Present your research to people who know more than you.
+W: A personal statement: show, do not claim.
+H: Which work makes you forget the time?
+A: List ten small experiments to test a career in one week each.
+q Five machines take 5 minutes for 5 parts. How long do 10 machines take for 20 parts? = 10 minutes. Each machine makes one part in 5 minutes and must make two.
+q You are sure about your plan. How do you test it cheaply? = Talk with three people who do it, try it for a week, and read what those who left it say.
+q Which work makes you forget the time? = Any honest answer. It is a clue, not an order.

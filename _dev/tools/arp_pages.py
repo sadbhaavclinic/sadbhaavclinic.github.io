@@ -36,6 +36,6 @@ NOTE = ('<div class="dr-note" id="arp-note" style="font-size:15px;padding:10px 1
         '<a href="' + PAGE + '">From Autorefraction to Prescription</a>, a practical handbook for turning the autorefractor slip into glasses patients can wear. '
         'Practise with the free <a href="retinoscopy-simulator-practice.html">retinoscopy simulator</a> and the <a href="subjective-refraction-routine.html">step-by-step subjective refraction</a> guide.</div>\n')
 def home(t):
-    if 'id="arp-note"' in t: return t
+    if 'id="arp-note"' in t or 'id="latest-updates"' not in t: return t  # Latest Updates removed 25 Dec 2026
     i = t.index('<div class="dr-note" id="eye-nurse-note"'); return t[:i] + NOTE + t[i:]
 edit('ophthalmology.html', home)

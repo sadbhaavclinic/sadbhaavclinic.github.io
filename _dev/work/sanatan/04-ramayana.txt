@@ -1,0 +1,55 @@
+@slug sanatan-ramayana
+@group itihasa
+@glyph राम
+@name Ramayana || रामायण || રામાયણ
+@sub The journey of Rama, and the question of how to do right when it hurts || राम की यात्रा, और यह प्रश्न कि कठिन समय में भी सही कैसे करें || રામની યાત્રા, અને એ પ્રશ્ન કે કઠિન સમયમાં પણ સાચું કેવી રીતે કરવું
+@lead Maharshi Valmiki's Ramayana is called the Adi Kavya, the first great poem. It tells of a prince who gives up a throne to keep his father's word, a wife who holds on to her dignity in captivity, and friends who build a bridge across the sea. || महर्षि वाल्मीकि की रामायण को आदिकाव्य, यानी पहला महाकाव्य, कहते हैं। इसमें एक राजकुमार है जो पिता का वचन निभाने के लिए सिंहासन छोड़ता है, एक पत्नी जो कैद में भी अपना सम्मान नहीं छोड़ती, और मित्र जो समुद्र पर पुल बनाते हैं। || મહર્ષિ વાલ્મીકિની રામાયણને આદિકાવ્ય, એટલે કે પહેલું મહાકાવ્ય, કહે છે. તેમાં એક રાજકુમાર છે જે પિતાનું વચન પાળવા સિંહાસન છોડે છે, એક પત્ની જે કેદમાં પણ પોતાનું સ્વમાન છોડતી નથી, અને મિત્રો જે સમુદ્ર પર પુલ બાંધે છે.
+@fact Author || रचयिता || રચયિતા :: Maharshi Valmiki || महर्षि वाल्मीकि || મહર્ષિ વાલ્મીકિ
+@fact Size || आकार || કદ :: About 24,000 shlokas in 7 books (kandas) || 7 कांडों में लगभग 24,000 श्लोक || 7 કાંડમાં આશરે 24,000 શ્લોક
+@fact Set in || युग || યુગ :: Treta Yuga || त्रेता युग || ત્રેતા યુગ
+@fact Kind of text || ग्रंथ का प्रकार || ગ્રંથનો પ્રકાર :: Itihasa, "thus it happened" || इतिहास, "ऐसा ही हुआ था" || ઇતિહાસ, "આમ જ થયું હતું"
+# The story in seven books || सात कांडों में कथा || સાત કાંડમાં કથા
+* 1. Bala Kanda || 1. बाल कांड || 1. બાલ કાંડ
+- King Dasharatha of Ayodhya has four sons: Rama, Bharata, Lakshmana and Shatrughna. Young Rama and Lakshmana protect the sage Vishvamitra's yajna. In Mithila, Rama lifts and breaks Shiva's bow and marries Sita. || अयोध्या के राजा दशरथ के चार पुत्र हैं: राम, भरत, लक्ष्मण और शत्रुघ्न। किशोर राम और लक्ष्मण विश्वामित्र के यज्ञ की रक्षा करते हैं। मिथिला में राम शिव-धनुष उठाकर तोड़ते हैं और सीता से विवाह करते हैं। || અયોધ્યાના રાજા દશરથને ચાર પુત્ર છે: રામ, ભરત, લક્ષ્મણ અને શત્રુઘ્ન. કિશોર રામ અને લક્ષ્મણ વિશ્વામિત્રના યજ્ઞની રક્ષા કરે છે. મિથિલામાં રામ શિવધનુષ ઉપાડીને તોડે છે અને સીતા સાથે લગ્ન કરે છે.
+* 2. Ayodhya Kanda || 2. अयोध्या कांड || 2. અયોધ્યા કાંડ
+- On the eve of Rama's crowning, Kaikeyi asks for two old promises: the throne for Bharata and 14 years of exile for Rama. Rama leaves calmly, with Sita and Lakshmana. Bharata refuses the throne and rules in Rama's name, with Rama's sandals on the seat. || राम के राजतिलक से ठीक पहले कैकेयी दो पुराने वरदान माँगती हैं: भरत को राज्य और राम को 14 वर्ष का वनवास। राम शांति से सीता और लक्ष्मण के साथ चले जाते हैं। भरत राज्य ठुकराते हैं और राम की पादुकाएँ सिंहासन पर रखकर उनके नाम से शासन करते हैं। || રામના રાજતિલકની આગલી ઘડીએ કૈકેયી બે જૂનાં વરદાન માગે છે: ભરતને રાજ્ય અને રામને 14 વર્ષનો વનવાસ. રામ શાંતિથી સીતા અને લક્ષ્મણ સાથે નીકળી જાય છે. ભરત રાજ્ય નકારે છે અને રામની પાદુકા સિંહાસન પર મૂકી તેમના નામે શાસન કરે છે.
++ A promise is kept most when it costs the most. || वचन की परीक्षा तब होती है जब वह महँगा पड़े। || વચનની કસોટી ત્યારે થાય જ્યારે તે મોંઘું પડે.
+* 3. Aranya Kanda || 3. अरण्य कांड || 3. અરણ્ય કાંડ
+- Life in the forest among sages. A golden deer draws Rama and then Lakshmana away, and Ravana, disguised as a mendicant, carries Sita to Lanka. The old bird Jatayu dies trying to stop him. || वन में ऋषियों के बीच जीवन। सुनहरा मृग पहले राम को और फिर लक्ष्मण को दूर ले जाता है, और रावण साधु के वेश में सीता को लंका ले जाता है। वृद्ध पक्षी जटायु उसे रोकते हुए प्राण देते हैं। || વનમાં ઋષિઓ વચ્ચે જીવન. સોનેરી મૃગ પહેલાં રામને અને પછી લક્ષ્મણને દૂર લઈ જાય છે, અને રાવણ સાધુના વેશમાં સીતાને લંકા લઈ જાય છે. વૃદ્ધ પક્ષી જટાયુ તેને રોકતાં પ્રાણ આપે છે.
++ Jatayu lost the fight, yet he is honoured, because he tried. || जटायु लड़ाई हार गए, फिर भी पूजनीय हैं, क्योंकि उन्होंने प्रयास किया। || જટાયુ લડાઈ હાર્યા, છતાં પૂજનીય છે, કારણ કે તેમણે પ્રયત્ન કર્યો.
+* 4. Kishkindha Kanda || 4. किष्किंधा कांड || 4. કિષ્કિંધા કાંડ
+- Rama meets Hanuman and becomes the friend of Sugriva. Vali is defeated, and search parties set out in all directions to find Sita. || राम की भेंट हनुमान से होती है और सुग्रीव से मित्रता होती है। वाली पराजित होता है और सीता की खोज में दल चारों दिशाओं में निकलते हैं। || રામ હનુમાનને મળે છે અને સુગ્રીવ સાથે મિત્રતા થાય છે. વાલી પરાજિત થાય છે અને સીતાની શોધમાં ટુકડીઓ ચારે દિશામાં નીકળે છે.
+* 5. Sundara Kanda || 5. सुंदर कांड || 5. સુંદર કાંડ
+- Hanuman leaps over the sea, finds Sita in the Ashoka grove, gives her Rama's ring and burns part of Lanka. Many families read this book for courage in hard times. || हनुमान समुद्र लाँघते हैं, अशोक वाटिका में सीता को खोजते हैं, राम की अँगूठी देते हैं और लंका का भाग जला देते हैं। अनेक परिवार कठिन समय में साहस के लिए यह कांड पढ़ते हैं। || હનુમાન સમુદ્ર ઓળંગે છે, અશોક વાટિકામાં સીતાને શોધે છે, રામની વીંટી આપે છે અને લંકાનો ભાગ બાળે છે. ઘણા પરિવારો કઠિન સમયમાં હિંમત માટે આ કાંડ વાંચે છે.
++ Strength wakes up when someone reminds us of it. || कोई याद दिला दे तो भीतर की शक्ति जाग उठती है। || કોઈ યાદ અપાવે તો અંદરની શક્તિ જાગી ઊઠે છે.
+* 6. Yuddha Kanda || 6. युद्ध कांड || 6. યુદ્ધ કાંડ
+- The vanaras build a bridge to Lanka. Vibhishana leaves his brother Ravana to stand with what is right. Hanuman brings the healing herb for Lakshmana. Ravana falls, Sita passes through fire, and they return to Ayodhya, where Rama is crowned. || वानर लंका तक सेतु बनाते हैं। विभीषण धर्म का साथ देने के लिए भाई रावण को छोड़ते हैं। हनुमान लक्ष्मण के लिए संजीवनी लाते हैं। रावण का वध होता है, सीता अग्निपरीक्षा से गुज़रती हैं, और सब अयोध्या लौटते हैं, जहाँ राम का राजतिलक होता है। || વાનરો લંકા સુધી સેતુ બાંધે છે. વિભીષણ ધર્મનો સાથ આપવા ભાઈ રાવણને છોડે છે. હનુમાન લક્ષ્મણ માટે સંજીવની લાવે છે. રાવણનો વધ થાય છે, સીતા અગ્નિપરીક્ષામાંથી પસાર થાય છે, અને સૌ અયોધ્યા પાછાં ફરે છે, જ્યાં રામનો રાજ્યાભિષેક થાય છે.
+* 7. Uttara Kanda || 7. उत्तर कांड || 7. ઉત્તર કાંડ
+- Because of public talk, Sita is sent away and lives in Valmiki's ashram, where Lava and Kusha are born. They later sing the Ramayana to Rama himself. Sita returns to Mother Earth. Many scholars consider this book a later addition, and readers have long debated its painful questions. || लोगों की बातों के कारण सीता को भेज दिया जाता है। वे वाल्मीकि आश्रम में रहती हैं, जहाँ लव और कुश जन्म लेते हैं। बाद में वे स्वयं राम को रामायण सुनाते हैं। सीता धरती माता में समा जाती हैं। कई विद्वान इस कांड को बाद में जुड़ा मानते हैं, और इसके पीड़ादायक प्रश्नों पर सदियों से चर्चा होती रही है। || લોકોની વાતોને કારણે સીતાને મોકલી દેવાય છે. તે વાલ્મીકિ આશ્રમમાં રહે છે, જ્યાં લવ અને કુશ જન્મે છે. પછી તેઓ સ્વયં રામને રામાયણ સંભળાવે છે. સીતા ધરતી માતામાં સમાઈ જાય છે. ઘણા વિદ્વાનો આ કાંડને પાછળથી ઉમેરાયેલો માને છે, અને તેના પીડાદાયક પ્રશ્નો પર સદીઓથી ચર્ચા થતી આવી છે.
+# People, and what each one teaches || पात्र और उनकी सीख || પાત્રો અને તેમની શીખ
+* Rama || राम || રામ
+- Called Maryada Purushottam, one who stays within right limits even when he has the power to break them. || मर्यादा पुरुषोत्तम कहलाते हैं: शक्ति होने पर भी मर्यादा में रहने वाले। || મર્યાદા પુરુષોત્તમ કહેવાય છે: શક્તિ હોવા છતાં મર્યાદામાં રહેનાર.
+* Sita || सीता || સીતા
+- Chooses the forest over the palace, and in Lanka never gives in to fear or gifts. She stands for quiet strength and self-respect. || महल के बदले वन चुनती हैं, और लंका में न भय के आगे झुकती हैं, न लालच के। वे शांत शक्ति और आत्मसम्मान की मूर्ति हैं। || મહેલને બદલે વન પસંદ કરે છે, અને લંકામાં ન ભય સામે ઝૂકે છે, ન લાલચ સામે. તે શાંત શક્તિ અને સ્વમાનની મૂર્તિ છે.
+* Lakshmana || लक्ष्मण || લક્ષ્મણ
+- Service without counting the cost. His fault is a quick temper, which Rama gently corrects. || बिना हिसाब की सेवा। उनका दोष है जल्दी क्रोध आना, जिसे राम प्रेम से सँभालते हैं। || હિસાબ વિનાની સેવા. તેમનો દોષ ઝટ આવતો ક્રોધ છે, જેને રામ પ્રેમથી વાળે છે.
+* Bharata || भरत || ભરત
+- Could have kept a kingdom without a fight, and gave it back. || बिना लड़े मिला राज्य रख सकते थे, पर लौटा दिया। || લડ્યા વિના મળેલું રાજ્ય રાખી શક્યા હોત, પણ પાછું આપ્યું.
+* Hanuman || हनुमान || હનુમાન
+- Strong, learned and humble at the same time. He takes no credit. || एक साथ बलवान, विद्वान और विनम्र। वे श्रेय नहीं लेते। || એકસાથે બળવાન, વિદ્વાન અને નમ્ર. તે શ્રેય લેતા નથી.
+* Shabari || शबरी || શબરી
+- An old forest woman who waits years for Rama and welcomes him with fruit. In popular tellings she tastes each berry first, and Rama eats them gladly. || वन में रहने वाली वृद्धा, जो वर्षों राम की प्रतीक्षा करती हैं और फलों से स्वागत करती हैं। लोककथाओं में वे हर बेर चखकर देती हैं और राम प्रेम से खाते हैं। || વનમાં રહેતાં વૃદ્ધા, જે વર્ષો સુધી રામની રાહ જુએ છે અને ફળોથી સ્વાગત કરે છે. લોકકથાઓમાં તે દરેક બોર ચાખીને આપે છે અને રામ પ્રેમથી ખાય છે.
++ Love matters more than rank or ritual. || प्रेम पद और विधि से बड़ा है। || પ્રેમ પદ અને વિધિ કરતાં મોટો છે.
+* Ravana || रावण || રાવણ
+- A great scholar, musician and devotee of Shiva, brought down by pride and desire. Learning without self-control is not enough. || महान विद्वान, संगीतज्ञ और शिवभक्त, जिसे अहंकार और वासना ने गिराया। संयम के बिना विद्या काफ़ी नहीं। || મહાન વિદ્વાન, સંગીતજ્ઞ અને શિવભક્ત, જેને અહંકાર અને વાસનાએ પાડ્યો. સંયમ વિના વિદ્યા પૂરતી નથી.
+# Many Ramayanas || अनेक रामायणें || અનેક રામાયણ
+* Ramcharitmanas || रामचरितमानस || રામચરિતમાનસ
+- Goswami Tulsidas began it in Ayodhya in 1574, in Awadhi, so that ordinary people could sing Rama's story. It is the most widely recited version in North India. || गोस्वामी तुलसीदास ने 1574 में अयोध्या में इसे अवधी में लिखना शुरू किया, ताकि सामान्य लोग रामकथा गा सकें। उत्तर भारत में इसका पाठ सबसे अधिक होता है। || ગોસ્વામી તુલસીદાસે 1574માં અયોધ્યામાં અવધી ભાષામાં તેની શરૂઆત કરી, જેથી સામાન્ય લોકો રામકથા ગાઈ શકે. ઉત્તર ભારતમાં તેનો પાઠ સૌથી વધુ થાય છે.
+* Kamba Ramayanam || कंब रामायण || કંબ રામાયણ
+- The great Tamil Ramayana by the poet Kamban, usually dated to around the 12th century. || कवि कंबन की महान तमिल रामायण, जो प्रायः 12वीं सदी के आसपास की मानी जाती है। || કવિ કંબનની મહાન તમિલ રામાયણ, જે સામાન્ય રીતે 12મી સદીની આસપાસની મનાય છે.
+* Others || अन्य || અન્ય
+- Krittibasi Ramayan (Bengali), Adhyatma Ramayana (Sanskrit, with a Vedanta view), Giridhar Ramayan (Gujarati), Ezhuthachan's version (Malayalam), and living traditions in Thailand, Indonesia and Cambodia. Details differ from one to another. || कृत्तिवासी रामायण (बांग्ला), अध्यात्म रामायण (संस्कृत, वेदांत दृष्टि से), गिरधर रामायण (गुजराती), एषुत्तच्छन की रचना (मलयालम), और थाईलैंड, इंडोनेशिया तथा कंबोडिया की जीवित परंपराएँ। इनके विवरणों में अंतर है। || કૃત્તિવાસી રામાયણ (બંગાળી), અધ્યાત્મ રામાયણ (સંસ્કૃત, વેદાંત દૃષ્ટિએ), ગિરધર રામાયણ (ગુજરાતી), એળુત્તચ્છનની રચના (મલયાલમ), અને થાઇલેન્ડ, ઇન્ડોનેશિયા તથા કંબોડિયાની જીવંત પરંપરાઓ. તેમની વિગતોમાં ફરક છે.
+# Good to know || जानने योग्य || જાણવા જેવું
+* Not in Valmiki, but well loved || वाल्मीकि में नहीं, पर लोकप्रिय || વાલ્મીકિમાં નથી, પણ લોકપ્રિય
+- The Lakshmana Rekha (the line Sita must not cross) and Shabari tasting the berries are not in Valmiki's text. They come from later tellings. || लक्ष्मण रेखा और शबरी के जूठे बेर वाल्मीकि रामायण में नहीं हैं। ये बाद की कथाओं से आए हैं। || લક્ષ્મણ રેખા અને શબરીનાં એંઠાં બોર વાલ્મીકિ રામાયણમાં નથી. તે પછીની કથાઓમાંથી આવ્યાં છે.
+@src Valmiki Ramayana, text and translation, IIT Kanpur | https://valmiki.iitk.ac.in/about

@@ -1,0 +1,71 @@
+/* Sanatan Gyan Corner (Dec 2026). Loaded only by sanatan-*.html. Built pages: _dev/tools/build_sanatan.py */
+/* language switch: html[data-sl] is set by a small script in the page head; English when there is no script */
+html:not([data-sl=hi]):not([data-sl=gu]) .l-hi,html:not([data-sl=hi]):not([data-sl=gu]) .l-gu,
+html[data-sl=hi] .l-en,html[data-sl=hi] .l-gu,html[data-sl=gu] .l-en,html[data-sl=gu] .l-hi{display:none!important}
+.l-hi{font-family:Roboto,"Noto Sans Devanagari","Kohinoor Devanagari","Nirmala UI",Mangal,sans-serif}
+.l-gu{font-family:Roboto,"Noto Sans Gujarati","Kohinoor Gujarati","Gujarati Sangam MN","Nirmala UI",Shruti,sans-serif}
+.sg{--g:#9B2226;--s:#FBF1E6;color:#2E1A14;font-size:17px;line-height:1.7}
+.sg h2{font-size:clamp(23px,2.6vw,30px);line-height:1.35;font-weight:700;margin:44px 0 14px;color:#2E1A14;scroll-margin-top:130px}
+.sg h3{font-size:19px;line-height:1.45;font-weight:600;margin:0 0 6px;color:#2E1A14}
+.sg .lead{font-size:20px;font-weight:400;line-height:1.7;max-width:70ch}
+.sg p{line-height:1.7}
+body.theme-clinic.refresh .sg-hero .overlay{background:linear-gradient(95deg,rgba(52,16,14,.9) 0%,rgba(82,24,20,.7) 45%,rgba(82,24,20,0) 75%)!important}
+.sg-hero h1,.sg-hero h2.h3{line-height:1.4!important}
+/* switch bar */
+.sg-bar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #EAD9C6;padding:8px 0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+.sg-bar a{color:#7A1C1F;font-weight:500}
+.sg-lang{display:inline-flex;border:1.5px solid #9B2226;border-radius:999px;overflow:hidden}
+.sg-lang button{border:0;background:#fff;color:#7A1C1F;font-size:16px;font-weight:600;padding:8px 17px;min-height:44px;cursor:pointer}
+.sg-lang button+button{border-left:1.5px solid #9B2226}
+.sg-lang button[aria-pressed=true]{background:#9B2226;color:#fff}
+.sg-lang button:focus-visible{outline:3px solid #E89B1C;outline-offset:-3px}
+/* facts */
+.sg-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0 28px;margin:22px 0;padding:0;border-top:2px solid var(--g)}
+.sg-facts div{padding:12px 0;border-bottom:1px solid #EAD9C6}
+.sg-facts dt{font-size:14.5px;font-weight:500;color:#6E554A}
+.sg-facts dd{margin:0;font-weight:500}
+.sg-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.sg-jump a{border-radius:999px;background:var(--s);color:#2E1A14;padding:7px 15px;font-size:15.5px;font-weight:500;text-decoration:none!important}
+.sg-jump a:hover,.sg-jump a:focus{outline:2px solid var(--g)}
+/* entries */
+.sg-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:16px;align-items:start}
+.sg-item{background:#fff;border:1px solid #EAD9C6;border-radius:12px;padding:18px 20px;scroll-margin-top:130px}
+.sg-item:target{border-color:var(--g);box-shadow:0 0 0 2px var(--g)}
+.sg-item p{margin:0 0 8px}.sg-item>:last-child{margin-bottom:0}
+.sg-item h3{color:var(--g)}
+.sg-verse{background:var(--s);border-radius:10px;padding:12px 16px;margin:4px 0 10px!important;font-family:"Noto Serif Devanagari","Kohinoor Devanagari","Noto Sans Devanagari","Nirmala UI",Mangal,serif;font-size:19px;line-height:1.8!important;color:#4A1512}
+.sg-verse .l-gu{font-family:"Noto Serif Gujarati","Kohinoor Gujarati","Noto Sans Gujarati","Nirmala UI",Shruti,serif}
+.sg-verse small{display:block;font-family:Roboto,sans-serif;font-style:italic;font-size:15.5px;line-height:1.6;color:#6E554A}
+.sg-key{font-weight:600}
+.sg-key:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#E89B1C;margin-right:10px;vertical-align:2px}
+.sg-note{background:#EEF4EF;border-radius:10px;padding:10px 14px;font-size:16px;line-height:1.6!important}
+.sg-more{font-weight:600;color:var(--g)}
+.sg-src{font-size:15.5px}
+.sg-care{background:var(--s);border-radius:12px;padding:18px 22px;margin:36px 0 0}
+.sg-care p{margin:0 0 8px}.sg-care p:last-child{margin:0}
+.sg-pn{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin:28px 0 0}
+.sg-pn a{border:1.5px solid #9B2226;border-radius:10px;padding:10px 16px;color:#7A1C1F;font-weight:500;text-decoration:none!important}
+.sg-pn a:hover{background:#FBF1E6}
+/* hub */
+.sg-find{margin:22px 0 4px;max-width:640px}
+.sg-find label{font-weight:600;display:block;margin:0 0 6px}
+.sg-find input{width:100%;border:1.5px solid #B08D74;border-radius:10px;padding:12px 14px;font-size:17px;color:#2E1A14;background:#fff}
+.sg-find input:focus{outline:3px solid #E89B1C;outline-offset:1px}
+.sg-hits{list-style:none;margin:8px 0 0;padding:0}
+.sg-hits a{display:block;padding:9px 12px;border-bottom:1px solid #EAD9C6;color:#7A1C1F;font-weight:500}
+.sg-hits small{color:#6E554A;font-weight:400;margin-left:8px}
+.sg-group{border-left:6px solid var(--g);padding:2px 0 2px 20px;margin:0 0 34px}
+.sg-group h3.sg-gh{font-size:23px;color:var(--g)}
+.sg-group>p{max-width:72ch;margin:0 0 14px}
+.sg-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.sg-card{display:grid;grid-template-columns:62px 1fr;gap:14px;align-items:start;background:var(--s);border:2px solid transparent;border-radius:12px;padding:16px;color:#2E1A14!important;text-decoration:none!important}
+.sg-card:hover,.sg-card:focus{border-color:var(--g)}
+.sg-card b{display:block;font-size:18px;line-height:1.4}
+.sg-card span span,.sg-card em{font-style:normal;font-size:15.5px;line-height:1.55;display:block;color:#4C362D}
+.sg-gly{width:62px;height:62px;border-radius:50%;background:var(--g);color:#fff!important;display:flex!important;align-items:center;justify-content:center;font-family:"Noto Serif Devanagari","Kohinoor Devanagari","Noto Sans Devanagari","Nirmala UI",Mangal,serif;font-size:19px!important;font-weight:600;line-height:1!important}
+.sg-paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.sg-paths ol{margin:0;padding-left:22px}
+@media (max-width:575px){.sg{font-size:16.5px}.sg-item{padding:16px}.sg-bar{justify-content:center}.sg-group{padding-left:14px}.sg-lang button{padding:8px 15px}}
+@media print{.sg-bar,.sg-jump,.sg-pn,.sg-find,.ftco-footer,.wrap,#ftco-navbar{display:none!important}.sg-list{display:block}.sg-item{break-inside:avoid;margin:0 0 10px}}
+.sg-hero h2.h3{max-width:23em}
+@media (max-width:767px){body.theme-clinic.refresh .sg-hero .overlay{background:linear-gradient(100deg,rgba(52,16,14,.92),rgba(82,24,20,.62))!important}}

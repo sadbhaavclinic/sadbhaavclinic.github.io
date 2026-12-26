@@ -1,0 +1,46 @@
+@slug sanatan-six-darshanas
+@group darshana
+@glyph षट्
+@name The Six Darshanas || षड्दर्शन || ષડ્દર્શન
+@sub Six ways of looking at reality, and the art of honest debate || सत्य को देखने की छह दृष्टियाँ, और ईमानदार विचार-विमर्श की कला || સત્યને જોવાની છ દૃષ્ટિ, અને પ્રામાણિક ચર્ચાની કળા
+@lead Darshana means "seeing". These six schools accept the Vedas, yet they argue with each other about God, matter and proof. They are usually studied in three pairs. || दर्शन का अर्थ है "देखना"। ये छह शास्त्र वेद को मानते हैं, फिर भी ईश्वर, प्रकृति और प्रमाण पर आपस में तर्क करते हैं। इन्हें प्रायः तीन जोड़ियों में पढ़ा जाता है। || દર્શન એટલે "જોવું". આ છ શાસ્ત્રો વેદને માને છે, છતાં ઈશ્વર, પ્રકૃતિ અને પ્રમાણ વિશે એકબીજા સાથે તર્ક કરે છે. તેમને સામાન્ય રીતે ત્રણ જોડીમાં ભણાય છે.
+@fact Pairs || जोड़ियाँ || જોડીઓ :: Nyaya-Vaisheshika, Sankhya-Yoga, Mimamsa-Vedanta || न्याय-वैशेषिक, सांख्य-योग, मीमांसा-वेदांत || ન્યાય-વૈશેષિક, સાંખ્ય-યોગ, મીમાંસા-વેદાંત
+@fact Written as || शैली || શૈલી :: Sutras: very short lines to be explained by a teacher || सूत्र: बहुत छोटे वाक्य, जिन्हें गुरु समझाते हैं || સૂત્ર: ખૂબ ટૂંકાં વાક્ય, જે ગુરુ સમજાવે છે
+# The six schools || छह दर्शन || છ દર્શન
+* Nyaya (Gautama) || न्याय (गौतम) || ન્યાય (ગૌતમ)
+- The school of logic. It accepts four ways of knowing: seeing, inference, comparison and trusted testimony, and gives rules for a fair debate. || तर्क का शास्त्र। ज्ञान के चार साधन मानता है: प्रत्यक्ष, अनुमान, उपमान और शब्द, और निष्पक्ष वाद के नियम देता है। || તર્કનું શાસ્ત્ર. જ્ઞાનનાં ચાર સાધન માને છે: પ્રત્યક્ષ, અનુમાન, ઉપમાન અને શબ્દ, અને નિષ્પક્ષ ચર્ચાના નિયમો આપે છે.
++ Ask "how do you know?" before you believe. || मानने से पहले पूछो, "यह कैसे पता?" || માનતા પહેલાં પૂછો, "આ કેવી રીતે ખબર?"
+* Vaisheshika (Kanada) || वैशेषिक (कणाद) || વૈશેષિક (કણાદ)
+- The school of categories. It sorts everything that exists into classes such as substance, quality and motion, and says matter is made of tiny indivisible paramanus. This was philosophy, not modern atomic physics. || पदार्थों का शास्त्र। हर वस्तु को द्रव्य, गुण, कर्म आदि वर्गों में बाँटता है और कहता है कि पदार्थ अविभाज्य परमाणुओं से बना है। यह दर्शन था, आधुनिक परमाणु भौतिकी नहीं। || પદાર્થોનું શાસ્ત્ર. દરેક વસ્તુને દ્રવ્ય, ગુણ, કર્મ વગેરે વર્ગોમાં વહેંચે છે અને કહે છે કે પદાર્થ અવિભાજ્ય પરમાણુઓથી બનેલો છે. આ તત્ત્વજ્ઞાન હતું, આધુનિક પરમાણુ ભૌતિકશાસ્ત્ર નહીં.
+* Sankhya (Kapila) || सांख्य (कपिल) || સાંખ્ય (કપિલ)
+- Two realities: Purusha, the silent witness, and Prakriti, nature with three gunas, which unfolds into 24 principles including mind and senses. Suffering ends when we stop confusing the two. || दो तत्त्व: पुरुष, जो मौन साक्षी है, और प्रकृति, तीन गुणों वाली, जो मन और इंद्रियों सहित 24 तत्त्वों में प्रकट होती है। दोनों का भेद जान लेने पर दुख मिटता है। || બે તત્ત્વ: પુરુષ, જે મૌન સાક્ષી છે, અને પ્રકૃતિ, ત્રણ ગુણવાળી, જે મન અને ઇન્દ્રિયો સહિત 24 તત્ત્વોમાં પ્રગટ થાય છે. બંનેનો ભેદ સમજાય ત્યારે દુઃખ મટે છે.
+* Yoga (Patanjali) || योग (पतंजलि) || યોગ (પતંજલિ)
+- The practical partner of Sankhya. The Yoga Sutras have 195 or 196 short lines in four chapters. Yoga here is much more than posture. || सांख्य का व्यावहारिक साथी। योगसूत्र के चार पादों में 195 या 196 सूत्र हैं। यहाँ योग आसन से कहीं अधिक है। || સાંખ્યનો વ્યવહારુ સાથી. યોગસૂત્રના ચાર પાદમાં 195 કે 196 સૂત્ર છે. અહીં યોગ આસન કરતાં ઘણો વધારે છે.
+% योगश्चित्तवृत्तिनिरोधः
++ Yoga is the quieting of the movements of the mind. || चित्त की वृत्तियों का शांत होना ही योग है। || ચિત્તની વૃત્તિઓનું શાંત થવું એ જ યોગ છે.
+* Purva Mimamsa (Jaimini) || पूर्व मीमांसा (जैमिनि) || પૂર્વ મીમાંસા (જૈમિનિ)
+- The careful reading of the earlier, action part of the Veda. Its rules for interpreting a text have been used by Indian courts on Hindu law. || वेद के पूर्व, यानी कर्मकांड भाग का सूक्ष्म अध्ययन। पाठ की व्याख्या के इसके नियम हिंदू विधि में भारतीय अदालतों ने भी प्रयोग किए हैं। || વેદના પૂર્વ, એટલે કે કર્મકાંડ ભાગનો સૂક્ષ્મ અભ્યાસ. પાઠનો અર્થ કાઢવાના તેના નિયમો હિંદુ કાયદામાં ભારતીય અદાલતોએ પણ વાપર્યા છે.
+* Vedanta or Uttara Mimamsa (Badarayana) || वेदांत या उत्तर मीमांसा (बादरायण) || વેદાંત કે ઉત્તર મીમાંસા (બાદરાયણ)
+- The study of the later, knowledge part of the Veda. It became the most influential school and has its own page here. || वेद के उत्तर, यानी ज्ञान भाग का अध्ययन। यह सबसे प्रभावशाली दर्शन बना और इसका यहाँ अलग पेज है। || વેદના ઉત્તર, એટલે કે જ્ઞાન ભાગનો અભ્યાસ. તે સૌથી પ્રભાવશાળી દર્શન બન્યું અને તેનું અહીં અલગ પેજ છે.
+@link sanatan-vedanta
+# The eight limbs of Patanjali's yoga || पतंजलि योग के आठ अंग || પતંજલિ યોગનાં આઠ અંગ
+* 1. Yama || 1. यम || 1. યમ
+- How we treat others: non-violence, truth, not stealing, self-control, not hoarding. || दूसरों के प्रति आचरण: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह। || બીજા પ્રત્યે આચરણ: અહિંસા, સત્ય, અસ્તેય, બ્રહ્મચર્ય, અપરિગ્રહ.
+* 2. Niyama || 2. नियम || 2. નિયમ
+- How we treat ourselves: cleanliness, contentment, discipline, self-study, surrender to God. || अपने प्रति आचरण: शौच, संतोष, तप, स्वाध्याय, ईश्वर-प्रणिधान। || પોતાના પ્રત્યે આચરણ: શૌચ, સંતોષ, તપ, સ્વાધ્યાય, ઈશ્વર-પ્રણિધાન.
+* 3. Asana || 3. आसन || 3. આસન
+- A posture that is steady and comfortable. || ऐसी मुद्रा जो स्थिर और सुखद हो। || એવી મુદ્રા જે સ્થિર અને સુખદ હોય.
+* 4. Pranayama || 4. प्राणायाम || 4. પ્રાણાયામ
+- Regulating the breath. || श्वास का नियमन। || શ્વાસનું નિયમન.
+* 5. Pratyahara || 5. प्रत्याहार || 5. પ્રત્યાહાર
+- Drawing the senses inward, like putting the phone away for the mind. || इंद्रियों को भीतर मोड़ना, जैसे मन के लिए फ़ोन दूर रख देना। || ઇન્દ્રિયોને અંદર વાળવી, જાણે મન માટે ફોન દૂર મૂકી દેવો.
+* 6. Dharana || 6. धारणा || 6. ધારણા
+- Holding attention on one point. || ध्यान को एक बिंदु पर टिकाना। || ધ્યાનને એક બિંદુ પર ટકાવવું.
+* 7. Dhyana || 7. ध्यान || 7. ધ્યાન
+- Attention that flows without a break. || बिना टूटे बहता हुआ ध्यान। || તૂટ્યા વિના વહેતું ધ્યાન.
+* 8. Samadhi || 8. समाधि || 8. સમાધિ
+- Complete absorption, where the sense of "I am meditating" falls away. || पूर्ण तल्लीनता, जहाँ "मैं ध्यान कर रहा हूँ" का भाव भी छूट जाता है। || પૂર્ણ તલ્લીનતા, જ્યાં "હું ધ્યાન કરું છું" એ ભાવ પણ છૂટી જાય છે.
+# Other Indian schools || अन्य भारतीय दर्शन || અન્ય ભારતીય દર્શન
+* Jain, Bauddha and Charvaka || जैन, बौद्ध और चार्वाक || જૈન, બૌદ્ધ અને ચાર્વાક
+- These do not accept the authority of the Vedas and are called nastika in this sense. Jain and Buddhist traditions are great paths in their own right. Charvaka accepted only what can be seen. The six schools grew sharper by debating with them. || ये वेद को प्रमाण नहीं मानते, इसी अर्थ में नास्तिक कहलाते हैं। जैन और बौद्ध अपने आप में महान परंपराएँ हैं। चार्वाक केवल प्रत्यक्ष को मानता था। इनसे वाद करके छहों दर्शन और निखरे। || આ વેદને પ્રમાણ માનતાં નથી, એ અર્થમાં નાસ્તિક કહેવાય છે. જૈન અને બૌદ્ધ પોતાની રીતે મહાન પરંપરાઓ છે. ચાર્વાક માત્ર પ્રત્યક્ષને માનતો. તેમની સાથે ચર્ચા કરીને છયે દર્શન વધુ નિખર્યાં.
+@src Internet Encyclopedia of Philosophy: Hindu philosophy | https://iep.utm.edu/hindu-ph

@@ -1,0 +1,49 @@
+@slug sanatan-core-ideas
+@group living
+@glyph धर्म
+@name Core Ideas of Sanatan Dharma || सनातन धर्म के मूल विचार || સનાતન ધર્મના મૂળ વિચાર
+@sub Dharma, karma, moksha and other words, in plain language || धर्म, कर्म, मोक्ष और अन्य शब्द, सरल भाषा में || ધર્મ, કર્મ, મોક્ષ અને બીજા શબ્દો, સરળ ભાષામાં
+@lead Sanatan means eternal. There is no single founder, no single book and no single compulsory creed. These shared ideas hold the many paths together. || सनातन का अर्थ है शाश्वत। इसका कोई एक संस्थापक, एक ग्रंथ या एक अनिवार्य मत नहीं है। ये साझा विचार अनेक मार्गों को जोड़ते हैं। || સનાતન એટલે શાશ્વત. તેનો કોઈ એક સ્થાપક, એક ગ્રંથ કે એક ફરજિયાત મત નથી. આ સહિયારા વિચારો અનેક માર્ગોને જોડે છે.
+@fact In one line || एक वाक्य में || એક વાક્યમાં :: Live rightly, act without greed, know yourself, and see the same self in all || सही जियो, लोभ बिना कर्म करो, स्वयं को जानो, और सबमें वही आत्मा देखो || સાચું જીવો, લોભ વિના કર્મ કરો, પોતાને જાણો, અને સૌમાં એ જ આત્મા જુઓ
+# The big five || पाँच बड़े विचार || પાંચ મોટા વિચાર
+* Dharma || धर्म || ધર્મ
+- From a root meaning "to hold". It is what holds a person and society together: duty, justice and right conduct. The dharma of a doctor, a parent and a student differ, but truth and non-violence are for all. || "धारण करना" अर्थ वाली धातु से। जो मनुष्य और समाज को धारण करे: कर्तव्य, न्याय और सदाचार। डॉक्टर, माता-पिता और विद्यार्थी का धर्म अलग है, पर सत्य और अहिंसा सबके लिए हैं। || "ધારણ કરવું" અર્થવાળા ધાતુ પરથી. જે માણસ અને સમાજને ધારણ કરે: કર્તવ્ય, ન્યાય અને સદાચાર. ડૉક્ટર, માતા-પિતા અને વિદ્યાર્થીનો ધર્મ જુદો છે, પણ સત્ય અને અહિંસા સૌ માટે છે.
+% धर्मो रक्षति रक्षितः
++ Protect dharma and it protects you. || धर्म की रक्षा करो, वह तुम्हारी रक्षा करेगा। || ધર્મની રક્ષા કરો, તે તમારી રક્ષા કરશે.
+* Karma || कर्म || કર્મ
+- Every action leaves a result. Three kinds: sanchita (the store), prarabdha (what has begun to give fruit) and what we are doing now, which is in our hands. || हर कर्म का फल होता है। तीन प्रकार: संचित (जमा), प्रारब्ध (जो फल देने लगा) और वर्तमान कर्म, जो हमारे हाथ में है। || દરેક કર્મનું ફળ હોય છે. ત્રણ પ્રકાર: સંચિત (જમા), પ્રારબ્ધ (જે ફળ આપવા લાગ્યું) અને વર્તમાન કર્મ, જે આપણા હાથમાં છે.
+> Karma is not a reason to blame people who are ill or poor. Seeing suffering, our own karma is to help. || कर्म का विचार बीमार या निर्धन को दोष देने के लिए नहीं है। दुख देखकर हमारा कर्म है सहायता करना। || કર્મનો વિચાર બીમાર કે ગરીબને દોષ આપવા માટે નથી. દુઃખ જોઈને આપણું કર્મ છે મદદ કરવી.
+* Punarjanma || पुनर्जन्म || પુનર્જન્મ
+- The self takes one body after another until it knows its true nature. The cycle is called samsara. || आत्मा तब तक एक के बाद एक शरीर लेती है जब तक अपना सच्चा स्वरूप न जान ले। इस चक्र को संसार कहते हैं। || આત્મા ત્યાં સુધી એક પછી એક શરીર લે છે જ્યાં સુધી પોતાનું સાચું સ્વરૂપ ન જાણે. આ ચક્રને સંસાર કહે છે.
+* Moksha || मोक्ष || મોક્ષ
+- Freedom from that cycle, and from fear and ignorance. Schools describe it differently: oneness with Brahman, or eternal life near God. || उस चक्र से, और भय तथा अज्ञान से मुक्ति। संप्रदाय इसे अलग-अलग बताते हैं: ब्रह्म से एकता, या ईश्वर के निकट नित्य वास। || એ ચક્રમાંથી, અને ભય તથા અજ્ઞાનમાંથી મુક્તિ. સંપ્રદાયો તેને જુદી રીતે વર્ણવે છે: બ્રહ્મ સાથે એકતા, કે ઈશ્વરની નજીક નિત્ય વાસ.
+* Ahimsa || अहिंसा || અહિંસા
+- Not harming in thought, word or deed. The Mahabharata calls it the highest dharma. || मन, वचन और कर्म से किसी को कष्ट न देना। महाभारत इसे परम धर्म कहता है। || મન, વચન અને કર્મથી કોઈને દુઃખ ન આપવું. મહાભારત તેને પરમ ધર્મ કહે છે.
+% अहिंसा परमो धर्मः
+# Four aims and four stages of life || चार पुरुषार्थ और चार आश्रम || ચાર પુરુષાર્થ અને ચાર આશ્રમ
+* Four aims (purushartha) || चार पुरुषार्थ || ચાર પુરુષાર્થ
+- Dharma (right living), artha (means and money), kama (joy and desire), moksha (freedom). Money and joy are welcome, as long as dharma guides them. || धर्म (सदाचार), अर्थ (साधन और धन), काम (आनंद और इच्छा), मोक्ष (मुक्ति)। धन और आनंद का स्वागत है, जब तक धर्म उन्हें दिशा दे। || ધર્મ (સદાચાર), અર્થ (સાધન અને ધન), કામ (આનંદ અને ઇચ્છા), મોક્ષ (મુક્તિ). ધન અને આનંદ આવકાર્ય છે, જ્યાં સુધી ધર્મ તેમને દિશા આપે.
+* Four stages (ashrama) || चार आश्रम || ચાર આશ્રમ
+- Brahmacharya (learning), grihastha (family and work), vanaprastha (stepping back, guiding others), sannyasa (letting go). || ब्रह्मचर्य (शिक्षा), गृहस्थ (परिवार और काम), वानप्रस्थ (पीछे हटकर मार्गदर्शन), संन्यास (त्याग)। || બ્રહ્મચર્ય (શિક્ષણ), ગૃહસ્થ (પરિવાર અને કામ), વાનપ્રસ્થ (પાછળ હટીને માર્ગદર્શન), સંન્યાસ (ત્યાગ).
+* Varna || वर्ण || વર્ણ
+- Four social functions: teaching, protecting, trading and serving. The Gita (4.13) links them to qualities and work. In practice this hardened into caste by birth and caused deep injustice, which saints and reformers opposed. Untouchability is abolished and is an offence under Indian law. || चार सामाजिक कार्य: शिक्षा, रक्षा, व्यापार और सेवा। गीता (4.13) इन्हें गुण और कर्म से जोड़ती है। व्यवहार में यह जन्म आधारित जाति बन गया और गहरा अन्याय हुआ, जिसका संतों और सुधारकों ने विरोध किया। अस्पृश्यता समाप्त की जा चुकी है और भारतीय कानून में अपराध है। || ચાર સામાજિક કાર્ય: શિક્ષણ, રક્ષણ, વેપાર અને સેવા. ગીતા (4.13) તેને ગુણ અને કર્મ સાથે જોડે છે. વ્યવહારમાં તે જન્મ આધારિત જ્ઞાતિ બની ગયું અને ઊંડો અન્યાય થયો, જેનો સંતો અને સુધારકોએ વિરોધ કર્યો. અસ્પૃશ્યતા નાબૂદ થઈ ચૂકી છે અને ભારતીય કાયદામાં ગુનો છે.
+* Three debts (rina) || तीन ऋण || ત્રણ ઋણ
+- To the gods (nature), to the sages (teachers) and to the ancestors (parents). We repay them by caring, learning and raising the next generation well. || देव ऋण (प्रकृति), ऋषि ऋण (गुरुजन) और पितृ ऋण (माता-पिता)। इन्हें देखभाल, अध्ययन और अगली पीढ़ी को अच्छा बनाकर चुकाते हैं। || દેવ ઋણ (પ્રકૃતિ), ઋષિ ઋણ (ગુરુજનો) અને પિતૃ ઋણ (માતા-પિતા). તે સંભાળ, અભ્યાસ અને આગલી પેઢીને સારી ઘડીને ચૂકવાય છે.
+# Understanding a person || मनुष्य को समझना || માણસને સમજવું
+* Three gunas || तीन गुण || ત્રણ ગુણ
+- Sattva (clear and calm), rajas (active and restless), tamas (heavy and dull). Food, sleep, company and habits shift the balance. || सत्त्व (शांत और निर्मल), रजस् (सक्रिय और चंचल), तमस् (भारी और जड़)। भोजन, नींद, संगति और आदतें संतुलन बदलती हैं। || સત્ત્વ (શાંત અને નિર્મળ), રજસ્ (સક્રિય અને ચંચળ), તમસ્ (ભારે અને જડ). ભોજન, ઊંઘ, સંગત અને ટેવો સંતુલન બદલે છે.
+* Five elements || पंचमहाभूत || પંચમહાભૂત
+- Earth, water, fire, air and space make up the body and the world alike. || पृथ्वी, जल, अग्नि, वायु और आकाश से शरीर और जगत दोनों बने हैं। || પૃથ્વી, જળ, અગ્નિ, વાયુ અને આકાશથી શરીર અને જગત બંને બનેલાં છે.
+* Four paths (yoga) || चार मार्ग (योग) || ચાર માર્ગ (યોગ)
+- Karma for the active, bhakti for the loving, jnana for the questioning, raja yoga for the meditative. Most of us mix them. || कर्मशील के लिए कर्म, प्रेमी के लिए भक्ति, जिज्ञासु के लिए ज्ञान, ध्यानी के लिए राजयोग। हममें से अधिकतर इन्हें मिलाकर चलते हैं। || કર્મશીલ માટે કર્મ, પ્રેમાળ માટે ભક્તિ, જિજ્ઞાસુ માટે જ્ઞાન, ધ્યાની માટે રાજયોગ. આપણામાંના મોટા ભાગના તેમને ભેગા કરીને ચાલે છે.
+* Six inner enemies || छह भीतरी शत्रु || છ અંદરના શત્રુ
+- Desire, anger, greed, delusion, pride and envy. || काम, क्रोध, लोभ, मोह, मद और मत्सर। || કામ, ક્રોધ, લોભ, મોહ, મદ અને મત્સર.
+# Time and the universe || काल और ब्रह्मांड || કાળ અને બ્રહ્માંડ
+* Four yugas || चार युग || ચાર યુગ
+- Satya, Treta, Dvapara and Kali, of 1,728,000, 1,296,000, 864,000 and 432,000 years. Together, 4,320,000 years make one mahayuga. These are traditional figures. || सत्य, त्रेता, द्वापर और कलि: 17,28,000, 12,96,000, 8,64,000 और 4,32,000 वर्ष। मिलकर 43,20,000 वर्ष का एक महायुग। ये पारंपरिक संख्याएँ हैं। || સત્ય, ત્રેતા, દ્વાપર અને કળિ: 17,28,000, 12,96,000, 8,64,000 અને 4,32,000 વર્ષ. મળીને 43,20,000 વર્ષનો એક મહાયુગ. આ પરંપરાગત આંકડા છે.
+* A day of Brahma || ब्रह्मा का एक दिन || બ્રહ્માનો એક દિવસ
+- One thousand mahayugas, called a kalpa: 4.32 billion years. The universe is seen as breathing out and in, again and again. || एक हज़ार महायुग, यानी एक कल्प: 4.32 अरब वर्ष। सृष्टि बार-बार प्रकट और लीन होती है। || એક હજાર મહાયુગ, એટલે કે એક કલ્પ: 4.32 અબજ વર્ષ. સૃષ્ટિ વારંવાર પ્રગટ અને લીન થાય છે.
+# Good to know || जानने योग्य || જાણવા જેવું
+* "33 crore gods"? || "33 करोड़ देवता"? || "33 કરોડ દેવતા"?
+- The Vedic number is 33: 8 Vasus, 11 Rudras, 12 Adityas, and two more. The word koti means both "kind" and "crore", which many give as the source of the 33 crore figure. Asked how many gods there really are, Yajnavalkya counts down from 3,306 to one. || वैदिक संख्या 33 है: 8 वसु, 11 रुद्र, 12 आदित्य और दो अन्य। कोटि का अर्थ "प्रकार" भी है और "करोड़" भी; अनेक लोग 33 करोड़ का कारण यही बताते हैं। वास्तव में कितने देव हैं, यह पूछने पर याज्ञवल्क्य 3,306 से घटाते हुए एक पर आते हैं। || વૈદિક સંખ્યા 33 છે: 8 વસુ, 11 રુદ્ર, 12 આદિત્ય અને બીજા બે. કોટિનો અર્થ "પ્રકાર" પણ છે અને "કરોડ" પણ; ઘણા લોકો 33 કરોડનું કારણ આ જ કહે છે. ખરેખર કેટલા દેવ છે એમ પૂછતાં યાજ્ઞવલ્ક્ય 3,306થી ઘટાડતાં એક પર આવે છે.
+@src Internet Encyclopedia of Philosophy: Hindu philosophy | https://iep.utm.edu/hindu-ph

@@ -1029,3 +1029,62 @@ Original baseline: owner's upload "sad-website-copy-12" of 23 Nov 2026 (695 page
 - Blog: css/section-themes.css only. Poppins headings (was Georgia), body weight 400 (was 300), darker muted text, "#1 Bestseller" badge text dark on yellow (.okat-best).
 - Also re-delivered css/protocols.css and js/rhexis3d.js (with their _dev sources) from the 21 Dec FINAL-combined zip: the 23 Dec zip said it replaced that zip but left these out.
 - Final full-site zip (2026-12-23): 18 Dec full site + 21 Dec + 23 Dec updates + this item, in one package; section-themes.css tag bumped to 20261223 on all pages.
+
+## 204. Residency Essentials: hub, 3 new topic pages, 11 deeper pages, 18 drawings (2026-12-25)
+- NEW residency-essentials.html, cataract-diagnosis-grading-work-up.html, dry-eye-diagnosis-management-residents.html, age-related-macular-degeneration-diagnosis-staging.html.
+- DEEPER: slit lamp, indirect, OCT, fields, FFA, B-scan, microbialkeratitis, POAG, DR, RD, uveitis: drawings, step lists, differentials, "Write it like this" notes, quizzes, sources.
+- images/essentials/: 18 original SVG drawings. Menu line "Residency Essentials" on 960 blog pages; links from for-pg-residents, start-here, first-six-months.
+- Search index, sitemap, dashboard, flip cards, question bank and Anki decks rebuilt.
+- Owner to review the clinical text.
+
+## 205. Everyday topics that were thin: 8 new pages, 13 deeper pages, 22 drawings (2026-12-25)
+- Owner asked to look for other simple things missing in the way the residency essentials were.
+- NEW: blepharitis-meibomian-gland-dysfunction, conjunctivitis-bacterial-viral-chlamydial-allergic, marginal-keratitis-phlycten-thygeson-slk, posterior-vitreous-detachment-lattice-peripheral-retina, post-operative-cataract-visits-day-1-week-1-month-1, dacryocystitis-canaliculitis-adults, incidental-fundus-findings-guide, minor-eye-injuries-clinic-guide.
+- DEEPER: blepharoptosis, eyelid-malpositions, eyelid-tumours, cnpalsies, retinal-vein-occlusion, rao, hypertensive-retinopathy, cscr, esotropia-exotropia-types, gonioscopy-grading, scleritis-episcleritis, dendrites, orbital-cellulitis.
+- One pointer line on 11 older pages; Part 3 on residency-essentials.html; 22 SVG drawings in images/essentials/.
+- Owner to review the clinical text and doses.
+- Topics still thin after this step were all done in item 206.
+
+## 206. The rest of the everyday topics: 10 new pages, 9 deeper pages, 19 drawings (2026-12-25)
+- NEW: idiopathic-intracranial-hypertension-eye-clinic, trabeculectomy-aftercare-bleb-leak-suture-lysis, corneal-graft-follow-up-suture-removal, childhood-squint-infantile-accommodative-intermittent, ectopia-lentis-marfan-homocystinuria, aniridia-anterior-segment-dysgenesis, persistent-fetal-vasculature, albinism-foveal-hypoplasia, ocular-ischaemic-syndrome, gaze-palsies-ino-parinaud-skew.
+- DEEPER: angleclosure, macular-hole-staging, epiretinal-membrane, opticneuritis, amblyopia, hyphema, openglobe, orbitalfracture, nystagmus.
+- Pointer lines on 12 more older pages. Part 3 of residency-essentials.html now has 40 topics in six groups. Quiz answers in the whole set are spread over A to D.
+- Owner to review the clinical text and doses.
+
+## 207. RPC Rounds home: Latest Updates removed (2026-12-25)
+- Owner's wish: no need to tell readers which books or topics are newest. Removed #latest-updates from ophthalmology.html with its book, simulator, Diagnostics Lab, Allied Eye Care, question bank, patient guide, mock test and desk reference notes. Every page named there is still linked from other pages.
+- Kept: #kindle-india-note, shortened to one line above "Practise hands-on" (hidden from 27 Feb 2027 by a one-line script under it, because this page does not load js/amazon-store.js); the 11 clinical update articles, now "What has changed in practice" (#practice-updates) below the subject tiles.
+- tools/eyenurse_pages.py and tools/arp_pages.py skip the blog home note when the section is absent.
+
+## 208. Revise Ophthalmology: 200 topics (2026-12-25)
+- The site said 189, but the lists held 187 (two lines went with the 16 December page merges: one in neuro-ophthalmology, one in oculoplasty).
+- 13 new lines, each at the end of its subject: cornea 3, lens 2, retina 3, paediatrics and strabismus 3, oculoplasty 1, trauma 1. The other 8 new pages of 25 December are extra links on lines that already covered them.
+- Totals corrected on revise-ophthalmology, about-rpc-rounds, ophthalmology (two places), start-here, dr-dhaval-patel and the hub pages. Tool: _dev/tools/revise_topics.py.
+
+## 209. Revise Ophthalmology now covers the whole site: 505 topics in three parts (2026-12-26)
+- Owner's wish: cover the whole site's content, divided into theory (310), PG exam (130) and surgical (65) revision.
+- Theory: new lines at the end of the 11 subject lists, including the 45 topics of 18 December; related pages, protocols and tools are extra links on existing lines. Long lists fold on every hub.
+- Exam and surgical lists are new on revise-ophthalmology.html (keys PE1 to PE7, PS1 to PS6 in localStorage rpc-revise-v1).
+- Left out: patient, practice-management, book, career and index pages; MBBS, optometry and allied staff pages have their own checklists or courses, linked from the page.
+- Lines in _dev/tools/revise_data.py, written by _dev/tools/revise_topics.py, which checks that no dashboard page is forgotten.
+
+## 210. Bright Kids Corner: a section for parents, 0 to 20 years (2026-12-26)
+- Owner's wish: a clinic page (not RPC Rounds) to help parents teach maths, science and puzzles by age, linked in all clinic sidebars. Name is a working name; the owner may change it (NAME in the build script).
+- NEW: bright-kids-corner.html (main page), bright-kids-0-3, 3-5, 5-8, 8-12, 12-15, 15-18, 18-20-years.html, brain-games-for-kids.html; css/bright-kids.css, js/bright-kids.js (16 games, quiz, ticks), js/bright-kids-puzzles.js (built), images/bright-kids-banner.svg, images/bright-kids-corner.jpg.
+- 110 puzzles, 63 quiz questions, 37 activities. Text in _dev/work/bright-kids/ages_a.py, ages_b.py, ages_c.py; built by `python3 -I _dev/tools/build_bright_kids.py .` (safe to repeat). Ticks are saved by position (localStorage bk-solved-v1), so add new puzzles only at the end of a list.
+- Links: sidebar card on the 90 clinic pages that have a sidebar (EN, GU, HI), a line in the More menu of every clinic page, a card on patientzone.html, one line on 4 child eye pages. No RPC Rounds page was changed.
+- Still possible: Gujarati and Hindi versions.
+
+## 211. Year-by-year learning plan for parents, birth to 19 (2026-12-26)
+Status: built, waiting for the final zip.
+- 19 pages: main page, birth to 3, and one for each age from 3 to 19. Each has 12 months (steps for 0 to 3), six strands (maths, logic, science and world, words, heart, AI-age and life skills) and 36 questions with answers.
+- Parents add a child (nickname and birth month, kept on the device only). The page gives five questions a day and brings old ones back after 1, 3, 7, 21 and 60 days.
+- Fresh practice from age 3: maths, number series, picture puzzles, memory.
+- Linked from the tabs, main page and age pages of Bright Kids Corner. Sources are on the main plan page.
+
+## 212. Sanatan Gyan Corner: Vedas to Vedanta in three languages (2026-12-26)
+Status: built, waiting for the final zip.
+- Owner's wish: one main page that classifies the texts of Sanatan Dharma, then one page of crisp knowledge for each, readable in Gujarati, Hindi and English. The name is a working name (NAME in the build script).
+- NEW: sanatan-dharma-knowledge.html and 19 topic pages (Vedas, Vedangas, Upanishads, Ramayana, Mahabharata, Gita, 18 Puranas, Bhagavat, six darshanas, Vedanta, smriti and niti, agamas, bhakti saints, core ideas, 16 sanskars, festivals, deities, daily shlokas, tirths), 326 entries; css/sanatan.css, js/sanatan.js, js/sanatan-index.json (built), images/sanatan-banner.svg, images/sanatan-corner.jpg.
+- Links: sidebar card on the 90 clinic pages that have a sidebar (EN, GU, HI), a line in the More menu of every clinic page, a card on patientzone.html. No RPC Rounds page was changed.
+- Open: the owner to read the Gujarati and Hindi text.

@@ -1,0 +1,30 @@
+@slug sanatan-agamas-tantra
+@group agama
+@glyph ह्रीं
+@name Agamas and Tantra || आगम और तंत्र || આગમ અને તંત્ર
+@sub Why temples look, sound and work the way they do || मंदिर ऐसे क्यों बनते हैं और पूजा ऐसे क्यों होती है || મંદિર આવાં કેમ બને છે અને પૂજા આમ કેમ થાય છે
+@lead Most Vedic worship was done around a fire. Temple worship, murti, mantra, mudra and yantra are explained mainly in the Agamas and Tantras. If you have ever walked round a shrine or watched an aarti, you have met this literature. || वैदिक उपासना मुख्यतः अग्नि के चारों ओर होती थी। मंदिर पूजा, मूर्ति, मंत्र, मुद्रा और यंत्र की विधि मुख्यतः आगम और तंत्र ग्रंथों में है। यदि आपने कभी परिक्रमा की है या आरती देखी है, तो आप इनसे मिल चुके हैं। || વૈદિક ઉપાસના મુખ્યત્વે અગ્નિની આસપાસ થતી. મંદિર પૂજા, મૂર્તિ, મંત્ર, મુદ્રા અને યંત્રની વિધિ મુખ્યત્વે આગમ અને તંત્ર ગ્રંથોમાં છે. જો તમે ક્યારેય પ્રદક્ષિણા કરી હોય કે આરતી જોઈ હોય, તો તમે તેમને મળી ચૂક્યા છો.
+@fact Three families || तीन परिवार || ત્રણ પરિવાર :: Shaiva, Vaishnava, Shakta || शैव, वैष्णव, शाक्त || શૈવ, વૈષ્ણવ, શાક્ત
+@fact Four parts || चार पाद || ચાર પાદ :: Jnana (knowledge), Yoga, Kriya (building and rites), Charya (conduct) || ज्ञान, योग, क्रिया (निर्माण और विधि), चर्या (आचरण) || જ્ઞાન, યોગ, ક્રિયા (નિર્માણ અને વિધિ), ચર્યા (આચરણ)
+# The three families || तीन परिवार || ત્રણ પરિવાર
+* Shaiva Agamas || शैव आगम || શૈવ આગમ
+- Shiva is the highest reality. Shaiva Siddhanta counts 28 main Agamas, such as Kamika and Karana, which guide the great temples of Tamil Nadu. Kashmir Shaivism, taught by Abhinavagupta, sees the whole world as Shiva's own play of awareness. || शिव ही परम सत्य हैं। शैव सिद्धांत 28 मुख्य आगम गिनता है, जैसे कामिक और कारण, जिनसे तमिलनाडु के महान मंदिर चलते हैं। अभिनवगुप्त का कश्मीर शैवदर्शन सारे जगत को शिव की चेतना की लीला मानता है। || શિવ જ પરમ સત્ય છે. શૈવ સિદ્ધાંત 28 મુખ્ય આગમ ગણે છે, જેમ કે કામિક અને કારણ, જેના આધારે તમિલનાડુનાં મહાન મંદિરો ચાલે છે. અભિનવગુપ્તનું કાશ્મીર શૈવદર્શન આખા જગતને શિવની ચેતનાની લીલા માને છે.
+* Vaishnava Agamas || वैष्णव आगम || વૈષ્ણવ આગમ
+- Two lines, Pancharatra and Vaikhanasa. Pancharatra is traditionally said to have 108 samhitas, though more are named. Srirangam follows Pancharatra; Tirumala follows Vaikhanasa. || दो धाराएँ: पाञ्चरात्र और वैखानस। पाञ्चरात्र में परंपरा से 108 संहिताएँ मानी जाती हैं, यद्यपि नाम अधिक मिलते हैं। श्रीरंगम पाञ्चरात्र और तिरुमला वैखानस पद्धति मानता है। || બે ધારા: પાંચરાત્ર અને વૈખાનસ. પાંચરાત્રમાં પરંપરાથી 108 સંહિતા મનાય છે, જોકે વધુ નામ મળે છે. શ્રીરંગમ પાંચરાત્ર અને તિરુમલા વૈખાનસ પદ્ધતિ માને છે.
+* Shakta Tantras || शाक्त तंत्र || શાક્ત તંત્ર
+- The Goddess is the power behind everything. A traditional list names 64 Tantras. Shri Vidya worships her as Lalita with the Shri Yantra; the ten Mahavidyas are ten forms, from fierce Kali to gentle Kamala. || देवी ही सबके पीछे की शक्ति हैं। पारंपरिक सूची में 64 तंत्र हैं। श्रीविद्या में श्रीयंत्र के साथ ललिता की उपासना होती है; दस महाविद्याएँ उग्र काली से सौम्य कमला तक दस रूप हैं। || દેવી જ સૌની પાછળની શક્તિ છે. પરંપરાગત યાદીમાં 64 તંત્ર છે. શ્રીવિદ્યામાં શ્રીયંત્ર સાથે લલિતાની ઉપાસના થાય છે; દસ મહાવિદ્યા ઉગ્ર કાલીથી સૌમ્ય કમલા સુધી દસ રૂપ છે.
+# What the parts of worship mean || पूजा के अंगों का अर्थ || પૂજાનાં અંગોનો અર્થ
+* Murti || मूर्ति || મૂર્તિ
+- A form that helps the mind meet the formless. After prana pratishtha it is treated as a living guest: woken, bathed, dressed and offered food. || वह रूप जो मन को निराकार से मिलने में मदद करता है। प्राण प्रतिष्ठा के बाद उसे जीवंत अतिथि मानते हैं: जगाना, स्नान, वस्त्र और भोग। || એ રૂપ જે મનને નિરાકારને મળવામાં મદદ કરે છે. પ્રાણ પ્રતિષ્ઠા પછી તેને જીવંત અતિથિ મનાય છે: જગાડવું, સ્નાન, વસ્ત્ર અને ભોગ.
+* Garbhagriha || गर्भगृह || ગર્ભગૃહ
+- The "womb room": small, dark and quiet. You walk from open sun and carved walls towards one lamp and one form. The building itself teaches you to turn inward. || "गर्भ का कक्ष": छोटा, अँधेरा और शांत। आप खुली धूप और नक्काशी से एक दीप और एक रूप की ओर चलते हैं। भवन स्वयं भीतर मुड़ना सिखाता है। || "ગર્ભનો ખંડ": નાનો, અંધારો અને શાંત. તમે ખુલ્લા તડકા અને કોતરણીથી એક દીવા અને એક રૂપ તરફ ચાલો છો. ભવન પોતે જ અંદર વળવાનું શીખવે છે.
+* Pradakshina || परिक्रमा || પ્રદક્ષિણા
+- Walking clockwise with the shrine on your right: keeping the Divine at the centre of your movement. || मंदिर को दाईं ओर रखकर घड़ी की दिशा में चलना: अपनी गति के केंद्र में ईश्वर को रखना। || મંદિરને જમણી બાજુ રાખી ઘડિયાળની દિશામાં ચાલવું: પોતાની ગતિના કેન્દ્રમાં ઈશ્વરને રાખવા.
+* Aarti || आरती || આરતી
+- Light is waved so that all can see the deity's face, and then each person takes the warmth of the flame to their eyes. || दीप घुमाया जाता है ताकि सब दर्शन कर सकें, फिर हर व्यक्ति लौ की ऊष्मा आँखों से लगाता है। || દીવો ફેરવાય છે જેથી સૌ દર્શન કરી શકે, પછી દરેક વ્યક્તિ જ્યોતની ઉષ્મા આંખે અડાડે છે.
+* Mantra, yantra, mudra || मंत्र, यंत्र, मुद्रा || મંત્ર, યંત્ર, મુદ્રા
+- A sound, a diagram and a hand gesture: three supports for attention, using voice, eye and body. || ध्वनि, आकृति और हाथ का संकेत: एकाग्रता के तीन सहारे, जो वाणी, आँख और शरीर को जोड़ते हैं। || ધ્વનિ, આકૃતિ અને હાથનો સંકેત: એકાગ્રતાના ત્રણ આધાર, જે વાણી, આંખ અને શરીરને જોડે છે.
+# Good to know || जानने योग्य || જાણવા જેવું
+* Tantra is not black magic || तंत्र काला जादू नहीं है || તંત્ર કાળો જાદુ નથી
+- The word is linked to weaving and expansion, and most Tantra texts deal with worship, yoga and philosophy. Some lines used secret or transgressive rites, and traditions warn against practising without a true teacher. Be wary of anyone who sells fear, cures or curses in its name. || यह शब्द बुनने और विस्तार से जुड़ा है, और अधिकतर तंत्र ग्रंथ पूजा, योग और दर्शन पर हैं। कुछ धाराओं में गुप्त या वर्जित क्रियाएँ भी थीं, और परंपरा सच्चे गुरु के बिना साधना से रोकती है। जो इसके नाम पर डर, इलाज या टोना बेचे, उससे सावधान रहें। || આ શબ્દ વણવા અને વિસ્તાર સાથે જોડાયેલો છે, અને મોટા ભાગના તંત્ર ગ્રંથો પૂજા, યોગ અને દર્શન વિશે છે. કેટલીક ધારાઓમાં ગુપ્ત કે વર્જિત ક્રિયાઓ પણ હતી, અને પરંપરા સાચા ગુરુ વિના સાધનાની ના પાડે છે. જે તેના નામે ડર, ઇલાજ કે ટોટકા વેચે તેનાથી સાવધાન રહો.
+@src Agama (Hinduism): overview with references | https://en.wikipedia.org/wiki/%C4%80gama_(Hinduism)

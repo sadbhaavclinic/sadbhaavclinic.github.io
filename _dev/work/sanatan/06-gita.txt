@@ -1,0 +1,66 @@
+@slug sanatan-bhagavad-gita
+@group itihasa
+@glyph गीता
+@name Bhagavad Gita || भगवद्गीता || ભગવદ્ગીતા
+@sub All 18 chapters, one idea at a time || सभी 18 अध्याय, एक-एक विचार में || બધા 18 અધ્યાય, એક એક વિચારમાં
+@lead On the battlefield, Arjuna sees teachers and cousins on the other side and puts down his bow. Krishna's reply is the Gita: how to act fully, without being owned by fear, anger or the result. || रणभूमि में अर्जुन सामने गुरुजनों और भाइयों को देखकर धनुष रख देते हैं। कृष्ण का उत्तर ही गीता है: भय, क्रोध या फल के वश में हुए बिना पूरी तरह कर्म कैसे करें। || રણભૂમિમાં અર્જુન સામે ગુરુજનો અને ભાઈઓને જોઈને ધનુષ મૂકી દે છે. કૃષ્ણનો જવાબ એ જ ગીતા છે: ભય, ક્રોધ કે ફળના વશમાં થયા વિના પૂરેપૂરું કર્મ કેવી રીતે કરવું.
+@fact Where || कहाँ || ક્યાં :: Mahabharata, Bhishma Parva || महाभारत, भीष्म पर्व || મહાભારત, ભીષ્મ પર્વ
+@fact Size || आकार || કદ :: 18 chapters, 700 shlokas || 18 अध्याय, 700 श्लोक || 18 અધ્યાય, 700 શ્લોક
+@fact Four paths || चार मार्ग || ચાર માર્ગ :: Karma (work), Bhakti (devotion), Jnana (knowledge), Dhyana (meditation) || कर्म, भक्ति, ज्ञान, ध्यान || કર્મ, ભક્તિ, જ્ઞાન, ધ્યાન
+# The eighteen chapters || अठारह अध्याय || અઢાર અધ્યાય
+* 1. Arjuna's despair (47 shlokas) || 1. अर्जुन विषाद योग (47 श्लोक) || 1. અર્જુન વિષાદ યોગ (47 શ્લોક)
+- Arjuna's hands shake and he refuses to fight. The Gita starts with a good person in crisis. || अर्जुन के हाथ काँपते हैं और वे युद्ध से मना करते हैं। गीता संकट में पड़े एक अच्छे मनुष्य से शुरू होती है। || અર્જુનના હાથ ધ્રૂજે છે અને તે યુદ્ધની ના પાડે છે. ગીતા સંકટમાં પડેલા એક સારા માણસથી શરૂ થાય છે.
++ Confusion, honestly admitted, can become a doorway. || ईमानदारी से मानी गई उलझन भी द्वार बन सकती है। || પ્રામાણિકતાથી સ્વીકારેલી મૂંઝવણ પણ દ્વાર બની શકે.
+* 2. Knowledge (72) || 2. सांख्य योग (72) || 2. સાંખ્ય યોગ (72)
+- The summary of the whole Gita. The self is not born and does not die. Do your duty with an even mind. It ends with a portrait of the steady-minded person. || पूरी गीता का सार। आत्मा न जन्म लेती है, न मरती है। समभाव से कर्तव्य करो। अंत में स्थितप्रज्ञ का वर्णन है। || આખી ગીતાનો સાર. આત્મા જન્મતો નથી, મરતો નથી. સમભાવથી કર્તવ્ય કરો. અંતે સ્થિતપ્રજ્ઞનું વર્ણન છે.
+% कर्मण्येवाधिकारस्ते मा फलेषु कदाचन (2.47)
++ Your right is to the work, never to its fruits. || तुम्हारा अधिकार कर्म पर है, फल पर कभी नहीं। || તમારો અધિકાર કર્મ પર છે, ફળ પર કદી નહીં.
+* 3. Karma Yoga (43) || 3. कर्म योग (43) || 3. કર્મ યોગ (43)
+- No one can stay without acting. Work done as an offering does not bind. Leaders should act well, because others follow them. || कोई भी कर्म किए बिना नहीं रह सकता। यज्ञभाव से किया कर्म बाँधता नहीं। श्रेष्ठ जन अच्छा आचरण करें, क्योंकि लोग उनका अनुसरण करते हैं। || કોઈ કર્મ કર્યા વિના રહી શકતું નથી. યજ્ઞભાવથી કરેલું કર્મ બાંધતું નથી. શ્રેષ્ઠ જનોએ સારું આચરણ કરવું, કારણ કે લોકો તેમને અનુસરે છે.
++ Better your own duty done imperfectly than another's done well. || अपना धर्म, कमी के साथ भी, दूसरे के धर्म से श्रेष्ठ है। || પોતાનો ધર્મ, ખામી સાથે પણ, બીજાના ધર્મ કરતાં શ્રેષ્ઠ છે.
+* 4. Knowledge and renouncing action (42) || 4. ज्ञान कर्म संन्यास योग (42) || 4. જ્ઞાન કર્મ સંન્યાસ યોગ (42)
+- Krishna tells why he takes birth: whenever dharma declines. Knowledge burns up the bondage of action as fire burns wood. || कृष्ण बताते हैं कि वे कब जन्म लेते हैं: जब-जब धर्म की हानि होती है। ज्ञान कर्मबंधन को वैसे जला देता है जैसे अग्नि लकड़ी को। || કૃષ્ણ કહે છે કે તે ક્યારે જન્મ લે છે: જ્યારે જ્યારે ધર્મની હાનિ થાય. જ્ઞાન કર્મબંધનને એમ બાળે છે જેમ અગ્નિ લાકડાને.
+% यदा यदा हि धर्मस्य ग्लानिर्भवति भारत (4.7)
+* 5. Renunciation of action (29) || 5. कर्म संन्यास योग (29) || 5. કર્મ સંન્યાસ યોગ (29)
+- Working without attachment and giving up work lead to the same place, and the first is easier. Live like a lotus leaf, in water but not wet. || आसक्ति रहित कर्म और कर्म का त्याग एक ही जगह पहुँचाते हैं, और पहला सरल है। कमल के पत्ते की तरह रहो: पानी में, पर गीला नहीं। || આસક્તિ વિનાનું કર્મ અને કર્મનો ત્યાગ એક જ જગ્યાએ પહોંચાડે છે, અને પહેલું સરળ છે. કમળના પાનની જેમ રહો: પાણીમાં, પણ ભીનું નહીં.
+* 6. Meditation (47) || 6. ध्यान योग (47) || 6. ધ્યાન યોગ (47)
+- How to sit, eat, sleep and work in balance. Arjuna says the mind is as hard to hold as the wind. Krishna agrees, and says practice and detachment can do it. || बैठना, खाना, सोना और काम संतुलन में कैसे हों। अर्जुन कहते हैं कि मन को रोकना वायु को रोकने जैसा है। कृष्ण मानते हैं, और कहते हैं कि अभ्यास और वैराग्य से यह संभव है। || બેસવું, ખાવું, ઊંઘવું અને કામ સંતુલનમાં કેવી રીતે હોય. અર્જુન કહે છે કે મનને રોકવું વાયુને રોકવા જેવું છે. કૃષ્ણ માને છે, અને કહે છે કે અભ્યાસ અને વૈરાગ્યથી તે શક્ય છે.
+% उद्धरेदात्मनात्मानं नात्मानमवसादयेत् (6.5)
++ Lift yourself by yourself; do not let yourself sink. || अपने द्वारा अपना उद्धार करो, स्वयं को गिरने मत दो। || પોતાના વડે પોતાનો ઉદ્ધાર કરો, પોતાને પડવા ન દો.
+* 7. Knowledge and realisation (30) || 7. ज्ञान विज्ञान योग (30) || 7. જ્ઞાન વિજ્ઞાન યોગ (30)
+- Everything is strung on the Divine like pearls on a thread. Four kinds of people pray: the suffering, the curious, the seeker of gain, and the wise. || सब कुछ परमात्मा में ऐसे पिरोया है जैसे धागे में मोती। चार प्रकार के लोग भजते हैं: दुखी, जिज्ञासु, धन चाहने वाला और ज्ञानी। || બધું પરમાત્મામાં એમ પરોવાયેલું છે જેમ દોરામાં મોતી. ચાર પ્રકારના લોકો ભજે છે: દુઃખી, જિજ્ઞાસુ, ધન ઇચ્છનાર અને જ્ઞાની.
+* 8. The imperishable Brahman (28) || 8. अक्षर ब्रह्म योग (28) || 8. અક્ષર બ્રહ્મ યોગ (28)
+- What we remember at the last moment shapes what comes next, and we remember what we have practised all our life. || अंतिम क्षण में जो स्मरण होता है वही आगे की गति बनाता है, और स्मरण वही होता है जिसका जीवन भर अभ्यास किया। || અંતિમ ક્ષણે જે યાદ આવે તે આગળની ગતિ ઘડે છે, અને યાદ એ જ આવે જેનો જીવનભર અભ્યાસ કર્યો હોય.
+* 9. The royal secret (34) || 9. राजविद्या राजगुह्य योग (34) || 9. રાજવિદ્યા રાજગુહ્ય યોગ (34)
+- Devotion is open to everyone. A leaf, a flower, a fruit or a little water, given with love, is enough. || भक्ति सबके लिए खुली है। प्रेम से दिया पत्ता, फूल, फल या थोड़ा जल भी पर्याप्त है। || ભક્તિ સૌ માટે ખુલ્લી છે. પ્રેમથી આપેલું પાન, ફૂલ, ફળ કે થોડું પાણી પણ પૂરતું છે.
+% पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति (9.26)
+* 10. Divine glories (42) || 10. विभूति योग (42) || 10. વિભૂતિ યોગ (42)
+- Krishna lists where the Divine can be seen easily: the Himalaya among mountains, the letter A among letters. Whatever is splendid is a spark of that light. || कृष्ण बताते हैं कि ईश्वर को कहाँ सहज देखा जा सकता है: पर्वतों में हिमालय, अक्षरों में अकार। जो भी श्रेष्ठ है, उसी तेज का अंश है। || કૃષ્ણ કહે છે કે ઈશ્વરને ક્યાં સહેલાઈથી જોઈ શકાય: પર્વતોમાં હિમાલય, અક્ષરોમાં અકાર. જે પણ શ્રેષ્ઠ છે તે એ જ તેજનો અંશ છે.
+* 11. The cosmic form (55) || 11. विश्वरूप दर्शन योग (55) || 11. વિશ્વરૂપ દર્શન યોગ (55)
+- Arjuna is given divine sight and sees the whole universe, birth and death together, in one body. He is awed and asks for the gentle form again. || अर्जुन को दिव्य दृष्टि मिलती है और वे एक ही देह में सारा ब्रह्मांड, जन्म और मृत्यु साथ-साथ देखते हैं। विस्मित होकर वे फिर सौम्य रूप माँगते हैं। || અર્જુનને દિવ્ય દૃષ્ટિ મળે છે અને તે એક જ દેહમાં આખું બ્રહ્માંડ, જન્મ અને મૃત્યુ સાથે જુએ છે. આશ્ચર્યચકિત થઈ તે ફરી સૌમ્ય રૂપ માગે છે.
+* 12. Devotion (20) || 12. भक्ति योग (20) || 12. ભક્તિ યોગ (20)
+- Who is dear to God? One who hates no being, is friendly and kind, and stays the same in praise and blame. || ईश्वर को कौन प्रिय है? जो किसी से द्वेष नहीं करता, मैत्री और करुणा रखता है, निंदा-स्तुति में समान रहता है। || ઈશ્વરને કોણ પ્રિય છે? જે કોઈનો દ્વેષ નથી કરતો, મૈત્રી અને કરુણા રાખે છે, નિંદા-સ્તુતિમાં સમાન રહે છે.
+% अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च (12.13)
+* 13. The field and its knower (34) || 13. क्षेत्र क्षेत्रज्ञ विभाग योग (34) || 13. ક્ષેત્ર ક્ષેત્રજ્ઞ વિભાગ યોગ (34)
+- The body is the field; the one who knows it is the self. Humility, non-violence and patience are called knowledge. Some editions add one opening verse, making 35. || शरीर क्षेत्र है; उसे जानने वाला आत्मा है। विनम्रता, अहिंसा और क्षमा को ही ज्ञान कहा गया है। कुछ संस्करणों में आरंभ में एक श्लोक अधिक है, तब 35 होते हैं। || શરીર ક્ષેત્ર છે; તેને જાણનાર આત્મા છે. નમ્રતા, અહિંસા અને ક્ષમાને જ જ્ઞાન કહ્યું છે. કેટલીક આવૃત્તિમાં શરૂઆતમાં એક શ્લોક વધારે છે, ત્યારે 35 થાય.
+* 14. The three gunas (27) || 14. गुणत्रय विभाग योग (27) || 14. ગુણત્રય વિભાગ યોગ (27)
+- Sattva (clarity), rajas (restlessness) and tamas (dullness) are three strands in everyone. Notice which one is leading now. || सत्त्व (निर्मलता), रजस् (चंचलता) और तमस् (जड़ता) तीन गुण सबमें हैं। देखो कि अभी कौन आगे है। || સત્ત્વ (નિર્મળતા), રજસ્ (ચંચળતા) અને તમસ્ (જડતા) ત્રણ ગુણ સૌમાં છે. જુઓ કે અત્યારે કયો આગળ છે.
+* 15. The highest Person (20) || 15. पुरुषोत्तम योग (20) || 15. પુરુષોત્તમ યોગ (20)
+- The world is an upside-down ashvattha tree with roots above. Cut it with detachment and find the source. || संसार ऊपर जड़ों वाला उलटा अश्वत्थ वृक्ष है। वैराग्य से इसे काटकर मूल को खोजो। || સંસાર ઉપર મૂળવાળું ઊંધું અશ્વત્થ વૃક્ષ છે. વૈરાગ્યથી તેને કાપીને મૂળને શોધો.
+* 16. Divine and demonic natures (24) || 16. दैवासुर संपद् विभाग योग (24) || 16. દૈવાસુર સંપદ્ વિભાગ યોગ (24)
+- A list of qualities to grow and to drop. Three gates lead to ruin: desire, anger and greed. || अपनाने और छोड़ने योग्य गुणों की सूची। विनाश के तीन द्वार हैं: काम, क्रोध और लोभ। || અપનાવવા અને છોડવા જેવા ગુણોની યાદી. વિનાશનાં ત્રણ દ્વાર છે: કામ, ક્રોધ અને લોભ.
+* 17. Three kinds of faith (28) || 17. श्रद्धात्रय विभाग योग (28) || 17. શ્રદ્ધાત્રય વિભાગ યોગ (28)
+- Food, giving, effort and worship can each be sattvic, rajasic or tamasic. Good speech is true, pleasant and helpful, and does not disturb. || भोजन, दान, तप और पूजा सात्त्विक, राजसिक या तामसिक हो सकते हैं। अच्छी वाणी सत्य, प्रिय, हितकर और उद्वेग न देने वाली होती है। || ભોજન, દાન, તપ અને પૂજા સાત્ત્વિક, રાજસિક કે તામસિક હોઈ શકે. સારી વાણી સત્ય, પ્રિય, હિતકારી અને ઉદ્વેગ ન કરે તેવી હોય.
+* 18. Freedom through letting go (78) || 18. मोक्ष संन्यास योग (78) || 18. મોક્ષ સંન્યાસ યોગ (78)
+- Everything is gathered up. Then Krishna says, "I have told you; think it over fully, and do as you wish" (18.63). Arjuna's doubt is gone and he stands up. || सब कुछ समेटा जाता है। फिर कृष्ण कहते हैं, "मैंने कह दिया; इस पर पूरा विचार करो और जैसी इच्छा हो वैसा करो" (18.63)। अर्जुन का संशय मिटता है और वे खड़े होते हैं। || બધું સમેટાય છે. પછી કૃષ્ણ કહે છે, "મેં કહી દીધું; તેના પર પૂરો વિચાર કરો અને જેવી ઇચ્છા હોય તેમ કરો" (18.63). અર્જુનનો સંશય મટે છે અને તે ઊભા થાય છે.
++ Even God leaves the choice to you. || ईश्वर भी निर्णय तुम पर छोड़ते हैं। || ઈશ્વર પણ નિર્ણય તમારા પર છોડે છે.
+# The Gita for a hard day || कठिन दिन के लिए गीता || કઠિન દિવસ માટે ગીતા
+* When you worry about results || जब परिणाम की चिंता हो || જ્યારે પરિણામની ચિંતા હોય
+- Read 2.47 and 2.48. Prepare fully, act fully, then let go. || 2.47 और 2.48 पढ़ें। पूरी तैयारी करें, पूरा कर्म करें, फिर छोड़ दें। || 2.47 અને 2.48 વાંચો. પૂરી તૈયારી કરો, પૂરું કર્મ કરો, પછી છોડી દો.
+* When you are angry || जब क्रोध आए || જ્યારે ક્રોધ આવે
+- Read 2.62 and 2.63: brooding leads to attachment, then desire, anger, confusion and loss of judgement. Stop at the first step. || 2.62 और 2.63 पढ़ें: बार-बार सोचने से आसक्ति, फिर कामना, क्रोध, मोह और बुद्धि का नाश। पहली सीढ़ी पर ही रुकें। || 2.62 અને 2.63 વાંચો: વારંવાર વિચારવાથી આસક્તિ, પછી કામના, ક્રોધ, મોહ અને બુદ્ધિનો નાશ. પહેલા પગથિયે જ અટકો.
+* When someone has died || जब कोई अपना चला जाए || જ્યારે કોઈ સ્વજન ગુમાવીએ
+- Read 2.20 and 2.22: as we change worn clothes for new ones, the self changes bodies. || 2.20 और 2.22 पढ़ें: जैसे हम पुराने वस्त्र बदलते हैं, वैसे ही आत्मा शरीर बदलती है। || 2.20 અને 2.22 વાંચો: જેમ આપણે જૂનાં વસ્ત્ર બદલીએ, તેમ આત્મા શરીર બદલે છે.
+* When you feel you have failed || जब लगे कि असफल हो गए || જ્યારે લાગે કે નિષ્ફળ ગયા
+- Read 6.40: no one who does good ever comes to a bad end. || 6.40 पढ़ें: भला करने वाले की कभी दुर्गति नहीं होती। || 6.40 વાંચો: સારું કરનારની કદી દુર્ગતિ થતી નથી.
+@src Gita Supersite, IIT Kanpur: the text with classical commentaries | https://gitasupersite.iitk.ac.in/node/5

@@ -1,0 +1,69 @@
+@slug sanatan-deities-avatars
+@group living
+@glyph देव
+@name Deities and Avatars || देवी-देवता और अवतार || દેવી-દેવતા અને અવતાર
+@sub Many forms of one Divine, and how to read their symbols || एक ईश्वर के अनेक रूप, और उनके प्रतीकों का अर्थ || એક ઈશ્વરનાં અનેક રૂપ, અને તેમનાં પ્રતીકોનો અર્થ
+@lead An image of a deity can be read like a picture book. Every hand, weapon, animal and colour says something. Families worship the form they feel closest to, the ishta devata, and respect the rest. || देवता का चित्र एक चित्रकथा की तरह पढ़ा जा सकता है। हर हाथ, शस्त्र, वाहन और रंग कुछ कहता है। परिवार अपने सबसे प्रिय रूप, इष्ट देवता, की पूजा करते हैं और बाकी सबका आदर। || દેવતાનું ચિત્ર ચિત્રકથાની જેમ વાંચી શકાય. દરેક હાથ, શસ્ત્ર, વાહન અને રંગ કંઈક કહે છે. પરિવારો પોતાના સૌથી પ્રિય રૂપ, ઇષ્ટ દેવતા,ની પૂજા કરે છે અને બાકી સૌનો આદર.
+@fact Trimurti || त्रिमूर्ति || ત્રિમૂર્તિ :: Brahma creates, Vishnu preserves, Shiva dissolves || ब्रह्मा सृष्टि, विष्णु पालन, शिव संहार || બ્રહ્મા સર્જન, વિષ્ણુ પાલન, શિવ સંહાર
+@fact Tridevi || त्रिदेवी || ત્રિદેવી :: Saraswati (learning), Lakshmi (well-being), Parvati (strength) || सरस्वती (विद्या), लक्ष्मी (समृद्धि), पार्वती (शक्ति) || સરસ્વતી (વિદ્યા), લક્ષ્મી (સમૃદ્ધિ), પાર્વતી (શક્તિ)
+@fact Panchayatana puja || पंचायतन पूजा || પંચાયતન પૂજા :: Shiva, Vishnu, Devi, Surya and Ganesha worshipped together || शिव, विष्णु, देवी, सूर्य और गणेश की एक साथ पूजा || શિવ, વિષ્ણુ, દેવી, સૂર્ય અને ગણેશની એકસાથે પૂજા
+# Reading the symbols || प्रतीकों का अर्थ || પ્રતીકોનો અર્થ
+* Ganesha || गणेश || ગણેશ
+- Large ears to listen, small eyes to focus, one broken tusk with which he wrote the Mahabharata, and a mouse he rides: desire, kept small. || सुनने के लिए बड़े कान, एकाग्रता के लिए छोटी आँखें, एक टूटा दाँत जिससे महाभारत लिखा, और सवारी मूषक: वश में रखी इच्छा। || સાંભળવા મોટા કાન, એકાગ્રતા માટે ઝીણી આંખો, એક તૂટેલો દાંત જેનાથી મહાભારત લખ્યું, અને વાહન મૂષક: વશમાં રાખેલી ઇચ્છા.
+* Shiva || शिव || શિવ
+- The third eye is insight, the crescent moon is time, the Ganga is controlled power, the blue throat is poison held without passing it on, and ash is the end of all bodies. || तीसरी आँख विवेक है, अर्धचंद्र काल है, गंगा संयमित शक्ति है, नीला कंठ वह विष है जिसे दूसरों तक जाने नहीं दिया, और भस्म हर देह का अंत है। || ત્રીજી આંખ વિવેક છે, અર્ધચંદ્ર કાળ છે, ગંગા સંયમિત શક્તિ છે, નીલકંઠ એ વિષ છે જેને બીજા સુધી જવા ન દીધું, અને ભસ્મ દરેક દેહનો અંત છે.
+* Vishnu || विष्णु || વિષ્ણુ
+- Conch (sound of creation), discus (time and clear thought), mace (strength), lotus (purity). He rests on Shesha: calm above a sea of change. || शंख (सृष्टि का नाद), चक्र (काल और स्पष्ट बुद्धि), गदा (बल), पद्म (पवित्रता)। वे शेष पर विश्राम करते हैं: बदलते सागर पर शांति। || શંખ (સૃષ્ટિનો નાદ), ચક્ર (કાળ અને સ્પષ્ટ બુદ્ધિ), ગદા (બળ), પદ્મ (પવિત્રતા). તે શેષ પર આરામ કરે છે: બદલાતા સાગર પર શાંતિ.
+* Saraswati || सरस्वती || સરસ્વતી
+- White clothes, a veena, a book and a mala: art, knowledge and practice. The swan is said to separate milk from water, as wisdom separates the true from the false. || श्वेत वस्त्र, वीणा, पुस्तक और माला: कला, ज्ञान और साधना। हंस दूध और पानी अलग करता है, जैसे विवेक सत्य और असत्य को। || શ્વેત વસ્ત્ર, વીણા, પુસ્તક અને માળા: કળા, જ્ઞાન અને સાધના. હંસ દૂધ અને પાણી જુદાં કરે છે, જેમ વિવેક સત્ય અને અસત્યને.
+* Lakshmi || लक्ष्मी || લક્ષ્મી
+- Seated on a lotus that grows from mud and stays clean. Wealth should be earned cleanly and should flow. || उस कमल पर विराजमान जो कीचड़ में उगकर भी स्वच्छ रहता है। धन साफ़ कमाई का हो और बहता रहे। || એ કમળ પર બિરાજમાન જે કાદવમાં ઊગીને પણ સ્વચ્છ રહે છે. ધન ચોખ્ખી કમાણીનું હોય અને વહેતું રહે.
+* Durga || दुर्गा || દુર્ગા
+- Many arms, each with a weapon given by a god: strength is joined effort. She defeats Mahishasura, the buffalo of stubborn ego, with a calm face. || अनेक भुजाएँ, हर एक में किसी देवता का दिया शस्त्र: शक्ति मिलकर बनती है। वे शांत मुख से महिषासुर, यानी हठी अहंकार, को हराती हैं। || અનેક ભુજાઓ, દરેકમાં કોઈ દેવે આપેલું શસ્ત્ર: શક્તિ સાથે મળીને બને છે. તે શાંત મુખે મહિષાસુર, એટલે કે હઠીલા અહંકાર,ને હરાવે છે.
+* Surya || सूर्य || સૂર્ય
+- The visible god, on a chariot with seven horses. The sun temple at Modhera in Gujarat was built in the 11th century so that light could enter the shrine. || प्रत्यक्ष देवता, सात घोड़ों के रथ पर। गुजरात का मोढेरा सूर्य मंदिर 11वीं सदी में ऐसे बना कि प्रकाश गर्भगृह तक पहुँचे। || પ્રત્યક્ષ દેવ, સાત ઘોડાના રથ પર. ગુજરાતનું મોઢેરા સૂર્ય મંદિર 11મી સદીમાં એવી રીતે બન્યું કે પ્રકાશ ગર્ભગૃહ સુધી પહોંચે.
+* Kartikeya || कार्तिकेय || કાર્તિકેય
+- Also Murugan, Skanda and Subrahmanya: the young commander with a spear (vel) and a peacock, loved above all in Tamil land. || मुरुगन, स्कंद और सुब्रह्मण्य भी: भाला (वेल) और मोर वाले युवा सेनापति, तमिल प्रदेश में विशेष प्रिय। || મુરુગન, સ્કંદ અને સુબ્રહ્મણ્ય પણ: ભાલો (વેલ) અને મોરવાળા યુવાન સેનાપતિ, તમિલ પ્રદેશમાં ખાસ પ્રિય.
+# Ten avatars of Vishnu || विष्णु के दस अवतार || વિષ્ણુના દસ અવતાર
+* 1. Matsya || 1. मत्स्य || 1. મત્સ્ય
+- The fish that saves life from the flood. || मछली, जो जीवन को प्रलय से बचाती है। || માછલી, જે જીવનને પ્રલયથી બચાવે છે.
+* 2. Kurma || 2. कूर्म || 2. કૂર્મ
+- The tortoise that steadies the mountain while the ocean is churned. || कछुआ, जो समुद्र मंथन में पर्वत को सँभालता है। || કાચબો, જે સમુદ્ર મંથનમાં પર્વતને ટેકો આપે છે.
+* 3. Varaha || 3. वराह || 3. વરાહ
+- The boar that lifts the Earth from the waters. || वराह, जो पृथ्वी को जल से उठाता है। || વરાહ, જે પૃથ્વીને જળમાંથી ઉપાડે છે.
+* 4. Narasimha || 4. नृसिंह || 4. નૃસિંહ
+- Half man, half lion, who protects the child Prahlada. || आधा मनुष्य, आधा सिंह, जो बालक प्रह्लाद की रक्षा करता है। || અડધો માણસ, અડધો સિંહ, જે બાળક પ્રહ્લાદની રક્ષા કરે છે.
+* 5. Vamana || 5. वामन || 5. વામન
+- The small boy whose three steps cover the worlds. || छोटा बालक, जिसके तीन पग लोकों को नाप लेते हैं। || નાનો બાળક, જેનાં ત્રણ ડગલાં લોકોને માપી લે છે.
+* 6. Parashurama || 6. परशुराम || 6. પરશુરામ
+- The sage with an axe who stands against tyrant kings. || फरसा लिए ऋषि, जो अत्याचारी राजाओं के विरुद्ध खड़े होते हैं। || ફરસીવાળા ઋષિ, જે અત્યાચારી રાજાઓ સામે ઊભા રહે છે.
+* 7. Rama || 7. राम || 7. રામ
+- The ideal of keeping one's word. || वचन निभाने का आदर्श। || વચન પાળવાનો આદર્શ.
+* 8. Krishna || 8. कृष्ण || 8. કૃષ્ણ
+- Friend, cowherd, statesman and the teacher of the Gita. || मित्र, गोपाल, राजनेता और गीता के उपदेशक। || મિત્ર, ગોપાલ, રાજનેતા અને ગીતાના ઉપદેશક.
+* 9. Buddha or Balarama || 9. बुद्ध या बलराम || 9. બુદ્ધ કે બલરામ
+- Lists differ. Many name Buddha, others Balarama, Krishna's elder brother. Buddhists do not regard the Buddha as an avatar of Vishnu. || सूचियाँ अलग हैं। कई में बुद्ध हैं, कुछ में कृष्ण के बड़े भाई बलराम। बौद्ध परंपरा बुद्ध को विष्णु का अवतार नहीं मानती। || યાદીઓ જુદી છે. ઘણીમાં બુદ્ધ છે, કેટલીકમાં કૃષ્ણના મોટા ભાઈ બલરામ. બૌદ્ધ પરંપરા બુદ્ધને વિષ્ણુનો અવતાર માનતી નથી.
+* 10. Kalki || 10. कल्कि || 10. કલ્કિ
+- The one still to come, on a white horse, at the end of Kali Yuga. || जो अभी आने वाले हैं, श्वेत अश्व पर, कलियुग के अंत में। || જે હજુ આવવાના છે, શ્વેત અશ્વ પર, કળિયુગના અંતે.
+# Nine forms of Durga || नवदुर्गा || નવદુર્ગા
+~ One form for each night of Navratri. || नवरात्रि की हर रात का एक रूप। || નવરાત્રિની દરેક રાતનું એક રૂપ.
+* 1. Shailaputri || 1. शैलपुत्री || 1. શૈલપુત્રી
+- Daughter of the mountain: steadiness. || पर्वत की पुत्री: स्थिरता। || પર્વતની પુત્રી: સ્થિરતા.
+* 2. Brahmacharini || 2. ब्रह्मचारिणी || 2. બ્રહ્મચારિણી
+- The one who practises: discipline. || तपस्या करने वाली: अनुशासन। || તપસ્યા કરનારી: શિસ્ત.
+* 3. Chandraghanta || 3. चंद्रघंटा || 3. ચંદ્રઘંટા
+- With the moon as a bell on her brow: courage. || मस्तक पर घंटे जैसा चंद्र: साहस। || મસ્તક પર ઘંટ જેવો ચંદ્ર: સાહસ.
+* 4. Kushmanda || 4. कूष्माण्डा || 4. કૂષ્માંડા
+- Whose smile made the universe: creative joy. || जिनकी मुस्कान से ब्रह्मांड बना: सृजन का आनंद। || જેમના સ્મિતથી બ્રહ્માંડ બન્યું: સર્જનનો આનંદ.
+* 5. Skandamata || 5. स्कंदमाता || 5. સ્કંદમાતા
+- Mother of Skanda: care. || स्कंद की माता: ममता। || સ્કંદની માતા: મમતા.
+* 6. Katyayani || 6. कात्यायनी || 6. કાત્યાયની
+- The warrior: action against wrong. || योद्धा: अन्याय के विरुद्ध कर्म। || યોદ્ધા: અન્યાય સામે કર્મ.
+* 7. Kalaratri || 7. कालरात्रि || 7. કાલરાત્રિ
+- The dark night: facing fear. || अंधेरी रात: भय का सामना। || અંધારી રાત: ભયનો સામનો.
+* 8. Mahagauri || 8. महागौरी || 8. મહાગૌરી
+- The bright one: purity and peace. || उज्ज्वल: पवित्रता और शांति। || ઉજ્જ્વળ: પવિત્રતા અને શાંતિ.
+* 9. Siddhidatri || 9. सिद्धिदात्री || 9. સિદ્ધિદાત્રી
+- Giver of fulfilment. || पूर्णता देने वाली। || પૂર્ણતા આપનારી.
+@src Dashavatara: the lists and how they differ | https://en.wikipedia.org/wiki/Dashavatara
+@src Navadurga | https://en.wikipedia.org/wiki/Navadurga

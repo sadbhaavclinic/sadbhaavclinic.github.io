@@ -380,6 +380,37 @@ NEW += [  # 2026-12-23: seven adult protocols and four learning tools
  ('surgical-skill-score-sheet-eye-surgery-trainers.html', ['L', 'Z'], ['S', 'F'], 'PO'),
 ]
 
+NEW += [  # 2026-12-25: Residency Essentials (built by build_essentials.py)
+ ('residency-essentials.html', ['Z'], ['R', 'Q'], 'P'),
+ ('cataract-diagnosis-grading-work-up.html', ['L'], ['H', 'V', 'Q'], 'PO'),
+ ('dry-eye-diagnosis-management-residents.html', ['C'], ['H', 'V', 'Q'], 'POT'),
+ ('age-related-macular-degeneration-diagnosis-staging.html', ['R'], ['H', 'V', 'Q'], 'PO'),
+]
+
+NEW += [  # 2026-12-25: more everyday topics (built by build_essentials2.py)
+ ('blepharitis-meibomian-gland-dysfunction.html', ['C', 'O'], ['H', 'V', 'Q'], 'POT'),
+ ('conjunctivitis-bacterial-viral-chlamydial-allergic.html', ['C'], ['H', 'V', 'Q'], 'POT'),
+ ('marginal-keratitis-phlycten-thygeson-slk.html', ['C'], ['H', 'V', 'Q'], 'PO'),
+ ('posterior-vitreous-detachment-lattice-peripheral-retina.html', ['R'], ['H', 'V', 'Q'], 'PO'),
+ ('post-operative-cataract-visits-day-1-week-1-month-1.html', ['L'], ['H', 'V', 'Q'], 'PO'),
+ ('dacryocystitis-canaliculitis-adults.html', ['O'], ['H', 'V', 'Q'], 'PO'),
+ ('incidental-fundus-findings-guide.html', ['R'], ['H', 'V', 'Q'], 'PO'),
+ ('minor-eye-injuries-clinic-guide.html', ['T', 'C'], ['H', 'V', 'E', 'Q'], 'PO'),
+]
+
+NEW += [  # 2026-12-25: the ten topics that completed the set (built by build_essentials2.py)
+ ('idiopathic-intracranial-hypertension-eye-clinic.html', ['N'], ['H', 'V', 'Q'], 'PO'),
+ ('trabeculectomy-aftercare-bleb-leak-suture-lysis.html', ['G'], ['H', 'V', 'S', 'Q'], 'PO'),
+ ('corneal-graft-follow-up-suture-removal.html', ['C'], ['H', 'V', 'S', 'Q'], 'PO'),
+ ('childhood-squint-infantile-accommodative-intermittent.html', ['P'], ['H', 'V', 'S', 'Q'], 'PO'),
+ ('ectopia-lentis-marfan-homocystinuria.html', ['L', 'P'], ['H', 'V', 'Q'], 'PO'),
+ ('aniridia-anterior-segment-dysgenesis.html', ['P', 'G'], ['H', 'V', 'Q'], 'PO'),
+ ('persistent-fetal-vasculature.html', ['P', 'R'], ['H', 'V', 'Q'], 'PO'),
+ ('albinism-foveal-hypoplasia.html', ['P', 'R'], ['H', 'V', 'Q'], 'PO'),
+ ('ocular-ischaemic-syndrome.html', ['R', 'N'], ['H', 'V', 'Q'], 'PO'),
+ ('gaze-palsies-ino-parinaud-skew.html', ['N'], ['H', 'V', 'E', 'Q'], 'PO'),
+]
+
 def meta(f):
     t = open(f, encoding='utf-8').read()
     title = re.search(r'<title>(.*?)</title>', t, re.S).group(1).split(' | ')[0].strip()
@@ -389,7 +420,7 @@ def meta(f):
 sm = open('sitemap.xml', encoding='utf-8').read()
 for f, *_ in NEW:
     if f'/{f}</loc>' not in sm:
-        sm = sm.replace('</urlset>', f'  <url>\n    <loc>https://www.sadbhaavclinic.com/{f}</loc>\n    <lastmod>2026-12-23</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>')
+        sm = sm.replace('</urlset>', f'  <url>\n    <loc>https://www.sadbhaavclinic.com/{f}</loc>\n    <lastmod>2026-12-25</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>')
 open('sitemap.xml', 'w', encoding='utf-8').write(sm)
 # search index
 p = 'site-search/search-index.json'; si = json.load(open(p, encoding='utf-8'))

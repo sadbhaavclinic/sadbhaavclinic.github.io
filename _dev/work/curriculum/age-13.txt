@@ -1,0 +1,129 @@
+title: Thirteen
+sub: Proof, powers, persuasion and a head of your own
+lead: A teenager needs less teaching and more real talk. Do problems side by side, admit when you are stuck, and let them beat you.
+brain: Reasoning with ideas now works well in calm moments, and less well with friends watching. | Reward feels stronger than risk. Plan ahead for hot moments. | They build their identity and test yours. | Good study habits formed now will last.
+goals: Uses powers, roots and standard form | Simplifies and expands expressions | Understands linear graphs and speed graphs | Tells a proof from a list of examples | Argues with sources and names the weak side of own view | Keeps a study rhythm with spaced self-tests
+shelf: A book of maths puzzles | A text programming course | A quality newspaper | A musical instrument or sport | A basic budget sheet | Science videos chosen together
+projects: Test a popular health claim from the internet and write a one-page verdict | Build something that moves: a car, crane or robot arm of card | Volunteer for ten hours and write what you saw
+skip: Do not lecture. Ask one question and wait. | Do not use their secrets in front of others. | Do not solve every quarrel for them. Ask, "Do you want ideas, or do you want me to listen?"
+schools: England's Year 9 closes Key Stage 3 with expansion, similar shapes, standard form and graphs. US Grade 8 covers linear functions, Pythagoras and exponents. India's Class 8 has linear equations, squares and cubes, factorisation, force, light and cells. Singapore's Secondary 2 adds quadratic expressions, Pythagoras and chance.
+1 Powers and giants
+M: 2 to the power 10 is close to 1,000. How thick is paper folded 10 times?
+L: Prove: the sum of two even numbers is always even.
+S: Sizes of things: atom, cell, person, Earth, sun, in powers of ten.
+W: Explain a million and a billion with seconds.
+H: What do you want your parents to understand about you?
+A: Plan the week on Sunday: three goals, times and one free evening.
+q A sheet is 0.1 mm thick. How thick after 10 folds? = About 10 cm. 1,024 layers × 0.1 mm = 102 mm.
+q Prove that even + even is even. = 2a + 2b = 2(a + b), which is again two times a whole number.
+q About how long is a million seconds, and a billion seconds? = About 11.5 days, and about 32 years.
+2 Expand and fold back
+M: (x + 3)(x + 2) as a rectangle.
+L: Square a number ending in 5 fast: 35 × 35 = 1,225. Why does it work?
+S: Newton at home: tablecloth, skateboard, balloon.
+W: Rewrite a rule from school so that it is fair and short.
+H: A friend's risky plan: rehearse a way out before the evening.
+A: Clean your digital footprint: search your own name with a parent.
+q Expand (x + 3)(x + 2). = x² + 5x + 6.
+q What is 65 × 65? = 4,225. 6 × 7 = 42, then write 25.
+q Why does a balloon fly when you let the air out? = It pushes the air back and the air pushes it forward.
+3 Pythagoras
+M: Cut squares on the sides of a 3, 4, 5 triangle.
+L: A ladder 5 m long stands 3 m from a wall. How high does it reach?
+S: Refraction: make a coin appear in a cup by adding water.
+W: Read two sides of one question in history.
+H: Anger under the anger: hurt, fear or shame?
+A: Draw how a message travels from your phone to a friend.
+q A 5 m ladder stands with its foot 3 m from the wall. How high does it reach? = 4 m. 25 - 9 = 16.
+q You walk 1 km south, 1 km east, 1 km north, and are back where you began. Where could you be? = At the North Pole. There are also some spots near the South Pole.
+q A friend is loud and angry. What may be underneath? = Hurt, fear or shame. A calm "What happened?" helps more than advice.
+4 Speed graphs
+M: Draw the graph of your way to school. What does a flat line mean?
+L: A walks 4 km an hour. B starts an hour later at 6 km an hour. When does B catch up?
+S: Measure acceleration by eye: roll balls on slopes.
+W: Turn a graph into a news paragraph.
+H: Recovery: what do you do after a bad result in the first hour and in the first day?
+A: Use a formula in a sheet to forecast savings.
+q On a distance and time graph the line is flat. What does that mean? = You are standing still.
+q A walks at 4 km an hour. B leaves one hour later at 6 km an hour. After how long does B catch up? = After 2 hours of B's walking, 12 km from the start.
+q A test went badly. What helps on the next day? = Go through the mistakes, find the type, and plan two short practices.
+5 Chance and medicine
+M: Relative and absolute risk: from 2 in 1,000 to 1 in 1,000.
+L: 1 in 100 people is ill. The test is 90% right both ways. You test positive. Draw 1,000 people.
+S: How do vaccines train the body?
+W: Rewrite a frightening headline with true numbers.
+H: How do you support a friend who is ill or grieving?
+A: Judge a health website: who, why, when, sources.
+q "Cuts your risk by half!" It went from 2 in 1,000 to 1 in 1,000. How many people in 1,000 are helped? = One.
+q 1 in 100 is ill. The test is right 90% of the time for ill and for healthy people. In 1,000 people, how many positive tests come from healthy people? = 99 false ones against 9 true ones. Most positives are false here.
+q Someone in a friend's family has died. What can you say? = "I am so sorry. I am here." You do not need the right words.
+6 Shape and similarity
+M: Find the height of a tree from its shadow.
+L: Double the side of a square: what happens to the area, and to a cube's volume?
+S: Why do cells stay small?
+W: Explain similarity with a photo and its print.
+H: Compare yourself to yourself: three things that got easier.
+A: Design a phone stand on paper, then in card.
+q A 1 m stick has a shadow of 2 m, and a tree has a shadow of 18 m. How tall is the tree? = 9 m.
+q Each side of a cube is doubled. How many times bigger is the volume? = 8 times. The surface is 4 times bigger.
+q Name one thing that was hard last year and is easier now. = Any true answer. Practice did that.
+7 Arguments under the microscope
+M: Average of averages is not always the average. Test with two classes.
+L: Name five errors: attack the person, false choice, slippery slope, straw man, after so because.
+S: Correlation or cause: find three examples in the news.
+W: Write 300 words for a view and 300 against it.
+H: How can you be honest and kind at the same time?
+A: Ask an AI tool to argue against you. Which point was good? Verify it.
+q Class A has 10 pupils with mean 60, class B has 30 pupils with mean 80. What is the mean of all? = 75, not 70. 600 + 2,400 = 3,000 over 40.
+q "Either you agree with me or you hate our school." What error is this? = A false choice. There are more than two positions.
+q "I washed my car and then it rained." Did washing cause the rain? = No. After does not mean because.
+8 Code that thinks
+M: Remainders: what day is it in 100 days?
+L: Guess a number from 1 to 100 with yes or no questions. How many are enough?
+S: Binary and storage: how many values fit in 8 bits?
+W: Write comments that explain why, not what.
+H: Stay polite in a chat when others are not.
+A: Write a guessing game in real code, or on paper step by step.
+q Today is Monday. What day is it in 100 days? = Wednesday. 98 days are 14 weeks, then two more.
+q How many yes or no questions are always enough for a number from 1 to 100? = 7. Halving: 2 to the power 7 is 128.
+q How many different values can 8 bits show? = 256.
+9 Earth in numbers
+M: Read a climate chart: slope, wiggle, trend.
+L: Common field: each farmer adds one more cow. What happens, and which rules help?
+S: Model the greenhouse effect with two jars in the sun.
+W: Interview an older person about how the weather or the town has changed.
+H: Worry about the world: turn it into one action.
+A: Compare the energy of a bus, a car and a bicycle per person.
+q A chart wiggles up and down each year but climbs over 50 years. What is the trend? = Upwards. Single years can mislead.
+q Each farmer gains by adding a cow to the shared field. Why can all lose in the end? = The grass runs out. Shared things need shared rules.
+q The news makes you anxious. What helps? = Limit the time, do one useful thing, and talk with someone.
+10 Money and markets
+M: Unit price, tax, discount: do the order of discount and tax matter?
+L: Would you rather have 1,000 now or 1,100 in a year? What else would you ask?
+S: What is in a battery? Compare types by use, cost and waste.
+W: Write a pitch of one minute for your idea.
+H: Money and friends: lend, give or say no?
+A: Make a budget for a trip of three friends and split it fairly.
+q 10% off, then 18% tax, or 18% tax, then 10% off. Which costs less? = The same. Multiplication can change its order: 0.9 × 1.18 = 1.18 × 0.9.
+q A friend often borrows money and forgets. What can you say? = "I like you, and I do not want money between us, so I will not lend any more."
+q "Only 3 left in stock!" What is this message for? = To hurry you. Wait a day and see if you still want it.
+11 Memory and mastery
+M: Mix old and new problems instead of doing one kind.
+L: Build a memory palace for ten items.
+S: How do nerves pass a message?
+W: Explain one topic in three levels: child, friend, teacher.
+H: Rest is part of training. Plan a true rest day.
+A: Make 20 question cards and revise them after 1, 3, 7 and 21 days.
+q You study a topic for 60 minutes. Is one hour today better, or 20 minutes on three days? = Three days. Gaps make memory stronger.
+q Simplify 3(2x - 1) - 2(x - 4). = 4x + 5.
+q Your friend learns by copying notes in colours. What would you suggest instead? = Close the notes and write what you remember, then check.
+12 My position
+M: Write a proof you like and present it.
+L: Solve a puzzle nobody at home has solved, with a time limit of a week.
+S: Finish the health claim project with a verdict: true, false or unknown.
+W: Give a five-minute talk and take two hard questions.
+H: Write what you believe, and what would change your mind.
+A: Update your family AI and screen agreement. You write the first draft.
+q Is the sum of any three numbers in a row always a multiple of 3? Why? = Yes. (n - 1) + n + (n + 1) = 3n.
+q "This statement is false." Is it true or false? = Neither works. If true it is false, and if false it is true. It is a paradox.
+q What would change your mind about something you believe strongly? = If the answer is "nothing", it is worth asking why.

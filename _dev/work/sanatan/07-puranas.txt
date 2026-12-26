@@ -1,0 +1,66 @@
+@slug sanatan-puranas
+@group purana
+@glyph १८
+@name The 18 Puranas || अठारह पुराण || અઢાર પુરાણ
+@sub The great storybooks that carried deep ideas to every home || वे महान कथाग्रंथ जिन्होंने गहरे विचार घर-घर पहुँचाए || એ મહાન કથાગ્રંથો જેણે ઊંડા વિચારો ઘરે ઘરે પહોંચાડ્યા
+@lead Purana means "ancient". What the Vedas say in mantras and the Upanishads in dialogue, the Puranas say in stories: of creation, gods, kings, sages, rivers and devotees. Tradition names eighteen great Puranas (Mahapuranas). || पुराण का अर्थ है "प्राचीन"। जो बात वेद मंत्रों में और उपनिषद संवाद में कहते हैं, वही पुराण कथाओं में कहते हैं: सृष्टि, देवता, राजा, ऋषि, नदियाँ और भक्त। परंपरा अठारह महापुराण गिनाती है। || પુરાણ એટલે "પ્રાચીન". જે વાત વેદ મંત્રોમાં અને ઉપનિષદ સંવાદમાં કહે છે, તે પુરાણ કથાઓમાં કહે છે: સૃષ્ટિ, દેવો, રાજાઓ, ઋષિઓ, નદીઓ અને ભક્તો. પરંપરા અઢાર મહાપુરાણ ગણાવે છે.
+@fact Author || रचयिता || રચયિતા :: Veda Vyasa, by tradition. Scholars see many authors over many centuries. || परंपरा से वेदव्यास। विद्वान इन्हें कई सदियों में अनेक लेखकों की रचना मानते हैं। || પરંપરાથી વેદવ્યાસ. વિદ્વાનો તેને ઘણી સદીઓમાં અનેક લેખકોની રચના માને છે.
+@fact Total size || कुल आकार || કુલ કદ :: About 400,000 shlokas, as counted in Bhagavata 12.13. Printed editions differ. || भागवत 12.13 की गिनती से लगभग 4 लाख श्लोक। छपे संस्करणों में अंतर है। || ભાગવત 12.13ની ગણતરીએ આશરે 4 લાખ શ્લોક. છપાયેલી આવૃત્તિઓમાં ફરક છે.
+@fact Five marks of a Purana || पुराण के पाँच लक्षण || પુરાણનાં પાંચ લક્ષણ :: Creation, re-creation, family lines, the ages of the Manus, and royal histories || सर्ग, प्रतिसर्ग, वंश, मन्वंतर और वंशानुचरित || સર્ગ, પ્રતિસર્ગ, વંશ, મન્વંતર અને વંશાનુચરિત
+# Mostly about Vishnu || मुख्यतः विष्णु से जुड़े || મુખ્યત્વે વિષ્ણુ સાથે જોડાયેલાં
+~ The shloka counts are the traditional ones. Grouping by deity is a common guide, not a strict rule: every Purana honours more than one form of God. || श्लोक संख्या पारंपरिक है। देवता के अनुसार वर्ग एक सामान्य सुविधा है, पक्का नियम नहीं: हर पुराण ईश्वर के कई रूपों का आदर करता है। || શ્લોક સંખ્યા પરંપરાગત છે. દેવતા પ્રમાણેનું વર્ગીકરણ સામાન્ય સગવડ છે, પાકો નિયમ નહીં: દરેક પુરાણ ઈશ્વરનાં અનેક રૂપનો આદર કરે છે.
+* Vishnu Purana (23,000) || विष्णु पुराण (23,000) || વિષ્ણુ પુરાણ (23,000)
+- One of the most orderly Puranas: creation, geography, the ages, the solar and lunar kings, Dhruva, Prahlada and the life of Krishna. || सबसे व्यवस्थित पुराणों में से एक: सृष्टि, भूगोल, युग, सूर्य और चंद्र वंश, ध्रुव, प्रह्लाद और कृष्ण का जीवन। || સૌથી વ્યવસ્થિત પુરાણોમાંનું એક: સૃષ્ટિ, ભૂગોળ, યુગ, સૂર્ય અને ચંદ્ર વંશ, ધ્રુવ, પ્રહ્લાદ અને કૃષ્ણનું જીવન.
++ Dhruva, a hurt little boy, turns his pain into purpose and becomes the pole star. || आहत बालक ध्रुव अपनी पीड़ा को संकल्प बनाता है और ध्रुव तारा बनता है। || દુભાયેલો બાળક ધ્રુવ પોતાની પીડાને સંકલ્પ બનાવે છે અને ધ્રુવ તારો બને છે.
+* Bhagavata Purana (18,000) || भागवत पुराण (18,000) || ભાગવત પુરાણ (18,000)
+- The best loved of all, about bhakti and Krishna. It has its own page here. || सबसे लोकप्रिय, भक्ति और कृष्ण की कथा। इसका यहाँ अलग पेज है। || સૌથી લોકપ્રિય, ભક્તિ અને કૃષ્ણની કથા. તેનું અહીં અલગ પેજ છે.
+@link sanatan-bhagavat-purana
+* Narada Purana (25,000) || नारद पुराण (25,000) || નારદ પુરાણ (25,000)
+- Also called Naradiya. Teaching on devotion, vrats and the Vedangas, with a summary of what each of the other Puranas contains. || इसे नारदीय भी कहते हैं। भक्ति, व्रत और वेदांगों की शिक्षा, साथ में सभी पुराणों की विषय-सूची। || તેને નારદીય પણ કહે છે. ભક્તિ, વ્રત અને વેદાંગોની શીખ, સાથે બધાં પુરાણોની વિષય-સૂચિ.
+* Garuda Purana (19,000) || गरुड़ पुराण (19,000) || ગરુડ પુરાણ (19,000)
+- Vishnu answers his eagle, Garuda. Its part on death and the soul's journey is read in many homes after a death. It also covers gems, medicine, grammar and good conduct. || विष्णु अपने वाहन गरुड़ के प्रश्नों का उत्तर देते हैं। मृत्यु और जीव की यात्रा वाला भाग अनेक घरों में मृत्यु के बाद पढ़ा जाता है। इसमें रत्न, चिकित्सा, व्याकरण और सदाचार भी हैं। || વિષ્ણુ પોતાના વાહન ગરુડના પ્રશ્નોના જવાબ આપે છે. મૃત્યુ અને જીવની યાત્રાવાળો ભાગ ઘણાં ઘરોમાં મૃત્યુ પછી વંચાય છે. તેમાં રત્નો, ચિકિત્સા, વ્યાકરણ અને સદાચાર પણ છે.
++ Its descriptions of punishment are meant to turn us to good conduct, not to frighten the grieving. || इसमें दंड के वर्णन सदाचार की ओर मोड़ने के लिए हैं, शोक में डूबे लोगों को डराने के लिए नहीं। || તેમાં દંડનાં વર્ણન સદાચાર તરફ વાળવા માટે છે, શોકમાં ડૂબેલાંને ડરાવવા માટે નહીં.
+* Padma Purana (55,000) || पद्म पुराण (55,000) || પદ્મ પુરાણ (55,000)
+- Named after the lotus from which Brahma appeared. Stories of Rama and Krishna, holy places, Tulsi, and the glory of the Gita chapter by chapter. || उस कमल के नाम पर जिससे ब्रह्मा प्रकट हुए। राम और कृष्ण की कथाएँ, तीर्थ, तुलसी, और गीता के हर अध्याय का माहात्म्य। || એ કમળના નામ પરથી જેમાંથી બ્રહ્મા પ્રગટ્યા. રામ અને કૃષ્ણની કથાઓ, તીર્થો, તુલસી, અને ગીતાના દરેક અધ્યાયનું માહાત્મ્ય.
+* Varaha Purana (24,000) || वराह पुराण (24,000) || વરાહ પુરાણ (24,000)
+- Told by Vishnu as the boar who lifted the Earth from the waters. It covers vrats, holy places, especially Mathura, and temple worship. || पृथ्वी को जल से उठाने वाले वराह रूप विष्णु द्वारा कहा गया। इसमें व्रत, तीर्थ, विशेषकर मथुरा, और पूजा-विधि हैं। || પૃથ્વીને જળમાંથી ઉપાડનાર વરાહ રૂપ વિષ્ણુએ કહેલું. તેમાં વ્રત, તીર્થો, ખાસ કરીને મથુરા, અને પૂજા-વિધિ છે.
+# Mostly about Shiva || मुख्यतः शिव से जुड़े || મુખ્યત્વે શિવ સાથે જોડાયેલાં
+* Shiva Purana (24,000) || शिव पुराण (24,000) || શિવ પુરાણ (24,000)
+- Shiva's stories: Sati and Parvati, the birth of Kartikeya and Ganesha, and the twelve Jyotirlingas. Some lists count the Vayu Purana in its place. || शिव की कथाएँ: सती और पार्वती, कार्तिकेय और गणेश का जन्म, और बारह ज्योतिर्लिंग। कुछ सूचियाँ इसके स्थान पर वायु पुराण गिनती हैं। || શિવની કથાઓ: સતી અને પાર્વતી, કાર્તિકેય અને ગણેશનો જન્મ, અને બાર જ્યોતિર્લિંગ. કેટલીક યાદીઓ તેની જગ્યાએ વાયુ પુરાણ ગણે છે.
+* Linga Purana (11,000) || लिंग पुराण (11,000) || લિંગ પુરાણ (11,000)
+- The meaning of the linga as the sign of the formless. In its famous story, Brahma and Vishnu cannot find the end of an endless pillar of light. || निराकार के चिह्न के रूप में लिंग का अर्थ। प्रसिद्ध कथा में ब्रह्मा और विष्णु अनंत ज्योति-स्तंभ का छोर नहीं पाते। || નિરાકારના ચિહ્ન તરીકે લિંગનો અર્થ. પ્રસિદ્ધ કથામાં બ્રહ્મા અને વિષ્ણુ અનંત જ્યોતિ-સ્તંભનો છેડો શોધી શકતા નથી.
++ The Divine is larger than anyone's measure. || ईश्वर किसी की भी नाप से बड़ा है। || ઈશ્વર કોઈના પણ માપ કરતાં મોટો છે.
+* Skanda Purana (81,100) || स्कंद पुराण (81,100) || સ્કંદ પુરાણ (81,100)
+- The largest, named after Kartikeya. Almost a travel guide to sacred India: Kashi, Kedarnath, Puri, and Prabhas (Somnath) in Gujarat. The familiar Satyanarayan Katha is traditionally credited to it. || सबसे बड़ा, कार्तिकेय के नाम पर। यह लगभग पवित्र भारत की यात्रा-पुस्तिका है: काशी, केदारनाथ, पुरी और गुजरात का प्रभास (सोमनाथ)। प्रचलित सत्यनारायण कथा परंपरा से इसी की मानी जाती है। || સૌથી મોટું, કાર્તિકેયના નામ પરથી. તે લગભગ પવિત્ર ભારતની યાત્રા-પુસ્તિકા છે: કાશી, કેદારનાથ, પુરી અને ગુજરાતનું પ્રભાસ (સોમનાથ). પ્રચલિત સત્યનારાયણ કથા પરંપરાથી આની ગણાય છે.
+* Matsya Purana (14,000) || मत्स्य पुराण (14,000) || મત્સ્ય પુરાણ (14,000)
+- The fish saves Manu, the seeds and the sages from the flood. It also has detailed chapters on temple building and image making. || मत्स्य मनु, बीजों और ऋषियों को प्रलय से बचाता है। इसमें मंदिर और मूर्ति निर्माण के विस्तृत अध्याय भी हैं। || મત્સ્ય મનુ, બીજો અને ઋષિઓને પ્રલયથી બચાવે છે. તેમાં મંદિર અને મૂર્તિ નિર્માણના વિગતવાર અધ્યાય પણ છે.
+* Kurma Purana (17,000) || कूर्म पुराण (17,000) || કૂર્મ પુરાણ (17,000)
+- Spoken by the tortoise form that held up Mount Mandara. It contains the Ishvara Gita, a teaching by Shiva, and shows Shiva and Vishnu as one. || मंदराचल को धारण करने वाले कूर्म रूप द्वारा कहा गया। इसमें शिव का उपदेश ईश्वर गीता है, और यह शिव तथा विष्णु को एक बताता है। || મંદરાચલને ધારણ કરનાર કૂર્મ રૂપે કહેલું. તેમાં શિવનો ઉપદેશ ઈશ્વર ગીતા છે, અને તે શિવ તથા વિષ્ણુને એક બતાવે છે.
+* Agni Purana (15,400) || अग्नि पुराण (15,400) || અગ્નિ પુરાણ (15,400)
+- Almost an encyclopaedia: temples, poetry, grammar, law, war, medicine and yoga in short chapters. || लगभग एक विश्वकोश: मंदिर, काव्य, व्याकरण, न्याय, युद्ध, चिकित्सा और योग, छोटे अध्यायों में। || લગભગ એક વિશ્વકોશ: મંદિર, કાવ્ય, વ્યાકરણ, ન્યાય, યુદ્ધ, ચિકિત્સા અને યોગ, ટૂંકા અધ્યાયોમાં.
+# Mostly about Brahma, the Goddess and creation || मुख्यतः ब्रह्मा, देवी और सृष्टि से जुड़े || મુખ્યત્વે બ્રહ્મા, દેવી અને સૃષ્ટિ સાથે જોડાયેલાં
+* Brahma Purana (10,000) || ब्रह्म पुराण (10,000) || બ્રહ્મ પુરાણ (10,000)
+- Listed first, so also called Adi Purana. Creation, the sun temple of Konark, Puri, and the glory of the river Godavari. || सूची में पहला, इसलिए आदि पुराण भी कहलाता है। सृष्टि, कोणार्क का सूर्य क्षेत्र, पुरी और गोदावरी की महिमा। || યાદીમાં પહેલું, તેથી આદિ પુરાણ પણ કહેવાય છે. સૃષ્ટિ, કોણાર્કનું સૂર્ય ક્ષેત્ર, પુરી અને ગોદાવરીનો મહિમા.
+* Brahmanda Purana (12,000) || ब्रह्माण्ड पुराण (12,000) || બ્રહ્માંડ પુરાણ (12,000)
+- The universe as a golden egg. The Lalita Sahasranama, the thousand names of the Goddess, is attached to it, as is the Adhyatma Ramayana. || सोने के अंडे के रूप में ब्रह्मांड। देवी के हज़ार नामों का ललिता सहस्रनाम और अध्यात्म रामायण इसी से जुड़े माने जाते हैं। || સોનાના ઈંડા રૂપે બ્રહ્માંડ. દેવીનાં હજાર નામનું લલિતા સહસ્રનામ અને અધ્યાત્મ રામાયણ આની સાથે જોડાયેલાં મનાય છે.
+* Brahmavaivarta Purana (18,000) || ब्रह्मवैवर्त पुराण (18,000) || બ્રહ્મવૈવર્ત પુરાણ (18,000)
+- Krishna and Radha at the centre, with books on Brahma, Prakriti (the Goddess) and Ganesha. || केंद्र में कृष्ण और राधा, साथ में ब्रह्म, प्रकृति (देवी) और गणेश के खंड। || કેન્દ્રમાં કૃષ્ણ અને રાધા, સાથે બ્રહ્મ, પ્રકૃતિ (દેવી) અને ગણેશના ખંડ.
+* Markandeya Purana (9,000) || मार्कण्डेय पुराण (9,000) || માર્કંડેય પુરાણ (9,000)
+- Contains the Devi Mahatmya (Durga Saptashati or Chandi Path), 700 verses in 13 chapters read during Navratri, and the story of the truthful king Harishchandra. || इसमें देवी माहात्म्य (दुर्गा सप्तशती या चंडी पाठ) है, 13 अध्यायों में 700 मंत्र, जो नवरात्रि में पढ़े जाते हैं; और सत्यवादी राजा हरिश्चंद्र की कथा। || તેમાં દેવી માહાત્મ્ય (દુર્ગા સપ્તશતી કે ચંડીપાઠ) છે, 13 અધ્યાયમાં 700 મંત્ર, જે નવરાત્રિમાં વંચાય છે; અને સત્યવાદી રાજા હરિશ્ચંદ્રની કથા.
+% या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता
++ The Goddess lives in every being as strength. || देवी हर प्राणी में शक्ति रूप में बसती है। || દેવી દરેક જીવમાં શક્તિ રૂપે વસે છે.
+* Bhavishya Purana (14,500) || भविष्य पुराण (14,500) || ભવિષ્ય પુરાણ (14,500)
+- The "Purana of the future", with much on sun worship, vrats and conduct. Its printed text was added to until quite recent times, so its "predictions" need care. || "भविष्य का पुराण", जिसमें सूर्य पूजा, व्रत और आचार की बहुत बातें हैं। इसके छपे पाठ में काफ़ी हाल तक जोड़ हुए हैं, इसलिए इसकी "भविष्यवाणियों" को सावधानी से पढ़ें। || "ભવિષ્યનું પુરાણ", જેમાં સૂર્ય પૂજા, વ્રત અને આચારની ઘણી વાતો છે. તેના છપાયેલા પાઠમાં ઠીક ઠીક હાલ સુધી ઉમેરા થયા છે, તેથી તેની "ભવિષ્યવાણીઓ" સાવચેતીથી વાંચવી.
+* Vamana Purana (10,000) || वामन पुराण (10,000) || વામન પુરાણ (10,000)
+- The small-bodied Vamana asks King Bali for three steps of land and covers the worlds. It also praises Shiva and the holy land of Kurukshetra. || छोटे कद के वामन राजा बलि से तीन पग भूमि माँगते हैं और लोकों को नाप लेते हैं। इसमें शिव और कुरुक्षेत्र की भी महिमा है। || નાના કદના વામન રાજા બલિ પાસે ત્રણ ડગલાં જમીન માગે છે અને લોકોને માપી લે છે. તેમાં શિવ અને કુરુક્ષેત્રનો પણ મહિમા છે.
++ Bali lost everything but kept his word, and is still remembered with love. || बलि ने सब खोया पर वचन निभाया, और आज भी प्रेम से याद किए जाते हैं। || બલિએ બધું ગુમાવ્યું પણ વચન પાળ્યું, અને આજે પણ પ્રેમથી યાદ કરાય છે.
+# Beyond the eighteen || अठारह के अलावा || અઢાર ઉપરાંત
+* Upapuranas || उपपुराण || ઉપપુરાણ
+- Eighteen or more "lesser" Puranas, such as Narasimha, Kalika, Samba, Ganesha and Vishnudharmottara (important for painting and sculpture). Lists differ. || अठारह या अधिक उपपुराण, जैसे नरसिंह, कालिका, साम्ब, गणेश और विष्णुधर्मोत्तर (चित्र और मूर्तिकला के लिए महत्त्वपूर्ण)। सूचियाँ अलग-अलग हैं। || અઢાર કે વધુ ઉપપુરાણ, જેમ કે નરસિંહ, કાલિકા, સાંબ, ગણેશ અને વિષ્ણુધર્મોત્તર (ચિત્ર અને મૂર્તિકળા માટે મહત્ત્વનું). યાદીઓ જુદી જુદી છે.
+* Devi Bhagavata || देवी भागवत || દેવી ભાગવત
+- 18,000 shlokas on the Goddess as the highest reality. Shakta tradition counts it among the eighteen great Puranas. || देवी को परम सत्य मानने वाले 18,000 श्लोक। शाक्त परंपरा इसे अठारह महापुराणों में गिनती है। || દેવીને પરમ સત્ય માનતા 18,000 શ્લોક. શાક્ત પરંપરા તેને અઢાર મહાપુરાણમાં ગણે છે.
+* The essence, in Vyasa's name || व्यास के नाम से सार || વ્યાસના નામે સાર
+% अष्टादशपुराणेषु व्यासस्य वचनद्वयम् । परोपकारः पुण्याय पापाय परपीडनम् ॥
+- A popular verse sums up all eighteen in two statements. || एक प्रसिद्ध श्लोक अठारहों पुराणों को दो वचनों में समेटता है। || એક પ્રસિદ્ધ શ્લોક અઢારેય પુરાણને બે વચનમાં સમાવે છે.
++ Helping others is merit; hurting others is sin. || दूसरों का भला करना पुण्य है, दूसरों को पीड़ा देना पाप। || બીજાનું ભલું કરવું તે પુણ્ય, બીજાને પીડા આપવી તે પાપ.
+@src Bhagavata Purana 12.13.4-9: the traditional list and shloka counts | https://vedabase.io/en/library/sb/12/13/4-9/

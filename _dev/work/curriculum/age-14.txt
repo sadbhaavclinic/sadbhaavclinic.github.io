@@ -1,0 +1,129 @@
+title: Fourteen
+sub: Functions, forces, fair debate and first independence
+lead: At fourteen the best teacher is a real responsibility. Hand over one part of family life fully: a weekly meal, a budget, a repair, a trip.
+brain: They can handle systems with several moving parts. | They judge fairness sharply, including yours. | Late nights and early schools cost them sleep. Eight to ten hours is the usual advice for teens. | They learn fast from peers. A study group of two or three can work well.
+goals: Solves linear and simple quadratic problems | Uses Pythagoras and first trigonometry | Reads a study summary and asks who, how many, compared with what | Writes an essay with a clear claim and evidence | Programs a small useful tool | Handles conflict with calm words and clear limits
+shelf: Problem-solving books | A coding project | A long-form magazine | First-aid training | A cookbook | A journal
+projects: Build a tool in a sheet or in code that saves someone 10 minutes a week | A blind taste test with numbers and a chart | Cook and cost a week of family dinners
+skip: Do not choose their stream, subject or career in this year's anger. | Do not compare with cousins. | Do not track every step. Agree what is shared and why.
+schools: England's Year 10 begins GCSE courses. US Grade 9 often means Algebra 1 or Geometry with biology or physical science. India's Class 9 covers polynomials, coordinate geometry, triangles, motion, atoms and cells. Singapore's Secondary 3 deepens algebra, trigonometry and separate sciences. The IB's Middle Years Programme asks for a personal project near its end.
+1 Functions
+M: A function is a machine: one input, one output. Compare y = 2x and y = x².
+L: Everyone in a room of 30 shakes hands once. Count without listing.
+S: Motion: speed, velocity and acceleration of a lift.
+W: Write a claim, not a topic: "School should start later because ..."
+H: Which three people shape you most right now?
+A: Automate one dull thing with a formula.
+q The function f takes x to x² - 3x. What is f(5)? = 10. 25 - 15.
+q Thirty people each shake hands once with everyone else. How many handshakes? = 435. 30 × 29 ÷ 2.
+q In a lift that starts to go up you feel heavier. Why? = The floor must push harder than your weight to speed you up.
+2 Lines that meet
+M: Two phone plans as two lines. Where do they cross?
+L: Heads and legs: 35 heads, 94 legs, hens and rabbits.
+S: Mass and weight: what would you weigh on the Moon?
+W: Find the strongest source for your claim and the strongest against.
+H: Say no without a long excuse.
+A: Compare two plans in a table for someone in the family.
+q Plan A costs 100 plus 1 for each minute. Plan B costs 2 for each minute. When are they equal? = At 100 minutes. Below that, B is cheaper.
+q There are 35 heads and 94 legs, only hens and rabbits. How many rabbits? = 12 rabbits and 23 hens. If all were hens there would be 70 legs. The 24 extra legs are 12 pairs.
+q You weigh 60 kg on Earth. What is your mass on the Moon? = Still 60 kg. Only the weight, the pull, is about one sixth.
+3 Quadratics
+M: x² + 7x + 12: find two numbers with product 12 and sum 7.
+L: A square lawn grows by 1 m on each side and gains 21 square metres. How big was it?
+S: Throw a ball and film it. What curve is it?
+W: Explain to a younger pupil why the area grows faster than the side.
+H: Perfectionism: hand in something that is good enough, on time.
+A: Plot a curve on a graphing site and change one number.
+q Solve x² + 7x + 12 = 0. = x = -3 or x = -4.
+q A square lawn grows by 1 m in length and 1 m in width and gains 21 square metres. How long was a side? = 10 m. (n + 1)² - n² = 2n + 1 = 21.
+q Your work is 90% ready and is due today. You want to rewrite it all. What do you do? = Hand it in. Note two improvements for next time.
+4 Atoms and elements
+M: Standard form: the number of atoms in a grain of sand.
+L: Balance an equation like a puzzle: hydrogen and oxygen make water.
+S: Learn the pattern of the periodic table, not the whole list.
+W: Tell the story of one element.
+H: How do you react to praise? Practise a simple "Thank you."
+A: Read the label of three cleaning products and learn which must not be mixed.
+q Balance: hydrogen H₂ and oxygen O₂ make water H₂O. How many of each? = 2 H₂ + O₂ make 2 H₂O.
+q 3 × 10⁴ times 2 × 10⁵ in standard form? = 6 × 10⁹.
+q Why must bleach never be mixed with acid cleaners? = It gives off poisonous chlorine gas.
+5 Trigonometry in the street
+M: Build a paper angle meter and measure a building.
+L: How far can you see from a beach? Think about the curve of the Earth.
+S: Waves: length, frequency, speed on a rope.
+W: Describe a method so that others could repeat it.
+H: Someone spreads a story about you. Plan the first three steps.
+A: Learn how a photo carries place and time data.
+q You stand 20 m from a building and see its top at 45 degrees. How tall is it above your eyes? = 20 m, because tan 45 degrees is 1.
+q A wave has 5 swings each second and each is 2 m long. How fast is it? = 10 m a second. Frequency × length.
+q A false story about you spreads online. What are good first steps? = Save the proof, do not fight in public, tell a trusted adult, use the report button.
+6 Reading a study
+M: Sample size: toss 10 coins, then 100. How far from half?
+L: Find what is missing: "Pupils who take this course improve by 20 points."
+S: Run a blind taste test. Why blind?
+W: Write an abstract: question, method, result, limit.
+H: Notice when you want a claim to be true.
+A: Ask an AI tool to summarise an article, then find what it left out.
+q "Pupils who took our course improved by 20 points." What is missing? = A comparison group. Pupils may improve without the course too.
+q Which is more likely to give 70% heads or more, 10 coins or 100 coins? = 10 coins. Small samples swing more.
+q Why should the taster not know which drink is which? = Expectation changes the taste and the answer.
+7 Decision tools
+M: Expected value: a ticket costs 50, wins 1,000 with chance 1 in 50.
+L: Two prisoners each choose to stay silent or to talk. What happens, and why?
+S: Risk in sport and traffic: which habits cut the most harm?
+W: Write a letter of request to a company or school.
+H: Hot head, cool head: write a rule now for a hot moment later.
+A: Set a two-day rule for any purchase above an amount.
+q A ticket costs 50 and wins 1,000 with a chance of 1 in 50. What is the average result per ticket? = You lose 30. The average win is 20.
+q In the prisoner game both do better by staying silent. Why do they often talk? = Each fears that the other will talk. Trust or repeat games can change that.
+q Friends call you to a car with a driver who has been drinking. What is your rule? = Never get in. Call home, at any hour, with no questions that night. Agree on it now.
+8 Body and mind
+M: Percent of what? Read a nutrition label for a whole packet.
+L: Test a diet claim: who was compared with whom?
+S: Hormones and sleep: why do teens feel awake late?
+W: Explain stress to a younger child: what the body does and why.
+H: Signs that a friend needs an adult's help: list five.
+A: Track sleep and mood for two weeks and look for a pattern.
+q A packet says 150 calories per serving and has 3 servings. You eat it all. How much is that? = 450 calories.
+q Everyone in a club is fit. Does the club make people fit? = Maybe, or fit people join it. Ask who joined, and what they were like before.
+q A friend says they do not want to live any more. What do you do? = Take it seriously, stay with them, and tell an adult at once, even if you promised to keep it secret.
+9 History and power
+M: Read a population pyramid.
+L: Same event, two textbooks. What does each leave out?
+S: How did clean water and vaccines change length of life?
+W: Write from a source: who made it, when, for whom, why?
+H: Apologising for something your group did: is it possible?
+A: Check a picture: when was it first posted? Use reverse image search.
+q Town A has 50 thefts among 100,000 people. Town B has 20 among 10,000. Where is the risk higher? = Town B. 200 against 50 for each 100,000.
+q A diary, a law and a photograph describe the same year. Which one is neutral? = None is fully neutral. Each was made by someone for a purpose.
+q An old photo is shared as today's news. How can you find out? = Reverse image search and a look at the first date.
+10 Build a tool
+M: Write a rule for n in a growing pattern, then let code print 100 terms.
+L: Debug on purpose: a friend hides three errors, you find them.
+S: Sensors: how does a phone know which way is up?
+W: Write a user guide of half a page.
+H: Take feedback from a real user without defending yourself.
+A: Plan, build a small version, test, improve.
+q Pattern: 2, 5, 10, 17, 26. What is the rule and the next number? = n² + 1, so 37.
+q Your program works for 10 inputs. Is it right? = Not proven. Test empty, very large, negative and strange inputs.
+q A user says your tool is confusing. What is your first question? = "What did you try to do, and what did you expect?"
+11 Ethics and AI
+M: Two error types: false alarm and missed case. Which is worse for a smoke alarm? For a court?
+L: A trolley question: talk about duties and results.
+S: How does face recognition work, and where does it fail?
+W: Write rules for AI in your school. Defend one that is unpopular.
+H: Whose voice was missing in your last group decision?
+A: Compare your own essay plan with one from a tool. Keep yours, borrow one idea, say so.
+q A smoke alarm rings during cooking. False alarm or missed case, which would you rather have? = The false alarm. A missed fire costs far more.
+q A hiring program learnt from 20 years of past decisions. What is the danger? = It copies the unfairness of the past.
+q You used an idea from an AI tool in your essay. What is honest? = Follow the school's rule and say where you used it.
+12 Own the year
+M: Mixed test of the year, self-marked, with a list of error types.
+L: Write a puzzle with a full solution and one tempting wrong path.
+S: Show your blind test with chart and limits.
+W: A speech on something you want to change.
+H: Write a thank-you letter to a teacher or relative and read it to them.
+A: Plan the next year: two skills, one service, one adventure.
+q The two digits of a number add up to 9. Swap them and the number grows by 27. What is it? = 36. Swapped it is 63.
+q Three boxes are labelled apples, oranges, mixed. All labels are wrong. From which box do you take one fruit to sort it out? = From the box labelled mixed. It holds only one kind, and the rest follows.
+q Which of your mistakes this year taught you the most? = Any honest answer. Keep it for next year.

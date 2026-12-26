@@ -1,0 +1,56 @@
+@slug sanatan-tirths-pilgrimage
+@group living
+@glyph तीर्थ
+@name Sacred Places || तीर्थ स्थान || તીર્થ સ્થાન
+@sub Jyotirlingas, Char Dham, Shakti Peeths, holy cities and rivers || ज्योतिर्लिंग, चार धाम, शक्तिपीठ, पवित्र नगर और नदियाँ || જ્યોતિર્લિંગ, ચાર ધામ, શક્તિપીઠ, પવિત્ર નગરો અને નદીઓ
+@lead Tirtha means a ford, a shallow place where a river can be crossed. A pilgrimage is a crossing from routine to reflection. Pilgrimage also tied the four corners of India together long before there were trains. || तीर्थ का अर्थ है घाट, जहाँ से नदी पार की जा सके। तीर्थयात्रा दिनचर्या से चिंतन की ओर पार जाना है। रेल से बहुत पहले तीर्थों ने भारत के चारों कोनों को जोड़ रखा था। || તીર્થ એટલે ઓવારો, જ્યાંથી નદી પાર કરી શકાય. તીર્થયાત્રા એ રોજિંદા જીવનથી ચિંતન તરફનું પાર જવું છે. રેલવેથી ઘણા સમય પહેલાં તીર્થોએ ભારતના ચારે ખૂણાને જોડી રાખ્યા હતા.
+@fact In Gujarat || गुजरात में || ગુજરાતમાં :: Somnath, Dwarka, Nageshwar, Ambaji, Pavagadh, Girnar, Dakor || सोमनाथ, द्वारका, नागेश्वर, अंबाजी, पावागढ़, गिरनार, डाकोर || સોમનાથ, દ્વારકા, નાગેશ્વર, અંબાજી, પાવાગઢ, ગિરનાર, ડાકોર
+# Twelve Jyotirlingas || बारह ज्योतिर्लिंग || બાર જ્યોતિર્લિંગ
+~ Three places are identified differently by different traditions, as noted below. || तीन स्थानों की पहचान पर परंपराओं में मतभेद है, जो नीचे बताया है। || ત્રણ સ્થાનની ઓળખ વિશે પરંપરાઓમાં મતભેદ છે, જે નીચે જણાવ્યો છે.
+* 1. Somnath || 1. सोमनाथ || 1. સોમનાથ
+- Prabhas Patan, Gujarat. Destroyed and rebuilt many times; the present temple was consecrated in 1951. || प्रभास पाटन, गुजरात। कई बार टूटा और फिर बना; वर्तमान मंदिर की प्राण प्रतिष्ठा 1951 में हुई। || પ્રભાસ પાટણ, ગુજરાત. ઘણી વાર તૂટ્યું અને ફરી બન્યું; હાલના મંદિરની પ્રાણ પ્રતિષ્ઠા 1951માં થઈ.
++ What faith has built can be built again. || श्रद्धा से बना फिर बनाया जा सकता है। || શ્રદ્ધાથી બનેલું ફરી બનાવી શકાય છે.
+* 2. Mallikarjuna || 2. मल्लिकार्जुन || 2. મલ્લિકાર્જુન
+- Srisailam, Andhra Pradesh. || श्रीशैलम, आंध्र प्रदेश। || શ્રીશૈલમ, આંધ્ર પ્રદેશ.
+* 3. Mahakaleshwar || 3. महाकालेश्वर || 3. મહાકાલેશ્વર
+- Ujjain, Madhya Pradesh. Known for the early morning Bhasma Aarti. || उज्जैन, मध्य प्रदेश। भोर की भस्म आरती के लिए प्रसिद्ध। || ઉજ્જૈન, મધ્ય પ્રદેશ. વહેલી સવારની ભસ્મ આરતી માટે પ્રસિદ્ધ.
+* 4. Omkareshwar || 4. ओंकारेश्वर || 4. ઓમકારેશ્વર
+- On an island in the Narmada, Madhya Pradesh. || नर्मदा के द्वीप पर, मध्य प्रदेश। || નર્મદાના ટાપુ પર, મધ્ય પ્રદેશ.
+* 5. Kedarnath || 5. केदारनाथ || 5. કેદારનાથ
+- Uttarakhand, at about 3,580 metres. Closed in winter. || उत्तराखंड, लगभग 3,580 मीटर की ऊँचाई पर। सर्दियों में बंद। || ઉત્તરાખંડ, આશરે 3,580 મીટરની ઊંચાઈએ. શિયાળામાં બંધ.
+* 6. Bhimashankar || 6. भीमाशंकर || 6. ભીમાશંકર
+- Near Pune, Maharashtra. A shrine in Assam is also claimed. || पुणे के पास, महाराष्ट्र। असम के एक स्थान का भी दावा है। || પુણે પાસે, મહારાષ્ટ્ર. આસામના એક સ્થાનનો પણ દાવો છે.
+* 7. Kashi Vishwanath || 7. काशी विश्वनाथ || 7. કાશી વિશ્વનાથ
+- Varanasi, Uttar Pradesh. || वाराणसी, उत्तर प्रदेश। || વારાણસી, ઉત્તર પ્રદેશ.
+* 8. Trimbakeshwar || 8. त्र्यंबकेश्वर || 8. ત્ર્યંબકેશ્વર
+- Near Nashik, Maharashtra, by the source of the Godavari. || नासिक के पास, महाराष्ट्र, गोदावरी के उद्गम के निकट। || નાસિક પાસે, મહારાષ્ટ્ર, ગોદાવરીના ઉદ્ગમ નજીક.
+* 9. Vaidyanath || 9. वैद्यनाथ || 9. વૈદ્યનાથ
+- Deoghar, Jharkhand; others hold it is Parli in Maharashtra. Shiva here is the "lord of physicians". || देवघर, झारखंड; कुछ परंपराएँ महाराष्ट्र के परली को मानती हैं। यहाँ शिव "वैद्यों के नाथ" हैं। || દેવઘર, ઝારખંડ; કેટલીક પરંપરાઓ મહારાષ્ટ્રના પરળીને માને છે. અહીં શિવ "વૈદ્યોના નાથ" છે.
+* 10. Nageshwar || 10. नागेश्वर || 10. નાગેશ્વર
+- Near Dwarka, Gujarat; Aundha in Maharashtra and Jageshwar in Uttarakhand are also named. || द्वारका के पास, गुजरात; महाराष्ट्र का औंढा और उत्तराखंड का जागेश्वर भी माने जाते हैं। || દ્વારકા પાસે, ગુજરાત; મહારાષ્ટ્રનું ઔંઢા અને ઉત્તરાખંડનું જાગેશ્વર પણ મનાય છે.
+* 11. Rameshwaram || 11. रामेश्वरम || 11. રામેશ્વરમ
+- Tamil Nadu. Tradition says Rama worshipped Shiva here: Vishnu's avatar bows to Shiva. || तमिलनाडु। परंपरा के अनुसार राम ने यहाँ शिव की पूजा की: विष्णु के अवतार शिव को नमन करते हैं। || તમિલનાડુ. પરંપરા પ્રમાણે રામે અહીં શિવની પૂજા કરી: વિષ્ણુના અવતાર શિવને નમન કરે છે.
+* 12. Grishneshwar || 12. घृष्णेश्वर || 12. ઘૃષ્ણેશ્વર
+- Beside the Ellora caves, Maharashtra. || एलोरा गुफाओं के पास, महाराष्ट्र। || ઇલોરાની ગુફાઓ પાસે, મહારાષ્ટ્ર.
+# Char Dham || चार धाम || ચાર ધામ
+~ Four dhams at the four ends of India. (The "Chota Char Dham" of Uttarakhand are Yamunotri, Gangotri, Kedarnath and Badrinath.) || भारत के चार छोरों पर चार धाम। (उत्तराखंड के "छोटे चार धाम" हैं यमुनोत्री, गंगोत्री, केदारनाथ और बद्रीनाथ।) || ભારતના ચાર છેડે ચાર ધામ. (ઉત્તરાખંડના "છોટા ચાર ધામ" છે યમુનોત્રી, ગંગોત્રી, કેદારનાથ અને બદરીનાથ.)
+* North: Badrinath || उत्तर: बद्रीनाथ || ઉત્તર: બદરીનાથ
+- Uttarakhand. Vishnu in meditation. || उत्तराखंड। ध्यान में लीन विष्णु। || ઉત્તરાખંડ. ધ્યાનમાં લીન વિષ્ણુ.
+* West: Dwarka || पश्चिम: द्वारका || પશ્ચિમ: દ્વારકા
+- Gujarat. Krishna the king, Dwarkadhish. || गुजरात। राजा कृष्ण, द्वारकाधीश। || ગુજરાત. રાજા કૃષ્ણ, દ્વારકાધીશ.
+* East: Puri || पूर्व: पुरी || પૂર્વ: પુરી
+- Odisha. Jagannath with his brother Balabhadra and sister Subhadra. || ओडिशा। भाई बलभद्र और बहन सुभद्रा के साथ जगन्नाथ। || ઓડિશા. ભાઈ બલભદ્ર અને બહેન સુભદ્રા સાથે જગન્નાથ.
+* South: Rameshwaram || दक्षिण: रामेश्वरम || દક્ષિણ: રામેશ્વરમ
+- Tamil Nadu. The only one of the four that is a Shiva shrine. || तमिलनाडु। चारों में एकमात्र शिव मंदिर। || તમિલનાડુ. ચારમાં એકમાત્ર શિવ મંદિર.
+# Goddess, cities and rivers || देवी, नगर और नदियाँ || દેવી, નગરો અને નદીઓ
+* Shakti Peeths || शक्तिपीठ || શક્તિપીઠ
+- Places where parts of Sati's body are said to have fallen, spread across India and its neighbours. Texts count 51, 52 or 108. Kamakhya, Kalighat, Hinglaj (Pakistan) and Ambaji are well known. || वे स्थान जहाँ सती के अंग गिरे माने जाते हैं, भारत और पड़ोसी देशों में। ग्रंथ 51, 52 या 108 गिनते हैं। कामाख्या, कालीघाट, हिंगलाज (पाकिस्तान) और अंबाजी प्रसिद्ध हैं। || એ સ્થાનો જ્યાં સતીનાં અંગ પડ્યાં મનાય છે, ભારત અને પડોશી દેશોમાં. ગ્રંથો 51, 52 કે 108 ગણે છે. કામાખ્યા, કાલીઘાટ, હિંગળાજ (પાકિસ્તાન) અને અંબાજી પ્રસિદ્ધ છે.
+* Seven holy cities (Sapta Puri) || सप्त पुरी || સપ્ત પુરી
+- Ayodhya, Mathura, Haridwar, Kashi, Kanchi, Ujjain and Dwarka. || अयोध्या, मथुरा, हरिद्वार, काशी, कांची, उज्जैन और द्वारका। || અયોધ્યા, મથુરા, હરિદ્વાર, કાશી, કાંચી, ઉજ્જૈન અને દ્વારકા.
+* Seven rivers || सप्त नदी || સપ્ત નદી
+% गङ्गे च यमुने चैव गोदावरि सरस्वति । नर्मदे सिन्धो कावेरि जलेऽस्मिन् सन्निधिं कुरु ॥
+- A bathing verse that calls Ganga, Yamuna, Godavari, Saraswati, Narmada, Sindhu and Kaveri into the water in your bucket. || स्नान का श्लोक, जो गंगा, यमुना, गोदावरी, सरस्वती, नर्मदा, सिंधु और कावेरी को आपकी बाल्टी के जल में बुलाता है। || સ્નાનનો શ્લોક, જે ગંગા, યમુના, ગોદાવરી, સરસ્વતી, નર્મદા, સિંધુ અને કાવેરીને તમારી ડોલના પાણીમાં બોલાવે છે.
++ Then no water is ordinary, and none should be wasted. || तब कोई जल साधारण नहीं, और किसी को बर्बाद नहीं करना चाहिए। || ત્યારે કોઈ પાણી સામાન્ય નથી, અને કોઈનો બગાડ ન થાય.
+* Kumbh Mela || कुंभ मेला || કુંભ મેળો
+- Held in turn at Prayagraj, Haridwar, Ujjain and Nashik, where drops of nectar are said to have fallen. UNESCO lists it as heritage of humanity. || बारी-बारी से प्रयागराज, हरिद्वार, उज्जैन और नासिक में, जहाँ अमृत की बूँदें गिरी मानी जाती हैं। यूनेस्को ने इसे मानवता की धरोहर माना है। || વારાફરતી પ્રયાગરાજ, હરિદ્વાર, ઉજ્જૈન અને નાસિકમાં, જ્યાં અમૃતનાં ટીપાં પડ્યાં મનાય છે. યુનેસ્કોએ તેને માનવજાતનો વારસો ગણ્યો છે.
+@src Jyotirlinga: the list and the disputed sites | https://en.wikipedia.org/wiki/Jyotirlinga

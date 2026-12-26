@@ -1,0 +1,129 @@
+title: Eighteen
+sub: Learn how to learn anything, and decide for yourself
+lead: From here the page speaks to the young adult first. Parents, your part is to be asked, to answer honestly and to enjoy the company.
+brain: You can now learn almost any subject to a useful level, with a plan and patience. | Judgement about risk and people keeps growing through your twenties. | Deep work is a skill. So is rest. | New places reset habits, good and bad. Choose them in the first weeks.
+goals: Teaches self a new subject in 12 weeks and proves it with a result | Reasons with base rates, expected value and margins | Reads a paper or a report critically | Writes clearly for a busy reader | Uses AI for speed, never for judgement | Keeps body, money and friendships in working order
+shelf: One classic in your field | A notes system you really use | Running shoes, or anything that moves you | A second language course | A simple toolbox and first-aid kit
+projects: Learn a subject in 12 weeks and publish what you made | Solve one problem for a real customer or community | Read ten books from outside your field
+skip: Do not measure yourself by the feeds of others. | Do not borrow for things that lose value. | Do not wait for permission to begin. Start small, legal and safe.
+schools: This is the first year of university, training, work or a gap year in most systems. The strands stay the same and the syllabus is yours. Good open courses exist in every subject, many of them free.
+1 Learn to learn
+M: Take apart a formula you use: where does each part come from?
+L: First principles: explain a fridge from pressure and heat only.
+S: Read a review article before single papers.
+W: Teach-back: explain it in 200 words without special terms.
+H: Beginner's humility: say "I do not know yet" five times this week.
+A: Build a course for yourself: goal, sources, weekly output, test.
+q You study a new subject for 12 weeks. How do you know that you learnt it? = By a result set at the start: a talk, a tool, an exam or a solved problem.
+q Reading feels smooth but you cannot explain it. What is that called? = The illusion of knowing. Close the book and explain.
+q A senior uses a word you do not know, and all nod. What do you do? = Ask. Half the room is often grateful.
+2 Base rates
+M: Bayes with odds: start, evidence, update.
+L: A taxi puzzle: 85% green, 15% blue, a witness is 80% right and says blue.
+S: Why do many published results fail when repeated?
+W: Write a forecast with a number, a date and a reason.
+H: First impressions: update one on purpose.
+A: Keep a prediction log. How often are your 80% claims right?
+q 85% of taxis are green and 15% blue. A witness, right 80% of the time, says it was blue. How likely is blue? = About 41%. 12 true blue against 17 false.
+q You are "90% sure" of ten things. How many should be wrong? = About one. If five are wrong, turn your confidence down.
+q You disliked someone at first and new facts speak for them. What do you do? = Change your view, and tell yourself that this is strength.
+3 Risk and money
+M: Expected value and ruin: why should you not bet everything on a good bet?
+L: Insurance has a negative average for you. When is it still wise?
+S: How do index funds spread risk?
+W: Explain compound interest to your younger self.
+H: Talk about money before you share a flat or a trip.
+A: Automate: save first, spend after.
+q A coin pays 2.5 times your stake for heads and nothing for tails. Should you stake everything, again and again? = No. The average is good, and one tail takes everything. Stake a small part.
+q Insurance loses money on average. When is it wise? = When the loss would ruin you: health, home, liability. Not for small gadgets.
+q You will share a flat. Which three money talks come first? = Rent and deposit, shared costs, and what happens if one person leaves.
+4 Writing that works
+M: Percent and percentage points: from 4% to 5%.
+L: Put the answer first, then three reasons.
+S: Read methods before conclusions.
+W: Cut a text to half its length and lose nothing.
+H: Write the hard message, wait an hour, read it as the receiver.
+A: Draft alone, then let a tool attack it, then decide yourself.
+q A rate goes from 4% to 5%. How do you report it? = Up by 1 percentage point, or by 25%. Say which.
+q A busy person reads only your first two lines. What must be there? = What you want or what you found, and why it matters to them.
+q You are furious and the message is ready. What now? = Wait. Remove each line about their character. Keep facts, effect and request.
+5 Systems and ethics
+M: Queues: why does a line explode when a desk is 95% busy?
+L: The veil: design rules without knowing who you will be.
+S: Climate, health or energy: draw the system with its loops.
+W: Write both sides of a hard ethical case.
+H: When did you last pay a price for a principle?
+A: Ask who gains, who pays and who was not asked.
+q You must design the rules of a society without knowing which person you will be. What changes? = You take more care of the weakest place, because it might be yours.
+q A hospital runs at 99% of its beds. Why is that a problem? = There is no room for normal ups and downs, so waiting times explode.
+q Your team wants to hide a small safety problem. What do you do? = Say it clearly, in writing if needed, first inside the team, then to those who can act.
+6 Code, data, tools
+M: Averages with confidence: mean and range, not just one number.
+L: Test on data you did not train on. Why?
+S: Reproduce one published chart from its raw data.
+W: Document your work so that you can return in a year.
+H: Review another person's work with respect and precision.
+A: Automate a weekly task from start to finish, with a check that shouts when it fails.
+q A model is 99% right on the data it learnt from and 60% on new data. What happened? = It learnt the examples by heart. That is called overfitting.
+q Why test on data the model has never seen? = Because the future will be new too.
+q You review a friend's weak work. How do you begin? = With the goal and what works, then the two changes that matter most, with reasons.
+7 Persuade and negotiate
+M: Split a bill, a prize and a workload fairly. Three different rules.
+L: Your best alternative: why does it decide a negotiation?
+S: What do studies say about first offers and anchors?
+W: Prepare a one-page negotiation plan.
+H: Find the interest behind the position.
+A: Role-play a salary talk with a friend or a tool.
+q What gives you strength in a negotiation? = A good alternative if you walk away. Improve it before you talk.
+q They say, "This is our policy." What can you ask? = "What is the policy meant to protect? Is there another way to protect it?"
+q The other person gets loud. What do you do with your voice? = Slower and lower. Offer a break. Do not bargain in anger.
+8 The healthy engine
+M: Dose and response: more is not always better.
+L: Judge a supplement claim by trial, size, funding, effect.
+S: Sleep, strength, stamina, food: what is well supported?
+W: Write a health plan you would follow in a bad week.
+H: Alcohol, pressure and care for friends: decide your rules sober.
+A: Book your own eye, dental and health checks.
+q A study paid by the maker finds that the product works. Ignore it? = Not ignore, but look harder: size, comparison, and whether others found the same.
+q Which plan survives a bad week, one hour daily or ten minutes daily with extra on good days? = Ten minutes. A small rule that is kept beats a big one that breaks.
+q A friend is very drunk and cannot be woken. What do you do? = Call emergency services, lay them on their side, stay. Never leave them to sleep it off.
+9 Make things people need
+M: Unit economics: price, cost, how many until break-even?
+L: Test the riskiest assumption first.
+S: Prototype, measure, learn: one full loop in a week.
+W: Interview five users. Ask about the past, not about the future.
+H: Hear "no" ten times and stay friendly.
+A: Build the first version by hand before you automate.
+q You sell at 300, each unit costs 180, and fixed costs are 24,000. How many to break even? = 200. Each sale leaves 120.
+q "Would you buy this?" Everyone says yes. Why is that weak evidence? = It costs nothing to say. Ask what they did last time, or take a pre-order.
+q Your idea was turned down again. What is worth asking? = "What would have made it a yes?"
+10 Culture and history
+M: Compare countries by median, not only by mean. Why?
+L: Would you have seen it? Avoid judging the past with today's knowledge only.
+S: One discovery that many cultures share. Trace it.
+W: Read one book from a country you know little about.
+H: Cook, listen or work with people unlike you.
+A: Learn 300 words of a new language with spaced cards.
+q Mean income rises while the median stays the same. What happened? = The gains went mostly to the top.
+q "They should have known." What thinking trap is this? = Hindsight. The end looks clear only afterwards. Ask what was known then.
+q You offended someone from another culture without wanting to. What helps? = Say sorry for the effect, ask, learn, and do not defend at length.
+11 Lead yourself
+M: Plan with ranges: best, likely, worst. Then add a third.
+L: Which decisions can be undone? Decide those fast.
+S: Habits: cue, action, reward. Redesign one.
+W: Weekly review: done, learnt, next, stop.
+H: Ask two friends what they rely on you for.
+A: Set rules for attention: when are you unreachable?
+q Your plans always take longer than you think. What is a better way to estimate? = Look at how long similar things took last time, not at how you hope it will go.
+q Which decisions deserve most time? = Those that are big and hard to undo.
+q Two friends tell you what they rely on you for. Why does it matter? = It shows your real strengths, which you may take for granted.
+12 Show it
+M: Explain the maths behind your project to a beginner and to an expert.
+L: Write the five best objections to your work and answer them.
+S: Share the data and the method.
+W: Publish it: a page, a talk or a video.
+H: Celebrate with those who helped.
+A: Choose what to learn next, and what to drop.
+q You toss a fair coin until the first head. How many tosses on average? = 2.
+q Three switches outside, one lamp inside a closed room. You may enter once. How do you find the switch? (An old lamp that gets warm.) = Turn on 1, wait, turn it off, turn on 2, go in. Lit: 2. Warm: 1. Cold: 3.
+q What will you stop doing next year to make room? = One clear thing. Room does not appear by itself.

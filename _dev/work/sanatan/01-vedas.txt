@@ -1,0 +1,53 @@
+@slug sanatan-vedas
+@group shruti
+@glyph ॐ
+@name The Four Vedas || चार वेद || ચાર વેદ
+@sub The oldest sacred texts of India, heard and handed down by memory || भारत के सबसे प्राचीन पवित्र ग्रंथ, जो सुनकर और याद करके आगे बढ़े || ભારતના સૌથી પ્રાચીન પવિત્ર ગ્રંથો, જે સાંભળીને અને યાદ રાખીને આગળ વધ્યા
+@lead Veda means knowledge. The Vedas are called shruti, "that which was heard", because the rishis are said to have received them in deep meditation, not composed them. For thousands of years they were passed from teacher to student by voice alone. || वेद का अर्थ है ज्ञान। वेदों को श्रुति, यानी "जो सुना गया", कहते हैं, क्योंकि माना जाता है कि ऋषियों ने इन्हें रचा नहीं, गहरे ध्यान में पाया। हज़ारों वर्षों तक ये केवल वाणी से गुरु से शिष्य तक पहुँचे। || વેદ એટલે જ્ઞાન. વેદોને શ્રુતિ, એટલે કે "જે સાંભળ્યું", કહે છે, કારણ કે ઋષિઓએ તેને રચ્યા નહીં પણ ઊંડા ધ્યાનમાં મેળવ્યા એમ મનાય છે. હજારો વર્ષ સુધી તે માત્ર વાણીથી ગુરુ પાસેથી શિષ્ય સુધી પહોંચ્યા.
+@fact How many || कितने || કેટલા :: Four: Rig, Yajur, Sama, Atharva || चार: ऋग्, यजुर्, साम, अथर्व || ચાર: ઋગ્, યજુર્, સામ, અથર્વ
+@fact Arranged by || किसने व्यवस्थित किए || કોણે ગોઠવ્યા :: Maharshi Veda Vyasa, by tradition || परंपरा के अनुसार महर्षि वेदव्यास || પરંપરા પ્રમાણે મહર્ષિ વેદવ્યાસ
+@fact Language || भाषा || ભાષા :: Vedic Sanskrit || वैदिक संस्कृत || વૈદિક સંસ્કૃત
+@fact Age || समय || સમય :: Tradition calls them eternal. Most scholars place the Rigveda around 1500 to 1000 BCE. || परंपरा इन्हें अनादि मानती है। अधिकतर विद्वान ऋग्वेद को लगभग 1500 से 1000 ईसा पूर्व का मानते हैं। || પરંપરા તેને અનાદિ માને છે. મોટા ભાગના વિદ્વાનો ઋગ્વેદને આશરે ઈ.સ. પૂર્વે 1500 થી 1000નો માને છે.
+# The four Vedas || चारों वेद || ચારેય વેદ
+* Rigveda || ऋग्वेद || ઋગ્વેદ
+- The Veda of praise. 1,028 hymns in 10 books (mandalas), with about 10,552 mantras, address Agni, Indra, Varuna, Ushas and others. It wonders about nature, truth and how the universe began. The Gayatri Mantra is in its third book. || स्तुति का वेद। 10 मंडलों में 1,028 सूक्त और लगभग 10,552 मंत्र हैं, जो अग्नि, इंद्र, वरुण, उषा आदि को संबोधित हैं। इसमें प्रकृति, सत्य और सृष्टि के आरंभ पर विचार है। गायत्री मंत्र इसके तीसरे मंडल में है। || સ્તુતિનો વેદ. 10 મંડળમાં 1,028 સૂક્ત અને આશરે 10,552 મંત્ર છે, જે અગ્નિ, ઇન્દ્ર, વરુણ, ઉષા વગેરેને સંબોધે છે. તેમાં પ્રકૃતિ, સત્ય અને સૃષ્ટિના આરંભ વિશે વિચાર છે. ગાયત્રી મંત્ર તેના ત્રીજા મંડળમાં છે.
++ Look at the world with wonder and gratitude. || संसार को आश्चर्य और कृतज्ञता से देखो। || જગતને આશ્ચર્ય અને કૃતજ્ઞતાથી જુઓ.
+* Yajurveda || यजुर्वेद || યજુર્વેદ
+- The Veda of action. It gives the words spoken while performing a yajna. It has two streams: Shukla (white), where mantras stand alone in 40 chapters, and Krishna (black), where mantras and explanation are mixed. The Shri Rudram and the Isha Upanishad belong here. || कर्म का वेद। यज्ञ करते समय बोले जाने वाले मंत्र इसमें हैं। इसकी दो धाराएँ हैं: शुक्ल, जिसमें 40 अध्यायों में केवल मंत्र हैं, और कृष्ण, जिसमें मंत्र और व्याख्या साथ हैं। श्री रुद्रम् और ईशोपनिषद इसी में हैं। || કર્મનો વેદ. યજ્ઞ કરતી વખતે બોલાતા મંત્રો તેમાં છે. તેની બે ધારા છે: શુક્લ, જેમાં 40 અધ્યાયમાં માત્ર મંત્રો છે, અને કૃષ્ણ, જેમાં મંત્ર અને સમજૂતી સાથે છે. શ્રી રુદ્રમ્ અને ઈશોપનિષદ આમાં છે.
++ Good words must become good action. || अच्छे शब्द अच्छे कर्म बनने चाहिए। || સારા શબ્દો સારા કર્મ બનવા જોઈએ.
+* Samaveda || सामवेद || સામવેદ
+- The Veda of song. It has 1,875 verses, most of them taken from the Rigveda and set to melody for singing at the yajna. Tradition sees it as a root of Indian music. In the Gita (10.22) Krishna says, "Of the Vedas I am the Samaveda". || गान का वेद। इसमें 1,875 मंत्र हैं। अधिकतर ऋग्वेद से लिए गए हैं और यज्ञ में गाने के लिए स्वरबद्ध हैं। परंपरा इसे भारतीय संगीत का एक मूल मानती है। गीता (10.22) में कृष्ण कहते हैं, "वेदों में मैं सामवेद हूँ"। || ગાનનો વેદ. તેમાં 1,875 મંત્રો છે. મોટા ભાગના ઋગ્વેદમાંથી લેવાયા છે અને યજ્ઞમાં ગાવા માટે સ્વરબદ્ધ છે. પરંપરા તેને ભારતીય સંગીતનું એક મૂળ માને છે. ગીતા (10.22)માં કૃષ્ણ કહે છે, "વેદોમાં હું સામવેદ છું".
++ Devotion can be sung. || भक्ति गाई भी जा सकती है। || ભક્તિ ગાઈ પણ શકાય.
+* Atharvaveda || अथर्ववेद || અથર્વવેદ
+- The Veda of everyday life. About 730 hymns in 20 books (kandas) speak of health, home, marriage, long life, good rule and peace. Its Prithvi Sukta is a hymn to the Earth as mother of all. Ayurveda is traditionally linked to it. || रोज़मर्रा के जीवन का वेद। 20 कांडों में लगभग 730 सूक्त स्वास्थ्य, घर, विवाह, दीर्घायु, सुशासन और शांति की बात करते हैं। इसका पृथ्वी सूक्त धरती को सबकी माता कहता है। आयुर्वेद परंपरा से इसी से जुड़ा है। || રોજિંદા જીવનનો વેદ. 20 કાંડમાં આશરે 730 સૂક્ત આરોગ્ય, ઘર, લગ્ન, દીર્ઘાયુ, સારા શાસન અને શાંતિની વાત કરે છે. તેનું પૃથ્વી સૂક્ત ધરતીને સૌની માતા કહે છે. આયુર્વેદ પરંપરાથી તેની સાથે જોડાયેલો છે.
+% माता भूमिः पुत्रोऽहं पृथिव्याः
++ The Earth is my mother, I am her child (12.1.12). || भूमि मेरी माता है, मैं उसका पुत्र हूँ (12.1.12)। || ભૂમિ મારી માતા છે, હું તેનો પુત્ર છું (12.1.12).
+# The four layers inside each Veda || हर वेद के चार भाग || દરેક વેદના ચાર ભાગ
+* Samhita || संहिता || સંહિતા
+- The core collection of mantras. When people say "the Veda", they often mean this part. || मंत्रों का मूल संग्रह। लोग जब "वेद" कहते हैं तो अक्सर इसी भाग की बात करते हैं। || મંત્રોનો મૂળ સંગ્રહ. લોકો જ્યારે "વેદ" કહે છે ત્યારે ઘણી વાર આ ભાગની વાત કરે છે.
+* Brahmana || ब्राह्मण || બ્રાહ્મણ
+- Prose that explains how and why a yajna is performed, with many old stories. The Shatapatha and Aitareya Brahmana are well known. This is the name of a text, not of a community. || गद्य ग्रंथ, जो बताते हैं कि यज्ञ कैसे और क्यों किया जाता है, साथ में कई पुरानी कथाएँ भी हैं। शतपथ और ऐतरेय ब्राह्मण प्रसिद्ध हैं। यह ग्रंथ का नाम है, किसी समुदाय का नहीं। || ગદ્ય ગ્રંથો, જે સમજાવે છે કે યજ્ઞ કેવી રીતે અને શા માટે થાય છે, સાથે ઘણી જૂની કથાઓ પણ છે. શતપથ અને ઐતરેય બ્રાહ્મણ જાણીતા છે. આ ગ્રંથનું નામ છે, કોઈ સમુદાયનું નહીં.
+* Aranyaka || आरण्यक || આરણ્યક
+- "Forest texts", studied in the quiet of the forest. Here the outer ritual begins to turn into inner reflection. || "वन के ग्रंथ", जिन्हें वन की शांति में पढ़ा जाता था। यहाँ बाहरी अनुष्ठान भीतर के चिंतन में बदलने लगता है। || "વનના ગ્રંથો", જે વનની શાંતિમાં ભણાતા. અહીં બહારની વિધિ અંદરના ચિંતનમાં બદલાવા લાગે છે.
+* Upanishad || उपनिषद || ઉપનિષદ
+- The last and most philosophical part, also called Vedanta, "the end of the Veda". It asks: who am I, and what is real? || अंतिम और सबसे दार्शनिक भाग, जिसे वेदांत यानी "वेद का अंत" भी कहते हैं। यह पूछता है: मैं कौन हूँ, और सत्य क्या है? || છેલ્લો અને સૌથી તત્ત્વજ્ઞાનવાળો ભાગ, જેને વેદાંત એટલે કે "વેદનો અંત" પણ કહે છે. તે પૂછે છે: હું કોણ છું, અને સત્ય શું છે?
+# Famous hymns to know || प्रसिद्ध सूक्त || જાણવા જેવાં પ્રસિદ્ધ સૂક્ત
+* Nasadiya Sukta (Rigveda 10.129) || नासदीय सूक्त (ऋग्वेद 10.129) || નાસદીય સૂક્ત (ઋગ્વેદ 10.129)
+- The hymn of creation. "Then there was neither being nor non-being." It ends with an open question: perhaps even the One who watches from the highest heaven knows how it began, or perhaps not. || सृष्टि का सूक्त। "तब न सत् था, न असत्।" यह खुले प्रश्न पर समाप्त होता है: सबसे ऊँचे लोक से देखने वाला शायद जानता हो कि यह कैसे शुरू हुआ, या शायद वह भी नहीं। || સૃષ્ટિનું સૂક્ત. "ત્યારે ન સત્ હતું, ન અસત્." તે ખુલ્લા પ્રશ્ન પર પૂરું થાય છે: સૌથી ઊંચા લોકમાંથી જોનાર કદાચ જાણતો હોય કે આ કેવી રીતે શરૂ થયું, અથવા કદાચ તે પણ નહીં.
++ To say "I do not know" is part of wisdom. || "मैं नहीं जानता" कहना भी ज्ञान का हिस्सा है। || "હું નથી જાણતો" કહેવું પણ જ્ઞાનનો ભાગ છે.
+* Purusha Sukta (Rigveda 10.90) || पुरुष सूक्त (ऋग्वेद 10.90) || પુરુષ સૂક્ત (ઋગ્વેદ 10.90)
+- It pictures the whole universe as one cosmic Person with a thousand heads and eyes, from whom everything comes. || यह पूरे ब्रह्मांड को हज़ार सिर और हज़ार आँखों वाले एक विराट पुरुष के रूप में देखता है, जिससे सब कुछ उत्पन्न हुआ। || તે આખા બ્રહ્માંડને હજાર માથાં અને હજાર આંખોવાળા એક વિરાટ પુરુષ રૂપે જુએ છે, જેમાંથી બધું ઉત્પન્ન થયું.
+* Hymn of unity (Rigveda 10.191) || संज्ञान सूक्त (ऋग्वेद 10.191) || સંજ્ઞાન સૂક્ત (ઋગ્વેદ 10.191)
+% सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम्
+- The closing hymn of the Rigveda is a prayer for people to live and think together. || ऋग्वेद का अंतिम सूक्त लोगों के मिलकर रहने और सोचने की प्रार्थना है। || ઋગ્વેદનું છેલ્લું સૂક્ત લોકો સાથે મળીને રહે અને વિચારે તેની પ્રાર્થના છે.
++ Walk together, speak together, let your minds agree. || साथ चलो, साथ बोलो, तुम्हारे मन एक हों। || સાથે ચાલો, સાથે બોલો, તમારાં મન એક થાઓ.
+* "Truth is one" (Rigveda 1.164.46) || "सत्य एक है" (ऋग्वेद 1.164.46) || "સત્ય એક છે" (ઋગ્વેદ 1.164.46)
+% एकं सद्विप्रा बहुधा वदन्ति
+- One line that explains why so many names and forms of God sit together in this tradition. || एक पंक्ति, जो बताती है कि इस परंपरा में ईश्वर के इतने नाम और रूप साथ क्यों रहते हैं। || એક પંક્તિ, જે સમજાવે છે કે આ પરંપરામાં ઈશ્વરનાં આટલાં નામ અને રૂપ સાથે કેમ રહે છે.
++ Truth is one; the wise speak of it in many ways. || सत्य एक है, ज्ञानी उसे अनेक तरह से कहते हैं। || સત્ય એક છે, જ્ઞાનીઓ તેને અનેક રીતે કહે છે.
+# Good to know || जानने योग्य || જાણવા જેવું
+* How they survived without writing || बिना लिखे कैसे बचे || લખ્યા વિના કેવી રીતે સચવાયા
+- Students learned each verse in several patterns (pada, krama, jata, ghana) in which words are repeated forwards and backwards, so an error is easily caught. UNESCO lists the tradition of Vedic chanting as heritage of humanity. || शिष्य हर मंत्र को कई तरह के पाठ (पद, क्रम, जटा, घन) में सीखते थे, जिनमें शब्द आगे-पीछे दोहराए जाते हैं, इसलिए गलती तुरंत पकड़ी जाती है। यूनेस्को ने वैदिक मंत्रोच्चार की परंपरा को मानवता की धरोहर माना है। || શિષ્યો દરેક મંત્ર અનેક પ્રકારના પાઠ (પદ, ક્રમ, જટા, ઘન)માં શીખતા, જેમાં શબ્દો આગળ-પાછળ ફરી બોલાય છે, તેથી ભૂલ તરત પકડાય છે. યુનેસ્કોએ વૈદિક મંત્રોચ્ચારની પરંપરાને માનવજાતનો વારસો ગણી છે.
+* Women rishis || ऋषिकाएँ || ઋષિકાઓ
+- Several hymns are credited to women seers, among them Lopamudra, Apala, Ghosha and Vagambhrini. || कई सूक्त ऋषिकाओं के नाम हैं, जैसे लोपामुद्रा, अपाला, घोषा और वागाम्भृणी। || ઘણાં સૂક્ત ઋષિકાઓના નામે છે, જેમ કે લોપામુદ્રા, અપાલા, ઘોષા અને વાગામ્ભૃણી.
+@src Vedic Heritage Portal, Government of India: the Samhitas | https://vedicheritage.gov.in/samhitas

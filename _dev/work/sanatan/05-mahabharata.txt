@@ -1,0 +1,77 @@
+@slug sanatan-mahabharata
+@group itihasa
+@glyph जय
+@name Mahabharata || महाभारत || મહાભારત
+@sub One family, one kingdom, and every kind of human choice || एक परिवार, एक राज्य, और मनुष्य के हर तरह के निर्णय || એક પરિવાર, એક રાજ્ય, અને માણસના દરેક પ્રકારના નિર્ણય
+@lead The Mahabharata says of itself: "What is found here may be found elsewhere; what is not here is nowhere." It is the story of cousins at war, but its real subject is dharma when no choice is fully clean. || महाभारत अपने बारे में कहता है: "जो यहाँ है वह कहीं और भी मिल सकता है; जो यहाँ नहीं है, वह कहीं नहीं है।" यह भाइयों के युद्ध की कथा है, पर इसका असली विषय है वह धर्म, जब कोई भी विकल्प पूरी तरह निर्दोष न हो। || મહાભારત પોતાના વિશે કહે છે: "જે અહીં છે તે બીજે પણ મળી શકે; જે અહીં નથી, તે ક્યાંય નથી." આ ભાઈઓના યુદ્ધની કથા છે, પણ તેનો સાચો વિષય છે ધર્મ, જ્યારે કોઈ પણ વિકલ્પ પૂરેપૂરો નિર્દોષ ન હોય.
+@fact Author || रचयिता || રચયિતા :: Maharshi Veda Vyasa; Ganesha as scribe in popular tradition || महर्षि वेदव्यास; लोकपरंपरा में लेखक गणेश || મહર્ષિ વેદવ્યાસ; લોકપરંપરામાં લખનાર ગણેશ
+@fact Size || आकार || કદ :: Traditionally 100,000 shlokas in 18 books (parvas) || परंपरा से 18 पर्वों में एक लाख श्लोक || પરંપરાથી 18 પર્વમાં એક લાખ શ્લોક
+@fact The war || युद्ध || યુદ્ધ :: 18 days at Kurukshetra || कुरुक्षेत्र में 18 दिन || કુરુક્ષેત્રમાં 18 દિવસ
+@fact Within it || इसके भीतर || તેની અંદર :: Bhagavad Gita, Vishnu Sahasranama, Vidura Niti || भगवद्गीता, विष्णु सहस्रनाम, विदुर नीति || ભગવદ્ગીતા, વિષ્ણુ સહસ્રનામ, વિદુર નીતિ
+# The eighteen parvas || अठारह पर्व || અઢાર પર્વ
+* 1. Adi Parva || 1. आदि पर्व || 1. આદિ પર્વ
+- The beginnings: Bhishma's vow, the birth of the Pandavas and Kauravas, their training under Drona, the house of lac, and Draupadi's marriage. || आरंभ: भीष्म की प्रतिज्ञा, पांडवों और कौरवों का जन्म, द्रोण से शिक्षा, लाक्षागृह और द्रौपदी का विवाह। || આરંભ: ભીષ્મની પ્રતિજ્ઞા, પાંડવો અને કૌરવોનો જન્મ, દ્રોણ પાસે શિક્ષણ, લાક્ષાગૃહ અને દ્રૌપદીનાં લગ્ન.
+* 2. Sabha Parva || 2. सभा पर्व || 2. સભા પર્વ
+- The splendid hall at Indraprastha, the dice game with Shakuni, and Draupadi insulted in open court. Most elders stay silent. || इंद्रप्रस्थ का भव्य सभाभवन, शकुनि के साथ द्यूत, और भरी सभा में द्रौपदी का अपमान। अधिकतर बड़े मौन रहते हैं। || ઇન્દ્રપ્રસ્થનો ભવ્ય સભાખંડ, શકુનિ સાથે દ્યૂત, અને ભરી સભામાં દ્રૌપદીનું અપમાન. મોટા ભાગના વડીલો મૌન રહે છે.
++ Silence in front of injustice also has a price. || अन्याय के सामने मौन की भी कीमत होती है। || અન્યાય સામે મૌનની પણ કિંમત ચૂકવવી પડે છે.
+* 3. Vana Parva || 3. वन पर्व || 3. વન પર્વ
+- Twelve years in the forest. Arjuna wins divine weapons, and Yudhishthira saves his brothers by answering the questions of a Yaksha. It also holds the stories of Nala-Damayanti and Savitri. || बारह वर्ष का वनवास। अर्जुन दिव्यास्त्र पाते हैं और युधिष्ठिर यक्ष के प्रश्नों का उत्तर देकर भाइयों को बचाते हैं। इसी में नल-दमयंती और सावित्री की कथाएँ हैं। || બાર વર્ષનો વનવાસ. અર્જુન દિવ્યાસ્ત્ર મેળવે છે અને યુધિષ્ઠિર યક્ષના પ્રશ્નોના જવાબ આપીને ભાઈઓને બચાવે છે. નળ-દમયંતી અને સાવિત્રીની કથાઓ પણ આમાં છે.
+* 4. Virata Parva || 4. विराट पर्व || 4. વિરાટ પર્વ
+- The thirteenth year, spent in disguise at King Virata's court. || तेरहवाँ वर्ष, राजा विराट के यहाँ अज्ञातवास में। || તેરમું વર્ષ, રાજા વિરાટને ત્યાં અજ્ઞાતવાસમાં.
+* 5. Udyoga Parva || 5. उद्योग पर्व || 5. ઉદ્યોગ પર્વ
+- Peace is attempted. Krishna goes as envoy; the Pandavas are ready to settle for five villages. Duryodhana refuses even a needlepoint of land. Vidura Niti is here. || शांति का प्रयास। कृष्ण दूत बनकर जाते हैं; पांडव पाँच गाँव पर भी तैयार हैं। दुर्योधन सुई की नोक जितनी भूमि भी नहीं देता। विदुर नीति यहीं है। || શાંતિનો પ્રયાસ. કૃષ્ણ દૂત બનીને જાય છે; પાંડવો પાંચ ગામથી પણ રાજી છે. દુર્યોધન સોયની અણી જેટલી જમીન પણ આપતો નથી. વિદુર નીતિ અહીં છે.
++ Try every road to peace before a fight. || युद्ध से पहले शांति का हर रास्ता आज़माओ। || યુદ્ધ પહેલાં શાંતિનો દરેક રસ્તો અજમાવો.
+* 6. Bhishma Parva || 6. भीष्म पर्व || 6. ભીષ્મ પર્વ
+- The war begins. Arjuna lowers his bow, and Krishna speaks the Bhagavad Gita. Bhishma falls on the tenth day. || युद्ध आरंभ होता है। अर्जुन धनुष रख देते हैं और कृष्ण भगवद्गीता सुनाते हैं। दसवें दिन भीष्म गिरते हैं। || યુદ્ધ શરૂ થાય છે. અર્જુન ધનુષ મૂકી દે છે અને કૃષ્ણ ભગવદ્ગીતા સંભળાવે છે. દસમા દિવસે ભીષ્મ પડે છે.
+* 7. Drona Parva || 7. द्रोण पर्व || 7. દ્રોણ પર્વ
+- Young Abhimanyu enters the wheel formation (chakravyuha) and is killed by many warriors together. Drona falls after a half-truth about "Ashwatthama". || किशोर अभिमन्यु चक्रव्यूह में प्रवेश करते हैं और अनेक योद्धा मिलकर उन्हें मारते हैं। "अश्वत्थामा" के अर्धसत्य के बाद द्रोण का वध होता है। || કિશોર અભિમન્યુ ચક્રવ્યૂહમાં પ્રવેશે છે અને ઘણા યોદ્ધા મળીને તેમને મારે છે. "અશ્વત્થામા"ના અર્ધસત્ય પછી દ્રોણનો વધ થાય છે.
+* 8. Karna Parva || 8. कर्ण पर्व || 8. કર્ણ પર્વ
+- Karna leads the army and dies facing Arjuna, his wheel stuck in the earth. || कर्ण सेनापति बनते हैं और रथ का पहिया धँसने पर अर्जुन के हाथों वीरगति पाते हैं। || કર્ણ સેનાપતિ બને છે અને રથનું પૈડું ખૂંપી જતાં અર્જુનના હાથે વીરગતિ પામે છે.
+* 9. Shalya Parva || 9. शल्य पर्व || 9. શલ્ય પર્વ
+- The last day. Bhima defeats Duryodhana in a mace duel. || अंतिम दिन। भीम गदायुद्ध में दुर्योधन को हराते हैं। || છેલ્લો દિવસ. ભીમ ગદાયુદ્ધમાં દુર્યોધનને હરાવે છે.
+* 10. Sauptika Parva || 10. सौप्तिक पर्व || 10. સૌપ્તિક પર્વ
+- At night Ashwatthama kills the sleeping sons of Draupadi. Revenge destroys what the war had left. || रात में अश्वत्थामा द्रौपदी के सोते हुए पुत्रों को मार देता है। जो युद्ध से बचा था, उसे बदला नष्ट कर देता है। || રાત્રે અશ્વત્થામા દ્રૌપદીના સૂતેલા પુત્રોને મારી નાખે છે. યુદ્ધમાંથી જે બચ્યું હતું તેને બદલો નષ્ટ કરે છે.
+* 11. Stri Parva || 11. स्त्री पर्व || 11. સ્ત્રી પર્વ
+- The women walk on the battlefield and mourn. Gandhari curses Krishna. The epic makes us look at the cost of victory. || स्त्रियाँ रणभूमि में विलाप करती हैं। गांधारी कृष्ण को शाप देती हैं। ग्रंथ हमें विजय की कीमत दिखाता है। || સ્ત્રીઓ રણભૂમિમાં વિલાપ કરે છે. ગાંધારી કૃષ્ણને શાપ આપે છે. ગ્રંથ આપણને વિજયની કિંમત બતાવે છે.
+* 12. Shanti Parva || 12. शांति पर्व || 12. શાંતિ પર્વ
+- The longest book. From his bed of arrows, Bhishma teaches Yudhishthira about rule, crisis and moksha. || सबसे बड़ा पर्व। शरशय्या पर लेटे भीष्म युधिष्ठिर को राजधर्म, आपद्धर्म और मोक्षधर्म सिखाते हैं। || સૌથી મોટું પર્વ. બાણશય્યા પર સૂતેલા ભીષ્મ યુધિષ્ઠિરને રાજધર્મ, આપદ્ધર્મ અને મોક્ષધર્મ શીખવે છે.
+* 13. Anushasana Parva || 13. अनुशासन पर्व || 13. અનુશાસન પર્વ
+- More teaching on giving and conduct, with the Vishnu Sahasranama. Then Bhishma leaves his body. || दान और आचरण का उपदेश, और विष्णु सहस्रनाम। फिर भीष्म देह त्यागते हैं। || દાન અને આચરણનો ઉપદેશ, અને વિષ્ણુ સહસ્રનામ. પછી ભીષ્મ દેહ છોડે છે.
+* 14. Ashvamedhika Parva || 14. आश्वमेधिक पर्व || 14. આશ્વમેધિક પર્વ
+- Yudhishthira performs the Ashvamedha yajna. Parikshit, the heir, is saved. A half-golden mongoose teaches that a poor family's small gift outweighed the whole yajna. || युधिष्ठिर अश्वमेध यज्ञ करते हैं। वंश के उत्तराधिकारी परीक्षित की रक्षा होती है। आधे सोने का नेवला सिखाता है कि एक निर्धन परिवार का छोटा दान पूरे यज्ञ से बड़ा था। || યુધિષ્ઠિર અશ્વમેધ યજ્ઞ કરે છે. વંશના વારસ પરીક્ષિતની રક્ષા થાય છે. અડધો સોનાનો નોળિયો શીખવે છે કે એક ગરીબ પરિવારનું નાનું દાન આખા યજ્ઞથી મોટું હતું.
+* 15. Ashramavasika Parva || 15. आश्रमवासिक पर्व || 15. આશ્રમવાસિક પર્વ
+- Dhritarashtra, Gandhari and Kunti retire to the forest and die there in a fire. || धृतराष्ट्र, गांधारी और कुंती वन में जाते हैं और वहीं दावानल में देह त्यागते हैं। || ધૃતરાષ્ટ્ર, ગાંધારી અને કુંતી વનમાં જાય છે અને ત્યાં દાવાનળમાં દેહ છોડે છે.
+* 16. Mausala Parva || 16. मौसल पर्व || 16. મૌસલ પર્વ
+- The Yadavas destroy one another, Krishna leaves the world, and the sea takes Dwarka. || यादव आपस में लड़कर नष्ट होते हैं, कृष्ण लीला समेटते हैं और समुद्र द्वारका को डुबो देता है। || યાદવો અંદરોઅંદર લડીને નાશ પામે છે, કૃષ્ણ લીલા સંકેલે છે અને સમુદ્ર દ્વારકાને ડુબાડે છે.
+* 17. Mahaprasthanika Parva || 17. महाप्रस्थानिक पर्व || 17. મહાપ્રસ્થાનિક પર્વ
+- The Pandavas give up the kingdom and walk to the Himalaya. Yudhishthira refuses heaven if the dog that followed him cannot enter. || पांडव राज्य छोड़कर हिमालय की ओर चलते हैं। युधिष्ठिर साथ आए कुत्ते के बिना स्वर्ग जाने से मना कर देते हैं। || પાંડવો રાજ્ય છોડી હિમાલય તરફ ચાલે છે. યુધિષ્ઠિર સાથે આવેલા કૂતરા વિના સ્વર્ગમાં જવાની ના પાડે છે.
++ Do not abandon the one who depended on you. || जो तुम पर निर्भर है, उसे मत छोड़ो। || જે તમારા પર નિર્ભર છે તેને ન છોડો.
+* 18. Svargarohana Parva || 18. स्वर्गारोहण पर्व || 18. સ્વર્ગારોહણ પર્વ
+- A last test for Yudhishthira in the other world, and then rest. Enemies meet without hatred. || परलोक में युधिष्ठिर की अंतिम परीक्षा, फिर शांति। शत्रु भी बिना द्वेष मिलते हैं। || પરલોકમાં યુધિષ્ઠિરની છેલ્લી કસોટી, પછી શાંતિ. શત્રુઓ પણ દ્વેષ વિના મળે છે.
+# People, and what each one teaches || पात्र और उनकी सीख || પાત્રો અને તેમની શીખ
+* Yudhishthira || युधिष्ठिर || યુધિષ્ઠિર
+- Loves truth, yet gambles away everything. Even a good person needs to know their weak point. || सत्यप्रिय, फिर भी जुए में सब हार जाते हैं। अच्छे मनुष्य को भी अपनी कमज़ोरी जाननी चाहिए। || સત્યપ્રિય, છતાં જુગારમાં બધું હારે છે. સારા માણસે પણ પોતાની નબળાઈ જાણવી જોઈએ.
+* Arjuna || अर्जुन || અર્જુન
+- Known for focus: he saw only the bird's eye. Also brave enough to say "I am confused, teach me". || एकाग्रता के लिए प्रसिद्ध: उन्हें केवल पक्षी की आँख दिखी। यह कहने का साहस भी था कि "मैं उलझन में हूँ, मुझे सिखाइए"। || એકાગ્રતા માટે પ્રસિદ્ધ: તેમને માત્ર પક્ષીની આંખ દેખાઈ. એ કહેવાની હિંમત પણ હતી કે "હું મૂંઝાયો છું, મને શીખવો".
+* Draupadi || द्रौपदी || દ્રૌપદી
+- Asks the court a legal question no one can answer: how can a man who has lost himself stake another person? She never accepts injustice as normal. || सभा से ऐसा प्रश्न पूछती हैं जिसका उत्तर कोई नहीं दे पाता: जो स्वयं को हार चुका, वह दूसरे को दाँव पर कैसे लगा सकता है? वे अन्याय को सामान्य नहीं मानतीं। || સભાને એવો પ્રશ્ન પૂછે છે જેનો જવાબ કોઈ આપી શકતું નથી: જે પોતાને હારી ચૂક્યો તે બીજાને દાવ પર કેવી રીતે મૂકી શકે? તે અન્યાયને સામાન્ય માનતી નથી.
+* Karna || कर्ण || કર્ણ
+- Generous and gifted, wronged from birth, and loyal to a friend who was wrong. Loyalty also needs judgement. || दानवीर और प्रतिभाशाली, जन्म से अन्याय सहने वाले, और एक गलत मित्र के प्रति निष्ठावान। निष्ठा को भी विवेक चाहिए। || દાનવીર અને પ્રતિભાશાળી, જન્મથી અન્યાય સહેનાર, અને ખોટા મિત્ર પ્રત્યે વફાદાર. વફાદારીને પણ વિવેક જોઈએ.
+* Bhishma || भीष्म || ભીષ્મ
+- Kept a terrible vow all his life, and the same vow tied his hands when he should have acted. || जीवन भर कठोर प्रतिज्ञा निभाई, और उसी प्रतिज्ञा ने उनके हाथ बाँध दिए जब उन्हें बोलना था। || જીવનભર કઠોર પ્રતિજ્ઞા પાળી, અને એ જ પ્રતિજ્ઞાએ તેમના હાથ બાંધ્યા જ્યારે તેમણે બોલવાનું હતું.
+* Vidura || विदुर || વિદુર
+- Spoke the truth to power, calmly and every time. || सत्ता के सामने हर बार शांति से सच कहा। || સત્તા સામે દર વખતે શાંતિથી સત્ય કહ્યું.
+* Dhritarashtra and Duryodhana || धृतराष्ट्र और दुर्योधन || ધૃતરાષ્ટ્ર અને દુર્યોધન
+- A father who could not say no, and a son who could not bear another's success. || एक पिता जो "नहीं" न कह सका, और एक पुत्र जो दूसरे की सफलता न सह सका। || એક પિતા જે "ના" ન કહી શક્યા, અને એક પુત્ર જે બીજાની સફળતા ન સહી શક્યો.
++ Love for a child includes correcting the child. || संतान से प्रेम में उसे टोकना भी शामिल है। || સંતાનના પ્રેમમાં તેને ટોકવું પણ આવે છે.
+# The Yaksha's questions || यक्ष प्रश्न || યક્ષ પ્રશ્ન
+~ From Vana Parva. Good to ask at the dinner table. || वन पर्व से। भोजन के समय बच्चों से पूछने योग्य। || વન પર્વમાંથી. જમતી વખતે બાળકોને પૂછવા જેવા.
+* What is heavier than the earth? || पृथ्वी से भारी क्या है? || પૃથ્વીથી ભારે શું છે?
+- The mother. And higher than the sky is the father. || माता। और आकाश से ऊँचा पिता है। || માતા. અને આકાશથી ઊંચા પિતા છે.
+* What is faster than the wind? || वायु से तेज़ क्या है? || વાયુથી ઝડપી શું છે?
+- The mind. || मन। || મન.
+* What, when given up, makes a person loved? || क्या छोड़ने से मनुष्य प्रिय बनता है? || શું છોડવાથી માણસ પ્રિય બને છે?
+- Pride. || अभिमान। || અભિમાન.
+* What is the greatest wonder? || सबसे बड़ा आश्चर्य क्या है? || સૌથી મોટું આશ્ચર્ય શું છે?
+- Every day people see others die, and still each one lives as if they will stay forever. || लोग हर दिन दूसरों को मरते देखते हैं, फिर भी हर कोई ऐसे जीता है जैसे सदा रहेगा। || લોકો રોજ બીજાને મરતા જુએ છે, છતાં દરેક એમ જીવે છે જાણે કાયમ રહેવાના હોય.
+@src Mahabharata, Critical Edition of the Bhandarkar Institute | https://vedapath.app/en/mahabharata-bori

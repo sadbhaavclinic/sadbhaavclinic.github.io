@@ -1,0 +1,47 @@
+@slug sanatan-vedanta
+@group darshana
+@glyph ब्रह्म
+@name Vedanta || वेदांत || વેદાંત
+@sub One set of texts, many great teachers, and the relation between you, the world and God || वही ग्रंथ, अनेक महान आचार्य, और जीव, जगत तथा ईश्वर का संबंध || એ જ ગ્રંથો, અનેક મહાન આચાર્યો, અને જીવ, જગત તથા ઈશ્વરનો સંબંધ
+@lead Vedanta means the end, or the final aim, of the Veda. All its teachers read the same three sources, yet they answer one question differently: am I the same as God, a part of God, or for ever different from God? || वेदांत का अर्थ है वेद का अंत या अंतिम लक्ष्य। सभी आचार्य वही तीन ग्रंथ पढ़ते हैं, फिर भी एक प्रश्न का उत्तर अलग देते हैं: क्या मैं ईश्वर ही हूँ, उसका अंश हूँ, या सदा उससे भिन्न हूँ? || વેદાંત એટલે વેદનો અંત કે અંતિમ લક્ષ્ય. બધા આચાર્યો એ જ ત્રણ ગ્રંથ વાંચે છે, છતાં એક પ્રશ્નનો જવાબ જુદો આપે છે: શું હું ઈશ્વર જ છું, તેનો અંશ છું, કે સદા તેનાથી ભિન્ન છું?
+@fact Three sources (Prasthanatrayi) || तीन आधार (प्रस्थानत्रयी) || ત્રણ આધાર (પ્રસ્થાનત્રયી) :: Upanishads, Bhagavad Gita, Brahma Sutras || उपनिषद, भगवद्गीता, ब्रह्मसूत्र || ઉપનિષદ, ભગવદ્ગીતા, બ્રહ્મસૂત્ર
+@fact Brahma Sutras || ब्रह्मसूत्र || બ્રહ્મસૂત્ર :: By Badarayana: about 555 sutras in 4 chapters || बादरायण रचित: 4 अध्यायों में लगभग 555 सूत्र || બાદરાયણ રચિત: 4 અધ્યાયમાં આશરે 555 સૂત્ર
+@fact First sutra || पहला सूत्र || પહેલું સૂત્ર :: Athato Brahma Jijnasa: "Now, therefore, the enquiry into Brahman" || अथातो ब्रह्मजिज्ञासा: "अब, इसलिए, ब्रह्म की जिज्ञासा" || અથાતો બ્રહ્મજિજ્ઞાસા: "હવે, તેથી, બ્રહ્મની જિજ્ઞાસા"
+# The main schools || मुख्य संप्रदाय || મુખ્ય સંપ્રદાય
+~ Dates are those commonly given; some are debated. || तिथियाँ वही हैं जो प्रायः दी जाती हैं; कुछ पर मतभेद है। || સમય સામાન્ય રીતે અપાય છે તે છે; કેટલાક વિશે મતભેદ છે.
+* Advaita: Adi Shankaracharya (8th century) || अद्वैत: आदि शंकराचार्य (8वीं सदी) || અદ્વૈત: આદિ શંકરાચાર્ય (8મી સદી)
+- Not two. Brahman alone is finally real; the self is that Brahman; the separate world is an appearance (maya), like a rope mistaken for a snake in dim light. Knowledge removes the mistake. Tradition credits him with four mathas, at Sringeri, Dwarka, Puri and Jyotirmath. || दो नहीं। अंततः केवल ब्रह्म सत्य है; आत्मा वही ब्रह्म है; अलग दिखता जगत माया है, जैसे धुँधलके में रस्सी साँप लगे। ज्ञान से भ्रम मिटता है। परंपरा के अनुसार उन्होंने चार मठ स्थापित किए: शृंगेरी, द्वारका, पुरी और ज्योतिर्मठ। || બે નહીં. અંતે માત્ર બ્રહ્મ સત્ય છે; આત્મા એ જ બ્રહ્મ છે; જુદું દેખાતું જગત માયા છે, જેમ ઝાંખા પ્રકાશમાં દોરડું સાપ લાગે. જ્ઞાનથી ભ્રમ મટે છે. પરંપરા પ્રમાણે તેમણે ચાર મઠ સ્થાપ્યા: શૃંગેરી, દ્વારકા, પુરી અને જ્યોતિર્મઠ.
++ The wave discovers that it is water. || लहर जान लेती है कि वह जल ही है। || મોજું જાણી લે છે કે તે પાણી જ છે.
+* Vishishtadvaita: Ramanujacharya (11th to 12th century) || विशिष्टाद्वैत: रामानुजाचार्य (11वीं-12वीं सदी) || વિશિષ્ટાદ્વૈત: રામાનુજાચાર્ય (11મી-12મી સદી)
+- One, but with real parts. Souls and the world are real and form the body of God (Narayana), as our body belongs to us. The way is devotion and surrender (prapatti). || एक, पर वास्तविक भेदों सहित। जीव और जगत सत्य हैं और ईश्वर (नारायण) का शरीर हैं, जैसे हमारा शरीर हमारा है। मार्ग है भक्ति और शरणागति (प्रपत्ति)। || એક, પણ સાચા ભેદ સાથે. જીવ અને જગત સત્ય છે અને ઈશ્વર (નારાયણ)નું શરીર છે, જેમ આપણું શરીર આપણું છે. માર્ગ છે ભક્તિ અને શરણાગતિ (પ્રપત્તિ).
+* Dvaita: Madhvacharya (13th century) || द्वैत: मध्वाचार्य (13वीं सदी) || દ્વૈત: મધ્વાચાર્ય (13મી સદી)
+- Two for ever. God (Vishnu), souls and matter are truly different, and the soul finds joy by God's grace. || सदा दो। ईश्वर (विष्णु), जीव और जड़ वास्तव में भिन्न हैं, और जीव को आनंद ईश्वर की कृपा से मिलता है। || સદા બે. ઈશ્વર (વિષ્ણુ), જીવ અને જડ ખરેખર ભિન્ન છે, અને જીવને આનંદ ઈશ્વરની કૃપાથી મળે છે.
+* Dvaitadvaita: Nimbarkacharya || द्वैताद्वैत: निम्बार्काचार्य || દ્વૈતાદ્વૈત: નિમ્બાર્કાચાર્ય
+- Different and not different at once, like the sun and its rays. Worship is of Radha and Krishna together. || एक साथ भिन्न और अभिन्न, जैसे सूर्य और उसकी किरणें। उपासना राधा-कृष्ण की। || એકસાથે ભિન્ન અને અભિન્ન, જેમ સૂર્ય અને તેનાં કિરણો. ઉપાસના રાધા-કૃષ્ણની.
+* Shuddhadvaita: Vallabhacharya (1479 to 1531) || शुद्धाद्वैत: वल्लभाचार्य (1479-1531) || શુદ્ધાદ્વૈત: વલ્લભાચાર્ય (1479-1531)
+- Pure oneness without maya: the world is a real form of Krishna. His path is Pushtimarg, the way of grace, with loving service (seva) of Shrinathji. It is very widely followed in Gujarat and Rajasthan. || माया के बिना शुद्ध एकता: जगत कृष्ण का ही सत्य रूप है। उनका मार्ग पुष्टिमार्ग, यानी कृपा का मार्ग है, जिसमें श्रीनाथजी की प्रेमपूर्ण सेवा होती है। गुजरात और राजस्थान में इसके बहुत अनुयायी हैं। || માયા વિનાની શુદ્ધ એકતા: જગત કૃષ્ણનું જ સત્ય રૂપ છે. તેમનો માર્ગ પુષ્ટિમાર્ગ, એટલે કે કૃપાનો માર્ગ છે, જેમાં શ્રીનાથજીની પ્રેમભરી સેવા થાય છે. ગુજરાત અને રાજસ્થાનમાં તેના ઘણા અનુયાયી છે.
+* Achintya Bhedabheda: Chaitanya Mahaprabhu (1486 to 1534) || अचिंत्य भेदाभेद: चैतन्य महाप्रभु (1486-1534) || અચિંત્ય ભેદાભેદ: ચૈતન્ય મહાપ્રભુ (1486-1534)
+- One and different in a way the mind cannot grasp. The practice is singing the names of Krishna together (sankirtan). || ऐसा भेद और अभेद जो बुद्धि की पकड़ से परे है। साधना है मिलकर कृष्ण नाम गाना (संकीर्तन)। || એવો ભેદ અને અભેદ જે બુદ્ધિની પકડની બહાર છે. સાધના છે સાથે મળીને કૃષ્ણ નામ ગાવું (સંકીર્તન).
+* The teaching of Swaminarayan (1781 to 1830) || स्वामिनारायण का उपदेश (1781-1830) || સ્વામિનારાયણનો ઉપદેશ (1781-1830)
+- Five eternal realities: jiva, ishvara, maya, Aksharbrahman and Parabrahman. It is recorded in the Vachanamrut and explained in different ways by the sampradaya's branches; BAPS calls it Akshar-Purushottam Darshan. || पाँच नित्य तत्त्व: जीव, ईश्वर, माया, अक्षरब्रह्म और परब्रह्म। यह वचनामृत में दर्ज है और संप्रदाय की शाखाएँ इसे अलग-अलग तरह समझाती हैं; बीएपीएस इसे अक्षर-पुरुषोत्तम दर्शन कहता है। || પાંચ નિત્ય તત્ત્વ: જીવ, ઈશ્વર, માયા, અક્ષરબ્રહ્મ અને પરબ્રહ્મ. તે વચનામૃતમાં નોંધાયેલો છે અને સંપ્રદાયની શાખાઓ તેને જુદી જુદી રીતે સમજાવે છે; બીએપીએસ તેને અક્ષર-પુરુષોત્તમ દર્શન કહે છે.
+# Words you will meet || काम के शब्द || કામના શબ્દો
+* Brahman || ब्रह्म || બ્રહ્મ
+- The limitless reality behind everything. Not the same as Brahma, the creator god. || सबके पीछे का असीम सत्य। यह सृष्टिकर्ता देवता ब्रह्मा से अलग है। || સૌની પાછળનું અસીમ સત્ય. તે સૃષ્ટિકર્તા દેવ બ્રહ્માથી જુદું છે.
+* Atman || आत्मा || આત્મા
+- The true self, the witness of body and mind. || सच्चा स्वरूप, शरीर और मन का साक्षी। || સાચું સ્વરૂપ, શરીર અને મનનો સાક્ષી.
+* Maya || माया || માયા
+- The power that makes the changing look permanent. || वह शक्ति जिससे बदलने वाला भी स्थायी लगता है। || એ શક્તિ જેનાથી બદલાતું પણ કાયમી લાગે છે.
+* Saguna and Nirguna || सगुण और निर्गुण || સગુણ અને નિર્ગુણ
+- God with form and qualities, and God beyond them. || गुण और रूप वाला ईश्वर, और उनसे परे ईश्वर। || ગુણ અને રૂપવાળો ઈશ્વર, અને તેનાથી પર ઈશ્વર.
+* Viveka and Vairagya || विवेक और वैराग्य || વિવેક અને વૈરાગ્ય
+- Telling the lasting from the passing, and not clinging to the passing. || स्थायी और अस्थायी का भेद जानना, और अस्थायी से न चिपकना। || કાયમી અને ક્ષણિકનો ભેદ જાણવો, અને ક્ષણિકને ન વળગવું.
+* Jivanmukta || जीवन्मुक्त || જીવન્મુક્ત
+- One who is free while still living. || जो जीते जी मुक्त है। || જે જીવતાં જ મુક્ત છે.
+# Short books to begin with || शुरुआत के लिए छोटे ग्रंथ || શરૂઆત માટે ટૂંકા ગ્રંથ
+* Tattva Bodha and Atma Bodha || तत्त्वबोध और आत्मबोध || તત્ત્વબોધ અને આત્મબોધ
+- First-step books credited to Shankaracharya, which define the basic words. || शंकराचार्य के नाम से प्रसिद्ध प्रारंभिक ग्रंथ, जो मूल शब्दों की परिभाषा देते हैं। || શંકરાચાર્યના નામે પ્રસિદ્ધ પ્રારંભિક ગ્રંથો, જે મૂળ શબ્દોની વ્યાખ્યા આપે છે.
+* Bhaja Govindam || भज गोविंदम् || ભજ ગોવિંદમ્
+- A sung reminder that wealth, youth and cleverness pass quickly. || गाकर याद दिलाता है कि धन, यौवन और चतुराई जल्दी बीत जाते हैं। || ગાઈને યાદ અપાવે છે કે ધન, યુવાની અને ચતુરાઈ ઝડપથી વીતી જાય છે.
+* Ashtavakra Gita and Yoga Vasishtha || अष्टावक्र गीता और योगवासिष्ठ || અષ્ટાવક્ર ગીતા અને યોગવાસિષ્ઠ
+- Two texts of direct Advaita teaching: Ashtavakra with King Janaka, and Vasishtha with young Rama. || अद्वैत के सीधे उपदेश के दो ग्रंथ: अष्टावक्र और राजा जनक, तथा वसिष्ठ और युवा राम। || અદ્વૈતના સીધા ઉપદેશના બે ગ્રંથ: અષ્ટાવક્ર અને રાજા જનક, તથા વસિષ્ઠ અને યુવાન રામ.
+@src Internet Encyclopedia of Philosophy: Hindu philosophy | https://iep.utm.edu/hindu-ph

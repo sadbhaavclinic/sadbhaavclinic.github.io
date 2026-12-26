@@ -1,0 +1,54 @@
+@slug sanatan-festivals-vrats
+@group living
+@glyph दीप
+@name Festivals and Vrats || त्योहार और व्रत || તહેવારો અને વ્રત
+@sub What we celebrate, when, and what it is trying to teach || हम क्या मनाते हैं, कब, और वह क्या सिखाता है || આપણે શું ઊજવીએ છીએ, ક્યારે, અને તે શું શીખવે છે
+@lead The Hindu calendar follows both the moon and the sun, so most festival dates move each year. For the exact date and muhurat, check a panchang for your own city. The meaning does not move. || हिंदू पंचांग चंद्र और सूर्य दोनों पर चलता है, इसलिए अधिकतर त्योहारों की तारीख हर साल बदलती है। सही तिथि और मुहूर्त अपने शहर के पंचांग में देखें। अर्थ नहीं बदलता। || હિંદુ પંચાંગ ચંદ્ર અને સૂર્ય બંને પર ચાલે છે, તેથી મોટા ભાગના તહેવારોની તારીખ દર વર્ષે બદલાય છે. ચોક્કસ તિથિ અને મુહૂર્ત માટે તમારા શહેરનું પંચાંગ જુઓ. અર્થ બદલાતો નથી.
+@fact Month names || मास के नाम || માસનાં નામ :: Gujarat ends the month at the new moon, much of North India at the full moon, so the same day can carry two month names. || गुजरात में मास अमावस्या पर पूरा होता है, उत्तर भारत के बड़े भाग में पूर्णिमा पर, इसलिए एक ही दिन के दो मास-नाम हो सकते हैं। || ગુજરાતમાં માસ અમાસે પૂરો થાય છે, ઉત્તર ભારતના મોટા ભાગમાં પૂનમે, તેથી એક જ દિવસનાં બે માસ-નામ હોઈ શકે.
+# Through the year || वर्ष भर || વર્ષ દરમિયાન
+* Makar Sankranti or Uttarayan || मकर संक्रांति या उत्तरायण || મકર સંક્રાંતિ કે ઉત્તરાયણ
+- Mid January, one of the few festivals fixed by the sun. Kites, til and jaggery, and giving. Bhishma waited for this time to leave his body. || मध्य जनवरी, सूर्य से तय होने वाले थोड़े त्योहारों में से एक। पतंग, तिल-गुड़ और दान। भीष्म ने देह छोड़ने के लिए इसी समय की प्रतीक्षा की थी। || જાન્યુઆરીની મધ્યમાં, સૂર્યથી નક્કી થતા થોડા તહેવારોમાંનો એક. પતંગ, તલ-ગોળ અને દાન. ભીષ્મે દેહ છોડવા આ સમયની રાહ જોઈ હતી.
+> Kite string injures eyes, necks and birds every year. Wear glasses on the terrace and avoid glass-coated or nylon string. || पतंग की डोर से हर साल आँखों, गर्दन और पक्षियों को चोट लगती है। छत पर चश्मा पहनें और काँच लगी या नायलॉन डोर न लें। || પતંગની દોરીથી દર વર્ષે આંખ, ગળા અને પક્ષીઓને ઈજા થાય છે. ધાબા પર ચશ્માં પહેરો અને કાચવાળી કે નાયલોન દોરી ન વાપરો.
+* Vasant Panchami || वसंत पंचमी || વસંત પંચમી
+- Magha, bright 5th. Saraswati, yellow clothes, and a child's first letters. || माघ शुक्ल पंचमी। सरस्वती पूजा, पीले वस्त्र और बच्चों का अक्षर-आरंभ। || મહા સુદ પાંચમ. સરસ્વતી પૂજા, પીળાં વસ્ત્ર અને બાળકોનો અક્ષર-આરંભ.
++ Learning is worship. || विद्या भी पूजा है। || વિદ્યા પણ પૂજા છે.
+* Maha Shivaratri || महाशिवरात्रि || મહાશિવરાત્રિ
+- The dark 14th night in February or March. Fasting, staying awake and water for the Shivalinga: a night to be still. At Junagadh, sadhus gather for the Bhavnath fair. || फ़रवरी-मार्च में कृष्ण चतुर्दशी की रात। उपवास, जागरण और शिवलिंग पर जल: स्थिर होने की रात। जूनागढ़ में भवनाथ मेले में साधु जुटते हैं। || ફેબ્રુઆરી-માર્ચમાં વદ ચૌદસની રાત. ઉપવાસ, જાગરણ અને શિવલિંગ પર જળ: સ્થિર થવાની રાત. જૂનાગઢમાં ભવનાથના મેળામાં સાધુઓ ભેગા થાય છે.
+* Holi and Dhuleti || होली और धुलेंडी || હોળી અને ધુળેટી
+- The full moon of Phalguna. The fire recalls Prahlada, unharmed while Holika burned; the colours wipe away old quarrels. || फाल्गुन पूर्णिमा। अग्नि प्रह्लाद की याद है, जो बचे और होलिका जली; रंग पुराने झगड़े मिटाते हैं। || ફાગણ સુદ પૂનમ. અગ્નિ પ્રહ્લાદની યાદ છે, જે બચ્યા અને હોલિકા બળી; રંગ જૂના ઝઘડા ભૂંસે છે.
+* Rama Navami || राम नवमी || રામ નવમી
+- Chaitra, bright 9th. The birth of Rama, at noon. || चैत्र शुक्ल नवमी। दोपहर में राम का जन्म। || ચૈત્ર સુદ નોમ. બપોરે રામનો જન્મ.
+* Hanuman Jayanti || हनुमान जयंती || હનુમાન જયંતી
+- The full moon of Chaitra in Gujarat and North India; other regions keep other dates. || गुजरात और उत्तर भारत में चैत्र पूर्णिमा; अन्य प्रांतों में अलग तिथि। || ગુજરાત અને ઉત્તર ભારતમાં ચૈત્રી પૂનમ; બીજા પ્રદેશોમાં અલગ તિથિ.
+* Akshaya Tritiya || अक्षय तृतीया || અખાત્રીજ
+- Vaishakha, bright 3rd. "That which does not run out." A day to begin good work and to give. Buying gold is a custom, not a requirement. || वैशाख शुक्ल तृतीया। "जो कभी समाप्त न हो।" अच्छा काम शुरू करने और दान का दिन। सोना खरीदना रिवाज है, अनिवार्य नहीं। || વૈશાખ સુદ ત્રીજ. "જે કદી ખૂટે નહીં." સારું કામ શરૂ કરવાનો અને દાનનો દિવસ. સોનું ખરીદવું રિવાજ છે, ફરજિયાત નહીં.
+* Rath Yatra || रथ यात्रा || રથયાત્રા
+- Ashadha, bright 2nd. Jagannath leaves the temple to meet those who cannot come in. Puri and Ahmedabad have famous processions. || आषाढ़ शुक्ल द्वितीया। जगन्नाथ मंदिर से निकलकर उनसे मिलने आते हैं जो भीतर नहीं आ सकते। पुरी और अहमदाबाद की यात्राएँ प्रसिद्ध हैं। || અષાઢી બીજ. જગન્નાથ મંદિરમાંથી નીકળી તેમને મળવા આવે છે જે અંદર આવી શકતા નથી. પુરી અને અમદાવાદની યાત્રા પ્રસિદ્ધ છે.
+* Guru Purnima || गुरु पूर्णिमा || ગુરુ પૂર્ણિમા
+- The full moon of Ashadha, also called Vyasa Purnima. A day to thank every teacher. || आषाढ़ पूर्णिमा, जिसे व्यास पूर्णिमा भी कहते हैं। हर गुरु को धन्यवाद देने का दिन। || અષાઢ સુદ પૂનમ, જેને વ્યાસ પૂર્ણિમા પણ કહે છે. દરેક ગુરુનો આભાર માનવાનો દિવસ.
+* Raksha Bandhan || रक्षा बंधन || રક્ષાબંધન
+- The full moon of Shravana. A thread of care between sister and brother. || श्रावण पूर्णिमा। बहन और भाई के बीच स्नेह का धागा। || શ્રાવણ સુદ પૂનમ. બહેન અને ભાઈ વચ્ચે સ્નેહનો દોરો.
+* Janmashtami || जन्माष्टमी || જન્માષ્ટમી
+- The dark 8th, in August or September. Krishna is born at midnight in a prison: light comes at the darkest hour. || अगस्त-सितंबर की कृष्ण अष्टमी। कृष्ण आधी रात को कारागार में जन्मते हैं: सबसे अँधेरे समय में प्रकाश आता है। || ઓગસ્ટ-સપ્ટેમ્બરની વદ આઠમ. કૃષ્ણ મધરાતે કારાગારમાં જન્મે છે: સૌથી અંધારા સમયે પ્રકાશ આવે છે.
+* Ganesh Chaturthi || गणेश चतुर्थी || ગણેશ ચતુર્થી
+- Bhadrapada, bright 4th. Ganesha comes as a guest and leaves by water: welcome fully, let go gracefully. Clay murtis are kinder to rivers. || भाद्रपद शुक्ल चतुर्थी। गणेश अतिथि बनकर आते हैं और जल में विदा होते हैं: पूरे मन से स्वागत, सहजता से विदाई। मिट्टी की मूर्ति नदियों के लिए अच्छी है। || ભાદરવા સુદ ચોથ. ગણેશ અતિથિ બનીને આવે છે અને જળમાં વિદાય લે છે: પૂરા મનથી સ્વાગત, સહજતાથી વિદાય. માટીની મૂર્તિ નદીઓ માટે સારી છે.
+* Shraddha Paksha || श्राद्ध पक्ष || શ્રાદ્ધ પક્ષ
+- The dark fortnight before Navratri. Families remember their ancestors with food, water and giving. || नवरात्रि से पहले का कृष्ण पक्ष। परिवार अन्न, जल और दान से पूर्वजों को याद करते हैं। || નવરાત્રિ પહેલાંનું વદ પખવાડિયું. પરિવારો અન્ન, જળ અને દાનથી પૂર્વજોને યાદ કરે છે.
+* Navratri and Dussehra || नवरात्रि और दशहरा || નવરાત્રિ અને દશેરા
+- Nine nights of the Goddess from the bright 1st of Ashvina. In Gujarat, garba circles a lamp in an earthen pot: the light of life at the centre. The tenth day marks the victory of Durga and of Rama. || आश्विन शुक्ल प्रतिपदा से देवी की नौ रातें। गुजरात में गरबा मिट्टी के घड़े में रखे दीप के चारों ओर घूमता है: केंद्र में जीवन की ज्योति। दसवाँ दिन दुर्गा और राम की विजय का है। || આસો સુદ એકમથી દેવીની નવ રાત. ગુજરાતમાં ગરબો માટીના ઘડામાં મૂકેલા દીવાની આસપાસ ફરે છે: કેન્દ્રમાં જીવનની જ્યોત. દસમો દિવસ દુર્ગા અને રામના વિજયનો છે.
+* Sharad Purnima || शरद पूर्णिमा || શરદ પૂર્ણિમા
+- The bright full moon after Navratri, with dudh-pauva in the moonlight and the memory of the Rasa Lila. || नवरात्रि के बाद की उजली पूर्णिमा, चाँदनी में दूध-पोहा और रासलीला की स्मृति। || નવરાત્રિ પછીની ઊજળી પૂનમ, ચાંદનીમાં દૂધ-પૌંઆ અને રાસલીલાની સ્મૃતિ.
+* Diwali and the Gujarati new year || दीपावली और गुजराती नववर्ष || દિવાળી અને ગુજરાતી નવું વર્ષ
+- Dhanteras, Kali Chaudas, Diwali (Lakshmi Puja), the new year or Bestu Varas with Annakut, and Bhai Bij. Lamps welcome Rama home; account books are blessed; everyone says Saal Mubarak and forgives. || धनतेरस, काली चौदस, दीपावली (लक्ष्मी पूजा), नववर्ष या बेसतु वरस के साथ अन्नकूट, और भाई दूज। दीप राम का स्वागत करते हैं; बहीखातों की पूजा होती है; सब "साल मुबारक" कहकर क्षमा करते हैं। || ધનતેરસ, કાળી ચૌદસ, દિવાળી (લક્ષ્મી પૂજન), નવું વર્ષ કે બેસતું વરસ સાથે અન્નકૂટ, અને ભાઈબીજ. દીવા રામનું સ્વાગત કરે છે; ચોપડાનું પૂજન થાય છે; સૌ "સાલ મુબારક" કહીને ક્ષમા કરે છે.
+> Fireworks are a common cause of eye injury. Wear protective glasses, keep children at a distance, and never go back to a cracker that did not burst. || पटाखे आँख की चोट का आम कारण हैं। सुरक्षा चश्मा पहनें, बच्चों को दूर रखें, और जो पटाखा न फूटे उसके पास दोबारा न जाएँ। || ફટાકડા આંખની ઈજાનું સામાન્ય કારણ છે. સુરક્ષા ચશ્માં પહેરો, બાળકોને દૂર રાખો, અને જે ફટાકડો ન ફૂટે તેની પાસે ફરી ન જાઓ.
+* Dev Diwali || देव दीपावली || દેવ દિવાળી
+- The full moon of Kartika, fifteen days after Diwali, with Tulsi Vivah in the days before it. || कार्तिक पूर्णिमा, दीपावली के पंद्रह दिन बाद; इससे पहले के दिनों में तुलसी विवाह। || કારતક સુદ પૂનમ, દિવાળીના પંદર દિવસ પછી; તે પહેલાંના દિવસોમાં તુલસી વિવાહ.
+# Vrats and regular days || व्रत और नियमित दिन || વ્રત અને નિયમિત દિવસો
+* Ekadashi || एकादशी || એકાદશી
+- The 11th day of each half of the moon, so usually 24 in a year. A lighter body for a clearer mind. Devshayani and Devuthani mark the start and end of Chaturmas. || हर पक्ष का 11वाँ दिन, यानी साल में प्रायः 24। हल्का शरीर, साफ़ मन। देवशयनी और देवउठनी चातुर्मास का आरंभ और अंत हैं। || દરેક પક્ષનો 11મો દિવસ, એટલે વર્ષમાં સામાન્ય રીતે 24. હળવું શરીર, સ્વચ્છ મન. દેવશયની અને દેવઊઠી ચાતુર્માસનો આરંભ અને અંત છે.
+* Pradosh and Chaturthi || प्रदोष और चतुर्थी || પ્રદોષ અને ચતુર્થી
+- Pradosh, the 13th day at dusk, is for Shiva. Sankashti Chaturthi, the dark 4th, is for Ganesha, ending after moonrise. || प्रदोष, तेरस की संध्या, शिव की है। संकष्टी चतुर्थी, कृष्ण पक्ष की चौथ, गणेश की है और चंद्रोदय पर पूरी होती है। || પ્રદોષ, તેરસની સાંજ, શિવની છે. સંકષ્ટી ચતુર્થી, વદ ચોથ, ગણેશની છે અને ચંદ્રોદયે પૂરી થાય છે.
+* The idea of upvas || उपवास का अर्थ || ઉપવાસનો અર્થ
+- Upavasa literally means "staying near" God. Food is only one part; speech and temper fast too. || उपवास का शाब्दिक अर्थ है ईश्वर के "पास रहना"। भोजन केवल एक भाग है; वाणी और क्रोध का भी उपवास होता है। || ઉપવાસનો શાબ્દિક અર્થ છે ઈશ્વરની "પાસે રહેવું". ભોજન માત્ર એક ભાગ છે; વાણી અને ક્રોધનો પણ ઉપવાસ હોય છે.
+> If you have diabetes, are pregnant, are unwell or take daily medicine, ask your doctor before fasting. Do not stop eye drops or tablets for a vrat without advice. || यदि मधुमेह है, गर्भवती हैं, अस्वस्थ हैं या रोज़ दवा लेते हैं, तो उपवास से पहले डॉक्टर से पूछें। बिना सलाह व्रत के लिए आई ड्रॉप या गोली बंद न करें। || જો ડાયાબિટીસ હોય, ગર્ભવતી હો, અસ્વસ્થ હો કે રોજ દવા લેતા હો, તો ઉપવાસ પહેલાં ડૉક્ટરને પૂછો. સલાહ વિના વ્રત માટે આંખનાં ટીપાં કે ગોળી બંધ ન કરો.
+@src Utsav, Ministry of Tourism, Government of India: festivals | https://utsav.gov.in/event-category/spiritual

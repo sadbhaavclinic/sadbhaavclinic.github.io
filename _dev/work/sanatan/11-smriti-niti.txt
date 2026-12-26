@@ -1,0 +1,37 @@
+@slug sanatan-smriti-niti
+@group smriti
+@glyph नीति
+@name Smriti and Niti || स्मृति और नीति || સ્મૃતિ અને નીતિ
+@sub Law books of their time, and timeless books of practical wisdom || अपने समय के विधि-ग्रंथ, और व्यवहार-बुद्धि के सदाबहार ग्रंथ || પોતાના સમયના કાયદા-ગ્રંથો, અને વ્યવહાર-બુદ્ધિના સદાબહાર ગ્રંથો
+@lead Smriti means "that which is remembered": texts composed by people to guide life in their time. Niti books teach how to live wisely with others. Tradition itself says that where a smriti disagrees with shruti, shruti is followed, and that some rules change with the age. || स्मृति का अर्थ है "जो याद रखा गया": मनुष्यों द्वारा अपने समय के मार्गदर्शन के लिए रचे ग्रंथ। नीति ग्रंथ दूसरों के साथ बुद्धिमानी से जीना सिखाते हैं। परंपरा स्वयं कहती है कि जहाँ स्मृति और श्रुति में विरोध हो, वहाँ श्रुति मान्य है, और कुछ नियम युग के साथ बदलते हैं। || સ્મૃતિ એટલે "જે યાદ રખાયું": માણસોએ પોતાના સમયના માર્ગદર્શન માટે રચેલા ગ્રંથો. નીતિ ગ્રંથો બીજા સાથે સમજદારીથી જીવતાં શીખવે છે. પરંપરા પોતે કહે છે કે જ્યાં સ્મૃતિ અને શ્રુતિમાં વિરોધ હોય ત્યાં શ્રુતિ માન્ય છે, અને કેટલાક નિયમો યુગ સાથે બદલાય છે.
+@fact Two kinds || दो प्रकार || બે પ્રકાર :: Dharmashastra (duty and law) and Niti (practical wisdom) || धर्मशास्त्र (कर्तव्य और विधि) और नीति (व्यवहार-ज्ञान) || ધર્મશાસ્ત્ર (કર્તવ્ય અને કાયદો) અને નીતિ (વ્યવહાર-જ્ઞાન)
+@fact How to read them || कैसे पढ़ें || કેવી રીતે વાંચવું :: As history and guidance. Today India's Constitution is the law, and it treats everyone as equal. || इतिहास और मार्गदर्शन की तरह। आज भारत का संविधान ही कानून है, जो सबको समान मानता है। || ઇતિહાસ અને માર્ગદર્શન તરીકે. આજે ભારતનું બંધારણ જ કાયદો છે, જે સૌને સમાન માને છે.
+# Smritis || स्मृतियाँ || સ્મૃતિઓ
+* Manusmriti || मनुस्मृति || મનુસ્મૃતિ
+- Twelve chapters on creation, stages of life, duties, kings, courts and penance. It names ten marks of dharma: patience, forgiveness, self-control, not stealing, purity, mastery of the senses, wisdom, learning, truth and freedom from anger. || बारह अध्याय: सृष्टि, आश्रम, कर्तव्य, राजा, न्याय और प्रायश्चित्त। यह धर्म के दस लक्षण बताती है: धैर्य, क्षमा, दम, अस्तेय, शौच, इंद्रिय-निग्रह, बुद्धि, विद्या, सत्य और अक्रोध। || બાર અધ્યાય: સૃષ્ટિ, આશ્રમ, કર્તવ્ય, રાજા, ન્યાય અને પ્રાયશ્ચિત્ત. તે ધર્મનાં દસ લક્ષણ કહે છે: ધૈર્ય, ક્ષમા, દમ, અસ્તેય, શૌચ, ઇન્દ્રિય-નિગ્રહ, બુદ્ધિ, વિદ્યા, સત્ય અને અક્રોધ.
+% धृतिः क्षमा दमोऽस्तेयं शौचमिन्द्रियनिग्रहः । धीर्विद्या सत्यमक्रोधो दशकं धर्मलक्षणम् ॥
+> It also has verses that rank people by birth and limit women, beside others that honour women. Reformers, Dr B. R. Ambedkar above all, strongly criticised these, and such rules have no place in life or law today. || इसमें जन्म से ऊँच-नीच और स्त्रियों पर रोक वाले श्लोक भी हैं, और स्त्री-सम्मान वाले भी। सुधारकों ने, विशेषकर डॉ. बी. आर. आंबेडकर ने, इनकी कड़ी आलोचना की। ऐसे नियमों का आज जीवन या कानून में कोई स्थान नहीं है। || તેમાં જન્મથી ઊંચ-નીચ અને સ્ત્રીઓ પર રોક મૂકતા શ્લોક પણ છે, અને સ્ત્રી-સન્માનના પણ. સુધારકોએ, ખાસ કરીને ડૉ. બી. આર. આંબેડકરે, તેની આકરી ટીકા કરી. આવા નિયમોનું આજે જીવન કે કાયદામાં કોઈ સ્થાન નથી.
+* Yajnavalkya Smriti || याज्ञवल्क्य स्मृति || યાજ્ઞવલ્ક્ય સ્મૃતિ
+- Shorter and better arranged, in three parts: conduct, legal procedure and penance. Its commentary, the Mitakshara, shaped Hindu family law for centuries. || छोटी और अधिक व्यवस्थित, तीन भागों में: आचार, व्यवहार और प्रायश्चित्त। इसकी टीका मिताक्षरा ने सदियों तक हिंदू परिवार-विधि को दिशा दी। || ટૂંકી અને વધુ વ્યવસ્થિત, ત્રણ ભાગમાં: આચાર, વ્યવહાર અને પ્રાયશ્ચિત્ત. તેની ટીકા મિતાક્ષરાએ સદીઓ સુધી હિંદુ પરિવાર-કાયદાને દિશા આપી.
+* Narada and Parashara Smriti || नारद और पराशर स्मृति || નારદ અને પરાશર સ્મૃતિ
+- Narada deals almost only with law and courts. Parashara is said to be meant for Kali Yuga. || नारद स्मृति लगभग पूरी तरह न्याय और अदालत पर है। पराशर स्मृति कलियुग के लिए मानी जाती है। || નારદ સ્મૃતિ લગભગ પૂરી ન્યાય અને અદાલત વિશે છે. પરાશર સ્મૃતિ કળિયુગ માટે મનાય છે.
+# Books of wise living || नीति ग्रंथ || નીતિ ગ્રંથ
+* Vidura Niti || विदुर नीति || વિદુર નીતિ
+- Vidura's advice to a sleepless king in the Mahabharata. Sleep leaves the one who is greedy, guilty, or planning to harm others. || महाभारत में जागते हुए राजा को विदुर की सलाह। लोभी, अपराधी और दूसरों का बुरा सोचने वाले को नींद नहीं आती। || મહાભારતમાં જાગતા રાજાને વિદુરની સલાહ. લોભી, અપરાધી અને બીજાનું બૂરું વિચારનારને ઊંઘ આવતી નથી.
++ Do not do to others what you would not like for yourself. || जो अपने लिए बुरा लगे, वह दूसरों के साथ मत करो। || જે પોતાને ન ગમે તે બીજા સાથે ન કરો.
+* Chanakya Niti || चाणक्य नीति || ચાણક્ય નીતિ
+- Short, sharp verses linked to Chanakya on friends, money, learning and caution. Some lines carry the prejudices of their time. || मित्र, धन, विद्या और सावधानी पर चाणक्य के नाम से प्रसिद्ध छोटे, तीखे श्लोक। कुछ पंक्तियों में उस समय के पूर्वाग्रह भी हैं। || મિત્ર, ધન, વિદ્યા અને સાવચેતી વિશે ચાણક્યના નામે પ્રસિદ્ધ ટૂંકા, ધારદાર શ્લોક. કેટલીક પંક્તિઓમાં એ સમયના પૂર્વગ્રહ પણ છે.
++ Learning is a hidden treasure that travels with you. || विद्या छिपा हुआ धन है, जो हर जगह साथ चलता है। || વિદ્યા છુપાયેલું ધન છે, જે બધે સાથે ચાલે છે.
+* Panchatantra || पंचतंत्र || પંચતંત્ર
+- Vishnu Sharma teaches three dull princes through animal stories, in five books: losing friends, making friends, crows and owls, losing what you gained, and acting without thinking. It travelled through Persia and Arabia to the whole world. || विष्णु शर्मा पशु-कथाओं से तीन मंदबुद्धि राजकुमारों को सिखाते हैं। पाँच तंत्र हैं: मित्रभेद, मित्रसंप्राप्ति, काकोलूकीय, लब्धप्रणाश और अपरीक्षितकारक। ये कथाएँ फ़ारस और अरब होते हुए पूरी दुनिया में पहुँचीं। || વિષ્ણુ શર્મા પશુ-કથાઓથી ત્રણ મંદબુદ્ધિ રાજકુમારોને શીખવે છે. પાંચ તંત્ર છે: મિત્રભેદ, મિત્રસંપ્રાપ્તિ, કાકોલૂકીય, લબ્ધપ્રણાશ અને અપરીક્ષિતકારક. આ કથાઓ ઈરાન અને અરબસ્તાન થઈને આખી દુનિયામાં પહોંચી.
++ Think first, act second. || पहले सोचो, फिर करो। || પહેલાં વિચારો, પછી કરો.
+* Hitopadesha || हितोपदेश || હિતોપદેશ
+- Narayana's retelling of such stories, simple enough to be a first Sanskrit reader. || नारायण पंडित द्वारा ऐसी कथाओं का सरल रूप, जो संस्कृत सीखने की पहली पुस्तक भी बना। || નારાયણ પંડિતે આવી કથાઓને આપેલું સરળ રૂપ, જે સંસ્કૃત શીખવાનું પહેલું પુસ્તક પણ બન્યું.
+% अयं निजः परो वेति गणना लघुचेतसाम् । उदारचरितानां तु वसुधैव कुटुम्बकम् ॥
++ "Mine or stranger" is small thinking; for the large-hearted, the whole earth is one family. || "अपना या पराया" छोटी सोच है; उदार लोगों के लिए पूरी पृथ्वी एक परिवार है। || "પોતાનો કે પારકો" એ નાની સમજ છે; ઉદાર લોકો માટે આખી પૃથ્વી એક પરિવાર છે.
+* Bhartrihari's three hundreds || भर्तृहरि के तीन शतक || ભર્તૃહરિનાં ત્રણ શતક
+- A hundred verses each on wise conduct (Niti), love (Shringara) and letting go (Vairagya). || नीति, शृंगार और वैराग्य पर सौ-सौ श्लोक। || નીતિ, શૃંગાર અને વૈરાગ્ય પર સો-સો શ્લોક.
+* Tirukkural || तिरुक्कुरल || તિરુક્કુરળ
+- Thiruvalluvar's Tamil classic: 1,330 couplets on virtue, wealth and love, admired by people of every faith. || तिरुवल्लुवर की तमिल कृति: धर्म, अर्थ और काम पर 1,330 दोहे, जिन्हें हर मत के लोग मानते हैं। || તિરુવલ્લુવરની તમિલ કૃતિ: ધર્મ, અર્થ અને કામ પર 1,330 દોહા, જેને દરેક મતના લોકો માને છે.
+@src Dharma texts: overview with references | https://www.wikipedia.org/wiki/Smrti
+@src Yajnavalkya Smriti in English, Project Gutenberg | https://gutenberg.org/files/21918/21918-h/21918-h.htm

@@ -1,0 +1,73 @@
+@slug sanatan-upanishads
+@group shruti
+@glyph तत्
+@name The Upanishads || उपनिषद || ઉપનિષદ
+@sub Questions and answers about the self, the world and what does not change || आत्मा, जगत और जो नहीं बदलता, उसके बारे में प्रश्न और उत्तर || આત્મા, જગત અને જે બદલાતું નથી તેના વિશે પ્રશ્ન અને ઉત્તર
+@lead Upanishad is often explained as "sitting down near" a teacher. These are conversations: a boy with Death, a father with his son, a king with a sage. They do not ask for blind belief. They ask you to look for the one who is looking. || उपनिषद का अर्थ अक्सर गुरु के "पास बैठना" बताया जाता है। ये संवाद हैं: मृत्यु से एक बालक का, पिता का पुत्र से, राजा का ऋषि से। ये अंधविश्वास नहीं माँगते, ये कहते हैं कि देखने वाले को देखो। || ઉપનિષદનો અર્થ ઘણી વાર ગુરુની "પાસે બેસવું" એમ સમજાવાય છે. આ સંવાદો છે: મૃત્યુ સાથે એક બાળકનો, પિતાનો પુત્ર સાથે, રાજાનો ઋષિ સાથે. તે અંધશ્રદ્ધા માગતાં નથી, તે કહે છે કે જોનારને જુઓ.
+@fact How many || कितने || કેટલાં :: More than 200 are known. The Muktika list names 108. || 200 से अधिक ज्ञात हैं। मुक्तिका सूची में 108 नाम हैं। || 200થી વધુ જાણીતાં છે. મુક્તિકા યાદીમાં 108 નામ છે.
+@fact Principal ones || मुख्य || મુખ્ય :: Ten, on which Adi Shankaracharya's commentaries survive, often counted with two or three more || दस, जिन पर आदि शंकराचार्य के भाष्य हैं; अक्सर दो-तीन और जोड़े जाते हैं || દસ, જેના પર આદિ શંકરાચાર્યનાં ભાષ્ય છે; ઘણી વાર બે-ત્રણ બીજાં ઉમેરાય છે
+@fact Central idea || मुख्य विचार || મુખ્ય વિચાર :: The self within (Atman) and the reality of all (Brahman) || भीतर की आत्मा और सबका सत्य ब्रह्म || અંદરનો આત્મા અને સૌનું સત્ય બ્રહ્મ
+# The ten principal Upanishads || दस मुख्य उपनिषद || દસ મુખ્ય ઉપનિષદ
+* Isha || ईश || ઈશ
+- Only 18 verses. Everything that moves is filled with the Lord, so enjoy by letting go and do not covet what belongs to others. It joins active work with inner freedom. || केवल 18 मंत्र। जगत में जो भी चलायमान है, सब ईश्वर से व्याप्त है, इसलिए त्याग से भोग करो और दूसरे के धन का लोभ मत करो। यह कर्म और भीतर की मुक्ति को जोड़ता है। || માત્ર 18 મંત્ર. જગતમાં જે પણ ગતિશીલ છે તે ઈશ્વરથી વ્યાપ્ત છે, માટે ત્યાગથી ભોગવો અને બીજાના ધનનો લોભ ન કરો. તે કર્મ અને અંદરની મુક્તિને જોડે છે.
+% ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्
++ Use what you need, and hold it lightly. || जितना चाहिए उतना लो, और उसे हल्के से थामो। || જોઈએ તેટલું લો, અને તેને હળવેથી પકડો.
+* Kena || केन || કેન
+- "By whom?" By whose power does the mind think and the eye see? Brahman is the eye behind the eye. In its story, proud gods cannot burn or lift a blade of grass, until Uma explains whose strength it was. || "किसके द्वारा?" किसकी शक्ति से मन सोचता और आँख देखती है? ब्रह्म आँख की भी आँख है। कथा में अभिमानी देवता एक तिनका भी न जला पाते हैं, न उड़ा पाते हैं, तब उमा बताती हैं कि शक्ति किसकी थी। || "કોના વડે?" કોની શક્તિથી મન વિચારે છે અને આંખ જુએ છે? બ્રહ્મ આંખની પણ આંખ છે. કથામાં અભિમાની દેવો એક તણખલું પણ બાળી કે ઉડાડી શકતા નથી, ત્યારે ઉમા સમજાવે છે કે શક્તિ કોની હતી.
++ Our ability is a gift, so stay humble. || हमारी क्षमता एक देन है, इसलिए विनम्र रहो। || આપણી ક્ષમતા એક ભેટ છે, માટે નમ્ર રહો.
+* Katha || कठ || કઠ
+- The boy Nachiketa asks Yama, the god of death, what happens after we die, and refuses wealth offered in place of an answer. Yama teaches him to choose the good (shreya) over the pleasant (preya), and compares the body to a chariot with the self as its rider. || बालक नचिकेता यमराज से पूछता है कि मृत्यु के बाद क्या होता है, और उत्तर के बदले मिलता धन ठुकरा देता है। यम उसे प्रेय (प्रिय) के बदले श्रेय (हितकर) चुनना सिखाते हैं, और शरीर को रथ तथा आत्मा को रथी बताते हैं। || બાળક નચિકેતા યમરાજને પૂછે છે કે મૃત્યુ પછી શું થાય છે, અને જવાબના બદલામાં મળતું ધન નકારે છે. યમ તેને પ્રેય (ગમતું) કરતાં શ્રેય (હિતકારી) પસંદ કરવાનું શીખવે છે, અને શરીરને રથ તથા આત્માને રથી કહે છે.
+% उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत
++ Arise, awake, and learn from the wise. || उठो, जागो और श्रेष्ठ जनों से सीखो। || ઊઠો, જાગો અને શ્રેષ્ઠ જનો પાસેથી શીખો.
+* Prashna || प्रश्न || પ્રશ્ન
+- Six students ask the sage Pippalada six questions: where beings come from, what prana is, how it lives in the body, what sleep and dream are, what Om means, and who the inner Person is. || छह जिज्ञासु ऋषि पिप्पलाद से छह प्रश्न पूछते हैं: प्राणी कहाँ से आए, प्राण क्या है, वह शरीर में कैसे रहता है, निद्रा और स्वप्न क्या हैं, ॐ का अर्थ क्या है, और भीतर का पुरुष कौन है। || છ જિજ્ઞાસુ ઋષિ પિપ્પલાદને છ પ્રશ્ન પૂછે છે: પ્રાણીઓ ક્યાંથી આવ્યાં, પ્રાણ શું છે, તે શરીરમાં કેવી રીતે રહે છે, નિદ્રા અને સ્વપ્ન શું છે, ૐનો અર્થ શું, અને અંદરનો પુરુષ કોણ છે.
++ A good question is the start of learning. || अच्छा प्रश्न ही सीखने की शुरुआत है। || સારો પ્રશ્ન જ શીખવાની શરૂઆત છે.
+* Mundaka || मुण्डक || મુંડક
+- It separates lower knowledge (all subjects, even the words of the Vedas) from higher knowledge, by which the imperishable is known. Two birds sit on one tree: one eats the fruit, the other only watches. India's national motto, Satyameva Jayate, comes from here (3.1.6). || यह अपरा विद्या (सभी विषय, वेद के शब्द भी) और परा विद्या, जिससे अविनाशी को जाना जाता है, में भेद करता है। एक वृक्ष पर दो पक्षी हैं: एक फल खाता है, दूसरा केवल देखता है। भारत का राष्ट्रीय वाक्य सत्यमेव जयते यहीं से है (3.1.6)। || તે અપરા વિદ્યા (બધા વિષય, વેદના શબ્દો પણ) અને પરા વિદ્યા, જેનાથી અવિનાશીને જાણી શકાય, વચ્ચે ભેદ કરે છે. એક વૃક્ષ પર બે પક્ષી છે: એક ફળ ખાય છે, બીજું માત્ર જુએ છે. ભારતનું રાષ્ટ્રીય વાક્ય સત્યમેવ જયતે અહીંથી છે (3.1.6).
+% सत्यमेव जयते नानृतम्
++ Truth alone wins, not falsehood. || सत्य की ही जीत होती है, असत्य की नहीं। || સત્યનો જ વિજય થાય છે, અસત્યનો નહીં.
+* Mandukya || माण्डूक्य || માંડૂક્ય
+- The shortest, only 12 mantras, and all about Om. A, U and M stand for waking, dream and deep sleep. The silence after them is the fourth, turiya: pure awareness. || सबसे छोटा, केवल 12 मंत्र, और पूरा ॐ पर। अ, उ और म जाग्रत, स्वप्न और सुषुप्ति हैं। उनके बाद का मौन चौथी अवस्था, तुरीय, यानी शुद्ध चेतना है। || સૌથી નાનું, માત્ર 12 મંત્ર, અને આખું ૐ વિશે. અ, ઉ અને મ એટલે જાગ્રત, સ્વપ્ન અને સુષુપ્તિ. તેના પછીનું મૌન એ ચોથી અવસ્થા, તુરીય, એટલે કે શુદ્ધ ચેતના છે.
++ You are more than your waking thoughts. || तुम केवल जागते हुए के विचार नहीं हो। || તમે માત્ર જાગતા સમયના વિચારો નથી.
+* Taittiriya || तैत्तिरीय || તૈત્તિરીય
+- It holds the teacher's farewell advice to students, and describes five layers of a person (pancha kosha): food, breath, mind, understanding and bliss. || इसमें विदा लेते शिष्यों को गुरु का उपदेश है, और मनुष्य के पाँच कोशों का वर्णन है: अन्न, प्राण, मन, विज्ञान और आनंद। || તેમાં વિદાય લેતા શિષ્યોને ગુરુનો ઉપદેશ છે, અને મનુષ્યના પાંચ કોશનું વર્ણન છે: અન્ન, પ્રાણ, મન, વિજ્ઞાન અને આનંદ.
+% सत्यं वद । धर्मं चर । मातृदेवो भव । पितृदेवो भव । आचार्यदेवो भव । अतिथिदेवो भव ।
++ Speak truth, do what is right; honour mother, father, teacher and guest as divine. || सत्य बोलो, धर्म पर चलो; माता, पिता, गुरु और अतिथि को देवता मानो। || સત્ય બોલો, ધર્મ પ્રમાણે ચાલો; માતા, પિતા, ગુરુ અને અતિથિને દેવ માનો.
+* Aitareya || ऐतरेय || ઐતરેય
+- It tells how the one Self thought, "Let me create worlds", and then entered the human being. Its conclusion is that awareness itself is Brahman. || यह बताता है कि एक आत्मा ने सोचा, "मैं लोकों की रचना करूँ", और फिर मनुष्य में प्रवेश किया। निष्कर्ष है कि चेतना ही ब्रह्म है। || તે કહે છે કે એક આત્માએ વિચાર્યું, "હું લોકોનું સર્જન કરું", અને પછી મનુષ્યમાં પ્રવેશ કર્યો. નિષ્કર્ષ એ છે કે ચેતના જ બ્રહ્મ છે.
+* Chandogya || छान्दोग्य || છાંદોગ્ય
+- One of the two longest. Uddalaka teaches his proud son Shvetaketu with a banyan seed and with salt in water: the unseen essence is everywhere, "and that you are". Satyakama is accepted as a student because he tells the truth about his birth. || दो सबसे बड़े उपनिषदों में से एक। उद्दालक अपने अभिमानी पुत्र श्वेतकेतु को बरगद के बीज और पानी में घुले नमक से सिखाते हैं: अदृश्य सार सब जगह है, "और वह तुम हो"। सत्यकाम अपने जन्म का सच बोलने के कारण शिष्य स्वीकार किया जाता है। || બે સૌથી મોટાં ઉપનિષદમાંનું એક. ઉદ્દાલક પોતાના અભિમાની પુત્ર શ્વેતકેતુને વડના બીજ અને પાણીમાં ઓગળેલા મીઠાથી શીખવે છે: અદૃશ્ય સાર બધે છે, "અને તે તું છે". સત્યકામ પોતાના જન્મનું સત્ય બોલે છે તેથી શિષ્ય તરીકે સ્વીકારાય છે.
++ Character shows in honesty, not in birth. || चरित्र सच्चाई से दिखता है, जन्म से नहीं। || ચારિત્ર્ય સચ્ચાઈથી દેખાય છે, જન્મથી નહીં.
+* Brihadaranyaka || बृहदारण्यक || બૃહદારણ્યક
+- The largest. Yajnavalkya debates scholars, among them the woman sage Gargi, and tells his wife Maitreyi that wealth cannot give immortality. Its method is neti neti, "not this, not this". || सबसे बड़ा। याज्ञवल्क्य विद्वानों से शास्त्रार्थ करते हैं, जिनमें विदुषी गार्गी भी हैं, और पत्नी मैत्रेयी को बताते हैं कि धन से अमरत्व नहीं मिलता। इसकी पद्धति है नेति नेति, "यह नहीं, यह नहीं"। || સૌથી મોટું. યાજ્ઞવલ્ક્ય વિદ્વાનો સાથે શાસ્ત્રાર્થ કરે છે, જેમાં વિદુષી ગાર્ગી પણ છે, અને પત્ની મૈત્રેયીને કહે છે કે ધનથી અમરત્વ મળતું નથી. તેની પદ્ધતિ છે નેતિ નેતિ, "આ નહીં, આ નહીં".
+% असतो मा सद्गमय । तमसो मा ज्योतिर्गमय । मृत्योर्मा अमृतं गमय ।
++ Lead me from untruth to truth, from darkness to light, from death to immortality. || मुझे असत्य से सत्य, अंधकार से प्रकाश, मृत्यु से अमरत्व की ओर ले चलो। || મને અસત્યમાંથી સત્ય, અંધકારમાંથી પ્રકાશ, મૃત્યુમાંથી અમરત્વ તરફ લઈ જાઓ.
+# Also widely read || ये भी बहुत पढ़े जाते हैं || આ પણ ઘણાં વંચાય છે
+* Shvetashvatara || श्वेताश्वतर || શ્વેતાશ્વતર
+- It speaks of a personal God, Rudra-Shiva, along with yoga practice, and uses the word bhakti for devotion to God and teacher. || यह साकार ईश्वर रुद्र-शिव और योग साधना की बात करता है, और ईश्वर तथा गुरु के प्रति भक्ति शब्द का प्रयोग करता है। || તે સાકાર ઈશ્વર રુદ્ર-શિવ અને યોગ સાધનાની વાત કરે છે, અને ઈશ્વર તથા ગુરુ પ્રત્યે ભક્તિ શબ્દ વાપરે છે.
+* Kaushitaki || कौषीतकि || કૌષીતકિ
+- It describes the journey after death and teaches that prana and awareness live together. || यह मृत्यु के बाद की यात्रा का वर्णन करता है और सिखाता है कि प्राण और प्रज्ञा साथ रहते हैं। || તે મૃત્યુ પછીની યાત્રાનું વર્ણન કરે છે અને શીખવે છે કે પ્રાણ અને પ્રજ્ઞા સાથે રહે છે.
+* Maitri (Maitrayani) || मैत्री (मैत्रायणीय) || મૈત્રી (મૈત્રાયણીય)
+- It explains a six-part yoga and says the mind alone is the cause of both bondage and freedom. || यह छह अंगों वाला योग समझाता है और कहता है कि मन ही बंधन और मुक्ति दोनों का कारण है। || તે છ અંગવાળો યોગ સમજાવે છે અને કહે છે કે મન જ બંધન અને મુક્તિ બંનેનું કારણ છે.
+# The four great sayings (mahavakya) || चार महावाक्य || ચાર મહાવાક્ય
+* Prajnanam Brahma || प्रज्ञानं ब्रह्म || પ્રજ્ઞાનં બ્રહ્મ
+- "Awareness is Brahman." Aitareya Upanishad, Rigveda. || "चेतना ही ब्रह्म है।" ऐतरेय उपनिषद, ऋग्वेद। || "ચેતના જ બ્રહ્મ છે." ઐતરેય ઉપનિષદ, ઋગ્વેદ.
+* Aham Brahmasmi || अहं ब्रह्मास्मि || અહં બ્રહ્માસ્મિ
+- "I am Brahman." Brihadaranyaka Upanishad, Shukla Yajurveda. It is about the deepest self, not the ego. || "मैं ब्रह्म हूँ।" बृहदारण्यक उपनिषद, शुक्ल यजुर्वेद। यह सबसे गहरी आत्मा की बात है, अहंकार की नहीं। || "હું બ્રહ્મ છું." બૃહદારણ્યક ઉપનિષદ, શુક્લ યજુર્વેદ. આ સૌથી ઊંડા આત્માની વાત છે, અહંકારની નહીં.
+* Tat Tvam Asi || तत्त्वमसि || તત્ત્વમસિ
+- "That you are." Chandogya Upanishad, Samaveda. || "वह तुम हो।" छान्दोग्य उपनिषद, सामवेद। || "તે તું છે." છાંદોગ્ય ઉપનિષદ, સામવેદ.
+* Ayam Atma Brahma || अयमात्मा ब्रह्म || અયમાત્મા બ્રહ્મ
+- "This self is Brahman." Mandukya Upanishad, Atharvaveda. || "यह आत्मा ब्रह्म है।" माण्डूक्य उपनिषद, अथर्ववेद। || "આ આત્મા બ્રહ્મ છે." માંડૂક્ય ઉપનિષદ, અથર્વવેદ.
+# How the 108 are shared among the Vedas || 108 उपनिषद वेदों में कैसे बँटे हैं || 108 ઉપનિષદ વેદોમાં કેવી રીતે વહેંચાયાં છે
+* Rigveda: 10 || ऋग्वेद: 10 || ઋગ્વેદ: 10
+- For example Aitareya and Kaushitaki. || जैसे ऐतरेय और कौषीतकि। || જેમ કે ઐતરેય અને કૌષીતકિ.
+* Shukla Yajurveda: 19 || शुक्ल यजुर्वेद: 19 || શુક્લ યજુર્વેદ: 19
+- For example Isha and Brihadaranyaka. || जैसे ईश और बृहदारण्यक। || જેમ કે ઈશ અને બૃહદારણ્યક.
+* Krishna Yajurveda: 32 || कृष्ण यजुर्वेद: 32 || કૃષ્ણ યજુર્વેદ: 32
+- For example Katha, Taittiriya and Shvetashvatara. || जैसे कठ, तैत्तिरीय और श्वेताश्वतर। || જેમ કે કઠ, તૈત્તિરીય અને શ્વેતાશ્વતર.
+* Samaveda: 16 || सामवेद: 16 || સામવેદ: 16
+- For example Kena and Chandogya. || जैसे केन और छान्दोग्य। || જેમ કે કેન અને છાંદોગ્ય.
+* Atharvaveda: 31 || अथर्ववेद: 31 || અથર્વવેદ: 31
+- For example Prashna, Mundaka and Mandukya. || जैसे प्रश्न, मुण्डक और माण्डूक्य। || જેમ કે પ્રશ્ન, મુંડક અને માંડૂક્ય.
+@src Muktika canon: the 108 Upanishads by Veda | https://en.wikipedia.org/wiki/Muktika
+@src List of the 108 Upanishads organised by Veda | https://hinduwebsite.com/upalist.asp

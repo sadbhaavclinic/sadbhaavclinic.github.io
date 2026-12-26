@@ -59,7 +59,7 @@ NOTE = ('<div class="dr-note" id="eye-nurse-note" style="font-size:15px;padding:
         '<a href="eye-nurse-decoded.html">Eye Nurse Decoded</a>, 3,000 MCQs, 70 OSCE stations and 350 viva questions for the CRNO and nursing posts and interviews. '
         'Pair it with the free <a href="ophthalmic-nurse-study-course.html">ophthalmic nursing course</a>.</div>\n')
 def home(t):
-    if 'id="eye-nurse-note"' in t: return t
+    if 'id="eye-nurse-note"' in t or 'id="latest-updates"' not in t: return t  # Latest Updates removed 25 Dec 2026
     i = t.index('<div class="dr-note" id="sim-new-note"'); return t[:i] + NOTE + t[i:]
 edit('ophthalmology.html', home)
 # 7. Nursing career guide and course hub: a short pointer line near the top of the content (besides the promo box)

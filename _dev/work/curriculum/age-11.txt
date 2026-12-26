@@ -1,0 +1,129 @@
+title: Eleven
+sub: Percent, first equations, fair tests and a strong inner voice
+lead: At eleven the world widens: a new school for many, new friends, new pressure. Keep one fixed time in the week for thinking together, and let your child choose half of the topics.
+brain: Abstract ideas begin to work: a letter for any number, a rule for every case. | They can test one idea while holding the others still. | Sleep times start to shift later, but the need for sleep does not shrink. | What friends think grows louder. A calm home helps them hear themselves.
+goals: Moves easily between fractions, decimals and percent | Solves one-step and two-step equations and checks them | Works with numbers below zero | Plans a test with one change, repeated tries and a chart | Writes an argument with evidence and answers the other side | Studies by self-testing, not only by re-reading
+shelf: A geometry set | A cube puzzle or strategy board game | A soldering-free electronics kit | A paper planner | Non-fiction that they choose | A block or first text coding course | A family newspaper or magazine
+projects: Run a tuck shop for one day: cost, price, percent profit | Design and test a water filter model. The water is not for drinking. | A podcast of five minutes that explains one hard idea simply
+skip: Do not replace school mistakes with extra hours. Find the one missing idea. | Do not let marks be the first question of the day. Ask, "What was interesting?" | Do not open their messages in secret. Agree the rules openly.
+schools: England's Year 7 begins secondary mathematics with algebra, ratio and negative numbers. US Grade 6 covers ratio, percent, first equations and the mean. India's Class 6 adds integers, ratio, basic geometry and science by enquiry. Singapore's Primary 6 finishes with percent, ratio, speed and circles. In the IB this is the start of the Middle Years Programme for many schools.
+1 Percent with sense
+M: Find 10%, 5% and 1%, then build any percent from them.
+L: The stick again: into 100 parts with n cuts. Write the rule for any number of parts.
+S: Osmosis: put raisins in water, and a potato strip in salty water.
+W: Find three headlines and rate how fair they are.
+H: Write down one worry and one thing in your control.
+A: Test-yourself method: read, close the book, write what you remember, check.
+q What is 35% of 80? = 28. 10% is 8, so 30% is 24, and 5% is 4.
+q Write a rule for the number of cuts that makes n pieces of a stick. = n - 1 cuts.
+q Which helps you to remember more, reading a page three times or testing yourself on it? = Testing yourself. It feels harder, and that is why it works.
+2 Below zero
+M: 5 - 8, then -3 + 7, then -4 - 6. Use a lift with basements.
+L: Lily pads double each day and fill the pond on day 30. When was it half full?
+S: Boiling, melting and freezing points on one number line.
+W: Turn passive sentences into active ones. Which is clearer?
+H: Notice self-talk. Would you say it to a friend?
+A: Backup rule: what would you lose if your device broke today?
+q -4 - 6? = -10. You go six steps further down.
+q Lily pads double every day and fill the pond on day 30. On which day was it half full? = Day 29.
+q You say to yourself, "I am useless at this". What would you tell a friend instead? = "This part is hard. Which step is not clear yet?" Use the same voice for yourself.
+3 Letters for numbers
+M: Write "three more than twice a number" as 2n + 3.
+L: Think of a number tricks. Prove with a letter why they always work.
+S: Lever law: weight × distance on a ruler balance.
+W: Write a paragraph that answers the strongest point against you.
+H: What do you value most in a friend? Do you offer it too?
+A: Variables in code: make a score that goes up.
+q Think of a number, add 4, double it, take away 8, halve it. What do you get? = Your first number. 2(n + 4) - 8 = 2n, and half is n.
+q Solve 4x - 3 = 21. = x = 6. Add 3, then divide by 4.
+q On a balance, 20 g sits 6 cm from the middle. Where must 30 g sit on the other side? = 4 cm from the middle. 20 × 6 = 30 × 4.
+4 Ratio in real life
+M: Mix orange paint 2 : 3 from red and yellow. How much red in 20 litres?
+L: Two ropes each burn in one hour, unevenly. How would you measure 45 minutes? Only think it through, do not burn.
+S: Density layers: honey, water, oil. Why that order?
+W: Read a short story and find what the character wants and fears.
+H: Practise a hard talk: "When you did ..., I felt ..., I would like ..."
+A: How does a map app know there is a traffic jam?
+q Red and yellow in ratio 2 : 3 make 20 litres. How much red? = 8 litres. Five parts of 4 litres each.
+q Two ropes burn for an hour each, unevenly. How do you time 45 minutes? = Light rope A at both ends and rope B at one end. When A is gone, 30 minutes have passed. Light B's other end, and it finishes in 15 more.
+q How does a map app know about a traffic jam? = Many phones on that road are moving slowly and report it. Ask what else the phone reports.
+5 Circles
+M: Measure round things: the way around divided by the way across. Always a bit more than 3.
+L: A coin rolls once around an equal coin. How many turns does it make? Try it.
+S: Pendulum: change the length, then the weight. Which matters?
+W: Learn ten Greek and Latin word parts.
+H: Keep a gratitude note for a week. Did you notice more?
+A: Design a logo and explain each choice.
+q A wheel is 50 cm across. About how far does it roll in one turn? = About 157 cm. 3.14 × 50.
+q A coin rolls around an equal coin without slipping. How many full turns does it make? = Two. One from the distance and one from going around.
+q What changes the time of a pendulum swing most, its length or its weight? = The length. The weight makes almost no difference.
+6 Averages and outliers
+M: Mean, median, mode of family shoe sizes. Add a giant.
+L: Average speed trap: 60 km there at 30 km an hour, back at 60. What is the average?
+S: Reaction time with ten tries. Which value would you report?
+W: Write a review with praise, a fault and a reason.
+H: What does an unfair joke do to a group?
+A: Learn how samples go wrong: asking only your friends.
+q 60 km there at 30 km an hour and 60 km back at 60 km an hour. What is the average speed? = 40 km an hour. 120 km took 3 hours.
+q Nine people earn 10 and one earns 1,000. Which describes them better, mean or median? = The median, 10. The mean is 109 and fits nobody.
+q You ask only your football team what sport is most liked in school. What is wrong? = The sample is one-sided.
+7 Angles that must be true
+M: Tear off the three corners of a paper triangle and lay them together.
+L: Which month has 28 days? Read questions slowly: collect five trick questions.
+S: Bend light: a straw in water, a spoon as a mirror.
+W: Write instructions for a proof so that a friend agrees with each step.
+H: Trust: how is it built and how is it broken?
+A: Draw a flow chart for a vending machine.
+q Two angles of a triangle are 65 and 45 degrees. What is the third? = 70 degrees. The three make 180.
+q Which months have 28 days? = All of them. Some have more.
+q Why does a straw look bent in water? = Light changes direction when it passes from water to air.
+8 Body and brain
+M: Heartbeats in a day: estimate with powers of ten.
+L: Sort claims about the brain into true, false, not sure.
+S: Map your blood's journey: heart, lungs, heart, body.
+W: Explain puberty facts in calm, correct words, with a parent.
+H: Changing bodies and moods are normal. Which questions do you have?
+A: Sleep test: two weeks, same bedtime, no phone in the room. What changed?
+q Your heart beats 80 times a minute. About how many beats in a day? = About 115,000. 80 × 60 × 24 = 115,200.
+q "We use only 10% of our brain." True or false? = False. Scans show that we use all of it, though not all at the same moment.
+q Why keep the phone out of the bedroom at night? = Messages, light and one more video all steal sleep, and sleep helps memory.
+9 Growing patterns
+M: Matchstick squares in a row: 4, 7, 10. Find a rule for n squares.
+L: River crossing for three foxes and three hens, two in the boat: hens on either side must never be outnumbered by foxes.
+S: Food web of a pond. Remove one kind.
+W: Write a poem with a strict rule, such as six words in each line.
+H: Teach somebody something they find hard, without taking over.
+A: Write the matchstick rule as a small program or spreadsheet.
+q One square needs 4 matches, two in a row need 7, three need 10. How many for 20 squares? = 61. The rule is 3n + 1.
+q In a pond, all small fish vanish. What may happen to the insects they ate? = There may be more of them at first, and then other things change too.
+q How do you help without taking over? = Ask a question, give one hint, and keep your hands off the pencil.
+10 Money grows
+M: Interest: 1,000 at 10% for two years. Why is it more than 1,200?
+L: Four coins look alike and one is lighter. How few weighings do you need?
+S: Chemical or physical change? Burn, melt, rust, dissolve.
+W: Read the small print of an offer together.
+H: Wants wear other people's faces: which of your wants came from an advert?
+A: Compare paying once and paying each month for a year.
+q 1,000 grows by 10% each year. How much after two years? = 1,210. The second year also earns on the first year's 100.
+q One of four coins is lighter. How many weighings on a balance do you need? = Two. Weigh two against two, then the lighter pair against each other.
+q An app costs 99 a month. How much is that in one year? = 1,188.
+11 Evidence court
+M: Two shops: "buy 2 get 1 free" or "30% off". Which is better for three?
+L: Hold a trial for a claim: one defends, one attacks, one judges.
+S: Placebo: why do doctors test a medicine against a dummy?
+W: Tell the story of a scientist who was wrong and said so.
+H: How do you stay friends after a fierce debate?
+A: Ask an AI tool the same question in two ways, with an adult. Compare.
+q You want three equal things. "Buy 2 get 1 free" or "30% off". Which is cheaper? = Buy 2 get 1 free. That is about 33% off.
+q Why is a new medicine compared with a dummy pill? = People often feel better just from being treated. The comparison shows what the medicine itself does.
+q You ask an AI tool one question in two ways and get two answers. What now? = Check with a trusted source. The way we ask can steer the answer.
+12 A week of mastery
+M: Write a test for yourself, take it two weeks later.
+L: Invent a cipher and challenge someone to break it.
+S: Present your best experiment with a chart and one doubt.
+W: Speak for four minutes from five key words.
+H: Choose a value such as honesty or courage. Show it once a day for a week.
+A: Set up your own study system: planner, self-test, revision dates.
+q Three numbers in a row add up to 72. Which are they? = 23, 24 and 25. The middle one is 72 ÷ 3.
+q In a race you overtake the second runner. What place are you in now? = Second.
+q What did you change your mind about this year, and why? = Any honest answer with a reason.

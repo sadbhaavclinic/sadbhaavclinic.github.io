@@ -1,0 +1,129 @@
+title: Seventeen
+sub: Change, chance, systems and choices you can defend
+lead: In a year or two your child may live elsewhere. Use this year to hand over the skills nobody examines: cooking, paperwork, money, health, saying no, asking for help.
+brain: They can weigh long-term results well when they have time to think. | Planning and impulse control go on developing into the twenties. | Identity settles through doing, not through long talks about it. | Pressure can hide as anger, silence or endless scrolling.
+goals: Uses derivatives and probability on real problems | Separates cause from selection and luck | Writes and defends a position under questions | Uses AI as a tutor and critic, and can work without it | Books own appointments and reads a contract | Has two adults outside the home to turn to
+shelf: Past papers and one hard book for joy | A budget and calendar system | A cookbook with ten learnt dishes | A folder with own documents | Something to do with the hands
+projects: A final work to be proud of: essay, app, machine, film or study | Ten dishes, ten repairs: learn them before leaving home | An open lesson for the public or for a school
+skip: Do not make one exam the judge of a life. | Do not write their application. Read it and ask questions. | Do not ignore a change that lasts for weeks. Ask, and get help early.
+schools: England's Year 13 finishes A levels. US Grade 12 may hold calculus or statistics and college applications. India's Class 12 ends with board exams and entrance tests, with calculus, probability, electricity, optics, genetics and more by stream. The IB Diploma ends with exams, an extended essay and service work.
+1 The speed of now
+M: Derivative as slope: move two points closer until they touch.
+L: Find the largest box from a 12 cm square sheet by cutting corners.
+S: From distance to speed to acceleration on one graph.
+W: Explain the derivative to someone who likes cooking.
+H: What are you avoiding, and what is the first two-minute step?
+A: Use AI as a tutor: "Ask me questions one at a time. Do not give answers."
+q What is the derivative of x³ - 4x? = 3x² - 4.
+q A 12 cm square sheet loses equal corners and folds to an open box. Which cut gives the largest box? = 2 cm corners. 8 × 8 × 2 = 128 cubic cm.
+q You have put a task off for two weeks. What do you do in the next two minutes? = Open it and write the first line, or send the message. Starting is the hard part.
+2 The most and the least
+M: Set the derivative to zero. Is it a top or a bottom?
+L: Secretary puzzle: see 100 flats in order, no going back. When do you choose?
+S: Why are bubbles round and honeycombs six-sided?
+W: Write a clear explanation of a trade-off.
+H: Good enough or best possible? Choose where each applies in your life.
+A: Compare your solution with a tool's. Find the step where they differ.
+q Where does x² - 6x + 11 have its lowest value, and what is it? = At x = 3, and it is 2.
+q You see 100 flats one by one with no return. When do you stop looking and start choosing? = After about 37. Then take the first that beats all of those.
+q For which choices is "good enough" the wise rule? = For small ones that can be undone. Keep long thinking for the few big ones.
+3 Areas and totals
+M: The integral as many thin strips.
+L: A bus comes every 10 minutes on average. Why do you often wait longer than five?
+S: Work done by a changing force.
+W: Describe a total that hides its parts.
+H: Small daily acts add up. Which relationship needs a small act today?
+A: Program the thin strips and watch the answer settle.
+q What is the area under y = 2x from 0 to 3? = 9.
+q Half the gaps between buses are 5 minutes and half are 15. You arrive at random. What is your average wait? = 6.25 minutes, not 5. You are more likely to arrive in a long gap.
+q Which small daily act would help someone close to you? = Any concrete act with a time.
+4 Choosing and counting
+M: Combinations: choose 3 of 8. Why divide by 6?
+L: Pascal's triangle: find four patterns.
+S: DNA: how many codes can three letters from four make?
+W: Explain a lottery's chance with a picture.
+H: Hope is not a plan. Turn one hope into a plan with a date.
+A: Estimate how long a password lasts against guessing.
+q In how many ways can you choose 3 people from 8? = 56. 8 × 7 × 6 ÷ 6.
+q Four DNA letters in groups of three. How many different groups? = 64.
+q A lottery has a chance of 1 in 10 million. How would you explain that to a friend? = With one ticket a week you would wait about 190,000 years on average.
+5 Cause, truly
+M: Simpson's surprise: a treatment is better in both groups and worse in total.
+L: Draw arrows: which third thing may cause both?
+S: Natural experiments: what can we learn when a trial is impossible?
+W: Review a study in 300 words.
+H: Blame or cause: rewrite "It was his fault".
+A: Ask AI for five other explanations of a result. Rank them.
+q Drug A is better for mild cases and better for severe cases, yet drug B looks better in total. How? = A was given to more severe cases. Compare like with like.
+q Successful founders often left college. Should you leave? = That looks only at winners. Count also those who left and failed.
+q Rewrite "It was his fault" as a cause. = For example: "Two people each thought the other had locked the door." Then you can fix it.
+6 Fields, circuits, light
+M: Inverse square: double the distance, a quarter of the light.
+L: Twelve wires of 1 ohm make a cube. Start with symmetry.
+S: How does an eye clinic use light to see the retina?
+W: Write a lab report that a stranger can trust.
+H: Ask an expert for 15 minutes. Prepare three questions.
+A: Make a sensor project, or simulate one.
+q You stand twice as far from a lamp. How bright is it on your page? = One quarter.
+q Why can a mirror swap left and right but not up and down? = It swaps neither. It swaps front and back, and we imagine ourselves turned around.
+q You have 15 minutes with an expert. What is a good first question? = Something you could not find yourself, such as "What did you misunderstand when you began?"
+7 Law, contracts, consent
+M: Loan table: how much of the first payment is interest?
+L: Read a rental contract. Where is the trap?
+S: Health basics: vaccines, screening, when to see a doctor.
+W: Write a formal complaint and a formal thanks.
+H: Consent: clear, free, and it can be taken back. In friendship and in love.
+A: Know your data rights: what may a service keep, and how do you delete it?
+q You borrow 100,000 at 12% a year. How much is the interest for the first month? = 1,000. One per cent a month.
+q A contract says "renews automatically unless cancelled 30 days before". What do you do on the day you sign? = Put the cancel date in the calendar.
+q Someone said yes last week and is unsure today. What does that mean? = It is not a yes. Stop and respect it.
+8 Mind the mind
+M: Regression to the mean: after a very bad result, the next is often better by itself.
+L: Coach shouts after bad games, and the next game is better. Did shouting help?
+S: What does research say about exercise, sleep and mood?
+W: Write a guide for friends: how to help in a bad week.
+H: Know the warning signs in yourself, and three people to call.
+A: Audit one app: what does it want from you, and what do you want from it?
+q A coach shouts after a terrible game and the next one is better. Did shouting work? = Not shown. After an extreme result the next is usually nearer to normal.
+q You take 10% off a number and it is 540. What was it? = 600.
+q Low mood has lasted more than two weeks. What do you do? = Talk to an adult and see a doctor. It is common and it can be treated.
+9 Machines and minds
+M: Gradient descent by hand: walk downhill on y = x² in steps.
+L: Can a machine understand? Set out both sides.
+S: How does a language model choose the next word?
+W: Write a policy for AI in exams with reasons.
+H: What should only humans decide?
+A: Test an AI tool for bias or invention with ten planned questions.
+q On y = x² you stand at x = 4 and step against the slope by 0.1 × slope. Where are you now? = At 3.2. The slope is 8.
+q A language model gives a perfect-looking reference that does not exist. Why? = It produces likely text and does not look up truth, unless it is connected to sources, and even then you check.
+q Which decisions should stay with humans? = Those where someone must answer for it: punishment, treatment, war, care. Argue your own list.
+10 The interview
+M: Estimate aloud: how many piano tuners are in a big city?
+L: Answer a case: sales fall by 20%. What do you ask first?
+S: Defend your project for ten minutes.
+W: Prepare five true stories: a failure, a conflict, a lead, a change, a joy.
+H: Nerves: rename them as energy. Breathe out for longer than in.
+A: Practise with an AI interviewer, then with a human. What was different?
+q How would you estimate the number of piano tuners in a city of 5 million? = Homes, share with a piano, tunings a year, tunings one person can do. The path counts more than the number.
+q Sales fell by 20%. What do you ask first? = Where, since when, and which: fewer buyers, smaller baskets, or one product?
+q "Tell me about a failure." What makes a good answer? = A real one, your part in it, and what you do differently now.
+11 Ready to leave home
+M: Budget for a month alone: rent, food, travel, surprise.
+L: Sort by urgent and important. What goes first?
+S: Food safety, medicine labels, first aid, gas and electricity.
+W: Fill in one real form without help.
+H: Homesick, lonely, lost: plan what to do for each.
+A: Set up passwords, two-step login and backups for everything important.
+q Your income is 20,000 a month. Rent is 40%, food 30%, travel 10%. How much is left? = 4,000.
+q Two tasks: one urgent and unimportant, one important and not urgent. Which one gets lost most often? = The important one. Give it a fixed time.
+q You are ill and alone in a new city. What are your first steps? = Water, a call to someone, the nearest doctor's number, and a neighbour who knows. Save these on the first day.
+12 Finish well
+M: One hard old exam question a day for ten days, explained aloud.
+L: Leave a puzzle behind for the younger ones.
+S: Publish or show your final work.
+W: Write a letter to your parents. They write one to you.
+H: Say goodbye properly to a place and to people.
+A: Plan the next 90 days: learn, earn, rest.
+q You climb 10 stairs, one or two at a time. In how many ways? = 89. Each number is the sum of the two before it.
+q A hundred friends stand in a line and each sees only the hats in front. Hats are red or blue. How many can be sure to be right? = 99. The last one calls "red" if the number of reds in front is odd. All others work it out.
+q What do you want to thank your parents for, and what do you want to do differently? = Both parts matter. Say them out loud.

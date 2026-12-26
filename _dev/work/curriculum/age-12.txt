@@ -1,0 +1,129 @@
+title: Twelve
+sub: Algebra as a tool, real experiments, and thinking about thinking
+lead: Twelve-year-olds can smell a fake lesson. Bring real problems: a bill, a map, a news story, a broken machine. Ask for their opinion and use it.
+brain: They can reason with "if" and follow it to the end, even when it is not real. | They see more than one side, and enjoy arguing. Give them good material. | Feelings are stronger while the brake is still being built. | Learning methods matter now. They can choose how to study.
+goals: Solves equations with two steps and writes them from words | Uses ratio, scale and percent change | Lists outcomes and finds a chance | Spots a weak argument and names why | Plans own week and revises with gaps | Uses AI tools openly, with checking, and never for the first attempt
+shelf: A scientific calculator | A programming site or book | Biography and good fiction | A chess clock or strategy game | A tool box | A sketch or design notebook
+projects: Model of a room or house to scale, with costs | A weather station with a two-month record | A small website or game that solves one problem for somebody
+skip: Do not argue at midnight. Agree to continue tomorrow. | Do not praise only results. Praise the honest check and the second try. | Do not let every device into the study hour. One task, one window.
+schools: England's Year 8 works on equations, ratio, area of circles and probability. US Grade 7 centres on proportion, integers and chance. India's Class 7 covers integers, simple equations, lines and angles, heat, acids and plant life. Singapore's Secondary 1 starts algebra, factorisation of numbers and lower secondary science.
+1 Equations that tell a story
+M: Write an equation: a taxi costs 50 plus 12 for each km.
+L: Two-train puzzles: draw before you calculate.
+S: Heat moves in three ways. Find each in the kitchen.
+W: Cut a page of your own writing by a third. Is it better?
+H: What are you proud of that nobody has noticed?
+A: Write what you will do in the first ten minutes of study, exactly.
+q A taxi costs 50 plus 12 for each km. The bill is 170. How far was the ride? = 10 km. 50 + 12d = 170.
+q A brick weighs 1 kg plus half a brick. How much does it weigh? = 2 kg. Half a brick is 1 kg.
+q A metal spoon in hot soup gets hot at the handle. How does the heat travel? = By conduction, passed along through the metal.
+2 Percent change
+M: A price rises from 80 to 100. What percent? It falls back. What percent?
+L: Find the flaw: "Everyone I know likes it, so it is popular."
+S: Test acids and bases with cabbage water. Make a colour scale.
+W: Rebuild a weak argument in its strongest form before you answer it.
+H: Pressure to look perfect: what is edited in the pictures you see?
+A: Turn off all but three notifications for a week.
+q A price goes from 80 to 100 and back to 80. What percent up, and what percent down? = Up 25%, down 20%. The starting number is different.
+q "Everyone I know likes this song, so it is the most popular one." What is the flaw? = The sample is too small and too much like you.
+q Why should you repeat the other person's argument in its strongest form first? = It shows you understood, and you test your view against the real thing.
+3 Scale and maps
+M: On a map 1 : 50,000, 3 cm is how far?
+L: Paint a 3 × 3 × 3 cube outside and cut it into 27. How many have no paint?
+S: Why can an ant fall from a roof and walk away, but not a horse?
+W: Compare a map, a photo and a text about one place.
+H: Look at your week. Where does time go that you did not choose?
+A: How does satellite navigation find you? It needs several satellites.
+q On a map of scale 1 : 50,000, two towns are 3 cm apart. What is the real distance? = 1.5 km. 150,000 cm.
+q A 3 × 3 × 3 cube is painted outside and cut into 27 small cubes. How many have no paint? = 1, the one in the very centre.
+q Double every length of an animal. How much heavier does it get? = About 8 times. Weight grows with length × width × height.
+4 Integers and rules
+M: Why is minus times minus plus? Continue the pattern 3 × -2, 2 × -2, 1 × -2 ...
+L: Knights always tell the truth, knaves always lie. A says, "We are both knaves." What are they?
+S: Circuits in series and parallel. What happens if one bulb goes?
+W: Write rules for a new country in ten lines. Who might be treated unfairly?
+H: Someone is left out of a group chat. What could you do?
+A: If, else: write the rules of a door that opens itself.
+q -3 × -4? = 12.
+q Knights tell the truth, knaves lie. A says, "We are both knaves." What are A and B? = A is a knave and B is a knight. A knight could never say it, so A lies, and they are not both knaves.
+q One bulb of three breaks and the other two stay on. Series or parallel? = Parallel. Each bulb has its own path.
+5 Chance with a tree
+M: Draw a tree for three coin tosses.
+L: Three doors, one prize. You choose, the host opens an empty one. Do you switch? Play it 30 times.
+S: Genes: which traits run in the family, and which are learnt?
+W: Explain the three doors to someone who does not believe you.
+H: Courage is not the absence of fear. Find an example near you.
+A: How does a spam filter use chance?
+q Three fair coins. What is the chance of exactly two heads? = 3 out of 8.
+q Three doors, one prize. The host, who knows, opens an empty door. Should you switch? = Yes. Switching wins two times out of three.
+q A spam filter puts a real letter in the spam box. Is a filter that never does this better? = It may let more spam through. Each filter balances two kinds of mistakes.
+6 Data and doubt
+M: Scatter chart: height and shoe size of 15 people.
+L: Give three explanations for: children who eat breakfast get better marks.
+S: Make a prediction, write it down first, then test.
+W: Read a science news story and find the original claim.
+H: Admit "I was wrong" once this week. What happened?
+A: Learn to sort and filter a table of data.
+q Children who eat breakfast get better marks. Give another reason besides the breakfast. = Their homes may have more time, sleep or money. Two things together do not prove a cause.
+q Why write down your prediction before the test? = So that you cannot fool yourself afterwards.
+q You were wrong in front of others. What is a strong thing to say? = "You are right, I missed that. Thank you."
+7 Area, volume, cost
+M: Area of a circle: cut into slices and lay them as a rectangle.
+L: One 30 cm pizza or two 20 cm pizzas for the same price?
+S: How much water does a dripping tap waste in a year?
+W: Write a complaint letter that is polite and gets results.
+H: Bargain without winning or losing: find what each side really needs.
+A: Plan the cost of painting your room.
+q One pizza is 30 cm across, or two are 20 cm across. Which gives more? = The single one. 15 × 15 = 225 against 2 × 10 × 10 = 200, each times pi.
+q A tap drips 5 ml every minute. How much in a day? = 7.2 litres. 5 × 1,440 = 7,200 ml.
+q Two people want the same orange. One needs the peel, the other the juice. How would you find that out? = Ask each why they want it, before you cut it in half.
+8 Thinking traps
+M: Estimate, then check: how many hairs are on a head?
+L: Learn four traps: jumping to the pattern, first number, everybody does it, already paid.
+S: The wheat and the chessboard: one grain, two, four. How many on square 10?
+W: Find a trap in an advert, a speech and in yourself.
+H: You paid for a boring film. Do you have to stay?
+A: Which of your habits did an app design for you?
+q One grain on square 1, two on square 2, four on square 3. How many on square 10? = 512. Two multiplied by itself nine times.
+q You paid for a film and it is awful. Should you stay because you paid? = The money is gone either way. Ask only how to use the next hour.
+q A shirt "was 5,000, now 1,500". What does the first number do to you? = It makes 1,500 feel cheap. Ask what the shirt is worth to you.
+9 Straight lines and slopes
+M: Plot y = 2x + 1. What do the 2 and the 1 do?
+L: Four cards: E, K, 4, 7. Rule: a vowel has an even number behind it. Which must you turn?
+S: Plot the cooling of hot water every two minutes. An adult pours.
+W: Describe a graph in words so that a friend can draw it.
+H: Draw your mood as a graph for a week. What moves it?
+A: Make a chart in a spreadsheet and choose the right kind.
+q In y = 2x + 1, what is y when x is 5? = 11.
+q Cards show E, K, 4 and 7. Rule: if a vowel is on one side, an even number is on the other. Which must you turn over? = E and 7. The 4 may have anything behind it.
+q Hot tea cools quickly at first and then slowly. Why? = The bigger the difference to the room, the faster it loses heat.
+10 Words that move people
+M: Percentages in speeches: "doubled" from 1 to 2 or from 1,000 to 2,000.
+L: Find the hidden assumption in five short arguments.
+S: Sound waves: pitch and loudness with a string.
+W: Study a famous speech: repeat, rule of three, contrast.
+H: Listen to someone you disagree with, and only ask questions for five minutes.
+A: Spot a scam message: hurry, fear, link, reward.
+q "Cases doubled!" What do you ask next? = From what to what? From 1 to 2 is also double.
+q "He is rich, so he must be clever." What is assumed? = That only clever people get rich. Luck and family are left out.
+q A message says your account closes in one hour and you must tap a link. What do you do? = Do not tap. Tell an adult and check through the real site or number.
+11 Machines that learn
+M: Accuracy: 95 right out of 100. Which 5 were wrong, and does it matter?
+L: Sort sweets by a rule that a machine could learn. Where does it fail?
+S: How does your own brain learn from examples?
+W: Write a clear request: goal, facts, form, example.
+H: Can a machine be a friend? Talk about what a friend does.
+A: Use an AI tool with an adult to quiz you, not to answer for you.
+q A machine says "healthy" to everybody. 99 of 100 people are healthy. How accurate is it, and is it useful? = 99% accurate and useless, because it misses the one who is ill.
+q A program learnt animals only from photos taken by day. Where may it fail? = At night, or with anything unlike its examples.
+q Write a better request than "Tell me about India". = For example: "In five lines, for a 12-year-old, explain why the monsoon matters to farmers."
+12 A thing I made
+M: Do ten mixed problems without help and mark them honestly.
+L: Lead a family puzzle night.
+S: Finish your project and list what you would change.
+W: Teach your topic to an adult who knows nothing about it.
+H: Write three rules for the kind of person you want to be.
+A: Look at your screen time, choose one change and try it for a month.
+q A number is multiplied by itself, then 1 is added, and you get 50. What could it be? = 7 or -7.
+q Anna's father has five daughters: Nana, Nene, Nini, Nono. What is the fifth called? = Anna.
+q If you could give one rule to every family that uses screens, what would it be? = Any thoughtful rule with a reason.

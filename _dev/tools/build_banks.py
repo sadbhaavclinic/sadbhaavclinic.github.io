@@ -107,7 +107,7 @@ for f in sorted(os.path.basename(x) for x in glob.glob(SITE + '*.html')):
             if lang != 'en' or re.search(r'-(hindi|gujarati)\.html$', f): continue
             lv = ''.join(x for x in 'PTMA' if x in au) or 'P'
             role = next((v for k, v in ROLE.items() if f.startswith(k)), None)
-            fk = {'comprehensive': None, 'cataract': 'L', 'refractive': 'C', 'cornea': 'C', 'glaucoma': 'G', 'retina': 'R', 'uvea': 'U', 'paediatric': 'P', 'oculoplasty': 'O', 'neuro': 'N'}.get(D['id'].replace('faico-hard-', ''))
+            fk = {'comprehensive': None, 'cataract': 'L', 'refractive': 'C', 'cornea': 'C', 'glaucoma': 'G', 'retina': 'R', 'uvea': 'U', 'paediatric': 'P', 'oculoplasty': 'O', 'neuro': 'N'}.get(D['id'].replace('faico-hard-', '').replace('faico-mock-', ''))
             for q in D['q']:
                 t = kw(TOPIC, re.sub(r'^[\d–.\s]+', '', q['t'])) if q.get('t') else None
                 add_q(q, fk or (t if t and t != 'Z' else None) or by_text(q) or role or 'Z', lv, f, None)

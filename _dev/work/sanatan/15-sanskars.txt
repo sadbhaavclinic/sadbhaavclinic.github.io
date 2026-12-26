@@ -1,0 +1,48 @@
+@slug sanatan-16-sanskars
+@group living
+@glyph १६
+@name The 16 Sanskars || सोलह संस्कार || સોળ સંસ્કાર
+@sub Sacred milestones from before birth to the last farewell || जन्म से पहले से अंतिम विदाई तक के पवित्र पड़ाव || જન્મ પહેલાંથી અંતિમ વિદાય સુધીના પવિત્ર પડાવ
+@lead A sanskar refines a person, as polishing refines a stone. Each one stops the family at a turning point and says: notice this, be grateful, and take it seriously. || संस्कार मनुष्य को वैसे निखारता है जैसे तराशना पत्थर को। हर संस्कार परिवार को जीवन के एक मोड़ पर रोककर कहता है: इसे देखो, कृतज्ञ रहो, और इसे गंभीरता से लो। || સંસ્કાર માણસને એમ નિખારે છે જેમ ઘસવાથી પથ્થર નિખરે. દરેક સંસ્કાર પરિવારને જીવનના એક વળાંકે રોકીને કહે છે: આ જુઓ, કૃતજ્ઞ રહો, અને તેને ગંભીરતાથી લો.
+@fact Why lists differ || सूचियाँ अलग क्यों || યાદીઓ જુદી કેમ :: Texts count from about 12 to 40. Sixteen is the popular number; the names and order vary a little. || ग्रंथ लगभग 12 से 40 तक गिनते हैं। सोलह प्रचलित संख्या है; नाम और क्रम में थोड़ा अंतर है। || ગ્રંથો આશરે 12થી 40 સુધી ગણે છે. સોળ પ્રચલિત સંખ્યા છે; નામ અને ક્રમમાં થોડો ફરક છે.
+@fact Source || स्रोत || સ્રોત :: Mainly the Grihya Sutras || मुख्यतः गृह्य सूत्र || મુખ્યત્વે ગૃહ્ય સૂત્ર
+# Before birth || जन्म से पहले || જન્મ પહેલાં
+* 1. Garbhadhana || 1. गर्भाधान || 1. ગર્ભાધાન
+- A couple prays before trying for a child, so that parenthood begins with intention. || दंपति संतान की इच्छा से पहले प्रार्थना करते हैं, ताकि माता-पिता बनना संकल्प से शुरू हो। || દંપતી સંતાનની ઇચ્છા પહેલાં પ્રાર્થના કરે છે, જેથી માતા-પિતા બનવાની શરૂઆત સંકલ્પથી થાય.
+* 2. Pumsavana || 2. पुंसवन || 2. પુંસવન
+- A prayer in early pregnancy for a healthy baby. Old texts link it to the wish for a son; today families pray simply for a healthy child, girl or boy. || गर्भावस्था के आरंभ में स्वस्थ शिशु की प्रार्थना। पुराने ग्रंथ इसे पुत्र की कामना से जोड़ते हैं; आज परिवार बस स्वस्थ संतान, बेटी या बेटा, माँगते हैं। || ગર્ભાવસ્થાની શરૂઆતમાં સ્વસ્થ બાળકની પ્રાર્થના. જૂના ગ્રંથો તેને પુત્રની કામના સાથે જોડે છે; આજે પરિવારો માત્ર સ્વસ્થ સંતાન, દીકરી કે દીકરો, માગે છે.
+* 3. Simantonnayana || 3. सीमंतोन्नयन || 3. સીમંતોન્નયન
+- The mother is honoured and kept happy, with blessings and song. In Gujarat it is known as Simant or Kholo Bharvo. || माता का सम्मान और उसे प्रसन्न रखना, आशीर्वाद और गीतों के साथ। गुजरात में इसे सीमंत या खोळो भरवो कहते हैं। || માતાનું સન્માન અને તેને પ્રસન્ન રાખવી, આશીર્વાદ અને ગીતો સાથે. ગુજરાતમાં તેને સીમંત કે ખોળો ભરવો કહે છે.
+# Childhood || बचपन || બાળપણ
+* 4. Jatakarma || 4. जातकर्म || 4. જાતકર્મ
+- Welcoming the newborn with mantras. || नवजात का मंत्रों से स्वागत। || નવજાતનું મંત્રોથી સ્વાગત.
+> Old texts mention honey and ghee for the baby. Doctors today advise no honey before one year of age, because it can cause infant botulism. || पुराने ग्रंथों में शिशु को शहद और घी चटाने का उल्लेख है। आज डॉक्टर एक वर्ष से पहले शहद न देने की सलाह देते हैं, क्योंकि इससे शिशु बोटुलिज़्म हो सकता है। || જૂના ગ્રંથોમાં બાળકને મધ અને ઘી ચટાડવાનો ઉલ્લેખ છે. આજે ડૉક્ટરો એક વર્ષ પહેલાં મધ ન આપવાની સલાહ આપે છે, કારણ કે તેનાથી શિશુ બોટ્યુલિઝમ થઈ શકે.
+* 5. Namakarana || 5. नामकरण || 5. નામકરણ
+- The naming day, often around the 11th or 12th day. In Gujarat the father's sister (foi) says the name. || नाम रखने का दिन, प्रायः 11वें या 12वें दिन। गुजरात में बुआ (फोई) नाम रखती हैं। || નામ પાડવાનો દિવસ, ઘણી વાર 11મા કે 12મા દિવસે. ગુજરાતમાં ફોઈ નામ પાડે છે.
+* 6. Nishkramana || 6. निष्क्रमण || 6. નિષ્ક્રમણ
+- The first outing, when the baby is shown the sun and the moon. (Never let a baby look straight at the sun.) || पहली बार घर से बाहर, शिशु को सूर्य और चंद्र के दर्शन कराना। (शिशु को सीधे सूर्य की ओर न देखने दें।) || પહેલી વાર ઘરની બહાર, બાળકને સૂર્ય અને ચંદ્રનાં દર્શન કરાવવાં. (બાળકને સીધું સૂર્ય સામે ન જોવા દેવું.)
+* 7. Annaprashana || 7. अन्नप्राशन || 7. અન્નપ્રાશન
+- The first solid food, usually at about six months, which fits modern feeding advice too. || पहला ठोस आहार, प्रायः लगभग छह महीने पर, जो आज की सलाह से भी मेल खाता है। || પહેલો નક્કર ખોરાક, સામાન્ય રીતે આશરે છ મહિને, જે આજની સલાહ સાથે પણ મેળ ખાય છે.
+* 8. Chudakarana || 8. चूड़ाकरण (मुंडन) || 8. ચૂડાકરણ (ચૌલ, બાબરી)
+- The first haircut, in the first or third year, as a fresh start. || पहली बार बाल उतारना, पहले या तीसरे वर्ष में, एक नई शुरुआत के रूप में। || પહેલી વાર વાળ ઉતરાવવા, પહેલા કે ત્રીજા વર્ષે, નવી શરૂઆત તરીકે.
+* 9. Karnavedha || 9. कर्णवेध || 9. કર્ણવેધ
+- Piercing the ears. Clean, sterile tools matter more than the date. || कान छिदवाना। तिथि से अधिक ज़रूरी है साफ़, जीवाणुरहित उपकरण। || કાન વીંધાવવા. તારીખ કરતાં વધુ જરૂરી છે સ્વચ્છ, જંતુરહિત સાધન.
+# Learning || शिक्षा || શિક્ષણ
+* 10. Vidyarambha || 10. विद्यारंभ || 10. વિદ્યારંભ
+- The first letters, often traced in rice, on Vasant Panchami or Vijayadashami. || पहला अक्षर, प्रायः चावल पर लिखकर, वसंत पंचमी या विजयादशमी पर। || પહેલો અક્ષર, ઘણી વાર ચોખામાં લખીને, વસંત પંચમી કે વિજયાદશમીએ.
+* 11. Upanayana || 11. उपनयन (जनेऊ) || 11. ઉપનયન (જનોઈ)
+- "Bringing near" a teacher. The child receives the sacred thread and the Gayatri Mantra, and begins serious study. Some old texts speak of girls receiving it too, and some communities do this today. || गुरु के "पास ले जाना"। बालक को जनेऊ और गायत्री मंत्र मिलता है और गंभीर अध्ययन शुरू होता है। कुछ प्राचीन ग्रंथ कन्याओं के उपनयन की भी बात करते हैं, और कुछ समुदाय आज भी ऐसा करते हैं। || ગુરુની "પાસે લઈ જવું". બાળકને જનોઈ અને ગાયત્રી મંત્ર મળે છે અને ગંભીર અભ્યાસ શરૂ થાય છે. કેટલાક પ્રાચીન ગ્રંથો કન્યાઓના ઉપનયનની પણ વાત કરે છે, અને કેટલાક સમુદાયો આજે પણ તે કરે છે.
+* 12. Vedarambha || 12. वेदारंभ || 12. વેદારંભ
+- The start of Vedic study with the teacher. || गुरु के साथ वेद अध्ययन का आरंभ। || ગુરુ સાથે વેદ અભ્યાસનો આરંભ.
+* 13. Keshanta || 13. केशांत || 13. કેશાંત
+- The first shave, marking the step into youth and its responsibilities. || पहली दाढ़ी बनाना, यौवन और उसकी ज़िम्मेदारियों में प्रवेश। || પહેલી દાઢી, યુવાની અને તેની જવાબદારીઓમાં પ્રવેશ.
+* 14. Samavartana || 14. समावर्तन || 14. સમાવર્તન
+- Graduation. The student bathes, thanks the teacher and returns home. The advice "speak truth, do what is right" belongs here. || दीक्षांत। शिष्य स्नान करके गुरु का आभार मानता है और घर लौटता है। "सत्य बोलो, धर्म पर चलो" का उपदेश इसी अवसर का है। || દીક્ષાંત. શિષ્ય સ્નાન કરી ગુરુનો આભાર માને છે અને ઘરે પાછો ફરે છે. "સત્ય બોલો, ધર્મ પ્રમાણે ચાલો" એ ઉપદેશ આ પ્રસંગનો છે.
+# Family and farewell || गृहस्थी और विदाई || ગૃહસ્થી અને વિદાય
+* 15. Vivaha || 15. विवाह || 15. વિવાહ
+- Marriage before the sacred fire. The heart of it is saptapadi, seven steps with seven promises: food, strength, prosperity, happiness, family, health through the seasons, and friendship. The wording varies by region. || अग्नि के सामने विवाह। इसका हृदय है सप्तपदी, सात कदम और सात वचन: अन्न, बल, समृद्धि, सुख, संतान, ऋतुओं में स्वास्थ्य और मित्रता। शब्द प्रांत के अनुसार बदलते हैं। || અગ્નિની સાક્ષીએ લગ્ન. તેનું હૃદય છે સપ્તપદી, સાત પગલાં અને સાત વચન: અન્ન, બળ, સમૃદ્ધિ, સુખ, સંતાન, ઋતુઓમાં આરોગ્ય અને મિત્રતા. શબ્દો પ્રદેશ પ્રમાણે બદલાય છે.
++ The seventh step makes them friends. || सातवें कदम से वे मित्र बनते हैं। || સાતમા પગલે તેઓ મિત્ર બને છે.
+* 16. Antyeshti || 16. अंत्येष्टि || 16. અંત્યેષ્ટિ
+- The last rite. The body is given back to the five elements, usually by fire, and the family mourns together for a set number of days. || अंतिम संस्कार। देह पंचमहाभूतों को लौटाई जाती है, प्रायः अग्नि से, और परिवार निश्चित दिनों तक साथ शोक मनाता है। || અંતિમ સંસ્કાર. દેહ પંચમહાભૂતને પાછો અપાય છે, સામાન્ય રીતે અગ્નિથી, અને પરિવાર નક્કી દિવસો સુધી સાથે શોક પાળે છે.
+@src Inflibnet e-books: Sixteen Samskaras | https://ebooks.inflibnet.ac.in/icp05/chapter/sixteen-sa%e1%b9%83skaras-%e1%b9%a3o%e1%b8%8dasasa%e1%b9%83skara%e1%b8%a5/
+@src Samskara (rite of passage): overview with references | https://en.wikipedia.org/wiki/Samskara_(rite_of_passage)

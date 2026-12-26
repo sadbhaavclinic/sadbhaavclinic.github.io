@@ -1,0 +1,129 @@
+title: Ten
+sub: Big problems in small steps, first algebra, wise use of tools
+lead: Ten is old enough for hard thinking and young enough to enjoy it with you. Do one hard problem a week together, slowly, and stop while it is still fun.
+brain: Attention and planning are now strong enough for a problem that lasts days. | They can think about their own thinking: "I rushed" or "I guessed". | They can handle unknowns: a letter or an empty box that stands for a number. | Friends matter more, and so does feeling capable.
+goals: Works with fractions, decimals and percent as three names for one thing | Uses order of operations and finds an unknown number | Lists all cases without missing any | Separates cause from coincidence | Writes and speaks for a reader, not only for a teacher | Notices own mood and chooses what to do
+shelf: Chess | A pair of compasses and a protractor | A cube puzzle | A simple calculator, for checking only | Science magazines | A block-coding site used together | A first-aid booklet
+projects: Energy detective: find the hungriest machines at home and write a saving plan | A ten-question survey with a fair sample and a chart | A documentary of three minutes about someone in your street
+skip: Do not accept only the answer. Ask for the way there. | Do not let a machine write the first draft. The struggle is the lesson. | Do not cut sleep for study. Nine to twelve hours is the usual advice at this age.
+schools: England's Year 6 covers ratio, simple algebra, mean and long division. US Grade 5 adds fractions with different bottoms, decimals and volume. India's Class 5 and Singapore's Primary 5 cover fractions, percent, area of triangles, ratio and body systems, in different orders.
+1 One idea, three names
+M: 1/2, 0.5 and 50%. Make a table for 1/4, 1/5, 1/10, 3/4.
+L: Which is bigger, 3/5 or 5/8? Decide without a calculator.
+S: Rust test: nail in dry air, water, salty water. Watch for a week.
+W: Collect words made from "graph", "scope" and "port".
+H: Rate your energy from 1 to 10 at three times in the day.
+A: Search with three better keywords. Did the results improve?
+q Write 3/4 as a decimal and as a percent. = 0.75 and 75%.
+q Which is bigger, 3/5 or 5/8? = 5/8. As decimals they are 0.6 and 0.625.
+q Which nail do you expect to rust fastest: dry, wet or salty wet? = The salty wet one. Salt water speeds up the reaction.
+2 Order of operations
+M: 3 + 4 × 2 is 11. Where do brackets make it 14?
+L: Use four 4s to make 1, 2, 3 and 4.
+S: How do lungs fill? Build a model with a bottle and balloons.
+W: Move one comma and change the meaning of a sentence.
+H: Name a time when you misread somebody.
+A: Write rules that order a list of names.
+q 3 + 4 × 2? = 11. Multiply first, then add.
+q Make 2 from four 4s, using any signs. = 4 ÷ 4 + 4 ÷ 4. There are other ways too.
+q You thought your friend was ignoring you, but they were worried. What did you learn? = Ask before you decide what someone means.
+3 Unlike fractions
+M: 1/2 + 1/3 needs equal pieces: sixths.
+L: A snail crawls half the way, then half of what is left, again and again. Does it arrive?
+S: Solutions and mixtures: how do you get salt back from salt water?
+W: Summarise a chapter in 50 words, then in 20.
+H: What does respect look like when you disagree?
+A: Compare two news stories about the same thing.
+q 1/2 + 1/3? = 5/6. Three sixths and two sixths.
+q I walk half the way, then half of the rest, then half again. How much of the way is still left? = One eighth.
+q How do you get the salt back out of salt water? = Let the water evaporate. The salt stays behind.
+4 Lists without holes
+M: Factors of 36 in pairs. Stop when the pairs meet.
+L: 3 shirts and 4 trousers: how many outfits? List them in order.
+S: Classify leaves with your own yes or no key.
+W: Describe a place using sound and smell only.
+H: Make a friend's day better in a way that costs nothing.
+A: Make a checklist for packing a school bag. Test it for a week.
+q How many factors does 36 have? = Nine: 1, 2, 3, 4, 6, 9, 12, 18, 36.
+q 3 shirts and 4 trousers. How many outfits? = 12. Each shirt goes with 4 trousers.
+q Why do pilots and surgeons use checklists although they are experts? = Because memory slips under pressure. A list catches the simple misses.
+5 The unknown number
+M: x + 7 = 15. Then 3x = 24. Then 2x + 1 = 11.
+L: Together a father and son are 40. The father is 30 years older. How old is the son?
+S: Forces on a paper bridge. Where does it break first?
+W: Write a conversation where nobody says how they feel, but we can tell.
+H: What makes an apology real?
+A: Build a simple spreadsheet for pocket money.
+q 2x + 1 = 11. What is x? = 5. Take 1 away, then halve.
+q A father and son are 40 years old together. The father is 30 years older. How old is the son? = 5. Then the father is 35.
+q Somebody says sorry and does it again every day. Is it a real apology? = Words need a change in what we do. Talk about how to rebuild trust.
+6 Area and shape
+M: A triangle is half of its rectangle. Show it by cutting.
+L: How many triangles are in this drawing? Draw a triangle with one line from the top to the base.
+S: Shadow stick: find midday from the shortest shadow.
+W: Explain area to a younger child in writing.
+H: Notice envy and turn it into a question: "How did you learn that?"
+A: Design a packet that uses less paper.
+q A triangle has base 10 cm and height 6 cm. What is its area? = 30 square cm. Half of 10 × 6.
+q Draw a triangle and one line from the top corner to the base. How many triangles can you see? = Three: two small ones and the whole.
+q When in the day is a stick's shadow shortest? = Around midday, when the sun is highest.
+7 Speed and distance
+M: 60 km in one hour. How far in 20 minutes?
+L: Two trains 100 km apart drive towards each other at 50 km an hour each. When do they meet?
+S: Reaction time: catch a falling ruler. Try with music on.
+W: Read an instruction leaflet and rewrite one bad line.
+H: Slow down: count your breaths for one minute.
+A: Plan a trip: route, time, cost, and what could go wrong.
+q A car drives 60 km in an hour. How far in 20 minutes at the same speed? = 20 km. Twenty minutes is a third of an hour.
+q Two trains are 100 km apart and come towards each other at 50 km an hour each. When do they meet? = After one hour, in the middle.
+q Why should nobody read messages while driving? = The eyes and the mind leave the road, and the car travels many metres in each second.
+8 Chance and choice
+M: Two dice: which total comes up most often? List all 36 ways.
+L: A coin fell heads five times. Is tails now more likely?
+S: Germs: use glitter to show how hands spread things. Which wash works?
+W: Write two endings and let the reader choose.
+H: Decide with a table: options, good, bad, feeling.
+A: How does a video app decide what to show you next?
+q Two dice are thrown. Which total is the most likely? = 7. Six of the 36 ways make it.
+q A fair coin fell heads five times. What is the chance of heads next time? = Still one half. The coin has no memory.
+q Why does a video app keep offering one more video? = It earns when you stay longer. Decide the time before you open it.
+9 Negative numbers and deep seas
+M: Temperature line: from -5 to 3 is how many steps?
+L: Pattern: 1, 1, 2, 3, 5, 8. What next, and where in nature?
+S: Why does a submarine sink and rise?
+W: Take notes from a talk in your own shorthand.
+H: Low days happen. Write a menu of five things that help you.
+A: Compare a paper map and a phone map. When is each better?
+q It is -5 degrees and it gets 8 degrees warmer. How warm is it? = 3 degrees.
+q 1, 1, 2, 3, 5, 8. What comes next? = 13. Each number is the sum of the two before.
+q You feel low for no clear reason. What is on your list that may help? = Any healthy answer. If it lasts many days, tell an adult you trust.
+10 Claims and causes
+M: Read two charts and find one thing they do not tell you.
+L: Ice cream sales and swimming accidents rise together. Does one cause the other?
+S: Design a test for a claim on a packet.
+W: Fact, opinion, or advertising: mark up a page.
+H: Notice your own bias: which team do you forgive more?
+A: Ask an AI tool for a source, with an adult, and check that the source exists.
+q Ice cream sales and swimming accidents both rise in the same months. Does ice cream cause accidents? = No. Hot weather raises both.
+q A packet says "9 out of 10 people agree". What do you ask? = Which people, how many, who asked, and what was the question?
+q An AI tool names a book as its source. What do you do? = Look for the book. These tools can invent sources that look real.
+11 Loops, logic and leadership
+M: Add 1 to 10 by pairing: 1 + 10, 2 + 9. How many pairs?
+L: One guard always lies and one always tells the truth. Which question finds the safe door?
+S: Make a marble run with a loop. Where must the marble start?
+W: Hold a debate: should homework exist? Swap sides.
+H: Run a team task. Ask the quiet person first.
+A: Use a loop in block code to draw a square, then a hexagon.
+q Add all numbers from 1 to 10. = 55. Five pairs of 11.
+q One guard lies and one tells the truth. What do you ask to find the safe door? = "Which door would the other guard call safe?" Then take the other door.
+q Why ask the quiet person first? = After louder people speak, others often agree and good ideas get lost.
+12 The long problem
+M: Work on one problem for a whole week. Keep every try.
+L: Nine dots, four straight lines, without lifting the pen.
+S: Repeat somebody's published home experiment. Did you get the same?
+W: Write a letter to yourself at fifteen.
+H: Write down one strength you own and how you will use it for others.
+A: Write a family rule for using AI: when, for what, and how we check.
+q What is the sum of all numbers from 1 to 100? = 5,050. Fifty pairs of 101.
+q Nine dots in a square. How can four straight lines join them without lifting the pen? = Let the lines go outside the square of dots. The box was only in your head.
+q When is it fine to use an AI tool for school work, and when not? = Fine to get an explanation or a quiz on your own draft, if your school allows it. Not fine to hand in its work as yours.
