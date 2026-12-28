@@ -1,3 +1,4 @@
-The exercise woman and man are built from MakeHuman data (http://www.makehumancommunity.org),
+The bodies of the exercise woman and man are built from MakeHuman data (http://www.makehumancommunity.org),
 released under CC0 1.0 Universal, public domain: https://creativecommons.org/publicdomain/zero/1.0/
-Clothes colours, face details and all code are our own.
+Faces, hair, clothes colours and all code are our own work. The faces, hair and clothes follow two pictures supplied by the clinic owner.
+Files in use: model-w*, model-m*. Older files named person-* are no longer used.

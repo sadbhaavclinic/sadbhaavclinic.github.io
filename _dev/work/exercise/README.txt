@@ -8,6 +8,8 @@ After changing the js or css by hand, raise VER in the builder.
 
 THE MAN AND THE WOMAN (3D)
 js/home-exercise-body.js draws them with WebGL2, no library. Their shapes and pictures are in images/exercise/. If WebGL2 or a file is missing, the page shows the flat drawn figure instead.
-They were made with _dev/tools/exercise-people/*.py (pack, human, build, textures, outfits) from MakeHuman data, licence CC0, taken from the npm package ara3d-data. See images/exercise/LICENSE.txt.
-The tools hold three designs of each person (environment variable V=1, 2 or 3) and an OUT folder. In use: Woman 1 (blonde ponytail) and Man 1 (fair, clean shaven), both young adults, in outfit 1 of outfits.py (sports clothes), chosen by the owner on 27 Dec 2026.
-A pony tail has its own bone ("tail" in the mesh file), which js/home-exercise-body.js lets hang down.
+In use since 28 Dec 2026: the pair made after two pictures given by the owner (dark hair, dark grey and teal sportswear), files model-w* and model-m*. The older files person-* are no longer used.
+They were made with _dev/tools/exercise-people/*.py. The bodies come from MakeHuman data, licence CC0, taken from the npm package ara3d-data (pack, human, build). Our own work: toon.py (puts a person together, sportswear, shoes), face.py (shape of the face), features.py (eyes, brows, nose and lips as curves), head.py (hair, and the measures read from the two pictures). See images/exercise/LICENSE.txt.
+Run: OUT=<folder>/ V=1 python3 -I toon.py w   (or m). It writes person-w.js and four pictures; copy them as model-w.js and model-w-*.webp. The paths at the top of the files point to the work folder and must be set first.
+Give the files a new name when they change, or visitors may see old and new parts mixed.
+Her pony tail has its own bone ("tail" in the mesh file), which js/home-exercise-body.js lets hang down. Her fine loose strands are the part called "brow".

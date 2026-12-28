@@ -1181,3 +1181,16 @@ To add one: write a new @slug block in _dev/work/sanatan/detail/, with @parent t
 ## 228. Menu fix on clinic pages, made while building the 28 December zip (2026-12-27)
 - The longer More menu, and the Eye and Dental menus, were partly covered by the trust strip or the language bar. Two rules at the end of css/clinic-refresh.css (now ?v=20261228) keep an open menu on top and let it scroll on short screens.
 - One dead search entry (sanatan-bhagavata-purana.html, renamed earlier to sanatan-bhagavata-introduction.html) was removed.
+
+## 229. Footer column "Family & Learning" (2026-12-28)
+- Asked: remove the Medical Associations column from the bottom bar and link the newer sections there instead.
+- _dev/tools/footer_family.py changes all pages with the footer; to add or remove a line, edit LINKS there and run it again.
+
+## 230. Sanskrit banner without the orange line (2026-12-28)
+- Asked: why does one orange line go through the whole Sanskrit banner title. It was a design touch (the top line of the
+  letters, stretched across the banner). Removed; do not bring it back.
+- The thin orange guide line in the handwriting box (js/sanskrit.js) is a writing aid and stays.
+
+## 231. Home Exercise: new man and woman (2026-12-28)
+- Home Exercise: the owner's own man and woman. Dhaval sent two pictures (dark hair, dark grey and teal sportswear); all 39 exercises now show 3D models made after them, with new share picture images/home-exercise-card.jpg. Files: images/exercise/model-*, js/home-exercise-body.js, js/home-exercise-figure.js, 3 pages with version tag 20261228d.
+- The older files images/exercise/person-* are no longer used. They can stay; nothing has to be deleted.

@@ -7,7 +7,7 @@ css/sanskrit.css and js/sanskrit.js are edited by hand: bump VER after a change.
 import glob, html, json, os, re, sys
 
 SITE = os.path.abspath(sys.argv[1]); SRC = os.path.join(SITE, "_dev/work/sanskrit")
-VER = "20261228b"; DAY = "2026-12-28"; URL = "https://www.sadbhaavclinic.com/"
+VER = "20261228c"; DAY = "2026-12-28"; URL = "https://www.sadbhaavclinic.com/"
 HUB = "learn-sanskrit.html"; L = ("en", "hi", "gu")
 NAME = ("Learn Sanskrit", "संस्कृत सीखें", "સંસ્કૃત શીખો")
 e = lambda s: html.escape(s, False); q = lambda s: html.escape(s, True)

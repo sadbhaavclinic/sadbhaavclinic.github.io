@@ -8,7 +8,7 @@ Header and footer come from child-eye-test-age-guide.html. Run it before build_e
 import html, json, os, re, sys
 
 SITE = os.path.abspath(sys.argv[1])
-VER = "20261228c"; DAY = "2026-12-27"; URL = "https://www.sadbhaavclinic.com/"
+VER = "20261228d"; DAY = "2026-12-27"; URL = "https://www.sadbhaavclinic.com/"
 L = ("en", "hi", "gu")
 e = lambda s: html.escape(s, False)
 rd = lambda p: open(os.path.join(SITE, p), encoding="utf-8").read()
@@ -228,7 +228,7 @@ def page(slug, body):
     for a, v in (('name="description"', de), ('property="og:description"', de), ('name="twitter:description"', de), ('property="og:title"', ti), ('name="twitter:title"', ti)):
         h, n = re.subn(r'<meta %s content="[^"]*">' % a, lambda m: '<meta %s content="%s">' % (a, html.escape(v)), h, count=1); assert n, a
     h = h.replace(URL + "images/child-eye-test-age-guide.jpg", URL + "images/home-exercise-card.jpg").replace(URL + "child-eye-test-age-guide.html", URL + f)
-    c = '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228">'; assert c in h
+    c = '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261124c">'; assert c in h
     early = "<script>(function(d){var l;try{l=(location.search.match(/[?&]lang=(en|hi|gu)/)||[])[1]||localStorage.getItem('sg-lang')}catch(x){}if(l==='hi'||l==='gu'){d.setAttribute('data-sl',l);d.lang=l}})(document.documentElement)</script>\n"
     h = h.replace(c, c + '\n    <link rel="stylesheet" href="css/home-exercise.css?v=%s">\n    %s' % (VER, early))
     trail = [("index.html", ("Home", "मुखपृष्ठ", "મુખ્ય પેજ")), ("home-exercise.html", SECTION)] + ([(f, dict((a[0], a[1]) for a in NAV)[f])] if slug != "home-exercise" else [])

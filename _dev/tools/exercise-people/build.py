@@ -118,20 +118,25 @@ def tint(im,rgb,gain=1.,keep=.0):
     a=np.asarray(im.convert('RGB')).astype(np.float32)/255; return a
 R=dict(caucasian=.62,asian=.13,african=.25)
 SM='expression/units/caucasian/'
-if __name__=='__main__':
+def people(V='1',drawn=False):
     FIN={'armslegs/*-hand-fingers-distance-decr':.7}
     # three designs each; all are adults in their late twenties
-    V=os.environ.get('V','1')
     WB={'chin/chin-height-decr':.35,'head/head-scale-vert-decr':.2,'head/head-fat-incr':.12,'cheek/*-cheek-volume-incr':.1,'nose/nose-volume-decr':.25,'nose/nose-width3-decr':.3,'chin/chin-bones-decr':.3,'head/head-scale-horiz-decr':.4,'head/head-oval':.5,'cheek/*-cheek-bones-incr':.3,'chin/chin-width-decr':.4,'chin/chin-prominent-incr':.1,'eyes/*-eye-scale-incr':.7,'eyes/*-eye-corner2-up':.3,'eyes/*-eye-bag-decr':.9,'eyebrows/eyebrows-trans-up':.35,SM+'eyebrows-left-inner-up':.35,SM+'eyebrows-right-inner-up':.35,'forehead/forehead-scale-vert-decr':.6,'forehead/forehead-temple-decr':.3,'nose/nose-scale-horiz-decr':.55,'nose/nose-point-width-decr':.4,'nose/nose-flaring-decr':.3,'nose/nose-hump-decr':.45,'nose/nose-scale-vert-decr':.35,'nose/nose-scale-depth-decr':.2,'nose/nose-point-up':.2,'mouth/mouth-lowerlip-volume-incr':.5,'mouth/mouth-upperlip-volume-incr':.5,'mouth/mouth-cupidsbow-incr':.35,'mouth/mouth-laugh-lines-in':.6,'mouth/mouth-scale-horiz-incr':.3,'mouth/mouth-angles-up':.3,SM+'mouth-corner-puller':.35,'ears/*-ear-scale-decr':.4,'ears/*-ear-wing-decr':.7,'neck/neck-scale-horiz-decr':.45,'neck/neck-scale-vert-incr':.3,'stomach/stomach-tone-incr':.6,'hip/hip-scale-horiz-decr':.4,'buttocks/buttocks-volume-decr':.25,**FIN}
     WV={'1':(dict(caucasian=1.),{'head/head-invertedtriangular':.2}),
         '2':(dict(caucasian=1.),{'head/head-oval':.25,'head/head-round':.3,'cheek/*-cheek-volume-incr':.2,'nose/nose-scale-horiz-decr':.45,'mouth/mouth-lowerlip-volume-incr':.6}),
         '3':(dict(caucasian=1.),{'head/head-diamond':.3,'cheek/*-cheek-bones-incr':.5,'mouth/mouth-upperlip-volume-incr':.65,'eyes/*-eye-corner2-up':.45,'nose/nose-scale-horiz-decr':.65})}[V]
-    PW=morph('female',.0,WV[0],.25,-.45,.15,1.,{**WB,**WV[1]},cup=-.45,firm=.6)
+    if drawn: # softer brows, larger eyes and a clearer smile
+        WB.update({'eyes/*-eye-scale-incr':1.,SM+'eyebrows-left-inner-up':.35,SM+'eyebrows-right-inner-up':.35,'eyes/*-eye-height2-incr':.45,'mouth/mouth-scale-horiz-incr':.55,'mouth/mouth-scale-depth-decr':.3,'head/head-fat-incr':0.,'chin/chin-width-decr':.6,'cheek/*-cheek-volume-incr':.05,'neck/neck-scale-horiz-decr':.15,'neck/neck-scale-vert-incr':0.,'hip/hip-scale-horiz-decr':0.,'buttocks/buttocks-volume-decr':0.,SM+'mouth-corner-puller':.32,'eyebrows/eyebrows-trans-up':.55})
+    PW=morph('female',.0,WV[0],.3 if drawn else .25,0.08 if drawn else -.45,.15,1.,{**WB,**WV[1]},cup=-.45,firm=.6)
     MB={'head/head-rectangular':.2,'head/head-oval':.2,'head/head-fat-decr':.3,'head/head-scale-horiz-decr':.15,'cheek/*-cheek-bones-incr':.35,'cheek/*-cheek-inner-decr':.1,'chin/chin-bones-incr':.35,'chin/chin-prominent-incr':.2,'nose/nose-scale-horiz-decr':.5,'nose/nose-hump-decr':.35,'nose/nose-point-width-decr':.35,'nose/nose-flaring-decr':.25,'nose/nose-scale-vert-decr':.15,'eyes/*-eye-scale-incr':.5,'eyes/*-eye-bag-decr':.9,SM+'eyebrows-left-inner-up':.25,SM+'eyebrows-right-inner-up':.25,'forehead/forehead-scale-vert-decr':.35,'mouth/mouth-lowerlip-volume-incr':.2,'mouth/mouth-laugh-lines-in':.3,'mouth/mouth-angles-up':.35,SM+'mouth-corner-puller':.45,'mouth/mouth-scale-horiz-incr':.1,'ears/*-ear-wing-decr':.6,'ears/*-ear-scale-decr':.2,'stomach/stomach-pregnant-decr':.6,'torso/torso-vshape-incr':.75,'torso/torso-muscle-pectoral-incr':.3,'armslegs/*-upperarm-shoulder-muscle-incr':.4,'armslegs/*-upperarm-muscle-incr':.45,'armslegs/*-lowerarm-muscle-incr':.4,'stomach/stomach-tone-incr':.7,**FIN}
     MV={'1':(dict(caucasian=1.),{}),
         '2':(dict(caucasian=1.),{'head/head-oval':.35,'head/head-rectangular':.05,'chin/chin-prominent-incr':.1}),
         '3':(dict(caucasian=1.),{'head/head-rectangular':.35,'chin/chin-width-incr':.15,'cheek/*-cheek-bones-incr':.5,'nose/nose-scale-horiz-decr':.6})}[V]
+    if drawn: MB.update({'eyes/*-eye-scale-incr':.8,SM+'eyebrows-left-inner-up':.35,SM+'eyebrows-right-inner-up':.35,SM+'mouth-corner-puller':.12,'mouth/mouth-lowerlip-volume-incr':0.,'mouth/mouth-scale-depth-decr':.5,'torso/torso-vshape-incr':.35,'torso/torso-scale-horiz-decr':.35,'armslegs/*-upperarm-shoulder-muscle-incr':.1,'armslegs/*-upperarm-muscle-incr':.3,'eyebrows/eyebrows-trans-up':.3})
     PM=morph('male',.0,MV[0],.62,-.3,.15,1.,{**MB,**MV[1]})
+    return PW,PM
+if __name__=='__main__':
+    V=os.environ.get('V','1'); PW,PM=people(V)
     HW={'1':'hair_ponytail01','2':'hair_toigo_curled_under_bob','3':'hair_elvs_french_braid_variation'}[V]; HM={'1':'hair_short01','2':'hair_culturalibre_hair_02','3':'hair_short02'}[V]
     bw={'1':'001','2':'001','3':'001'}[V]; bm_={'1':'012','2':'004','3':'012'}[V]
     build('w',PW,.75,[('cloth','outfit_male_casualsuit04','tee'),('cloth','outfit_female_sportsuit01','pants'),('shoe','shoes_shoes05',''),('eye','eyes_high-poly',''),('brow','eyebrows_eyebrow'+bw,''),('lash','eyelashes_eyelashes02',''),('hair',HW,'')])

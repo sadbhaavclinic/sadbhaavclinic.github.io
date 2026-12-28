@@ -290,10 +290,10 @@
     if (box) { var b = box(c.raw); c.z = Math.min(W0 / (b[2] - b[0]), H0 / (b[3] - b[1])); c.ox = W0 / 2 - (b[0] + b[2]) / 2 * c.z; c.oy = H0 - (H0 - (b[3] - b[1]) * c.z) * .5 + b[1] * c.z; }
     return c;
   }
-  function points(s) { var o = [[s.head, .13], [s.che, .13], [s.pel, .13]]; s.leg.forEach(function (l) { o.push([l.j, .07], [l.e, .08], [V(l.e, l.fd, .17), .05]); }); s.arm.forEach(function (a) { o.push([a.j, .06], [V(a.e, a.hd, .12), .04]); }); return o; }
+  function points(s) { var o = [[s.head, .175], [s.che, .13], [s.pel, .13]]; s.leg.forEach(function (l) { o.push([l.j, .07], [l.e, .08], [V(l.e, l.fd, .17), .05]); }); s.arm.forEach(function (a) { o.push([a.j, .06], [V(a.e, a.hd, .12), .04]); }); return o; }
   function box(id) {
     var m = moves[id], tr = track(id), pts = []; for (var i = 0; i < 24; i++) pts = pts.concat(points(solve(at(id, tr.T * i / 24).p)));
-    if (m.zoom === 'top') pts = pts.filter(function (p) { return p[0][1] > .95; }); if (m.zoom === 'hands') pts = pts.filter(function (p) { return p[0][1] > .98 && p[0][1] < 1.5; });
+    if (m.zoom === 'top') pts = pts.filter(function (p) { return p[0][1] > .95; }); if (m.zoom === 'hands') pts = pts.filter(function (p) { return p[0][1] > .98; });
     return function (raw) { var b = [9, 9, -9, -9]; pts.forEach(function (p) { var q = raw(p[0]); b[0] = Math.min(b[0], q[0] - p[1]); b[1] = Math.min(b[1], q[1] - p[1]); b[2] = Math.max(b[2], q[0] + p[1]); b[3] = Math.max(b[3], q[1] + p[1]); }); if (!m.zoom) b[1] = Math.min(b[1], -.12); b[0] -= .06; b[2] += .06; b[3] += .05; if (m.zoom === 'top') { b[0] = Math.min(b[0], raw([0, 1.3, .3])[0], raw([0, 1.3, -.3])[0]) - .03; b[2] = Math.max(b[2], raw([0, 1.3, .3])[0], raw([0, 1.3, -.3])[0]) + .03; } return b; };
   }
   function scene(g, W0, H0, cam, m, p) {

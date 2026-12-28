@@ -28,7 +28,6 @@ html[data-rh=off] .rh,html[data-sl=gu]:not([data-rh]) [data-late] .rh{display:no
 .sn-hero p,.sn-hero span,.sn-hero h1{color:#fff!important}.sn-hero p{margin:0}.sn-hero .sn-cr{font-size:15px}.sn-hero .sn-cr a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .sn-hero .sn-gl{font-family:"Tiro Sanskrit",serif!important;font-size:clamp(64px,14vw,172px);line-height:1.42;margin:6px 0 0;white-space:nowrap;color:#fff}
 .sn-gl span{position:relative;display:inline-block}
-.sn-gl span::before{content:"";position:absolute;left:-100vw;right:-100vw;top:.49em;height:.06em;background:var(--sf)}
 .sn-hero h1{color:#fff;font-size:clamp(30px,4.4vw,48px);line-height:1.2;font-weight:600;margin:0 0 4px}
 .sn-hero .sn-sub{font-size:clamp(18px,2vw,22px);line-height:1.5}
 .sn-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
