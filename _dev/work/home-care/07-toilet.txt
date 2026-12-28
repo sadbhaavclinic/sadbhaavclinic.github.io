@@ -1,0 +1,42 @@
+@slug home-care-toilet-catheter
+@icon fa-toilet
+@group 1
+@title Toilet, Diaper, Catheter and Constipation Care at Home
+@desc Bedpan and commode, changing an adult diaper, looking after a urine catheter, and preventing constipation. For families, in 3 languages.
+@name Toilet, diapers and catheter || शौच, डायपर और कैथेटर || શૌચ, ડાયપર અને કેથેટર
+@sub With privacy, and without scolding || परदे के साथ, और बिना डाँटे || પડદા સાથે, અને ઠપકા વગર
+@say Commode, clean skin, urine bag, constipation || कमोड, साफ़ त्वचा, पेशाब की थैली, कब्ज़ || કમોડ, ચોખ્ખી ચામડી, પેશાબની થેલી, કબજિયાત
+L Needing help with the toilet is the hardest part for most people. Stay calm, keep the door or curtain closed, and never speak of it in front of others. || शौच के लिए मदद लेना ज़्यादातर लोगों के लिए सबसे कठिन होता है। शांत रहें, दरवाज़ा या परदा बंद रखें, और दूसरों के सामने इसकी बात कभी न करें। || શૌચ માટે મદદ લેવી મોટા ભાગના લોકો માટે સૌથી અઘરું હોય છે. શાંત રહો, બારણું કે પડદો બંધ રાખો, અને બીજાની સામે તેની વાત ક્યારેય ન કરો.
+# Before you choose diapers || डायपर चुनने से पहले || ડાયપર પસંદ કરતાં પહેલાં
+. Offer the toilet or a commode chair every 2 to 3 hours, after meals and before sleep. Many people stay dry this way. || हर 2 से 3 घंटे में, भोजन के बाद और सोने से पहले शौचालय या कमोड कुर्सी के लिए पूछें। बहुत से लोग इससे सूखे रहते हैं। || દર 2થી 3 કલાકે, ભોજન પછી અને સૂતાં પહેલાં ટોઇલેટ કે કમોડ ખુરશી માટે પૂછો. ઘણા લોકો આનાથી કોરા રહે છે.
+. A urine bottle for men and a bedpan for women are useful at night. || रात में पुरुषों के लिए यूरिन बोतल और महिलाओं के लिए बेडपैन काम आते हैं। || રાત્રે પુરુષો માટે યુરિન બોટલ અને સ્ત્રીઓ માટે બેડપૅન કામ લાગે છે.
+. **New** leaking of urine is a reason to see a doctor, not simply old age. || पेशाब का **नया** रिसाव डॉक्टर को दिखाने का कारण है, केवल उम्र का असर नहीं। || પેશાબ **નવેસરથી** ટપકવા લાગે તો ડૉક્ટરને બતાવો, એ ફક્ત ઉંમરની અસર નથી.
+# Changing a diaper || डायपर बदलना || ડાયપર બદલવું
+1 Wash your hands and wear gloves. Turn them on one side and roll the used diaper inwards. || हाथ धोएँ और दस्ताने पहनें। एक करवट दिलाएँ और इस्तेमाल किया डायपर अंदर की ओर लपेटें। || હાથ ધોઈને મોજાં પહેરો. એક પડખે ફેરવો અને વપરાયેલું ડાયપર અંદરની તરફ વાળો.
+1 Clean **from front to back** with lukewarm water and a mild soap, or a soap-free cleanser. Pat dry. || गुनगुने पानी और हल्के साबुन, या बिना साबुन वाले क्लींज़र से **आगे से पीछे** साफ़ करें। थपथपाकर सुखाएँ। || હૂંફાળા પાણી અને હળવા સાબુ, કે સાબુ વગરના ક્લીન્ઝરથી **આગળથી પાછળ** સાફ કરો. હળવેથી દાબીને કોરું કરો.
+1 Put on a **thin** layer of zinc oxide or petroleum jelly barrier cream. No talcum powder. || ज़िंक ऑक्साइड या पेट्रोलियम जेली वाली बैरियर क्रीम की **पतली** परत लगाएँ। टैल्कम पाउडर नहीं। || ઝિંક ઑક્સાઇડ કે પેટ્રોલિયમ જેલીવાળી બેરિયર ક્રીમનું **પાતળું** પડ લગાવો. ટેલ્કમ પાઉડર નહીં.
+1 Put the clean one on without folds. Close the used one in a bag, take off the gloves and wash your hands. || साफ़ डायपर बिना सिलवट के पहनाएँ। इस्तेमाल किया हुआ थैली में बंद करें, दस्ताने उतारें और हाथ धोएँ। || ચોખ્ખું ડાયપર કરચલી વગર પહેરાવો. વપરાયેલું થેલીમાં બંધ કરો, મોજાં કાઢો અને હાથ ધુઓ.
+> Check every 2 to 3 hours. Change at once after stool, and as soon as it is wet. || हर 2 से 3 घंटे में देखें। मल के बाद तुरंत, और गीला होते ही बदलें। || દર 2થી 3 કલાકે જુઓ. ઝાડા પછી તરત, અને ભીનું થાય કે તરત બદલો.
+# Looking after a urine catheter || पेशाब की नली (कैथेटर) की देखभाल || પેશાબની નળી (કેથેટર)ની સંભાળ
+P bag | The bag always hangs lower than the bladder, and off the floor || थैली हमेशा मूत्राशय से नीचे लटके, पर फ़र्श को न छुए || થેલી હંમેશાં મૂત્રાશયથી નીચે લટકે, પણ જમીનને ન અડે
+. Wash your hands **before and after** touching the tube or bag. || नली या थैली छूने से **पहले और बाद में** हाथ धोएँ। || નળી કે થેલીને અડતાં **પહેલાં અને પછી** હાથ ધુઓ.
+. Wash the skin around the tube every day with mild soap and water, wiping **away from the body** along the tube. || नली के आसपास की त्वचा रोज़ हल्के साबुन और पानी से धोएँ, नली को **शरीर से बाहर की ओर** पोंछें। || નળીની આસપાસની ચામડી રોજ હળવા સાબુ અને પાણીથી ધુઓ, નળીને **શરીરથી બહારની તરફ** લૂછો.
+. Keep the bag **below the bladder**, also when they walk or are moved. No bends in the tube, and nothing pulling on it. || थैली को **मूत्राशय से नीचे** रखें, चलते समय और उठाते समय भी। नली मुड़ी न हो और उस पर खिंचाव न हो। || થેલીને **મૂત્રાશયથી નીચે** રાખો, ચાલતી વખતે અને ખસેડતી વખતે પણ. નળી વળેલી ન હોય અને તેના પર ખેંચાણ ન હોય.
+. Empty it when it is half to three-quarters full. Do not let the tap touch the bucket. || आधी से तीन-चौथाई भरने पर खाली करें। नल बाल्टी को न छुए। || અડધીથી પોણી ભરાય ત્યારે ખાલી કરો. નળ ડોલને ન અડે.
+. Never pull the catheter out yourself. A nurse or doctor changes it on the date you were given. || कैथेटर खुद कभी न खींचें। बताई गई तारीख पर नर्स या डॉक्टर उसे बदलेंगे। || કેથેટર જાતે ક્યારેય ન ખેંચો. કહેલી તારીખે નર્સ કે ડૉક્ટર તેને બદલશે.
+# Preventing constipation || कब्ज़ से बचाव || કબજિયાતથી બચાવ
+. Water through the day, fruit, cooked vegetables, dal and daliya, if the doctor and their swallowing allow it. || दिन भर थोड़ा-थोड़ा पानी, फल, पकी सब्ज़ी, दाल और दलिया, अगर डॉक्टर और उनकी निगलने की क्षमता अनुमति दे। || દિવસભર થોડું થોડું પાણી, ફળ, રાંધેલાં શાક, દાળ અને દલિયા, જો ડૉક્ટર અને તેમની ગળવાની ક્ષમતા છૂટ આપે.
+. Sit them on the toilet or commode after breakfast, feet supported, without hurry. || नाश्ते के बाद पैरों को सहारा देकर, बिना जल्दी के, शौचालय या कमोड पर बैठाएँ। || નાસ્તા પછી પગને ટેકો આપીને, ઉતાવળ વગર, ટોઇલેટ કે કમોડ પર બેસાડો.
+. Write each stool in the daily chart. Strong painkillers and some other medicines cause constipation. Ask the doctor before giving a laxative. || हर बार शौच को रोज़ के चार्ट में लिखें। दर्द की तेज़ दवाओं और कुछ और दवाओं से कब्ज़ होता है। जुलाब देने से पहले डॉक्टर से पूछें। || દર વખતે ઝાડો થાય તે રોજના ચાર્ટમાં લખો. દુખાવાની ભારે દવા અને બીજી કેટલીક દવાથી કબજિયાત થાય છે. જુલાબ આપતાં પહેલાં ડૉક્ટરને પૂછો.
+. Watery leaking after days without a stool can be **severe constipation, not diarrhoea**. Do not give medicine to stop it. Call the doctor. || कई दिन शौच न होने के बाद पतला रिसाव **दस्त नहीं, गंभीर कब्ज़** हो सकता है। उसे रोकने की दवा न दें। डॉक्टर को फ़ोन करें। || ઘણા દિવસ ઝાડો ન થયા પછી પાણી જેવું ટપકે તો તે **ઝાડા નહીં, ભારે કબજિયાત** હોઈ શકે. તેને રોકવાની દવા ન આપો. ડૉક્ટરને ફોન કરો.
+#h Call the doctor the same day || उसी दिन डॉक्टर को फ़ोन करें || તે જ દિવસે ડૉક્ટરને ફોન કરો
+. **No urine in the catheter bag for 2 to 4 hours**, or pain and swelling in the lower belly. Check for a bend in the tube first. If the pain is severe, go to the hospital now. || **2 से 4 घंटे तक थैली में पेशाब न आए**, या पेट के निचले हिस्से में दर्द और सूजन हो। पहले देखें कि नली मुड़ी तो नहीं। दर्द तेज़ हो तो अभी अस्पताल जाएँ। || **2થી 4 કલાક સુધી થેલીમાં પેશાબ ન આવે**, કે પેડુમાં દુખાવો અને સોજો હોય. પહેલાં જુઓ કે નળી વળેલી તો નથી. દુખાવો ભારે હોય તો હમણાં જ હોસ્પિટલ જાઓ.
+. Blood in the urine, urine leaking around the tube, or the catheter has come out || पेशाब में खून, नली के आसपास से रिसाव, या कैथेटर निकल गया हो || પેશાબમાં લોહી, નળીની આસપાસથી ટપકવું, કે કેથેટર નીકળી ગયું હોય
+. Fever, shivering, or new confusion || बुखार, कँपकँपी या नया भ्रम || તાવ, ધ્રુજારી કે નવી ગૂંચવણ
+. No stool for 3 days with belly pain or vomiting, or blood in the stool || 3 दिन से शौच नहीं, साथ में पेट दर्द या उल्टी, या मल में खून || 3 દિવસથી ઝાડો નહીં, સાથે પેટમાં દુખાવો કે ઊલટી, કે ઝાડામાં લોહી
+. Raw, bleeding or very sore skin || छिली हुई, खून वाली या बहुत दर्द वाली त्वचा || છોલાયેલી, લોહી નીકળતી કે ખૂબ દુખતી ચામડી
+@more home-care-bed-sores.html Preventing bed sores || बिस्तर के घावों से बचाव || પથારીના ઘાથી બચાવ
+@more home-care-daily-chart.html Daily chart to print || प्रिंट के लिए रोज़ का चार्ट || પ્રિન્ટ માટે રોજનો ચાર્ટ
+@src NHS, living with a urinary catheter | https://www.nhs.uk/tests-and-treatments/urinary-catheters/living-with/
+@src MedlinePlus, skin care and incontinence | https://medlineplus.gov/ency/article/003976.htm
+@src NHS, constipation | https://www.nhs.uk/conditions/constipation/

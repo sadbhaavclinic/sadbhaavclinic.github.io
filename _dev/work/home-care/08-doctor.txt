@@ -1,0 +1,46 @@
+@slug home-care-when-to-call-doctor
+@icon fa-phone-volume
+@group 3
+@title Home Care Warning Signs: When to Call a Doctor or 108
+@desc Which changes in an ill or older person need an ambulance, a doctor the same day, or a call this week. English, Hindi and Gujarati.
+@name When to call a doctor || डॉक्टर को कब बुलाएँ || ડૉક્ટરને ક્યારે બોલાવવા
+@sub You know them best. A sudden change is reason enough || आप उन्हें सबसे अच्छी तरह जानते हैं। अचानक बदलाव ही काफ़ी कारण है || તમે તેમને સૌથી સારી રીતે જાણો છો. અચાનક ફેરફાર એ જ પૂરતું કારણ છે
+@say Now, today, or this week || अभी, आज, या इस सप्ताह || હમણાં, આજે, કે આ અઠવાડિયે
+L Older and very ill people often do not get a high fever or complain of pain. Sudden sleepiness, confusion or refusing food may be the only sign. || बुज़ुर्ग और बहुत बीमार लोगों को अक्सर तेज़ बुखार नहीं आता और वे दर्द की शिकायत भी नहीं करते। अचानक ज़्यादा नींद, भ्रम या खाना छोड़ना ही एकमात्र संकेत हो सकता है। || વડીલો અને ખૂબ બીમાર લોકોને ઘણી વાર ભારે તાવ આવતો નથી અને તેઓ દુખાવાની ફરિયાદ પણ કરતા નથી. અચાનક વધારે ઊંઘ, ગૂંચવણ કે ખાવાનું છોડી દેવું એ જ એકમાત્ર સંકેત હોઈ શકે.
+#c Call 108 or 112 now || अभी 108 या 112 पर कॉल करें || હમણાં જ 108 કે 112 પર ફોન કરો
+. Cannot be woken, or is suddenly confused or talking nonsense || जगाने पर न जागें, या अचानक भ्रम हो या बेमतलब बोलने लगें || જગાડવાથી ન જાગે, કે અચાનક ગૂંચવણ થાય કે અર્થ વગરનું બોલવા લાગે
+. Struggling to breathe, breathing very fast, or blue, grey or blotchy lips or skin || साँस लेने में बहुत तकलीफ़, बहुत तेज़ साँस, या नीले, राख जैसे या चितकबरे होंठ या त्वचा || શ્વાસ લેવામાં ખૂબ તકલીફ, ખૂબ ઝડપી શ્વાસ, કે ભૂરા, રાખોડી કે ડાઘાવાળા હોઠ કે ચામડી
+. Face drooping on one side, a weak arm or leg, or slurred speech || चेहरा एक तरफ़ लटकना, एक हाथ या पैर कमज़ोर, या लड़खड़ाती बोली || ચહેરો એક બાજુ લબડી જવો, એક હાથ કે પગ નબળો, કે તોતડાતી બોલી
+. Chest pain or pressure || सीने में दर्द या दबाव || છાતીમાં દુખાવો કે દબાણ
+. A fit, heavy bleeding, or black or bloody vomit || दौरा, बहुत खून बहना, या काली या खून वाली उल्टी || આંચકી, ખૂબ લોહી વહેવું, કે કાળી કે લોહીવાળી ઊલટી
+. Choking that does not clear || गले में अटकी चीज़ न निकलना || ગળામાં અટકેલી વસ્તુ ન નીકળવી
+. A fall with a head injury, or they cannot stand || गिरने से सिर में चोट, या खड़े न हो पाना || પડવાથી માથામાં ઈજા, કે ઊભા ન થઈ શકવું
+> While you wait: stay with them, loosen tight clothes, and give nothing to eat or drink. Keep the medicines and reports in one bag. For chest pain, also open the heart attack page. [[first-aid-heart-attack-chest-pain.html]] || इंतज़ार करते समय: साथ रहें, कसे कपड़े ढीले करें, और कुछ खाने-पीने को न दें। दवाएँ और रिपोर्ट एक थैले में रखें। सीने में दर्द हो तो हार्ट अटैक वाला पेज भी खोलें। [[first-aid-heart-attack-chest-pain.html]] || રાહ જોતી વખતે: સાથે રહો, તંગ કપડાં ઢીલાં કરો, અને કંઈ ખાવા-પીવા ન આપો. દવાઓ અને રિપોર્ટ એક થેલીમાં રાખો. છાતીમાં દુખાવો હોય તો હાર્ટ એટેકવાળું પેજ પણ ખોલો. [[first-aid-heart-attack-chest-pain.html]]
+> **Diabetes, awake, and able to swallow?** Sudden sweating, shaking or confusion may be low sugar. Follow the low sugar steps at once. [[first-aid-low-sugar-fainting.html]] || **डायबिटीज़ है, होश में हैं और निगल सकते हैं?** अचानक पसीना, कँपकँपी या भ्रम कम शुगर हो सकता है। तुरंत कम शुगर वाले कदम अपनाएँ। [[first-aid-low-sugar-fainting.html]] || **ડાયાબિટીસ છે, ભાનમાં છે અને ગળી શકે છે?** અચાનક પરસેવો, ધ્રુજારી કે ગૂંચવણ એ સુગર ઘટી ગયાની નિશાની હોઈ શકે. તરત સુગર ઘટી જવાનાં પગલાં લો. [[first-aid-low-sugar-fainting.html]]
+#h Speak to a doctor today || आज ही डॉक्टर से बात करें || આજે જ ડૉક્ટર સાથે વાત કરો
+. Fever of 38°C (100.4°F) or more, or shivering || 38°C (100.4°F) या ज़्यादा बुखार, या कँपकँपी || 38°C (100.4°F) કે વધારે તાવ, કે ધ્રુજારી
+. Much sleepier or weaker than yesterday || कल से बहुत ज़्यादा सुस्त या कमज़ोर || ગઈકાલ કરતાં ઘણા વધારે સુસ્ત કે નબળા
+. Hardly drinking, dry mouth, and little or dark urine || बहुत कम पीना, सूखा मुँह, और कम या गहरे रंग का पेशाब || ખૂબ ઓછું પીવું, સૂકું મોં, અને ઓછો કે ઘેરા રંગનો પેશાબ
+. Coughing at meals, or a new wet cough || खाते समय खाँसी, या नई बलगम वाली खाँसी || જમતી વખતે ઉધરસ, કે નવી કફવાળી ઉધરસ
+. One leg swollen, painful or warm. **With breathlessness or chest pain, call 108.** || एक पैर में सूजन, दर्द या गरमाहट। **साथ में साँस फूले या सीने में दर्द हो तो 108 पर कॉल करें।** || એક પગમાં સોજો, દુખાવો કે ગરમાવો. **સાથે શ્વાસ ચઢે કે છાતીમાં દુખે તો 108 પર ફોન કરો.**
+. A sore with pus, smell or black skin || पस, बदबू या काली त्वचा वाला घाव || પરુ, દુર્ગંધ કે કાળી ચામડીવાળો ઘા
+. No urine for 8 hours without a catheter, or 2 to 4 hours with one || बिना कैथेटर 8 घंटे, या कैथेटर के साथ 2 से 4 घंटे तक पेशाब न आना || કેથેટર વગર 8 કલાક, કે કેથેટર સાથે 2થી 4 કલાક સુધી પેશાબ ન થવો
+. Repeated vomiting or loose motions || बार-बार उल्टी या दस्त || વારંવાર ઊલટી કે ઝાડા
+. Red, painful eye or sudden loss of sight: an eye doctor today || लाल, दर्द वाली आँख या अचानक कम दिखना: आज ही आँख के डॉक्टर || લાલ, દુખતી આંખ કે અચાનક ઓછું દેખાવું: આજે જ આંખના ડૉક્ટર
+# Tell the doctor this week || इसी सप्ताह डॉक्टर को बताएँ || આ અઠવાડિયે ડૉક્ટરને જણાવો
+. Eating less, clothes getting loose || कम खाना, कपड़े ढीले होना || ઓછું ખાવું, કપડાં ઢીલાં થવાં
+. Constipation, or new leaking of urine or stool || कब्ज़, या पेशाब या मल का नया रिसाव || કબજિયાત, કે પેશાબ કે ઝાડો નવેસરથી ટપકવો
+. Poor sleep, pain, sadness, or not wanting to talk || नींद न आना, दर्द, उदासी, या बात न करना || ઊંઘ ન આવવી, દુખાવો, ઉદાસી, કે વાત ન કરવી
+. Medicines refused, missed or spat out || दवा लेने से मना करना, छूट जाना या थूक देना || દવા લેવાની ના પાડવી, છૂટી જવી કે થૂંકી નાખવી
+# What to say on the phone || फ़ोन पर क्या बताएँ || ફોન પર શું કહેવું
+1 Name, age and the main illness || नाम, उम्र और मुख्य बीमारी || નામ, ઉંમર અને મુખ્ય બીમારી
+1 What changed, and when it began || क्या बदला, और कब से || શું બદલાયું, અને ક્યારથી
+1 Temperature, pulse, blood pressure, oxygen and sugar, if you can measure them || बुखार, नाड़ी, ब्लड प्रेशर, ऑक्सीजन और शुगर, अगर नाप सकते हों || તાવ, નાડી, બ્લડ પ્રેશર, ઑક્સિજન અને સુગર, જો માપી શકતા હો
+1 Last food, last urine, last stool, and all medicines given today || आखिरी बार खाना, पेशाब और शौच कब हुआ, और आज दी गई सारी दवाएँ || છેલ્લે ક્યારે જમ્યા, પેશાબ અને ઝાડો ક્યારે થયો, અને આજે આપેલી બધી દવાઓ
+@more home-first-aid.html Home First Aid || घर पर प्राथमिक उपचार || ઘરે પ્રાથમિક સારવાર
+@more first-aid-emergency-card.html Emergency card to print || प्रिंट के लिए इमरजेंसी कार्ड || પ્રિન્ટ માટે ઇમરજન્સી કાર્ડ
+@more home-care-daily-chart.html Daily chart: it shows a change early || रोज़ का चार्ट: बदलाव जल्दी दिखता है || રોજનો ચાર્ટ: ફેરફાર વહેલો દેખાય છે
+@src NHS, sudden confusion | https://www.nhs.uk/symptoms/confusion
+@src NHS, sepsis | https://www.nhs.uk/conditions/sepsis/
+@src NHS, deep vein thrombosis | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
+@src NHS, living with a urinary catheter | https://www.nhs.uk/tests-and-treatments/urinary-catheters/living-with/

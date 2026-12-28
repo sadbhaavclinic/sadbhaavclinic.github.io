@@ -1,0 +1,121 @@
+@slug calm-mind
+@title Calm Mind: Stress, Sleep, Anger, Exams and Phone Habits
+@desc Simple help for stress, poor sleep, anger, exam worry and too much phone time, with slow breathing and Gita thoughts. English, Hindi and Gujarati.
+@name Calm Mind || शांत मन || શાંત મન
+@sub Breathe with the lotus. It opens as you breathe in and closes as you breathe out || कमल के साथ साँस लें। साँस लेने पर यह खिलता है, छोड़ने पर सिमटता है || કમળ સાથે શ્વાસ લો. શ્વાસ લો ત્યારે તે ખીલે છે, છોડો ત્યારે બિડાય છે
+= Every home has days when the mind will not settle. These pages have small things that help, for every age in the family, and they say clearly when it is time to see a doctor. || हर घर में ऐसे दिन आते हैं जब मन शांत नहीं होता। इन पेजों पर हर उम्र के लिए छोटे-छोटे उपाय हैं, और यह भी साफ़ लिखा है कि डॉक्टर को कब दिखाना चाहिए। || દરેક ઘરમાં એવા દિવસ આવે છે જ્યારે મન શાંત થતું નથી. આ પેજ પર દરેક ઉંમર માટે નાના નાના ઉપાય છે, અને ડૉક્ટરને ક્યારે બતાવવું તે પણ સ્પષ્ટ લખ્યું છે.
+# now | What is troubling you today? || आज आपको क्या परेशान कर रहा है? || આજે તમને શું પરેશાન કરે છે?
+W doors
+# today | A Gita thought for today || आज के लिए गीता का एक विचार || આજ માટે ગીતાનો એક વિચાર
+W gitaday
+# doctor | When home steps are not enough || जब घर के उपाय काफ़ी न हों || જ્યારે ઘરના ઉપાય પૂરતા ન હોય
+= See a doctor if low mood, worry or poor sleep has lasted two weeks or more, or if it stops you from working, studying, eating or caring for the family. A family doctor is a good first person to tell. || उदासी, चिंता या खराब नींद दो हफ़्ते या उससे ज़्यादा समय से हो, या उसके कारण काम, पढ़ाई, खाना या परिवार की देखभाल रुक रही हो, तो डॉक्टर को दिखाएँ। शुरुआत अपने फ़ैमिली डॉक्टर से कर सकते हैं। || ઉદાસી, ચિંતા કે ખરાબ ઊંઘ બે અઠવાડિયાં કે તેથી વધુ સમયથી હોય, અથવા તેને કારણે કામ, ભણતર, જમવાનું કે પરિવારની સંભાળ અટકતી હોય, તો ડૉક્ટરને બતાવો. શરૂઆત તમારા ફૅમિલી ડૉક્ટરથી કરી શકો.
+W help
+# more | More on this website || इसी वेबसाइट पर और || આ જ વેબસાઇટ પર વધુ
+L pranayam-breathing-guide.html | Pranayam || प्राणायाम || પ્રાણાયામ | Four calm breaths with drawings || चित्रों के साथ चार शांत श्वास || ચિત્રો સાથે ચાર શાંત શ્વાસ
+L yoga-pranayam.html | Yoga for every age || हर उम्र के लिए योग || દરેક ઉંમર માટે યોગ | Short, safe routines at home || घर पर छोटे, सुरक्षित क्रम || ઘરે ટૂંકા, સલામત ક્રમ
+L sleep-older-people.html | Sleep after 60 || 60 के बाद नींद || 60 પછી ઊંઘ | Why sleep changes, and what helps || नींद क्यों बदलती है और क्या मदद करता है || ઊંઘ કેમ બદલાય છે અને શું મદદ કરે છે
+L feeling-lonely-older-people.html | Feeling lonely after 60 || 60 के बाद अकेलापन || 60 પછી એકલતા | Small steps, and what the family can do || छोटे कदम, और परिवार क्या कर सकता है || નાનાં પગલાં, અને પરિવાર શું કરી શકે
+===
+@slug calm-mind-breathing
+@title Slow Breathing for a Calm Mind: Three Easy Exercises
+@desc Three slow breathing exercises with a lotus to follow, and a five-senses exercise for a racing mind. Who should take care. English, Hindi and Gujarati.
+@name Slow Breathing || धीमी साँस || ધીમો શ્વાસ
+@sub Five minutes, sitting on any chair || पाँच मिनट, किसी भी कुर्सी पर बैठकर || પાંચ મિનિટ, કોઈ પણ ખુરશી પર બેસીને
+= When we are upset, the breath becomes quick and shallow. Slowing it down is one of the few things we can do about it straight away. || परेशान होने पर साँस तेज़ और उथली हो जाती है। उसे धीमा करना उन थोड़ी-सी बातों में से है जो हम उसी समय कर सकते हैं। || પરેશાન હોઈએ ત્યારે શ્વાસ ઝડપી અને છીછરો થઈ જાય છે. તેને ધીમો કરવો એ એવી થોડી બાબતોમાંની એક છે જે આપણે તરત કરી શકીએ.
+# follow | Breathe with the lotus || कमल के साथ साँस लें || કમળ સાથે શ્વાસ લો
+W lotus
+= Loosen anything tight around the waist or neck. Breathe in through the nose, down towards the belly, and let the breath go gently. Never force it, and do not hold it. || कमर या गले पर कुछ कसा हो तो ढीला करें। नाक से पेट की ओर साँस लें और धीरे से छोड़ें। ज़ोर न लगाएँ और साँस न रोकें। || કમર કે ગળા પર કંઈ ચુસ્ત હોય તો ઢીલું કરો. નાકથી પેટ તરફ શ્વાસ લો અને ધીમેથી છોડો. જોર ન કરો અને શ્વાસ ન રોકો.
+# three | Three exercises to know by heart || तीन अभ्यास जो याद रखने लायक हैं || યાદ રાખવા જેવા ત્રણ અભ્યાસ
+TH Exercise || अभ्यास || અભ્યાસ :: How || कैसे करें || કેવી રીતે :: Good for || कब काम आता है || ક્યારે કામ લાગે
+TR Even breath || बराबर साँस || સરખો શ્વાસ :: Breathe in while you count slowly to 5, and out while you count to 5. Go on for about five minutes. || मन में धीरे-धीरे 5 तक गिनते हुए साँस लें, और 5 तक गिनते हुए छोड़ें। लगभग पाँच मिनट करें। || મનમાં ધીમે ધીમે 5 સુધી ગણતાં શ્વાસ લો, અને 5 સુધી ગણતાં છોડો. આશરે પાંચ મિનિટ કરો. :: The start of the day, or a tea break || दिन की शुरुआत, या चाय के समय || દિવસની શરૂઆત, કે ચાના સમયે
+TR Long breath out || लंबी साँस छोड़ना || લાંબો શ્વાસ છોડવો :: Breathe in to 4. Breathe out to 6, as if you were cooling hot milk. || 4 तक गिनकर साँस लें। 6 तक गिनकर ऐसे छोड़ें जैसे गरम दूध को ठंडा कर रहे हों। || 4 સુધી ગણીને શ્વાસ લો. 6 સુધી ગણીને એવી રીતે છોડો જાણે ગરમ દૂધ ઠંડું કરતા હો. :: Before an exam, a phone call or sleep || परीक्षा, किसी फ़ोन या सोने से पहले || પરીક્ષા, કોઈ ફોન કે સૂતા પહેલાં
+TR Hand on belly || पेट पर हाथ || પેટ પર હાથ :: Put one hand on the belly. Feel it rise as you breathe in and sink as you breathe out. || एक हाथ पेट पर रखें। साँस लेते समय उसे उठते और छोड़ते समय नीचे जाते महसूस करें। || એક હાથ પેટ પર રાખો. શ્વાસ લેતાં તે ઊંચો થાય અને છોડતાં નીચે જાય તે અનુભવો. :: Children, and anyone who finds counting a strain || बच्चों के लिए, और जिन्हें गिनना कठिन लगे || બાળકો માટે, અને જેમને ગણવું અઘરું લાગે
+> Humming (Bhramari) and Anulom Vilom are shown step by step on the [Pranayam page](pranayam-breathing-guide.html#four). || भ्रामरी और अनुलोम विलोम के चरण [प्राणायाम पेज](pranayam-breathing-guide.html#four) पर हैं। || ભ્રામરી અને અનુલોમ વિલોમનાં પગલાં [પ્રાણાયામ પેજ](pranayam-breathing-guide.html#four) પર છે.
+# senses | If the mind is racing: use your five senses || मन बहुत दौड़ रहा हो तो: पाँच इंद्रियों का सहारा लें || મન બહુ દોડતું હોય તો: પાંચ ઇન્દ્રિયોનો સહારો લો
+= Some people feel worse when they watch their breath. This exercise turns the attention outwards instead. Take your time with each step. || कुछ लोगों को साँस पर ध्यान देने से घबराहट बढ़ती है। यह अभ्यास ध्यान को बाहर की ओर ले जाता है। हर कदम आराम से करें। || કેટલાક લોકોને શ્વાસ પર ધ્યાન આપવાથી ગભરાટ વધે છે. આ અભ્યાસ ધ્યાનને બહારની તરફ લઈ જાય છે. દરેક પગલું નિરાંતે કરો.
+W senses
+# care | Take care || ध्यान रखें || ધ્યાન રાખો
+. If you feel dizzy or your fingers tingle, stop and breathe in your usual way. || चक्कर आए या उँगलियों में झनझनाहट हो तो रुक जाएँ और सामान्य साँस लें। || ચક્કર આવે કે આંગળીઓમાં ઝણઝણાટી થાય તો અટકી જાઓ અને સામાન્ય શ્વાસ લો.
+. If you have heart or lung disease, or are pregnant, keep the breath easy and the counts small. || दिल या फेफड़ों की बीमारी हो, या गर्भावस्था हो, तो साँस सहज रखें और गिनती छोटी। || હૃદય કે ફેફસાંની બીમારી હોય, કે ગર્ભાવસ્થા હોય, તો શ્વાસ સહજ રાખો અને ગણતરી નાની.
+. Do not do it while driving or in water. || गाड़ी चलाते समय या पानी में न करें। || વાહન ચલાવતાં કે પાણીમાં ન કરો.
+! Chest pain, breathlessness that does not settle, or fainting is not something to breathe through. Call 108 or 112. || सीने में दर्द, साँस फूलना जो कम न हो, या बेहोशी हो तो साँस के अभ्यास से काम न चलाएँ। 108 या 112 पर फ़ोन करें। || છાતીમાં દુખાવો, શ્વાસ ચઢે ને ઓછો ન થાય, કે બેભાન થવાય તો શ્વાસના અભ્યાસથી કામ ન ચલાવો. 108 કે 112 પર ફોન કરો.
+# proof | What the research says || शोध क्या कहता है || સંશોધન શું કહે છે
+= A review of 12 trials with 785 adults found that breathing exercises lowered stress a little to moderately. Many of the trials were small or had weak points, so think of slow breathing as a helper, not a treatment for depression or an anxiety illness. || 785 वयस्कों पर हुए 12 परीक्षणों की समीक्षा में साँस के अभ्यास से तनाव थोड़ा से मध्यम कम हुआ। कई परीक्षणों में कमियाँ थीं, इसलिए इसे सहारा मानें, डिप्रेशन या एंग्ज़ायटी की बीमारी का इलाज नहीं। || 785 પુખ્ત લોકો પર થયેલાં 12 પરીક્ષણોની સમીક્ષામાં શ્વાસના અભ્યાસથી તણાવ થોડોથી મધ્યમ ઘટ્યો. ઘણાં પરીક્ષણોમાં ખામીઓ હતી, તેથી તેને સહારો માનો, ડિપ્રેશન કે એન્ઝાયટીની બીમારીની સારવાર નહીં.
+SRC NHS: breathing exercises for stress | https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/
+SRC Fincham GW et al. Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. Sci Rep 2023 (PubMed) | https://doi.org/10.1038/s41598-022-27247-y
+===
+@slug calm-mind-stress-worry
+@title Stress and Worry: Small Steps That Help at Home
+@desc How stress shows in the body, five small steps for a hard day, a way to sort worries, and signs that need a doctor. English, Hindi and Gujarati.
+@name Stress and Worry || तनाव और चिंता || તણાવ અને ચિંતા
+@sub Make the load smaller, one piece at a time || बोझ को एक-एक हिस्सा करके हल्का करें || બોજને એક-એક ભાગ કરીને હળવો કરો
+= Some stress is part of life. It becomes a problem when the body never gets a chance to come down. || थोड़ा तनाव जीवन का हिस्सा है। परेशानी तब होती है जब शरीर को शांत होने का मौका ही न मिले। || થોડો તણાવ જીવનનો ભાગ છે. મુશ્કેલી ત્યારે થાય છે જ્યારે શરીરને શાંત થવાનો મોકો જ ન મળે.
+# signs | How it can show || यह कैसे दिखता है || તે કેવી રીતે દેખાય છે
+. Headache, a tight neck, acidity, a fast heartbeat || सिरदर्द, गर्दन में खिंचाव, एसिडिटी, तेज़ धड़कन || માથાનો દુખાવો, ગરદન જકડાવી, એસિડિટી, ઝડપી ધબકારા
+. Poor sleep, eating too much or too little || नींद ठीक न आना, बहुत ज़्यादा या बहुत कम खाना || ઊંઘ બરાબર ન આવવી, બહુ વધારે કે બહુ ઓછું ખાવું
+. Snapping at people, forgetting things, putting off work || लोगों पर झुँझलाना, बातें भूलना, काम टालते रहना || લોકો પર ચિડાઈ જવું, વાતો ભૂલી જવી, કામ ટાળ્યા કરવું
+. More tobacco, alcohol, tea or phone than usual || तंबाकू, शराब, चाय या फ़ोन पहले से ज़्यादा || તમાકુ, દારૂ, ચા કે ફોન પહેલાં કરતાં વધારે
+> Thyroid trouble, anaemia, low sugar and some medicines can feel like stress. If this is new for you, ask your doctor for a check-up. || थायरॉइड, खून की कमी, शुगर कम होना और कुछ दवाएँ भी तनाव जैसी लग सकती हैं। यह सब पहली बार हो रहा हो तो डॉक्टर से जाँच कराएँ। || થાઇરોઇડ, લોહીની ઊણપ, શુગર ઘટી જવી અને કેટલીક દવાઓ પણ તણાવ જેવી લાગી શકે છે. આ પહેલી વાર થતું હોય તો ડૉક્ટર પાસે તપાસ કરાવો.
+# steps | Five steps for a hard day || कठिन दिन के लिए पाँच कदम || અઘરા દિવસ માટે પાંચ પગલાં
+1 Stop for two minutes. Put both feet on the floor and breathe out slowly, a few times. || दो मिनट रुकें। दोनों पैर ज़मीन पर रखें और कुछ बार धीरे-धीरे साँस छोड़ें। || બે મિનિટ અટકો. બંને પગ જમીન પર મૂકો અને થોડી વાર ધીમે ધીમે શ્વાસ છોડો.
+1 Say what it is: "I am worried about the loan." A worry with a name is easier to hold. || उसे नाम दें: "मुझे लोन की चिंता है।" नाम देने से चिंता सँभालना आसान होता है। || તેને નામ આપો: "મને લોનની ચિંતા છે." નામ આપવાથી ચિંતા સંભાળવી સહેલી બને છે.
+1 Choose one small thing you can finish today, and do only that. || एक छोटा काम चुनें जो आज पूरा हो सके, और सिर्फ़ वही करें। || એક નાનું કામ પસંદ કરો જે આજે પૂરું થઈ શકે, અને ફક્ત તે જ કરો.
+1 Move. Walk for ten minutes, outdoors if you can. || शरीर को चलाएँ। दस मिनट टहलें, हो सके तो बाहर। || શરીરને હલાવો. દસ મિનિટ ચાલો, બને તો બહાર.
+1 Tell one person you trust. You do not need them to solve it. || किसी एक भरोसे के व्यक्ति को बताएँ। ज़रूरी नहीं कि वे इसका हल निकालें। || ભરોસાની એક વ્યક્તિને કહો. તેઓ ઉકેલ શોધી આપે એ જરૂરી નથી.
+# sort | Sort one worry || एक चिंता को सुलझाएँ || એક ચિંતાને ગોઠવો
+= Write one worry here. The page helps you decide what to do with it. What you write stays on this page and disappears when you close it. || यहाँ एक चिंता लिखें। पेज यह तय करने में मदद करेगा कि उसका क्या करें। जो आप लिखते हैं वह इसी पेज पर रहता है और पेज बंद करते ही मिट जाता है। || અહીં એક ચિંતા લખો. તેનું શું કરવું તે નક્કી કરવામાં પેજ મદદ કરશે. તમે જે લખો છો તે આ પેજ પર જ રહે છે અને પેજ બંધ કરતાં જ ભૂંસાઈ જાય છે.
+W worry
+# week | Habits that lower the load over weeks || आदतें जो हफ़्तों में बोझ घटाती हैं || અઠવાડિયાંમાં બોજ ઘટાડતી ટેવો
+. Sleep and wake at regular times. See [better sleep](calm-mind-better-sleep.html). || सोने और उठने का समय तय रखें। देखें [अच्छी नींद](calm-mind-better-sleep.html)। || સૂવા અને ઊઠવાનો સમય નક્કી રાખો. જુઓ [સારી ઊંઘ](calm-mind-better-sleep.html).
+. Move your body on most days. [Home exercise](home-exercise.html) needs no equipment. || ज़्यादातर दिन कसरत करें। [घर पर व्यायाम](home-exercise.html) के लिए कोई उपकरण नहीं चाहिए। || મોટા ભાગના દિવસે કસરત કરો. [ઘરે કસરત](home-exercise.html) માટે કોઈ સાધન જોઈતું નથી.
+. Keep one meal a day with the family, without phones or television. || दिन में एक बार पूरा परिवार साथ खाए, फ़ोन और टीवी के बिना। || દિવસમાં એક વાર આખો પરિવાર સાથે જમે, ફોન અને ટીવી વગર.
+. Keep something that is only yours: a bhajan, a garden, a cricket match, a prayer. || कुछ ऐसा रखें जो सिर्फ़ आपका हो: भजन, बागवानी, क्रिकेट, प्रार्थना। || કંઈક એવું રાખો જે ફક્ત તમારું હોય: ભજન, બાગકામ, ક્રિકેટ, પ્રાર્થના.
+. Say no to one thing this week that you agreed to only out of habit. || इस हफ़्ते एक ऐसी बात को मना करें जिसके लिए आप सिर्फ़ आदत से हाँ कहते हैं। || આ અઠવાડિયે એક એવી વાતને ના કહો જેને તમે ફક્ત ટેવથી હા કહો છો.
+# doctor | When to see a doctor || डॉक्टर को कब दिखाएँ || ડૉક્ટરને ક્યારે બતાવવું
+. Worry or low mood most of the day, for two weeks or more || दो हफ़्ते या उससे ज़्यादा समय से, दिन के ज़्यादातर समय चिंता या उदासी || બે અઠવાડિયાં કે તેથી વધુ સમયથી, દિવસનો મોટા ભાગનો સમય ચિંતા કે ઉદાસી
+. Sudden attacks of fear with a pounding heart || अचानक डर के दौरे, साथ में दिल ज़ोर से धड़कना || અચાનક ડરના હુમલા, સાથે હૃદય જોરથી ધબકવું
+. You need alcohol, tobacco or tablets to get through the day || दिन काटने के लिए शराब, तंबाकू या गोलियों की ज़रूरत पड़ना || દિવસ પસાર કરવા દારૂ, તમાકુ કે ગોળીઓની જરૂર પડવી
+. Work, study or home life is suffering || काम, पढ़ाई या घर के जीवन पर असर पड़ना || કામ, ભણતર કે ઘરના જીવન પર અસર થવી
+! Do not put chest pain down to stress. Chest pain, or pain in the arm or jaw with sweating or breathlessness, needs 108 or 112 at once. || सीने के दर्द को तनाव मानकर न छोड़ें। सीने में दर्द, या पसीने और साँस फूलने के साथ बाँह या जबड़े में दर्द हो तो तुरंत 108 या 112 पर फ़ोन करें। || છાતીના દુખાવાને તણાવ માનીને ન છોડો. છાતીમાં દુખાવો, કે પરસેવો અને શ્વાસ ચઢવા સાથે હાથ કે જડબામાં દુખાવો હોય તો તરત 108 કે 112 પર ફોન કરો.
+G 02 2.14 | Hard days are like seasons. This one is passing too, even when it does not feel so. || कठिन दिन ऋतुओं जैसे होते हैं। यह भी बीत रहा है, चाहे अभी ऐसा न लगे। || અઘરા દિવસો ઋતુ જેવા હોય છે. આ પણ વીતી રહ્યો છે, ભલે અત્યારે એવું ન લાગે.
+SRC World Health Organization: Doing What Matters in Times of Stress | https://www.who.int/publications/i/item/9789240003927
+SRC US National Institute of Mental Health: My Mental Health: Do I Need Help? | https://www.nimh.nih.gov/health/publications/my-mental-health-do-i-need-help
+SRC NHS (Cumbria, Northumberland, Tyne and Wear): Panic, a self-help guide | https://selfhelp.cntw.nhs.uk/self-help-guides/panic/print/580
+===
+@slug calm-mind-better-sleep
+@title Better Sleep: A Simple Night Plan for the Whole Family
+@desc How much sleep each age needs, a bedtime finder, a one-hour wind-down, what to do when sleep will not come, and when to see a doctor.
+@name Better Sleep || अच्छी नींद || સારી ઊંઘ
+@sub Start with the time you wake up || शुरुआत जागने के समय से करें || શરૂઆત જાગવાના સમયથી કરો
+= A fixed waking time does more for sleep than an early bedtime. The rest follows over one or two weeks. || जल्दी सोने से ज़्यादा असर तय समय पर उठने का होता है। बाकी चीज़ें एक-दो हफ़्ते में अपने आप ठीक होने लगती हैं। || વહેલા સૂવા કરતાં નક્કી સમયે ઊઠવાની અસર વધારે હોય છે. બાકીનું એક-બે અઠવાડિયાંમાં આપોઆપ ગોઠવાવા લાગે છે.
+# time | Find your bedtime || अपना सोने का समय जानें || તમારો સૂવાનો સમય જાણો
+W bedtime
+# hour | The last hour of the day || दिन का आखिरी घंटा || દિવસનો છેલ્લો કલાક
+1 One hour before: finish work, bills and arguments. Write tomorrow's three jobs on paper. || एक घंटा पहले: काम, हिसाब और बहस बंद। कल के तीन काम कागज़ पर लिख लें। || એક કલાક પહેલાં: કામ, હિસાબ અને દલીલ બંધ. કાલનાં ત્રણ કામ કાગળ પર લખી લો.
+1 Half an hour before: phone and television off. Charge the phone outside the bedroom. || आधा घंटा पहले: फ़ोन और टीवी बंद। फ़ोन को सोने के कमरे के बाहर चार्ज करें। || અડધો કલાક પહેલાં: ફોન અને ટીવી બંધ. ફોન સૂવાના રૂમની બહાર ચાર્જ કરો.
+1 Then something quiet: a wash, a few pages of a book, a soft prayer, slow breathing. || फिर कुछ शांत: हाथ-मुँह धोना, किताब के कुछ पन्ने, धीमी प्रार्थना, धीमी साँस। || પછી કંઈક શાંત: હાથ-મોં ધોવાં, પુસ્તકનાં થોડાં પાનાં, ધીમી પ્રાર્થના, ધીમો શ્વાસ.
+1 Lights low, room quiet and as cool as you can keep it. || रोशनी मद्धम, कमरा शांत और जितना हो सके ठंडा। || અજવાળું ઝાંખું, રૂમ શાંત અને બને એટલો ઠંડો.
+# day | What you do in the day matters || दिन में क्या करते हैं, यह भी मायने रखता है || દિવસે શું કરો છો તે પણ મહત્ત્વનું છે
+. Morning daylight, and some exercise on most days || सुबह की रोशनी, और ज़्यादातर दिन थोड़ी कसरत || સવારનું અજવાળું, અને મોટા ભાગના દિવસે થોડી કસરત
+. Last tea, coffee or cola by early afternoon || आखिरी चाय, कॉफ़ी या कोला दोपहर तक || છેલ્લી ચા, કૉફી કે કોલા બપોર સુધીમાં
+. A nap of 30 minutes at most, before 3 o'clock || झपकी ज़्यादा से ज़्यादा 30 मिनट, 3 बजे से पहले || બપોરની ઊંઘ વધુમાં વધુ 30 મિનિટ, 3 વાગ્યા પહેલાં
+. A lighter dinner, two to three hours before bed || हल्का भोजन, सोने से दो-तीन घंटे पहले || હળવું રાતનું ભોજન, સૂવાના બે-ત્રણ કલાક પહેલાં
+. No alcohol to bring sleep. It breaks the second half of the night. || नींद लाने के लिए शराब नहीं। इससे रात के दूसरे हिस्से में नींद टूटती है। || ઊંઘ લાવવા દારૂ નહીં. તેનાથી રાતના બીજા ભાગમાં ઊંઘ તૂટે છે.
+# awake | Awake at 2 in the morning? || रात 2 बजे नींद खुल गई? || રાત્રે 2 વાગ્યે ઊંઘ ઊડી ગઈ?
+. Turn the clock away. Counting the hours left keeps you awake. || घड़ी को दूसरी ओर घुमा दें। बचे हुए घंटे गिनने से नींद नहीं आती। || ઘડિયાળ ફેરવી દો. બાકી રહેલા કલાક ગણવાથી ઊંઘ આવતી નથી.
+. If you have been awake for what feels like 20 minutes, get up. Sit in dim light with something dull. || लगे कि 20 मिनट से जाग रहे हैं, तो उठ जाएँ। मद्धम रोशनी में बैठकर कुछ सादा-सा करें। || લાગે કે 20 મિનિટથી જાગો છો, તો ઊઠી જાઓ. ઝાંખા અજવાળામાં બેસીને કંઈક સાદું કરો.
+. Go back to bed when your eyes are heavy. Get up at the usual time all the same. || आँखें भारी हों तब फिर लेटें। सुबह फिर भी रोज़ के समय पर ही उठें। || આંખો ભારે થાય ત્યારે ફરી સૂઓ. સવારે તોય રોજના સમયે જ ઊઠો.
+> Night-shift work, a new baby or caring for someone ill makes this harder. Sleep when you can, keep the room dark, and let others share the nights. || रात की पाली, नया बच्चा या बीमार की सेवा में यह कठिन है। जब समय मिले तब सोएँ, कमरा अँधेरा रखें, और रात की ज़िम्मेदारी बाँटें। || રાતની પાળી, નવું બાળક કે બીમારની સેવામાં આ અઘરું છે. સમય મળે ત્યારે સૂઓ, રૂમ અંધારો રાખો, અને રાતની જવાબદારી વહેંચો.
+# doctor | When to see a doctor || डॉक्टर को कब दिखाएँ || ડૉક્ટરને ક્યારે બતાવવું
+. Poor sleep at least three nights a week for three months. Earlier, if your days are suffering. || तीन महीने से हफ़्ते में कम से कम तीन रात नींद खराब। दिन पर असर पड़ रहा हो तो उससे पहले ही। || ત્રણ મહિનાથી અઠવાડિયામાં ઓછામાં ઓછી ત્રણ રાત ઊંઘ ખરાબ. દિવસ પર અસર થતી હોય તો તે પહેલાં જ.
+. Loud snoring with pauses in breathing, or waking up choking || ज़ोर के खर्राटे और बीच में साँस रुकना, या घुटन से नींद खुलना || મોટેથી નસકોરાં અને વચ્ચે શ્વાસ અટકવો, કે ગૂંગળામણથી ઊંઘ ઊડવી
+. Falling asleep while driving or at work. Do not drive until this has been checked. || गाड़ी चलाते या काम करते समय नींद आ जाना। जाँच होने तक गाड़ी न चलाएँ। || વાહન ચલાવતાં કે કામ કરતાં ઊંઘ આવી જવી. તપાસ થાય ત્યાં સુધી વાહન ન ચલાવો.
+. Sleeping very little for several days and still feeling full of energy, talking fast or spending much more than usual || कई दिन बहुत कम सोकर भी बहुत जोश महसूस होना, तेज़ बोलना या हमेशा से बहुत ज़्यादा खर्च करना || ઘણા દિવસ બહુ ઓછું સૂઈને પણ ખૂબ જોશ લાગવો, ઝડપથી બોલવું કે હંમેશ કરતાં ઘણો વધારે ખર્ચ કરવો
+= For long-lasting poor sleep, doctors recommend a talking treatment called CBT for insomnia. It teaches the steps above in a planned way. Tips alone are often not enough by then. || लंबे समय से नींद खराब हो तो डॉक्टर CBT-I नाम की बातचीत वाली चिकित्सा की सलाह देते हैं। इसमें ऊपर के कदम योजना बनाकर सिखाए जाते हैं। तब तक सिर्फ़ सुझाव अक्सर काफ़ी नहीं होते। || લાંબા સમયથી ઊંઘ ખરાબ હોય તો ડૉક્ટરો CBT-I નામની વાતચીતની સારવારની સલાહ આપે છે. તેમાં ઉપરનાં પગલાં આયોજન સાથે શીખવાય છે. ત્યાં સુધીમાં ફક્ત સૂચનો ઘણી વાર પૂરતાં હોતાં નથી.
+! Do not take sleeping tablets on a friend's or chemist's advice, and do not stop them suddenly if you have taken them for long. Ask your doctor. || दोस्त या केमिस्ट के कहने पर नींद की गोली न लें। लंबे समय से ले रहे हों तो अचानक बंद भी न करें। डॉक्टर से पूछें। || મિત્ર કે કેમિસ્ટના કહેવાથી ઊંઘની ગોળી ન લો. લાંબા સમયથી લેતા હો તો અચાનક બંધ પણ ન કરો. ડૉક્ટરને પૂછો.
+L sleep-older-people.html | Sleep after 60 || 60 के बाद नींद || 60 પછી ઊંઘ | A page for older people || बड़ी उम्र के लोगों के लिए पेज || મોટી ઉંમરના લોકો માટેનું પેજ
+G 06 6.17 | Not too much, not too little. The Gita puts sleep beside food and work, as a part of a good life. || न बहुत ज़्यादा, न बहुत कम। गीता नींद को भोजन और काम के साथ अच्छे जीवन का हिस्सा मानती है। || ન બહુ વધારે, ન બહુ ઓછું. ગીતા ઊંઘને ભોજન અને કામની સાથે સારા જીવનનો ભાગ ગણે છે.
+SRC US Centers for Disease Control and Prevention: About Sleep | https://www.cdc.gov/sleep/about/index.html
+SRC NHS Scotland, Right Decisions: sleep problems | https://www.rightdecisions.scot.nhs.uk/myapp-my-mental-health/sleep-problems/
+SRC Edinger JD et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: AASM guideline. J Clin Sleep Med 2021 (PubMed) | https://doi.org/10.5664/jcsm.8986

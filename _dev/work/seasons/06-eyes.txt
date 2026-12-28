@@ -1,0 +1,49 @@
+@slug eyes-in-every-season
+@season all
+@title Eye Care in Every Season: Red, Dry and Itchy Eyes
+@desc Itchy eyes in summer, eye flu in the monsoon and dry eyes in winter: what to do at home and when to see an eye doctor. In three languages.
+@name Eyes in every season || हर मौसम में आँखें || દરેક ઋતુમાં આંખો
+@sub Itchy in summer, red in the rains, dry in winter || गर्मी में खुजली, बारिश में लाली, सर्दी में सूखापन || ઉનાળામાં ખંજવાળ, ચોમાસામાં લાલાશ, શિયાળામાં સૂકાપણું
+@short Allergy, eye flu, dry eyes and safe drops || एलर्जी, आई फ़्लू, सूखी आँखें और सुरक्षित ड्रॉप || એલર્જી, આંખ આવવી, સૂકી આંખો અને સલામત ટીપાં
+@lead A red eye is common in every season. Most settle with simple care, but a few can take away sight. First learn to tell which is which. || लाल आँख हर मौसम में आम है। ज़्यादातर साधारण देखभाल से ठीक हो जाती हैं, पर कुछ नज़र छीन सकती हैं। पहले दोनों में फ़र्क़ पहचानिए। || લાલ આંખ દરેક ઋતુમાં સામાન્ય છે. મોટા ભાગની સાદી સંભાળથી મટે છે, પણ કેટલીક નજર છીનવી શકે છે. પહેલાં બંને વચ્ચેનો ફરક ઓળખો.
+# danger | Red eye: see an eye doctor the same day || लाल आँख: उसी दिन आँखों के डॉक्टर को दिखाएँ || લાલ આંખ: એ જ દિવસે આંખના ડૉક્ટરને બતાવો
+AH If there is any one of these || इनमें से कोई एक भी हो || આમાંથી એક પણ હોય
+A Real pain, not only grittiness || सिर्फ़ किरकिराहट नहीं, सचमुच दर्द || ફક્ત ખૂંચવું નહીં, ખરેખર દુખાવો
+A Blurred sight that does not clear when you blink || पलक झपकाने पर भी धुंधलापन न जाए || પલક ઝબકાવવાથી પણ ઝાંખપ ન જાય
+A Light hurts the eye || रोशनी चुभे || પ્રકાશ ખૂંચે
+A You wear contact lenses || आप कॉन्टैक्ट लेंस पहनते हैं || તમે કૉન્ટૅક્ટ લેન્સ પહેરો છો
+A A white spot on the black part of the eye || आँख के काले हिस्से पर सफ़ेद धब्बा || આંખના કાળા ભાગ પર સફેદ ડાઘ
+A An injury, or a leaf, stick, stone or chemical went in || चोट लगी हो, या पत्ता, तिनका, कंकड़ या केमिकल गया हो || ઈજા થઈ હોય, કે પાંદડું, સળી, કાંકરો કે કેમિકલ ગયું હોય
+A A red, sticky eye in a newborn || नवजात की लाल, चिपचिपी आँख || નવજાતની લાલ, ચીકણી આંખ
+A Red eye soon after an eye operation || आँख के ऑपरेशन के बाद जल्दी ही लाल आँख || આંખના ઑપરેશન પછી તરત લાલ આંખ
+= For a chemical, wash the eye with running water for 15 to 20 minutes first, then go. See [[first-aid-eye-injury-knocked-out-tooth.html|eye injury first aid]]. || केमिकल गया हो तो पहले 15 से 20 मिनट बहते पानी से आँख धोएँ, फिर जाएँ। देखें: [[first-aid-eye-injury-knocked-out-tooth.html|आँख की चोट पर प्राथमिक उपचार]]। || કેમિકલ ગયું હોય તો પહેલાં 15થી 20 મિનિટ વહેતા પાણીથી આંખ ધોવો, પછી જાઓ. જુઓ: [[first-aid-eye-injury-knocked-out-tooth.html|આંખની ઈજા પર પ્રાથમિક સારવાર]].
+# summer | Summer: sun, dust and itching || गर्मी: धूप, धूल और खुजली || ઉનાળો: તડકો, ધૂળ અને ખંજવાળ
+- Wear sunglasses marked UV400 or 100% UV protection. A dark colour alone does not protect. || UV400 या 100% UV सुरक्षा लिखा धूप का चश्मा पहनें। सिर्फ़ गहरा रंग सुरक्षा नहीं देता। || UV400 કે 100% UV સુરક્ષા લખેલાં ગોગલ્સ પહેરો. ફક્ત ઘેરો રંગ સુરક્ષા આપતો નથી.
+- Sit away from the direct blast of a cooler, fan or AC. || कूलर, पंखे या AC की सीधी हवा से हटकर बैठें। || કૂલર, પંખા કે ACની સીધી હવાથી દૂર બેસો.
+- Children who rub their eyes every summer may have an allergy. A cold, clean cloth helps the itch. Show the child to an eye doctor. || जो बच्चे हर गर्मी में आँखें मलते हैं, उन्हें एलर्जी हो सकती है। ठंडे, साफ़ कपड़े से खुजली में आराम मिलता है। बच्चे को आँखों के डॉक्टर को दिखाएँ। || જે બાળકો દર ઉનાળે આંખો ચોળે છે, તેમને એલર્જી હોઈ શકે. ઠંડા, ચોખ્ખા કપડાથી ખંજવાળમાં રાહત મળે છે. બાળકને આંખના ડૉક્ટરને બતાવો.
+- Hard rubbing over years can change the shape of the cornea. Treating the itch protects sight. || सालों तक ज़ोर से मलने से कॉर्निया (आँख की पारदर्शी परत) का आकार बदल सकता है। खुजली का इलाज नज़र बचाता है। || વર્ષો સુધી જોરથી ચોળવાથી કૉર્નિયા (આંખના પારદર્શક પડ)નો આકાર બદલાઈ શકે છે. ખંજવાળની સારવાર નજર બચાવે છે.
+- Take out contact lenses before swimming, and wear goggles. || तैरने से पहले कॉन्टैक्ट लेंस निकालें और तैराकी का चश्मा पहनें। || તરતાં પહેલાં કૉન્ટૅક્ટ લેન્સ કાઢો અને સ્વિમિંગ ગોગલ્સ પહેરો.
+# rain | Monsoon: eye flu || बारिश: आई फ़्लू || ચોમાસું: આંખ આવવી
+- Eye flu (viral conjunctivitis) brings watering, redness and grittiness. It usually clears in 1 to 2 weeks. || आई फ़्लू (वायरल कंजंक्टिवाइटिस) में पानी आना, लाली और किरकिराहट होती है। यह आमतौर पर 1 से 2 हफ़्ते में ठीक हो जाता है। || આંખ આવે (વાયરલ કન્જક્ટિવાઇટિસ) ત્યારે પાણી આવે, લાલાશ થાય અને ખૂંચે. તે સામાન્ય રીતે 1થી 2 અઠવાડિયામાં મટે છે.
+- It spreads by hands, towels, handkerchiefs and pillows, not by looking at someone. || यह हाथ, तौलिये, रूमाल और तकिये से फैलता है, किसी को देखने से नहीं। || તે હાથ, ટુવાલ, રૂમાલ અને ઓશીકાથી ફેલાય છે, કોઈને જોવાથી નહીં.
+- Wash hands often, use a cold clean cloth for comfort, and keep your own towel. || हाथ बार-बार धोएँ, आराम के लिए ठंडा साफ़ कपड़ा रखें, और अपना तौलिया अलग रखें। || હાથ વારંવાર ધોવો, રાહત માટે ઠંડું ચોખ્ખું કપડું મૂકો, અને તમારો ટુવાલ અલગ રાખો.
+X No steroid eye drops from the chemist. They can raise eye pressure and make some infections much worse. || मेडिकल स्टोर से स्टेरॉयड वाली आई ड्रॉप न लें। इससे आँख का प्रेशर बढ़ सकता है और कुछ संक्रमण बहुत बिगड़ सकते हैं। || મેડિકલ સ્ટોરમાંથી સ્ટીરોઇડવાળાં ટીપાં ન લો. તેનાથી આંખનું પ્રેશર વધી શકે છે અને કેટલાક ચેપ ખૂબ વકરી શકે છે.
+X No rose water, honey, breast milk or herbal juice in the eye. || आँख में गुलाब जल, शहद, माँ का दूध या जड़ी-बूटी का रस न डालें। || આંખમાં ગુલાબજળ, મધ, માતાનું દૂધ કે જડીબુટ્ટીનો રસ ન નાખો.
+X Never rinse contact lenses in tap water or rain water. || कॉन्टैक्ट लेंस नल या बारिश के पानी से कभी न धोएँ। || કૉન્ટૅક્ટ લેન્સ નળ કે વરસાદના પાણીથી ક્યારેય ન ધોવો.
++ **Farm work:** wear plain protective glasses when cutting crops or grass. A small scratch from a leaf or stalk can become a fungal ulcer in humid weather. || **खेत का काम:** फ़सल या घास काटते समय सुरक्षा वाला सादा चश्मा पहनें। नमी के मौसम में पत्ते या डंठल की छोटी खरोंच से फ़ंगल अल्सर हो सकता है। || **ખેતરનું કામ:** પાક કે ઘાસ કાપતી વખતે સાદાં સુરક્ષા ચશ્માં પહેરો. ભેજવાળી ઋતુમાં પાંદડા કે સાંઠાના નાના ઉઝરડાથી ફૂગનું અલ્સર થઈ શકે છે.
+= More: [[conjunctivitis-red-eye-school-work.html|conjunctivitis, school and work]]. If sight blurs during or after dengue, see an eye doctor the same day: [[dengue-malaria-monsoon-fever.html#ask|why]]. || और पढ़ें: [[conjunctivitis-hindi.html|आँख आना (कंजंक्टिवाइटिस)]]। डेंगू के दौरान या बाद में धुंधला दिखे तो उसी दिन आँखों के डॉक्टर को दिखाएँ: [[dengue-malaria-monsoon-fever.html#ask|क्यों]]। || વધુ વાંચો: [[conjunctivitisgujarati.html|આંખ આવવી (કન્જક્ટિવાઇટિસ)]]. ડેન્ગ્યુ દરમિયાન કે પછી ઝાંખું દેખાય તો એ જ દિવસે આંખના ડૉક્ટરને બતાવો: [[dengue-malaria-monsoon-fever.html#ask|શા માટે]].
+# winter | Winter: dry, burning eyes || सर्दी: सूखी, जलती आँखें || શિયાળો: સૂકી, બળતી આંખો
+- Dry air, smoke, heaters and long screen hours dry the tears. The eye may even water more. || सूखी हवा, धुआँ, हीटर और देर तक स्क्रीन आँसू सुखा देते हैं। आँख से पानी भी ज़्यादा आ सकता है। || સૂકી હવા, ધુમાડો, હીટર અને લાંબો સમય સ્ક્રીન આંસુ સૂકવી નાખે છે. આંખમાંથી પાણી પણ વધુ આવી શકે છે.
+- Blink fully and often. Look far away for 20 seconds every 20 minutes. || पूरी पलक बार-बार झपकाएँ। हर 20 मिनट में 20 सेकंड दूर देखें। || પૂરી પલક વારંવાર ઝબકાવો. દર 20 મિનિટે 20 સેકન્ડ દૂર જુઓ.
+- Glasses or a helmet visor keep wind and smoke off the eyes on a two-wheeler. || दोपहिया पर चश्मा या हेलमेट का शीशा आँखों को हवा और धुएँ से बचाता है। || ટૂ-વ્હીલર પર ચશ્માં કે હેલ્મેટનો કાચ આંખને પવન અને ધુમાડાથી બચાવે છે.
+- Plain lubricating drops are safe for most people. If you need them more than 4 times a day, ask your eye doctor about drops without preservative. || सादी चिकनाई वाली ड्रॉप ज़्यादातर लोगों के लिए सुरक्षित हैं। दिन में 4 से ज़्यादा बार ज़रूरत पड़े तो बिना प्रिज़र्वेटिव वाली ड्रॉप के बारे में आँखों के डॉक्टर से पूछें। || સાદાં ભીનાશ આપતાં ટીપાં મોટા ભાગના લોકો માટે સલામત છે. દિવસમાં 4થી વધુ વાર જરૂર પડે તો પ્રિઝર્વેટિવ વગરનાં ટીપાં વિશે આંખના ડૉક્ટરને પૂછો.
+= More: [[dry-eye-treatment.html|dry eye treatment]] and [[uttarayan-kite-festival-eye-safety.html|kite festival eye safety]]. || और पढ़ें: [[dry-eye-hindi.html|आँखों का सूखापन]] और [[uttarayan-kite-festival-eye-safety.html|पतंग उत्सव में आँखों की सुरक्षा]] (अंग्रेज़ी में)। || વધુ વાંચો: [[dryeyesgujarati.html|સૂકી આંખો]] અને [[uttarayangujarati.html|ઉત્તરાયણમાં આંખની સલામતી]].
+# drops | Eye drops in heat and rain || गर्मी और बारिश में आई ड्रॉप || ગરમી અને વરસાદમાં આંખનાં ટીપાં
+- Keep the bottle where its label says. Never leave it in a car or on a sunny window. || शीशी को लेबल पर लिखी जगह रखें। कार में या धूप वाली खिड़की पर कभी न छोड़ें। || શીશી લેબલ પર લખ્યા પ્રમાણે રાખો. કારમાં કે તડકાવાળી બારી પર ક્યારેય ન મૂકો.
+- Write the opening date on it. Most bottles should be thrown away 4 weeks after opening. || खोलने की तारीख़ शीशी पर लिखें। ज़्यादातर शीशियाँ खोलने के 4 हफ़्ते बाद फेंक देनी चाहिए। || ખોલ્યાની તારીખ શીશી પર લખો. મોટા ભાગની શીશી ખોલ્યાના 4 અઠવાડિયા પછી ફેંકી દેવી જોઈએ.
+- Glaucoma drops continue in every season, on fast days and on journeys too. || ग्लूकोमा (काला मोतिया) की ड्रॉप हर मौसम में जारी रखें, उपवास और सफ़र में भी। || ગ્લુકોમા (ઝામર)નાં ટીપાં દરેક ઋતુમાં ચાલુ રાખો, ઉપવાસ અને મુસાફરીમાં પણ.
+X Do not share drops, even within the family. || ड्रॉप साझा न करें, परिवार में भी नहीं। || ટીપાં એકબીજાનાં ન વાપરો, પરિવારમાં પણ નહીં.
+@src Conjunctivitis advice from AIIMS and All India Ophthalmological Society doctors, National Herald :: https://www.nationalheraldindia.com/national/amid-conjunctivitis-surge-doctors-warn-against-irrational-use-of-steroid-eye-drops
+@src Dengue and the eye, review article :: https://pmc.ncbi.nlm.nih.gov/articles/PMC3373088
+@src NCDC, India: air pollution health advisory :: https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/Enclosure-Air-Pollution-Health-Advisory-Oct-2023.pdf
+@src Sadbhaav clinic pages on conjunctivitis, dry eye and eye injury :: https://www.sadbhaavclinic.com/patientzone.html

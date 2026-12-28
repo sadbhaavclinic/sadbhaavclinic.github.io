@@ -1,0 +1,62 @@
+@slug summer-heat-health
+@season sum
+@title Staying Well in Indian Summer Heat and Loo
+@desc Drinks, timing, medicines, babies, elders and outdoor workers in an Indian summer, with a family checklist. In English, Hindi and Gujarati.
+@name Summer heat || गर्मी का मौसम || ઉનાળાની ગરમી
+@sub Water, shade and the right hours || पानी, छाया और सही समय || પાણી, છાંયડો અને સાચો સમય
+@short Loo, water, medicines, elders and babies || लू, पानी, दवाएँ, बुज़ुर्ग और बच्चे || લૂ, પાણી, દવા, વડીલો અને બાળકો
+@lead Heat harms slowly at first and then quickly. Drinking early, staying in the shade and keeping an eye on each other prevents most of it. || गर्मी पहले धीरे-धीरे और फिर तेज़ी से नुकसान करती है। समय पर पानी, छाया और एक-दूसरे का ध्यान रखने से ज़्यादातर परेशानी टल जाती है। || ગરમી પહેલાં ધીમે ધીમે અને પછી ઝડપથી નુકસાન કરે છે. સમયસર પાણી, છાંયડો અને એકબીજાનું ધ્યાન રાખવાથી મોટા ભાગની તકલીફ ટળે છે.
+# signs | When the heat becomes dangerous || गर्मी कब ख़तरनाक होती है || ગરમી ક્યારે જોખમી બને છે
+AH This is heat stroke. Call [[tel:112|112]] or [[tel:108|108]] and start cooling the body || यह लू लगना है। [[tel:112|112]] या [[tel:108|108]] पर कॉल करें और शरीर ठंडा करना शुरू करें || આ લૂ લાગવી છે. [[tel:112|112]] કે [[tel:108|108]] પર ફોન કરો અને શરીર ઠંડું કરવાનું શરૂ કરો
+A Confused, talking nonsense, fainting or having a fit in the heat || गर्मी में भ्रम, बहकी बातें, बेहोशी या दौरा || ગરમીમાં મૂંઝવણ, અસંબદ્ધ વાતો, બેભાન થવું કે ખેંચ
+A Very hot body, with dry skin or still sweating || बहुत गर्म शरीर, त्वचा सूखी हो या पसीने वाली || ખૂબ ગરમ શરીર, ચામડી સૂકી હોય કે પરસેવાવાળી
+A A baby who is limp, very sleepy or not feeding || बच्चा ढीला, बहुत सुस्त हो या दूध न पिए || બાળક ઢીલું, ખૂબ ઘેનમાં હોય કે દૂધ ન પીએ
+= Follow the steps on [[first-aid-heat-stroke-loo.html|heat stroke first aid]] while help comes. || मदद आने तक [[first-aid-heat-stroke-loo.html|लू लगने पर प्राथमिक उपचार]] के कदम अपनाएँ। || મદદ આવે ત્યાં સુધી [[first-aid-heat-stroke-loo.html|લૂ લાગે ત્યારે પ્રાથમિક સારવાર]]નાં પગલાં ભરો.
+= Headache, dizziness, cramps, nausea or heavy sweating are earlier warnings. Rest in a cool place and sip fluids. See a doctor if you are not better in 30 minutes. || सिरदर्द, चक्कर, ऐंठन, मतली या बहुत पसीना इससे पहले की चेतावनी हैं। ठंडी जगह आराम करें और घूँट-घूँट तरल पिएँ। 30 मिनट में आराम न हो तो डॉक्टर को दिखाएँ। || માથાનો દુખાવો, ચક્કર, ગોટલા ચડવા, ઊબકા કે ખૂબ પરસેવો એ પહેલાંની ચેતવણી છે. ઠંડી જગ્યાએ આરામ કરો અને ઘૂંટડે ઘૂંટડે પ્રવાહી પીઓ. 30 મિનિટમાં સારું ન લાગે તો ડૉક્ટરને બતાવો.
+# drink | What to drink, and how much || क्या पिएँ और कितना || શું પીવું અને કેટલું
+- Drink before you feel thirsty. In outdoor work, take about a cup every 20 minutes. || प्यास लगने से पहले पिएँ। बाहर काम करते समय हर 20 मिनट में लगभग एक कप लें। || તરસ લાગે તે પહેલાં પીઓ. બહાર કામ કરતી વખતે દર 20 મિનિટે આશરે એક કપ લો.
+- Good choices: plain water, chaas, lemon water, thin lassi. Take ORS when you sweat a lot. Take less tea and coffee. || अच्छे विकल्प: सादा पानी, छाछ, नींबू पानी, पतली लस्सी। बहुत पसीना आए तो ORS लें। चाय-कॉफ़ी कम लें। || સારા વિકલ્પ: સાદું પાણી, છાશ, લીંબુ પાણી, પાતળી લસ્સી. ખૂબ પરસેવો થાય ત્યારે ORS લો. ચા-કૉફી ઓછી લો.
+- Look at your urine. Pale yellow is fine. Dark yellow means drink more. || पेशाब का रंग देखें। हल्का पीला ठीक है। गहरा पीला हो तो और पिएँ। || પેશાબનો રંગ જુઓ. આછો પીળો બરાબર છે. ઘેરો પીળો હોય તો વધુ પીઓ.
+X Do not count cold drinks, packet juice or alcohol as water. || कोल्ड ड्रिंक, पैकेट के जूस या शराब को पानी न समझें। || ઠંડાં પીણાં, પૅકેટના રસ કે દારૂને પાણી ન ગણો.
++ **Heart failure, kidney disease or a fluid limit?** Ask your doctor how much to drink in summer. With high blood pressure, choose plain water and unsalted chaas on ordinary days. || **दिल की कमज़ोरी, किडनी की बीमारी या पानी की सीमा तय है?** गर्मी में कितना पिएँ, यह डॉक्टर से पूछें। ब्लड प्रेशर ज़्यादा रहता हो तो आम दिनों में सादा पानी और बिना नमक की छाछ लें। || **હૃદયની નબળાઈ, કિડનીની બીમારી કે પાણીની મર્યાદા છે?** ઉનાળામાં કેટલું પીવું તે ડૉક્ટરને પૂછો. બ્લડ પ્રેશર ઊંચું રહેતું હોય તો સામાન્ય દિવસોમાં સાદું પાણી અને મીઠા વગરની છાશ લો.
+# day | Plan the day around the sun || धूप देखकर दिन तय करें || તડકો જોઈને દિવસ ગોઠવો
+- From 12 to 3 stay indoors or in the shade. Do shopping, exercise and farm work early or in the evening. || 12 से 3 बजे तक घर में या छाया में रहें। ख़रीदारी, व्यायाम और खेत का काम सुबह या शाम करें। || 12થી 3 સુધી ઘરમાં કે છાંયડામાં રહો. ખરીદી, કસરત અને ખેતરનું કામ સવારે કે સાંજે કરો.
+- Wear loose, light cotton. Cover the head with a cap, dupatta or umbrella. || ढीले, हल्के सूती कपड़े पहनें। सिर को टोपी, दुपट्टे या छाते से ढकें। || ઢીલાં, હળવાં સુતરાઉ કપડાં પહેરો. માથું ટોપી, દુપટ્ટા કે છત્રીથી ઢાંકો.
+- Close curtains on the sunny side by day. Open the windows at night. || दिन में धूप वाली तरफ़ के पर्दे बंद रखें। रात में खिड़कियाँ खोलें। || દિવસે તડકાવાળી બાજુના પડદા બંધ રાખો. રાતે બારીઓ ખોલો.
+- When the room itself is above 40°C, a fan alone can heat the body. Wet the skin, take a cool bath or go to a cooler place. || कमरा ही 40°C से ज़्यादा गर्म हो तो अकेला पंखा शरीर को और गर्म कर सकता है। त्वचा गीली करें, ठंडे पानी से नहाएँ या किसी ठंडी जगह जाएँ। || ઓરડો જ 40°Cથી વધુ ગરમ હોય ત્યારે એકલો પંખો શરીરને વધુ ગરમ કરી શકે છે. ચામડી ભીની કરો, ઠંડા પાણીથી નહાવો કે ઠંડી જગ્યાએ જાઓ.
+X Never leave a child, an elder or a pet in a parked car, even for a minute. || बच्चे, बुज़ुर्ग या पालतू को खड़ी कार में एक मिनट भी न छोड़ें। || બાળક, વડીલ કે પાલતુને ઊભેલી કારમાં એક મિનિટ પણ ન છોડો.
+# people | Those who need extra care || जिनका ज़्यादा ध्यान रखें || જેમનું વધુ ધ્યાન રાખવું
+## Babies and children || शिशु और बच्चे || શિશુ અને બાળકો
+- Under 6 months, give only breast milk, more often. Extra water is not needed. || 6 महीने से छोटे बच्चे को सिर्फ़ माँ का दूध दें, ज़्यादा बार। अलग से पानी की ज़रूरत नहीं। || 6 મહિનાથી નાના બાળકને ફક્ત માતાનું દૂધ આપો, વધુ વાર. અલગથી પાણીની જરૂર નથી.
+- Older children forget to drink while playing. Call them for water every half hour. || बड़े बच्चे खेल में पानी पीना भूल जाते हैं। हर आधे घंटे में पानी के लिए बुलाएँ। || મોટાં બાળકો રમતમાં પાણી પીવાનું ભૂલી જાય છે. દર અડધા કલાકે પાણી માટે બોલાવો.
+- Stay within arm's reach near a pool, canal or tank. See [[first-aid-drowning.html|drowning first aid]]. || पूल, नहर या टंकी के पास बच्चे से हाथ भर की दूरी पर रहें। देखें: [[first-aid-drowning.html|डूबने पर प्राथमिक उपचार]]। || સ્વિમિંગ પૂલ, નહેર કે ટાંકી પાસે બાળકથી હાથવેંત દૂર જ રહો. જુઓ: [[first-aid-drowning.html|ડૂબવા પર પ્રાથમિક સારવાર]].
+## Elders || बुज़ुर्ग || વડીલો
+- Thirst becomes weaker with age. Keep a filled bottle in sight and fix times to drink. || उम्र के साथ प्यास कम लगती है। भरी बोतल सामने रखें और पीने के समय तय करें। || ઉંમર સાથે તરસ ઓછી લાગે છે. ભરેલી બોટલ નજર સામે રાખો અને પીવાના સમય નક્કી કરો.
+- Visit or ring elders who live alone every day. || अकेले रहने वाले बुज़ुर्गों से रोज़ मिलें या फ़ोन करें। || એકલાં રહેતાં વડીલોને રોજ મળો કે ફોન કરો.
+## Outdoor workers || बाहर काम करने वाले || બહાર કામ કરનારા
+- A new worker's body needs 10 to 15 days to get used to heat. Begin with short hours and add slowly. || नए काम करने वाले के शरीर को गर्मी की आदत पड़ने में 10 से 15 दिन लगते हैं। कम घंटों से शुरू करें और धीरे-धीरे बढ़ाएँ। || નવા કામદારના શરીરને ગરમીની ટેવ પડતાં 10થી 15 દિવસ લાગે છે. ઓછા કલાકથી શરૂ કરો અને ધીમે ધીમે વધારો.
+- Rest in the shade for at least 5 minutes every hour. || हर घंटे कम से कम 5 मिनट छाया में आराम करें। || દર કલાકે ઓછામાં ઓછી 5 મિનિટ છાંયડામાં આરામ કરો.
+# meds | Medicines in hot weather || गर्मी में दवाएँ || ગરમીમાં દવાઓ
+- Water tablets, blood pressure and diabetes medicines can act more strongly when the body is dry. If you feel dizzy or weak, check your pressure and sugar and call your doctor. || पेशाब बढ़ाने वाली, ब्लड प्रेशर और डायबिटीज़ की दवाएँ शरीर में पानी कम होने पर ज़्यादा असर कर सकती हैं। चक्कर या कमज़ोरी लगे तो प्रेशर और शुगर जाँचें और डॉक्टर को फ़ोन करें। || પેશાબ વધારતી, બ્લડ પ્રેશર અને ડાયાબિટીસની દવાઓ શરીરમાં પાણી ઘટે ત્યારે વધુ અસર કરી શકે છે. ચક્કર કે નબળાઈ લાગે તો પ્રેશર અને સુગર માપો અને ડૉક્ટરને ફોન કરો.
+X Do not stop a medicine on your own because of the heat. || गर्मी की वजह से कोई दवा अपने आप बंद न करें। || ગરમીને કારણે કોઈ દવા જાતે બંધ ન કરો.
+- Keep medicines and eye drops out of parked cars and sunlight. Insulin needs the cool place written on its box. On a journey use a cool bag, but do not let insulin touch the ice. || दवाएँ और आई ड्रॉप खड़ी कार और धूप में न रखें। इंसुलिन को डिब्बे पर लिखी ठंडक में रखें। सफ़र में ठंडा बैग लें, पर इंसुलिन बर्फ़ को न छुए। || દવા અને આંખનાં ટીપાં ઊભેલી કાર કે તડકામાં ન રાખો. ઇન્સ્યુલિન ડબ્બા પર લખેલી ઠંડકમાં રાખો. મુસાફરીમાં ઠંડી બૅગ લો, પણ ઇન્સ્યુલિન બરફને અડવું ન જોઈએ.
+- With diabetes, wear chappals on hot floors and check your feet every night. || डायबिटीज़ हो तो गर्म फ़र्श पर चप्पल पहनें और रोज़ रात पैर देखें। || ડાયાબિટીસ હોય તો ગરમ ફર્શ પર ચંપલ પહેરો અને રોજ રાતે પગ જુઓ.
+# food | Food and skin || खाना और त्वचा || ખોરાક અને ચામડી
+- Cooked food spoils quickly now. Put it in the fridge within 2 hours, and sooner on very hot days. || पका खाना अब जल्दी ख़राब होता है। 2 घंटे के अंदर फ़्रिज में रखें, बहुत गर्म दिनों में और जल्दी। || રાંધેલું જમવાનું હવે જલદી બગડે છે. 2 કલાકમાં ફ્રિજમાં મૂકો, ખૂબ ગરમ દિવસે વધુ વહેલું.
+- For prickly heat, keep the skin cool and dry in loose cotton. If there is pus, pain or fever, see a doctor. || घमौरियों में त्वचा ठंडी और सूखी रखें, ढीले सूती कपड़े पहनें। मवाद, दर्द या बुखार हो तो डॉक्टर को दिखाएँ। || અળાઈમાં ચામડી ઠંડી અને સૂકી રાખો, ઢીલાં સુતરાઉ કપડાં પહેરો. પરુ, દુખાવો કે તાવ હોય તો ડૉક્ટરને બતાવો.
+- Loose motions are common in summer too. See [[stomach-infections-safe-water.html|stomach infections and safe water]]. || गर्मी में भी दस्त आम हैं। देखें: [[stomach-infections-safe-water.html|पेट के संक्रमण और साफ़ पानी]]। || ઉનાળામાં પણ ઝાડા સામાન્ય છે. જુઓ: [[stomach-infections-safe-water.html|પેટના ચેપ અને ચોખ્ખું પાણી]].
+# list | Summer checklist for the family || परिवार के लिए गर्मी की सूची || પરિવાર માટે ઉનાળાની યાદી
+= Tick what is done. Your ticks stay on this phone or computer. || जो हो गया उस पर निशान लगाएँ। निशान इसी फ़ोन या कंप्यूटर पर रहते हैं। || જે થઈ ગયું તેના પર નિશાન કરો. નિશાન આ જ ફોન કે કમ્પ્યૂટરમાં રહે છે.
+[ Cooler, tank and matka scrubbed || कूलर, टंकी और मटका रगड़कर धोए || કૂલર, ટાંકી અને માટલું ઘસીને ધોયાં
+[ ORS packets at home || घर में ORS के पैकेट || ઘરમાં ORSનાં પૅકેટ
+[ A water bottle for each person || हर व्यक्ति के लिए पानी की बोतल || દરેક વ્યક્તિ માટે પાણીની બોટલ
+[ Cap, umbrella and sunglasses near the door || दरवाज़े के पास टोपी, छाता और धूप का चश्मा || દરવાજા પાસે ટોપી, છત્રી અને ગોગલ્સ
+[ Doctor asked about blood pressure, water and diabetes tablets in the heat || गर्मी में ब्लड प्रेशर, पेशाब और डायबिटीज़ की गोलियों के बारे में डॉक्टर से पूछा || ગરમીમાં બ્લડ પ્રેશર, પેશાબ અને ડાયાબિટીસની ગોળી વિશે ડૉક્ટરને પૂછ્યું
+[ One person chosen to ring grandparents daily || दादा-दादी को रोज़ फ़ोन कौन करेगा, यह तय || દાદા-દાદીને રોજ ફોન કોણ કરશે તે નક્કી
+[ Water kept out for birds, changed daily || पक्षियों के लिए पानी रखा, रोज़ बदला || પક્ષીઓ માટે પાણી મૂક્યું, રોજ બદલ્યું
+@w print
+@src NCDC, India: public health advisory on extreme heat :: https://ncdc.mohfw.gov.in/uploads/pdf/5.%20Public%20Health%20Advisory_Extreme%20HeatHeatwave.pdf
+@src NCDC, India: It's hot outside, advice for the public :: https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/4-Its-hot-out-side.pdf
+@src World Health Organization: heat and health :: https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health
+@src UK medicines regulator (MHRA): heat and your medicines :: https://www.gov.uk/government/news/dont-let-this-heatwave-affect-your-medicines-three-important-tips-from-the-mhra
+@src US Centers for Disease Control and Prevention: diabetes in the heat :: https://cdc.gov/diabetes/articles/managing-diabetes-in-the-heat.html

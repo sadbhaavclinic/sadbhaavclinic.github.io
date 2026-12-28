@@ -205,7 +205,7 @@ def page():
     for a, v in (('name="description"', DESC), ('property="og:description"', DESC), ('name="twitter:description"', DESC), ('property="og:title"', TITLE), ('name="twitter:title"', TITLE)):
         h, n = re.subn(r'<meta %s content="[^"]*">' % a, lambda m: '<meta %s content="%s">' % (a, html.escape(v)), h, count=1); assert n, a
     h = h.replace(URL + "images/child-eye-test-age-guide.jpg", URL + "images/family-eye-health-card.jpg").replace(URL + "child-eye-test-age-guide.html", URL + SLUG)
-    c = '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228">'; assert c in h
+    c = '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228b">'; assert c in h
     early = ("<script>(function(d){var l;try{l=(location.search.match(/[?&]lang=(en|hi|gu)/)||[])[1]||localStorage.getItem('sg-lang')}catch(x){}"
              "if(l==='hi'||l==='gu'){d.setAttribute('data-sl',l);d.lang=l}})(document.documentElement)</script>\n")
     h = h.replace(c, c + '\n    <link rel="stylesheet" href="css/family-eyes.css?v=%s">\n    %s' % (VER, early))

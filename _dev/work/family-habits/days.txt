@@ -1,0 +1,143 @@
+# The 21 challenges and the spare ones. Format in README.txt. Never change the order: ticks are saved by position.
+WEEK Week 1: sit together || पहला हफ़्ता: साथ बैठें || પહેલું અઠવાડિયું: સાથે બેસો
+D mobile-screen-button | Dinner without phones || फ़ोन के बिना रात का खाना || ફોન વગર રાતનું જમવાનું
+do Before dinner, everyone puts the phone in one basket, parents first. Switch the TV off too. The phones come out when the last person has finished eating. || खाने से पहले सब अपना फ़ोन एक टोकरी में रखें, सबसे पहले माता-पिता। टीवी भी बंद करें। जब आख़िरी व्यक्ति खा ले, तभी फ़ोन निकालें। || જમતાં પહેલાં બધાં પોતાનો ફોન એક ટોપલીમાં મૂકો, સૌથી પહેલાં માતા-પિતા. ટીવી પણ બંધ કરો. છેલ્લી વ્યક્તિ જમી લે, પછી જ ફોન લો.
+kid Let the youngest child carry the basket round. || टोकरी घुमाने का काम सबसे छोटे बच्चे को दें। || ટોપલી ફેરવવાનું કામ સૌથી નાના બાળકને આપો.
+eld Keep one phone's ringer on if a relative may need to call for help. || किसी रिश्तेदार को मदद के लिए फ़ोन करना पड़ सकता हो, तो एक फ़ोन की घंटी चालू रखें। || કોઈ સગાને મદદ માટે ફોન કરવો પડે એમ હોય, તો એક ફોનની રિંગ ચાલુ રાખો.
+why You eat more slowly, notice when you are full, and hear about each other's day. || खाना आराम से होता है, पेट भरने का पता चलता है, और एक-दूसरे के दिन की बात सुनने को मिलती है। || જમવાનું નિરાંતે થાય છે, પેટ ભરાયાની ખબર પડે છે, અને એકબીજાના દિવસની વાત સાંભળવા મળે છે.
+D person-walking | A 15-minute walk together || साथ में 15 मिनट की सैर || સાથે 15 મિનિટ ચાલવું
+do Walk together after a meal, in the lane, the society or on the terrace. Go at the pace of the slowest person. You should be able to talk while walking. || खाने के बाद गली, सोसायटी या छत पर साथ टहलें। सबसे धीरे चलने वाले की चाल से चलें। चलते हुए बात कर सकें, इतनी ही गति रखें। || જમ્યા પછી શેરી, સોસાયટી કે અગાસીમાં સાથે ચાલો. સૌથી ધીમે ચાલનારની ઝડપે ચાલો. ચાલતાં ચાલતાં વાત કરી શકો, એટલી જ ઝડપ રાખો.
+kid Count dogs, red cars or trees on the way. || रास्ते में कुत्ते, लाल गाड़ियाँ या पेड़ गिनें। || રસ્તામાં કૂતરાં, લાલ ગાડીઓ કે ઝાડ ગણો.
+eld Wear shoes that grip and use your stick. Walking inside the house counts too. || न फिसलने वाले जूते पहनें और छड़ी साथ रखें। घर के अंदर टहलना भी गिना जाएगा। || લપસે નહીં એવાં પગરખાં પહેરો અને લાકડી સાથે રાખો. ઘરની અંદર ચાલવું પણ ગણાશે.
+why A walk after eating helps to keep blood sugar steadier, and it is the easiest exercise to repeat. || खाने के बाद टहलने से ब्लड शुगर ज़्यादा उछलने से बचती है, और यह रोज़ दोहराने के लिए सबसे आसान कसरत है। || જમ્યા પછી ચાલવાથી બ્લડ સુગર બહુ વધતી અટકે છે, અને રોજ કરવા માટે આ સૌથી સહેલી કસરત છે.
+ask heart insulin foot
+link home-exercise.html :: More home exercise || घर की और कसरत || ઘરે કરવાની વધુ કસરત
+D glass-water | Water in place of cold drinks || कोल्ड ड्रिंक की जगह पानी || ઠંડા પીણાને બદલે પાણી
+do No cold drinks, packet juice or sweet sherbet today. Drink plain water, or plain chaas with little or no salt. Fill a bottle for each person in the morning. || आज कोल्ड ड्रिंक, पैकेट वाला जूस या मीठा शरबत नहीं। सादा पानी पिएँ, या बिना नमक या बहुत कम नमक की सादी छाछ। सुबह हर व्यक्ति की बोतल भर दें। || આજે ઠંડાં પીણાં, પેકેટનું જ્યૂસ કે ગળ્યું શરબત નહીં. સાદું પાણી પીઓ, અથવા મીઠા વગરની કે બહુ ઓછા મીઠાવાળી સાદી છાશ. સવારે દરેક વ્યક્તિની બોટલ ભરી દો.
+kid Babies under six months need only breast milk or formula, not water. || छह महीने से छोटे शिशु को सिर्फ़ माँ का दूध या फ़ॉर्मूला दूध दें, पानी नहीं। || છ મહિનાથી નાના શિશુને ફક્ત માતાનું દૂધ કે ફોર્મ્યુલા દૂધ આપો, પાણી નહીં.
+eld Thirst gets weaker with age. Take a few sips with every meal and medicine. || उम्र के साथ प्यास कम लगती है। हर भोजन और दवा के साथ कुछ घूँट पानी लें। || ઉંમર સાથે તરસ ઓછી લાગે છે. દરેક ભોજન અને દવા સાથે થોડા ઘૂંટડા પાણી પીઓ.
+why One 300 ml bottle of cola has about 30 g of sugar, more than half of an adult's upper limit for the whole day. || 300 मिली कोला की एक बोतल में लगभग 30 ग्राम चीनी होती है। यह वयस्क की पूरे दिन की ऊपरी सीमा के आधे से ज़्यादा है। || 300 મિલી કોલાની એક બોટલમાં આશરે 30 ગ્રામ ખાંડ હોય છે. આ પુખ્ત વ્યક્તિની આખા દિવસની ઉપલી મર્યાદાના અડધાથી વધુ છે.
+ask fluid
+D carrot | One more vegetable || एक सब्ज़ी ज़्यादा || એક શાક વધારે
+do Add one vegetable to lunch or dinner that would not have been there: kachumber, a second shaak, or vegetables in the dal. || दोपहर या रात के खाने में एक सब्ज़ी और जोड़ें, जो आज न बनने वाली थी: कचूमर, दूसरी सब्ज़ी, या दाल में सब्ज़ियाँ। || બપોરે કે રાત્રે એક શાક વધારે ઉમેરો, જે આજે બનવાનું ન હતું: કચુંબર, બીજું શાક, કે દાળમાં શાક.
+kid Let the child choose the vegetable at the shop and wash it. One bite is enough to try. || बच्चा दुकान पर सब्ज़ी चुने और धोए। चखने के लिए एक कौर काफ़ी है। || બાળક દુકાને શાક પસંદ કરે અને ધુએ. ચાખવા માટે એક કોળિયો પૂરતો છે.
+eld If chewing is hard, grate it or cook it soft. || चबाने में दिक़्क़त हो तो कद्दूकस करें या नरम पकाएँ। || ચાવવામાં તકલીફ હોય તો છીણી લો અથવા પોચું રાંધો.
+why Everyone above ten years needs at least 400 g of vegetables and fruit a day, about five fistfuls. || दस साल से बड़े हर व्यक्ति को दिन में कम से कम 400 ग्राम सब्ज़ी और फल चाहिए, यानी लगभग पाँच मुट्ठी। || દસ વર્ષથી મોટી દરેક વ્યક્તિને દિવસમાં ઓછામાં ઓછાં 400 ગ્રામ શાક અને ફળ જોઈએ, એટલે આશરે પાંચ મુઠ્ઠી.
+ask kidney warfarin
+link healthy-indian-kitchen.html#thali :: Make your thali || अपनी थाली बनाएँ || તમારી થાળી બનાવો
+D tooth | Brush together at bedtime || सोने से पहले साथ में ब्रश || સૂતાં પહેલાં સાથે બ્રશ
+do Everyone brushes for two minutes at the same time, with fluoride toothpaste. Spit out the paste, and do not rinse with a lot of water. Nothing but water after that. || सब एक साथ दो मिनट ब्रश करें, फ़्लोराइड वाले टूथपेस्ट से। पेस्ट थूक दें, और बहुत पानी से कुल्ला न करें। उसके बाद पानी के सिवा कुछ न लें। || બધાં સાથે બે મિનિટ બ્રશ કરો, ફ્લોરાઇડવાળી ટૂથપેસ્ટથી. પેસ્ટ થૂંકી નાખો, અને બહુ પાણીથી કોગળા ન કરો. ત્યાર પછી પાણી સિવાય કંઈ ન લો.
+kid Under 3 years, use a smear of paste as small as a grain of rice. From 3 to 6 years, a pea. An adult helps until about 8 years. || 3 साल से छोटे बच्चे के लिए चावल के दाने जितना पेस्ट लें। 3 से 6 साल में मटर के दाने जितना। लगभग 8 साल तक बड़े मदद करें। || 3 વર્ષથી નાના બાળક માટે ચોખાના દાણા જેટલી પેસ્ટ લો. 3થી 6 વર્ષમાં વટાણાના દાણા જેટલી. આશરે 8 વર્ષ સુધી મોટાં મદદ કરો.
+eld Take dentures out at night, clean them, and keep them in water. || नकली दाँत रात को निकालें, साफ़ करें और पानी में रखें। || ચોકઠું રાત્રે કાઢો, સાફ કરો અને પાણીમાં રાખો.
+why Saliva drops while you sleep, so food left on the teeth does more harm at night. || नींद में लार कम बनती है, इसलिए दाँतों पर लगा खाना रात में ज़्यादा नुक़सान करता है। || ઊંઘમાં લાળ ઓછી બને છે, એટલે દાંત પર રહેલો ખોરાક રાત્રે વધુ નુકસાન કરે છે.
+D mug-hot | Half the sugar || आधी चीनी || અડધી ખાંડ
+do Put half the usual sugar in tea, coffee and milk. No sweets, biscuits or sweet drinks today. Jaggery and honey count as sugar too. || चाय, कॉफ़ी और दूध में रोज़ से आधी चीनी डालें। आज मिठाई, बिस्कुट और मीठे पेय नहीं। गुड़ और शहद भी चीनी में ही गिनें। || ચા, કૉફી અને દૂધમાં રોજ કરતાં અડધી ખાંડ નાખો. આજે મીઠાઈ, બિસ્કિટ અને ગળ્યાં પીણાં નહીં. ગોળ અને મધ પણ ખાંડમાં જ ગણો.
+kid Under 2 years, add no sugar at all. Never give honey before the first birthday. || 2 साल से छोटे बच्चे के खाने में चीनी बिल्कुल न मिलाएँ। पहले जन्मदिन से पहले शहद कभी न दें। || 2 વર્ષથી નાના બાળકના ખોરાકમાં ખાંડ બિલકુલ ન ઉમેરો. પહેલા જન્મદિવસ પહેલાં મધ ક્યારેય ન આપો.
+eld If the tea tastes flat, add ginger, cardamom or tulsi. || चाय फीकी लगे तो अदरक, इलायची या तुलसी डालें। || ચા ફિક્કી લાગે તો આદુ, એલચી કે તુલસી નાખો.
+why Less sugar is good for teeth, weight and blood sugar. The tongue gets used to it within a few weeks. || कम चीनी दाँत, वज़न और ब्लड शुगर, तीनों के लिए अच्छी है। कुछ हफ़्तों में जीभ को आदत हो जाती है। || ઓછી ખાંડ દાંત, વજન અને બ્લડ સુગર, ત્રણેય માટે સારી છે. થોડાં અઠવાડિયાંમાં જીભ ટેવાઈ જાય છે.
+ask lowsugar
+D comments | A story from an elder || बड़ों से एक कहानी || વડીલ પાસેથી એક વાત
+do Sit together for 15 minutes. One elder tells a true story from childhood, and each child asks one question. No elder at home? Call one. || 15 मिनट साथ बैठें। घर के एक बुज़ुर्ग अपने बचपन की सच्ची बात सुनाएँ और हर बच्चा एक सवाल पूछे। घर में बुज़ुर्ग न हों तो किसी को फ़ोन करें। || 15 મિનિટ સાથે બેસો. ઘરના એક વડીલ પોતાના બાળપણની સાચી વાત કહે અને દરેક બાળક એક પ્રશ્ન પૂછે. ઘરમાં વડીલ ન હોય તો કોઈને ફોન કરો.
+kid Draw a picture of the story and put it on the fridge. || कहानी का चित्र बनाएँ और फ्रिज पर लगाएँ। || વાતનું ચિત્ર દોરો અને ફ્રિજ પર લગાવો.
+eld If hearing is hard, sit close, face the person and switch off the fan or TV. || सुनने में दिक़्क़त हो तो पास बैठें, चेहरा सामने रखें और पंखा या टीवी बंद करें। || સાંભળવામાં તકલીફ હોય તો પાસે બેસો, ચહેરો સામે રાખો અને પંખો કે ટીવી બંધ કરો.
+why Children learn who they come from, and elders feel needed. || बच्चे अपनी जड़ों को जानते हैं, और बुज़ुर्गों को अपनापन मिलता है। || બાળકો પોતાનાં મૂળ જાણે છે, અને વડીલોને પોતાપણું લાગે છે.
+link elders-corner.html :: Elders' Corner || बुज़ुर्गों का कोना || વડીલોનો વિભાગ
+WEEK Week 2: move, rest and look far || दूसरा हफ़्ता: चलें, आराम करें, दूर देखें || બીજું અઠવાડિયું: ચાલો, આરામ કરો, દૂર જુઓ
+D sun | Play in daylight || दिन की रोशनी में खेलें || દિવસના અજવાળામાં રમો
+do Spend at least 30 minutes outside in daylight together: cricket, skipping, badminton or just the garden. In hot months go early in the morning or near sunset. || दिन की रोशनी में कम से कम 30 मिनट साथ बाहर रहें: क्रिकेट, रस्सी कूदना, बैडमिंटन या बस बगीचा। गर्मी में सुबह जल्दी या सूरज ढलते समय जाएँ। || દિવસના અજવાળામાં ઓછામાં ઓછી 30 મિનિટ સાથે બહાર રહો: ક્રિકેટ, દોરડાં કૂદવાં, બેડમિન્ટન કે ફક્ત બગીચો. ગરમીમાં વહેલી સવારે કે સૂર્યાસ્ત નજીક જાઓ.
+kid Children do best with about two hours outdoors a day, school play included. || बच्चों के लिए दिन में लगभग दो घंटे बाहर रहना अच्छा है, स्कूल का खेल भी इसमें गिनें। || બાળકો માટે દિવસમાં આશરે બે કલાક બહાર રહેવું સારું છે, શાળાની રમત પણ એમાં ગણો.
+eld Sit in the shade and be the umpire. Wear a cap, and never look at the sun. || छाया में बैठें और अंपायर बनें। टोपी पहनें, और सूरज की ओर कभी न देखें। || છાયામાં બેસો અને અમ્પાયર બનો. ટોપી પહેરો, અને સૂરજ સામે ક્યારેય ન જુઓ.
+why More time outdoors lowers a child's chance of becoming short-sighted. || बाहर ज़्यादा समय बिताने से बच्चे को दूर का कम दिखने (माइनस नंबर) की संभावना घटती है। || બહાર વધુ સમય રહેવાથી બાળકને દૂરનું ઓછું દેખાવાની (માઇનસ નંબરની) શક્યતા ઘટે છે.
+ask heart
+link child-eye-test-age-guide.html :: When a child needs an eye test (in English) || बच्चे की आँखों की जाँच कब कराएँ (अंग्रेज़ी में) || બાળકની આંખ ક્યારે તપાસાવવી (અંગ્રેજીમાં)
+D eye | Look far, blink often || दूर देखें, पलकें झपकाएँ || દૂર જુઓ, પાંપણ પટપટાવો
+do While reading or using a screen, stop every 20 minutes. Look at something about 20 feet away for 20 seconds and blink slowly. Whoever remembers first calls out "Far!" || पढ़ते या स्क्रीन देखते समय हर 20 मिनट में रुकें। लगभग 20 फ़ुट दूर किसी चीज़ को 20 सेकंड देखें और धीरे-धीरे पलकें झपकाएँ। जिसे पहले याद आए, वह बोले "दूर!" || વાંચતી કે સ્ક્રીન જોતી વખતે દર 20 મિનિટે અટકો. આશરે 20 ફૂટ દૂરની વસ્તુને 20 સેકન્ડ જુઓ અને ધીમે ધીમે પાંપણ પટપટાવો. જેને પહેલાં યાદ આવે તે બોલે "દૂર!"
+kid Hold books and phones an elbow's length away. || किताब और फ़ोन कोहनी जितनी दूरी पर रखें। || પુસ્તક અને ફોન કોણી જેટલા અંતરે રાખો.
+eld Read in good light, with the lamp behind your shoulder. || अच्छी रोशनी में पढ़ें, लैंप कंधे के पीछे रखें। || સારા પ્રકાશમાં વાંચો, લેમ્પ ખભા પાછળ રાખો.
+why We blink less at screens, and that makes eyes tired and dry. If blur, pain or redness stays, have the eyes checked. || स्क्रीन देखते हुए पलकें कम झपकती हैं, इससे आँखें थकती और सूखती हैं। धुंधलापन, दर्द या लाली बनी रहे तो आँखों की जाँच कराएँ। || સ્ક્રીન જોતી વખતે પાંપણ ઓછી પટપટે છે, એટલે આંખો થાકે અને સુકાય છે. ઝાંખપ, દુખાવો કે લાલાશ ચાલુ રહે તો આંખો તપાસાવો.
+link family-eye-health.html :: Eye checks for every age || हर उम्र में आँखों की जाँच || દરેક ઉંમરે આંખની તપાસ
+D bowl-food | A low-salt day || कम नमक का दिन || ઓછા મીઠાનો દિવસ
+do Keep pickle, papad, farsan and the salt pot off the table. Cook with a little less salt, and add lemon, roasted cumin and coriander for taste. || अचार, पापड़, नमकीन और नमकदानी मेज़ पर न रखें। पकाते समय नमक थोड़ा कम डालें, और स्वाद के लिए नींबू, भुना जीरा और धनिया डालें। || અથાણું, પાપડ, ફરસાણ અને મીઠાની ડબ્બી ટેબલ પર ન રાખો. રાંધતી વખતે મીઠું થોડું ઓછું નાખો, અને સ્વાદ માટે લીંબુ, શેકેલું જીરું અને કોથમીર નાખો.
+kid Ask the child to find the word "sodium" on three packets. || बच्चे से कहें कि तीन पैकेटों पर "sodium" (सोडियम) शब्द ढूँढे। || બાળકને કહો કે ત્રણ પેકેટ પર "sodium" (સોડિયમ) શબ્દ શોધે.
+eld Sendha salt and black salt raise blood pressure too. || सेंधा नमक और काला नमक भी ब्लड प्रेशर बढ़ाते हैं। || સિંધવ અને સંચળ પણ બ્લડ પ્રેશર વધારે છે.
+why Adults should stay under 5 g of salt a day, just under one level teaspoon. Less salt helps to lower blood pressure. || वयस्कों को दिन में 5 ग्राम से कम नमक लेना चाहिए, यानी एक समतल छोटी चम्मच से थोड़ा कम। कम नमक से ब्लड प्रेशर घटाने में मदद मिलती है। || પુખ્ત વ્યક્તિએ દિવસમાં 5 ગ્રામથી ઓછું મીઠું લેવું જોઈએ, એટલે એક સપાટ નાની ચમચીથી થોડું ઓછું. ઓછા મીઠાથી બ્લડ પ્રેશર ઘટાડવામાં મદદ મળે છે.
+ask saltsub
+link kitchen-blood-pressure-low-salt.html :: Where salt hides || नमक कहाँ छिपा है || મીઠું ક્યાં છુપાયું છે
+D chair | Stand up every half hour || हर आधे घंटे में उठें || દર અડધા કલાકે ઊભા થાઓ
+do Set a bell for every 30 minutes of sitting. When it rings, everyone stands, stretches the arms up and walks round the room for two minutes. || बैठने के हर 30 मिनट पर घंटी लगाएँ। बजते ही सब उठें, बाँहें ऊपर तानें और दो मिनट कमरे में टहलें। || બેસવાની દર 30 મિનિટે ઘંટડી ગોઠવો. વાગે એટલે બધાં ઊભાં થાઓ, હાથ ઊંચા ખેંચો અને બે મિનિટ ઓરડામાં ચાલો.
+kid Do homework standing at the kitchen platform for a while. || थोड़ी देर रसोई के प्लेटफ़ॉर्म पर खड़े होकर होमवर्क करें। || થોડી વાર રસોડાના પ્લેટફોર્મ પાસે ઊભા રહીને હોમવર્ક કરો.
+eld Hold a firm chair back when you stand up, and wait a moment before walking. || उठते समय मज़बूत कुर्सी की पीठ पकड़ें, और चलने से पहले पल भर रुकें। || ઊભા થતી વખતે મજબૂત ખુરશીની પીઠ પકડો, અને ચાલતાં પહેલાં થોડું થોભો.
+why Long sitting is hard on the back, the legs and blood sugar. Short breaks help. || देर तक बैठना पीठ, पैर और ब्लड शुगर, तीनों के लिए ठीक नहीं। छोटे-छोटे विराम से मदद मिलती है। || લાંબો સમય બેસવું કમર, પગ અને બ્લડ સુગર, ત્રણેય માટે સારું નથી. નાના નાના વિરામથી મદદ મળે છે.
+ask falls
+D apple-whole | Fruit at snack time || नाश्ते में फल || નાસ્તામાં ફળ
+do At 4 or 5 o'clock, share cut fruit or roasted chana in place of biscuits, sweets and farsan. Eat the fruit whole, not as juice. || शाम 4–5 बजे बिस्कुट, मिठाई और नमकीन की जगह कटे फल या भुने चने बाँटकर खाएँ। फल साबुत खाएँ, जूस बनाकर नहीं। || સાંજે 4–5 વાગ્યે બિસ્કિટ, મીઠાઈ અને ફરસાણને બદલે સમારેલાં ફળ કે શેકેલા ચણા વહેંચીને ખાઓ. ફળ આખું ખાઓ, જ્યૂસ બનાવીને નહીં.
+kid Under 5 years, cut grapes lengthways, and give no whole nuts or whole chana because of choking. || 5 साल से छोटे बच्चों के लिए अंगूर लंबाई में काटें। साबुत मेवे या साबुत चने न दें, गले में अटक सकते हैं। || 5 વર્ષથી નાનાં બાળકો માટે દ્રાક્ષ લંબાઈમાં કાપો. આખા સૂકા મેવા કે આખા ચણા ન આપો, ગળામાં અટકી શકે છે.
+eld Papaya, banana and steamed apple are easy to chew. || पपीता, केला और भाप में पका सेब चबाने में आसान हैं। || પપૈયું, કેળું અને બાફેલું સફરજન ચાવવામાં સહેલાં છે.
+why Whole fruit has fibre, so its sugar reaches the blood more slowly than juice or sweets. || साबुत फल में रेशा होता है, इसलिए उसकी शर्करा जूस या मिठाई से धीमे ख़ून में पहुँचती है। || આખા ફળમાં રેસા હોય છે, એટલે તેની શર્કરા જ્યૂસ કે મીઠાઈ કરતાં ધીમે લોહીમાં પહોંચે છે.
+ask portion kidney
+D bucket | Empty the standing water || जमा पानी ख़ाली करें || ભરાયેલું પાણી ખાલી કરો
+do Go round the home for 15 minutes. Empty and scrub the cooler, plant saucers, buckets and bird bowls. Put tight lids on tanks and drums. || 15 मिनट पूरे घर का चक्कर लगाएँ। कूलर, गमलों की तश्तरी, बाल्टी और पक्षियों के बर्तन ख़ाली करके रगड़ें। टंकी और ड्रम पर कसकर ढक्कन लगाएँ। || 15 મિનિટ આખા ઘરમાં ફરો. કૂલર, કૂંડાંની રકાબી, ડોલ અને પક્ષીઓનાં કૂંડાં ખાલી કરીને ઘસો. ટાંકી અને ડ્રમ પર ચુસ્ત ઢાંકણ મૂકો.
+kid Children can be the detectives who point at the water. Adults lift and scrub. || बच्चे जासूस बनकर पानी दिखाएँ। उठाना और रगड़ना बड़े करें। || બાળકો જાસૂસ બનીને પાણી બતાવે. ઊંચકવાનું અને ઘસવાનું મોટાં કરે.
+eld Keep the list and tick each place. Please leave wet floors and heavy buckets to others. || सूची आप रखें और हर जगह पर निशान लगाएँ। गीला फ़र्श और भारी बाल्टी दूसरों पर छोड़ दें। || યાદી તમે રાખો અને દરેક જગ્યાએ ટિક કરો. ભીની ફરસ અને ભારે ડોલ બીજાં પર છોડો.
+why The mosquito that spreads dengue breeds in clean still water at home. Repeat this once every week. || डेंगू फैलाने वाला मच्छर घर के साफ़ ठहरे पानी में पनपता है। यह काम हर हफ़्ते एक बार दोहराएँ। || ડેન્ગ્યુ ફેલાવતો મચ્છર ઘરના ચોખ્ખા સ્થિર પાણીમાં ઊછરે છે. આ કામ દર અઠવાડિયે એક વાર ફરી કરો.
+ask eyeop
+D moon | Screens off one hour before bed || सोने से एक घंटा पहले स्क्रीन बंद || સૂવાના એક કલાક પહેલાં સ્ક્રીન બંધ
+do Agree on a time. One hour before bed, the TV and phones go off, and the phones charge outside the bedroom. Dim the lights and read or talk. || एक समय तय करें। सोने से एक घंटा पहले टीवी और फ़ोन बंद करें, और फ़ोन सोने के कमरे से बाहर चार्ज करें। रोशनी मंद करें, पढ़ें या बातें करें। || એક સમય નક્કી કરો. સૂવાના એક કલાક પહેલાં ટીવી અને ફોન બંધ કરો, અને ફોન સૂવાના ઓરડાની બહાર ચાર્જ કરો. પ્રકાશ ધીમો કરો, વાંચો કે વાતો કરો.
+kid Read one story to the child, the same time every night. || हर रात एक ही समय पर बच्चे को एक कहानी पढ़कर सुनाएँ। || દરરોજ રાત્રે એક જ સમયે બાળકને એક વાર્તા વાંચી સંભળાવો.
+eld If you live alone or may need help at night, keep the phone by the bed with its screen down. || अकेले रहते हैं या रात में मदद लग सकती है, तो फ़ोन पलंग के पास उल्टा रखें। || એકલા રહેતા હો કે રાત્રે મદદની જરૂર પડે એમ હોય, તો ફોન પલંગ પાસે ઊંધો રાખો.
+why Bright screens and exciting videos make it harder to fall asleep. || तेज़ रोशनी वाली स्क्रीन और रोमांचक वीडियो से नींद आने में देर लगती है। || તેજસ્વી સ્ક્રીન અને ઉત્તેજક વીડિયોથી ઊંઘ આવતાં વાર લાગે છે.
+WEEK Week 3: make it yours || तीसरा हफ़्ता: इसे अपना बनाएँ || ત્રીજું અઠવાડિયું: એને તમારું બનાવો
+D clock | Dinner a little earlier || रात का खाना थोड़ा जल्दी || રાતનું જમવાનું થોડું વહેલું
+do Eat 30 minutes earlier than usual, and aim to finish two hours before bed. Keep it light: khichdi, dal and shaak, or soup with rotli. || रोज़ से 30 मिनट पहले खाएँ, और कोशिश करें कि सोने से दो घंटे पहले खाना पूरा हो जाए। हल्का खाएँ: खिचड़ी, दाल-सब्ज़ी, या रोटी के साथ सूप। || રોજ કરતાં 30 મિનિટ વહેલું જમો, અને સૂવાના બે કલાક પહેલાં જમવાનું પૂરું થાય એવો પ્રયત્ન કરો. હળવું જમો: ખીચડી, દાળ-શાક, કે રોટલી સાથે સૂપ.
+kid Let children lay the plates. That is what starts dinner on time. || थालियाँ बच्चों से लगवाएँ। खाना समय पर शुरू होने में यही मदद करता है। || થાળીઓ બાળકો પાસે મુકાવો. જમવાનું સમયસર શરૂ થવામાં આ જ મદદ કરે છે.
+eld Early does not mean skipping. Please do not go to bed hungry. || जल्दी का मतलब खाना छोड़ना नहीं है। भूखे पेट न सोएँ। || વહેલું એટલે જમવાનું છોડવું નહીં. ભૂખ્યા પેટે ન સૂઓ.
+why Lying down on a full stomach brings acidity and poor sleep. || भरे पेट लेटने से एसिडिटी होती है और नींद बिगड़ती है। || ભરેલા પેટે સૂવાથી એસિડિટી થાય છે અને ઊંઘ બગડે છે.
+ask mealtime
+D hands-bubbles | Wash hands for 20 seconds || 20 सेकंड हाथ धोएँ || 20 સેકન્ડ હાથ ધુઓ
+do Wash with soap for 20 seconds before eating and cooking, after the toilet and on coming home. Scrub the thumbs, between the fingers and under the nails. || खाने और पकाने से पहले, शौच के बाद और बाहर से आने पर साबुन से 20 सेकंड हाथ धोएँ। अँगूठे, उँगलियों के बीच और नाख़ूनों के नीचे रगड़ें। || જમતાં અને રાંધતાં પહેલાં, શૌચ પછી અને બહારથી આવીને સાબુથી 20 સેકન્ડ હાથ ધુઓ. અંગૂઠા, આંગળીઓની વચ્ચે અને નખ નીચે ઘસો.
+kid Count slowly to 20 together. || साथ में धीरे-धीरे 20 तक गिनें। || સાથે ધીમે ધીમે 20 સુધી ગણો.
+eld Wash hands before you put in eye drops, every time. || आँख में बूँद डालने से पहले हर बार हाथ धोएँ। || આંખમાં ટીપાં નાખતાં પહેલાં દર વખતે હાથ ધુઓ.
+why Clean hands mean fewer stomach infections, colds and red eyes in the family. || साफ़ हाथ यानी घर में पेट के संक्रमण, सर्दी और आँख आने की परेशानी कम। || ચોખ્ખા હાથ એટલે ઘરમાં પેટના ચેપ, શરદી અને આંખ આવવાની તકલીફ ઓછી.
+D kitchen-set | Cook one dish together || साथ में एक व्यंजन पकाएँ || સાથે એક વાનગી બનાવો
+do Everyone takes one job: washing, cutting, stirring, serving or cleaning up. Boys and men too. Choose a dal, a whole grain or a vegetable dish. || हर कोई एक काम ले: धोना, काटना, चलाना, परोसना या सफ़ाई। लड़के और पुरुष भी। कोई दाल, साबुत अनाज या सब्ज़ी का व्यंजन चुनें। || દરેક એક કામ લે: ધોવું, સમારવું, હલાવવું, પીરસવું કે સફાઈ. છોકરાઓ અને પુરુષો પણ. કોઈ દાળ, આખા અનાજ કે શાકની વાનગી પસંદ કરો.
+kid Keep small children away from the stove, hot oil and knives. Peeling peas is a fine job. || छोटे बच्चों को चूल्हे, गर्म तेल और चाकू से दूर रखें। मटर छीलना अच्छा काम है। || નાનાં બાળકોને ચૂલા, ગરમ તેલ અને છરીથી દૂર રાખો. વટાણા ફોલવા સારું કામ છે.
+eld Sit at the table and teach the family recipe, step by step. || मेज़ पर बैठकर घर का ख़ास व्यंजन एक-एक क़दम सिखाएँ। || ટેબલ પાસે બેસીને ઘરની ખાસ વાનગી એક એક પગલું શીખવો.
+why Children are more willing to taste what they helped to cook, and one person does not carry all the work. || जो बनाने में हाथ बँटाया हो, उसे बच्चे ज़्यादा मन से चखते हैं, और सारा काम एक ही व्यक्ति पर नहीं आता। || જે બનાવવામાં મદદ કરી હોય, તે બાળકો વધુ હોંશથી ચાખે છે, અને બધું કામ એક જ વ્યક્તિ પર નથી આવતું.
+link kitchen-healthy-recipes.html :: Twelve easy recipes || बारह आसान व्यंजन || બાર સહેલી વાનગીઓ
+D phone | Call someone you miss || जिनकी याद आती है, उन्हें फ़ोन || જેમની યાદ આવે, તેમને ફોન
+do Call or visit one relative, friend or neighbour, above all someone who lives alone. Pass the phone round so that everyone talks. || एक रिश्तेदार, दोस्त या पड़ोसी को फ़ोन करें या मिलें, ख़ासकर जो अकेले रहते हों। फ़ोन सबको दें ताकि सब बात करें। || એક સગા, મિત્ર કે પાડોશીને ફોન કરો અથવા મળો, ખાસ કરીને જે એકલાં રહેતાં હોય. ફોન બધાંને આપો જેથી બધાં વાત કરે.
+kid Tell them one good thing that happened today. || आज हुई एक अच्छी बात उन्हें बताएँ। || આજે બનેલી એક સારી વાત તેમને કહો.
+eld Fix the same day and time for a call every week. || हर हफ़्ते फ़ोन के लिए एक ही दिन और समय तय कर लें। || દર અઠવાડિયે ફોન માટે એક જ દિવસ અને સમય નક્કી કરો.
+why Loneliness harms health. A ten-minute call can change someone's day. || अकेलापन सेहत को नुक़सान करता है। दस मिनट की बात किसी का दिन बदल सकती है। || એકલતા સ્વાસ્થ્યને નુકસાન કરે છે. દસ મિનિટની વાત કોઈનો દિવસ બદલી શકે છે.
+D leaf | Five quiet minutes || पाँच शांत मिनट || પાંચ શાંત મિનિટ
+do Sit comfortably together, eyes closed or half open. Breathe in and out softly through the nose, without holding the breath. When the mind wanders, come back to the breath. || आराम से साथ बैठें, आँखें बंद या आधी खुली। नाक से धीरे-धीरे साँस लें और छोड़ें, साँस रोकें नहीं। मन भटके तो फिर साँस पर ध्यान लाएँ। || આરામથી સાથે બેસો, આંખો બંધ કે અડધી ખુલ્લી. નાકથી ધીમે ધીમે શ્વાસ લો અને છોડો, શ્વાસ રોકો નહીં. મન ભટકે તો ફરી શ્વાસ પર ધ્યાન લાવો.
+kid Two minutes is enough. Lie down with a soft toy on the tummy and watch it rise and fall. || दो मिनट काफ़ी हैं। लेटकर पेट पर एक नरम खिलौना रखें और उसे ऊपर-नीचे होते देखें। || બે મિનિટ પૂરતી છે. સૂઈને પેટ પર એક નરમ રમકડું મૂકો અને તેને ઊંચું-નીચું થતું જુઓ.
+eld Sit on a chair with both feet on the floor. A prayer or a mantra in the mind is fine. || कुर्सी पर बैठें, दोनों पैर ज़मीन पर। मन में प्रार्थना या मंत्र भी ठीक है। || ખુરશી પર બેસો, બંને પગ જમીન પર. મનમાં પ્રાર્થના કે મંત્ર પણ ચાલે.
+why Slow breathing calms the body after a busy day. If you feel dizzy, breathe normally. || धीमी साँस से दिन भर की भाग-दौड़ के बाद शरीर शांत होता है। चक्कर लगे तो सामान्य साँस लें। || ધીમા શ્વાસથી દિવસની દોડધામ પછી શરીર શાંત થાય છે. ચક્કર આવે તો સામાન્ય શ્વાસ લો.
+link yoga-pranayam.html :: Yoga and Pranayam || योग और प्राणायाम || યોગ અને પ્રાણાયામ
+D clipboard-list | Family health check || परिवार की सेहत की जाँच-सूची || પરિવારના સ્વાસ્થ્યની યાદી
+do Write each person's medicines and allergies on one sheet. Remove expired medicines. Note who is due for a check of blood pressure, sugar, eyes or teeth, and book one visit today. || एक काग़ज़ पर हर व्यक्ति की दवाएँ और एलर्जी लिखें। जिन दवाओं की तारीख़ निकल गई हो, उन्हें अलग करें। लिखें कि किसकी ब्लड प्रेशर, शुगर, आँख या दाँत की जाँच बाकी है, और आज ही एक जाँच का समय लें। || એક કાગળ પર દરેક વ્યક્તિની દવાઓ અને એલર્જી લખો. જેની તારીખ વીતી ગઈ હોય એવી દવાઓ અલગ કરો. લખો કે કોની બ્લડ પ્રેશર, સુગર, આંખ કે દાંતની તપાસ બાકી છે, અને આજે જ એક તપાસનો સમય લો.
+kid Learn 112 and one parent's phone number by heart. || 112 और माता या पिता में से एक का फ़ोन नंबर याद करें। || 112 અને માતા કે પિતામાંથી એકનો ફોન નંબર મોઢે કરો.
+eld Take the medicine sheet to every doctor's visit. || दवाओं की यह सूची हर डॉक्टर के पास साथ ले जाएँ। || દવાઓની આ યાદી દરેક ડૉક્ટર પાસે સાથે લઈ જાઓ.
+why In an emergency, one sheet on the fridge saves precious minutes. || आपात स्थिति में फ्रिज पर लगा एक काग़ज़ क़ीमती मिनट बचाता है। || કટોકટીમાં ફ્રિજ પર લગાવેલો એક કાગળ કીમતી મિનિટો બચાવે છે.
+ask medicines
+link first-aid-emergency-card.html :: Print an emergency card || आपातकालीन कार्ड प्रिंट करें || કટોકટીનું કાર્ડ પ્રિન્ટ કરો
+D star | Choose two to keep || दो आदतें चुनें || બે ટેવ પસંદ કરો
+do Look at the chart together. Each person says which day they liked best. Vote for two habits, and decide when and where you will do them from tomorrow. || साथ में चार्ट देखें। हर कोई बताए कि कौन सा दिन सबसे अच्छा लगा। वोट से दो आदतें चुनें, और तय करें कि कल से कब और कहाँ करेंगे। || સાથે ચાર્ટ જુઓ. દરેક કહે કે કયો દિવસ સૌથી ગમ્યો. મત લઈને બે ટેવ પસંદ કરો, અને નક્કી કરો કે કાલથી ક્યારે અને ક્યાં કરશો.
+kid The youngest votes first. || सबसे छोटा बच्चा सबसे पहले वोट दे। || સૌથી નાનું બાળક સૌથી પહેલાં મત આપે.
+eld Celebrate with an outing or a game, not only with sweets. || जश्न सिर्फ़ मिठाई से नहीं, साथ घूमकर या खेलकर भी मनाएँ। || ઉજવણી ફક્ત મીઠાઈથી નહીં, સાથે ફરીને કે રમીને પણ કરો.
+why Habits that you choose yourself last longer than those you are told to follow. || जो आदतें हम ख़ुद चुनते हैं, वे बताई गई आदतों से ज़्यादा टिकती हैं। || જે ટેવ આપણે જાતે પસંદ કરીએ, તે કહેવાથી પાળેલી ટેવ કરતાં વધુ ટકે છે.
+SPARE
+D house-chimney | Rain or heat outside? || बाहर बारिश या तेज़ गर्मी? || બહાર વરસાદ કે સખત ગરમી?
+do Walk on the spot for five minutes, then play hide and seek or pass the ball indoors. || पाँच मिनट एक ही जगह पर क़दमताल करें, फिर घर के अंदर छुपन-छुपाई या गेंद का खेल खेलें। || પાંચ મિનિટ એક જ જગ્યાએ પગલાં ભરો, પછી ઘરમાં સંતાકૂકડી કે દડાની રમત રમો.
+ask heart falls
+D book-open | Read for 15 minutes || 15 मिनट पढ़ें || 15 મિનિટ વાંચો
+do Everyone reads a paper book or newspaper in the same room, or one person reads aloud. || सब एक ही कमरे में काग़ज़ की किताब या अख़बार पढ़ें, या एक व्यक्ति ज़ोर से पढ़कर सुनाए। || બધાં એક જ ઓરડામાં કાગળનું પુસ્તક કે છાપું વાંચો, અથવા એક વ્યક્તિ મોટેથી વાંચી સંભળાવે.
+D heart | Three good things || तीन अच्छी बातें || ત્રણ સારી વાતો
+do At bedtime each person names three good things from the day, and thanks one person at home. || सोते समय हर कोई दिन की तीन अच्छी बातें बताए और घर के किसी एक को धन्यवाद दे। || સૂતી વખતે દરેક વ્યક્તિ દિવસની ત્રણ સારી વાતો કહે અને ઘરમાં કોઈ એકનો આભાર માને.
+D ban-smoking | A tobacco-free day || तंबाकू के बिना एक दिन || તમાકુ વગરનો એક દિવસ
+do No bidi, cigarette, gutkha, mava or chewing tobacco today, and no smoking inside the home ever. For free help with quitting, call the national quitline, 1800 112 356. || आज बीड़ी, सिगरेट, गुटखा, मावा या खैनी नहीं, और घर के अंदर धूम्रपान कभी नहीं। छोड़ने में मुफ़्त मदद के लिए राष्ट्रीय क्विटलाइन 1800 112 356 पर फ़ोन करें। || આજે બીડી, સિગારેટ, ગુટખા, માવો કે ખાવાની તમાકુ નહીં, અને ઘરની અંદર ધૂમ્રપાન ક્યારેય નહીં. છોડવામાં મફત મદદ માટે રાષ્ટ્રીય ક્વિટલાઇન 1800 112 356 પર ફોન કરો.
+D seedling | Care for a plant || एक पौधे की देखभाल || એક છોડની સંભાળ
+do Plant a tulsi, mint or methi in a pot together. Take turns to water it, and leave no water in the saucer. || साथ में गमले में तुलसी, पुदीना या मेथी लगाएँ। बारी-बारी से पानी दें, और तश्तरी में पानी जमा न रहने दें। || સાથે કૂંડામાં તુલસી, ફુદીનો કે મેથી વાવો. વારાફરતી પાણી આપો, અને રકાબીમાં પાણી ભરાયેલું ન રહેવા દો.
+D recycle | Waste no food || खाना बर्बाद न करें || ખોરાકનો બગાડ નહીં
+do Serve small helpings and offer seconds. Put leftovers in the fridge within two hours, and heat them until steaming before eating. || थोड़ा-थोड़ा परोसें और दोबारा पूछें। बचा खाना दो घंटे के अंदर फ्रिज में रखें, और खाने से पहले भाप निकलने तक गर्म करें। || થોડું થોડું પીરસો અને ફરી પૂછો. વધેલું ખાવાનું બે કલાકની અંદર ફ્રિજમાં મૂકો, અને ખાતાં પહેલાં વરાળ નીકળે ત્યાં સુધી ગરમ કરો.

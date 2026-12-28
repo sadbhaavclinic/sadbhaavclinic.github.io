@@ -1,0 +1,47 @@
+@slug yatra-medicine-kit-packing-list
+@icon fa-kit-medical
+@title Yatra Medicine Kit and Packing List (Printable)
+@desc A medicine kit and packing list for Char Dham and long trips, with ticks that stay on your phone, and a health card to print for every elder.
+@name Medicine kit and packing list || दवा का डिब्बा और सामान की सूची || દવાનું બોક્સ અને સામાનની યાદી
+@sub Tick as you pack. Print a card for every elder || सामान रखते हुए निशान लगाएँ। हर बुज़ुर्ग के लिए कार्ड छापें || સામાન ભરતાં નિશાની કરો. દરેક વડીલ માટે કાર્ડ છાપો
+@say Tick, pack and print || निशान लगाएँ, रखें, छापें || નિશાની કરો, ભરો, છાપો
+# Your own medicines || आपकी अपनी दवाइयाँ || તમારી પોતાની દવાઓ
+[ Every daily medicine for the whole trip **and 7 days more** || रोज़ की हर दवा, पूरी यात्रा की **और 7 दिन ज़्यादा की** || રોજની દરેક દવા, આખી યાત્રાની **અને 7 દિવસ વધારાની**
+[ Split into two bags, one always with you || दो बैग में बाँटी हुई, एक हमेशा आपके साथ || બે બેગમાં વહેંચેલી, એક હંમેશા તમારી સાથે
+[ Prescription with the medicine names, and a photo of it on two phones || दवा के नाम वाली पर्ची, और दो फ़ोन में उसकी फ़ोटो || દવાનાં નામવાળી ચિઠ્ઠી, અને બે ફોનમાં તેનો ફોટો
+[ Eye drops, inhaler, insulin: in the pocket or hand bag || आँख की बूँदें, इनहेलर, इंसुलिन: जेब या हाथ के बैग में || આંખનાં ટીપાં, ઇન્હેલર, ઇન્સ્યુલિન: ખિસ્સામાં કે હાથની બેગમાં
+# The family medicine kit || परिवार का दवा का डिब्बा || પરિવારનું દવાનું બોક્સ
+= Show this list to your doctor, who can write the right medicine and dose for each person. || यह सूची डॉक्टर को दिखाएँ। वे हर व्यक्ति के लिए सही दवा और मात्रा लिख देंगे। || આ યાદી ડૉક્ટરને બતાવો. તેઓ દરેક વ્યક્તિ માટે યોગ્ય દવા અને માત્રા લખી આપશે.
+[ ORS packets, at least 2 for each person || ORS के पैकेट, हर व्यक्ति के लिए कम से कम 2 || ORS નાં પેકેટ, દરેક વ્યક્તિ માટે ઓછામાં ઓછાં 2
+[ Paracetamol for fever and pain || बुख़ार और दर्द के लिए पैरासिटामोल || તાવ અને દુખાવા માટે પેરાસિટામોલ
+[ Medicines from your doctor for vomiting, acidity and allergy || उल्टी, एसिडिटी और एलर्जी के लिए डॉक्टर की लिखी दवा || ઊલટી, એસિડિટી અને એલર્જી માટે ડૉક્ટરે લખેલી દવા
+[ Altitude sickness tablets, only if your doctor has prescribed them || ऊँचाई की बीमारी की गोली, केवल डॉक्टर ने लिखी हो तो || ઊંચાઈની બીમારીની ગોળી, ફક્ત ડૉક્ટરે લખી હોય તો
+[ Sugar or glucose, in every diabetic person's pocket || चीनी या ग्लूकोज़, डायबिटीज़ वाले हर व्यक्ति की जेब में || ખાંડ કે ગ્લુકોઝ, ડાયાબિટીસવાળી દરેક વ્યક્તિના ખિસ્સામાં
+[ Bandages, gauze, tape, crepe bandage, antiseptic, small scissors || पट्टी, गॉज़, टेप, क्रेप बैंडेज, एंटीसेप्टिक, छोटी कैंची || પાટા, ગોઝ, ટેપ, ક્રેપ બેન્ડેજ, એન્ટિસેપ્ટિક, નાની કાતર
+[ Thermometer, and a finger oximeter for high places || थर्मामीटर, और ऊँची जगहों के लिए उँगली का ऑक्सीमीटर || થર્મોમીટર, અને ઊંચી જગ્યાઓ માટે આંગળીનું ઓક્સિમીટર
+[ Blood pressure machine or sugar meter with strips, if someone needs it || ज़रूरत हो तो ब्लड प्रेशर मशीन या स्ट्रिप्स के साथ शुगर मशीन || જરૂર હોય તો બ્લડ પ્રેશર મશીન કે સ્ટ્રિપ્સ સાથે શુગર મશીન
+[ Mosquito repellent, sunscreen, lip balm || मच्छर भगाने की क्रीम, सनस्क्रीन, लिप बाम || મચ્છર ભગાડવાની ક્રીમ, સનસ્ક્રીન, લિપ બામ
+# For the eyes || आँखों के लिए || આંખો માટે
+[ Spare glasses || एक और चश्मा || વધારાનાં ચશ્માં
+[ Dark glasses that block UV, with side cover for snow || UV रोकने वाला काला चश्मा, बर्फ़ के लिए किनारों से ढका || UV રોકતાં કાળાં ચશ્માં, બરફ માટે બાજુથી ઢંકાયેલાં
+[ Lubricating drops, if your eyes feel dry || आँखें सूखती हों तो नमी वाली बूँदें || આંખો સુકાતી હોય તો ભેજ આપતાં ટીપાં
+# Clothes and useful things || कपड़े और काम की चीज़ें || કપડાં અને કામની વસ્તુઓ
+[ Warm layers, cap, gloves, two pairs of woollen socks || गरम कपड़े, टोपी, दस्ताने, ऊनी मोज़ों की दो जोड़ी || ગરમ કપડાં, ટોપી, હાથમોજાં, ઊનનાં મોજાંની બે જોડ
+[ Raincoat, and dry clothes in a plastic bag || रेनकोट, और प्लास्टिक बैग में सूखे कपड़े || રેઇનકોટ, અને પ્લાસ્ટિક બેગમાં સૂકાં કપડાં
+[ Shoes with a good grip, already worn in || अच्छी पकड़ वाले, पहले से पहने हुए जूते || સારી પકડવાળા, પહેલેથી પહેરેલા બૂટ
+[ Walking stick, torch, power bank || लाठी, टॉर्च, पावर बैंक || લાકડી, ટોર્ચ, પાવર બેંક
+[ Water bottle, dry snacks, soap and sanitiser || पानी की बोतल, सूखा नाश्ता, साबुन और सैनिटाइज़र || પાણીની બોટલ, સૂકો નાસ્તો, સાબુ અને સેનિટાઇઝર
+[ Identity papers, yatra registration, health papers, some cash || पहचान पत्र, यात्रा पंजीकरण, स्वास्थ्य के काग़ज़, कुछ नकद || ઓળખપત્ર, યાત્રાની નોંધણી, આરોગ્યના કાગળો, થોડી રોકડ
+# Leave at home || घर पर छोड़ दें || ઘરે જ રાખો
+X Antibiotics "just in case", unless your doctor gave them for this trip. || "काम आ जाएगी" सोचकर रखी एंटीबायोटिक, जब तक डॉक्टर ने इसी यात्रा के लिए न दी हो। || "કામ આવશે" એમ વિચારીને રાખેલી એન્ટિબાયોટિક, સિવાય કે ડૉક્ટરે આ જ યાત્રા માટે આપી હોય.
+X Sleeping tablets that you do not normally take. They can be dangerous at a height. || नींद की गोली, जो आप रोज़ नहीं लेते। ऊँचाई पर ख़तरनाक हो सकती है। || ઊંઘની ગોળી, જે તમે રોજ નથી લેતા. ઊંચાઈ પર જોખમી બની શકે.
+X Loose tablets without a name or an expiry date. || बिना नाम या तारीख़ की खुली गोलियाँ। || નામ કે તારીખ વગરની છૂટી ગોળીઓ.
+# Health card for the pocket || जेब के लिए स्वास्थ्य कार्ड || ખિસ્સા માટે આરોગ્ય કાર્ડ
+= Print one for every person, above all elders. Fill it in by hand and keep it in the pocket, not in the luggage. || हर व्यक्ति के लिए एक छापें, ख़ासकर बुज़ुर्गों के लिए। हाथ से भरें और जेब में रखें, सामान में नहीं। || દરેક વ્યક્તિ માટે એક છાપો, ખાસ કરીને વડીલો માટે. હાથે ભરો અને ખિસ્સામાં રાખો, સામાનમાં નહીં.
+@w card
+@src eUttaranchal: Char Dham health advisory and packing | https://www.euttaranchal.com/tourism/char-dham-yatra-health-advisory.php
+@src Ladakh Tourism: travel and health advisory | https://tourism.ladakh.gov.in/advisory
+@src Shri Amarnathji Shrine Board: clothes for the cold | https://jksasb.nic.in/HealthAdvisory.html
+@src Diabetes UK: travelling with diabetes | https://www.diabetes.org.uk/travel
+@more first-aid-emergency-card.html Emergency card and first aid box for home || घर के लिए इमरजेंसी कार्ड और प्राथमिक उपचार डिब्बा || ઘર માટે ઇમરજન્સી કાર્ડ અને પ્રાથમિક સારવાર બોક્સ
+@more eye-drops-safety-older-people.html Eye drops made safe for elders || बुज़ुर्गों के लिए आँख की बूँदें, सुरक्षित तरीके से || વડીલો માટે આંખનાં ટીપાં, સલામત રીતે

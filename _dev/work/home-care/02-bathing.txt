@@ -1,0 +1,45 @@
+@slug home-care-bathing
+@icon fa-soap
+@group 1
+@title How to Bathe Someone at Home, in Bed or in the Bathroom
+@desc A bed bath step by step, bathing on a chair, washing hair, and what to do when they refuse. For families, in English, Hindi and Gujarati.
+@name Bathing and dressing || नहलाना और कपड़े पहनाना || નવડાવવું અને કપડાં પહેરાવવાં
+@sub Warm room, covered body, no hurry || गरम कमरा, ढका शरीर, कोई जल्दी नहीं || હૂંફાળો રૂમ, ઢાંકેલું શરીર, કોઈ ઉતાવળ નહીં
+@say Bed bath, chair bath, hair, clothes || बिस्तर पर, कुर्सी पर, बाल, कपड़े || પથારીમાં, ખુરશી પર, વાળ, કપડાં
+L Being washed by someone else is hard for any adult. Ask first, say what you are going to do, and let them wash whatever they can reach themselves. || किसी और के हाथों नहाना किसी भी बड़े व्यक्ति के लिए कठिन होता है। पहले पूछें, क्या करने जा रहे हैं यह बताएँ, और जितना वे खुद धो सकें, उन्हें धोने दें। || બીજાના હાથે નહાવું કોઈ પણ મોટી વ્યક્તિ માટે અઘરું હોય છે. પહેલાં પૂછો, શું કરવાના છો તે કહો, અને જેટલું તેઓ જાતે ધોઈ શકે તેટલું તેમને ધોવા દો.
+# Bath in bed, step by step || बिस्तर पर स्नान, एक-एक कदम || પથારીમાં સ્નાન, એક એક પગલું
+1 Close the door and windows and switch off the fan. Keep everything beside you, so that you never have to walk away. || दरवाज़ा-खिड़की बंद करें और पंखा रोक दें। सारा सामान पास रखें, ताकि बीच में छोड़कर न जाना पड़े। || બારી-બારણાં બંધ કરો અને પંખો બંધ કરો. બધો સામાન પાસે રાખો, જેથી વચ્ચે મૂકીને જવું ન પડે.
+1 Wash your hands and put on gloves. Test the water on the inside of your wrist. It should feel **warm, not hot**. || अपने हाथ धोएँ और दस्ताने पहनें। पानी को कलाई के अंदर की तरफ़ जाँचें। वह **गुनगुना लगे, गरम नहीं**। || તમારા હાથ ધોઈને મોજાં પહેરો. પાણી કાંડાની અંદરની બાજુએ ચકાસો. તે **હૂંફાળું લાગવું જોઈએ, ગરમ નહીં**.
+1 Cover the whole body with a sheet. **Uncover only the part you are washing**, then cover it again. || पूरे शरीर को चादर से ढकें। **केवल वही हिस्सा खोलें जिसे धो रहे हैं**, फिर तुरंत ढक दें। || આખું શરીર ચાદરથી ઢાંકો. **જે ભાગ ધોતા હો તે જ ખોલો**, પછી તરત ઢાંકી દો.
+P bath | One arm at a time, the rest stays warm and covered || एक बार में एक बाँह, बाकी शरीर ढका और गरम || એક વખતે એક હાથ, બાકીનું શરીર ઢંકાયેલું અને હૂંફાળું
+1 Start with the face, using plain water. Then arms, chest, belly, legs and feet. || चेहरे से शुरू करें, सादे पानी से। फिर बाँहें, छाती, पेट, टाँगें और पैर। || ચહેરાથી શરૂ કરો, સાદા પાણીથી. પછી હાથ, છાતી, પેટ અને પગ.
+1 Use little soap and a soft cloth. Rinse, then **pat dry, do not rub**. Dry well under the breasts, in the groin, in skin folds and between the toes. || कम साबुन और नरम कपड़ा लें। साफ़ पानी से धोएँ, फिर **थपथपाकर सुखाएँ, रगड़ें नहीं**। स्तनों के नीचे, जाँघों के जोड़, त्वचा की सिलवटों और पैरों की उँगलियों के बीच अच्छी तरह सुखाएँ। || થોડો સાબુ અને નરમ કપડું લો. ચોખ્ખા પાણીથી ધોઈને **હળવેથી દાબીને લૂછો, ઘસો નહીં**. સ્તનની નીચે, સાથળના સાંધામાં, ચામડીની ગડીમાં અને પગની આંગળીઓ વચ્ચે બરાબર કોરું કરો.
+1 Turn them to one side and wash the back. Look at the skin while you are there. || एक करवट दिलाकर पीठ धोएँ। साथ ही त्वचा को ध्यान से देखें। || એક પડખે ફેરવીને પીઠ ધુઓ. સાથે ચામડી પણ ધ્યાનથી જુઓ.
+1 Take **fresh water and a clean cloth** for the private parts. Always wipe **from front to back**. || निजी अंगों के लिए **नया पानी और साफ़ कपड़ा** लें। हमेशा **आगे से पीछे की ओर** पोंछें। || ગુપ્ત ભાગ માટે **નવું પાણી અને ચોખ્ખું કપડું** લો. હંમેશાં **આગળથી પાછળની તરફ** લૂછો.
+1 Put a plain moisturiser on dry skin, not between the toes. Dress them and change a damp sheet. || सूखी त्वचा पर सादा मॉइस्चराइज़र लगाएँ, उँगलियों के बीच नहीं। कपड़े पहनाएँ और गीली चादर बदलें। || સૂકી ચામડી પર સાદું મોઇશ્ચરાઇઝર લગાવો, આંગળીઓ વચ્ચે નહીં. કપડાં પહેરાવો અને ભીની ચાદર બદલો.
+> A full bath two or three times a week is enough for old, dry skin. Wash the face, hands, underarms and private parts every day. || बूढ़ी, सूखी त्वचा के लिए सप्ताह में दो-तीन बार पूरा स्नान काफ़ी है। चेहरा, हाथ, बगल और निजी अंग रोज़ धोएँ। || વૃદ્ધ, સૂકી ચામડી માટે અઠવાડિયે બે-ત્રણ વાર પૂરું સ્નાન પૂરતું છે. ચહેરો, હાથ, બગલ અને ગુપ્ત ભાગ રોજ ધુઓ.
+# Bath on a chair in the bathroom || बाथरूम में कुर्सी पर स्नान || બાથરૂમમાં ખુરશી પર સ્નાન
+. Use a strong chair with a back and rubber feet, on a non-slip mat. A low stool or a wet floor is where falls happen. || पीठ वाली मज़बूत कुर्सी लें जिसके पायों में रबर हो, और नीचे न फिसलने वाली चटाई रखें। नीची चौकी और गीले फ़र्श पर ही लोग गिरते हैं। || પીઠવાળી મજબૂત ખુરશી લો જેના પાયામાં રબર હોય, અને નીચે ન લપસે એવી મેટ રાખો. નીચા પાટલા અને ભીની ફરસ પર જ લોકો પડે છે.
+. Put cold water in the bucket first, then add hot. Mix and test it before it touches the skin. || बाल्टी में पहले ठंडा पानी डालें, फिर गरम। मिलाकर जाँचें, उसके बाद ही शरीर पर डालें। || ડોલમાં પહેલાં ઠંડું પાણી નાખો, પછી ગરમ. હલાવીને ચકાસો, પછી જ શરીર પર નાખો.
+. Do not leave them alone on the chair, even for a towel. Do not lock the door. || कुर्सी पर अकेला न छोड़ें, तौलिया लाने के लिए भी नहीं। दरवाज़ा अंदर से बंद न करें। || ખુરશી પર એકલા ન છોડો, ટુવાલ લેવા માટે પણ નહીં. દરવાજો અંદરથી બંધ ન કરો.
+. Dizzy or pale? Stop, wrap them in a towel, keep them seated and call for help. || चक्कर आए या चेहरा पीला पड़े तो रुकें, तौलिए में लपेटें, बैठाए रखें और मदद बुलाएँ। || ચક્કર આવે કે ચહેરો ફિક્કો પડે તો અટકો, ટુવાલમાં લપેટો, બેસાડી રાખો અને મદદ બોલાવો.
+# Dressing a weak arm or leg || कमज़ोर हाथ या पैर में कपड़े पहनाना || નબળા હાથ કે પગમાં કપડાં પહેરાવવાં
+. **Weak side goes in first and comes out last.** || **पहनाते समय कमज़ोर हाथ पहले, उतारते समय आखिर में।** || **પહેરાવતી વખતે નબળો હાથ પહેલાં, કાઢતી વખતે છેલ્લે.**
+. Front-open kurtas, gowns and loose pyjamas with elastic are the easiest. Avoid thick seams and buttons under the body. || आगे से खुलने वाला कुर्ता या गाउन और इलास्टिक वाला ढीला पायजामा सबसे आसान है। शरीर के नीचे मोटी सिलाई या बटन न आएँ। || આગળથી ખૂલતો ઝભ્ભો કે ગાઉન અને ઇલાસ્ટિકવાળો ઢીલો લેંઘો સૌથી સહેલો છે. શરીર નીચે જાડી સિલાઈ કે બટન ન આવે.
+# If they refuse || अगर वे मना करें || જો તેઓ ના પાડે
+. Do not argue or pull. Try again in half an hour, or let another family member ask. || बहस न करें, खींचें नहीं। आधे घंटे बाद फिर पूछें, या परिवार के किसी और सदस्य को कहने दें। || દલીલ ન કરો, ખેંચો નહીં. અડધા કલાક પછી ફરી પૂછો, અથવા પરિવારના બીજા સભ્યને કહેવા દો.
+. Ask what is wrong. Often it is cold, pain, or shame. A helper of the same gender can change everything. || कारण पूछें। अक्सर ठंड, दर्द या संकोच होता है। मदद करने वाला व्यक्ति उन्हीं के लिंग का हो तो बहुत फ़र्क पड़ता है। || કારણ પૂછો. ઘણી વાર ઠંડી, દુખાવો કે સંકોચ હોય છે. પુરુષ માટે પુરુષ અને સ્ત્રી માટે સ્ત્રી મદદ કરે તો ઘણો ફરક પડે છે.
+#x Do not || यह न करें || આ ન કરો
+. Do not massage or rub red or purple skin, or skin over a bone. || लाल या बैंगनी पड़ी त्वचा, या हड्डी के ऊपर की त्वचा पर मालिश न करें, न रगड़ें। || લાલ કે જાંબલી પડેલી ચામડી, કે હાડકા ઉપરની ચામડી પર માલિશ ન કરો, ઘસો નહીં.
+. Do not use talcum powder in skin folds. It cakes when damp. || त्वचा की सिलवटों में टैल्कम पाउडर न लगाएँ। नमी से उसकी परत जम जाती है। || ચામડીની ગડીમાં ટેલ્કમ પાઉડર ન લગાવો. ભેજથી તેના થર જામે છે.
+. Do not cut the toenails of a person with diabetes if they are thick or if feeling in the feet is poor. Ask the doctor who should do it. || डायबिटीज़ में नाखून मोटे हों या पैरों में सुन्नपन हो तो पैर के नाखून खुद न काटें। डॉक्टर से पूछें कि कौन काटे। || ડાયાબિટીસમાં નખ જાડા હોય કે પગમાં બહેરાશ રહેતી હોય તો પગના નખ જાતે ન કાપો. કોણે કાપવા તે ડૉક્ટરને પૂછો.
+#h Show the doctor || डॉक्टर को दिखाएँ || ડૉક્ટરને બતાવો
+. Red, purple or darker skin that does not fade when pressed || लाल, बैंगनी या गहरी पड़ी त्वचा जिसका रंग दबाने पर न बदले || લાલ, જાંબલી કે ઘેરી ચામડી જેનો રંગ દબાવવાથી ન બદલાય
+. A new wound, blister, rash or smell in a skin fold || नया घाव, छाला, चकत्ते या सिलवट से बदबू || નવો ઘા, ફોલ્લો, ચકામા કે ગડીમાંથી વાસ
+. One leg newly swollen, painful or warm: the same day || एक पैर में नई सूजन, दर्द या गरमाहट: उसी दिन || એક પગમાં નવો સોજો, દુખાવો કે ગરમાવો: તે જ દિવસે
+@more home-care-bed-sores.html Preventing bed sores || बिस्तर के घावों से बचाव || પથારીના ઘાથી બચાવ
+@more home-care-mouth-teeth-eyes.html Mouth, teeth and eyes || मुँह, दाँत और आँखें || મોં, દાંત અને આંખો
+@src MedlinePlus, bathing a patient in bed | https://medlineplus.gov/ency/patientinstructions/000427.htm
+@src MedlinePlus, preventing pressure ulcers | https://medlineplus.gov/ency/patientinstructions/000147.htm
+@src King's College Hospital NHS, preventing pressure ulcers | https://www.kch.nhs.uk/wp-content/uploads/2023/01/1820-Preventing-pressure-ulcers-patient-information-leaflet-2025-v2_FINAL.pdf
+@src NHS, deep vein thrombosis | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/

@@ -1,0 +1,6 @@
+@title Caring for Someone at Home: A Family Guide in 3 Languages
+@desc Bathing, feeding, lifting, preventing bed sores and looking after yourself: simple home care steps for Indian families in English, Hindi and Gujarati.
+@name Caring for Someone at Home || घर पर किसी की देखभाल || ઘરે કોઈની સંભાળ
+@sub For the family member who does the bathing, feeding and lifting || परिवार के उस सदस्य के लिए जो नहलाते, खिलाते और उठाते हैं || પરિવારના એ સભ્ય માટે જે નવડાવે, જમાડે અને ઊભા કરે છે
+L Nobody taught you this work, and you are doing it out of love. These pages show the safe way, one task at a time. Start with the task that worries you most. || यह काम आपको किसी ने सिखाया नहीं, फिर भी आप प्यार से कर रहे हैं। ये पेज एक-एक काम का सुरक्षित तरीका बताते हैं। जिस काम की सबसे ज़्यादा चिंता है, वहीं से शुरू करें। || આ કામ તમને કોઈએ શીખવ્યું નથી, છતાં તમે પ્રેમથી કરો છો. આ પેજ એક એક કામની સલામત રીત બતાવે છે. જે કામની સૌથી વધારે ચિંતા હોય, ત્યાંથી શરૂ કરો.
+> Before leaving hospital, ask the nurse to show you turning, lifting and feeding once, and then do it yourself while the nurse watches. || अस्पताल से घर आने से पहले नर्स से करवट दिलाना, उठाना और खिलाना एक बार देख लें, फिर उनके सामने खुद करके देखें। || હોસ્પિટલથી ઘરે આવતાં પહેલાં નર્સ પાસેથી પડખું ફેરવવું, ઊભા કરવા અને જમાડવું એક વાર જોઈ લો, પછી તેમની સામે જાતે કરી જુઓ.

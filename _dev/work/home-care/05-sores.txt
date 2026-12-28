@@ -1,0 +1,45 @@
+@slug home-care-bed-sores
+@icon fa-arrows-rotate
+@group 2
+@title Preventing Bed Sores at Home: Turning and Skin Checks
+@desc How often to turn someone in bed, where bed sores begin, how to place pillows, the first signs on brown skin, and when to see a doctor. In 3 languages.
+@name Preventing bed sores || बिस्तर के घावों से बचाव || પથારીના ઘાથી બચાવ
+@sub Turn, look, keep dry || करवट दिलाएँ, देखें, सूखा रखें || પડખું ફેરવો, જુઓ, કોરું રાખો
+@say How often to turn, where to look || कितनी बार करवट, कहाँ देखें || કેટલી વાર પડખું, ક્યાં જોવું
+L A bed sore can begin within hours, where bone presses skin against the bed. Most can be prevented by moving the person often and looking at the skin every day. || जहाँ हड्डी त्वचा को बिस्तर पर दबाती है, वहाँ कुछ ही घंटों में घाव शुरू हो सकता है। बार-बार करवट दिलाने और रोज़ त्वचा देखने से ज़्यादातर घाव रोके जा सकते हैं। || જ્યાં હાડકું ચામડીને પથારી સાથે દબાવે છે, ત્યાં થોડા જ કલાકમાં ઘા શરૂ થઈ શકે. વારંવાર પડખું ફેરવવાથી અને રોજ ચામડી જોવાથી મોટા ભાગના ઘા અટકાવી શકાય છે.
+# How often to move || कितनी बार हिलाएँ || કેટલી વાર ફેરવવા
+. **In bed: about every 2 hours**, day and night, if they cannot turn by themselves. The doctor or nurse may allow longer gaps, for example with an air mattress. || **बिस्तर पर: लगभग हर 2 घंटे में**, दिन और रात, अगर वे खुद करवट नहीं ले सकते। डॉक्टर या नर्स इससे लंबा अंतर बता सकते हैं, जैसे एयर मैट्रेस होने पर। || **પથારીમાં: આશરે દર 2 કલાકે**, દિવસે અને રાત્રે, જો તેઓ જાતે પડખું ન ફેરવી શકે. ડૉક્ટર કે નર્સ વધારે લાંબો સમય કહી શકે, જેમ કે એર મેટ્રેસ હોય ત્યારે.
+. **In a chair: at least every hour.** If they can, let them lean forward and to each side every 15 to 20 minutes. || **कुर्सी पर: कम से कम हर घंटे।** वे कर सकें तो हर 15 से 20 मिनट में आगे और दोनों ओर झुकें। || **ખુરશી પર: ઓછામાં ઓછું દર કલાકે.** તેઓ કરી શકે તો દર 15થી 20 મિનિટે આગળ અને બંને બાજુ નમે.
+. An air mattress helps, but it **does not replace turning**. || एयर मैट्रेस मदद करता है, पर **करवट दिलाने की जगह नहीं लेता**। || એર મેટ્રેસ મદદ કરે છે, પણ **પડખું ફેરવવાની જગ્યા લેતું નથી**.
+> The daily chart on this site writes the turning times for you and can be printed. [[home-care-daily-chart.html]] || इस साइट का रोज़ का चार्ट करवट के समय खुद लिख देता है और प्रिंट हो सकता है। [[home-care-daily-chart.html]] || આ સાઇટનો રોજનો ચાર્ટ પડખું ફેરવવાના સમય આપમેળે લખી આપે છે અને પ્રિન્ટ થઈ શકે છે. [[home-care-daily-chart.html]]
+# Placing the pillows || तकिए कैसे लगाएँ || ઓશીકાં કેવી રીતે મૂકવાં
+P side | On the side: one pillow behind the back, one between the knees and ankles || करवट पर: एक तकिया पीठ के पीछे, एक घुटनों और टखनों के बीच || પડખે: એક ઓશીકું પીઠ પાછળ, એક ઘૂંટણ અને ઘૂંટી વચ્ચે
+1 On the side, lean them back a little on the pillow, so that the weight is **not straight on the hip bone**. || करवट पर उन्हें तकिए के सहारे थोड़ा पीछे झुकाएँ, ताकि वज़न **सीधे कूल्हे की हड्डी पर न आए**। || પડખે હોય ત્યારે ઓશીકાના ટેકે સહેજ પાછળ ઢાળો, જેથી વજન **સીધું થાપાના હાડકા પર ન આવે**.
+P heel | On the back: pillow under the calves, heels in the air || पीठ के बल: पिंडलियों के नीचे तकिया, एड़ियाँ हवा में || ચત્તા: પિંડી નીચે ઓશીકું, એડી હવામાં
+1 On the back, put a pillow **under the calves so the heels touch nothing**. Do not put it only under the knees. || पीठ के बल हों तो **पिंडलियों के नीचे तकिया रखें, ताकि एड़ियाँ कहीं न छुएँ**। केवल घुटनों के नीचे न रखें। || ચત્તા હોય ત્યારે **પિંડી નીચે ઓશીકું મૂકો, જેથી એડી ક્યાંય ન અડે**. ફક્ત ઘૂંટણ નીચે ન મૂકો.
+1 Outside meal times, keep the head of the bed low, not above 30 degrees, so that they do not slide down. If they are breathless or tube-fed, follow the doctor's angle. || भोजन के समय को छोड़कर सिरहाना नीचा रखें, 30 डिग्री से ऊपर नहीं, ताकि वे नीचे न फिसलें। साँस की तकलीफ़ हो या नली से खाना दिया जाता हो तो डॉक्टर का बताया कोण रखें। || જમવાના સમય સિવાય માથા તરફનો ભાગ નીચો રાખો, 30 ડિગ્રીથી વધારે નહીં, જેથી તેઓ નીચે ન સરકે. શ્વાસની તકલીફ હોય કે નળીથી ખોરાક અપાતો હોય તો ડૉક્ટરે કહેલો ખૂણો રાખો.
+# Look at these places every day || ये जगहें रोज़ देखें || આ જગ્યાઓ રોજ જુઓ
+P sites | Back of the head, shoulders, elbows, base of the spine, heels. On the side: ear, hip, knee, ankle || सिर का पिछला हिस्सा, कंधे, कोहनी, रीढ़ का निचला सिरा, एड़ियाँ। करवट पर: कान, कूल्हा, घुटना, टखना || માથાનો પાછળનો ભાગ, ખભા, કોણી, કરોડનો નીચેનો છેડો, એડી. પડખે: કાન, થાપો, ઘૂંટણ, ઘૂંટી
+. On brown skin a new sore may look **purple, bluish or darker**, not red. || साँवली त्वचा पर नया घाव लाल नहीं, **बैंगनी, नीला या गहरा** दिख सकता है। || ઘઉંવર્ણી કે શ્યામ ચામડી પર નવો ઘા લાલ નહીં, **જાંબલી, ભૂરો કે ઘેરો** દેખાઈ શકે.
+. Press for a few seconds and let go. **Colour that does not change is a warning.** || कुछ सेकंड दबाकर छोड़ें। **रंग न बदले तो यह चेतावनी है।** || થોડી સેકન્ડ દબાવીને છોડો. **રંગ ન બદલાય તો તે ચેતવણી છે.**
+. Feel with the back of your hand: warmer, harder or spongier than the skin around it, or painful. || हाथ के पिछले हिस्से से छूकर देखें: आसपास से ज़्यादा गरम, सख़्त या पिलपिली त्वचा, या दर्द। || હાથના પાછળના ભાગથી અડીને જુઓ: આસપાસ કરતાં વધારે ગરમ, કઠણ કે પોચી ચામડી, કે દુખાવો.
+> See a mark like this? Keep all weight off that place from now on, and tell the doctor. || ऐसा निशान दिखे? अभी से उस जगह पर ज़रा भी वज़न न आने दें, और डॉक्टर को बताएँ। || આવું નિશાન દેખાય? અત્યારથી જ તે જગ્યા પર જરાય વજન ન આવવા દો, અને ડૉક્ટરને જણાવો.
+# Every day || हर दिन || રોજ
+. Keep the skin clean and dry. Change a wet diaper or sheet **at once**. || त्वचा साफ़ और सूखी रखें। गीला डायपर या चादर **तुरंत** बदलें। || ચામડી ચોખ્ખી અને કોરી રાખો. ભીનું ડાયપર કે ચાદર **તરત** બદલો.
+. Pull the sheet smooth. Remove crumbs, coins, pens and safety pins. || चादर की सिलवटें निकालें। खाने के टुकड़े, सिक्के, पेन और पिन हटाएँ। || ચાદરની કરચલી કાઢો. ખોરાકના કણ, સિક્કા, પેન અને પિન હટાવો.
+. Protein heals skin: dal, milk, curd, paneer, eggs or fish, unless the doctor has limited protein. || प्रोटीन त्वचा को ठीक रखता है: दाल, दूध, दही, पनीर, अंडे या मछली, अगर डॉक्टर ने प्रोटीन कम करने को न कहा हो। || પ્રોટીન ચામડીને સાજી રાખે છે: દાળ, દૂધ, દહીં, પનીર, ઈંડાં કે માછલી, જો ડૉક્ટરે પ્રોટીન ઓછું કરવાનું ન કહ્યું હોય.
+#x Do not || यह न करें || આ ન કરો
+. Do not massage or rub a red or dark area. || लाल या गहरी पड़ी जगह पर मालिश न करें, न रगड़ें। || લાલ કે ઘેરી પડેલી જગ્યા પર માલિશ ન કરો, ઘસો નહીં.
+. Do not use ring or tyre cushions, or water-filled gloves. They press the skin around the hole. || रिंग या ट्यूब जैसी गद्दी, या पानी भरे दस्ताने न लगाएँ। वे छेद के आसपास की त्वचा को दबाते हैं। || રિંગ કે ટાયર જેવી ગાદી, કે પાણી ભરેલાં મોજાં ન વાપરો. તે કાણાની આસપાસની ચામડીને દબાવે છે.
+. Do not drag them up the bed. Lift with a sheet and a second person. || उन्हें घसीटकर ऊपर न खिसकाएँ। चादर से, दूसरे व्यक्ति की मदद से उठाएँ। || તેમને ઘસડીને ઉપર ન ખસેડો. ચાદરથી, બીજી વ્યક્તિની મદદથી ઊંચકો.
+. Do not put turmeric, toothpaste, powder or spirit on a sore, or use a lamp or hot water bag on it. || घाव पर हल्दी, टूथपेस्ट, पाउडर या स्पिरिट न लगाएँ, और बल्ब या गरम पानी की थैली से सेंक न दें। || ઘા પર હળદર, ટૂથપેસ્ટ, પાઉડર કે સ્પિરિટ ન લગાવો, અને લેમ્પ કે ગરમ પાણીની થેલીથી શેક ન કરો.
+#h See a doctor || डॉक्टर को दिखाएँ || ડૉક્ટરને બતાવો
+. **Within a day or two:** a mark that does not fade, a blister, or broken skin, however small || **एक-दो दिन में:** न मिटने वाला निशान, छाला या कटी त्वचा, चाहे छोटी हो || **એક-બે દિવસમાં:** ન જતું નિશાન, ફોલ્લો કે છોલાયેલી ચામડી, ભલે નાની હોય
+. **The same day:** pus, bad smell, black skin, fever, swelling, or pain that is getting worse || **उसी दिन:** पस, बदबू, काली त्वचा, बुखार, सूजन या बढ़ता दर्द || **તે જ દિવસે:** પરુ, દુર્ગંધ, કાળી ચામડી, તાવ, સોજો કે વધતો દુખાવો
+. **Call 108 or 112:** a sore together with new confusion, fast breathing, or cold, blotchy skin || **108 या 112 पर कॉल करें:** घाव के साथ नया भ्रम, तेज़ साँस, या ठंडी, चितकबरी त्वचा || **108 કે 112 પર ફોન કરો:** ઘા સાથે નવી ગૂંચવણ, ઝડપી શ્વાસ, કે ઠંડી, ડાઘાવાળી ચામડી
+@more home-care-moving-lifting.html How to turn someone in bed || बिस्तर पर करवट कैसे दिलाएँ || પથારીમાં પડખું કેવી રીતે ફેરવવું
+@more home-care-daily-chart.html Daily chart to print || प्रिंट के लिए रोज़ का चार्ट || પ્રિન્ટ માટે રોજનો ચાર્ટ
+@src MedlinePlus, preventing pressure ulcers | https://medlineplus.gov/ency/patientinstructions/000147.htm
+@src NICE guideline CG179, pressure ulcers | https://www.nice.org.uk/guidance/cg179/chapter/Recommendations
+@src NHS, pressure ulcers | https://www.nhs.uk/conditions/pressure-sores/
+@src King's College Hospital NHS, preventing pressure ulcers | https://www.kch.nhs.uk/wp-content/uploads/2023/01/1820-Preventing-pressure-ulcers-patient-information-leaflet-2025-v2_FINAL.pdf

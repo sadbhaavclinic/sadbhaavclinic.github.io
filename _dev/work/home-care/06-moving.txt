@@ -1,0 +1,53 @@
+@slug home-care-moving-lifting
+@icon fa-people-pulling
+@group 2
+@title Lifting and Moving Someone Safely at Home, With Pictures
+@desc Turning in bed, sitting up, standing and moving to a chair without hurting your back or their shoulders. English, Hindi and Gujarati.
+@name Moving and lifting safely || सुरक्षित उठाना और बैठाना || સલામત રીતે ઊભા કરવા અને બેસાડવા
+@sub Help them move. Do not carry them || उन्हें हिलने-डुलने में मदद करें, उठाकर न ले जाएँ || તેમને હલવામાં મદદ કરો, ઊંચકીને ન લઈ જાઓ
+@say Turn, sit up, stand, bed to chair || करवट, बैठाना, खड़ा करना, पलंग से कुर्सी || પડખું, બેસાડવા, ઊભા કરવા, પલંગથી ખુરશી
+L Carers hurt their backs, and patients hurt their shoulders, when a move is rushed. Tell them each step and count "one, two, three" together. || जल्दबाज़ी में उठाने से देखभाल करने वाले की कमर और मरीज़ के कंधे को चोट लगती है। हर कदम बताएँ और साथ में "एक, दो, तीन" गिनें। || ઉતાવળમાં ઊભા કરવાથી સંભાળ રાખનારની કમરને અને દર્દીના ખભાને ઈજા થાય છે. દરેક પગલું કહો અને સાથે "એક, બે, ત્રણ" ગણો.
+! **Do not try alone** if they cannot take weight on their legs, are much heavier than you, are very confused, or if you have back pain or are pregnant. Get a second person, and ask a physiotherapist about a belt, slide sheet or hoist. || **अकेले कोशिश न करें** अगर वे पैरों पर वज़न नहीं ले सकते, आपसे काफ़ी भारी हैं, बहुत भ्रम में हैं, या आपकी कमर में दर्द है या आप गर्भवती हैं। दूसरे व्यक्ति को बुलाएँ, और फ़िज़ियोथेरेपिस्ट से बेल्ट, स्लाइड शीट या होइस्ट के बारे में पूछें। || **એકલા પ્રયત્ન ન કરો** જો તેઓ પગ પર વજન ન લઈ શકે, તમારા કરતાં ઘણા ભારે હોય, ખૂબ ગૂંચવણમાં હોય, અથવા તમને કમરનો દુખાવો હોય કે તમે ગર્ભવતી હો. બીજી વ્યક્તિને બોલાવો, અને ફિઝિયોથેરાપિસ્ટને બેલ્ટ, સ્લાઇડ શીટ કે હોઇસ્ટ વિશે પૂછો.
+# Your own body first || पहले अपना शरीर || પહેલાં તમારું શરીર
+. Feet apart, one a little ahead. Bend the knees and hips, not the back. || पैर फैलाकर, एक थोड़ा आगे। घुटने और कूल्हे मोड़ें, कमर नहीं। || પગ પહોળા, એક સહેજ આગળ. ઘૂંટણ અને થાપા વાળો, કમર નહીં.
+. Stay close to them. Turn with small steps, never by twisting your waist. || उनके पास रहें। छोटे कदमों से घूमें, कमर मरोड़कर कभी नहीं। || તેમની નજીક રહો. નાનાં પગલાંથી ફરો, કમર મરડીને ક્યારેય નહીં.
+. Shoes or bare feet, never socks on a smooth floor. Move mats and wires away. || जूते पहनें या नंगे पैर रहें, चिकने फ़र्श पर केवल मोज़े कभी नहीं। चटाई और तार हटा दें। || બૂટ પહેરો કે ખુલ્લા પગે રહો, લીસી ફરસ પર ફક્ત મોજાં ક્યારેય નહીં. પાથરણાં અને વાયર ખસેડી દો.
+# Turning in bed || बिस्तर पर करवट दिलाना || પથારીમાં પડખું ફેરવવું
+1 First move them a little to the far side, so that there is room to turn towards you. Then stand on the side they will face. || पहले उन्हें थोड़ा दूसरी तरफ़ खिसकाएँ, ताकि आपकी ओर मुड़ने की जगह रहे। फिर उस तरफ़ खड़े हों जिधर उनका चेहरा आएगा। || પહેલાં તેમને સહેજ સામી બાજુ ખસેડો, જેથી તમારી તરફ ફરવાની જગ્યા રહે. પછી જે બાજુ તેમનો ચહેરો આવશે ત્યાં ઊભા રહો.
+1 Bring the near arm out from the side, lay the far arm across the chest, and cross the far ankle over the near one. || आपकी ओर वाली बाँह शरीर से थोड़ी दूर रखें, दूसरी बाँह छाती पर रखें, और दूर वाला टखना पास वाले पर चढ़ाएँ। || તમારી બાજુનો હાથ શરીરથી સહેજ દૂર રાખો, બીજો હાથ છાતી પર મૂકો, અને દૂરની ઘૂંટી નજીકની ઘૂંટી પર ચડાવો.
+P roll | One hand behind the shoulder, one behind the hip || एक हाथ कंधे के पीछे, एक कूल्हे के पीछे || એક હાથ ખભા પાછળ, એક થાપા પાછળ
+1 Place one hand behind the far **shoulder**, the other behind the far **hip**. Count, and roll them gently towards you. || एक हाथ दूर वाले **कंधे** के पीछे, दूसरा दूर वाले **कूल्हे** के पीछे रखें। गिनें और धीरे से अपनी ओर घुमाएँ। || એક હાથ દૂરના **ખભા** પાછળ, બીજો દૂરના **થાપા** પાછળ મૂકો. ગણીને હળવેથી તમારી તરફ ફેરવો.
+1 Check that no arm is trapped below, then place the pillows. || देखें कि कोई बाँह नीचे दबी न हो, फिर तकिए लगाएँ। || જુઓ કે કોઈ હાથ નીચે દબાયો નથી, પછી ઓશીકાં મૂકો.
+# Moving up the bed, two people || ऊपर खिसकाना, दो लोग || ઉપર ખસેડવા, બે જણ
+P sheet | Roll the sheet edges close to the body and lift together || चादर के किनारे शरीर के पास तक लपेटें और साथ में उठाएँ || ચાદરની કિનારી શરીર પાસે સુધી વાળો અને સાથે ઊંચકો
+1 Lay the bed flat. Stand one on each side, and roll the edge of the folded sheet up close to the body. || पलंग सीधा करें। दोनों तरफ़ एक-एक व्यक्ति खड़े हों, और मुड़ी हुई चादर का किनारा शरीर के पास तक लपेटें। || પલંગ સીધો કરો. બંને બાજુ એક એક જણ ઊભા રહો, અને વાળેલી ચાદરની કિનારી શરીર પાસે સુધી વાળો.
+1 If they can, they bend their knees and push with their feet. || वे कर सकें तो घुटने मोड़कर पैरों से धक्का दें। || તેઓ કરી શકે તો ઘૂંટણ વાળીને પગથી ધક્કો મારે.
+1 On "three", both lift the sheet just clear of the bed and move towards the head end, shifting your weight from one foot to the other. || "तीन" पर दोनों अपना वज़न एक पैर से दूसरे पैर पर ले जाते हुए चादर को बिस्तर से ज़रा सा उठाकर सिरहाने की ओर ले जाएँ। || "ત્રણ" કહેતાં બંને પોતાનું વજન એક પગથી બીજા પગ પર લઈ જઈને ચાદરને પથારીથી જરાક ઊંચકીને માથા તરફ લઈ જાઓ.
+# From lying to sitting to standing || लेटने से बैठने, फिर खड़े होने तक || સૂતેલામાંથી બેઠા, પછી ઊભા
+1 Roll them onto the side facing you. Lower the legs over the edge as you bring the shoulders up. || उन्हें अपनी ओर करवट दिलाएँ। टाँगें किनारे से नीचे लाते हुए कंधों को ऊपर उठाएँ। || તેમને તમારી તરફ પડખું ફેરવો. પગ ધારથી નીચે લાવતાં ખભા ઉપર લાવો.
+1 **Let them sit for a minute or two.** If they feel dizzy, lay them down again. || **एक-दो मिनट बैठे रहने दें।** चक्कर आए तो फिर लिटा दें। || **એક-બે મિનિટ બેસવા દો.** ચક્કર આવે તો ફરી સુવડાવી દો.
+1 Feet flat, a little apart, tucked under the knees. Shuffle forward to the edge. || दोनों पैर फ़र्श पर, थोड़े फैले, घुटनों के नीचे। किनारे तक आगे खिसकें। || બંને પગ જમીન પર, સહેજ પહોળા, ઘૂંટણ નીચે. ધાર સુધી આગળ ખસે.
+P stand | Hold the belt or the waist. "Nose over toes", then up || बेल्ट या कमर पकड़ें। पहले आगे झुकें, फिर उठें || બેલ્ટ કે કમર પકડો. પહેલાં આગળ નમે, પછી ઊભા થાય
+1 Hold them round the **waist or by a walking belt**. They push on the bed with their hands and lean forward. Up on "three". || उन्हें **कमर से या चलने वाली बेल्ट से** पकड़ें। वे हाथों से बिस्तर पर ज़ोर दें और आगे झुकें। "तीन" पर उठें। || તેમને **કમરથી કે ચાલવાના બેલ્ટથી** પકડો. તેઓ હાથથી પથારી પર જોર આપે અને આગળ નમે. "ત્રણ" પર ઊભા થાય.
+# Bed to chair || पलंग से कुर्सी || પલંગથી ખુરશી
+1 Put the chair close to the bed at a slight angle, on their **stronger side**. **Lock the wheels** and swing the footrests away. || कुर्सी को पलंग से सटाकर, थोड़ी तिरछी, उनकी **मज़बूत तरफ़** रखें। **पहिए लॉक करें** और पैरदान हटा दें। || ખુરશી પલંગની અડોઅડ, સહેજ ત્રાંસી, તેમની **મજબૂત બાજુએ** મૂકો. **પૈડાં લૉક કરો** અને પગ મૂકવાનાં પાટિયાં ખસેડો.
+1 Stand them up, then turn together with small steps until the chair touches the back of their legs. || उन्हें खड़ा करें, फिर छोटे कदमों से साथ घूमें, जब तक कुर्सी उनकी टाँगों के पीछे न छू जाए। || તેમને ઊભા કરો, પછી નાનાં પગલાંથી સાથે ફરો, જ્યાં સુધી ખુરશી તેમના પગના પાછળના ભાગને ન અડે.
+1 They reach back for the arms of the chair. Bend your knees and lower them slowly. || वे पीछे हाथ ले जाकर कुर्सी के हत्थे पकड़ें। आप घुटने मोड़कर उन्हें धीरे से बैठाएँ। || તેઓ પાછળ હાથ લઈ જઈને ખુરશીના હાથા પકડે. તમે ઘૂંટણ વાળીને તેમને ધીમેથી બેસાડો.
+# If they begin to fall || अगर वे गिरने लगें || જો તેઓ પડવા લાગે
+. Do not try to hold their full weight. Stay close, bend your knees, and guide them down to the bed, chair or floor, protecting the head. || पूरा वज़न थामने की कोशिश न करें। पास रहें, घुटने मोड़ें, और सिर बचाते हुए उन्हें बिस्तर, कुर्सी या फ़र्श तक धीरे से ले आएँ। || પૂરું વજન ઝીલવાનો પ્રયત્ન ન કરો. નજીક રહો, ઘૂંટણ વાળો, અને માથું બચાવીને તેમને પથારી, ખુરશી કે જમીન સુધી ધીમેથી લઈ જાઓ.
+. On the floor: do not pull them up. Check for pain and injury first. If they are well, let them turn onto hands and knees and push up on a steady chair. || फ़र्श पर हों तो खींचकर न उठाएँ। पहले दर्द और चोट देखें। ठीक हों तो वे हाथों और घुटनों के बल होकर मज़बूत कुर्सी के सहारे उठें। || જમીન પર હોય તો ખેંચીને ઊભા ન કરો. પહેલાં દુખાવો અને ઈજા જુઓ. બરાબર હોય તો તેઓ હાથ અને ઘૂંટણના ટેકે થઈને મજબૂત ખુરશીના સહારે ઊભા થાય.
+#x Do not || यह न करें || આ ન કરો
+. Do not pull on the arms or lift under the armpits. A weak shoulder can come out of its joint. || बाँहें पकड़कर न खींचें, बगलों से न उठाएँ। कमज़ोर कंधा जोड़ से उतर सकता है। || હાથ પકડીને ન ખેંચો, બગલમાંથી ન ઊંચકો. નબળો ખભો સાંધામાંથી ઊતરી શકે છે.
+. Do not let them hold you round the neck. || उन्हें अपनी गर्दन न पकड़ने दें। || તેમને તમારી ગરદન ન પકડવા દો.
+. Do not use a plastic chair or a chair with unlocked wheels. || प्लास्टिक की कुर्सी या बिना लॉक किए पहियों वाली कुर्सी न लें। || પ્લાસ્ટિકની ખુરશી કે લૉક ન કરેલાં પૈડાંવાળી ખુરશી ન વાપરો.
+#h Call for help || मदद बुलाएँ || મદદ બોલાવો
+. **108 or 112:** after a fall they cannot stand, hit the head, have neck, back or hip pain, or are drowsy || **108 या 112:** गिरने के बाद खड़े न हो सकें, सिर पर लगी हो, गर्दन, कमर या कूल्हे में दर्द हो, या सुस्त हों || **108 કે 112:** પડ્યા પછી ઊભા ન થઈ શકે, માથામાં વાગ્યું હોય, ગરદન, કમર કે થાપામાં દુખાવો હોય, કે સુસ્ત હોય
+. **Doctor:** they become dizzy every time they sit or stand up || **डॉक्टर:** हर बार बैठने या खड़े होने पर चक्कर आएँ || **ડૉક્ટર:** દર વખતે બેસતાં કે ઊભા થતાં ચક્કર આવે
+@more first-aid-fall-fracture-head-injury.html After a fall: first aid || गिरने के बाद प्राथमिक उपचार || પડી ગયા પછી પ્રાથમિક સારવાર
+@more preventing-falls-older-people.html Preventing falls || गिरने से बचाव || પડી જવાથી બચાવ
+@more home-care-bed-sores.html Pillows and turning times || तकिए और करवट का समय || ઓશીકાં અને પડખું ફેરવવાનો સમય
+@src MedlinePlus, turning patients over in bed | https://medlineplus.gov/ency/patientinstructions/000426.htm
+@src MedlinePlus, moving a patient from bed to a wheelchair | https://medlineplus.gov/ency/patientinstructions/000428.htm
+@src Family Caregiver Alliance, transferring a person | https://www.caregiver.org/transferring-person
+@src ACC New Zealand, support to move at home | https://www.acc.co.nz/assets/injury-prevention/support-move-home-acc7116.pdf
+@src UMass Memorial Health, transfer: bed to wheelchair | https://www.ummhealth.org/health-library/transfer-bed-to-wheelchair

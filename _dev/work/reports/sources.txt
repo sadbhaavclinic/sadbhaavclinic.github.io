@@ -1,0 +1,29 @@
+American Diabetes Association, Standards of Care 2026: diagnosis | https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183
+Ministry of Health, India: gestational diabetes guideline | https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf
+CDC: treatment of low blood sugar | https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html
+Dyslipidaemia guideline for India (LDL goals, triglycerides) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11019331
+ICMR standard treatment workflow: hypertension in adults | https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf
+American Heart Association 2025: blood pressure, also in pregnancy | https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/high-bp-top-10
+WHO 2024: haemoglobin cutoffs to define anaemia | https://www.who.int/publications-detail-redirect/9789240088542
+American Academy of Family Physicians: low platelets | https://www.aafp.org/pubs/afp/issues/2022/0900/thrombocytopenia.html
+American Academy of Family Physicians: high white cell count | https://www.aafp.org/pubs/afp/issues/2015/1201/p1004.html
+American Society of Hematology 2026: ferritin limits | https://www.aabb.org/news-resources/news/article/2026/12/08/american-society-of-hematology-issues-new-iron-deficiency-diagnostic-guidelines
+NICE NG239: vitamin B12 deficiency | https://www.nice.org.uk/guidance/NG239/chapter/Recommendations
+US National Institutes of Health: vitamin D | https://ods.od.nih.gov/factsheets/vitaminD-healthprofessional/
+NICE NG145: thyroid disease | https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-assessment-and-management-pdf-66141781496773
+Thyroid limits in pregnancy, with Indian studies | https://pmc.ncbi.nlm.nih.gov/articles/PMC6765031
+KDIGO 2024: chronic kidney disease | https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf
+Creatinine in pregnancy, systematic review | https://pmc.ncbi.nlm.nih.gov/articles/PMC6409397
+Royal College of Pathologists: results that need urgent action | https://www.rcpath.org/asset/BB86B370-1545-4C5A-B5826A2C431934F5/
+High potassium in adults | https://patient.info/doctor/renal-disorders/hyperkalaemia-in-adults
+Society for Endocrinology: high calcium | https://www.endocrinology.org/media/4277/emergency-guidance_acute-hypercalcaemia-in-adults.pdf
+Society for Endocrinology: low calcium | https://gloshospitals.nhs.uk/media/documents/Emergency_Guidance_Acute_Hypocalcaemia_in_Adults.pdf
+Low sodium in primary care, NHS | https://www.nbt.nhs.uk/sites/default/files/Hyponatraemia%20in%20Primary%20Care.pdf
+American Academy of Family Physicians: raised liver enzymes | https://www.aafp.org/pubs/afp/issues/2017/1201/p709.html
+Laboratory reference values, NBME | https://nbme.org/sites/default/files/2024-12/Laboratory_Reference_Values.pdf
+Warfarin and high INR, NHS | https://remedy.bnssg.icb.nhs.uk/media/6346/bnssg-high-inrs-version-32.pdf
+PSA limits by age (NICE NG12) | https://prostatecanceruk.org/media/prqijdkg/6713_navigating_nice_ng12_and_pcrmp_guidelines_on_psa_testing-28922.pdf
+CDC: dengue warning signs | https://www.cdc.gov/Dengue/symptoms/
+WHO: hepatitis B | https://www.who.int/news-room/fact-sheets/detail/hepatitis-b
+NHS England: oxygen readings at home | https://www.england.nhs.uk/coronavirus/wp-content/uploads/sites/52/2022/02/pulse-oximeter-easy-read-2022-digital.pdf
+College of Optometrists: urgency of referrals (eye pressure) | https://www.college-optometrists.org/clinical-guidance/guidance/guidance-annexes/annex-4-urgency-of-referrals-table

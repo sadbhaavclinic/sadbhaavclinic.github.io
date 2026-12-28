@@ -1194,3 +1194,48 @@ To add one: write a new @slug block in _dev/work/sanatan/detail/, with @parent t
 ## 231. Home Exercise: new man and woman (2026-12-28)
 - Home Exercise: the owner's own man and woman. Dhaval sent two pictures (dark hair, dark grey and teal sportswear); all 39 exercises now show 3D models made after them, with new share picture images/home-exercise-card.jpg. Files: images/exercise/model-*, js/home-exercise-body.js, js/home-exercise-figure.js, 3 pages with version tag 20261228d.
 - The older files images/exercise/person-* are no longer used. They can stay; nothing has to be deleted.
+
+## 232. Respectful Gujarati and Hindi (2026-12-28)
+- Asked: Gujarati and Hindi should be more respectful, on the whole website. The site now speaks in tame / aap everywhere,
+  to children too. About 1,300 Gujarati and 2,000 Hindi lines.
+- Not changed: scripture, saints' words, story dialogue, proverbs, quoted phrases, Sanskrit grammar examples.
+
+## 233. Family Health Planner (2026-12-28)
+- Asked: pick a person's age and see which check-ups and vaccines are due, with a printable health record for each family member. 4 pages, English, Hindi and Gujarati.
+- 66 entries by age, sex and health condition; saved people and dates stay in the browser (localStorage fh-family-v1). Own deep teal look on these pages only.
+- Open: the owner is to read _dev/work/family-health/to-check.md, and the Hindi and Gujarati. After that, add the "Medically reviewed" line.
+
+## 234. Calm Mind (2026-12-28)
+- Nine new pages, each in English, Hindi and Gujarati, own lotus-and-water look. Breathing guide, five-senses steps, worry sorter, bedtime finder,
+  two-week phone plan to print, ten Gita verses, and a help page with helplines.
+- Open: the owner is to read _dev/work/calm-mind/to-check.md and ring Jeevan Aastha once. No "Medically reviewed" line until then.
+
+## 235. 21-Day Family Habits (2026-12-28)
+- family-habits.html: 21 small daily challenges in three weeks, six spare ones, who should ask a doctor first, what to do after day 21. English, Hindi, Gujarati.
+- family-habits-chart.html: two A4 charts for the fridge (the 21 challenges; two habits to keep), with the family's names.
+- Fridge-door look on these two pages only. Ticks and names stay on the reader's device.
+- Open: the owner is to read _dev/work/family-habits/to-check.md. After that, add the "Medically reviewed" line.
+
+## 236. Season by Season (2026-12-28)
+- Asked: staying well in summer heat, monsoon and winter, including dengue, stomach infections and red eyes. 7 new pages, English, Hindi and Gujarati
+  on one page: main page with this month's advice, summer, monsoon (find the standing water picture, weekly round), monsoon fever and dengue (which day of
+  fever is it), stomach infections and safe water, winter, eyes in every season.
+- Heat stroke steps, child fever and ORS amounts for children, festival eye care and conjunctivitis are linked, not repeated.
+- Open: the owner to read _dev/work/seasons/to-check.md, and the Hindi and Gujarati. No "Medically reviewed" line until the owner agrees.
+
+## 237. Healthy Yatra and Travel (2026-12-28)
+- Seven clinic-side pages in English, Hindi and Gujarati, own milestone look. "Plan my yatra" helper, packing ticks, printable yatra health card.
+- Doctor's points to check: _dev/work/yatra/to-check.md. Amarnath and Kailash rules are those of 2026: check every spring.
+
+## 238. Caring for Someone at Home (2026-12-28)
+- Asked: a section for families who care for someone at home. 11 new pages, English, Hindi and Gujarati on one page: main page, getting the room
+  ready, bathing and dressing, mouth teeth and eyes, toilet diapers and catheter, feeding and safe swallowing, preventing bed sores, moving and
+  lifting, when to call a doctor, looking after yourself, daily care chart (writes the turning times, prints on one A4 page).
+- Falls, medicines, sleep, food and the family checklist are linked from Elders' Corner, not repeated.
+- Open: the owner to read _dev/work/home-care/to-check.md, and the Hindi and Gujarati. No "Medically reviewed" line until the owner agrees.
+
+## 239. Understand Your Reports (2026-12-28)
+- Asked: families choose from a dropdown of 35 to 40 common tests, enter the result and get common advice, with a disclaimer to consult the doctor first.
+  40 tests, English, Hindi and Gujarati. It asks age, sex, pregnancy, unit, and fasting, diabetes, fever or blood thinner where they matter; takes the lab's
+  printed range; questions an unlikely unit before explaining; saves results only in the reader's browser; prints a list for the doctor.
+- Open: the owner to read _dev/work/reports/to-check.md, and the Hindi and Gujarati. No "Medically reviewed" line until the owner agrees.

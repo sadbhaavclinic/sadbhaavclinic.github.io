@@ -1,0 +1,106 @@
+@slug calm-mind-anger
+@title Anger: What to Do in the First Minute, and After
+@desc Early signs of anger, what to do in the first minute, how to say it later, anger in children and older people, and when to get help.
+@name Anger || क्रोध || ક્રોધ
+@sub Cool down first. Talk after that || पहले शांत हों, फिर बात करें || પહેલાં શાંત થાઓ, પછી વાત કરો
+= Anger tells us that something matters. The harm comes from what we say and do while it is hot. || क्रोध बताता है कि कोई बात हमारे लिए मायने रखती है। नुकसान उससे होता है जो हम गुस्से की गरमी में कहते और करते हैं। || ક્રોધ જણાવે છે કે કોઈ વાત આપણા માટે મહત્ત્વની છે. નુકસાન તેનાથી થાય છે જે આપણે ગુસ્સાની ગરમીમાં કહીએ અને કરીએ છીએ.
+# early | Catch it early || शुरू में ही पहचानें || શરૂઆતમાં જ ઓળખો
+= The body knows first: a hot face, a tight jaw, clenched fists, a loud voice, a fast heart. Learn which one comes first in you. || शरीर को पहले पता चलता है: चेहरा गरम, जबड़ा कसा हुआ, मुट्ठियाँ बंद, आवाज़ तेज़, धड़कन तेज़। देखें कि आपमें सबसे पहले क्या होता है। || શરીરને પહેલાં ખબર પડે છે: ચહેરો ગરમ, જડબું કડક, મુઠ્ઠી બંધ, અવાજ મોટો, ધબકારા ઝડપી. જુઓ કે તમારામાં સૌથી પહેલાં શું થાય છે.
+# minute | The first minute || पहला मिनट || પહેલી મિનિટ
+1 Stop talking. Count to ten, slowly. || बोलना रोकें। धीरे-धीरे दस तक गिनें। || બોલવાનું અટકાવો. ધીમે ધીમે દસ સુધી ગણો.
+1 Breathe out for longer than you breathe in. || जितनी देर साँस लें, उससे ज़्यादा देर छोड़ें। || જેટલી વાર શ્વાસ લો, તેનાથી વધારે વાર છોડો.
+1 Leave the spot if you can, and say when you will be back: "I need ten minutes. Then we will talk." || हो सके तो वहाँ से हट जाएँ, और बताकर जाएँ: "मुझे दस मिनट चाहिए। फिर बात करते हैं।" || બને તો ત્યાંથી ખસી જાઓ, અને કહીને જાઓ: "મને દસ મિનિટ જોઈએ છે. પછી વાત કરીએ."
+1 Do not type, call or drive until you have cooled down. || शांत होने तक न मैसेज लिखें, न फ़ोन करें, न गाड़ी चलाएँ। || શાંત થાઓ ત્યાં સુધી મેસેજ ન લખો, ફોન ન કરો, વાહન ન ચલાવો.
+> "Let it all out" does not work well. A review of 154 studies found that calming the body lowers anger, while hitting a pillow or going for a run did not reliably help. A run is still good for you, but cool down first. || "भड़ास निकाल दो" वाली बात ठीक से काम नहीं करती। 154 अध्ययनों की समीक्षा में शरीर को शांत करने से क्रोध घटा, जबकि तकिए को मारने या दौड़ने से भरोसेमंद फ़ायदा नहीं हुआ। दौड़ना सेहत के लिए अच्छा है, पर पहले शांत हों। || "ભડાસ કાઢી નાખો" વાળી વાત બરાબર કામ કરતી નથી. 154 અભ્યાસોની સમીક્ષામાં શરીરને શાંત કરવાથી ક્રોધ ઘટ્યો, જ્યારે ઓશીકાને મારવાથી કે દોડવાથી ભરોસાપાત્ર ફાયદો ન થયો. દોડવું તબિયત માટે સારું છે, પણ પહેલાં શાંત થાઓ.
+W lotus
+# say | Say it without a fight || झगड़े बिना अपनी बात कहें || ઝઘડા વિના તમારી વાત કહો
+TH Instead of || इसके बजाय || આને બદલે :: Try || यह कहें || આમ કહો
+TR "You never listen!" || "आप कभी सुनते ही नहीं!" || "તમે ક્યારેય સાંભળતા જ નથી!" :: "I feel left out when plans are made without me." || "मुझसे पूछे बिना कुछ तय होता है तो मुझे बुरा लगता है।" || "મને પૂછ્યા વિના કંઈ નક્કી થાય છે ત્યારે મને ખરાબ લાગે છે."
+TR "You always come late." || "आप हमेशा देर से आते हैं।" || "તમે હંમેશાં મોડા આવો છો." :: "I was worried. Please phone me if you will be late." || "मुझे चिंता हो रही थी। देर हो तो एक फ़ोन कर दीजिए।" || "મને ચિંતા થતી હતી. મોડું થવાનું હોય તો એક ફોન કરી દેજો."
+TR Shouting across the room || दूर से चिल्लाना || દૂરથી બૂમો પાડવી :: Sit down, lower the voice, one subject at a time || बैठें, आवाज़ धीमी रखें, एक बार में एक ही बात || બેસો, અવાજ ધીમો રાખો, એક વખતે એક જ વાત
+. If you were wrong, say sorry in plain words, without "but". To a child too. || गलती हो तो सीधे शब्दों में माफ़ी माँगें, "लेकिन" लगाए बिना। बच्चे से भी। || ભૂલ હોય તો સીધા શબ્દોમાં માફી માગો, "પણ" લગાડ્યા વિના. બાળકની પણ.
+# family | Anger in the family || परिवार में क्रोध || પરિવારમાં ક્રોધ
+. A young child in a tantrum cannot listen. Keep them safe, stay near, speak little. Talk when it is over. || ज़िद और गुस्से में छोटा बच्चा सुन नहीं पाता। उसे सुरक्षित रखें, पास रहें, कम बोलें। शांत होने पर बात करें। || જીદ અને ગુસ્સામાં નાનું બાળક સાંભળી શકતું નથી. તેને સલામત રાખો, પાસે રહો, ઓછું બોલો. શાંત થાય પછી વાત કરો.
+. Hitting teaches a child that anger may hit. If your hand rises, step back. || मारने से बच्चा सीखता है कि गुस्से में मारना ठीक है। हाथ उठे तो पीछे हट जाएँ। || મારવાથી બાળક શીખે છે કે ગુસ્સામાં મારવું બરાબર છે. હાથ ઊપડે તો પાછળ ખસી જાઓ.
+. Hunger, pain, poor sleep and alcohol make anger quicker. || भूख, दर्द, कम नींद और शराब से गुस्सा जल्दी आता है। || ભૂખ, દુખાવો, ઓછી ઊંઘ અને દારૂથી ગુસ્સો જલદી આવે છે.
+. New anger or suspicion in an older person can be an illness, such as an infection or a memory problem. See a doctor. If it came on within hours or days, or after a head injury, go the same day. || बड़ी उम्र में नया-नया गुस्सा या शक किसी बीमारी से हो सकता है, जैसे संक्रमण या याददाश्त की बीमारी। डॉक्टर को दिखाएँ। यह कुछ घंटों या दिनों में, या सिर की चोट के बाद शुरू हुआ हो तो उसी दिन जाएँ। || મોટી ઉંમરે નવો નવો ગુસ્સો કે શંકા કોઈ બીમારીથી હોઈ શકે, જેમ કે ચેપ કે યાદશક્તિની બીમારી. ડૉક્ટરને બતાવો. તે થોડા કલાક કે દિવસમાં, કે માથાની ઈજા પછી શરૂ થયો હોય તો તે જ દિવસે જાઓ.
+# help | When to get help || मदद कब लें || મદદ ક્યારે લેવી
+. You have hit someone, broken things, or people at home are afraid of you || आपने किसी पर हाथ उठाया है, चीज़ें तोड़ी हैं, या घर के लोग आपसे डरते हैं || તમે કોઈના પર હાથ ઉપાડ્યો છે, વસ્તુઓ તોડી છે, કે ઘરના લોકો તમારાથી ડરે છે
+. Anger comes with low mood, heavy drinking or no sleep || क्रोध के साथ उदासी, बहुत शराब या नींद न आना || ક્રોધ સાથે ઉદાસી, બહુ દારૂ કે ઊંઘ ન આવવી
+= A doctor or counsellor can teach ways to handle anger. You can also talk to Tele MANAS on 14416, free, day and night. || डॉक्टर या काउंसलर क्रोध सँभालने के तरीके सिखा सकते हैं। आप टेली मानस 14416 पर भी बात कर सकते हैं, मुफ़्त, दिन-रात। || ડૉક્ટર કે કાઉન્સેલર ક્રોધ સંભાળવાની રીતો શીખવી શકે છે. તમે ટેલિ માનસ 14416 પર પણ વાત કરી શકો, મફત, દિવસ-રાત.
+! If someone's anger puts you in danger, it is not your fault and you do not have to calm them. Go to a safe place. Call 112 in an emergency, 181 (women's helpline) or 1098 (children). || किसी के क्रोध से आपको खतरा हो तो यह आपकी गलती नहीं है, और उन्हें शांत करना आपका काम नहीं है। सुरक्षित जगह जाएँ। इमरजेंसी में 112, महिलाओं के लिए 181, बच्चों के लिए 1098 पर फ़ोन करें। || કોઈના ક્રોધથી તમને જોખમ હોય તો તે તમારી ભૂલ નથી, અને તેમને શાંત કરવા એ તમારું કામ નથી. સલામત જગ્યાએ જાઓ. ઇમરજન્સીમાં 112, મહિલાઓ માટે 181, બાળકો માટે 1098 પર ફોન કરો.
+G 02 2.63 | The Gita describes the steps down from anger. The earliest step is the easiest one to stop at. || गीता बताती है कि क्रोध कदम-कदम कैसे गिराता है। पहले कदम पर रुकना सबसे आसान है। || ગીતા બતાવે છે કે ક્રોધ પગથિયે પગથિયે કેવી રીતે નીચે લઈ જાય છે. પહેલા પગથિયે અટકવું સૌથી સહેલું છે.
+SRC NHS: get help with anger | https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anger/
+SRC NHS inform (Scotland): how to control your anger | https://www.nhsinform.scot/healthy-living/mental-wellbeing/anger-management/how-to-control-your-anger/
+SRC Kjærvik SL, Bushman BJ. A meta-analytic review of anger management activities that increase or decrease arousal. Clin Psychol Rev 2024 (PubMed) | https://doi.org/10.1016/j.cpr.2024.102414
+===
+@slug calm-mind-exam-worry
+@title Exam Worry: Help for Students and Parents
+@desc Study methods that work, a plan for the night before and the exam hall, what parents can say, and where a worried student can get help.
+@name Exam Worry || परीक्षा की चिंता || પરીક્ષાની ચિંતા
+@sub For students, and for the parents beside them || विद्यार्थियों के लिए, और उनके साथ खड़े माता-पिता के लिए || વિદ્યાર્થીઓ માટે, અને તેમની સાથે ઊભેલાં માતા-પિતા માટે
+= A little nervousness before an exam is normal. When worry takes over sleep, food or study, it needs attention, just as a fever does. || परीक्षा से पहले थोड़ी घबराहट सामान्य है। जब चिंता नींद, भोजन या पढ़ाई पर हावी हो जाए, तब बुखार की तरह उस पर भी ध्यान देना चाहिए। || પરીક્ષા પહેલાં થોડો ગભરાટ સામાન્ય છે. ચિંતા ઊંઘ, ભોજન કે ભણતર પર હાવી થઈ જાય ત્યારે તાવની જેમ તેના પર પણ ધ્યાન આપવું જોઈએ.
+# study | Study in a way that lowers worry || ऐसे पढ़ें कि चिंता घटे || એવી રીતે ભણો કે ચિંતા ઘટે
+. Close the book and write what you remember. Testing yourself works better than reading again. || किताब बंद करके जो याद है वह लिखें। बार-बार पढ़ने से ज़्यादा असर खुद को परखने का होता है। || પુસ્તક બંધ કરીને જે યાદ હોય તે લખો. ફરી ફરી વાંચવા કરતાં પોતાને ચકાસવાની અસર વધારે હોય છે.
+. Return to a chapter after a day, then after a week. Several short sessions beat one long night. || एक अध्याय को एक दिन बाद, फिर एक हफ़्ते बाद दोहराएँ। एक लंबी रात से कई छोटी बैठकें बेहतर हैं। || એક પ્રકરણ એક દિવસ પછી, પછી એક અઠવાડિયા પછી ફરી કરો. એક લાંબી રાત કરતાં ઘણી ટૂંકી બેઠકો સારી.
+. Solve old papers with a clock. The exam hall then feels familiar. || पुराने पेपर समय देखकर हल करें। इससे परीक्षा हॉल अपना-सा लगता है। || જૂનાં પેપર સમય જોઈને ઉકેલો. તેથી પરીક્ષા હૉલ જાણીતો લાગે છે.
+. Study for 40 to 50 minutes, then take a 10-minute break without the phone. || 40 से 50 मिनट पढ़ें, फिर 10 मिनट का ब्रेक लें, फ़ोन के बिना। || 40થી 50 મિનિટ ભણો, પછી 10 મિનિટનો વિરામ લો, ફોન વગર.
+. Do not measure yourself by a friend's hours or marks. || अपने दोस्त के घंटों या नंबरों से खुद को न नापें। || મિત્રના કલાકો કે માર્ક્સથી પોતાને ન માપો.
+. Teenagers need 8 to 10 hours of sleep. Sleep is when the brain stores what you studied. || किशोरों को 8 से 10 घंटे की नींद चाहिए। पढ़ा हुआ दिमाग में नींद के समय ही पक्का होता है। || કિશોરોને 8થી 10 કલાકની ઊંઘ જોઈએ. ભણેલું મગજમાં ઊંઘ દરમિયાન જ પાકું થાય છે.
+# plan | The night before, and the day || एक रात पहले, और परीक्षा का दिन || આગલી રાત, અને પરીક્ષાનો દિવસ
+TH When || कब || ક્યારે :: What to do || क्या करें || શું કરવું
+TR The evening before || एक शाम पहले || આગલી સાંજે :: Pack the hall ticket, pens and water. Look over short notes. Start nothing new. Sleep at your usual time. || हॉल टिकट, पेन और पानी रख लें। छोटे नोट्स देखें। नया कुछ शुरू न करें। रोज़ के समय पर सोएँ। || હૉલ ટિકિટ, પેન અને પાણી મૂકી દો. ટૂંકી નોંધ જુઓ. નવું કંઈ શરૂ ન કરો. રોજના સમયે સૂઓ.
+TR The morning || सुबह || સવારે :: Eat something you eat every day. Reach half an hour early. Stay away from "Did you do this chapter?" talk. || वही खाएँ जो रोज़ खाते हैं। आधा घंटा पहले पहुँचें। "यह चैप्टर किया?" वाली बातों से दूर रहें। || રોજ ખાતા હો તે જ ખાઓ. અડધો કલાક વહેલા પહોંચો. "આ ચૅપ્ટર કર્યું?" વાળી વાતોથી દૂર રહો.
+TR In the hall || हॉल में || હૉલમાં :: Three slow breaths, in to 4 and out to 6. Read the whole paper. Begin with a question you know. || तीन धीमी साँसें, 4 तक गिनकर लें, 6 तक गिनकर छोड़ें। पूरा पेपर पढ़ें। जो आता है उससे शुरू करें। || ત્રણ ધીમા શ્વાસ, 4 સુધી ગણીને લો, 6 સુધી ગણીને છોડો. આખું પેપર વાંચો. જે આવડે છે તેનાથી શરૂ કરો.
+TR If the mind goes blank || दिमाग खाली हो जाए || મગજ ખાલી થઈ જાય :: Put the pen down. Feel your feet on the floor, breathe out slowly, go to another question. It usually comes back. || पेन रख दें। पैरों को ज़मीन पर महसूस करें, धीरे साँस छोड़ें, दूसरे सवाल पर जाएँ। अक्सर याद लौट आती है। || પેન મૂકી દો. પગ જમીન પર અનુભવો, ધીમેથી શ્વાસ છોડો, બીજા સવાલ પર જાઓ. મોટે ભાગે યાદ પાછું આવે છે.
+TR After the paper || पेपर के बाद || પેપર પછી :: Do not compare answers. Eat, rest, then open the next subject. || उत्तर न मिलाएँ। खाएँ, आराम करें, फिर अगला विषय खोलें। || જવાબ ન સરખાવો. ખાઓ, આરામ કરો, પછી આગલો વિષય ખોલો.
+# parents | For parents || माता-पिता के लिए || માતા-પિતા માટે
+TH This hurts || यह चुभता है || આ દુખે છે :: This helps || यह सहारा देता है || આ સહારો આપે છે
+TR "Look at Sharmaji's son." || "शर्मा जी के बेटे को देखो।" || "શર્માજીના દીકરાને જો." :: "I can see how hard you are working." || "मुझे दिख रहा है कि आप कितनी मेहनत कर रहे हैं।" || "મને દેખાય છે કે તમે કેટલી મહેનત કરો છો."
+TR "Our honour depends on this result." || "हमारी इज़्ज़त इस रिज़ल्ट पर टिकी है।" || "અમારી આબરૂ આ રિઝલ્ટ પર છે." :: "Whatever the result, you are ours, and we will plan the next step together." || "रिज़ल्ट जो भी हो, आप हमारे हैं, और अगला कदम हम मिलकर सोचेंगे।" || "રિઝલ્ટ જે આવે તે, તમે અમારા છો, અને આગલું પગલું આપણે સાથે વિચારીશું."
+TR "How many marks will you get?" || "कितने नंबर आएँगे?" || "કેટલા માર્ક્સ આવશે?" :: "Shall we walk for ten minutes?" || "दस मिनट टहलने चलें?" || "દસ મિનિટ ચાલવા જઈએ?"
+. Keep the house ordinary: normal meals, normal bedtime, a little laughter. || घर का माहौल सामान्य रखें: रोज़ जैसा खाना, रोज़ के समय पर सोना, थोड़ी हँसी। || ઘરનું વાતાવરણ સામાન્ય રાખો: રોજ જેવું ભોજન, રોજના સમયે સૂવું, થોડું હસવું.
+. On result day, be at home or stay in touch. If the marks are low, hold your advice for a few days. Stay close first. || रिज़ल्ट के दिन घर पर रहें या संपर्क में रहें। नंबर कम आएँ तो सलाह कुछ दिन बाद दें। पहले साथ रहें। || રિઝલ્ટના દિવસે ઘરે રહો કે સંપર્કમાં રહો. માર્ક્સ ઓછા આવે તો સલાહ થોડા દિવસ પછી આપો. પહેલાં સાથે રહો.
+. There is a next exam, a supplementary exam, another course. Say this aloud before the result, not only after. || अगली परीक्षा है, पूरक परीक्षा है, दूसरा कोर्स है। यह बात रिज़ल्ट के बाद ही नहीं, पहले भी कहें। || આગલી પરીક્ષા છે, પૂરક પરીક્ષા છે, બીજો કોર્સ છે. આ વાત રિઝલ્ટ પછી જ નહીં, પહેલાં પણ કહો.
+# help | Signs that a student needs help || विद्यार्थी को मदद चाहिए, इसके संकेत || વિદ્યાર્થીને મદદ જોઈએ છે તેના સંકેત
+. Not sleeping or eating for days, or crying often || कई दिनों से नींद या खाना नहीं, या बार-बार रोना || ઘણા દિવસથી ઊંઘ કે ખાવાનું નહીં, કે વારંવાર રડવું
+. Staying away from friends, family or school || दोस्तों, परिवार या स्कूल से दूर रहना || મિત્રો, પરિવાર કે શાળાથી દૂર રહેવું
+. Stomach ache, vomiting or shaking before every paper || हर पेपर से पहले पेट दर्द, उल्टी या कँपकँपी || દરેક પેપર પહેલાં પેટમાં દુખાવો, ઊલટી કે ધ્રુજારી
+. Saying "I am useless", "I am a burden" or "It is better if I am not here" || "मैं किसी काम का नहीं", "मैं बोझ हूँ" या "मैं न रहूँ तो अच्छा" जैसी बातें || "હું કોઈ કામનો નથી", "હું બોજ છું" કે "હું ન હોઉં તો સારું" જેવી વાતો
+! If a student talks of dying or not wanting to live, take it seriously every time. Do not scold, and do not leave them alone. Call Tele MANAS on 14416, free, day and night. If there is danger now, call 112. || विद्यार्थी मरने या न जीने की बात करे तो हर बार उसे गंभीरता से लें। डाँटें नहीं, और अकेला न छोड़ें। टेली मानस 14416 पर फ़ोन करें, मुफ़्त, दिन-रात। अभी खतरा हो तो 112 पर फ़ोन करें। || વિદ્યાર્થી મરવાની કે ન જીવવાની વાત કરે તો દર વખતે તેને ગંભીરતાથી લો. ઠપકો ન આપો, અને એકલા ન છોડો. ટેલિ માનસ 14416 પર ફોન કરો, મફત, દિવસ-રાત. અત્યારે જોખમ હોય તો 112 પર ફોન કરો.
+> CBSE has a free line for its students, 1800-11-8004. Counsellors take calls on working days around the board exams, and the dates change each year. Other boards announce their own lines at exam time. || CBSE के विद्यार्थियों के लिए मुफ़्त नंबर 1800-11-8004 है। बोर्ड परीक्षा के आसपास काम के दिनों में काउंसलर बात करते हैं, और तारीखें हर साल बदलती हैं। दूसरे बोर्ड परीक्षा के समय अपने नंबर बताते हैं। || CBSEના વિદ્યાર્થીઓ માટે મફત નંબર 1800-11-8004 છે. બોર્ડ પરીક્ષાની આસપાસ કામના દિવસોમાં કાઉન્સેલર વાત કરે છે, અને તારીખો દર વર્ષે બદલાય છે. બીજાં બોર્ડ પરીક્ષાના સમયે પોતાના નંબર જાહેર કરે છે.
+G 02 2.47 | Study is in your hands. The marks are not fully in anyone's hands. Put your heart into the part that is yours. || पढ़ाई आपके हाथ में है। नंबर पूरी तरह किसी के हाथ में नहीं। जो हिस्सा आपका है, उसमें मन लगाएँ। || ભણવું તમારા હાથમાં છે. માર્ક્સ પૂરેપૂરા કોઈના હાથમાં નથી. જે ભાગ તમારો છે, તેમાં મન લગાવો.
+SRC Berkshire Healthcare NHS: exam stress | https://www.berkshirehealthcare.nhs.uk/advice/managing-feelings/exam-stress
+SRC Dunlosky J et al. Improving students' learning with effective learning techniques. Psychol Sci Public Interest 2013 (PubMed) | https://doi.org/10.1177/1529100612453266
+SRC CBSE press release on psycho-social counselling, 6 January 2026 | https://www.cbse.gov.in/cbsenew/documents/Press_Release_Psycho_Social_Counseling_06012026.pdf
+SRC US Centers for Disease Control and Prevention: About Sleep | https://www.cdc.gov/sleep/about/index.html
+===
+@slug calm-mind-phone-habits
+@title Too Much Phone Time: A Two-Week Plan for the Family
+@desc How to cut phone time without a fight: a two-week plan to tick, small changes to the phone, house rules for all ages, and when to ask for help.
+@name Too Much Phone || फ़ोन कम करें || ફોન ઓછો કરીએ
+@sub Two weeks, ten small changes, the whole family || दो हफ़्ते, दस छोटे बदलाव, पूरा परिवार || બે અઠવાડિયાં, દસ નાના ફેરફાર, આખો પરિવાર
+= The phone is useful, and it is also built to hold us. Changing the phone and the room works better than relying on willpower. || फ़ोन काम का है, और हमें रोके रखने के लिए ही बनाया भी गया है। सिर्फ़ मन पर ज़ोर डालने से बेहतर है कि फ़ोन की सेटिंग और कमरे की आदत बदलें। || ફોન કામનો છે, અને આપણને પકડી રાખવા માટે જ બનાવાયો પણ છે. ફક્ત મન પર જોર કરવા કરતાં ફોનનું સેટિંગ અને રૂમની ટેવ બદલવી સારી.
+# signs | Is it too much? || क्या यह ज़्यादा है? || શું આ વધારે છે?
+. You pick it up without knowing why. || आप बिना वजह फ़ोन उठा लेते हैं। || તમે કારણ વિના ફોન ઉપાડી લો છો.
+. Sleep, study, work or talk at home is getting less. || नींद, पढ़ाई, काम या घर की बातचीत घट रही है। || ઊંઘ, ભણતર, કામ કે ઘરની વાતચીત ઘટી રહી છે.
+. You feel restless or cross without it. || उसके बिना बेचैनी या चिड़चिड़ापन होता है। || તેના વિના બેચેની કે ચીડ થાય છે.
+. Eyes, neck or thumb hurt by evening. || शाम तक आँखें, गर्दन या अँगूठा दुखने लगता है। || સાંજ સુધીમાં આંખો, ગરદન કે અંગૂઠો દુખવા લાગે છે.
+# plan | The two-week plan || दो हफ़्ते की योजना || બે અઠવાડિયાંની યોજના
+= Add one change a day. Your ticks are kept on this device only. || रोज़ एक बदलाव जोड़ें। आपके टिक सिर्फ़ इसी फ़ोन या कंप्यूटर पर रहते हैं। || રોજ એક ફેરફાર ઉમેરો. તમારા ટિક ફક્ત આ જ ફોન કે કમ્પ્યુટર પર રહે છે.
+W plan
+# proof | Does it help? || क्या इससे फ़ायदा होता है? || શું આનાથી ફાયદો થાય છે?
+= In one trial, students who kept to two hours a day or less for three weeks had less stress and low mood, and slept better. The effect was small to moderate, and it faded as phone use crept back. So the habits matter more than the two weeks. || एक परीक्षण में जिन विद्यार्थियों ने तीन हफ़्ते तक फ़ोन दिन में दो घंटे या उससे कम रखा, उनका तनाव और उदासी घटी और नींद सुधरी। असर थोड़ा से मध्यम था, और फ़ोन बढ़ने के साथ घटता गया। इसलिए दो हफ़्तों से ज़्यादा महत्व आदत का है। || એક પરીક્ષણમાં જે વિદ્યાર્થીઓએ ત્રણ અઠવાડિયાં સુધી ફોન દિવસમાં બે કલાક કે તેથી ઓછો રાખ્યો, તેમનો તણાવ અને ઉદાસી ઘટ્યાં અને ઊંઘ સુધરી. અસર થોડીથી મધ્યમ હતી, અને ફોન વધતાં ઘટતી ગઈ. તેથી બે અઠવાડિયાં કરતાં ટેવ વધારે મહત્ત્વની છે.
+# rules | House rules that work || घर के नियम जो चलते हैं || ઘરના નિયમ જે ચાલે છે
+. The rules are for parents and grandparents too. Children copy what they see. || नियम माता-पिता और दादा-दादी के लिए भी हों। बच्चे वही करते हैं जो देखते हैं। || નિયમ માતા-પિતા અને દાદા-દાદી માટે પણ હોય. બાળકો જે જુએ છે તે જ કરે છે.
+. No phones at meals and none in bed. || खाने के समय फ़ोन नहीं, और बिस्तर में भी नहीं। || જમતી વખતે ફોન નહીં, અને પથારીમાં પણ નહીં.
+. Decide the stopping point before starting: one episode, one match, twenty minutes. || शुरू करने से पहले तय करें कि कहाँ रुकना है: एक एपिसोड, एक मैच, बीस मिनट। || શરૂ કરતાં પહેલાં નક્કી કરો કે ક્યાં અટકવું: એક એપિસોડ, એક મૅચ, વીસ મિનિટ.
+. Give something in its place: cards, carrom, cooking, a walk, a story from Dada or Nani. || उसकी जगह कुछ दें: ताश, कैरम, खाना बनाना, टहलना, दादा या नानी की कहानी। || તેની જગ્યાએ કંઈક આપો: પત્તાં, કૅરમ, રસોઈ, ચાલવું, દાદા કે નાનીની વાર્તા.
+. Do not snatch a phone away. Give a five-minute notice. || फ़ोन छीनें नहीं। पाँच मिनट पहले बता दें। || ફોન ઝૂંટવો નહીં. પાંચ મિનિટ પહેલાં કહી દો.
+# help | When to ask for help || मदद कब लें || મદદ ક્યારે લેવી
+= See a doctor or counsellor if a person cannot stop even though school, work, sleep or relationships are breaking down, if there is betting or money loss in games, or if someone is being threatened or bullied online. For online threats and money fraud, call 1930. || अगर पढ़ाई, काम, नींद या रिश्ते बिगड़ रहे हों और फिर भी व्यक्ति रुक न पाए, खेल में सट्टा या पैसे का नुकसान हो, या ऑनलाइन धमकी या परेशानी मिल रही हो, तो डॉक्टर या काउंसलर से मिलें। ऑनलाइन धमकी और पैसे की ठगी के लिए 1930 पर फ़ोन करें। || ભણતર, કામ, ઊંઘ કે સંબંધો બગડતા હોય છતાં વ્યક્તિ અટકી ન શકે, રમતમાં સટ્ટો કે પૈસાનું નુકસાન હોય, કે ઑનલાઇન ધમકી કે હેરાનગતિ થતી હોય, તો ડૉક્ટર કે કાઉન્સેલરને મળો. ઑનલાઇન ધમકી અને પૈસાની છેતરપિંડી માટે 1930 પર ફોન કરો.
+L screens-children-family-plan.html,screens-gaming-eyes-hindi.html,screens-gaming-eyes-gujarati.html | Screens and children's eyes || स्क्रीन और बच्चों की आँखें || સ્ક્રીન અને બાળકોની આંખો | Screen time by age and eye-friendly habits || स्क्रीन, गेम और आँखों की देखभाल || સ્ક્રીન, ગેમ અને આંખોની સંભાળ
+G 02 2.70 | Messages will keep coming, like rivers to the sea. You can let them come without running after each one. || मैसेज आते रहेंगे, जैसे समुद्र में नदियाँ। हर एक के पीछे दौड़े बिना उन्हें आने दे सकते हैं। || મેસેજ આવતા રહેશે, જેમ સમુદ્રમાં નદીઓ. દરેકની પાછળ દોડ્યા વિના તેમને આવવા દઈ શકો.
+SRC Pieh C et al. Smartphone screen time reduction improves mental health: a randomized controlled trial. BMC Med 2025 (PubMed) | https://doi.org/10.1186/s12916-025-03944-z
+SRC Schmidt-Persson J et al. Screen media use and mental health of children and adolescents. JAMA Netw Open 2024 (PubMed) | https://doi.org/10.1001/jamanetworkopen.2024.19881
+SRC National Commission for Women: helplines, including 1930 for cyber crime | https://www.ncw.gov.in/other-useful-helplines/

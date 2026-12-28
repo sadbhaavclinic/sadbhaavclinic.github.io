@@ -1,0 +1,33 @@
+@slug home-care-mouth-teeth-eyes
+@icon fa-tooth
+@group 1
+@title Mouth, Teeth and Eye Care for Someone in Bed
+@desc Brushing another person's teeth, cleaning dentures, care when swallowing is weak, and cleaning sticky eyes. English, Hindi and Gujarati.
+@name Mouth, teeth and eyes || मुँह, दाँत और आँखें || મોં, દાંત અને આંખો
+@sub Two minutes, twice a day || दो मिनट, दिन में दो बार || બે મિનિટ, દિવસમાં બે વાર
+@say Brushing, dentures, dry mouth, sticky eyes || ब्रश, नकली दाँत, सूखा मुँह, चिपचिपी आँखें || બ્રશ, ચોકઠું, સૂકું મોં, ચીકણી આંખો
+L A clean mouth makes food taste better. It matters even more when swallowing is weak, because germs from the mouth can reach the lungs. || मुँह साफ़ हो तो खाना अच्छा लगता है। निगलने में कमज़ोरी हो तो यह और भी ज़रूरी है, क्योंकि मुँह के कीटाणु फेफड़ों तक पहुँच सकते हैं। || મોં ચોખ્ખું હોય તો જમવાનું ભાવે છે. ગળવામાં નબળાઈ હોય તો તે વધારે જરૂરી છે, કારણ કે મોઢાના જીવાણુ ફેફસાં સુધી પહોંચી શકે છે.
+# Brushing someone's teeth || किसी के दाँत ब्रश करना || કોઈના દાંતે બ્રશ કરવું
+1 Sit them **upright**, chin slightly down, with a towel on the chest. If they cannot sit, turn them on their side. || उन्हें **सीधा बैठाएँ**, ठोड़ी थोड़ी नीचे, छाती पर तौलिया। बैठ न सकें तो करवट पर लिटाएँ। || તેમને **ટટ્ટાર બેસાડો**, દાઢી સહેજ નીચે, છાતી પર ટુવાલ. બેસી ન શકે તો પડખે સુવડાવો.
+1 Use a small soft brush and a pea-sized bit of fluoride toothpaste. If swallowing is weak, use only a smear. || छोटा नरम ब्रश और मटर के दाने जितना फ़्लोराइड टूथपेस्ट लें। निगलने में कमज़ोरी हो तो बहुत ज़रा सा लगाएँ। || નાનું નરમ બ્રશ અને વટાણાના દાણા જેટલી ફ્લોરાઇડ ટૂથપેસ્ટ લો. ગળવામાં નબળાઈ હોય તો સાવ જરાક જ લગાવો.
+1 Brush teeth and gums gently, then the tongue. Let them spit, or wipe the foam out with a damp cloth. || दाँत और मसूड़े हल्के से साफ़ करें, फिर जीभ। उन्हें थूकने दें, या गीले कपड़े से झाग पोंछ लें। || દાંત અને પેઢાં હળવેથી સાફ કરો, પછી જીભ. તેમને થૂંકવા દો, અથવા ભીના કપડાથી ફીણ લૂછી લો.
+1 After every meal, look inside the cheeks for food, above all on the weak side after a stroke. || हर भोजन के बाद गालों के अंदर देखें कि खाना तो नहीं रह गया, खासकर लकवे के बाद कमज़ोर तरफ़। || દરેક ભોજન પછી ગાલની અંદર જુઓ કે ખોરાક રહી તો નથી ગયો, ખાસ કરીને લકવા પછી નબળી બાજુએ.
+> Keep your fingers out from between the teeth. A person who is confused may bite without meaning to. || अपनी उँगलियाँ दाँतों के बीच न रखें। भ्रम की हालत में व्यक्ति अनजाने में काट सकते हैं। || તમારી આંગળીઓ દાંત વચ્ચે ન રાખો. ગૂંચવણમાં હોય તે વ્યક્તિ અજાણતાં કરડી શકે છે.
+# Dentures || नकली दाँत || ચોકઠું
+. Take them out every night. Brush them over a basin with water in it, and keep them in clean water. || रोज़ रात को निकालें। पानी भरे तसले के ऊपर ब्रश से साफ़ करें और साफ़ पानी में रखें। || રોજ રાત્રે કાઢી લો. પાણી ભરેલા તબકડા ઉપર બ્રશથી સાફ કરો અને ચોખ્ખા પાણીમાં રાખો.
+. Clean the gums and tongue too, before the dentures go back. || नकली दाँत वापस लगाने से पहले मसूड़े और जीभ भी साफ़ करें। || ચોકઠું પાછું પહેરાવતાં પહેલાં પેઢાં અને જીભ પણ સાફ કરો.
+. Do not use hot water. It can bend them. || गरम पानी न लें। उससे वे टेढ़े हो सकते हैं। || ગરમ પાણી ન વાપરો. તેનાથી ચોકઠું વાંકું થઈ શકે છે.
+# Dry mouth and lips || सूखा मुँह और होंठ || સૂકું મોં અને હોઠ
+. Wipe the mouth with a damp soft cloth every few hours, and put petroleum jelly on the lips. If oxygen is running, ask for a water-based jelly instead. || हर कुछ घंटे में गीले नरम कपड़े से मुँह पोंछें और होंठों पर वैसलीन लगाएँ। ऑक्सीजन चल रही हो तो पानी से बनी जेली के बारे में पूछें। || દર થોડા કલાકે ભીના નરમ કપડાથી મોં લૂછો અને હોઠ પર વેસેલિન લગાવો. ઑક્સિજન ચાલુ હોય તો પાણીવાળી જેલી વિશે પૂછો.
+# Cleaning the eyes || आँखें साफ़ करना || આંખો સાફ કરવી
+1 Wash your hands. Dip clean cotton or gauze in water that was boiled and cooled. || हाथ धोएँ। उबालकर ठंडे किए पानी में साफ़ रूई या गॉज़ भिगोएँ। || હાથ ધુઓ. ઉકાળીને ઠંડા કરેલા પાણીમાં ચોખ્ખું રૂ કે ગૉઝ બોળો.
+1 With the eye closed, wipe once **from the nose side outwards**. Throw that piece away and take a new one for each wipe and for the other eye. || आँख बंद रखकर **नाक की तरफ़ से बाहर की ओर** एक बार पोंछें। वह टुकड़ा फेंक दें। हर बार और दूसरी आँख के लिए नया टुकड़ा लें। || આંખ બંધ રાખીને **નાક તરફથી બહારની તરફ** એક વાર લૂછો. તે ટુકડો ફેંકી દો. દર વખતે અને બીજી આંખ માટે નવો ટુકડો લો.
+> If the eyelids do not close fully in sleep or after a stroke, the eye can dry and get a sore. Ask an eye doctor for drops or ointment. Do not put rose water, honey, kajal or milk in the eye. || नींद में या लकवे के बाद पलकें पूरी बंद न हों तो आँख सूख सकती है और घाव हो सकता है। आँख के डॉक्टर से बूँदें या मरहम पूछें। आँख में गुलाब जल, शहद, काजल या दूध न डालें। || ઊંઘમાં કે લકવા પછી પોપચાં પૂરાં બંધ ન થાય તો આંખ સુકાઈ શકે અને ચાંદું પડી શકે. આંખના ડૉક્ટરને ટીપાં કે મલમ પૂછો. આંખમાં ગુલાબજળ, મધ, કાજળ કે દૂધ ન નાખો.
+#h Show the doctor or dentist || डॉक्टर या दाँतों के डॉक्टर को दिखाएँ || ડૉક્ટર કે દાંતના ડૉક્ટરને બતાવો
+. White or red patches in the mouth, or pain on eating || मुँह में सफ़ेद या लाल धब्बे, या खाते समय दर्द || મોંમાં સફેદ કે લાલ ડાઘ, કે ખાતી વખતે દુખાવો
+. A loose tooth, which could be swallowed or breathed in || हिलता हुआ दाँत, जो निगला जा सकता है या साँस की नली में जा सकता है || હાલતો દાંત, જે ગળાઈ જાય કે શ્વાસનળીમાં જઈ શકે
+. A red or painful eye, a white spot on the eye, pus, or sight that is suddenly worse: the same day || लाल या दर्द वाली आँख, आँख पर सफ़ेद धब्बा, पस, या अचानक कम दिखना: उसी दिन || લાલ કે દુખતી આંખ, આંખ પર સફેદ ડાઘ, પરુ, કે અચાનક ઓછું દેખાવું: તે જ દિવસે
+@more home-care-feeding-swallowing.html Feeding and safe swallowing || खिलाना और सुरक्षित निगलना || જમાડવું અને સલામત ગળવું
+@more eye-drops-safety-older-people.html Giving eye drops safely || आँख की बूँदें, सुरक्षित तरीके से || આંખનાં ટીપાં, સલામત રીતે
+@src Oxford Health NHS, mouth care for people with swallowing problems | https://oxfordhealth.nhs.uk/wp-content/uploads/2011/03/OH-020.20-Mouth-care-for-people-with-swallowing-problems.pdf
+@src NICE, oral health for adults in care homes | https://www.nice.org.uk/guidance/NG48/chapter/Recommendations

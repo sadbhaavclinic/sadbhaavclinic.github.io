@@ -1,0 +1,38 @@
+@slug home-care-room-setup
+@icon fa-bed
+@group 1
+@title Setting Up a Room for Home Care After Hospital
+@desc The bed, light, bell and supplies you need before someone comes home from hospital, and what to ask on discharge day. English, Hindi and Gujarati.
+@name Getting the room ready || कमरा तैयार करना || રૂમ તૈયાર કરવો
+@sub An hour of preparation saves many tired nights || एक घंटे की तैयारी कई थकी रातें बचाती है || એક કલાકની તૈયારી ઘણી થાકેલી રાતો બચાવે છે
+@say Bed, light, bell and supplies || पलंग, रोशनी, घंटी और सामान || પલંગ, લાઇટ, ઘંટડી અને સામાન
+L Choose a room near the toilet and near the family, with daylight and fresh air. A person who can see and hear the house feels less alone. || ऐसा कमरा चुनें जो शौचालय और परिवार के पास हो, जहाँ दिन की रोशनी और ताज़ी हवा आए। घर की हलचल दिखे और सुनाई दे तो अकेलापन कम लगता है। || એવો રૂમ પસંદ કરો જે ટોઇલેટ અને પરિવારની નજીક હોય, જ્યાં દિવસનું અજવાળું અને તાજી હવા આવે. ઘરની હલચલ દેખાય અને સંભળાય તો એકલતા ઓછી લાગે છે.
+# The bed || पलंग || પલંગ
+. **Height matters most.** When the person sits on the edge, both feet should rest flat on the floor. || **ऊँचाई सबसे ज़रूरी है।** किनारे पर बैठने पर दोनों पैर फ़र्श पर पूरे टिकने चाहिए। || **ઊંચાઈ સૌથી મહત્ત્વની છે.** ધારે બેસે ત્યારે બંને પગ જમીન પર પૂરા ટેકવાવા જોઈએ.
+. Leave space to stand on both sides, so that two people can help. || दोनों तरफ़ खड़े होने की जगह रखें, ताकि दो लोग मदद कर सकें। || બંને બાજુ ઊભા રહેવાની જગ્યા રાખો, જેથી બે જણ મદદ કરી શકે.
+. For someone in bed most of the day, ask the doctor about an **air mattress** and a bed whose head end can be raised. Both can usually be rented. || जो दिन का ज़्यादातर समय बिस्तर पर हों, उनके लिए डॉक्टर से **एयर मैट्रेस** और सिरहाना उठने वाले पलंग के बारे में पूछें। दोनों अक्सर किराए पर मिल जाते हैं। || જેઓ દિવસનો મોટો ભાગ પથારીમાં હોય, તેમના માટે ડૉક્ટરને **એર મેટ્રેસ** અને માથા તરફથી ઊંચો થાય એવા પલંગ વિશે પૂછો. બંને મોટે ભાગે ભાડે મળે છે.
+. Use a smooth cotton sheet, a waterproof sheet under it, and one folded sheet across the middle for turning. || सूती चादर बिना सिलवट के बिछाएँ, उसके नीचे वॉटरप्रूफ़ शीट, और बीच में करवट दिलाने के लिए एक मुड़ी हुई चादर। || કરચલી વગરની સુતરાઉ ચાદર પાથરો, તેની નીચે વોટરપ્રૂફ શીટ, અને વચ્ચે પડખું ફેરવવા માટે એક વાળેલી ચાદર.
+# Within reach || हाथ की पहुँच में || હાથ પહોંચે ત્યાં
+[ A bell, or a phone with your number on speed dial || घंटी, या फ़ोन जिसमें आपका नंबर एक बटन पर हो || ઘંટડી, અથવા ફોન જેમાં તમારો નંબર એક બટન પર હોય
+[ Water, if the doctor allows it by mouth || पानी, अगर डॉक्टर ने मुँह से पीने की अनुमति दी हो || પાણી, જો ડૉક્ટરે મોઢેથી પીવાની છૂટ આપી હોય
+[ Glasses, hearing aid, dentures in their box || चश्मा, सुनने की मशीन, डिब्बे में नकली दाँत || ચશ્માં, સાંભળવાનું મશીન, ડબ્બીમાં ચોકઠું
+[ A night light, and a clear path to the toilet || रात की बत्ती, और शौचालय तक साफ़ रास्ता || નાઇટ લેમ્પ, અને ટોઇલેટ સુધી ખુલ્લો રસ્તો
+[ A clock and a calendar they can see || घड़ी और कैलेंडर जो उन्हें दिखे || તેમને દેખાય એવી ઘડિયાળ અને કૅલેન્ડર
+# Keep one shelf ready || एक शेल्फ़ तैयार रखें || એક છાજલી તૈયાર રાખો
+[ Disposable gloves, soap and hand sanitiser || डिस्पोज़ेबल दस्ताने, साबुन और हैंड सैनिटाइज़र || એક વાર વાપરવાનાં મોજાં, સાબુ અને હેન્ડ સેનિટાઇઝર
+[ Two basins, soft cloths and towels || दो तसले, नरम कपड़े और तौलिए || બે તબકડાં, નરમ કપડાં અને ટુવાલ
+[ Adult diapers or underpads, and a zinc oxide barrier cream || वयस्क डायपर या अंडरपैड, और ज़िंक ऑक्साइड वाली बैरियर क्रीम || પુખ્ત વયનાં ડાયપર કે અન્ડરપેડ, અને ઝિંક ઑક્સાઇડવાળી બેરિયર ક્રીમ
+[ Four extra pillows for positioning || सहारा देने के लिए चार अतिरिक्त तकिए || ટેકો આપવા માટે ચાર વધારાનાં ઓશીકાં
+[ Thermometer, and a notebook for the daily chart || थर्मामीटर, और रोज़ के चार्ट के लिए कॉपी || થર્મોમીટર, અને રોજના ચાર્ટ માટે નોટબુક
+# Ask these before you leave the hospital || अस्पताल छोड़ने से पहले ये पूछें || હોસ્પિટલ છોડતાં પહેલાં આ પૂછો
+1 Which medicines continue, which stopped, and which are new? || कौन सी दवाएँ चलेंगी, कौन सी बंद हुईं, और कौन सी नई हैं? || કઈ દવાઓ ચાલુ રહેશે, કઈ બંધ થઈ, અને કઈ નવી છે?
+1 Can they eat and drink everything by mouth, or only soft or thickened food? || क्या वे मुँह से सब कुछ खा-पी सकते हैं, या केवल नरम या गाढ़ा खाना? || તેઓ મોઢેથી બધું ખાઈ-પી શકે, કે ફક્ત પોચો અથવા ઘટ્ટ ખોરાક?
+1 How much may they stand or walk, and is there a side they must not lie on? || वे कितना खड़े हो सकते या चल सकते हैं, और क्या किसी करवट लेटना मना है? || તેઓ કેટલું ઊભા રહી કે ચાલી શકે, અને કોઈ પડખે સૂવાની મનાઈ છે?
+1 Who changes the catheter, feeding tube or dressing, and on which date? || कैथेटर, फ़ीडिंग ट्यूब या पट्टी कौन बदलेगा, और किस तारीख को? || કેથેટર, ફીડિંગ ટ્યુબ કે પાટો કોણ બદલશે, અને કઈ તારીખે?
+1 Which number do we call at night? || रात में किस नंबर पर फ़ोन करें? || રાત્રે કયા નંબર પર ફોન કરવો?
+@more home-care-moving-lifting.html Moving and lifting safely || सुरक्षित उठाना और बैठाना || સલામત રીતે ઊભા કરવા અને બેસાડવા
+@more preventing-falls-older-people.html Making the house safe from falls || घर को गिरने से सुरक्षित बनाना || ઘરને પડવાથી સલામત બનાવવું
+@more medicines-safety-older-people.html Medicines without mistakes || दवाएँ, बिना गलती के || દવાઓ, ભૂલ વગર
+@src MedlinePlus, preventing pressure ulcers (beds and mattresses) | https://medlineplus.gov/ency/patientinstructions/000147.htm
+@src MedlinePlus, moving a patient from bed to a wheelchair | https://medlineplus.gov/ency/patientinstructions/000428.htm
+@src NHS, how to move, lift and handle someone else | https://www.nhs.uk/social-care-and-support/practical-tips-if-you-care-for-someone/how-to-move-lift-and-handle-someone-else/

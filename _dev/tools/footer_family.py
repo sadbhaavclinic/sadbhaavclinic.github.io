@@ -9,7 +9,14 @@ LINKS = [("bright-kids-corner.html", "Bright Kids Corner"), ("elders-corner.html
          ("sanatan-dharma-knowledge.html", "Sanatan Gyan Corner"), ("learn-sanskrit.html", "Learn Sanskrit"),
          ("yoga-pranayam.html", "Yoga and Pranayam"), ("home-exercise.html", "Home Exercise"),
          ("healthy-indian-kitchen.html", "Healthy Indian Kitchen"), ("home-first-aid.html", "Home First Aid"),
-         ("family-eye-health.html", "Family Eye Health"), ("explore.html", "Explore Everything")]
+         ("family-eye-health.html", "Family Eye Health"), ("family-health-planner.html", "Family Health Planner"),
+         ("understand-your-reports.html", "Understand Your Reports"),
+         ("caring-for-someone-at-home.html", "Caring for Someone at Home"),
+         ("season-by-season-health.html", "Season by Season"),
+         ("calm-mind.html", "Calm Mind"),
+         ("family-habits.html", "21-Day Family Habits"),
+         ("healthy-yatra-travel.html", "Healthy Yatra and Travel"),
+         ("explore.html", "Explore Everything")]
 for h, _ in LINKS:
     assert os.path.exists(os.path.join(R, h)), "missing page: " + h
 PAT = re.compile(r'(<h2 class="ftco-heading-2">)(?:Medical Associations|' + re.escape(TITLE) + r')(</h2>\s*?(\r?\n?)([ \t]*)<ul class="list-unstyled">).*?([ \t]*</ul>)', re.S)

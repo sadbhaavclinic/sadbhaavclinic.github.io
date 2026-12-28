@@ -1,0 +1,45 @@
+@slug home-care-looking-after-yourself
+@icon fa-mug-hot
+@group 3
+@title Looking After Yourself While You Care for Someone
+@desc Signs that a family carer is worn out, how to share the work at home, small ways to rest, and helplines in India. English, Hindi and Gujarati.
+@name Looking after yourself || अपना भी ध्यान रखें || તમારી પણ સંભાળ રાખો
+@sub You are allowed to be tired || थकना स्वाभाविक है || થાકવું સ્વાભાવિક છે
+@say Rest, sharing the work, helplines || आराम, काम बाँटना, हेल्पलाइन || આરામ, કામની વહેંચણી, હેલ્પલાઇન
+L In most homes one person, often a daughter, daughter-in-law or wife, carries nearly all the care. Rest is part of good care. A worn-out carer makes mistakes and falls ill too. || ज़्यादातर घरों में एक ही व्यक्ति, अक्सर बेटी, बहू या पत्नी, लगभग सारी देखभाल सँभालती हैं। आराम भी अच्छी देखभाल का हिस्सा है। बहुत थकी हुई हालत में गलतियाँ होती हैं और अपनी तबीयत भी बिगड़ती है। || મોટા ભાગનાં ઘરોમાં એક જ વ્યક્તિ, ઘણી વાર દીકરી, પુત્રવધૂ કે પત્ની, લગભગ બધી સંભાળ ઉપાડે છે. આરામ પણ સારી સંભાળનો ભાગ છે. ખૂબ થાકેલી હાલતમાં ભૂલો થાય છે અને પોતાની તબિયત પણ બગડે છે.
+P rest | Ten quiet minutes a day that belong to you || दिन में दस शांत मिनट, जो केवल आपके हों || દિવસમાં દસ શાંત મિનિટ, જે ફક્ત તમારી હોય
+# Signs that you are doing too much || संकेत कि आप पर बोझ ज़्यादा है || તમારા પર ભાર વધારે છે તેના સંકેત
+. Tired all the time, even after sleep, or not sleeping || सोने के बाद भी हमेशा थकान, या नींद न आना || ઊંઘ્યા પછી પણ કાયમ થાક, કે ઊંઘ ન આવવી
+. Losing your temper over small things, then feeling guilty || छोटी बातों पर गुस्सा, फिर अपराधबोध || નાની વાતે ગુસ્સો, પછી અપરાધભાવ
+. Headaches, back pain, weight going up or down || सिरदर्द, कमर दर्द, वज़न बढ़ना या घटना || માથાનો દુખાવો, કમરનો દુખાવો, વજન વધવું કે ઘટવું
+. Missing your own medicines and check-ups || अपनी दवा और जाँच छूट जाना || પોતાની દવા અને તપાસ રહી જવી
+. Crying often, or no joy in things you used to like || बार-बार रोना, या पहले जो अच्छा लगता था उसमें मन न लगना || વારંવાર રડવું, કે પહેલાં જે ગમતું તેમાં મન ન લાગવું
+# Share the work || काम बाँटें || કામ વહેંચો
+1 Write down everything you do in one day, with the times. || एक दिन में आप जो-जो करते हैं, समय के साथ लिखें। || એક દિવસમાં તમે જે જે કરો છો, સમય સાથે લખો.
+1 Sit with the family and ask for **one named task**, not for "help". For example: "Please take Papa's bath on Sunday and Wednesday." || परिवार के साथ बैठें और "मदद" नहीं, **एक तय काम** माँगें। जैसे: "रविवार और बुधवार को पापा को नहलाने का काम आप ले लीजिए।" || પરિવાર સાથે બેસો અને "મદદ" નહીં, **એક ચોક્કસ કામ** માગો. જેમ કે: "રવિવારે અને બુધવારે પપ્પાને નવડાવવાનું કામ તમે લઈ લો."
+1 Those who live far away can pay for a helper, order medicines, talk to the doctor, or call every evening. || दूर रहने वाले सहायक का खर्च उठा सकते हैं, दवा मँगवा सकते हैं, डॉक्टर से बात कर सकते हैं, या रोज़ शाम फ़ोन कर सकते हैं। || દૂર રહેનારા સહાયકનો ખર્ચ ઉઠાવી શકે, દવા મંગાવી શકે, ડૉક્ટર સાથે વાત કરી શકે, કે રોજ સાંજે ફોન કરી શકે.
+1 Fix one half day off for yourself every week, and tell everyone. || हर सप्ताह अपने लिए आधे दिन की छुट्टी तय करें, और सबको बता दें। || દર અઠવાડિયે તમારા માટે અડધા દિવસની રજા નક્કી કરો, અને બધાને કહી દો.
+# Small things that hold you up || छोटी बातें जो आपको सँभालती हैं || નાની વાતો જે તમને ટકાવી રાખે છે
+[ Ate my meals sitting down || बैठकर अपना खाना खाया || બેસીને મારું જમવાનું જમ્યા
+[ Slept, or rested when they rested || सोए, या जब उन्होंने आराम किया तब आराम किया || ઊંઘ્યા, કે તેમણે આરામ કર્યો ત્યારે આરામ કર્યો
+[ Walked or stretched for ten minutes || दस मिनट टहले या शरीर खोला || દસ મિનિટ ચાલ્યા કે શરીર છૂટું કર્યું
+[ Took my own medicines || अपनी दवाएँ लीं || મારી દવાઓ લીધી
+[ Talked to one friend about something else || किसी एक मित्र से किसी और विषय पर बात की || એક મિત્ર સાથે બીજા કોઈ વિષય પર વાત કરી
+# When anger comes || जब गुस्सा आए || જ્યારે ગુસ્સો આવે
+. See that they are safe, step out of the room, and breathe slowly for a few minutes. Then go back. || देख लें कि वे सुरक्षित हैं, कमरे से बाहर आएँ और कुछ मिनट धीरे-धीरे साँस लें। फिर वापस जाएँ। || જોઈ લો કે તેઓ સલામત છે, રૂમની બહાર આવો અને થોડી મિનિટ ધીમે ધીમે શ્વાસ લો. પછી પાછા જાઓ.
+. If you have shouted, or fear you may hurt them, that is a sign to get help this week, not a reason to hide it. || अगर आप चिल्ला पड़े हों, या डर हो कि कहीं हाथ न उठ जाए, तो यह इसी सप्ताह मदद लेने का संकेत है, छिपाने की बात नहीं। || જો તમારાથી બૂમ પડાઈ ગઈ હોય, કે ડર હોય કે હાથ ઊપડી જશે, તો તે આ અઠવાડિયે જ મદદ લેવાનો સંકેત છે, છુપાવવાની વાત નથી.
+# If you hire a helper || अगर सहायक रखें || જો સહાયક રાખો
+. Take a copy of their identity card, call their last two families, and use the police verification service. || उनके पहचान पत्र की कॉपी लें, पिछले दो परिवारों से फ़ोन पर बात करें, और पुलिस सत्यापन कराएँ। || તેમના ઓળખપત્રની નકલ લો, છેલ્લા બે પરિવારો સાથે ફોન પર વાત કરો, અને પોલીસ વેરિફિકેશન કરાવો.
+. Show your way of bathing, feeding and turning, and stay with them for the first few days. || नहलाने, खिलाने और करवट दिलाने का अपना तरीका दिखाएँ, और पहले कुछ दिन साथ रहें। || નવડાવવાની, જમાડવાની અને પડખું ફેરવવાની તમારી રીત બતાવો, અને પહેલા થોડા દિવસ સાથે રહો.
+. Injections, dressings and tube changes need a trained nurse. || इंजेक्शन, पट्टी और नली बदलने के लिए प्रशिक्षित नर्स चाहिए। || ઇન્જેક્શન, ડ્રેસિંગ અને નળી બદલવા માટે તાલીમ પામેલી નર્સ જોઈએ.
+#n Free numbers in India || भारत में मुफ़्त नंबर || ભારતમાં મફત નંબર
+. 14567: Elder Line, help and advice for senior citizens, 8 am to 8 pm || एल्डर लाइन, वरिष्ठ नागरिकों के लिए मदद और सलाह, सुबह 8 से रात 8 || એલ્ડર લાઇન, વરિષ્ઠ નાગરિકો માટે મદદ અને સલાહ, સવારે 8થી રાત્રે 8
+. 14416: Tele MANAS, to talk when your mind is heavy, day and night || टेली मानस, मन भारी हो तब बात करने के लिए, दिन-रात || ટેલી માનસ, મન ભારે હોય ત્યારે વાત કરવા, દિવસ-રાત
+. 1800 202 7777: Saath-Saath, advice on care in serious illness, in Hindi, English and some other languages, Monday to Saturday, 10 am to 6 pm || साथ-साथ, गंभीर बीमारी में देखभाल की सलाह, हिन्दी, अंग्रेज़ी और कुछ अन्य भाषाओं में, सोमवार से शनिवार, सुबह 10 से शाम 6 || સાથ-સાથ, ગંભીર બીમારીમાં સંભાળની સલાહ, હિન્દી, અંગ્રેજી અને બીજી કેટલીક ભાષામાં, સોમવારથી શનિવાર, સવારે 10થી સાંજે 6
+! **Thoughts of ending your life, or of harming them?** You are not a bad person, and you should not be alone with this. Call 14416 now. If there is danger, call 112. || **अपना जीवन खत्म करने या उन्हें नुकसान पहुँचाने के विचार आते हैं?** आप बुरे इंसान नहीं हैं, और आपको इसे अकेले नहीं झेलना चाहिए। अभी 14416 पर फ़ोन करें। खतरा हो तो 112 पर कॉल करें। || **પોતાનું જીવન ટૂંકાવવાના કે તેમને નુકસાન પહોંચાડવાના વિચાર આવે છે?** તમે ખરાબ માણસ નથી, અને તમારે આ એકલા સહન ન કરવું જોઈએ. હમણાં જ 14416 પર ફોન કરો. જોખમ હોય તો 112 પર ફોન કરો.
+@more feeling-lonely-older-people.html Company and a light heart || साथ और हल्का मन || સાથ અને હળવું મન
+@more yoga-for-adults.html Yoga for adults || बड़ों के लिए योग || પુખ્ત વયના લોકો માટે યોગ
+@more caring-for-parents-family-checklist.html Family checklist to share || परिवार की जाँच-सूची || પરિવારનું ચેકલિસ્ટ
+@src Mayo Clinic, caregiver stress | https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/caregiver-stress/art-20044784
+@src Press Information Bureau, Elder Line 14567 | https://pib.gov.in/PressReleasePage.aspx?PRID=1759358
+@src Pallium India, Saath-Saath helpline | https://palliumindia.org/2021/10/saath-saath-palliativecare-helpline

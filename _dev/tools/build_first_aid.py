@@ -104,7 +104,7 @@ def shell(slug, title, desc, name, sub, main, icon=None):
     for a, v in (('name="description"', desc), ('property="og:description"', desc), ('name="twitter:description"', desc), ('property="og:title"', title), ('name="twitter:title"', title)):
         h, n = re.subn(r'<meta %s content="[^"]*">' % a, lambda m: '<meta %s content="%s">' % (a, q(v)), h, count=1); assert n, a
     h = h.replace(URL + "images/child-eye-test-age-guide.jpg", URL + "images/home-first-aid.jpg").replace(URL + "child-eye-test-age-guide.html", URL + slug)
-    c = '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228">'; assert c in h
+    c = '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228b">'; assert c in h
     h = h.replace(c, c + '\n    <link rel="stylesheet" href="css/first-aid.css?v=%s">\n    %s' % (VER, EARLY)).replace('<body class="theme-clinic refresh">', '<body class="theme-clinic refresh hf-page">'); assert "hf-page" in h
     trail = [("Home", ""), (NAME[0], HUB)] + ([(name[0], slug)] if slug != HUB else [])
     lds = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": URL + u} for i, (n, u) in enumerate(trail)]},

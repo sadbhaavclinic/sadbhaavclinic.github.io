@@ -8,7 +8,7 @@ js/bright-kids.js and css/bright-kids.css are edited by hand: bump VER after a c
 import html, json, os, re, sys
 
 SITE = os.path.abspath(sys.argv[1]); SRC = os.path.join(SITE, "_dev/work/bright-kids")
-VER = "20261227a"; DAY = "2026-12-27"; URL = "https://www.sadbhaavclinic.com/"
+VER = "20261229a"; DAY = "2026-12-27"; URL = "https://www.sadbhaavclinic.com/"
 ns = {}
 for f in ("ages_a.py", "ages_b.py", "ages_c.py"):
     exec(open(os.path.join(SRC, f), encoding="utf-8").read(), ns)
@@ -83,7 +83,7 @@ def shell(slug, title, desc, crumb, h1, sub, actions, body, extra_js="", age=Non
         h = re.sub(r'<meta %s content="[^"]*">' % a, lambda m: '<meta %s content="%s">' % (a, e(title)), h, count=1)
     h = h.replace(URL + "images/child-eye-test-age-guide.jpg", URL + "images/bright-kids-corner.jpg")
     h = h.replace(URL + "child-eye-test-age-guide.html", URL + slug)
-    h = h.replace('<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228">', '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228">\n    <link rel="stylesheet" href="css/bright-kids.css?v=%s">' % VER)
+    h = h.replace('<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228b">', '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228b">\n    <link rel="stylesheet" href="css/bright-kids.css?v=%s">' % VER)
     k = [i for i, a in enumerate(AGES) if a["tint"] in PSTYLE.get(slug, "")]; look = str(k[0]) if k else "hub"  # the look of this age group
     h = h.replace('<body class="theme-clinic refresh">', '<body class="theme-clinic refresh bk-kids %s">' % ("bk-k" + look if k else "bk-hub"))
     crumbs = [("Home", "index.html"), (NAME, HUB)] + ([(crumb, None)] if slug != HUB else [])

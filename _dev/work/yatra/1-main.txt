@@ -1,0 +1,25 @@
+@slug healthy-yatra-travel
+@icon fa-person-hiking
+@title Healthy Yatra and Travel: Prepare for Char Dham and Long Trips
+@desc Prepare your family for Char Dham, Amarnath, Girnar and long journeys: elders, diabetes, heights, medicine kit and eye surgery. In three languages.
+@name Healthy Yatra and Travel || स्वस्थ यात्रा और सफ़र || સ્વસ્થ યાત્રા અને પ્રવાસ
+@sub Go prepared, have darshan in peace, come home well || तैयारी से जाएँ, शांति से दर्शन करें, स्वस्थ लौटें || તૈયારી સાથે જાઓ, શાંતિથી દર્શન કરો, સ્વસ્થ પાછા આવો
+@say Start here || यहाँ से शुरू करें || અહીંથી શરૂ કરો
+# How high does the road go? || रास्ता कितनी ऊँचाई तक जाता है? || રસ્તો કેટલી ઊંચાઈ સુધી જાય છે?
+= Most of us live close to sea level. Kedarnath is at about 3,580 metres. The air there has about one third less oxygen, and the body needs days, not hours, to get used to it. || हम में से ज़्यादातर लोग समुद्र तल के पास रहते हैं। केदारनाथ लगभग 3,580 मीटर पर है। वहाँ की हवा में ऑक्सीजन लगभग एक तिहाई कम मिलती है। शरीर को इसकी आदत पड़ने में घंटे नहीं, दिन लगते हैं। || આપણામાંથી મોટા ભાગના લોકો દરિયાની સપાટીની નજીક રહે છે. કેદારનાથ લગભગ 3,580 મીટર પર છે. ત્યાંની હવામાંથી ઓક્સિજન લગભગ ત્રીજા ભાગ જેટલો ઓછો મળે છે. શરીરને ટેવાતાં કલાકો નહીં, દિવસો લાગે છે.
+@w profile
+# Plan my yatra || मेरी यात्रा की तैयारी || મારી યાત્રાની તૈયારી
+= Tap what fits your trip and the people going. The list below changes at once. Nothing you tap is sent anywhere. || अपनी यात्रा और साथ जाने वालों के हिसाब से चुनें। नीचे की सूची तुरंत बदलेगी। आप जो चुनते हैं वह कहीं भेजा नहीं जाता। || તમારી યાત્રા અને સાથે આવનાર લોકો પ્રમાણે પસંદ કરો. નીચેની યાદી તરત બદલાશે. તમે જે પસંદ કરો તે ક્યાંય મોકલાતું નથી.
+@w planner
+# Read before you go || जाने से पहले पढ़ें || જતાં પહેલાં વાંચો
+@w cards
+# Phone numbers to save || ये नंबर फ़ोन में रखें || આ નંબર ફોનમાં રાખો
+@w numbers
+= Numbers can change. Check them once on the official yatra website before you leave, and write them on paper too, because phones lose signal in the hills. || नंबर बदल सकते हैं। निकलने से पहले यात्रा की सरकारी वेबसाइट पर एक बार देख लें, और काग़ज़ पर भी लिख लें, क्योंकि पहाड़ों में नेटवर्क चला जाता है। || નંબર બદલાઈ શકે છે. નીકળતાં પહેલાં યાત્રાની સરકારી વેબસાઇટ પર એક વાર જોઈ લો, અને કાગળ પર પણ લખી લો, કારણ કે પહાડોમાં નેટવર્ક જતું રહે છે.
+@src AIIMS Rishikesh: patient handbook for Char Dham pilgrims, 2026 | https://cdnbbsr.s3waas.gov.in/s3c154e8f56c74b3be3008da9bd19d08fc/uploads/2026/04/20260408428182775.pdf
+@src US CDC Yellow Book: high-altitude travel and altitude illness | https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+@src Tourist Care Uttarakhand: official Char Dham registration and helplines | https://registrationandtouristcare.uk.gov.in/dashboard.php
+@src Government of India: 1033 national highway helpline, September 2026 | https://pib.gov.in/PressReleasePage.aspx?PRID=2310140
+@src Incredible India: emergency numbers | https://incredibleindia.gov.in/en/emergency
+@more sanatan-tirths-pilgrimage.html Sacred places: Jyotirlingas, Char Dham and Shakti Peeths || तीर्थ स्थान: ज्योतिर्लिंग, चार धाम और शक्तिपीठ || તીર્થસ્થાનો: જ્યોતિર્લિંગ, ચાર ધામ અને શક્તિપીઠ
+@more home-first-aid.html Home First Aid || घर पर प्राथमिक उपचार || ઘરે પ્રાથમિક સારવાર

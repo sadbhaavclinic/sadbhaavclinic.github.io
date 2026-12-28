@@ -196,7 +196,7 @@ def shell(slug, title, desc, name, sub, actions, body, sec, up=None, kind="WebPa
     for a, v in (('name="description"', desc), ('property="og:description"', desc), ('name="twitter:description"', desc), ('property="og:title"', title), ('name="twitter:title"', title)):
         h, n = re.subn(r'<meta %s content="[^"]*">' % a, lambda m: '<meta %s content="%s">' % (a, q(v)), h, count=1); assert n, a
     h = h.replace(URL + "images/child-eye-test-age-guide.jpg", URL + "images/%s-card.jpg" % pic).replace(URL + "child-eye-test-age-guide.html", URL + slug)
-    c = '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228">'; assert c in h; own = '\n    <link rel="stylesheet" href="css/elders.css?v=%s">' % VER if sec == "elders" else ""
+    c = '<link rel="stylesheet" href="css/clinic-refresh.css?v=20261228b">'; assert c in h; own = '\n    <link rel="stylesheet" href="css/elders.css?v=%s">' % VER if sec == "elders" else ""
     h = h.replace(c, c + '\n    <link rel="stylesheet" href="css/explore.css?v=%s">%s\n    %s' % (VER, own, EARLY))
     trail = [("index.html", ("Home", "मुखपृष्ठ", "મુખ્ય પેજ"))] + ([(EXPLORE, NAMES[EXPLORE])] if slug != EXPLORE else []) + ([(up, NAMES[up])] if up and up != EXPLORE else []) + [(slug, name)]
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n[0], "item": URL + ("" if u == "index.html" else u)} for i, (u, n) in enumerate(trail)]}
@@ -281,17 +281,17 @@ ART = {  # six small original drawings, 100 by 70
  "glasses": '<circle cx="50" cy="35" r="30" fill="#8A5A3B"/><path d="M20 31a30 30 0 0 1 60 0q-30-22-60 0Z" fill="#2B211C"/><g fill="#fff" stroke="#2F4A8A" stroke-width="4"><circle cx="37" cy="37" r="10"/><circle cx="63" cy="37" r="10"/></g><path d="M47 37h6" stroke="#2F4A8A" stroke-width="4"/><circle cx="37" cy="37" r="3.500" fill="#2B211C"/><circle cx="63" cy="37" r="3.500" fill="#2B211C"/><path d="M41 53q9 8 18 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>',
  "wash": '<path d="M10 12h30q10 0 10 10v6H40v-4H10Z" fill="#8FA3B5"/><path d="M45 32v10" stroke="#3B9BD9" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 5"/><path d="M18 60q4-16 24-14l20 2q6 2 2 7l-14 1q16 4 26-6 6-3 8 2-10 16-30 16H24Z" fill="#8A5A3B"/><g fill="#CFE6F7" stroke="#3B9BD9" stroke-width="1.500"><circle cx="66" cy="34" r="6"/><circle cx="78" cy="24" r="4"/><circle cx="60" cy="20" r="3.500"/></g>',
  "sharp": '<path d="M20 60 L58 22 L68 32 L30 70 L16 70Z" fill="#F6B73C"/><path d="M58 22l6-6 10 10-6 6Z" fill="#C2255C"/><path d="M16 70l4-10 10 10Z" fill="#2B211C"/><circle cx="50" cy="36" r="31" fill="none" stroke="#C92A2A" stroke-width="6"/><path d="M28 14L72 58" stroke="#C92A2A" stroke-width="6"/>'}
-HABIT = (("sun", "#FFF3D6", ("Play outside in daylight every day, about 2 hours", "रोज़ लगभग 2 घंटे दिन की रोशनी में बाहर खेलो", "રોજ આશરે 2 કલાક દિવસના પ્રકાશમાં બહાર રમો")),
-         ("book", "#FBE7EF", ("Keep the book as far as your elbow", "किताब कोहनी जितनी दूर रखो", "પુસ્તક કોણી જેટલું દૂર રાખો")),
-         ("far", "#E4F2E8", ("Every 20 minutes, look far away and rest your eyes", "हर 20 मिनट में दूर देखो और आँखों को आराम दो", "દર 20 મિનિટે દૂર જુઓ અને આંખોને આરામ આપો")),
-         ("glasses", "#E6ECFA", ("Wear your glasses. They make you a super reader", "अपना चश्मा पहनो। इससे तुम पढ़ने में सुपरस्टार बनोगे", "તમારાં ચશ્માં પહેરો. તેનાથી તમે વાંચવામાં સુપરસ્ટાર બનશો")),
-         ("wash", "#E3F1FA", ("Wash your hands. Do not rub your eyes", "हाथ धोओ। आँखें मत मलो", "હાથ ધોવો. આંખો ન ચોળો")),
-         ("sharp", "#FBE9E4", ("Keep pencils, sticks, stones and crackers away from eyes", "पेंसिल, डंडी, पत्थर और पटाखे आँखों से दूर रखो", "પેન્સિલ, લાકડી, પથ્થર અને ફટાકડા આંખોથી દૂર રાખો")))
+HABIT = (("sun", "#FFF3D6", ("Play outside in daylight every day, about 2 hours", "रोज़ लगभग 2 घंटे दिन की रोशनी में बाहर खेलें", "રોજ આશરે 2 કલાક દિવસના પ્રકાશમાં બહાર રમો")),
+         ("book", "#FBE7EF", ("Keep the book as far as your elbow", "किताब कोहनी जितनी दूर रखें", "પુસ્તક કોણી જેટલું દૂર રાખો")),
+         ("far", "#E4F2E8", ("Every 20 minutes, look far away and rest your eyes", "हर 20 मिनट में दूर देखें और आँखों को आराम दें", "દર 20 મિનિટે દૂર જુઓ અને આંખોને આરામ આપો")),
+         ("glasses", "#E6ECFA", ("Wear your glasses. They make you a super reader", "अपना चश्मा पहनें। इससे आप पढ़ने में सुपरस्टार बनेंगे", "તમારાં ચશ્માં પહેરો. તેનાથી તમે વાંચવામાં સુપરસ્ટાર બનશો")),
+         ("wash", "#E3F1FA", ("Wash your hands. Do not rub your eyes", "हाथ धोएँ। आँखें न मलें", "હાથ ધોવો. આંખો ન ચોળો")),
+         ("sharp", "#FBE9E4", ("Keep pencils, sticks, stones and crackers away from eyes", "पेंसिल, डंडी, पत्थर और पटाखे आँखों से दूर रखें", "પેન્સિલ, લાકડી, પથ્થર અને ફટાકડા આંખોથી દૂર રાખો")))
 def poster():
     b = "".join('<div class="xp-h" style="background:%s"><b>%d</b><svg viewBox="0 0 100 70" aria-hidden="true">%s</svg><p>%s</p></div>' % (c, i, ART[k], T(t)) for i, (k, c, t) in enumerate(HABIT, 1))
     p = '<div class="xp-poster" id="poster"><div class="xp-ph">%s</div><div class="xp-pg">%s</div><div class="xp-pf"><p>%s</p><p>%s</p></div><p class="xp-pm">%s</p></div>' % (
         T(("My Eyes, My Friends", "मेरी आँखें, मेरी दोस्त", "મારી આંખો, મારી મિત્ર")), b, T(("Can't see the board? Eyes hurt? Something in your eye?", "बोर्ड नहीं दिखता? आँख दुखती है? आँख में कुछ गया है?", "બોર્ડ દેખાતું નથી? આંખ દુખે છે? આંખમાં કંઈ ગયું છે?")),
-        T(("Tell your teacher or your parents today.", "आज ही शिक्षक या माता-पिता को बताओ।", "આજે જ શિક્ષક કે માતા-પિતાને કહો.")), T(MADE))
+        T(("Tell your teacher or your parents today.", "आज ही शिक्षक या माता-पिता को बताएँ।", "આજે જ શિક્ષક કે માતા-પિતાને કહો.")), T(MADE))
     return '<p class="xp-acts">%s</p><div class="xp-posterwrap">%s</div>' % (pbtn("poster", ("Print the poster", "पोस्टर छापें", "પોસ્ટર છાપો"), "0"), p)
 F = lambda k, w=22: '<span class="xp-f" data-f="%s" data-blank="%d">%s</span>' % (k, w, "_" * w)
 def letter():

@@ -182,3 +182,5 @@ body.theme-clinic .ftco-counter .block-18 .text .number-plus{color:#fff!importan
 /* Open menu stays above the boxes and language bars below it (28 Dec 2026) */
 body.theme-clinic.refresh .ftco-navbar-light:has(.show){z-index:1000}
 @media (min-width:992px){body.theme-clinic.refresh .navbar-nav .dropdown-menu{max-height:calc(100vh - 140px);overflow-y:auto}}
+/* One line per menu entry, so the long More menu stays short (28 Dec 2026) */
+@media (min-width:992px){body.theme-clinic.refresh .navbar-nav .dropdown-menu{width:max-content;min-width:210px}body.theme-clinic.refresh .navbar-nav .dropdown-item{white-space:nowrap;padding:3px 14px}body.theme-clinic.refresh .navbar-nav>.dropdown:nth-last-child(2) .dropdown-menu{left:auto;right:0}}

@@ -1,0 +1,20 @@
+@slug home-care-daily-chart
+@icon fa-clipboard-list
+@group 3
+@title Daily Home Care Chart to Print, With Turning Times
+@desc Choose a start time and get a one-page chart with turning times, meals, water, urine, stool and medicines. English, Hindi and Gujarati.
+@name Daily care chart || रोज़ का देखभाल चार्ट || રોજનો સંભાળ ચાર્ટ
+@sub One page a day, filled in by whoever is on duty || रोज़ एक पन्ना, जिसकी बारी हो वही भरें || રોજ એક પાનું, જેનો વારો હોય તે ભરે
+@say Turning times written for you, to print || करवट के समय लिखे हुए, प्रिंट के लिए || પડખું ફેરવવાના સમય લખેલા, પ્રિન્ટ માટે
+L When three people share the care, the chart remembers for everyone. Show it to the doctor at every visit. || जब तीन लोग मिलकर देखभाल करते हैं, तो चार्ट सबके लिए याद रखता है। हर बार डॉक्टर को दिखाएँ। || ત્રણ જણ મળીને સંભાળ રાખે ત્યારે ચાર્ટ બધાં વતી યાદ રાખે છે. દર વખતે ડૉક્ટરને બતાવો.
+W chart
+# How to fill it || कैसे भरें || કેવી રીતે ભરવું
+. Tick the position when you have turned them, and write your initial. || करवट दिलाने के बाद टिक करें और अपने नाम का पहला अक्षर लिखें। || પડખું ફેરવ્યા પછી ટિક કરો અને તમારા નામનો પહેલો અક્ષર લખો.
+. Skin: write "OK", or the place where you saw a mark. || त्वचा: "ठीक" लिखें, या जहाँ निशान दिखा वह जगह। || ચામડી: "બરાબર" લખો, અથવા જ્યાં નિશાન દેખાયું તે જગ્યા.
+. Water: write the amount, for example half a glass. || पानी: मात्रा लिखें, जैसे आधा गिलास। || પાણી: માત્રા લખો, જેમ કે અડધો ગ્લાસ.
+. Follow the doctor's or nurse's plan if it is different from this one. || डॉक्टर या नर्स की योजना इससे अलग हो तो उसी को मानें। || ડૉક્ટર કે નર્સની યોજના આનાથી જુદી હોય તો તે જ પાળો.
+@more home-care-bed-sores.html Preventing bed sores || बिस्तर के घावों से बचाव || પથારીના ઘાથી બચાવ
+@more home-care-when-to-call-doctor.html When to call a doctor || डॉक्टर को कब बुलाएँ || ડૉક્ટરને ક્યારે બોલાવવા
+@more daily-routine-older-people.html A daily routine for older people || बुज़ुर्गों की सरल दिनचर्या || વડીલોની સરળ દિનચર્યા
+@src MedlinePlus, preventing pressure ulcers | https://medlineplus.gov/ency/patientinstructions/000147.htm
+@src NICE guideline CG179, pressure ulcers | https://www.nice.org.uk/guidance/cg179/chapter/Recommendations
