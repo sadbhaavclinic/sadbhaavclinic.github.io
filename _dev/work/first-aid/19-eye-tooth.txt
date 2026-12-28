@@ -1,0 +1,34 @@
+@slug first-aid-eye-injury-knocked-out-tooth
+@icon fa-eye
+@group 2
+@title Eye Injury and Knocked-Out Tooth: First Aid at Home
+@desc First steps for a chemical, cut or dust in the eye, and how to save a knocked-out adult tooth in milk within 30 minutes. In three languages.
+@name Eye injury, tooth knocked out || आँख की चोट, दाँत टूटकर निकलना || આંખની ઈજા, દાંત પડી જવો
+@sub Chemical: rinse now. Tooth: put it in milk || केमिकल: अभी धोएँ। दाँत: दूध में रखें || કેમિકલ: હમણાં ધુઓ. દાંત: દૂધમાં મૂકો
+@say Chemical, cut or dust in the eye; tooth out || आँख में केमिकल, कट या धूल; दाँत बाहर || આંખમાં કેમિકલ, કાપો કે ધૂળ; દાંત બહાર
+CT Go to an eye hospital at once if || तुरंत आँखों के अस्पताल जाएँ अगर || તરત આંખની હોસ્પિટલ જાઓ જો
+C A **chemical, lime (chuna) or cement** went in. **Rinse first**, then go || **केमिकल, चूना या सीमेंट** गया हो। **पहले धोएँ**, फिर जाएँ || **કેમિકલ, ચૂનો કે સિમેન્ટ** ગયો હોય. **પહેલાં ધુઓ**, પછી જાઓ
+C The eye is **cut, bleeding, or something is stuck in it** || आँख **कटी हो, ख़ून आए, या कुछ धँसा** हो || આંખ **કપાઈ હોય, લોહી આવે, કે કંઈ ખૂંપ્યું** હોય
+C **Sight is less**, there is strong pain, or a blow from a ball, firecracker, stone or hammer || **दिखना कम** हो, तेज़ दर्द हो, या गेंद, पटाखे, पत्थर या हथौड़े से चोट लगी हो || **ઓછું દેખાય**, તીવ્ર દુખાવો હોય, અથવા દડો, ફટાકડો, પથ્થર કે હથોડીથી વાગ્યું હોય
+# Chemical in the eye || आँख में केमिकल || આંખમાં કેમિકલ
+1 **Rinse at once with clean tap water for 20 to 30 minutes.** Hold the lids open, with the injured eye lower, so that the water runs away from the other eye. || **तुरंत नल के साफ़ पानी से 20 से 30 मिनट धोएँ।** पलकें खुली रखें, चोट वाली आँख नीचे की ओर, ताकि पानी दूसरी आँख में न जाए। || **તરત નળના સ્વચ્છ પાણીથી 20 થી 30 મિનિટ ધુઓ.** પાંપણ ખુલ્લી રાખો, ઈજાવાળી આંખ નીચેની તરફ, જેથી પાણી બીજી આંખમાં ન જાય.
+T 30 | Rinsing time || धोने का समय || ધોવાનો સમય
+1 Then go straight to an eye hospital with the bottle or its name. || फिर बोतल या उसका नाम लेकर सीधे आँखों के अस्पताल जाएँ। || પછી બોટલ કે તેનું નામ લઈને સીધા આંખની હોસ્પિટલ જાઓ.
+# Cut eye, or something stuck in it || आँख कटी हो या कुछ धँसा हो || આંખ કપાઈ હોય કે કંઈ ખૂંપ્યું હોય
+1 **Do not rinse, press or pull it out.** Cover loosely with the bottom of a clean paper cup that does not touch the eye, and go. || **न धोएँ, न दबाएँ, न निकालें।** साफ़ काग़ज़ के कप के निचले हिस्से से ढीला ढकें, जो आँख को न छुए, और जाएँ। || **ન ધુઓ, ન દબાવો, ન કાઢો.** સ્વચ્છ કાગળના કપના નીચેના ભાગથી ઢીલું ઢાંકો, જે આંખને ન અડે, અને જાઓ.
+# Dust or an insect || धूल या कीड़ा || ધૂળ કે જીવડું
+1 Blink, then rinse with clean water. If it still pricks, see an eye doctor the same day. || पलकें झपकाएँ, फिर साफ़ पानी से धोएँ। फिर भी चुभे तो उसी दिन आँखों के डॉक्टर को दिखाएँ। || પાંપણ પટપટાવો, પછી સ્વચ્છ પાણીથી ધુઓ. છતાં ખૂંચે તો એ જ દિવસે આંખના ડૉક્ટરને બતાવો.
+# Adult tooth knocked out || पक्का दाँत निकल गया || કાયમી દાંત નીકળી ગયો
+1 Find the tooth. Hold it by the **white top, never the root**. || दाँत ढूँढें। **ऊपर के सफ़ेद हिस्से** से पकड़ें, **जड़ से कभी नहीं**। || દાંત શોધો. **ઉપરના સફેદ ભાગ**થી પકડો, **મૂળથી ક્યારેય નહીં**.
+1 If dirty, rinse it gently for a moment in **milk** or the person's own saliva. If the person is awake and calm, push it **back into its place** and let them bite softly on a clean cloth. || गंदा हो तो **दूध** या उसी व्यक्ति की लार में पल भर हल्के से धोएँ। व्यक्ति होश में और शांत हो तो दाँत को **वापस उसकी जगह** लगाएँ और साफ़ कपड़ा हल्के से दबाने को कहें। || ગંદો હોય તો **દૂધ** કે તે જ વ્યક્તિની લાળમાં પળવાર હળવેથી ધુઓ. વ્યક્તિ ભાનમાં અને શાંત હોય તો દાંતને **પાછો તેની જગ્યાએ** બેસાડો અને સ્વચ્છ કપડું હળવેથી દબાવવા કહો.
+1 Cannot do that? Put the tooth in a cup of **cold milk**. || ऐसा न हो सके? दाँत को **ठंडे दूध** के कप में रखें। || એમ ન થઈ શકે? દાંતને **ઠંડા દૂધ**ના કપમાં મૂકો.
+1 Reach a dentist **within 30 minutes** if you can. Later is still worth trying. || हो सके तो **30 मिनट में** दाँतों के डॉक्टर के पास पहुँचें। देर हो तब भी जाएँ। || બની શકે તો **30 મિનિટમાં** દાંતના ડૉક્ટર પાસે પહોંચો. મોડું થાય તો પણ જાઓ.
+> A baby tooth is never put back. It can harm the adult tooth below. Still show the child to a dentist. || दूध का दाँत वापस नहीं लगाया जाता। नीचे के पक्के दाँत को नुकसान हो सकता है। फिर भी बच्चे को दाँतों के डॉक्टर को दिखाएँ। || દૂધિયો દાંત પાછો બેસાડાતો નથી. નીચેના કાયમી દાંતને નુકસાન થઈ શકે. છતાં બાળકને દાંતના ડૉક્ટરને બતાવો.
+X Do not rub the eye, or put in milk, ghee, honey, rose water or someone else's drops. || आँख न मलें। दूध, घी, शहद, गुलाबजल या किसी और की दवा न डालें। || આંખ ન ચોળો. દૂધ, ઘી, મધ, ગુલાબજળ કે બીજાનાં ટીપાં ન નાખો.
+X Do not scrub the tooth, wrap it in dry tissue or let it dry. || दाँत को रगड़ें नहीं, सूखे टिशू में न लपेटें, सूखने न दें। || દાંતને ઘસો નહીં, સૂકા ટિશ્યૂમાં ન વીંટો, સુકાવા ન દો.
+. In clinic hours, Monday to Saturday, 10 am to 1 pm and 5 pm to 8 pm, you can call Sadbhaav on **+91 70169 12180** for the eye or the tooth. At other times go to the nearest emergency department. || क्लिनिक के समय, सोमवार से शनिवार, सुबह 10 से 1 और शाम 5 से 8, आँख या दाँत के लिए सद्भाव को **+91 70169 12180** पर कॉल कर सकते हैं। बाकी समय नज़दीकी इमरजेंसी विभाग जाएँ। || ક્લિનિકના સમયે, સોમવારથી શનિવાર, સવારે 10 થી 1 અને સાંજે 5 થી 8, આંખ કે દાંત માટે સદ્ભાવને **+91 70169 12180** પર ફોન કરી શકો. બાકીના સમયે નજીકના ઇમરજન્સી વિભાગમાં જાઓ.
+@more chemical-eye-injury-first-aid.html Chemical in the eye, in full || आँख में केमिकल, पूरी जानकारी || આંખમાં કેમિકલ, પૂરી માહિતી
+@more eye-injury-emergency-treatment.html Eye injury and emergency care || आँख की चोट और इमरजेंसी इलाज || આંખની ઈજા અને ઇમરજન્સી સારવાર
+@more eye-foreign-body.html Something in the eye || आँख में कुछ गिरना || આંખમાં કંઈ પડવું
+@more fireworks-eye-safety.html Firecrackers and the eyes || पटाखे और आँखें || ફટાકડા અને આંખો
+@src International Association of Dental Traumatology, knocked-out tooth (AAPD copy) | https://www.aapd.org/media/policies_guidelines/e_avulsion.pdf

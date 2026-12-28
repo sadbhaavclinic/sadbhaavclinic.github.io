@@ -1,0 +1,253 @@
+@slug sanatan-dharma-meaning
+@parent sanatan-core-ideas#dharma
+@title What Is Dharma? Meaning, Marks and Hard Choices
+@desc Dharma is wider than religion: what the word means, its many layers, how to decide when duties clash, and examples from daily life.
+@name Dharma || धर्म || ધર્મ
+@sub That which holds || जो धारण करे || જે ધારણ કરે
+@lead Fire burns, water flows, a mother feeds her child. In our languages each of these is called its dharma. So when somebody asks "what is your dharma?", they may not be asking about your religion at all. They may be asking what you are for. || अग्नि जलाती है, जल बहता है, माता शिशु को पिलाती है। हमारी भाषाओं में इनमें से हर एक उसका धर्म है। इसलिए "तुम्हारा धर्म क्या है?" पूछने वाला संभव है पंथ न पूछ रहा हो। वह पूछ रहा हो कि तुम किसलिए हो। || અગ્નિ બાળે છે, જળ વહે છે, માતા શિશુને પિવડાવે છે. આપણી ભાષાઓમાં આમાંનું દરેક તેનો ધર્મ છે. તેથી "તારો ધર્મ શું છે?" પૂછનાર બની શકે પંથ ન પૂછતો હોય. તે પૂછતો હોય કે તું શેના માટે છે.
+@fact Root || धातु || ધાતુ :: dhri, to hold || धृ, धारण करना || ધૃ, ધારણ કરવું
+@fact Nearest words || निकट अर्थ || નજીકના અર્થ :: Duty, right conduct, nature, order || कर्तव्य, सदाचार, स्वभाव, व्यवस्था || કર્તવ્ય, સદાચાર, સ્વભાવ, વ્યવસ્થા
+@fact Opposite || विपरीत || વિપરીત :: Adharma || अधर्म || અધર્મ
+@fact Read in || कहाँ पढ़ें || ક્યાં વાંચવું :: Gita, Mahabharata, Ramayana || गीता, महाभारत, रामायण || ગીતા, મહાભારત, રામાયણ
+# Layers || परतें || સ્તર
+* For everyone || सबके लिए || સૌના માટે
+- Truth, not hurting, honesty, cleanliness, compassion, forgiveness. No one is excused from these. || सत्य, अहिंसा, ईमानदारी, शुचिता, दया, क्षमा। इनसे किसी को छूट नहीं। || સત્ય, અહિંસા, પ્રામાણિકતા, શુચિતા, દયા, ક્ષમા. આમાંથી કોઈને છૂટ નથી.
+* For my place in life || मेरे स्थान के अनुसार || મારા સ્થાન પ્રમાણે
+- A judge, a nurse, a son and a student have different work today. || न्यायाधीश, परिचारिका, पुत्र और विद्यार्थी का आज का काम भिन्न है। || ન્યાયાધીશ, નર્સ, પુત્ર અને વિદ્યાર્થીનું આજનું કામ જુદું છે.
+* For my own nature || मेरे स्वभाव के अनुसार || મારા સ્વભાવ પ્રમાણે
+- Svadharma: better one's own work done imperfectly than another's done well (Gita 3.35). || स्वधर्म: दूसरे का काम भली-भाँति करने से अपना काम कमियों सहित अच्छा (गीता 3.35)। || સ્વધર્મ: બીજાનું કામ સારી રીતે કરવા કરતાં પોતાનું કામ ખામી સાથે સારું (ગીતા 3.35).
+* For an emergency || आपत्ति में || આપત્તિમાં
+- Apad-dharma: in real danger rules bend. A fast is broken to save a life. || आपद्धर्म: सच्चे संकट में नियम झुकते हैं। प्राण बचाने को व्रत तोड़ा जाता है। || આપદ્ધર્મ: સાચા સંકટમાં નિયમો નમે છે. જીવ બચાવવા વ્રત તોડાય છે.
+# When duties clash || जब कर्तव्य टकराएँ || જ્યારે કર્તવ્ય ટકરાય
+= An old story: a hermit named Kaushika had vowed always to tell the truth. Robbers asked which way some frightened people had run. He told them. The people were killed. The Mahabharata does not praise him. Truth is great, it says, but its purpose is the good of living beings. || पुरानी कथा है: कौशिक नाम के तपस्वी का सदा सत्य बोलने का व्रत था। डाकुओं ने पूछा कि भयभीत लोग किधर भागे। उसने बता दिया। लोग मारे गए। महाभारत उसकी प्रशंसा नहीं करता। वह कहता है, सत्य महान है, पर उसका प्रयोजन प्राणियों का हित है। || જૂની કથા છે: કૌશિક નામના તપસ્વીનું સદા સત્ય બોલવાનું વ્રત હતું. લૂંટારાઓએ પૂછ્યું કે ડરેલા લોકો કઈ તરફ ભાગ્યા. તેણે કહી દીધું. લોકો માર્યા ગયા. મહાભારત તેની પ્રશંસા કરતું નથી. તે કહે છે, સત્ય મહાન છે, પણ તેનો હેતુ પ્રાણીઓનું હિત છે.
+. Does it hurt someone who has done no harm? || क्या इससे निर्दोष को चोट लगती है? || શું આનાથી નિર્દોષને ઈજા થાય છે?
+. Would I be content if it were done to me? || मेरे साथ हो तो क्या मुझे स्वीकार होगा? || મારી સાથે થાય તો શું મને સ્વીકાર્ય હશે?
+. Am I choosing it because it is right, or because it is easy? || मैं इसे इसलिए चुन रहा हूँ कि उचित है, या कि सरल है? || હું આને એટલે પસંદ કરું છું કે યોગ્ય છે, કે સહેલું છે?
+. Would I do it if everyone could see? || सब देख रहे हों तब भी करूँगा? || સૌ જોતા હોય તો પણ કરીશ?
+# In one verse || एक श्लोक में || એક શ્લોકમાં
+% श्रूयतां धर्मसर्वस्वं श्रुत्वा चैवावधार्यताम् । आत्मनः प्रतिकूलानि परेषां न समाचरेत् ॥
+: Hear the whole of dharma, and having heard it keep it in mind: do not do to others what you would not like done to you. || धर्म का सार सुनो और सुनकर मन में रखो: जो अपने को प्रतिकूल लगे, वह दूसरों से न करो। || ધર્મનો સાર સાંભળો અને સાંભળીને મનમાં રાખો: જે પોતાને પ્રતિકૂળ લાગે, તે બીજા સાથે ન કરો.
+% धर्म एव हतो हन्ति धर्मो रक्षति रक्षितः (मनुस्मृति 8.15)
+: Dharma destroyed, destroys; dharma protected, protects. || नष्ट किया धर्म नष्ट करता है; रक्षित धर्म रक्षा करता है। || નષ્ટ કરાયેલો ધર્મ નષ્ટ કરે છે; રક્ષાયેલો ધર્મ રક્ષા કરે છે.
+= Think of traffic lights. If all of us keep the rule, it keeps us. || यातायात के संकेत सोचें। हम सब नियम रखें, तो नियम हमें रखता है। || ટ્રાફિકના સિગ્નલ વિચારો. આપણે સૌ નિયમ પાળીએ, તો નિયમ આપણને પાળે છે.
+#life
+. Finish today's plain duty before looking for a great one. || बड़ा कर्तव्य खोजने से पहले आज का साधारण कर्तव्य पूरा करें। || મોટું કર્તવ્ય શોધતાં પહેલાં આજનું સામાન્ય કર્તવ્ય પૂરું કરો.
+. When two duties pull, choose the one that protects the weaker person. || दो कर्तव्य खींचें तो वह चुनें जो दुर्बल की रक्षा करे। || બે કર્તવ્ય ખેંચે તો એ પસંદ કરો જે નબળાની રક્ષા કરે.
+@link sanatan-yudhishthira
+@src Wikipedia: Dharma | https://en.wikipedia.org/wiki/Dharma
+@slug sanatan-karma-rebirth
+@parent sanatan-core-ideas#karma
+@title Karma and Rebirth: What They Mean, and What They Do Not
+@desc Three kinds of karma, why it is not fate or punishment, what the Gita says about rebirth, and why illness is never a verdict.
+@name Karma and rebirth || कर्म और पुनर्जन्म || કર્મ અને પુનર્જન્મ
+@sub Not fate. Farming. || भाग्य नहीं। खेती। || ભાગ્ય નહીં. ખેતી.
+@lead A farmer who sows millet does not get mangoes. He also cannot shout at the field to hurry. That, more or less, is karma: what you sow comes up, in its own time, and today is always a good day for sowing. || बाजरा बोने वाले को आम नहीं मिलते। वह खेत पर चिल्लाकर जल्दी भी नहीं करा सकता। कर्म लगभग यही है: जो बोओ वह अपने समय पर उगता है, और बोने के लिए आज सदा अच्छा दिन है। || બાજરી વાવનારને કેરી મળતી નથી. તે ખેતર પર બૂમ પાડીને ઉતાવળ પણ ન કરાવી શકે. કર્મ લગભગ આ જ છે: જે વાવો તે પોતાના સમયે ઊગે છે, અને વાવવા માટે આજ સદા સારો દિવસ છે.
+@fact Word means || अर्थ || અર્થ :: Action, and its result || क्रिया, और उसका फल || ક્રિયા, અને તેનું ફળ
+@fact Three stores || तीन प्रकार || ત્રણ પ્રકાર :: Sanchita, prarabdha, kriyamana || संचित, प्रारब्ध, क्रियमाण || સંચિત, પ્રારબ્ધ, ક્રિયમાણ
+@fact Shared by || किनमें || કોનામાં :: Hindu, Jain, Buddhist and Sikh thought || हिंदू, जैन, बौद्ध और सिख विचार || હિંદુ, જૈન, બૌદ્ધ અને શીખ વિચાર
+# Three pots || तीन पात्र || ત્રણ પાત્ર
+. Sanchita: all the grain in the store, from long ago. || संचित: भंडार का सारा अन्न, बहुत पहले का। || સંચિત: ભંડારનું બધું અનાજ, બહુ પહેલાંનું.
+. Prarabdha: the part already cooked and on today's plate. || प्रारब्ध: जो पक चुका और आज की थाली में है। || પ્રારબ્ધ: જે રંધાઈ ગયું અને આજની થાળીમાં છે.
+. Kriyamana: what I am sowing now. Only this one is in my hands. || क्रियमाण: जो अभी बो रहा हूँ। केवल यही मेरे हाथ में है। || ક્રિયમાણ: જે હમણાં વાવું છું. ફક્ત આ જ મારા હાથમાં છે.
+= That is why karma and laziness do not go together. If the past shapes the present, then the present is shaping the future at this very minute. || इसलिए कर्म और आलस्य साथ नहीं चलते। यदि अतीत वर्तमान को गढ़ता है, तो वर्तमान इसी क्षण भविष्य गढ़ रहा है। || તેથી કર્મ અને આળસ સાથે ચાલતાં નથી. જો ભૂતકાળ વર્તમાનને ઘડે છે, તો વર્તમાન આ જ ક્ષણે ભવિષ્ય ઘડે છે.
+# Changing clothes || वस्त्र बदलना || વસ્ત્ર બદલવાં
+% वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि । तथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही ॥ (गीता 2.22)
+: As a person drops worn-out clothes and puts on new ones, so the one in the body drops worn-out bodies and goes to new ones. || जैसे मनुष्य पुराने वस्त्र छोड़ नए पहनता है, वैसे देही पुराने शरीर छोड़ नए में जाता है। || જેમ મનુષ્ય જૂનાં વસ્ત્ર છોડી નવાં પહેરે છે, તેમ દેહી જૂનાં શરીર છોડી નવાંમાં જાય છે.
+= What travels? Not name or money. The Upanishads say our knowledge, our deeds and the shape of our wishes go along. As one acts, so one becomes (Brihadaranyaka 4.4.5). And it does not go on for ever: moksha is stepping out of the round. || क्या साथ जाता है? न नाम, न धन। उपनिषद कहते हैं कि ज्ञान, कर्म और इच्छाओं का संस्कार साथ जाता है। जैसा करता है वैसा होता है (बृहदारण्यक 4.4.5)। और यह सदा नहीं चलता: मोक्ष इस चक्र से बाहर आना है। || શું સાથે જાય છે? ન નામ, ન ધન. ઉપનિષદો કહે છે કે જ્ઞાન, કર્મ અને ઇચ્છાઓનો સંસ્કાર સાથે જાય છે. જેવું કરે તેવો થાય (બૃહદારણ્યક 4.4.5). અને આ સદા ચાલતું નથી: મોક્ષ આ ચક્રમાંથી બહાર આવવું છે.
+#wrong
+? Is illness or disability a punishment for past sins? || क्या रोग या दिव्यांगता पिछले पापों का दंड है? || શું રોગ કે દિવ્યાંગતા પાછલાં પાપોની સજા છે?
+! Please never say this to anyone. The Gita itself says the ways of karma are deep and hard to know (4.17), so no human can read another's. The person in front of you is not a verdict. They are your chance to do good karma. || यह किसी से कभी न कहें। गीता स्वयं कहती है कि कर्म की गति गहन है (4.17), इसलिए कोई मनुष्य दूसरे की नहीं पढ़ सकता। सामने वाला व्यक्ति कोई निर्णय नहीं। वह आपके लिए अच्छा कर्म करने का अवसर है। || આ કોઈને કદી ન કહો. ગીતા પોતે કહે છે કે કર્મની ગતિ ગહન છે (4.17), તેથી કોઈ મનુષ્ય બીજાની વાંચી ન શકે. સામેની વ્યક્તિ કોઈ ચુકાદો નથી. તે તમારા માટે સારું કર્મ કરવાની તક છે.
+? If everything is karma, why treat or help? || सब कर्म है तो उपचार या सहायता क्यों? || બધું કર્મ છે તો ઉપચાર કે મદદ કેમ?
+! Because helping is karma too, and so is going to the doctor. || क्योंकि सहायता भी कर्म है, और डॉक्टर के पास जाना भी। || કારણ કે મદદ પણ કર્મ છે, અને ડૉક્ટર પાસે જવું પણ.
+? Is there proof of rebirth? || क्या पुनर्जन्म का प्रमाण है? || શું પુનર્જન્મનો પુરાવો છે?
+! It is a teaching of faith and scripture, not something science has settled. You can live its good advice either way. || यह श्रद्धा और शास्त्र की शिक्षा है, विज्ञान ने इसे तय नहीं किया। इसकी अच्छी सीख दोनों दशाओं में जी जा सकती है। || આ શ્રદ્ધા અને શાસ્ત્રનું શિક્ષણ છે, વિજ્ઞાને તેને નક્કી કર્યું નથી. તેની સારી શીખ બંને સ્થિતિમાં જીવી શકાય.
+#life
+. In trouble, say: this is on my plate. What shall I sow now? || कठिनाई में कहें: यह मेरी थाली में है। अब क्या बोऊँ? || મુશ્કેલીમાં કહો: આ મારી થાળીમાં છે. હવે શું વાવું?
+. Do one good thing that no one will ever trace to you. || एक अच्छा काम करें जिसका पता किसी को न चले। || એક સારું કામ કરો જેની કોઈને ખબર ન પડે.
+@link sanatan-gita-chapter-3
+@src Wikipedia: Karma in Hinduism | https://en.wikipedia.org/wiki/Karma_in_Hinduism
+@slug sanatan-moksha-four-aims
+@parent sanatan-core-ideas#four-aims-purushartha
+@title Four Aims and Four Stages: A Whole Life, Moksha Included
+@desc Dharma, artha, kama and moksha: why money and pleasure are allowed, how the four ashramas fit modern life, and what freedom means.
+@name Four aims, four stages || चार पुरुषार्थ, चार आश्रम || ચાર પુરુષાર્થ, ચાર આશ્રમ
+@sub Money is allowed. So is joy. || धन की अनुमति है। आनंद की भी। || ધનની છૂટ છે. આનંદની પણ.
+@lead People often think that our tradition asks us to give everything up. It does not. It says: earn, love, enjoy, and keep one hand on dharma while you do it. Then, when you are ready, find out who has been doing all this. || लोग प्रायः सोचते हैं कि हमारी परंपरा सब त्यागने को कहती है। ऐसा नहीं। वह कहती है: कमाओ, प्रेम करो, आनंद लो, और एक हाथ धर्म पर रखो। फिर, जब तैयार हो, यह खोजो कि यह सब कौन कर रहा था। || લોકો ઘણી વાર વિચારે છે કે આપણી પરંપરા બધું ત્યાગવા કહે છે. એવું નથી. તે કહે છે: કમાઓ, પ્રેમ કરો, આનંદ લો, અને એક હાથ ધર્મ પર રાખો. પછી, જ્યારે તૈયાર હો, એ શોધો કે આ બધું કોણ કરતું હતું.
+@fact Dharma || धर्म || ધર્મ :: Living rightly || उचित जीवन || યોગ્ય જીવન
+@fact Artha || अर्थ || અર્થ :: Means: money, work, safety || साधन: धन, काम, सुरक्षा || સાધન: ધન, કામ, સુરક્ષા
+@fact Kama || काम || કામ :: Love, beauty, enjoyment || प्रेम, सौंदर्य, आनंद || પ્રેમ, સૌંદર્ય, આનંદ
+@fact Moksha || मोक्ष || મોક્ષ :: Freedom || मुक्ति || મુક્તિ
+# How they fit || वे कैसे जुड़ते हैं || તે કેવી રીતે જોડાય છે
+= Imagine a river. Artha and kama are the water, full of force. Dharma is the two banks. Moksha is the sea. Without water there is no river. Without banks there is a flood. Without the sea it becomes a swamp. || एक नदी सोचें। अर्थ और काम जल हैं, वेग से भरे। धर्म दो तट हैं। मोक्ष सागर है। जल न हो तो नदी नहीं। तट न हों तो बाढ़। सागर न हो तो दलदल। || એક નદી વિચારો. અર્થ અને કામ જળ છે, વેગથી ભરેલાં. ધર્મ બે કાંઠા છે. મોક્ષ સાગર છે. જળ ન હોય તો નદી નહીં. કાંઠા ન હોય તો પૂર. સાગર ન હોય તો કાદવ.
+= Krishna says in the Gita: I am the desire in beings that does not go against dharma (7.11). || गीता में कृष्ण कहते हैं: प्राणियों में धर्म के अनुकूल काम मैं हूँ (7.11)। || ગીતામાં કૃષ્ણ કહે છે: પ્રાણીઓમાં ધર્મને અનુકૂળ કામ હું છું (7.11).
+# Four stages || चार आश्रम || ચાર આશ્રમ
+* Brahmacharya: learning || ब्रह्मचर्य: सीखना || બ્રહ્મચર્ય: શીખવું
+- Build the body, the mind and good habits. || शरीर, मन और अच्छी आदतें गढ़ें। || શરીર, મન અને સારી ટેવો ઘડો.
+* Grihastha: home and work || गृहस्थ: घर और काम || ગૃહસ્થ: ઘર અને કામ
+- The stage that feeds the other three, and so it is called the best. || जो शेष तीनों को पालता है, इसलिए इसे श्रेष्ठ कहा गया। || જે બાકીના ત્રણને પાળે છે, તેથી તેને શ્રેષ્ઠ કહેવાયો.
+* Vanaprastha: stepping back || वानप्रस्थ: पीछे हटना || વાનપ્રસ્થ: પાછળ હટવું
+- When grandchildren arrive, hand over the keys. Advise when asked. Serve. || नाती-पोते आएँ तो चाबियाँ सौंपें। पूछने पर सलाह दें। सेवा करें। || પૌત્ર-દોહિત્ર આવે ત્યારે ચાવીઓ સોંપો. પૂછે ત્યારે સલાહ આપો. સેવા કરો.
+* Sannyasa: letting go || संन्यास: छोड़ना || સંન્યાસ: છોડવું
+- Belonging to no one, and so to everyone. || किसी एक का नहीं, इसलिए सबका। || કોઈ એકનું નહીં, તેથી સૌનું.
+= Few people live these out one by one today. But even in a flat in the city a person can do some vanaprastha: let the children run the shop. || आज कम लोग इन्हें क्रम से जीते हैं। पर नगर के फ़्लैट में भी कुछ वानप्रस्थ हो सकता है: दुकान बच्चों को चलाने दें। || આજે ઓછા લોકો આને ક્રમથી જીવે છે. પણ શહેરના ફ્લેટમાં પણ થોડો વાનપ્રસ્થ થઈ શકે: દુકાન બાળકોને ચલાવવા દો.
+# What is moksha? || मोक्ष क्या है? || મોક્ષ શું છે?
+. Advaita: knowing that you were never bound. || अद्वैत: जानना कि कभी बँधे ही न थे। || અદ્વૈત: જાણવું કે ક્યારેય બંધાયેલા જ ન હતા.
+. The bhakti schools: being with God for ever, in love and service. || भक्ति संप्रदाय: प्रेम और सेवा में सदा भगवान के साथ। || ભક્તિ સંપ્રદાય: પ્રેમ અને સેવામાં સદા ભગવાન સાથે.
+. Sankhya and Yoga: the watcher resting in himself. || सांख्य और योग: द्रष्टा का अपने में स्थित होना। || સાંખ્ય અને યોગ: દ્રષ્ટાનું પોતાનામાં સ્થિત થવું.
+. Narsinh Mehta and others: we do not want mukti; give us birth after birth to sing. || नरसिंह मेहता आदि: हमें मुक्ति नहीं चाहिए; गाने को जन्म-जन्म दो। || નરસિંહ મહેતા આદિ: હરિના જન તો મુક્તિ ન માગે; માગે જનમોજનમ અવતાર.
+= It need not wait for death. The Gita calls that person free who, here, before leaving the body, can bear the push of desire and anger (5.23). || इसके लिए मृत्यु की प्रतीक्षा आवश्यक नहीं। गीता उसे सुखी और युक्त कहती है जो यहीं, देह छोड़ने से पहले, काम-क्रोध का वेग सह ले (5.23)। || તેના માટે મૃત્યુની રાહ જોવી જરૂરી નથી. ગીતા તેને સુખી અને યુક્ત કહે છે જે અહીં જ, દેહ છોડતાં પહેલાં, કામ-ક્રોધનો વેગ સહી લે (5.23).
+#life
+. Look at last month: which of the four got no time at all? || पिछला मास देखें: चारों में किसे कुछ भी समय नहीं मिला? || ગયો મહિનો જુઓ: ચારમાંથી કોને જરા પણ સમય ન મળ્યો?
+. Hand over one key this year. || इस वर्ष एक चाबी सौंपें। || આ વર્ષે એક ચાવી સોંપો.
+@link sanatan-dharma-meaning
+@src Wikipedia: Purushartha | https://en.wikipedia.org/wiki/Puru%E1%B9%A3%C4%81rtha
+@slug sanatan-ahimsa
+@parent sanatan-core-ideas#ahimsa
+@title Ahimsa: Not Hurting, in Thought, Word and Deed
+@desc What ahimsa asks for, whether it allows self-defence, the butcher who taught a monk, and small ways to practise it at home.
+@name Ahimsa || अहिंसा || અહિંસા
+@sub The highest dharma || परम धर्म || પરમ ધર્મ
+@lead Ahimsa sounds like a "no": no hitting, no killing. But a stone does not hit anybody either, and we do not call it a saint. Ahimsa is strength that has chosen to be gentle. || अहिंसा "नहीं" जैसी लगती है: न मारना, न हत्या। पर पत्थर भी किसी को नहीं मारता, और हम उसे संत नहीं कहते। अहिंसा वह बल है जिसने कोमल होना चुना है। || અહિંસા "ના" જેવી લાગે છે: ન મારવું, ન હત્યા. પણ પથ્થર પણ કોઈને મારતો નથી, અને આપણે તેને સંત નથી કહેતા. અહિંસા એ બળ છે જેણે કોમળ થવું પસંદ કર્યું છે.
+@fact Three doors || तीन द्वार || ત્રણ દ્વાર :: Mind, speech, body || मन, वाणी, शरीर || મન, વાણી, શરીર
+@fact First in || प्रथम || પ્રથમ :: Patanjali's list of yamas || पतंजलि के यमों में || પતંજલિના યમોમાં
+@fact Deepest in || गहनतम || સૌથી ઊંડી :: The Jain way of life || जैन जीवन-पद्धति || જૈન જીવનપદ્ધતિ
+# What the texts say || शास्त्र क्या कहते हैं || શાસ્ત્રો શું કહે છે
+% अहिंसा परमो धर्मस्तथाहिंसा परो दमः । अहिंसा परमं दानमहिंसा परमं तपः ॥ (महाभारत, अनुशासन पर्व)
+: Not hurting is the highest dharma, the highest self-control, the highest gift, the highest penance. || अहिंसा परम धर्म है, परम संयम है, परम दान है, परम तप है। || અહિંસા પરમ ધર્મ છે, પરમ સંયમ છે, પરમ દાન છે, પરમ તપ છે.
+. When a person is firm in ahimsa, hostility dies down in their presence (Yoga Sutra 2.35). || अहिंसा में दृढ़ मनुष्य के पास वैर शांत हो जाता है (योगसूत्र 2.35)। || અહિંસામાં દૃઢ મનુષ્ય પાસે વેર શાંત થાય છે (યોગસૂત્ર 2.35).
+. "Hates no being, friendly and kind" is the first thing the Gita says of the one God loves (12.13). || "किसी प्राणी से द्वेष नहीं, मित्र और दयालु", गीता भगवान के प्रिय के विषय में पहले यही कहती है (12.13)। || "કોઈ પ્રાણી પ્રત્યે દ્વેષ નહીં, મિત્ર અને દયાળુ", ગીતા ભગવાનના પ્રિય વિશે પહેલાં આ જ કહે છે (12.13).
+> People often add a second line, "and so is violence for dharma". That line is not part of this passage of the Mahabharata; it seems to be a later addition. || लोग प्रायः दूसरी पंक्ति जोड़ते हैं, "धर्म हिंसा तथैव च"। वह महाभारत के इस अंश में नहीं है; बाद का जोड़ लगता है। || લોકો ઘણી વાર બીજી પંક્તિ ઉમેરે છે, "ધર્મ હિંસા તથૈવ ચ". તે મહાભારતના આ અંશમાં નથી; પાછળનો ઉમેરો લાગે છે.
+# But Krishna told Arjuna to fight || पर कृष्ण ने अर्जुन से युद्ध को कहा || પણ કૃષ્ણે અર્જુનને યુદ્ધ કરવા કહ્યું
+= Yes, after every road to peace had been tried, with Krishna himself as messenger, and to stop a greater harm. Our tradition does not turn its face away from protecting the helpless. It asks: is it the last road, is it without hatred, will it stop the moment it can? Gandhiji went further and showed that even an empire can be resisted without raising a hand. Both stand in our story, and thoughtful people still weigh them. || हाँ, जब शांति के सब मार्ग आज़माए जा चुके थे, स्वयं कृष्ण दूत बने थे, और बड़ी हानि रोकने के लिए। हमारी परंपरा असहाय की रक्षा से मुँह नहीं मोड़ती। वह पूछती है: क्या यह अंतिम मार्ग है, क्या द्वेष रहित है, क्या संभव होते ही रुकेगा? गांधीजी और आगे गए और दिखाया कि साम्राज्य का विरोध भी बिना हाथ उठाए हो सकता है। दोनों हमारी कथा में हैं, और विचारशील लोग आज भी तौलते हैं। || હા, જ્યારે શાંતિના બધા માર્ગ અજમાવાઈ ચૂક્યા હતા, કૃષ્ણ પોતે દૂત બન્યા હતા, અને મોટી હાનિ રોકવા માટે. આપણી પરંપરા અસહાયની રક્ષાથી મોં ફેરવતી નથી. તે પૂછે છે: શું આ છેલ્લો માર્ગ છે, શું દ્વેષ વિનાનો છે, શું શક્ય થતાં જ અટકશે? ગાંધીજી આગળ ગયા અને બતાવ્યું કે સામ્રાજ્યનો વિરોધ પણ હાથ ઉપાડ્યા વિના થઈ શકે. બંને આપણી કથામાં છે, અને વિચારશીલ લોકો આજે પણ તોલે છે.
+# The butcher's lesson || व्याध की सीख || વ્યાધની શીખ
+= A proud young ascetic is sent to learn dharma from a meat seller in Mithila. The man sells honestly, does not kill, looks after his old parents and speaks softly to everyone. No one alive is wholly without harm, he says; we tread on life in every furrow. So be humble, harm as little as you can, and do good. The Mahabharata put its lesson on ahimsa in the mouth of the last person the ascetic would have chosen. || एक अभिमानी युवा तपस्वी को मिथिला के मांस-विक्रेता से धर्म सीखने भेजा जाता है। वह ईमानदारी से बेचता है, स्वयं वध नहीं करता, वृद्ध माता-पिता की सेवा करता है और सबसे कोमल बोलता है। वह कहता है, कोई जीवित प्राणी पूर्णतः हिंसा रहित नहीं; हल की हर रेखा में हम जीवों पर चलते हैं। इसलिए विनम्र रहो, यथासंभव कम हानि करो, और भलाई करो। महाभारत ने अहिंसा की सीख उसके मुख में रखी जिसे तपस्वी सबसे अंत में चुनता। || એક અભિમાની યુવા તપસ્વીને મિથિલાના માંસ-વિક્રેતા પાસે ધર્મ શીખવા મોકલાય છે. તે પ્રામાણિકતાથી વેચે છે, પોતે વધ કરતો નથી, વૃદ્ધ માતા-પિતાની સેવા કરે છે અને સૌ સાથે કોમળ બોલે છે. તે કહે છે, કોઈ જીવતું પ્રાણી સંપૂર્ણ હિંસારહિત નથી; હળના દરેક ચાસમાં આપણે જીવો પર ચાલીએ છીએ. તેથી નમ્ર રહો, બને તેટલી ઓછી હાનિ કરો, અને ભલાઈ કરો. મહાભારતે અહિંસાની શીખ એના મુખમાં મૂકી જેને તપસ્વી સૌથી છેલ્લે પસંદ કરત.
+# Begin with the tongue || जीभ से आरंभ || જીભથી શરૂઆત
+. Sarcasm to a child. || बच्चे पर व्यंग्य। || બાળક પર કટાક્ષ.
+. Silence used as a punishment. || दंड के रूप में मौन। || સજા તરીકે મૌન.
+. Forwarding something cruel because it was funny. || क्रूर बात को हँसी में आगे भेजना। || ક્રૂર વાતને હસવામાં આગળ મોકલવી.
+. Being harsh with yourself. You are also a living being. || स्वयं से कठोरता। आप भी एक जीव हैं। || પોતાની સાથે કઠોરતા. તમે પણ એક જીવ છો.
+#life
+. Speak for one day without a single cutting remark. || एक दिन बिना एक भी चुभती बात के बोलें। || એક દિવસ એક પણ ખૂંચતી વાત વિના બોલો.
+. If you are being hurt at home, ahimsa does not ask you to stay and bear it. Tell someone and get help. || यदि घर में आपको चोट पहुँचाई जा रही है, तो अहिंसा सहते रहने को नहीं कहती। किसी को बताएँ और सहायता लें। || જો ઘરમાં તમને ઈજા પહોંચાડાય છે, તો અહિંસા સહન કરતા રહેવા કહેતી નથી. કોઈને કહો અને મદદ લો.
+@link sanatan-gita-chapter-12
+@src Wikipedia: Ahimsa | https://en.wikipedia.org/wiki/Ahimsa
+@slug sanatan-three-gunas
+@parent sanatan-core-ideas#three-gunas
+@title Three Gunas: Sattva, Rajas and Tamas in Daily Life
+@desc How the three qualities of nature show in food, work, giving and mood, with a simple way to notice and shift them, from the Gita.
+@name Three gunas || तीन गुण || ત્રણ ગુણ
+@sub Clear water, waves, and mud || निर्मल जल, लहर और कीचड़ || નિર્મળ જળ, મોજાં અને કાદવ
+@lead Some mornings the mind is like a clean window. Some mornings it is like a market. And some mornings it is a blanket pulled over the head. The Gita has names for these three, and it does not scold you for any of them. || किसी सुबह मन साफ़ खिड़की जैसा होता है। किसी सुबह बाज़ार जैसा। और किसी सुबह सिर तक खिंची चादर जैसा। गीता इन तीनों के नाम देती है, और किसी के लिए डाँटती नहीं। || કોઈ સવારે મન ચોખ્ખી બારી જેવું હોય છે. કોઈ સવારે બજાર જેવું. અને કોઈ સવારે માથા સુધી ખેંચેલી ચાદર જેવું. ગીતા આ ત્રણેયને નામ આપે છે, અને કોઈના માટે ઠપકો આપતી નથી.
+@fact Sattva || सत्त्व || સત્ત્વ :: Light, clarity, balance || प्रकाश, स्पष्टता, संतुलन || પ્રકાશ, સ્પષ્ટતા, સંતુલન
+@fact Rajas || रजस् || રજસ્ :: Drive, desire, restlessness || गति, इच्छा, चंचलता || ગતિ, ઇચ્છા, ચંચળતા
+@fact Tamas || तमस् || તમસ્ :: Rest, heaviness, confusion || विश्राम, भारीपन, भ्रम || વિશ્રામ, ભારેપણું, ભ્રમ
+@fact Read in || कहाँ पढ़ें || ક્યાં વાંચવું :: Gita chapters 14, 17 and 18 || गीता अध्याय 14, 17 और 18 || ગીતા અધ્યાય 14, 17 અને 18
+# All three are needed || तीनों आवश्यक हैं || ત્રણેય જરૂરી છે
+= Without rajas you would not get out of bed. Without tamas you would not sleep. The trouble is only when one of them takes the driver's seat and will not get up. || रजस् के बिना आप बिस्तर से न उठें। तमस् के बिना नींद न आए। कठिनाई तब है जब एक चालक की सीट पर बैठ जाए और उठे नहीं। || રજસ્ વિના તમે પથારીમાંથી ન ઊઠો. તમસ્ વિના ઊંઘ ન આવે. મુશ્કેલી ત્યારે છે જ્યારે એક ડ્રાઇવરની સીટ પર બેસી જાય અને ઊઠે નહીં.
+# Seen in ordinary things || साधारण बातों में || સામાન્ય વાતોમાં
+* Food (17.8 to 17.10) || भोजन (17.8 से 17.10) || ભોજન (17.8 થી 17.10)
+- Sattvic food is fresh and pleasant and gives strength. Rajasic is too hot, too salty, too sour. Tamasic is stale and left over. || सात्त्विक भोजन ताज़ा, प्रिय और बल देने वाला है। राजसिक बहुत तीखा, नमकीन, खट्टा। तामसिक बासी और बचा हुआ। || સાત્ત્વિક ભોજન તાજું, પ્રિય અને બળ આપનારું છે. રાજસિક બહુ તીખું, ખારું, ખાટું. તામસિક વાસી અને વધેલું.
+* Giving (17.20 to 17.22) || दान (17.20 से 17.22) || દાન (17.20 થી 17.22)
+- To the right person at the right time, wanting nothing; or for return and applause; or carelessly and with contempt. || योग्य को, उचित समय पर, बिना चाह के; या बदले और प्रशंसा के लिए; या लापरवाही और तिरस्कार से। || યોગ્યને, યોગ્ય સમયે, ઇચ્છા વિના; કે બદલા અને પ્રશંસા માટે; કે બેદરકારી અને તિરસ્કારથી.
+* Happiness (18.37 to 18.39) || सुख (18.37 से 18.39) || સુખ (18.37 થી 18.39)
+- One kind is like poison first and nectar later. One is nectar first and poison later. One is sleep from start to end. || एक पहले विष सा, बाद में अमृत। एक पहले अमृत, बाद में विष। एक आरंभ से अंत तक नींद। || એક પહેલાં ઝેર જેવું, પછી અમૃત. એક પહેલાં અમૃત, પછી ઝેર. એક શરૂઆતથી અંત સુધી ઊંઘ.
+= Morning exercise and study belong to the first kind. You know the others. || सुबह का व्यायाम और पढ़ाई पहले प्रकार के हैं। शेष आप जानते हैं। || સવારનો વ્યાયામ અને અભ્યાસ પહેલા પ્રકારનાં છે. બાકીનાં તમે જાણો છો.
+# How to shift || कैसे बदलें || કેવી રીતે બદલવું
+. From tamas, do not jump to sattva. Use rajas as a step: stand up, open the window, wash, walk. || तमस् से सीधे सत्त्व पर न कूदें। रजस् को सीढ़ी बनाएँ: उठें, खिड़की खोलें, मुँह धोएँ, चलें। || તમસ્થી સીધા સત્ત્વ પર ન કૂદો. રજસ્ને પગથિયું બનાવો: ઊઠો, બારી ખોલો, મોં ધુઓ, ચાલો.
+. From rajas, do less of one thing: one tab, one task, slower breath. || रजस् से, एक-एक घटाएँ: एक काम, धीमी श्वास। || રજસ્થી, એક એક ઘટાડો: એક કામ, ધીમો શ્વાસ.
+. And do not cling even to sattva. It binds with golden string: the pride of being good (14.6). || और सत्त्व से भी न चिपकें। वह सोने की डोर से बाँधता है: अच्छा होने का गर्व (14.6)। || અને સત્ત્વને પણ ન વળગો. તે સોનાની દોરીથી બાંધે છે: સારા હોવાનો ગર્વ (14.6).
+> The gunas describe moods and habits, not kinds of people. And if heaviness stays for weeks, please do not call it tamas and blame yourself. It may be an illness that a doctor can help with. || गुण भाव और आदतें बताते हैं, मनुष्यों के प्रकार नहीं। और यदि भारीपन कई सप्ताह रहे, तो उसे तमस् कहकर स्वयं को दोष न दें। वह रोग हो सकता है जिसमें डॉक्टर सहायता कर सकते हैं। || ગુણ ભાવ અને ટેવો બતાવે છે, મનુષ્યોના પ્રકાર નહીં. અને જો ભારેપણું ઘણાં અઠવાડિયાં રહે, તો તેને તમસ્ કહીને પોતાને દોષ ન આપો. તે રોગ હોઈ શકે જેમાં ડૉક્ટર મદદ કરી શકે.
+#life
+. Three times today, ask which one is driving. || आज तीन बार पूछें कि कौन चला रहा है। || આજે ત્રણ વાર પૂછો કે કોણ ચલાવે છે.
+. Eat one fresh, simple meal without a screen. || एक ताज़ा, सादा भोजन बिना स्क्रीन के करें। || એક તાજું, સાદું ભોજન સ્ક્રીન વિના કરો.
+@link sanatan-gita-chapter-14
+@link sanatan-sankhya
+@src Wikipedia: Guna | https://en.wikipedia.org/wiki/Gu%E1%B9%87a
+@slug sanatan-four-yogas
+@parent sanatan-core-ideas#four-paths-yoga
+@title Four Paths of Yoga: Which One Is Yours?
+@desc Karma, bhakti, jnana and raja yoga in simple words, who each one suits, their common mistakes, and why you need not choose only one.
+@name Four paths || चार मार्ग || ચાર માર્ગ
+@sub Hands, heart, head and stillness || हाथ, हृदय, बुद्धि और स्थिरता || હાથ, હૃદય, બુદ્ધિ અને સ્થિરતા
+@lead In one family the father cannot sit still, the grandmother sings all day, the daughter questions everything, and the son likes to be alone. All four can reach the same place. Our tradition was kind enough to build four roads. || एक परिवार में पिता शांत नहीं बैठ सकते, दादी दिन भर गाती हैं, बेटी हर बात पर प्रश्न करती है, और बेटे को अकेले रहना प्रिय है। चारों एक ही स्थान पर पहुँच सकते हैं। हमारी परंपरा ने कृपा कर चार मार्ग बनाए। || એક પરિવારમાં પિતા શાંત બેસી શકતા નથી, દાદી આખો દિવસ ગાય છે, દીકરી દરેક વાત પર પ્રશ્ન કરે છે, અને દીકરાને એકલા રહેવું ગમે છે. ચારેય એક જ સ્થાને પહોંચી શકે. આપણી પરંપરાએ કૃપા કરીને ચાર માર્ગ બનાવ્યા.
+@fact Karma || कर्म || કર્મ :: Work as offering || अर्पण रूप काम || અર્પણ રૂપે કામ
+@fact Bhakti || भक्ति || ભક્તિ :: Love || प्रेम || પ્રેમ
+@fact Jnana || ज्ञान || જ્ઞાન :: Inquiry || विचार || વિચાર
+@fact Raja or Dhyana || राज या ध्यान || રાજ કે ધ્યાન :: Stilling the mind || मन की स्थिरता || મનની સ્થિરતા
+# The four || चारों मार्ग || ચારેય માર્ગ
+* Karma yoga || कर्मयोग || કર્મયોગ
+- Do the work in front of you as well as you can and let go of the fruit (Gita 2.47). Danger: becoming busy and proud. || सामने का काम पूरी कुशलता से करें और फल छोड़ दें (गीता 2.47)। संकट: व्यस्तता और गर्व। || સામેનું કામ પૂરી કુશળતાથી કરો અને ફળ છોડી દો (ગીતા 2.47). જોખમ: વ્યસ્તતા અને ગર્વ.
+* Bhakti yoga || भक्तियोग || ભક્તિયોગ
+- Love God as mother, child, friend, master or beloved. A leaf, a flower, a little water is enough (9.26). Danger: thinking that only my form of God is real. || भगवान को माता, बालक, मित्र, स्वामी या प्रिय मानकर प्रेम करें। पत्ता, फूल, थोड़ा जल पर्याप्त है (9.26)। संकट: यह मानना कि केवल मेरा रूप सत्य है। || ભગવાનને માતા, બાળક, મિત્ર, સ્વામી કે પ્રિય માનીને પ્રેમ કરો. પાંદડું, ફૂલ, થોડું જળ પૂરતું છે (9.26). જોખમ: એમ માનવું કે ફક્ત મારું રૂપ સાચું છે.
+* Jnana yoga || ज्ञानयोग || જ્ઞાનયોગ
+- Ask "Who am I?" Hear, think, and dwell on it. Danger: collecting words instead of truth. || पूछें "मैं कौन हूँ?" सुनें, सोचें, उसमें ठहरें। संकट: सत्य के बदले शब्द जोड़ना। || પૂછો "હું કોણ છું?" સાંભળો, વિચારો, તેમાં ઠરો. જોખમ: સત્યને બદલે શબ્દો ભેગા કરવા.
+* Raja yoga || राजयोग || રાજયોગ
+- Good conduct, posture, breath, and then a mind like a lamp where there is no wind (6.19). Danger: running after experiences. || सदाचार, आसन, श्वास, और फिर वायु रहित स्थान के दीप सा मन (6.19)। संकट: अनुभवों के पीछे भागना। || સદાચાર, આસન, શ્વાસ, અને પછી વાયુ વિનાના સ્થાનના દીવા જેવું મન (6.19). જોખમ: અનુભવોની પાછળ ભાગવું.
+# They walk together || वे साथ चलते हैं || તે સાથે ચાલે છે
+= Swami Vivekananda, who made this list of four famous, wanted all of them in one person. A bird, he said, needs two wings and a tail to steer: devotion, knowledge, and yoga to keep the balance. Work without love is dry. Love without thinking can be blind. Thinking without practice is only talk. || चार की इस सूची को प्रसिद्ध करने वाले स्वामी विवेकानंद चाहते थे कि सब एक मनुष्य में हों। वे कहते थे, पक्षी को दो पंख और दिशा के लिए पूँछ चाहिए: भक्ति, ज्ञान, और संतुलन रखने वाला योग। प्रेम बिना कर्म सूखा है। विचार बिना प्रेम अंधा हो सकता है। अभ्यास बिना विचार केवल बातें हैं। || ચારની આ યાદીને પ્રસિદ્ધ કરનાર સ્વામી વિવેકાનંદ ઇચ્છતા હતા કે સૌ એક મનુષ્યમાં હોય. તે કહેતા, પક્ષીને બે પાંખ અને દિશા માટે પૂંછડી જોઈએ: ભક્તિ, જ્ઞાન, અને સંતુલન રાખનાર યોગ. પ્રેમ વિના કર્મ સૂકું છે. વિચાર વિના પ્રેમ આંધળો હોઈ શકે. અભ્યાસ વિના વિચાર ફક્ત વાતો છે.
+% ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम् (गीता 4.11)
+: However people come to me, in that same way I meet them. || लोग जिस भाव से मेरे पास आते हैं, उसी भाव से मैं उन्हें अपनाता हूँ। || લોકો જે ભાવથી મારી પાસે આવે છે, એ જ ભાવથી હું તેમને અપનાવું છું.
+#life
+. Which came to mind first when you were happiest: doing, loving, understanding or being quiet? Start there. || जब आप सबसे प्रसन्न थे, तब क्या था: करना, प्रेम, समझना या शांत रहना? वहीं से आरंभ करें। || જ્યારે તમે સૌથી ખુશ હતા, ત્યારે શું હતું: કરવું, પ્રેમ, સમજવું કે શાંત રહેવું? ત્યાંથી શરૂ કરો.
+. Once a week, walk a little on a road that is not yours. || सप्ताह में एक बार उस मार्ग पर थोड़ा चलें जो आपका नहीं। || અઠવાડિયામાં એક વાર એ માર્ગ પર થોડું ચાલો જે તમારો નથી.
+@link sanatan-yoga-sutras
+@link sanatan-gita-chapter-12
+@src Wikipedia: Yoga (philosophy and paths) | https://en.wikipedia.org/wiki/Yoga
+@slug sanatan-33-koti-devata
+@parent sanatan-core-ideas#33-crore-gods
+@title 33 Crore Gods? What Koti Really Means, and One God or Many
+@desc The Upanishad where 33 gods become one, the two meanings of koti, why there are so many forms, and ishta devata explained simply.
+@name One God or many? || एक ईश्वर या अनेक? || એક ઈશ્વર કે અનેક?
+@sub Yes || हाँ || હા
+@lead "How many gods are there, Yajnavalkya?" Three hundred and three, and three thousand and three. "Yes, but how many gods are there really?" Thirty-three. "Yes, but really?" Six. Three. Two. One and a half. One. This is a real conversation from the Brihadaranyaka Upanishad (3.9). || "याज्ञवल्क्य, देवता कितने हैं?" तीन सौ तीन, और तीन हज़ार तीन। "ठीक, पर वास्तव में कितने?" तैंतीस। "ठीक, पर वास्तव में?" छह। तीन। दो। डेढ़। एक। यह बृहदारण्यक उपनिषद (3.9) का सच्चा संवाद है। || "યાજ્ઞવલ્ક્ય, દેવો કેટલા છે?" ત્રણસો ત્રણ, અને ત્રણ હજાર ત્રણ. "બરાબર, પણ ખરેખર કેટલા?" તેત્રીસ. "બરાબર, પણ ખરેખર?" છ. ત્રણ. બે. દોઢ. એક. આ બૃહદારણ્યક ઉપનિષદ (3.9) નો સાચો સંવાદ છે.
+@fact The thirty-three || तैंतीस || તેત્રીસ :: 8 Vasus, 11 Rudras, 12 Adityas, Indra, Prajapati || 8 वसु, 11 रुद्र, 12 आदित्य, इंद्र, प्रजापति || 8 વસુ, 11 રુદ્ર, 12 આદિત્ય, ઇન્દ્ર, પ્રજાપતિ
+@fact Koti || कोटि || કોટિ :: Can mean "kind" and also "ten million" || "प्रकार" भी और "करोड़" भी || "પ્રકાર" પણ અને "કરોડ" પણ
+@fact The one || एक || એક :: Prana, which they call Brahman || प्राण, जिसे ब्रह्म कहते हैं || પ્રાણ, જેને બ્રહ્મ કહે છે
+# Who are the thirty-three? || तैंतीस कौन? || તેત્રીસ કોણ?
+. Eight Vasus: fire, earth, air, space, sun, sky, moon, stars: where everything lives. || आठ वसु: अग्नि, पृथ्वी, वायु, अंतरिक्ष, सूर्य, आकाश, चंद्र, नक्षत्र: जहाँ सब बसते हैं। || આઠ વસુ: અગ્નિ, પૃથ્વી, વાયુ, અંતરિક્ષ, સૂર્ય, આકાશ, ચંદ્ર, નક્ષત્ર: જ્યાં બધું વસે છે.
+. Eleven Rudras: ten life-breaths and the self. When they leave a body, people weep. || ग्यारह रुद्र: दस प्राण और आत्मा। वे देह छोड़ते हैं तो लोग रोते हैं। || અગિયાર રુદ્ર: દસ પ્રાણ અને આત્મા. તે દેહ છોડે છે ત્યારે લોકો રડે છે.
+. Twelve Adityas: the months of the year, carrying everything along. || बारह आदित्य: वर्ष के मास, जो सबको साथ लिए चलते हैं। || બાર આદિત્ય: વર્ષના મહિના, જે સૌને સાથે લઈ ચાલે છે.
+. Indra, the thunder, and Prajapati, the yajna. || इंद्र, अर्थात गर्जन, और प्रजापति, अर्थात यज्ञ। || ઇન્દ્ર, એટલે ગર્જના, અને પ્રજાપતિ, એટલે યજ્ઞ.
+= So the gods here are the powers by which we live. No list of names was ever meant to reach 33 crore. Many today explain koti as "kind"; others say the large number is a poetic way to say "beyond counting". The Upanishad would be happy with either. || यहाँ देवता वे शक्तियाँ हैं जिनसे हम जीते हैं। 33 करोड़ नामों की कोई सूची नहीं बनी। आज अनेक लोग कोटि का अर्थ "प्रकार" बताते हैं; अन्य कहते हैं बड़ी संख्या "अगणित" कहने का काव्यमय ढंग है। उपनिषद दोनों से प्रसन्न होगा। || અહીં દેવો એ શક્તિઓ છે જેનાથી આપણે જીવીએ છીએ. 33 કરોડ નામોની કોઈ યાદી બની નથી. આજે ઘણા કોટિનો અર્થ "પ્રકાર" કહે છે; બીજા કહે છે મોટી સંખ્યા "અગણિત" કહેવાની કાવ્યમય રીત છે. ઉપનિષદ બંનેથી ખુશ થશે.
+# Why so many forms? || इतने रूप क्यों? || આટલાં રૂપ કેમ?
+= One woman is mother to the child, daughter to her father, doctor to the patient and friend to the neighbour. She is not four people. The child is right to call her Ma. In the same way Shiva, Vishnu, Devi, Ganesha are ways of seeing and of being close. || एक स्त्री बालक की माता, पिता की पुत्री, रोगी की डॉक्टर और पड़ोसी की मित्र है। वह चार व्यक्ति नहीं। बालक का माँ कहना ठीक है। वैसे ही शिव, विष्णु, देवी, गणेश देखने और निकट होने के मार्ग हैं। || એક સ્ત્રી બાળકની માતા, પિતાની પુત્રી, દર્દીની ડૉક્ટર અને પાડોશીની મિત્ર છે. તે ચાર વ્યક્તિ નથી. બાળકનું મા કહેવું સાચું છે. એમ જ શિવ, વિષ્ણુ, દેવી, ગણેશ જોવાની અને નજીક થવાની રીતો છે.
+% आकाशात् पतितं तोयं यथा गच्छति सागरम् । सर्वदेवनमस्कारः केशवं प्रति गच्छति ॥
+: As water fallen from the sky goes to the ocean, so a bow to any god goes to Keshava. || जैसे आकाश से गिरा जल सागर को जाता है, वैसे सब देवों को किया नमस्कार केशव को जाता है। || જેમ આકાશમાંથી પડેલું જળ સાગરમાં જાય છે, તેમ સર્વ દેવોને કરેલા નમસ્કાર કેશવને જાય છે.
+= Put your own beloved name in place of Keshava, and it is still true. || केशव के स्थान पर अपना प्रिय नाम रखें, तब भी सत्य है। || કેશવની જગ્યાએ પોતાનું પ્રિય નામ મૂકો, તો પણ સાચું છે.
+# Ishta devata || इष्ट देवता || ઇષ્ટ દેવતા
+= You may choose the form your heart goes to. A husband may love Rama and a wife Amba, and the children Ganesha, on one shelf, with one lamp. The dualist schools hold that God is one Person, distinct from us; Advaita says God is the one Self of all. Both say one. || हृदय जिस रूप की ओर जाए, वह चुन सकते हैं। पति राम को, पत्नी अंबा को, बच्चे गणेश को चाहें, एक ही आले में, एक ही दीप से। द्वैत मत मानते हैं कि भगवान एक हैं और हमसे भिन्न; अद्वैत कहता है कि वे सबकी एक आत्मा हैं। दोनों एक कहते हैं। || હૃદય જે રૂપ તરફ જાય, તે પસંદ કરી શકો. પતિ રામને, પત્ની અંબાને, બાળકો ગણેશને ચાહે, એક જ ગોખલામાં, એક જ દીવાથી. દ્વૈત મત માને છે કે ભગવાન એક છે અને આપણાથી ભિન્ન; અદ્વૈત કહે છે કે તે સૌનો એક આત્મા છે. બંને એક કહે છે.
+#life
+. If a child asks "which god is the biggest?", tell the story of Yajnavalkya and count down together. || बालक पूछे "सबसे बड़ा भगवान कौन?", तो याज्ञवल्क्य की कथा कहें और साथ उल्टी गिनती करें। || બાળક પૂછે "સૌથી મોટા ભગવાન કોણ?", તો યાજ્ઞવલ્ક્યની કથા કહો અને સાથે ઊલટી ગણતરી કરો.
+. Bow when you pass someone else's place of worship. || दूसरे के पूजा-स्थल के पास से निकलें तो सिर झुकाएँ। || બીજાના પૂજા-સ્થળ પાસેથી પસાર થાઓ ત્યારે માથું નમાવો.
+@link sanatan-brihadaranyaka-upanishad
+@src Wikipedia: Thirty-three gods | https://en.wikipedia.org/wiki/Thirty-three_gods
+@slug sanatan-varna-honestly
+@parent sanatan-core-ideas#varna
+@title Varna and Caste: An Honest Page
+@desc What the Gita says about varna, how it became birth and exclusion, saints and reformers who opposed it, and what we can do now.
+@name Varna and caste || वर्ण और जाति || વર્ણ અને જ્ઞાતિ
+@sub A page we would rather not need || वह पृष्ठ जिसकी आवश्यकता न होती तो अच्छा था || એ પાનું જેની જરૂર ન હોત તો સારું હતું
+@lead It would be easy to leave this page out. But patients, friends and children do ask, and silence is not dharma. So here is what was said, what was done, and who stood up. || इस पृष्ठ को छोड़ देना सरल था। पर रोगी, मित्र और बच्चे पूछते हैं, और मौन धर्म नहीं। इसलिए यहाँ है कि क्या कहा गया, क्या किया गया, और कौन खड़ा हुआ। || આ પાનું છોડી દેવું સહેલું હતું. પણ દર્દીઓ, મિત્રો અને બાળકો પૂછે છે, અને મૌન ધર્મ નથી. તેથી અહીં છે કે શું કહેવાયું, શું કરાયું, અને કોણ ઊભું થયું.
+@fact Varna || वर्ण || વર્ણ :: Four broad groups in the old texts || प्राचीन ग्रंथों के चार वर्ग || પ્રાચીન ગ્રંથોના ચાર વર્ગ
+@fact Jati || जाति || જ્ઞાતિ :: Thousands of birth communities || हज़ारों जन्म-आधारित समुदाय || હજારો જન્મ-આધારિત સમુદાય
+@fact Law today || आज का कानून || આજનો કાયદો :: Untouchability abolished, Article 17 of the Constitution || अस्पृश्यता समाप्त, संविधान का अनुच्छेद 17 || અસ્પૃશ્યતા નાબૂદ, બંધારણની કલમ 17
+# What was said || क्या कहा गया || શું કહેવાયું
+. The Gita: the four varnas were made according to guna and karma, quality and work (4.13). It does not say birth in that verse. || गीता: चार वर्ण गुण और कर्म के अनुसार रचे गए (4.13)। उस श्लोक में जन्म नहीं कहा। || ગીતા: ચાર વર્ણ ગુણ અને કર્મ પ્રમાણે રચાયા (4.13). એ શ્લોકમાં જન્મ કહ્યો નથી.
+. The Mahabharata: Yudhishthira tells the serpent that conduct makes a Brahmin; if a Shudra has truth and kindness and a Brahmin does not, then that Shudra is no Shudra and that Brahmin no Brahmin (Vana Parva). || महाभारत: युधिष्ठिर सर्प से कहते हैं कि आचरण से ब्राह्मण होता है; यदि शूद्र में सत्य और दया हो और ब्राह्मण में न हो, तो वह शूद्र शूद्र नहीं और वह ब्राह्मण ब्राह्मण नहीं (वन पर्व)। || મહાભારત: યુધિષ્ઠિર સર્પને કહે છે કે આચરણથી બ્રાહ્મણ થાય; જો શૂદ્રમાં સત્ય અને દયા હોય અને બ્રાહ્મણમાં ન હોય, તો એ શૂદ્ર શૂદ્ર નથી અને એ બ્રાહ્મણ બ્રાહ્મણ નથી (વન પર્વ).
+. But other texts, such as parts of the Manusmriti, fix it by birth and give harsh, unequal rules. It is not honest to quote only the first kind. || पर अन्य ग्रंथ, जैसे मनुस्मृति के अंश, इसे जन्म से बाँधते हैं और कठोर, असमान नियम देते हैं। केवल पहले प्रकार को उद्धृत करना ईमानदारी नहीं। || પણ બીજા ગ્રંથો, જેમ કે મનુસ્મૃતિના અંશ, તેને જન્મથી બાંધે છે અને કઠોર, અસમાન નિયમો આપે છે. ફક્ત પહેલા પ્રકારને ટાંકવું પ્રામાણિકતા નથી.
+# What was done || क्या किया गया || શું કરાયું
+= For centuries people were kept from wells, temples, schools and even the shade of a road, because of the house they were born in. Those who did the dirtiest and most needed work were called unclean. This was cruelty, and calling it dharma made it worse. In some places it has not ended. || सदियों तक लोगों को कुओं, मंदिरों, विद्यालयों और मार्ग की छाया तक से दूर रखा गया, केवल उस घर के कारण जिसमें वे जन्मे। जो सबसे मैला और सबसे आवश्यक काम करते थे, उन्हें अपवित्र कहा गया। यह क्रूरता थी, और इसे धर्म कहने से वह और बढ़ी। कुछ स्थानों पर यह समाप्त नहीं हुई। || સદીઓ સુધી લોકોને કૂવા, મંદિર, શાળા અને રસ્તાની છાયાથી પણ દૂર રખાયા, ફક્ત એ ઘરને કારણે જ્યાં તે જન્મ્યા. જે સૌથી ગંદું અને સૌથી જરૂરી કામ કરતા, તેમને અપવિત્ર કહેવાયા. આ ક્રૂરતા હતી, અને તેને ધર્મ કહેવાથી તે વધી. કેટલીક જગ્યાએ તે પૂરી થઈ નથી.
+# Who stood up || कौन खड़ा हुआ || કોણ ઊભું થયું
+. Saints: Narsinh Mehta, Kabir, Raidas, Chokhamela, Eknath, Basavanna, the Alvars. || संत: नरसिंह मेहता, कबीर, रैदास, चोखामेला, एकनाथ, बसवन्ना, आलवार। || સંતો: નરસિંહ મહેતા, કબીર, રૈદાસ, ચોખામેળા, એકનાથ, બસવણ્ણા, આળવાર.
+. Reformers: Jyotirao and Savitribai Phule, Narayana Guru, Swami Dayananda, Gandhiji. || सुधारक: ज्योतिराव और सावित्रीबाई फुले, नारायण गुरु, स्वामी दयानंद, गांधीजी। || સુધારકો: જ્યોતિરાવ અને સાવિત્રીબાઈ ફૂલે, નારાયણ ગુરુ, સ્વામી દયાનંદ, ગાંધીજી.
+. Dr B. R. Ambedkar, who suffered it as a child, led the fight for rights and guided the writing of the Constitution. || डॉ. भीमराव आंबेडकर, जिन्होंने बचपन में यह सहा, अधिकारों के संघर्ष का नेतृत्व किया और संविधान-लेखन का मार्गदर्शन किया। || ડૉ. ભીમરાવ આંબેડકર, જેમણે બાળપણમાં આ સહ્યું, અધિકારોના સંઘર્ષનું નેતૃત્વ કર્યું અને બંધારણ-લેખનનું માર્ગદર્શન કર્યું.
+% विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि । शुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥ (गीता 5.18)
+: In a learned and humble Brahmin, a cow, an elephant, a dog and an outcaste, the wise see the same. || विद्या-विनय से युक्त ब्राह्मण, गाय, हाथी, कुत्ते और चांडाल में ज्ञानी समान देखते हैं। || વિદ્યા-વિનયથી યુક્ત બ્રાહ્મણ, ગાય, હાથી, કૂતરા અને ચાંડાળમાં જ્ઞાની સમાન જુએ છે.
++ If one Self is in all, there is no upper and lower Self. || यदि सबमें एक आत्मा है, तो कोई ऊँची-नीची आत्मा नहीं। || જો સૌમાં એક આત્મા છે, તો કોઈ ઊંચો-નીચો આત્મા નથી.
+#life
+. Do you keep a separate cup for someone? Put it away today. || क्या किसी के लिए अलग प्याला रखते हैं? आज हटा दें। || શું કોઈના માટે અલગ કપ રાખો છો? આજે હટાવી દો.
+. Learn the name of the person who cleans your street or clinic, and use it with respect. || आपकी गली या क्लिनिक साफ़ करने वाले का नाम जानें, और आदर से पुकारें। || તમારી શેરી કે ક્લિનિક સાફ કરનારનું નામ જાણો, અને આદરથી બોલાવો.
+. When you look for a match for your child, look at the person. || संतान का संबंध खोजें तो व्यक्ति को देखें। || સંતાનનો સંબંધ શોધો તો વ્યક્તિને જુઓ.
+@link sanatan-purusha-sukta
+@link sanatan-manusmriti
+@src Constitution of India, Article 17 (Wikipedia) | https://en.wikipedia.org/wiki/Fundamental_rights_in_India

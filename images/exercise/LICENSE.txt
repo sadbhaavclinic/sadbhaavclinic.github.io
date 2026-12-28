@@ -1,0 +1,3 @@
+The exercise woman and man are built from MakeHuman data (http://www.makehumancommunity.org),
+released under CC0 1.0 Universal, public domain: https://creativecommons.org/publicdomain/zero/1.0/
+Clothes colours, face details and all code are our own.

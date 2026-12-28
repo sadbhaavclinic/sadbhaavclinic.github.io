@@ -2,7 +2,7 @@ title: Seven
 sub: Tables begin, puzzles with two clues, and real experiments
 lead: At seven, children start to reason out loud. The question of the year is, "How do you know?" Ask it when they are right as well as when they are wrong.
 brain: They can hold two things in mind at once: the tall glass is also the thin one. | They can go backwards: if 8 + 5 is 13, then 13 - 5 is 8. | Reading for pleasure now feeds every other subject. | They worry about being wrong. Make guessing safe.
-goals: Adds and takes away two-digit numbers and explains the steps | Knows the 2, 5 and 10 tables, and begins 3 and 4 | Solves puzzles with two or three clues | Changes one thing in a test and keeps the rest the same | Reads a chapter book, alone or together, and predicts what comes next | Calms down with a chosen method and repairs a quarrel
+goals: Adds and takes away two-digit numbers and explains the steps | Knows the 2, 5 and 10 tables, and begins 3 and 4 | Solves puzzles with two or three clues | Changes one thing in a test and keeps the rest the same | Reads a chapter book, alone or together, and predicts what comes next | Calms down with a chosen method and repairs a quarrel | Uses a loop, a box with a name (variable) and an "if" on paper or in ScratchJr
 shelf: A 100 square | Chess or draughts | Pattern blocks or a tangram | A thermometer and a measuring jug | Chapter books | A clock with hands | A notebook for questions
 projects: Paper plane lab: three designs, three flights each, one chart | A family newspaper of one page | A small pocket-money book with money in, money out, money left
 skip: Do not time every sum. Speed comes after understanding. | Do not give the answer after two seconds. Count to ten in your head. | Do not say "I was bad at maths too". Say "This took me time as well."
@@ -17,6 +17,10 @@ A: Write exact steps to draw a house. A partner follows only your words.
 q 38 + 25? Tell me how you did it. = 63. For example 40 + 23, moving 2 across.
 q How many cuts make 100 pieces from one long stick? = 99. One cut makes two pieces, and each cut adds one more.
 q Your drawing steps went wrong. Whose fault is it? = Nobody's. The steps were not exact enough. Fix the step and try again.
+R: The game of 21 aloud: say one, two or three numbers in turn. Whoever says 21 loses. Which numbers do you want to reach?
+C: Robot path trainer below: plan the whole route in your head, then type all the orders at once.
+q A robot faces north. It turns right, goes forward, and turns right again. Which way does it face? = South. The step forward does not change its direction.
+q In the game of 21, whoever says 21 loses. You may say one, two or three numbers. Which number do you want to finish on? = 20. Then the other person must say 21. Before that aim for 16, 12, 8 and 4.
 2 Going backwards
 M: Fact families: 8 + 7 = 15, 7 + 8 = 15, 15 - 7 = 8, 15 - 8 = 7.
 L: Think of a number, double it, add 3. I say the answer, you find the number.
@@ -27,6 +31,10 @@ A: Undo: follow a set of steps backwards.
 q 15 - 8? Which adding fact helps you? = 7, because 7 + 8 = 15.
 q I doubled a number and added 3. I got 13. What was my number? = 5. Take 3 away to get 10, then halve.
 q Why must the ice cubes be the same size in our test? = Or we would not know if the salt or the size made the difference.
+R: Undo puzzle: three moves turn a square card. Which moves bring it back?
+C: Loops and shapes: 3 times (forward, turn a third of the way round) gives a triangle. Try it with string on the floor.
+q I turn a card a quarter turn right three times. Which one turn brings it back? = One more quarter turn right. Four quarters make a full turn.
+q What shape does this make: 2 times (forward 6, turn right, forward 3, turn right)? = A rectangle, 6 long and 3 wide. Two sides repeat twice.
 3 Tables as pictures
 M: 3 × 4 as three rows of four. Turn it: four rows of three. The same number.
 L: Two clues: it is in the 5 table and it is between 21 and 29.
@@ -37,6 +45,10 @@ A: Sort 12 toys with yes or no questions only, like a decision tree.
 q 3 rows of 4 chairs. How many? And 4 rows of 3? = 12 both times. Turning the rows does not change the total.
 q It is in the 5 table and lies between 21 and 29. What is it? = 25.
 q On a see-saw a child sits opposite a heavy adult. How can the child balance it? = The adult moves closer to the middle. Distance matters, not only weight.
+R: Decision tree for twelve animals: which first question splits them into six and six?
+C: Variables: "lives" starts at 3. Each mistake takes 1 away. What must happen at 0?
+q "Lives" starts at 3. You hit a wall twice and find one heart that adds 1. How many lives? = 2. 3 - 2 + 1 = 2.
+q You have 16 animals and only yes or no questions. How many good questions are enough? = Four. 16, 8, 4, 2, 1. Each good question halves the group.
 4 Share and group
 M: 12 ÷ 3 has two stories: 12 shared by 3 people, or 12 packed in threes.
 L: Odd one out: 9, 16, 21, 25. Think of squares.
@@ -47,6 +59,10 @@ A: Plan a picnic for six: what, how many, how much?
 q 12 biscuits in packets of 3. How many packets? = 4.
 q 9, 16, 21, 25. Which is the odd one out? = 21. The others are square numbers: 3 × 3, 4 × 4, 5 × 5.
 q When we eat a carrot, which part of the plant is it? = The root.
+R: Sequence of pictures: a square turns a quarter turn and loses one dot each time. Draw the next two.
+C: Loop inside a loop: 3 rows, and in each row 4 stars. Draw what the program prints.
+q Do 3 times: draw a row of 4 stars. How many stars? = 12. A loop inside a loop works like a times table.
+q An arrow points up, right, down, left. Where does the sixth arrow point? = Right. The fifth is up again, so the sixth is right.
 5 Fractions you can fold
 M: Fold paper into halves, quarters and eighths. Which is bigger, a half or a quarter?
 L: One cake, three straight cuts. What is the greatest number of pieces?
@@ -57,6 +73,10 @@ A: Estimate first: how many beans are in the jar? How did you guess?
 q Which is bigger, a half or a quarter of the same roti? = A half. More parts means smaller parts.
 q One round cake and three straight cuts from the top. What is the most pieces you can get? = 7, if every cut crosses the others at different points. Three cuts through one point give only 6.
 q Someone keeps teasing you. What are two good steps? = Say stop clearly, then tell a grown-up. Telling to keep somebody safe is not tale-telling.
+R: Cubes from three sides: build with 6 cubes from a front view, a side view and a top view.
+C: Functions: write "make_window" once (a square with a cross) and use it for a house with six windows.
+q A 2 by 2 by 2 block is made of small cubes. How many small cubes are there, and how many can you see from the front? = 8 cubes, and 4 from the front. The other 4 are behind them.
+q Drawing one window takes 6 lines. The drawing "house" uses "window" 4 times. How many lines for the windows? = 24. You wrote the window once and used it 4 times.
 6 Measure everything
 M: Metres, centimetres, kilograms, litres. Guess first, then measure.
 L: Ana, Ben and Cy sit in a row. Ben is not at an end. Who is in the middle?
@@ -67,6 +87,10 @@ A: Read a simple bar chart in a newspaper and say one thing it shows.
 q Is a door about 2 cm, 2 m or 20 m high? = About 2 m.
 q Three children sit in a row and Ben is not at an end. Where is Ben? = In the middle.
 q Why should we measure the shade and the sun at the same time of day? = Because the air changes during the day. Same time means a fair comparison.
+R: Sudoku with 4 by 4, then 6 by 6. Say why a number must go there. No guessing.
+C: Sorting race: sort ten cards by picking the smallest each time. Then try "split in two piles, sort, merge".
+q You pick the smallest card from 4, 2, 9, 1, then the next smallest, and so on. Which card is second? = 2. The order is 1, 2, 4, 9.
+q In a row of a 4 by 4 sudoku you see 1, 4 and 3. Which number is missing? = 2. Each row has 1, 2, 3 and 4 once.
 7 Money and change
 M: Pay 50 for something that costs 34. Count up to find the change.
 L: Which costs less for each one: 3 pens for 30 or 5 pens for 45?
@@ -77,6 +101,10 @@ A: Three jars: spend, save, give.
 q You pay 50 for a book of 34. What change do you get? = 16. From 34 to 40 is 6, and 10 more.
 q 3 pens cost 30. 5 pens cost 45. Which pack has cheaper pens? = The pack of 5, at 9 each. The other is 10 each.
 q An advertisement says "Everybody loves it". Is that proof? = No. Ask who counted, and who is selling.
+R: Best buy: bus 5 each way, day ticket 12. When is the day ticket cheaper?
+C: If, else if, else: a program that gives the ticket price for a baby, a child and an adult.
+q A bus ride costs 5. A day ticket costs 12. From how many rides is the day ticket cheaper? = From 3 rides. Two rides cost 10, three cost 15.
+q If age is under 5, free, else if under 12, half, else full. You are 7. What do you pay? = Half. The first rule is not true, the second one is.
 8 Time travel
 M: Quarter past, quarter to, and how long until?
 L: If yesterday was Friday, what is the day after tomorrow?
@@ -87,6 +115,10 @@ A: Make a plan for a week with one free day for surprises.
 q The bus leaves at quarter past 4 and the ride is half an hour. When does it arrive? = Quarter to 5.
 q If yesterday was Friday, what is the day after tomorrow? = Monday. Today is Saturday, tomorrow Sunday.
 q Does the moon really change its shape? = No. We see different amounts of its sunlit half as it moves around us.
+R: Domino chain: what happens because of what? Tell a story of five causes backwards.
+C: Bug types: wrong order, wrong number, missing step. Hide one of each in a recipe.
+q "I was late because I missed the bus. I missed the bus because I looked for my shoe." What is the first cause? = The lost shoe. Ask "why?" until you reach the start.
+q A program should count 1 to 5 but prints 1, 2, 3, 4. What kind of bug is it? = It stops one too early. Such "one off" bugs are very common.
 9 Data and chance
 M: Roll a dice 30 times and draw the results.
 L: Certain, likely, unlikely, impossible: put ten events in order.
@@ -97,6 +129,10 @@ A: How could a computer guess your favourite song? From what clues?
 q I throw a normal dice. Is a 6 more likely than a 2? = No. Each side has the same chance.
 q A bag has 9 red balls and 1 blue. Can I be sure to take a red one? = No. It is likely, not certain.
 q Two friends tell different stories about a quarrel. What is a good first step? = Listen to each without interrupting, and ask what they saw.
+R: Fair dice? Roll one 30 times, make a bar chart. Is an uneven chart proof of a trick dice?
+C: Random: make a dice program on paper with cards 1 to 6. How would a game use chance?
+q You throw two coins. Which is more likely, two heads or one head and one tail? = One of each. It can happen in two ways, two heads in only one.
+q Why would a game choose a random place for the treasure? = So that you cannot learn the place by heart, and each game is new.
 10 Shape and space
 M: Find lines of symmetry in letters: A, H, B, S.
 L: Tangram: make a cat, a boat and a square from the same pieces.
@@ -107,6 +143,10 @@ A: Plan a room with paper furniture on squared paper.
 q How many lines of symmetry does a square have? = Four: two across the middle and two corner to corner.
 q Can you fold the letter S so that both halves match? = No. S has no fold line, although it looks the same after half a turn.
 q Why is pleated paper stronger than flat paper? = The folds stand up like little walls and stop it from bending.
+R: Tangram in the mind: which two small triangles make the square? Look first, touch later.
+C: Coordinates: the treasure is at (3, 2): three right, two up. Play battleships.
+q On a map start at (0, 0). Go 4 right and 3 up, then 1 left. Where are you? = At (3, 3). Right and left change the first number, up and down the second.
+q Cut a square along one diagonal. What two shapes do you get, and are they the same? = Two triangles of the same size. Turn one and it fits on the other.
 11 Big numbers, small words
 M: Build 247 with hundreds, tens and ones. Add 100. Take away 10.
 L: Two people say: "I have a cat." "I have a dog." Both lie, and each has one animal of these two. Who has what?
@@ -117,6 +157,10 @@ A: Check a surprising claim in two places before you share it.
 q 247 + 100? And 247 - 10? = 347 and 237. Only one digit changes each time.
 q Mia says "I have a cat." Raj says "I have a dog." There is one cat and one dog, and both are lying. Who has the dog? = Mia has the dog and Raj has the cat.
 q A friend tells you that sharks never sleep. What do you do before telling others? = Check in two good places. Many surprising facts are half true.
+R: Liar puzzle: Box A says "Gold is here." Box B says "Gold is not in A." Exactly one tells the truth. Can you know where the gold is? No: the two always disagree.
+C: True and false: write five "tests" such as "number > 10 and number is even". Try ten numbers.
+q "The number is bigger than 10 and even." Which pass the test: 8, 12, 15, 20? = 12 and 20. 8 is too small and 15 is odd.
+q One of three boxes has gold. A says "It is in me." B says "It is not in me." C says "It is not in A." Only one tells the truth. Where is the gold? = In B. Then only C is true. Try gold in A or in C, and two of them would be true.
 12 Looking back, looking up
 M: How many ways to make 100 with three numbers?
 L: Invent a clue puzzle with three children and three pets.
@@ -127,3 +171,7 @@ A: Teach the family a game with clear rules.
 q Find three numbers that add up to 100. = For example 50 + 30 + 20. Ask for a surprising one.
 q Tim, Uma and Vik own a fish, a cat and a bird. Tim has no fur at home. Uma's pet swims. Who has the cat? = Vik. Uma has the fish, and Tim has no fur, so Tim has the bird.
 q What habit helped you most this year? = Any honest answer. Ask what made it stick.
+R: Make a board game with one clever choice in it. If you never have to choose, it is only luck.
+C: First Scratch project with a grown-up near: a cat that chases the mouse pointer and a score.
+q A game where you only throw the dice and move: is it skill or luck? = Luck. Add a choice, such as which piece to move, and skill begins.
+q In your game the score should go up when the cat catches the mouse. Which three parts do you need? = A test "if the cat touches the mouse", a box called score, and "add 1 to score".

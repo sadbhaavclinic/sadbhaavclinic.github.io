@@ -62,6 +62,7 @@
     function doPrint(open) {
       var ds = [].slice.call(document.querySelectorAll(".bk-puz details")), was = ds.map(function (d) { return d.open; });
       ds.forEach(function (d) { d.open = open; });
+      var fold = document.getElementById("puzzles"); if (fold && fold.tagName === "DETAILS") fold.open = true;
       document.body.classList.add("bk-ponly"); document.body.classList.toggle("bk-plain", !open);
       window.print();
       document.body.classList.remove("bk-ponly", "bk-plain");
@@ -506,11 +507,23 @@
     add(el, [row([h("label", { "class": "bk-lab bk-grow" }, ["Room size: ", range, " "]), out]), res, row([btn("Fill 1,000 rooms at random", function () { var hit = 0; for (var i = 0; i < 1000; i++) { var seen = {}, k = 0; while (k < n) { var d = rnd(365); if (seen[d]) { hit++; break; } seen[d] = 1; k++; } } draw(hit / 1000); }, "bk-main")]), msg]); draw(null);
   };
 
-  window.BK = { h: h, s: s, add: add, clear: clear, btn: btn, rnd: rnd, shuffle: shuffle, load: load, save: save, status: status, row: row, select: select, SH: SH, pic: pic };
+  /* opens the folded part that a link points to, and everything around it */
+  function open(id) {
+    var el = id && document.getElementById(id); if (!el) return false;
+    for (var x = el; x; x = x.parentNode) if (x.tagName === "DETAILS") x.open = true;
+    el.scrollIntoView({ block: "start" }); return true;
+  }
+  function initFolds() {
+    function go() { open(decodeURIComponent(location.hash.slice(1))); }
+    document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[href^='#']"); if (a && a.getAttribute("href").length > 1 && open(a.getAttribute("href").slice(1))) { e.preventDefault(); history.replaceState(null, "", a.getAttribute("href")); } });
+    window.addEventListener("hashchange", go); if (location.hash.length > 1) setTimeout(go, 60);
+  }
+
+  window.BK = { open: open, h: h, s: s, add: add, clear: clear, btn: btn, rnd: rnd, shuffle: shuffle, load: load, save: save, status: status, row: row, select: select, SH: SH, pic: pic };
 
   function initGames() {
     [].forEach.call(document.querySelectorAll("[data-bk-game]"), function (el) { var f = G[el.getAttribute("data-bk-game")]; if (f) { clear(el); f(el); } });
   }
-  function init() { initTicks(); initQuiz(); initPicker(); initGames(); }
+  function init() { initTicks(); initQuiz(); initPicker(); initGames(); initFolds(); }
   if (document.readyState !== "loading") init(); else document.addEventListener("DOMContentLoaded", init);
 })();

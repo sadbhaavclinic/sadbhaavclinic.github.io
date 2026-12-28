@@ -1,0 +1,20 @@
+@title Home First Aid: What to Do in the First 10 Minutes
+@desc Simple first aid steps for families in English, Hindi and Gujarati: CPR, choking, burns, snake bite, stroke, bleeding and more, with Indian emergency numbers.
+@sub What to do in the first 10 minutes || पहले 10 मिनट में क्या करें || પહેલી 10 મિનિટમાં શું કરવું
+# When you call 112 || 112 पर कॉल करते समय || 112 પર ફોન કરો ત્યારે
+1 Say **where you are** first: area, road, landmark, floor. || पहले **जगह** बताएँ: इलाक़ा, सड़क, पास की पहचान, मंज़िल। || પહેલાં **જગ્યા** કહો: વિસ્તાર, રસ્તો, નજીકની ઓળખ, માળ.
+1 Say **what happened**, how many people, and whether they are awake and breathing. || **क्या हुआ**, कितने लोग हैं, वे होश में हैं और साँस ले रहे हैं या नहीं, यह बताएँ। || **શું થયું**, કેટલા લોકો છે, તે ભાનમાં છે અને શ્વાસ લે છે કે નહીં, તે કહો.
+1 Put the phone on **speaker** and do what you are told. Do not cut the call first. || फ़ोन **स्पीकर** पर रखें और जो कहा जाए वह करें। पहले आप कॉल न काटें। || ફોન **સ્પીકર** પર રાખો અને જે કહેવામાં આવે તે કરો. પહેલાં તમે ફોન ન કાપો.
+1 Send someone to the gate to **show the way**, and keep the lift free. || किसी को गेट पर **रास्ता दिखाने** भेजें और लिफ़्ट ख़ाली रखें। || કોઈને ગેટ પર **રસ્તો બતાવવા** મોકલો અને લિફ્ટ ખાલી રાખો.
+> If the ambulance will take long and the person can be moved safely, go by the fastest vehicle to the nearest hospital with an emergency department. The sick person must not drive. || एम्बुलेंस में देर हो और व्यक्ति को सुरक्षित ले जाया जा सके, तो सबसे तेज़ वाहन से इमरजेंसी विभाग वाले नज़दीकी अस्पताल जाएँ। बीमार व्यक्ति खुद गाड़ी न चलाए। || એમ્બ્યુલન્સ આવતાં વાર લાગે અને વ્યક્તિને સલામત રીતે લઈ જઈ શકાય, તો સૌથી ઝડપી વાહનમાં ઇમરજન્સી વિભાગવાળી નજીકની હોસ્પિટલ જાઓ. બીમાર વ્યક્તિએ જાતે વાહન ન ચલાવવું.
+# Numbers to save || ये नंबर सेव करें || આ નંબર સેવ કરો
+. 112: Any emergency, anywhere in India: ambulance, police, fire || 112: भारत में कहीं भी, हर इमरजेंसी: एम्बुलेंस, पुलिस, दमकल || 112: ભારતમાં ગમે ત્યાં, દરેક ઇમરજન્સી: એમ્બ્યુલન્સ, પોલીસ, ફાયર
+. 108: Ambulance, in Gujarat and most states || 108: एम्बुलेंस, गुजरात और ज़्यादातर राज्यों में || 108: એમ્બ્યુલન્સ, ગુજરાત અને મોટા ભાગનાં રાજ્યોમાં
+. 1800 116 117: Poison advice day and night, AIIMS New Delhi, free call || 1800 116 117: ज़हर के बारे में दिन-रात सलाह, AIIMS नई दिल्ली, मुफ़्त कॉल || 1800 116 117: ઝેર વિશે દિવસ-રાત સલાહ, AIIMS નવી દિલ્હી, મફત ફોન
+. 1906: Cooking gas (LPG) leak || 1906: रसोई गैस (LPG) का रिसाव || 1906: રસોઈ ગેસ (LPG) લીકેજ
+. 14416: Tele MANAS, for someone in deep distress or thinking of ending their life || 14416: टेली मानस, बहुत परेशान या जान देने की सोच रहे व्यक्ति के लिए || 14416: ટેલી માનસ, ખૂબ વ્યથિત કે જીવ આપવાનું વિચારતી વ્યક્તિ માટે
+# Print the emergency card for your fridge || फ़्रिज के लिए इमरजेंसी कार्ड प्रिंट करें || ફ્રિજ માટે ઇમરજન્સી કાર્ડ પ્રિન્ટ કરો
+@src Ministry of Home Affairs, 112 emergency response guidelines 2026 | https://www.mha.gov.in/files/inline-documents/GuidelinesERSS20_03112026.pdf
+@src National Centre for Disease Control, list of poison information centres | https://ncdc.mohfw.gov.in/wp-content/uploads/2025/07/List-of-Poison-Information-Information-Centres.pdf
+@src Press Information Bureau, Tele MANAS 14416 | https://pib.gov.in/PressReleasePage.aspx?PRID=1866498
+@src Indian Oil, LPG emergency helpline 1906 | https://iocl.com/NewsDetails/38028

@@ -1,0 +1,40 @@
+# conversation cards. "# group" then one card on each line. Add new ones only at the end of a group.
+# Childhood || बचपन || બાળપણ
+What did your first home look like? Walk me through the door. || आपका पहला घर कैसा था? दरवाज़े से अंदर ले चलिए। || તમારું પહેલું ઘર કેવું હતું? દરવાજામાંથી અંદર લઈ જાઓ.
+What games did you play in the lane, and who always won? || गली में कौन-से खेल खेलते थे, और हमेशा कौन जीतता था? || શેરીમાં કઈ રમતો રમતા, અને હંમેશાં કોણ જીતતું?
+How did you go to school? What was in your bag? || स्कूल कैसे जाते थे? बस्ते में क्या होता था? || શાળાએ કેવી રીતે જતા? દફતરમાં શું રહેતું?
+Which teacher do you still remember, and why? || कौन-से शिक्षक आज भी याद हैं, और क्यों? || કયા શિક્ષક આજે પણ યાદ છે, અને કેમ?
+What mischief did you never get caught for? || कौन-सी शरारत कभी पकड़ी नहीं गई? || કયું તોફાન ક્યારેય પકડાયું નહીં?
+What did your grandparents tell you at bedtime? || दादा-दादी या नाना-नानी सोते समय क्या सुनाते थे? || દાદા-દાદી કે નાના-નાની સૂતી વખતે શું સંભળાવતાં?
+Which tree, river or pond belongs to your childhood? || आपके बचपन का पेड़, नदी या तालाब कौन-सा है? || તમારા બાળપણનું ઝાડ, નદી કે તળાવ કયું છે?
+What were you afraid of as a child? || बचपन में किस चीज़ से डर लगता था? || નાનપણમાં શેનો ડર લાગતો?
+# Food and kitchen || खाना और रसोई || ખોરાક અને રસોડું
+Which dish of your mother's have you never tasted again? || माँ के हाथ का कौन-सा खाना फिर कभी वैसा नहीं मिला? || માના હાથની કઈ વાનગી ફરી ક્યારેય એવી ચાખી નથી?
+What was cooked at home when guests came without warning? || अचानक मेहमान आ जाते तो घर में क्या बनता था? || અચાનક મહેમાન આવે તો ઘરમાં શું બનતું?
+What could you buy with four annas? || चार आने में क्या-क्या आता था? || ચાર આનામાં શું શું આવતું?
+Who taught you to cook, and what did you burn first? || खाना बनाना किसने सिखाया, और पहली बार क्या जला? || રસોઈ કોણે શીખવી, અને પહેલી વાર શું બળ્યું?
+What did summer holidays taste like? || गर्मी की छुट्टियों का स्वाद कैसा था? || ઉનાળાની રજાઓનો સ્વાદ કેવો હતો?
+Which pickle, papad or sweet was made at home every year? || हर साल घर पर कौन-सा अचार, पापड़ या मिठाई बनती थी? || દર વર્ષે ઘરે કયું અથાણું, પાપડ કે મીઠાઈ બનતી?
+# Festivals and journeys || त्योहार और यात्राएँ || તહેવાર અને મુસાફરી
+How was Diwali different when you were ten? || जब आप दस साल के थे तब दिवाली कैसी होती थी? || તમે દસ વર્ષના હતા ત્યારે દિવાળી કેવી હતી?
+Tell me about a kite, a terrace and a winter morning. || एक पतंग, एक छत और सर्दी की एक सुबह के बारे में बताइए। || એક પતંગ, એક ધાબું અને શિયાળાની એક સવાર વિશે કહો.
+What was your first train journey? || आपकी पहली रेल यात्रा कौन-सी थी? || તમારી પહેલી ટ્રેનની મુસાફરી કઈ હતી?
+Which wedding in the family does everyone still talk about? || परिवार की किस शादी की बातें आज भी होती हैं? || પરિવારના કયા લગ્નની વાતો આજે પણ થાય છે?
+Which place would you like to see once more? || कौन-सी जगह एक बार फिर देखना चाहेंगे? || કઈ જગ્યા ફરી એક વાર જોવી ગમે?
+What new clothes do you remember best? || कौन-से नए कपड़े सबसे ज़्यादा याद हैं? || કયાં નવાં કપડાં સૌથી વધારે યાદ છે?
+# Work and grown-up days || काम और जवानी के दिन || કામ અને યુવાનીના દિવસો
+What was your first earning, and what did you do with it? || पहली कमाई कितनी थी, और उसका क्या किया? || પહેલી કમાણી કેટલી હતી, અને તેનું શું કર્યું?
+Who gave you a chance when you needed one? || जब ज़रूरत थी तब किसने मौका दिया? || જરૂર હતી ત્યારે તક કોણે આપી?
+What did you buy after saving for a long time? || लंबे समय तक बचत करके क्या खरीदा था? || લાંબા સમય સુધી બચત કરીને શું ખરીદ્યું હતું?
+How did you first meet the person you married? || जीवनसाथी से पहली मुलाकात कैसे हुई? || જીવનસાથીને પહેલી વાર કેવી રીતે મળ્યાં?
+How did you get news before there was a phone at home? || घर में फ़ोन नहीं था तब खबर कैसे मिलती थी? || ઘરમાં ફોન નહોતો ત્યારે ખબર કેવી રીતે મળતી?
+What did you do on the day your first child was born? || पहली संतान के जन्म के दिन आपने क्या किया? || પહેલું સંતાન જન્મ્યું તે દિવસે તમે શું કર્યું?
+What skill of yours should not be lost? || आपका कौन-सा हुनर खोना नहीं चाहिए? || તમારો કયો હુન્નર ખોવાવો ન જોઈએ?
+Who was the first in your street to buy a television? || मोहल्ले में सबसे पहले टीवी किसके घर आया? || મહોલ્લામાં સૌથી પહેલું ટીવી કોના ઘરે આવ્યું?
+# Thoughts to pass on || आगे देने वाली बातें || આગળ આપવા જેવી વાતો
+What did your parents say that turned out to be true? || माता-पिता की कौन-सी बात सच निकली? || માતા-પિતાની કઈ વાત સાચી નીકળી?
+What do you worry about less now than at thirty? || तीस की उम्र के मुकाबले अब किस बात की चिंता कम होती है? || ત્રીસની ઉંમર કરતાં હવે કઈ વાતની ચિંતા ઓછી થાય છે?
+What small thing made you happy this week? || इस सप्ताह किस छोटी बात से खुशी मिली? || આ અઠવાડિયે કઈ નાની વાતથી ખુશી મળી?
+Whom would you like to thank, even now? || आज भी किसे धन्यवाद कहना चाहेंगे? || આજે પણ કોનો આભાર માનવો ગમે?
+What should every grandchild learn from you? || हर पोते-पोती को आपसे क्या सीखना चाहिए? || દરેક પૌત્ર-પૌત્રીએ તમારી પાસેથી શું શીખવું જોઈએ?
+What was a hard time, and what carried you through? || कौन-सा समय कठिन था, और किस सहारे से निकला? || કયો સમય અઘરો હતો, અને કયા સહારે નીકળ્યો?

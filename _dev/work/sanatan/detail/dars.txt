@@ -1,0 +1,210 @@
+@slug sanatan-nyaya
+@parent sanatan-six-darshanas#nyaya-gautama
+@title Nyaya Darshana: How to Think Clearly and Argue Fairly
+@desc Four ways to know, the five steps of a good argument, three kinds of debate and the common mistakes in reasoning, simply put.
+@name Nyaya || न्याय दर्शन || ન્યાય દર્શન
+@sub Smoke on the hill, so fire on the hill || पर्वत पर धुआँ, तो पर्वत पर अग्नि || પર્વત પર ધુમાડો, તો પર્વત પર અગ્નિ
+@lead Long before anyone spoke of fake news, the sage Gautama asked: how do I know that what I know is true? Nyaya is the school that answers. In modern Indian languages its name also means justice, and that is no accident. Fair thinking comes before fair judging. || झूठे समाचार की चर्चा से बहुत पहले ऋषि गौतम ने पूछा: मैं कैसे जानूँ कि जो जानता हूँ वह सत्य है? न्याय इसी का उत्तर देने वाला दर्शन है। हमारी भाषाओं में इस शब्द का अर्थ इंसाफ़ भी है, और यह संयोग नहीं। निष्पक्ष निर्णय से पहले निष्पक्ष विचार आता है। || ખોટા સમાચારની ચર્ચાથી ઘણા સમય પહેલાં ઋષિ ગૌતમે પૂછ્યું: હું કેવી રીતે જાણું કે જે જાણું છું તે સાચું છે? ન્યાય એનો જવાબ આપનાર દર્શન છે. આપણી ભાષાઓમાં આ શબ્દનો અર્થ ઇન્સાફ પણ છે, અને આ સંયોગ નથી. નિષ્પક્ષ નિર્ણય પહેલાં નિષ્પક્ષ વિચાર આવે છે.
+@fact Text || ग्रंथ || ગ્રંથ :: Nyaya Sutras of Gautama || गौतम के न्याय सूत्र || ગૌતમનાં ન્યાય સૂત્ર
+@fact Parts || भाग || ભાગ :: 5 books, a little over 500 sutras || 5 अध्याय, 500 से कुछ अधिक सूत्र || 5 અધ્યાય, 500થી થોડાં વધુ સૂત્ર
+@fact Partner school || सहयोगी दर्शन || સહયોગી દર્શન :: Vaisheshika || वैशेषिक || વૈશેષિક
+@fact Aim || लक्ष्य || લક્ષ્ય :: Freedom from suffering, through right knowledge || सही ज्ञान से दुख से मुक्ति || સાચા જ્ઞાનથી દુઃખમાંથી મુક્તિ
+# Four ways to know || जानने के चार साधन || જાણવાના ચાર સાધન
+. Pratyaksha: direct perception. I see the lamp. || प्रत्यक्ष: सीधा अनुभव। मैं दीप देखता हूँ। || પ્રત્યક્ષ: સીધો અનુભવ. હું દીવો જોઉં છું.
+. Anumana: inference. I see light under the door, so there is a lamp inside. || अनुमान: द्वार के नीचे प्रकाश है, तो भीतर दीप है। || અનુમાન: દ્વાર નીચે પ્રકાશ છે, તો અંદર દીવો છે.
+. Upamana: comparison. A gavaya is a wild animal like a cow; now I can recognise one. || उपमान: गवय गाय जैसा वन्य पशु है; अब मैं उसे पहचान सकता हूँ। || ઉપમાન: ગવય ગાય જેવું વન્ય પશુ છે; હવે હું તેને ઓળખી શકું.
+. Shabda: the word of a reliable person who knows and has no wish to mislead. || शब्द: विश्वसनीय व्यक्ति का कथन, जो जानता है और भ्रमित करना नहीं चाहता। || શબ્દ: વિશ્વાસપાત્ર વ્યક્તિનું કથન, જે જાણે છે અને ભ્રમિત કરવા ઇચ્છતી નથી.
+# Five steps || पाँच चरण || પાંચ પગલાં
+. Claim: there is fire on the hill. || प्रतिज्ञा: पर्वत पर अग्नि है। || પ્રતિજ્ઞા: પર્વત પર અગ્નિ છે.
+. Reason: because there is smoke. || हेतु: क्योंकि धुआँ है। || હેતુ: કારણ કે ધુમાડો છે.
+. Example: where there is smoke there is fire, as in a kitchen. || उदाहरण: जहाँ धुआँ वहाँ अग्नि, जैसे रसोई में। || ઉદાહરણ: જ્યાં ધુમાડો ત્યાં અગ્નિ, જેમ રસોડામાં.
+. Application: this hill has such smoke. || उपनय: इस पर्वत पर वैसा ही धुआँ है। || ઉપનય: આ પર્વત પર એવો જ ધુમાડો છે.
+. Conclusion: so there is fire on the hill. || निगमन: अतः पर्वत पर अग्नि है। || નિગમન: તેથી પર્વત પર અગ્નિ છે.
+= The example is the Indian touch. A reason must meet the real world before it is trusted. || उदाहरण भारतीय तर्क की विशेषता है। हेतु पर विश्वास से पहले उसे वास्तविक जगत से मिलना चाहिए। || ઉદાહરણ ભારતીય તર્કની વિશેષતા છે. હેતુ પર વિશ્વાસ પહેલાં તેણે વાસ્તવિક જગતને મળવું જોઈએ.
+# Three kinds of debate || तीन प्रकार के वाद || ત્રણ પ્રકારના વાદ
+. Vada: both want the truth, and either is happy to lose. || वाद: दोनों सत्य चाहते हैं, और हारकर भी प्रसन्न हैं। || વાદ: બંને સત્ય ઇચ્છે છે, અને હારીને પણ ખુશ છે.
+. Jalpa: both want to win. || जल्प: दोनों जीतना चाहते हैं। || જલ્પ: બંને જીતવા ઇચ્છે છે.
+. Vitanda: one only tears down and offers nothing. || वितंडा: एक केवल तोड़ता है, अपना कुछ नहीं कहता। || વિતંડા: એક ફક્ત તોડે છે, પોતાનું કંઈ કહેતો નથી.
+#life
+. Before you forward a message ask: did someone see it, infer it, or only hear it? From whom? || संदेश आगे भेजने से पहले पूछें: किसी ने देखा, अनुमान किया, या केवल सुना? किससे? || સંદેશ આગળ મોકલતાં પહેલાં પૂછો: કોઈએ જોયું, અનુમાન કર્યું, કે ફક્ત સાંભળ્યું? કોની પાસેથી?
+. In the next family argument, ask quietly: is this vada, jalpa or vitanda? || अगले घरेलू विवाद में शांति से पूछें: यह वाद है, जल्प या वितंडा? || હવેના ઘરના વિવાદમાં શાંતિથી પૂછો: આ વાદ છે, જલ્પ કે વિતંડા?
+. When someone corrects you, say thank you. || कोई आपको सुधारे तो धन्यवाद कहें। || કોઈ તમને સુધારે તો આભાર કહો.
+@link sanatan-vaisheshika
+@src Wikipedia: Nyaya Sutras | https://en.wikipedia.org/wiki/Ny%C4%81ya_S%C5%ABtras
+@slug sanatan-vaisheshika
+@parent sanatan-six-darshanas#vaisheshika-kanada
+@title Vaisheshika Darshana: Kanada and the Smallest Things
+@desc The sage who gathered grains and thought about atoms: categories of things, nine substances, and why difference matters.
+@name Vaisheshika || वैशेषिक दर्शन || વૈશેષિક દર્શન
+@sub What is the world made of? || संसार किससे बना है? || જગત શેમાંથી બન્યું છે?
+@lead The story goes that Kanada walked behind the harvesters picking up fallen grains, one by one, and that is how he got his name, eater of grains. It suits him. His whole philosophy is about looking at things one by one. || कथा है कि कणाद फसल काटने वालों के पीछे चलकर गिरे दाने एक-एक कर चुनते थे, इसी से नाम पड़ा, कण खाने वाला। यह उन पर सही बैठता है। उनका पूरा दर्शन वस्तुओं को एक-एक कर देखने का है। || કથા છે કે કણાદ પાક લણનારાઓની પાછળ ચાલીને પડેલા દાણા એક એક કરી વીણતા, તેથી નામ પડ્યું, કણ ખાનાર. તે તેમને બંધબેસે છે. તેમનું આખું દર્શન વસ્તુઓને એક એક કરીને જોવાનું છે.
+@fact Text || ग्रंथ || ગ્રંથ :: Vaisheshika Sutras, about 370 || वैशेषिक सूत्र, लगभग 370 || વૈશેષિક સૂત્ર, લગભગ 370
+@fact Founder || प्रवर्तक || પ્રવર્તક :: Kanada; tradition links him with Prabhas in Gujarat || कणाद; परंपरा उन्हें गुजरात के प्रभास से जोड़ती है || કણાદ; પરંપરા તેમને ગુજરાતના પ્રભાસ સાથે જોડે છે
+@fact Key idea || मुख्य विचार || મુખ્ય વિચાર :: Paramanu, the smallest part || परमाणु, सबसे छोटा अंश || પરમાણુ, સૌથી નાનો અંશ
+@fact Partner school || सहयोगी दर्शन || સહયોગી દર્શન :: Nyaya || न्याय || ન્યાય
+# A list of everything || सब वस्तुओं की सूची || સર્વ વસ્તુઓની યાદી
+= Kanada sorts whatever can be known into padarthas, categories: || कणाद जो कुछ जाना जा सकता है उसे पदार्थों में बाँटते हैं: || કણાદ જે કંઈ જાણી શકાય તેને પદાર્થોમાં વહેંચે છે:
+. Substance, such as earth or the self. || द्रव्य, जैसे पृथ्वी या आत्मा। || દ્રવ્ય, જેમ કે પૃથ્વી કે આત્મા.
+. Quality, such as colour, number or joy. || गुण, जैसे रंग, संख्या या सुख। || ગુણ, જેમ કે રંગ, સંખ્યા કે સુખ.
+. Movement: up, down, shrinking, spreading, going. || कर्म, अर्थात गति: ऊपर, नीचे, सिकुड़ना, फैलना, जाना। || કર્મ, એટલે ગતિ: ઉપર, નીચે, સંકોચાવું, ફેલાવું, જવું.
+. What things share, what makes each one itself, and how parts belong together. || समानता, विशेषता, और अंशों का नित्य संबंध। || સમાનતા, વિશેષતા, અને અંશોનો નિત્ય સંબંધ.
+. Later teachers added absence: the empty chair is also something you notice. || बाद के आचार्यों ने अभाव जोड़ा: खाली कुर्सी भी दिखाई देती है। || પછીના આચાર્યોએ અભાવ ઉમેર્યો: ખાલી ખુરશી પણ દેખાય છે.
+= Nine substances make up the world: earth, water, fire, air, akasha, time, direction, self and mind. || नौ द्रव्यों से संसार है: पृथ्वी, जल, अग्नि, वायु, आकाश, काल, दिशा, आत्मा और मन। || નવ દ્રવ્યોથી જગત છે: પૃથ્વી, જળ, અગ્નિ, વાયુ, આકાશ, કાળ, દિશા, આત્મા અને મન.
+# Paramanu || परमाणु || પરમાણુ
+= If you keep dividing a clay pot, do you ever stop? If not, a mustard seed and Mount Meru would both have endless parts and be the same size. So, said the school, there must be a smallest part that cannot be cut and does not perish. Two join, then three pairs, and only then is there something to see, like a speck in a sunbeam. || मिट्टी के घड़े को बाँटते जाएँ तो क्या कहीं रुकेंगे? यदि नहीं, तो सरसों और मेरु दोनों के अनंत अंश होंगे और आकार समान होगा। इसलिए, दर्शन कहता है, एक सबसे छोटा अंश होना चाहिए जो न कटे न नष्ट हो। दो मिलते हैं, फिर ऐसी तीन जोड़ियाँ, और तब कुछ दिखता है, जैसे धूप की किरण में कण। || માટીના ઘડાને વહેંચતા જાઓ તો શું ક્યાંક અટકશો? જો નહીં, તો રાઈ અને મેરુ બંનેના અનંત અંશ થાય અને કદ સમાન થાય. તેથી, દર્શન કહે છે, એક સૌથી નાનો અંશ હોવો જોઈએ જે ન કપાય ન નાશ પામે. બે મળે છે, પછી એવી ત્રણ જોડી, અને ત્યારે કંઈક દેખાય છે, જેમ તડકાના કિરણમાં રજકણ.
+> This was reached by reasoning, not by experiment. It is not the atom of modern physics, and we need not pretend that it is. It is still a wonderful piece of thinking. || यह तर्क से पाया गया, प्रयोग से नहीं। यह आधुनिक भौतिकी का परमाणु नहीं, और ऐसा दिखाने की आवश्यकता भी नहीं। फिर भी यह चिंतन अद्भुत है। || આ તર્કથી મેળવાયું, પ્રયોગથી નહીં. આ આધુનિક ભૌતિકશાસ્ત્રનો પરમાણુ નથી, અને એવો દેખાડો કરવાની જરૂર પણ નથી. છતાં આ ચિંતન અદ્ભુત છે.
+# Dharma, defined || धर्म की परिभाषा || ધર્મની વ્યાખ્યા
+% यतोऽभ्युदयनिःश्रेयससिद्धिः स धर्मः (1.1.2)
+: Dharma is that from which come both wellbeing here and the highest good. || जिससे इस लोक की उन्नति और परम कल्याण दोनों मिलें, वह धर्म है। || જેનાથી આ લોકની ઉન્નતિ અને પરમ કલ્યાણ બંને મળે, તે ધર્મ છે.
+= A philosopher of small particles begins his book with this sentence. If something harms people here, it fails the test. || सूक्ष्म कणों का दार्शनिक ग्रंथ के आरंभ में ही यह वाक्य रखता है। जो यहाँ लोगों को हानि दे, वह इस कसौटी पर खरा नहीं। || સૂક્ષ્મ કણોના દાર્શનિક ગ્રંથની શરૂઆતમાં જ આ વાક્ય મૂકે છે. જે અહીં લોકોને હાનિ કરે, તે આ કસોટી પર ખરું નથી.
+#life
+. Look at one ordinary thing, a leaf or a spoon, for a full minute and list what you notice. || एक साधारण वस्तु, पत्ता या चम्मच, को पूरा एक मिनट देखें और जो दिखे लिखें। || એક સામાન્ય વસ્તુ, પાંદડું કે ચમચી, ને પૂરી એક મિનિટ જુઓ અને જે દેખાય તે લખો.
+. Break a large worry into its smallest parts, and take one. || बड़ी चिंता को सबसे छोटे अंशों में बाँटें, और एक उठाएँ। || મોટી ચિંતાને સૌથી નાના અંશોમાં વહેંચો, અને એક લો.
+. Notice what is absent as well as what is there. || जो है उसके साथ जो नहीं है उसे भी देखें। || જે છે તેની સાથે જે નથી તેને પણ જુઓ.
+@link sanatan-nyaya
+@src Wikipedia: Vaisheshika | https://en.wikipedia.org/wiki/Vaisheshika
+@slug sanatan-sankhya
+@parent sanatan-six-darshanas#sankhya-kapila
+@title Sankhya Darshana: The Watcher and the Dance of Nature
+@desc Purusha and Prakriti, three gunas, twenty-five principles, and the lame man carried by the blind: Sankhya in plain words.
+@name Sankhya || सांख्य दर्शन || સાંખ્ય દર્શન
+@sub You are the one who sees || आप देखने वाले हैं || તમે જોનારા છો
+@lead Think of a theatre. On the stage there is movement, colour, tears and laughter. In the seat there is someone watching. The trouble starts when the watcher forgets the seat and thinks he is the play. Sankhya wants to give you your seat back. || एक रंगमंच सोचें। मंच पर गति, रंग, आँसू और हँसी है। आसन पर कोई देख रहा है। कठिनाई तब होती है जब द्रष्टा आसन भूलकर स्वयं को नाटक मान ले। सांख्य आपको आपका आसन लौटाना चाहता है। || એક રંગમંચ વિચારો. મંચ પર ગતિ, રંગ, આંસુ અને હાસ્ય છે. આસન પર કોઈ જુએ છે. મુશ્કેલી ત્યારે થાય છે જ્યારે દ્રષ્ટા આસન ભૂલીને પોતાને નાટક માની લે. સાંખ્ય તમને તમારું આસન પાછું આપવા ઇચ્છે છે.
+@fact Founder || प्रवर्तक || પ્રવર્તક :: Sage Kapila || कपिल मुनि || કપિલ મુનિ
+@fact Main text || मुख्य ग्रंथ || મુખ્ય ગ્રંથ :: Sankhya Karika of Ishvarakrishna, about 72 verses || ईश्वरकृष्ण की सांख्यकारिका, लगभग 72 श्लोक || ઈશ્વરકૃષ્ણની સાંખ્યકારિકા, લગભગ 72 શ્લોક
+@fact Two realities || दो तत्त्व || બે તત્ત્વ :: Purusha and Prakriti || पुरुष और प्रकृति || પુરુષ અને પ્રકૃતિ
+@fact Partner school || सहयोगी दर्शन || સહયોગી દર્શન :: Yoga || योग || યોગ
+# Why begin at all || आरंभ क्यों || શરૂઆત કેમ
+= The Karika opens with a plain fact: we are struck by three kinds of suffering, from ourselves, from other beings, and from forces such as weather or fate. Medicine and money help, but not completely and not for ever. So we want to know (1). || कारिका सीधे सत्य से आरंभ होती है: हम पर तीन प्रकार के दुख आते हैं, अपने से, दूसरे प्राणियों से, और मौसम या भाग्य जैसी शक्तियों से। औषधि और धन सहायता करते हैं, पर न पूरी और न सदा। इसलिए जिज्ञासा होती है (1)। || કારિકા સીધા સત્યથી શરૂ થાય છે: આપણા પર ત્રણ પ્રકારનાં દુઃખ આવે છે, પોતાનાથી, બીજા પ્રાણીઓથી, અને હવામાન કે ભાગ્ય જેવી શક્તિઓથી. દવા અને ધન મદદ કરે છે, પણ ન પૂરી અને ન કાયમ. તેથી જિજ્ઞાસા થાય છે (1).
+# Twenty-five principles || पच्चीस तत्त्व || પચ્ચીસ તત્ત્વ
+. Prakriti, nature, unfolds step by step: first intelligence, then the sense of "I", then mind. || प्रकृति क्रम से खुलती है: पहले बुद्धि, फिर अहंकार अर्थात "मैं" का भाव, फिर मन। || પ્રકૃતિ ક્રમથી ખૂલે છે: પહેલાં બુદ્ધિ, પછી અહંકાર એટલે "હું" નો ભાવ, પછી મન.
+. Then five senses that know, five organs that act, five subtle elements and five gross ones. || फिर पाँच ज्ञानेंद्रियाँ, पाँच कर्मेंद्रियाँ, पाँच तन्मात्राएँ और पाँच महाभूत। || પછી પાંચ જ્ઞાનેન્દ્રિય, પાંચ કર્મેન્દ્રિય, પાંચ તન્માત્રા અને પાંચ મહાભૂત.
+. The twenty-fifth is Purusha, the watcher, who does nothing and is never hurt. || पच्चीसवाँ है पुरुष, द्रष्टा, जो कुछ करता नहीं और कभी आहत नहीं होता। || પચ્ચીસમો છે પુરુષ, દ્રષ્ટા, જે કંઈ કરતો નથી અને કદી આહત થતો નથી.
+= Notice where the mind is: on the side of nature. Your thoughts, too, are something you watch. || देखें कि मन कहाँ है: प्रकृति की ओर। आपके विचार भी वह हैं जिन्हें आप देखते हैं। || જુઓ કે મન ક્યાં છે: પ્રકૃતિની બાજુએ. તમારા વિચારો પણ એ છે જેને તમે જુઓ છો.
+# Three threads || तीन गुण || ત્રણ ગુણ
+. Sattva: light, clear, calm. || सत्त्व: हलका, स्पष्ट, शांत। || સત્ત્વ: હળવો, સ્પષ્ટ, શાંત.
+. Rajas: moving, wanting, restless. || रजस्: गतिशील, इच्छाभरा, चंचल। || રજસ્: ગતિશીલ, ઇચ્છાભર્યો, ચંચળ.
+. Tamas: heavy, still, dull. || तमस्: भारी, स्थिर, मंद। || તમસ્: ભારે, સ્થિર, મંદ.
+= They work together like wick, oil and flame, different things that make one light (13). || वे बाती, तेल और लौ की तरह साथ काम करते हैं: भिन्न वस्तुएँ, एक प्रकाश (13)। || તે વાટ, તેલ અને જ્યોતની જેમ સાથે કામ કરે છે: જુદી વસ્તુઓ, એક પ્રકાશ (13).
+# The lame and the blind || लँगड़ा और अंधा || પગે અશક્ત અને દૃષ્ટિહીન
+= Nature can walk but not see. The watcher can see but not walk. So one carries the other through the forest until they reach the road, and there they part (21). And then the loveliest image: as a dancer shows herself to the audience and stops, so nature, once truly seen, withdraws (59). Nothing is destroyed. You simply know which one you are. || प्रकृति चल सकती है, देख नहीं सकती। द्रष्टा देख सकता है, चल नहीं सकता। एक दूसरे को कंधे पर लेकर वन पार करता है, और मार्ग पर पहुँचकर दोनों अलग हो जाते हैं (21)। फिर सबसे सुंदर चित्र: जैसे नर्तकी सभा को नृत्य दिखाकर रुक जाती है, वैसे प्रकृति सच में देख ली जाने पर हट जाती है (59)। कुछ नष्ट नहीं होता। बस आप जान लेते हैं कि आप कौन हैं। || પ્રકૃતિ ચાલી શકે, જોઈ ન શકે. દ્રષ્ટા જોઈ શકે, ચાલી ન શકે. એક બીજાને ખભે લઈને વન પાર કરે છે, અને માર્ગે પહોંચીને બંને છૂટા પડે છે (21). પછી સૌથી સુંદર ચિત્ર: જેમ નર્તકી સભાને નૃત્ય બતાવીને અટકી જાય, તેમ પ્રકૃતિ ખરેખર જોઈ લેવાયા પછી ખસી જાય છે (59). કંઈ નાશ પામતું નથી. બસ તમે જાણી લો છો કે તમે કોણ છો.
+#ask
+? Does Sankhya believe in God? || क्या सांख्य ईश्वर को मानता है? || શું સાંખ્ય ઈશ્વરને માને છે?
+! The Karika does not mention God and explains the world without one. The Kapila of the Bhagavata teaches a Sankhya full of devotion. Both are old, and both are ours. || कारिका ईश्वर का उल्लेख नहीं करती और उसके बिना जगत समझाती है। भागवत के कपिल भक्ति से भरा सांख्य सिखाते हैं। दोनों प्राचीन हैं, और दोनों हमारे हैं। || કારિકા ઈશ્વરનો ઉલ્લેખ કરતી નથી અને તેના વિના જગત સમજાવે છે. ભાગવતના કપિલ ભક્તિથી ભરેલું સાંખ્ય શીખવે છે. બંને પ્રાચીન છે, અને બંને આપણાં છે.
+#life
+. In anger, say to yourself: there is anger, and I am seeing it. || क्रोध में स्वयं से कहें: क्रोध है, और मैं उसे देख रहा हूँ। || ક્રોધમાં પોતાને કહો: ક્રોધ છે, અને હું તેને જોઈ રહ્યો છું.
+. Ask which thread is strong today. If heavy, walk; if restless, slow down. || पूछें कि आज कौन सा गुण प्रबल है। भारीपन हो तो चलें; चंचलता हो तो धीमे हों। || પૂછો કે આજે કયો ગુણ પ્રબળ છે. ભારેપણું હોય તો ચાલો; ચંચળતા હોય તો ધીમા થાઓ.
+@link sanatan-yoga-sutras
+@link sanatan-bhagavat-skandha-3
+@src Wikipedia: Samkhya | https://en.wikipedia.org/wiki/Samkhya
+@slug sanatan-yoga-sutras
+@parent sanatan-six-darshanas#yoga-patanjali
+@title Yoga Sutras of Patanjali and the Eight Limbs
+@desc What yoga means to Patanjali, the eight limbs one by one, five causes of pain, and four attitudes that keep the mind calm.
+@name Yoga of Patanjali || पतंजलि का योग || પતંજલિનો યોગ
+@sub Less about the body than you may think || शरीर से अधिक मन की बात || શરીરથી વધુ મનની વાત
+@lead Ask ten people what yoga is and nine will show you a posture. Patanjali gives posture three short sutras out of nearly two hundred. The rest is about the mind: why it runs, why it hurts, and how it can become as clear as still water. || दस लोगों से पूछें कि योग क्या है, नौ कोई आसन दिखाएँगे। पतंजलि लगभग दो सौ सूत्रों में आसन को तीन छोटे सूत्र देते हैं। शेष मन के विषय में है: वह क्यों भागता है, क्यों दुखता है, और शांत जल सा निर्मल कैसे हो। || દસ લોકોને પૂછો કે યોગ શું છે, નવ કોઈ આસન બતાવશે. પતંજલિ લગભગ બસો સૂત્રોમાં આસનને ત્રણ નાનાં સૂત્ર આપે છે. બાકીનું મન વિશે છે: તે કેમ ભાગે છે, કેમ દુભાય છે, અને શાંત જળ જેવું નિર્મળ કેવી રીતે થાય.
+@fact Size || आकार || કદ :: 4 chapters, 195 or 196 sutras || 4 पाद, 195 या 196 सूत्र || 4 પાદ, 195 કે 196 સૂત્ર
+@fact Chapters || पाद || પાદ :: Samadhi, Sadhana, Vibhuti, Kaivalya || समाधि, साधन, विभूति, कैवल्य || સમાધિ, સાધન, વિભૂતિ, કૈવલ્ય
+@fact Age || काल || કાળ :: Scholars: a wide range, often 2nd to 4th century CE || विद्वान: मतभेद, प्रायः 2री से 4थी शताब्दी || વિદ્વાનો: મતભેદ, ઘણી વાર 2જીથી 4થી સદી
+@fact Partner school || सहयोगी दर्शन || સહયોગી દર્શન :: Sankhya || सांख्य || સાંખ્ય
+# The definition || परिभाषा || વ્યાખ્યા
+% योगश्चित्तवृत्तिनिरोधः । तदा द्रष्टुः स्वरूपेऽवस्थानम् ॥ (1.2, 1.3)
+: Yoga is the quieting of the movements of the mind. Then the one who sees rests in his own nature. || योग चित्त की वृत्तियों का शांत होना है। तब द्रष्टा अपने स्वरूप में स्थित होता है। || યોગ ચિત્તની વૃત્તિઓનું શાંત થવું છે. ત્યારે દ્રષ્ટા પોતાના સ્વરૂપમાં સ્થિત થાય છે.
+= At all other times, he adds, we take ourselves to be whatever the mind is doing. Two things calm it: practice, for a long time, without a break, with love; and not clinging (1.12 to 1.15). || वे जोड़ते हैं कि अन्य समय हम स्वयं को वही मानते हैं जो मन कर रहा होता है। दो बातें उसे शांत करती हैं: अभ्यास, लंबे समय तक, निरंतर, प्रेम से; और वैराग्य (1.12 से 1.15)। || તે ઉમેરે છે કે બીજા સમયે આપણે પોતાને એ જ માનીએ છીએ જે મન કરતું હોય. બે વાત તેને શાંત કરે છે: અભ્યાસ, લાંબા સમય સુધી, સતત, પ્રેમથી; અને વૈરાગ્ય (1.12 થી 1.15).
+# The eight limbs || आठ अंग || આઠ અંગ
+* 1. Yama: how I treat others || 1. यम: दूसरों से व्यवहार || 1. યમ: બીજા સાથેનું વર્તન
+- Not hurting, truth, not stealing, right use of desire, not grabbing. || अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह। || અહિંસા, સત્ય, અસ્તેય, બ્રહ્મચર્ય, અપરિગ્રહ.
+* 2. Niyama: how I treat myself || 2. नियम: स्वयं से व्यवहार || 2. નિયમ: પોતાની સાથેનું વર્તન
+- Cleanliness, contentment, effort, self-study, giving oneself to God. || शौच, संतोष, तप, स्वाध्याय, ईश्वर-प्रणिधान। || શૌચ, સંતોષ, તપ, સ્વાધ્યાય, ઈશ્વર-પ્રણિધાન.
+* 3. Asana || 3. आसन || 3. આસન
+- A seat that is steady and comfortable (2.46). || जो स्थिर और सुखद हो (2.46)। || જે સ્થિર અને સુખદ હોય (2.46).
+* 4. Pranayama || 4. प्राणायाम || 4. પ્રાણાયામ
+- Breath made long and fine, without strain. || श्वास को बिना ज़ोर दीर्घ और सूक्ष्म करना। || શ્વાસને જોર વિના દીર્ઘ અને સૂક્ષ્મ કરવો.
+* 5. Pratyahara || 5. प्रत्याहार || 5. પ્રત્યાહાર
+- The senses come home from their objects. || इंद्रियों का विषयों से घर लौटना। || ઇન્દ્રિયોનું વિષયોથી ઘરે પાછા ફરવું.
+* 6. Dharana || 6. धारणा || 6. ધારણા
+- Keeping the mind in one place. || मन को एक स्थान पर रखना। || મનને એક સ્થાને રાખવું.
+* 7. Dhyana || 7. ध्यान || 7. ધ્યાન
+- It stays there by itself, flowing like oil. || मन का वहीं तेल की धारा सा बहना। || મનનું ત્યાં જ તેલની ધાર જેવું વહેવું.
+* 8. Samadhi || 8. समाधि || 8. સમાધિ
+- Only the object shines; even "I am meditating" is gone. || केवल ध्येय प्रकाशित रहे; "मैं ध्यान कर रहा हूँ" भी न रहे। || ફક્ત ધ્યેય પ્રકાશે; "હું ધ્યાન કરું છું" પણ ન રહે.
+> The order matters. A person who can stand on his head but cheats at work has not begun. || क्रम महत्त्वपूर्ण है। जो शीर्षासन कर ले पर काम में छल करे, उसने आरंभ नहीं किया। || ક્રમ મહત્ત્વનો છે. જે શીર્ષાસન કરી લે પણ કામમાં છેતરે, તેણે શરૂઆત કરી નથી.
+# Why we suffer || हम दुखी क्यों हैं || આપણે દુઃખી કેમ છીએ
+= Five knots cause pain (2.3): not knowing who we are, ego, attachment, dislike and fear of death. The last one, Patanjali says kindly, is there even in the wise (2.9). And one of the most useful lines ever written: the pain that has not yet come can be avoided (2.16). || पाँच क्लेश दुख देते हैं (2.3): अविद्या, अस्मिता, राग, द्वेष और अभिनिवेश अर्थात मृत्यु-भय। पतंजलि सहृदयता से कहते हैं कि अंतिम विद्वानों में भी है (2.9)। और एक अत्यंत उपयोगी सूत्र: जो दुख अभी नहीं आया, वह टाला जा सकता है (2.16)। || પાંચ ક્લેશ દુઃખ આપે છે (2.3): અવિદ્યા, અસ્મિતા, રાગ, દ્વેષ અને અભિનિવેશ એટલે મૃત્યુભય. પતંજલિ સહૃદયતાથી કહે છે કે છેલ્લો વિદ્વાનોમાં પણ છે (2.9). અને એક બહુ ઉપયોગી સૂત્ર: જે દુઃખ હજી આવ્યું નથી, તે ટાળી શકાય (2.16).
+# Four keys for daily life (1.33) || दैनिक जीवन की चार कुंजियाँ (1.33) || રોજિંદા જીવનની ચાર ચાવી (1.33)
+. With happy people, be friendly. || सुखी के साथ मैत्री। || સુખી સાથે મૈત્રી.
+. With those in pain, be kind. || दुखी के प्रति करुणा। || દુઃખી પ્રત્યે કરુણા.
+. With good people, be glad. || सज्जन के प्रति प्रसन्नता। || સજ્જન પ્રત્યે પ્રસન્નતા.
+. With the bad, keep calm and a little distance. || दुर्जन के प्रति तटस्थता। || દુર્જન પ્રત્યે તટસ્થતા.
+> Postures and breathing practices should be learnt from a trained teacher. If you have glaucoma, a retina problem, recent eye surgery, high blood pressure or are pregnant, ask your doctor first, especially about head-down postures and holding the breath. || आसन और प्राणायाम प्रशिक्षित शिक्षक से सीखें। काला मोतिया, रेटिना की समस्या, हाल की आँख की शल्यक्रिया, उच्च रक्तचाप या गर्भावस्था हो तो पहले डॉक्टर से पूछें, विशेषकर सिर नीचे वाले आसन और साँस रोकने के विषय में। || આસન અને પ્રાણાયામ તાલીમ પામેલા શિક્ષક પાસે શીખો. ઝામર, રેટિનાની તકલીફ, હાલમાં આંખનું ઓપરેશન, ઊંચું બ્લડપ્રેશર કે ગર્ભાવસ્થા હોય તો પહેલાં ડૉક્ટરને પૂછો, ખાસ કરીને માથું નીચે રાખવાનાં આસન અને શ્વાસ રોકવા વિશે.
+#life
+. Sit five minutes each day at the same time. Small and daily is better than long and rare. || प्रतिदिन एक ही समय पाँच मिनट बैठें। छोटा और नित्य, लंबे और दुर्लभ से अच्छा है। || રોજ એક જ સમયે પાંચ મિનિટ બેસો. નાનું અને નિત્ય, લાંબા અને દુર્લભ કરતાં સારું છે.
+. Choose one yama for a month. Truth in small things is a good start. || एक माह के लिए एक यम चुनें। छोटी बातों में सत्य अच्छा आरंभ है। || એક મહિના માટે એક યમ પસંદ કરો. નાની વાતોમાં સત્ય સારી શરૂઆત છે.
+@link sanatan-sankhya
+@link sanatan-gita-chapter-6
+@src Wikipedia: Yoga Sutras of Patanjali | https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali
+@slug sanatan-mimamsa
+@parent sanatan-six-darshanas#purva-mimamsa-jaimini
+@title Purva Mimamsa: Duty, Words and How to Read a Text
+@desc Jaimini's school of right action: why duty comes first, how to understand a sentence, and why judges still use its rules.
+@name Purva Mimamsa || पूर्व मीमांसा || પૂર્વ મીમાંસા
+@sub Read carefully, then act || ध्यान से पढ़ो, फिर करो || ધ્યાનથી વાંચો, પછી કરો
+@lead Suppose two instructions disagree. Which do you follow? The general one or the special one, the first or the last? Lawyers face this every day. So did Jaimini, more than two thousand years ago, with the Vedas in front of him. || मान लें दो निर्देश परस्पर भिन्न हैं। किसे मानें? सामान्य या विशेष, पहला या अंतिम? वकील प्रतिदिन इससे जूझते हैं। दो हज़ार वर्ष से भी पहले, वेद सामने रखकर, जैमिनि ने भी यही किया। || માનો કે બે સૂચનાઓ પરસ્પર જુદી છે. કઈ માનવી? સામાન્ય કે વિશેષ, પહેલી કે છેલ્લી? વકીલો રોજ આનો સામનો કરે છે. બે હજાર વર્ષથી પણ પહેલાં, વેદ સામે રાખીને, જૈમિનિએ પણ એ જ કર્યું.
+@fact Text || ग्रंथ || ગ્રંથ :: Mimamsa Sutras of Jaimini, 12 chapters || जैमिनि के मीमांसा सूत्र, 12 अध्याय || જૈમિનિનાં મીમાંસા સૂત્ર, 12 અધ્યાય
+@fact Teachers || आचार्य || આચાર્ય :: Shabara, Kumarila Bhatta, Prabhakara || शबर, कुमारिल भट्ट, प्रभाकर || શબર, કુમારિલ ભટ્ટ, પ્રભાકર
+@fact Question || प्रश्न || પ્રશ્ન :: What should I do? || मुझे क्या करना चाहिए? || મારે શું કરવું જોઈએ?
+@fact Later half || उत्तर भाग || ઉત્તર ભાગ :: Vedanta, which asks who I am || वेदांत, जो पूछता है मैं कौन हूँ || વેદાંત, જે પૂછે છે હું કોણ છું
+# The first sutra || पहला सूत्र || પહેલું સૂત્ર
+% अथातो धर्मजिज्ञासा (1.1.1)
+: Now, therefore, the wish to know dharma. || अब, इसलिए, धर्म को जानने की इच्छा। || હવે, તેથી, ધર્મને જાણવાની ઇચ્છા.
+= Not "obey dharma" but "want to know it". For this school the Veda speaks mainly to tell us what to do. Everything else, the stories and praise, supports the action. || "धर्म मानो" नहीं, "धर्म जानना चाहो"। इस दर्शन के अनुसार वेद मुख्यतः यह बताता है कि क्या करना है। शेष सब, कथा और स्तुति, कर्म का सहारा है। || "ધર્મ માનો" નહીં, "ધર્મ જાણવા ઇચ્છો". આ દર્શન પ્રમાણે વેદ મુખ્યત્વે કહે છે કે શું કરવું. બાકી બધું, કથા અને સ્તુતિ, કર્મનો આધાર છે.
+# Six signs of meaning || तात्पर्य के छह चिह्न || તાત્પર્યનાં છ ચિહ્ન
+= How do you find what a long text really wants to say? A well-known rule tells you to look for six things: || लंबे ग्रंथ का वास्तविक अभिप्राय कैसे जानें? एक प्रसिद्ध नियम छह बातें देखने को कहता है: || લાંબા ગ્રંથનો ખરો અભિપ્રાય કેવી રીતે જાણવો? એક પ્રસિદ્ધ નિયમ છ વાત જોવા કહે છે:
+. How it begins and how it ends. || आरंभ और अंत। || આરંભ અને અંત.
+. What it repeats. || क्या बार-बार आता है। || શું વારંવાર આવે છે.
+. What is new in it. || नया क्या है। || નવું શું છે.
+. What result it promises. || क्या फल बताता है। || શું ફળ કહે છે.
+. What it praises. || किसकी प्रशंसा करता है। || કોની પ્રશંસા કરે છે.
+. What it argues for. || किसके लिए तर्क देता है। || શેના માટે તર્ક આપે છે.
+= Try this on a newspaper article or a contract. It works. Indian courts have more than once used Mimamsa rules to interpret laws. || इसे किसी लेख या अनुबंध पर आज़माएँ। यह काम करता है। भारतीय न्यायालयों ने एक से अधिक बार विधि की व्याख्या में मीमांसा के नियमों का उपयोग किया है। || આને કોઈ લેખ કે કરાર પર અજમાવો. તે કામ કરે છે. ભારતીય ન્યાયાલયોએ એકથી વધુ વાર કાયદાની વ્યાખ્યામાં મીમાંસાના નિયમોનો ઉપયોગ કર્યો છે.
+# Trust, unless there is a reason not to || विश्वास, जब तक बाधा न हो || વિશ્વાસ, જ્યાં સુધી બાધા ન હોય
+= Kumarila taught that knowledge is valid by itself until something shows it to be false. You do not prove every morning that your eyes work. You trust them, and if a second look disagrees, you correct yourself. It is a sane way to live, between believing everything and doubting everything. || कुमारिल ने सिखाया कि ज्ञान स्वयं प्रमाण है, जब तक कुछ उसे असत्य न दिखाए। आप हर सुबह सिद्ध नहीं करते कि आँखें काम करती हैं। भरोसा करते हैं, और दूसरी दृष्टि भिन्न कहे तो सुधारते हैं। सब मान लेने और सब पर संदेह के बीच यह संतुलित मार्ग है। || કુમારિલે શીખવ્યું કે જ્ઞાન પોતે પ્રમાણ છે, જ્યાં સુધી કંઈક તેને ખોટું ન બતાવે. તમે દરરોજ સવારે સાબિત નથી કરતા કે આંખો કામ કરે છે. ભરોસો કરો છો, અને બીજી દૃષ્ટિ જુદું કહે તો સુધારો છો. બધું માની લેવા અને બધા પર શંકાની વચ્ચે આ સંતુલિત માર્ગ છે.
+# Apurva, the unseen link || अपूर्व, अदृश्य सूत्र || અપૂર્વ, અદૃશ્ય સૂત્ર
+= An act is over in a minute, but its result may come after years. What carries it across? The school calls it apurva, an unseen power left by the act. A kind word said to a child twenty years ago is still working somewhere. || कर्म एक क्षण में समाप्त होता है, पर फल वर्षों बाद आ सकता है। उसे कौन ले जाता है? दर्शन उसे अपूर्व कहता है, कर्म से बची अदृश्य शक्ति। बीस वर्ष पहले बालक से कहा कोमल शब्द आज भी कहीं काम कर रहा है। || કર્મ એક ક્ષણમાં પૂરું થાય છે, પણ ફળ વર્ષો પછી આવી શકે. તેને કોણ લઈ જાય છે? દર્શન તેને અપૂર્વ કહે છે, કર્મથી બચેલી અદૃશ્ય શક્તિ. વીસ વર્ષ પહેલાં બાળકને કહેલો કોમળ શબ્દ આજે પણ ક્યાંક કામ કરે છે.
+#life
+. Read any important paper twice before you sign it, the beginning and end most carefully. || महत्त्वपूर्ण काग़ज़ पर हस्ताक्षर से पहले दो बार पढ़ें, आरंभ और अंत विशेष ध्यान से। || મહત્ત્વના કાગળ પર સહી પહેલાં બે વાર વાંચો, શરૂઆત અને અંત વિશેષ ધ્યાનથી.
+. When you quote scripture, quote the lines around it too. || शास्त्र उद्धृत करें तो आसपास की पंक्तियाँ भी देखें। || શાસ્ત્ર ટાંકો તો આસપાસની પંક્તિઓ પણ જુઓ.
+. Do today's duty before today's debate. || आज के विवाद से पहले आज का कर्तव्य करें। || આજના વિવાદ પહેલાં આજનું કર્તવ્ય કરો.
+@link sanatan-nyaya
+@src Wikipedia: Mimamsa | https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81
+@slug sanatan-jain-bauddha-charvaka
+@parent sanatan-six-darshanas#jain-bauddha-and-charvaka
+@title Jain, Buddhist and Charvaka Thought: The Other Voices
+@desc Three Indian schools that did not accept the Vedas as final, what each teaches, and why India kept all of them in conversation.
+@name Jain, Bauddha and Charvaka || जैन, बौद्ध और चार्वाक || જૈન, બૌદ્ધ અને ચાર્વાક
+@sub A family that argues, and stays a family || विवाद करता परिवार, फिर भी परिवार || વિવાદ કરતો પરિવાર, છતાં પરિવાર
+@lead Old Indian philosophy books begin by explaining the other side's view, often better than the other side did. Three of those other sides are presented here with respect. The first two are living faiths with their own scriptures and teachers, and they should be learnt from them. || भारत के प्राचीन दर्शन-ग्रंथ पहले दूसरे पक्ष का मत समझाते हैं, प्रायः उससे भी अच्छी तरह। यहाँ ऐसे तीन पक्ष आदर सहित रखे हैं। पहले दो जीवंत धर्म हैं, जिनके अपने शास्त्र और आचार्य हैं, और उन्हें उन्हीं से सीखना चाहिए। || ભારતના પ્રાચીન દર્શન-ગ્રંથો પહેલાં બીજા પક્ષનો મત સમજાવે છે, ઘણી વાર તેનાથી પણ સારી રીતે. અહીં એવા ત્રણ પક્ષ આદર સાથે મૂક્યા છે. પહેલા બે જીવંત ધર્મ છે, જેમનાં પોતાનાં શાસ્ત્ર અને આચાર્ય છે, અને તેમને એમની પાસેથી જ શીખવા જોઈએ.
+@fact Called || नाम || નામ :: Nastika, not accepting the Veda as final authority || नास्तिक, अर्थात वेद को अंतिम प्रमाण न मानने वाले || નાસ્તિક, એટલે વેદને અંતિમ પ્રમાણ ન માનનારા
+@fact Jain || जैन || જૈન :: Mahavira, the 24th Tirthankara || महावीर, 24वें तीर्थंकर || મહાવીર, 24મા તીર્થંકર
+@fact Bauddha || बौद्ध || બૌદ્ધ :: Gautama Buddha || गौतम बुद्ध || ગૌતમ બુદ્ધ
+@fact Charvaka || चार्वाक || ચાર્વાક :: Linked with Brihaspati || बृहस्पति से जुड़ा || બૃહસ્પતિ સાથે જોડાયેલું
+# Jain darshana || जैन दर्शन || જૈન દર્શન
+. Ahimsa first: every living being, down to the smallest, wants to live. || अहिंसा पहले: हर जीव, सबसे छोटा भी, जीना चाहता है। || અહિંસા પહેલાં: દરેક જીવ, સૌથી નાનો પણ, જીવવા ઇચ્છે છે.
+. Three jewels: right faith, right knowledge, right conduct. || त्रिरत्न: सम्यक् दर्शन, सम्यक् ज्ञान, सम्यक् चारित्र। || ત્રિરત્ન: સમ્યક્ દર્શન, સમ્યક્ જ્ઞાન, સમ્યક્ ચારિત્ર.
+. Anekantavada: truth has many sides, so say "in one way it is so". || अनेकांतवाद: सत्य के अनेक पक्ष हैं, इसलिए कहो "एक दृष्टि से ऐसा है"। || અનેકાંતવાદ: સત્યના અનેક પક્ષ છે, તેથી કહો "એક દૃષ્ટિએ આમ છે".
+. At Samvatsari Jains say Micchami Dukkadam: may the wrong I did be undone, please forgive me. || संवत्सरी पर जैन कहते हैं मिच्छामि दुक्कडम्: मेरा किया बुरा निष्फल हो, क्षमा करें। || સંવત્સરીએ જૈનો કહે છે મિચ્છામિ દુક્કડમ્: મારું કરેલું ખરાબ નિષ્ફળ થાય, ક્ષમા કરો.
+= Gujarat's gentle food, its animal shelters and Gandhi's ahimsa all owe much to this tradition. || गुजरात का सात्त्विक भोजन, पांजरापोल और गांधीजी की अहिंसा इस परंपरा के बहुत ऋणी हैं। || ગુજરાતનો સાત્ત્વિક ખોરાક, પાંજરાપોળ અને ગાંધીજીની અહિંસા આ પરંપરાનાં બહુ ઋણી છે.
+# Bauddha darshana || बौद्ध दर्शन || બૌદ્ધ દર્શન
+. Four noble truths: there is suffering; it has a cause, craving; it can end; there is a path. || चार आर्य सत्य: दुख है; उसका कारण तृष्णा है; उसका अंत संभव है; उसका मार्ग है। || ચાર આર્ય સત્ય: દુઃખ છે; તેનું કારણ તૃષ્ણા છે; તેનો અંત સંભવ છે; તેનો માર્ગ છે.
+. The eightfold path, a middle way between luxury and self-torture. || अष्टांगिक मार्ग, भोग और आत्म-पीड़ा के बीच मध्यम मार्ग। || અષ્ટાંગિક માર્ગ, ભોગ અને આત્મ-પીડાની વચ્ચે મધ્યમ માર્ગ.
+. Everything changes, and even the "I" is a stream, not a stone. || सब बदलता है, और "मैं" भी धारा है, पत्थर नहीं। || બધું બદલાય છે, અને "હું" પણ ધારા છે, પથ્થર નહીં.
+= Here Buddhism and Vedanta truly differ: one speaks of no fixed self, the other of the Atman. They argued about it for a thousand years and learnt from each other. || यहाँ बौद्ध और वेदांत सचमुच भिन्न हैं: एक स्थायी आत्मा नहीं मानता, दूसरा आत्मा की बात करता है। हज़ार वर्ष विवाद चला और दोनों ने एक-दूसरे से सीखा। || અહીં બૌદ્ધ અને વેદાંત ખરેખર જુદા છે: એક સ્થાયી આત્મા માનતો નથી, બીજો આત્માની વાત કરે છે. હજાર વર્ષ વિવાદ ચાલ્યો અને બંને એકબીજા પાસેથી શીખ્યા.
+# Charvaka || चार्वाक || ચાર્વાક
+= The Charvakas trusted only what can be seen. No other world, no rebirth; enjoy life while you live. Their own books are lost, and we know them mostly through people who disagreed with them, so we should be careful. Still, they asked useful questions: who gains from this ritual? How do you know? || चार्वाक केवल प्रत्यक्ष को मानते थे। न परलोक, न पुनर्जन्म; जब तक जियो, सुख से जियो। उनके अपने ग्रंथ लुप्त हैं, और हम उन्हें अधिकतर विरोधियों से जानते हैं, इसलिए सावधानी चाहिए। फिर भी उनके प्रश्न उपयोगी थे: इस विधि से किसे लाभ है? आप कैसे जानते हैं? || ચાર્વાકો ફક્ત પ્રત્યક્ષને માનતા. ન પરલોક, ન પુનર્જન્મ; જ્યાં સુધી જીવો, સુખથી જીવો. તેમના પોતાના ગ્રંથ લુપ્ત છે, અને આપણે તેમને મોટા ભાગે વિરોધીઓ પાસેથી જાણીએ છીએ, તેથી સાવધાની જોઈએ. છતાં તેમના પ્રશ્નો ઉપયોગી હતા: આ વિધિથી કોને લાભ છે? તમે કેવી રીતે જાણો છો?
++ A tradition that keeps its critics on the shelf is a confident one. || जो परंपरा अपने आलोचकों को सँजोए, वह आत्मविश्वासी है। || જે પરંપરા પોતાના ટીકાકારોને સાચવે, તે આત્મવિશ્વાસુ છે.
+#life
+. Explain the opinion of someone you disagree with so well that they say "yes, exactly". || जिससे असहमत हों उसका मत इतनी अच्छी तरह कहें कि वह बोले "हाँ, यही"। || જેની સાથે અસહમત હો તેનો મત એટલી સારી રીતે કહો કે તે બોલે "હા, એ જ".
+. Say Micchami Dukkadam to one person, and mean it. || किसी एक से सच्चे मन से मिच्छामि दुक्कडम् कहें। || કોઈ એકને સાચા મનથી મિચ્છામિ દુક્કડમ્ કહો.
+@src Wikipedia: Jain philosophy | https://en.wikipedia.org/wiki/Jain_philosophy
+@src Wikipedia: Charvaka | https://en.wikipedia.org/wiki/Charvaka

@@ -1,0 +1,230 @@
+@slug sanatan-manusmriti
+@parent sanatan-smriti-niti#manusmriti
+@title Manusmriti: What It Says, and How to Read It Honestly
+@desc The noble verses and the painful ones in Manu's law book, why Ambedkar burnt it, how smritis changed, and a fair way to read it.
+@name Manusmriti || मनुस्मृति || મનુસ્મૃતિ
+@sub Neither to be hidden nor to be obeyed blindly || न छिपाने योग्य, न आँख मूँदकर मानने योग्य || ન છુપાવવા જેવી, ન આંખ મીંચીને માનવા જેવી
+@lead Few books divide people like this one. Some quote only its lofty lines, others only its cruel ones. Both sets of lines are there. An honest page must say so. || कम ही ग्रंथ लोगों को इतना बाँटते हैं। कुछ केवल इसकी ऊँची पंक्तियाँ उद्धृत करते हैं, कुछ केवल कठोर। दोनों प्रकार की पंक्तियाँ इसमें हैं। ईमानदार पृष्ठ को यह कहना चाहिए। || ઓછા ગ્રંથો લોકોને આટલા વહેંચે છે. કેટલાક ફક્ત તેની ઊંચી પંક્તિઓ ટાંકે છે, કેટલાક ફક્ત કઠોર. બંને પ્રકારની પંક્તિઓ તેમાં છે. પ્રામાણિક પાનાએ આ કહેવું જોઈએ.
+@fact Size || आकार || કદ :: 12 chapters, about 2,685 verses || 12 अध्याय, लगभग 2,685 श्लोक || 12 અધ્યાય, લગભગ 2,685 શ્લોક
+@fact Age || काल || કાળ :: Scholars: roughly 2nd century BCE to 3rd century CE || विद्वान: लगभग 2री शताब्दी ईसा पूर्व से 3री शताब्दी ईस्वी || વિદ્વાનો: લગભગ 2જી સદી ઈસા પૂર્વેથી 3જી સદી ઈસવી
+@fact Kind || प्रकार || પ્રકાર :: Smriti: remembered, human, open to change || स्मृति: स्मरण पर आधारित, परिवर्तन योग्य || સ્મૃતિ: સ્મરણ પર આધારિત, પરિવર્તન યોગ્ય
+@fact Others like it || अन्य स्मृतियाँ || બીજી સ્મૃતિઓ :: Yajnavalkya, Narada, Parashara || याज्ञवल्क्य, नारद, पराशर || યાજ્ઞવલ્ક્ય, નારદ, પરાશર
+# Lines worth keeping || सँजोने योग्य पंक्तियाँ || સાચવવા જેવી પંક્તિઓ
+% धृतिः क्षमा दमोऽस्तेयं शौचमिन्द्रियनिग्रहः । धीर्विद्या सत्यमक्रोधो दशकं धर्मलक्षणम् ॥ (6.92)
+: Steadiness, forgiveness, self-control, not stealing, cleanliness, mastery of the senses, good sense, knowledge, truth and freedom from anger: these ten are the marks of dharma. || धैर्य, क्षमा, दम, अस्तेय, शौच, इंद्रिय-निग्रह, बुद्धि, विद्या, सत्य और अक्रोध: ये दस धर्म के लक्षण हैं। || ધૈર્ય, ક્ષમા, દમ, અસ્તેય, શૌચ, ઇન્દ્રિય-નિગ્રહ, બુદ્ધિ, વિદ્યા, સત્ય અને અક્રોધ: આ દસ ધર્મનાં લક્ષણ છે.
+% सत्यं ब्रूयात् प्रियं ब्रूयान्न ब्रूयात् सत्यमप्रियम् । प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः ॥ (4.138)
+: Speak what is true, speak what is kind. Do not speak truth to wound, and do not speak a pleasing lie. This is the eternal dharma. || सत्य बोलें, प्रिय बोलें। चोट पहुँचाने के लिए सत्य न बोलें, और प्रिय असत्य भी न बोलें। यही सनातन धर्म है। || સત્ય બોલો, પ્રિય બોલો. દુભાવવા માટે સત્ય ન બોલો, અને પ્રિય અસત્ય પણ ન બોલો. આ જ સનાતન ધર્મ છે.
+. Where women are honoured, the gods are glad; where they are not, no rite bears fruit (3.56). || जहाँ स्त्रियों का सम्मान है वहाँ देवता प्रसन्न हैं; जहाँ नहीं, वहाँ कोई कर्म फल नहीं देता (3.56)। || જ્યાં સ્ત્રીઓનું સન્માન છે ત્યાં દેવો પ્રસન્ન છે; જ્યાં નહીં, ત્યાં કોઈ કર્મ ફળ આપતું નથી (3.56).
+# Lines that hurt || जो पंक्तियाँ आहत करती हैं || જે પંક્તિઓ દુભાવે છે
+= The same book tells women never to be independent (5.148, 9.3). It gives Shudras heavier punishments for the same act and closes learning to them. These rules caused real suffering. On 25 December 1927, at Mahad, Dr B. R. Ambedkar and others burnt a copy in protest. Anyone who loves this tradition should be able to understand why. || यही ग्रंथ स्त्रियों को कभी स्वतंत्र न रहने को कहता है (5.148, 9.3)। शूद्रों को समान कर्म पर कठोर दंड देता है और उनके लिए विद्या बंद करता है। इन नियमों से वास्तविक पीड़ा हुई। 25 दिसंबर 1927 को महाड में डॉ. भीमराव आंबेडकर और साथियों ने विरोध में इसकी प्रति जलाई। इस परंपरा से प्रेम करने वाले को यह समझना चाहिए। || આ જ ગ્રંથ સ્ત્રીઓને કદી સ્વતંત્ર ન રહેવા કહે છે (5.148, 9.3). શૂદ્રોને સમાન કર્મ પર કઠોર દંડ આપે છે અને તેમના માટે વિદ્યા બંધ કરે છે. આ નિયમોથી વાસ્તવિક પીડા થઈ. 25 ડિસેમ્બર 1927ના રોજ મહાડમાં ડૉ. ભીમરાવ આંબેડકર અને સાથીઓએ વિરોધમાં તેની પ્રત બાળી. આ પરંપરાને પ્રેમ કરનારે આ સમજવું જોઈએ.
+# How to hold both || दोनों को कैसे सँभालें || બંનેને કેવી રીતે સંભાળવું
+. A smriti is not the Veda. Tradition itself says that where they conflict, the Veda is followed. || स्मृति वेद नहीं। परंपरा स्वयं कहती है कि विरोध हो तो वेद माना जाए। || સ્મૃતિ વેદ નથી. પરંપરા પોતે કહે છે કે વિરોધ હોય તો વેદ મનાય.
+. The Parashara Smriti says that each age has its own dharma. Laws were expected to change. || पराशर स्मृति कहती है कि हर युग का अपना धर्म है। नियम बदलने ही थे। || પરાશર સ્મૃતિ કહે છે કે દરેક યુગનો પોતાનો ધર્મ છે. નિયમો બદલાવાના જ હતા.
+. Manu names four guides: Veda, smriti, the conduct of good people, and what satisfies one's own conscience (2.12). || मनु चार मार्गदर्शक बताते हैं: वेद, स्मृति, सदाचार, और जो अपनी आत्मा को प्रिय हो (2.12)। || મનુ ચાર માર્ગદર્શક કહે છે: વેદ, સ્મૃતિ, સદાચાર, અને જે પોતાના આત્માને પ્રિય હોય (2.12).
+. India today is governed by its Constitution, which gives equal rights to all. || आज भारत अपने संविधान से चलता है, जो सबको समान अधिकार देता है। || આજે ભારત તેના બંધારણથી ચાલે છે, જે સૌને સમાન અધિકાર આપે છે.
+#ask
+? Was it the law of all Hindus in the past? || क्या यह अतीत में सब हिंदुओं का कानून था? || શું તે ભૂતકાળમાં બધા હિંદુઓનો કાયદો હતો?
+! Not in any simple way. There were many smritis and local customs. British courts from the 1770s gave a few Sanskrit texts, Manu's among them, a fixed legal weight they had not always had. || सरल अर्थ में नहीं। अनेक स्मृतियाँ और स्थानीय प्रथाएँ थीं। 1770 के दशक से अंग्रेज़ी न्यायालयों ने मनु सहित कुछ ग्रंथों को ऐसा स्थिर कानूनी महत्त्व दिया जो सदा नहीं था। || સરળ અર્થમાં નહીં. અનેક સ્મૃતિઓ અને સ્થાનિક રિવાજો હતા. 1770ના દાયકાથી અંગ્રેજી અદાલતોએ મનુ સહિત કેટલાક ગ્રંથોને એવું સ્થિર કાનૂની મહત્ત્વ આપ્યું જે સદા ન હતું.
+#life
+. Test today's words with 4.138: is it true, and is it kind? || आज के शब्द 4.138 से परखें: सत्य है? प्रिय है? || આજના શબ્દો 4.138થી ચકાસો: સાચું છે? પ્રિય છે?
+. When an old rule hurts someone, choose the person. || पुराना नियम किसी को आहत करे, तो मनुष्य को चुनें। || જૂનો નિયમ કોઈને દુભાવે, તો માણસને પસંદ કરો.
+@src Wikipedia: Manusmriti | https://en.wikipedia.org/wiki/Manusmriti
+@slug sanatan-vidura-niti
+@parent sanatan-smriti-niti#vidura-niti
+@title Vidura Niti: One Sleepless Night of Good Advice
+@desc What Vidura told a king who could not sleep: marks of the wise and the foolish, one to eight things to remember, and why he failed.
+@name Vidura Niti || विदुर नीति || વિદુર નીતિ
+@sub Advice from a brother, before the war || युद्ध से पहले भाई की सलाह || યુદ્ધ પહેલાં ભાઈની સલાહ
+@lead It is late at night in Hastinapur. The peace talks are failing and the blind king cannot sleep. He sends for his younger brother. Vidura comes at once and asks gently: who is it that cannot sleep? A weak man attacked by a strong one, a man who has lost everything, a lover, and a thief. Which of these are you? || हस्तिनापुर में देर रात है। संधि के प्रयास विफल हो रहे हैं और दृष्टिहीन राजा को नींद नहीं आती। वे छोटे भाई को बुलाते हैं। विदुर तुरंत आकर धीरे से पूछते हैं: नींद किसे नहीं आती? जिस दुर्बल पर बलवान ने आक्रमण किया हो, जिसका सब छिन गया हो, कामी को, और चोर को। आप इनमें से कौन हैं? || હસ્તિનાપુરમાં મોડી રાત છે. સંધિના પ્રયાસ નિષ્ફળ જાય છે અને દૃષ્ટિહીન રાજાને ઊંઘ આવતી નથી. તે નાના ભાઈને બોલાવે છે. વિદુર તરત આવીને ધીમેથી પૂછે છે: ઊંઘ કોને નથી આવતી? જે નબળા પર બળવાને આક્રમણ કર્યું હોય, જેનું બધું છીનવાઈ ગયું હોય, કામીને, અને ચોરને. તમે આમાંથી કોણ છો?
+@fact Where || कहाँ || ક્યાં :: Mahabharata, Udyoga Parva, chapters 33 to 40 || महाभारत, उद्योग पर्व, अध्याय 33 से 40 || મહાભારત, ઉદ્યોગ પર્વ, અધ્યાય 33 થી 40
+@fact Speakers || वक्ता || વક્તા :: Vidura to Dhritarashtra || विदुर, धृतराष्ट्र से || વિદુર, ધૃતરાષ્ટ્રને
+@fact Time || समय || સમય :: One night, before the war || युद्ध से पहले एक रात || યુદ્ધ પહેલાં એક રાત
+# Marks of a wise person || पंडित के लक्षण || પંડિતનાં લક્ષણ
+. Knows his own strength, begins only what he can carry, and does not leave it half done. || अपनी शक्ति जानता है, वही आरंभ करता है जो निभा सके, और बीच में नहीं छोड़ता। || પોતાની શક્તિ જાણે છે, એ જ શરૂ કરે છે જે નિભાવી શકે, અને વચ્ચે છોડતો નથી.
+. Understands quickly, listens long, and does not speak about others' affairs without being asked. || शीघ्र समझता है, देर तक सुनता है, और बिना पूछे दूसरों के विषय में नहीं बोलता। || જલદી સમજે છે, લાંબો સમય સાંભળે છે, અને પૂછ્યા વિના બીજા વિશે બોલતો નથી.
+. Does not long for what cannot be had, nor grieve for what is lost, nor lose his head in trouble. || जो न मिल सके उसकी चाह नहीं, जो खो गया उसका शोक नहीं, विपत्ति में घबराहट नहीं। || જે ન મળી શકે તેની ઇચ્છા નહીં, જે ગુમાવ્યું તેનો શોક નહીં, વિપત્તિમાં ગભરાટ નહીં.
+# And of a fool || और मूर्ख के || અને મૂર્ખનાં
+. Proud without learning, grand in plans without money, hoping for wealth without work. || बिना विद्या गर्व, बिना धन बड़ी योजनाएँ, बिना श्रम धन की आशा। || વિદ્યા વિના ગર્વ, ધન વિના મોટી યોજનાઓ, શ્રમ વિના ધનની આશા.
+. Enters uninvited, talks much without being asked, trusts those who should not be trusted. || बिना बुलाए जाना, बिना पूछे बहुत बोलना, अविश्वसनीय पर विश्वास। || બોલાવ્યા વિના જવું, પૂછ્યા વિના બહુ બોલવું, અવિશ્વસનીય પર વિશ્વાસ.
+. Eats good food alone and wears good clothes without sharing with those who depend on him. || अच्छा भोजन अकेले खाना, अच्छे वस्त्र अकेले पहनना, आश्रितों को न देना। || સારું ભોજન એકલા ખાવું, સારાં વસ્ત્ર એકલા પહેરવાં, આશ્રિતોને ન આપવું.
+# Counting on the fingers || अंगुलियों पर गिनती || આંગળીઓ પર ગણતરી
+. One: poison kills one person, a weapon one, but bad counsel destroys a king with his whole people. || एक: विष एक को मारता है, शस्त्र एक को, पर बुरी सलाह राजा को प्रजा सहित नष्ट करती है। || એક: ઝેર એકને મારે છે, શસ્ત્ર એકને, પણ ખરાબ સલાહ રાજાને પ્રજા સહિત નાશ કરે છે.
+. Two who rise above heaven: the strong man who forgives and the poor man who gives. || दो जो स्वर्ग से ऊपर हैं: क्षमा करने वाला समर्थ, और देने वाला निर्धन। || બે જે સ્વર્ગથી ઉપર છે: ક્ષમા કરનાર સમર્થ, અને આપનાર ગરીબ.
+. Three gates to ruin: lust, anger and greed. || विनाश के तीन द्वार: काम, क्रोध और लोभ। || વિનાશનાં ત્રણ દ્વાર: કામ, ક્રોધ અને લોભ.
+. Five to be served with care: father, mother, fire, the self and the teacher. || पाँच की यत्न से सेवा: पिता, माता, अग्नि, आत्मा और गुरु। || પાંચની યત્નથી સેવા: પિતા, માતા, અગ્નિ, આત્મા અને ગુરુ.
+. Six faults to drop: too much sleep, drowsiness, fear, anger, laziness and putting things off. || छह दोष छोड़ें: अधिक निद्रा, तंद्रा, भय, क्रोध, आलस्य और टालना। || છ દોષ છોડો: વધુ ઊંઘ, તંદ્રા, ભય, ક્રોધ, આળસ અને ટાળવું.
+# On words || वाणी पर || વાણી વિશે
+= A forest cut by an axe grows again, says Vidura. A mind cut by harsh words does not heal. Arrows can be pulled out of the body; a word that has gone into the heart cannot. || विदुर कहते हैं, कुल्हाड़ी से कटा वन फिर उग आता है। कठोर वाणी से कटा मन नहीं भरता। देह से बाण निकाले जा सकते हैं; हृदय में गया शब्द नहीं। || વિદુર કહે છે, કુહાડીથી કપાયેલું વન ફરી ઊગે છે. કઠોર વાણીથી કપાયેલું મન રુઝાતું નથી. દેહમાંથી બાણ કાઢી શકાય; હૃદયમાં ગયેલો શબ્દ નહીં.
+% सुलभाः पुरुषा राजन् सततं प्रियवादिनः । अप्रियस्य तु पथ्यस्य वक्ता श्रोता च दुर्लभः ॥
+: King, it is easy to find people who always say pleasant things. One who says what is unpleasant but good for you is rare, and rarer still is one who listens. || राजन्, सदा प्रिय बोलने वाले सुलभ हैं। अप्रिय पर हितकर बात कहने वाला दुर्लभ है, और सुनने वाला भी। || રાજન્, સદા પ્રિય બોલનાર સુલભ છે. અપ્રિય પણ હિતકારી વાત કહેનાર દુર્લભ છે, અને સાંભળનાર પણ.
+# The listener || श्रोता || શ્રોતા
+= The king agrees with everything. You are right, he says, my mind goes to the Pandavas when I hear you; but when I meet Duryodhana it turns back. That one sentence is the tragedy of the Mahabharata. The advice was perfect. || राजा हर बात से सहमत हैं। वे कहते हैं, तुम ठीक कहते हो, सुनकर मन पांडवों की ओर जाता है; पर दुर्योधन से मिलते ही लौट आता है। यही एक वाक्य महाभारत की त्रासदी है। सलाह उत्तम थी। || રાજા દરેક વાત સાથે સંમત છે. તે કહે છે, તું સાચું કહે છે, સાંભળીને મન પાંડવો તરફ જાય છે; પણ દુર્યોધનને મળતાં જ પાછું ફરે છે. આ એક જ વાક્ય મહાભારતની કરુણતા છે. સલાહ ઉત્તમ હતી.
+#life
+. If you cannot sleep, ask Vidura's question of yourself before you reach for the phone. || नींद न आए तो फ़ोन उठाने से पहले स्वयं से विदुर का प्रश्न पूछें। || ઊંઘ ન આવે તો ફોન ઉપાડતાં પહેલાં પોતાને વિદુરનો પ્રશ્ન પૂછો.
+. Name the one person who tells you unpleasant truths, and thank them. || उस एक व्यक्ति को पहचानें जो आपसे अप्रिय सत्य कहता है, और धन्यवाद दें। || એ એક વ્યક્તિને ઓળખો જે તમને અપ્રિય સત્ય કહે છે, અને આભાર માનો.
+@link sanatan-vidura
+@link sanatan-udyoga-parva
+@src Wikipedia: Vidura | https://en.wikipedia.org/wiki/Vidura
+@slug sanatan-chanakya-niti
+@parent sanatan-smriti-niti#chanakya-niti
+@title Chanakya Niti: Sharp Sayings, and Which Ones to Trust
+@desc Who Chanakya was, the difference between Arthashastra and Chanakya Niti, real sayings with meaning, and false quotes to avoid.
+@name Chanakya Niti || चाणक्य नीति || ચાણક્ય નીતિ
+@sub The teacher who made a king || राजा गढ़ने वाला शिक्षक || રાજા ઘડનાર શિક્ષક
+@lead Open any phone in India and you will find a Chanakya quote. Many were never said by him. Let us meet the man first, then a few lines that truly come from the old collection. || भारत के किसी भी फ़ोन में चाणक्य का कोई कथन मिल जाएगा। अनेक उन्होंने कभी कहे ही नहीं। पहले मनुष्य से मिलें, फिर उन पंक्तियों से जो सच में पुराने संग्रह की हैं। || ભારતના કોઈ પણ ફોનમાં ચાણક્યનું કોઈ કથન મળી જશે. ઘણાં તેમણે કદી કહ્યાં જ નથી. પહેલાં માણસને મળીએ, પછી એ પંક્તિઓને જે ખરેખર જૂના સંગ્રહની છે.
+@fact Also called || अन्य नाम || બીજાં નામ :: Kautilya, Vishnugupta || कौटिल्य, विष्णुगुप्त || કૌટિલ્ય, વિષ્ણુગુપ્ત
+@fact Time || काल || કાળ :: 4th century BCE by tradition || परंपरा से 4थी शताब्दी ईसा पूर्व || પરંપરાથી 4થી સદી ઈસા પૂર્વે
+@fact Pupil || शिष्य || શિષ્ય :: Chandragupta Maurya || चंद्रगुप्त मौर्य || ચંદ્રગુપ્ત મૌર્ય
+@fact Niti text || नीति ग्रंथ || નીતિ ગ્રંથ :: 17 chapters in the common edition || प्रचलित संस्करण में 17 अध्याय || પ્રચલિત આવૃત્તિમાં 17 અધ્યાય
+# The man || व्यक्ति || વ્યક્તિ
+= The stories say he was a teacher at Takshashila, insulted at the court of the rich Nanda king. He untied his hair and swore not to tie it until the dynasty had fallen. He found a bright boy playing king with his friends, trained him for years, and that boy became Chandragupta, who ruled most of India. The teacher, it is said, went on living in a hut. || कथाएँ कहती हैं कि वे तक्षशिला के शिक्षक थे, जिनका धनी नंद राजा की सभा में अपमान हुआ। उन्होंने शिखा खोलकर शपथ ली कि वंश के पतन तक नहीं बाँधेंगे। उन्हें मित्रों संग राजा का खेल खेलता एक तेजस्वी बालक मिला, वर्षों प्रशिक्षण दिया, और वही चंद्रगुप्त बना, जिसने भारत के बड़े भाग पर राज्य किया। कहते हैं कि शिक्षक कुटिया में ही रहे। || કથાઓ કહે છે કે તે તક્ષશિલાના શિક્ષક હતા, જેમનું ધનવાન નંદ રાજાની સભામાં અપમાન થયું. તેમણે શિખા છોડીને શપથ લીધી કે વંશના પતન સુધી નહીં બાંધે. તેમને મિત્રો સાથે રાજાની રમત રમતો એક તેજસ્વી બાળક મળ્યો, વર્ષો તાલીમ આપી, અને એ જ ચંદ્રગુપ્ત બન્યો, જેણે ભારતના મોટા ભાગ પર રાજ્ય કર્યું. કહેવાય છે કે શિક્ષક ઝૂંપડીમાં જ રહ્યા.
+# Two different books || दो भिन्न ग्रंथ || બે જુદા ગ્રંથ
+* Arthashastra || अर्थशास्त्र || અર્થશાસ્ત્ર
+- A long, technical work on running a state: taxes, courts, farming, spies, forts. "In the happiness of the people lies the king's happiness" (1.19.34) is from here. || शासन पर लंबा, तकनीकी ग्रंथ: कर, न्याय, कृषि, गुप्तचर, दुर्ग। "प्रजा के सुख में राजा का सुख है" (1.19.34) यहीं से है। || શાસન પર લાંબો, તકનીકી ગ્રંથ: કર, ન્યાય, ખેતી, ગુપ્તચર, કિલ્લા. "પ્રજાના સુખમાં રાજાનું સુખ છે" (1.19.34) અહીંથી છે.
+* Chanakya Niti || चाणक्य नीति || ચાણક્ય નીતિ
+- Short verses on daily life, collected over centuries under his name and copied in many versions. || दैनिक जीवन पर छोटे श्लोक, जो सदियों में उनके नाम से संकलित हुए और अनेक रूपों में मिलते हैं। || રોજિંદા જીવન પર નાના શ્લોક, જે સદીઓમાં તેમના નામે સંકલિત થયા અને અનેક રૂપોમાં મળે છે.
+# Lines from the collection || संग्रह की पंक्तियाँ || સંગ્રહની પંક્તિઓ
+% लालयेत् पञ्च वर्षाणि दश वर्षाणि ताडयेत् । प्राप्ते तु षोडशे वर्षे पुत्रं मित्रवदाचरेत् ॥
+: Love a child tenderly for five years, train him firmly for ten, and when he is sixteen, treat him as a friend. || पाँच वर्ष लाड़ करें, दस वर्ष अनुशासन दें, और सोलह का होने पर पुत्र को मित्र मानें। || પાંચ વર્ષ લાડ કરો, દસ વર્ષ શિસ્ત આપો, અને સોળનો થાય ત્યારે પુત્રને મિત્ર માનો.
+> The Sanskrit word for the middle years also means beating. We know today that hitting children harms them. Firm and kind is enough. || बीच के वर्षों के लिए संस्कृत शब्द का अर्थ मारना भी है। आज हम जानते हैं कि मारना बच्चों को हानि देता है। दृढ़ता और स्नेह पर्याप्त हैं। || વચ્ચેનાં વર્ષો માટેના સંસ્કૃત શબ્દનો અર્થ મારવું પણ છે. આજે આપણે જાણીએ છીએ કે મારવાથી બાળકોને હાનિ થાય છે. દૃઢતા અને સ્નેહ પૂરતાં છે.
+% उत्सवे व्यसने चैव दुर्भिक्षे राष्ट्रविप्लवे । राजद्वारे श्मशाने च यस्तिष्ठति स बान्धवः ॥
+: In joy and in trouble, in famine and in upheaval, at the court and at the cremation ground: one who stands beside you is your true kin. || उत्सव में, विपत्ति में, अकाल में, उपद्रव में, राजद्वार पर और श्मशान में जो साथ खड़ा रहे, वही बंधु है। || ઉત્સવમાં, વિપત્તિમાં, દુકાળમાં, ઉપદ્રવમાં, રાજદ્વારે અને સ્મશાનમાં જે સાથે ઊભો રહે, એ જ બંધુ છે.
+. Knowledge is like the wish-giving cow; in a strange land it is a mother. || विद्या कामधेनु जैसी है; परदेश में वह माता है। || વિદ્યા કામધેનુ જેવી છે; પરદેશમાં તે માતા છે.
+. Drop by drop the pot fills; so it is with learning, goodness and money. || बूँद-बूँद से घड़ा भरता है; विद्या, धर्म और धन भी ऐसे ही। || ટીપે ટીપે ઘડો ભરાય છે; વિદ્યા, ધર્મ અને ધન પણ એમ જ.
+. One good tree in flower scents the whole forest, and one good child a whole family. || एक पुष्पित वृक्ष पूरे वन को सुगंधित करता है, और एक सुपुत्र पूरे कुल को। || એક પુષ્પિત વૃક્ષ આખા વનને સુગંધિત કરે છે, અને એક સારું સંતાન આખા કુળને.
+#wrong
+? Are his sayings about women wise? || क्या स्त्रियों पर उनके कथन उचित हैं? || શું સ્ત્રીઓ વિશેનાં તેમનાં કથન યોગ્ય છે?
+! Several verses are unfair to women and to people of some communities. They show the prejudice of an age, not wisdom. Leave them there. || कई श्लोक स्त्रियों और कुछ समुदायों के प्रति अनुचित हैं। वे युग का पूर्वग्रह दिखाते हैं, ज्ञान नहीं। उन्हें वहीं छोड़ दें। || કેટલાક શ્લોક સ્ત્રીઓ અને કેટલાક સમુદાયો પ્રત્યે અન્યાયી છે. તે યુગનો પૂર્વગ્રહ બતાવે છે, જ્ઞાન નહીં. તેમને ત્યાં જ છોડી દો.
+#life
+. If a quote has no chapter or verse, enjoy it, but do not say it is Chanakya's. || जिस कथन में अध्याय-श्लोक न हो, उसका आनंद लें, पर चाणक्य का न कहें। || જે કથનમાં અધ્યાય-શ્લોક ન હોય, તેનો આનંદ લો, પણ ચાણક્યનું ન કહો.
+. Go with a friend to the hospital, the court or the funeral. That is when it counts. || मित्र के साथ अस्पताल, न्यायालय या श्मशान जाएँ। साथ वहीं परखा जाता है। || મિત્ર સાથે હોસ્પિટલ, અદાલત કે સ્મશાન જાઓ. સાથ ત્યાં જ પરખાય છે.
+@src Wikipedia: Chanakya | https://en.wikipedia.org/wiki/Chanakya
+@slug sanatan-panchatantra
+@parent sanatan-smriti-niti#panchatantra
+@title Panchatantra: Five Books of Animal Stories for Grown-ups
+@desc Three dull princes, one old teacher and six months: the five parts, stories you know, and how the tales travelled the world.
+@name Panchatantra || पंचतंत्र || પંચતંત્ર
+@sub A lion, a rabbit and a well || एक सिंह, एक खरगोश और एक कुआँ || એક સિંહ, એક સસલું અને એક કૂવો
+@lead A king has three sons who hate books. His ministers say that grammar alone takes twelve years. An eighty-year-old teacher, Vishnu Sharma, says: give me six months, and I do not want your gold. He does not give them lessons. He tells them stories. || एक राजा के तीन पुत्र पढ़ना नहीं चाहते। मंत्री कहते हैं कि केवल व्याकरण में बारह वर्ष लगते हैं। अस्सी वर्ष के शिक्षक विष्णु शर्मा कहते हैं: मुझे छह मास दें, और मुझे आपका स्वर्ण नहीं चाहिए। वे पाठ नहीं पढ़ाते। वे कथाएँ सुनाते हैं। || એક રાજાના ત્રણ પુત્રોને ભણવું ગમતું નથી. મંત્રીઓ કહે છે કે ફક્ત વ્યાકરણમાં બાર વર્ષ લાગે. એંસી વર્ષના શિક્ષક વિષ્ણુ શર્મા કહે છે: મને છ મહિના આપો, અને મને તમારું સોનું નથી જોઈતું. તે પાઠ ભણાવતા નથી. તે કથાઓ કહે છે.
+@fact Author || रचयिता || રચયિતા :: Vishnu Sharma, by tradition || परंपरा से विष्णु शर्मा || પરંપરાથી વિષ્ણુ શર્મા
+@fact Age || काल || કાળ :: Scholars: between about 200 BCE and 300 CE || विद्वान: लगभग 200 ईसा पूर्व से 300 ईस्वी के बीच || વિદ્વાનો: લગભગ 200 ઈસા પૂર્વેથી 300 ઈસવી વચ્ચે
+@fact Parts || भाग || ભાગ :: 5 tantras || 5 तंत्र || 5 તંત્ર
+@fact Translated into || अनुवाद || અનુવાદ :: More than 50 languages || 50 से अधिक भाषाएँ || 50થી વધુ ભાષાઓ
+# The five tantras || पाँच तंत्र || પાંચ તંત્ર
+* Losing friends || मित्रभेद || મિત્રભેદ
+- A lion and a bull are friends until a jackal whispers to each about the other. || सिंह और बैल मित्र हैं, जब तक सियार दोनों के कान नहीं भरता। || સિંહ અને બળદ મિત્ર છે, જ્યાં સુધી શિયાળ બંનેના કાન ભરતું નથી.
+* Winning friends || मित्रसंप्राप्ति || મિત્રસંપ્રાપ્તિ
+- A mouse, a crow, a tortoise and a deer save one another again and again. || चूहा, कौआ, कछुआ और हिरण बार-बार एक-दूसरे को बचाते हैं। || ઉંદર, કાગડો, કાચબો અને હરણ વારંવાર એકબીજાને બચાવે છે.
+* Crows and owls || काकोलूकीय || કાકોલૂકીય
+- War, peace, spies and when not to trust an old enemy. || युद्ध, संधि, गुप्तचर, और पुराने शत्रु पर कब विश्वास न करें। || યુદ્ધ, સંધિ, ગુપ્તચર, અને જૂના શત્રુ પર ક્યારે વિશ્વાસ ન કરવો.
+* Losing what you had || लब्धप्रणाश || લબ્ધપ્રણાશ
+- The monkey tells the crocodile that he left his heart on the tree. || बंदर मगर से कहता है कि हृदय तो वृक्ष पर छोड़ आया। || વાંદરો મગરને કહે છે કે હૃદય તો વૃક્ષ પર મૂકી આવ્યો.
+* Acting without thinking || अपरीक्षितकारक || અપરીક્ષિતકારક
+- A mother sees blood on the pet mongoose and kills it. Then she finds the baby safe and the snake dead. || माता पालतू नेवले के मुख पर रक्त देखकर उसे मार देती है। फिर देखती है कि शिशु सुरक्षित है और साँप मरा पड़ा है। || માતા પાળેલા નોળિયાના મોં પર લોહી જોઈને તેને મારી નાખે છે. પછી જુએ છે કે શિશુ સુરક્ષિત છે અને સાપ મરેલો પડ્યો છે.
+# The rabbit and the lion || खरगोश और सिंह || સસલું અને સિંહ
+= Each day the animals send one of their own to the lion. When the rabbit's turn comes he arrives late: another lion stopped me, he says, and claims to be king. The furious lion is led to a well, sees his reflection, and leaps. || प्रतिदिन पशु अपने में से एक को सिंह के पास भेजते हैं। खरगोश की बारी आती है तो वह देर से पहुँचता है: दूसरे सिंह ने रोका, वह स्वयं को राजा कहता है। क्रुद्ध सिंह कुएँ पर ले जाया जाता है, अपना प्रतिबिंब देखता है और कूद पड़ता है। || રોજ પશુઓ પોતાનામાંથી એકને સિંહ પાસે મોકલે છે. સસલાનો વારો આવે છે ત્યારે તે મોડું પહોંચે છે: બીજા સિંહે રોક્યો, તે પોતાને રાજા કહે છે. ક્રોધિત સિંહને કૂવા પાસે લઈ જવાય છે, પોતાનું પ્રતિબિંબ જુએ છે અને કૂદી પડે છે.
+% बुद्धिर्यस्य बलं तस्य निर्बुद्धेस्तु कुतो बलम्
+: One who has sense has strength. Where is the strength of one who has none? || जिसके पास बुद्धि है उसी के पास बल है। बुद्धिहीन का बल कहाँ? || જેની પાસે બુદ્ધિ છે તેની પાસે જ બળ છે. બુદ્ધિહીનનું બળ ક્યાં?
+# A long journey || लंबी यात्रा || લાંબી યાત્રા
+= In the sixth century a Persian doctor named Borzuya came to India looking for a herb of immortality. He was told that the herb is wisdom, and took this book home. From Persian it went to Arabic as Kalila wa Dimna, named after our jackals Karataka and Damanaka, then to Hebrew, Latin, German and English. The French poet La Fontaine thanked the Indian sage for many of his fables. || छठी शताब्दी में फ़ारस के वैद्य बुर्ज़ोया अमरता की बूटी खोजने भारत आए। बताया गया कि बूटी ज्ञान है, और वे यह ग्रंथ ले गए। फ़ारसी से यह अरबी में कलीला व दिमना बना, जो हमारे सियारों करटक और दमनक के नाम हैं, फिर हिब्रू, लैटिन, जर्मन और अंग्रेज़ी में गया। फ्रांसीसी कवि ला फ़ॉन्तेन ने अनेक कथाओं के लिए भारतीय ऋषि का आभार माना। || છઠ્ઠી સદીમાં ઈરાનના વૈદ્ય બુર્ઝોયા અમરતાની જડીબુટ્ટી શોધવા ભારત આવ્યા. કહેવાયું કે જડીબુટ્ટી જ્ઞાન છે, અને તે આ ગ્રંથ લઈ ગયા. ફારસીમાંથી તે અરબીમાં કલીલા વ દિમના બન્યો, જે આપણાં શિયાળ કરટક અને દમનકનાં નામ છે, પછી હિબ્રૂ, લેટિન, જર્મન અને અંગ્રેજીમાં ગયો. ફ્રેન્ચ કવિ લા ફોન્તેને ઘણી કથાઓ માટે ભારતીય ઋષિનો આભાર માન્યો.
+> These are lessons in getting along in a tricky world. Some of them reward cunning. Read them with children and ask: was that clever, was it right, or both? || ये टेढ़े संसार में निभाने के पाठ हैं। कुछ चतुराई को पुरस्कार देते हैं। बच्चों के साथ पढ़ें और पूछें: यह चतुर था, उचित था, या दोनों? || આ વાંકા જગતમાં નિભાવવાના પાઠ છે. કેટલાક ચતુરાઈને ઇનામ આપે છે. બાળકો સાથે વાંચો અને પૂછો: આ ચતુર હતું, યોગ્ય હતું, કે બંને?
+#life
+. Before you act on an alarming sight, wait one breath, and remember the mongoose. || डरावना दृश्य देखकर कुछ करने से पहले एक श्वास रुकें, और नेवले को याद करें। || ડરામણું દૃશ્ય જોઈને કંઈ કરતાં પહેલાં એક શ્વાસ રોકાઓ, અને નોળિયાને યાદ કરો.
+. When someone tells you what your friend said about you, look for the jackal's tail. || कोई बताए कि मित्र ने आपके विषय में क्या कहा, तो सियार की पूँछ खोजें। || કોઈ કહે કે મિત્રે તમારા વિશે શું કહ્યું, તો શિયાળની પૂંછડી શોધો.
+. Tell one of these at bedtime, without reading it. || सोते समय इनमें से एक कथा बिना पढ़े सुनाएँ। || સૂતી વખતે આમાંની એક કથા વાંચ્યા વિના કહો.
+@link sanatan-hitopadesha
+@src Wikipedia: Panchatantra | https://en.wikipedia.org/wiki/Panchatantra
+@slug sanatan-hitopadesha
+@parent sanatan-smriti-niti#hitopadesha
+@title Hitopadesha: Good Counsel in Stories and Verses
+@desc Narayana's collection of friendly advice: the old tiger and the gold bangle, doves in a net, and verses every school once taught.
+@name Hitopadesha || हितोपदेश || હિતોપદેશ
+@sub Advice that wishes you well || हित चाहने वाली सलाह || હિત ઇચ્છતી સલાહ
+@lead An old tiger sits by a pond with sacred grass in his paw. "Traveller, take this gold bangle! I have become religious." The traveller hesitates, and then he wades into the mud. This is the first story many Indian children ever read in Sanskrit, and nobody forgets the ending. || एक बूढ़ा बाघ हाथ में कुश लिए सरोवर के पास बैठा है। "पथिक, यह सोने का कंगन लो! मैं धार्मिक हो गया हूँ।" पथिक झिझकता है, और फिर कीचड़ में उतर जाता है। अनेक भारतीय बच्चे संस्कृत में पहली कथा यही पढ़ते हैं, और अंत कोई नहीं भूलता। || એક ઘરડો વાઘ હાથમાં કુશ લઈને સરોવર પાસે બેઠો છે. "પથિક, આ સોનાનું કડું લો! હું ધાર્મિક થઈ ગયો છું." પથિક ખચકાય છે, અને પછી કાદવમાં ઊતરે છે. ઘણાં ભારતીય બાળકો સંસ્કૃતમાં પહેલી કથા આ જ વાંચે છે, અને અંત કોઈ ભૂલતું નથી.
+@fact Author || रचयिता || રચયિતા :: Narayana || नारायण || નારાયણ
+@fact Age || काल || કાળ :: Between about 800 and 1373 CE || लगभग सन् 800 और 1373 के बीच || લગભગ સન 800 અને 1373 વચ્ચે
+@fact Parts || भाग || ભાગ :: 4 || 4 || 4
+@fact Main source || मुख्य आधार || મુખ્ય આધાર :: The Panchatantra || पंचतंत्र || પંચતંત્ર
+# The four parts || चार भाग || ચાર ભાગ
+. Winning friends. || मित्रलाभ। || મિત્રલાભ.
+. Losing friends. || सुहृद्भेद। || સુહૃદ્ભેદ.
+. War. || विग्रह। || વિગ્રહ.
+. Peace. || संधि। || સંધિ.
+= Narayana took the older Panchatantra, simplified it, and added verses from the Mahabharata, Chanakya and others. He ends with peace, which tells you something about him. In 1787 Charles Wilkins put it into English, one of the first Sanskrit books to reach Europe that way. || नारायण ने पुराने पंचतंत्र को सरल किया और महाभारत, चाणक्य आदि के श्लोक जोड़े। वे संधि पर समाप्त करते हैं, जो उनके विषय में कुछ कहता है। 1787 में चार्ल्स विल्किन्स ने इसका अंग्रेज़ी अनुवाद किया; यूरोप पहुँचने वाले पहले संस्कृत ग्रंथों में यह था। || નારાયણે જૂના પંચતંત્રને સરળ કર્યું અને મહાભારત, ચાણક્ય વગેરેના શ્લોક ઉમેર્યા. તે સંધિ પર પૂરું કરે છે, જે તેમના વિશે કંઈક કહે છે. 1787માં ચાર્લ્સ વિલ્કિન્સે તેનો અંગ્રેજી અનુવાદ કર્યો; યુરોપ પહોંચનારા પહેલા સંસ્કૃત ગ્રંથોમાં તે હતો.
+# Doves in the net || जाल में कपोत || જાળમાં કપોત
+= Doves see grains on the forest floor. Their king asks: how can there be rice where nobody lives? They come down anyway and the net closes. They start blaming one another. Stop, says the king; now fly, all at once. They lift the net into the sky, and a mouse, an old friend, cuts them free. When he comes to the king's bonds first, the king says: my people first. || कपोत वन की भूमि पर दाने देखते हैं। राजा पूछता है: जहाँ कोई नहीं रहता वहाँ चावल कैसे? वे फिर भी उतरते हैं और जाल बंद हो जाता है। वे एक-दूसरे को दोष देने लगते हैं। राजा कहता है, रुको; अब सब एक साथ उड़ो। वे जाल सहित आकाश में उठ जाते हैं, और पुराना मित्र चूहा बंधन काटता है। वह पहले राजा के बंधन पर आता है तो राजा कहता है: पहले मेरे लोग। || કપોત વનની જમીન પર દાણા જુએ છે. રાજા પૂછે છે: જ્યાં કોઈ રહેતું નથી ત્યાં ચોખા કેવી રીતે? છતાં તે ઊતરે છે અને જાળ બંધ થાય છે. તે એકબીજાને દોષ દેવા લાગે છે. રાજા કહે છે, અટકો; હવે સૌ એકસાથે ઊડો. તે જાળ સહિત આકાશમાં ઊઠે છે, અને જૂનો મિત્ર ઉંદર બંધન કાપે છે. તે પહેલાં રાજાના બંધન પર આવે છે ત્યારે રાજા કહે છે: પહેલાં મારા લોકો.
+# Verses to learn by heart || कंठस्थ करने योग्य श्लोक || કંઠસ્થ કરવા જેવા શ્લોક
+% विद्या ददाति विनयं विनयाद्याति पात्रताम् । पात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम् ॥
+: Learning gives humility; from humility comes worth; from worth, wealth; from wealth, good deeds; and from them, happiness. || विद्या विनय देती है; विनय से पात्रता; पात्रता से धन; धन से धर्म; और उससे सुख। || વિદ્યા વિનય આપે છે; વિનયથી પાત્રતા; પાત્રતાથી ધન; ધનથી ધર્મ; અને તેનાથી સુખ.
+% उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः । न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः ॥
+: Work gets done by effort, not by wishing. Deer do not walk into the mouth of a sleeping lion. || कार्य उद्यम से सिद्ध होते हैं, मनोरथ से नहीं। सोते सिंह के मुख में मृग नहीं घुसते। || કાર્ય ઉદ્યમથી સિદ્ધ થાય છે, મનોરથથી નહીં. સૂતેલા સિંહના મુખમાં મૃગ પ્રવેશતાં નથી.
+% अयं निजः परो वेति गणना लघुचेतसाम् । उदारचरितानां तु वसुधैव कुटुम्बकम् ॥
+: "This one is mine, that one is a stranger" is how small minds count. For the large-hearted the earth itself is a family. || "यह अपना, वह पराया" यह छोटे मन की गिनती है। उदार चरित्र वालों के लिए पृथ्वी ही परिवार है। || "આ મારો, તે પારકો" આ નાના મનની ગણતરી છે. ઉદાર ચરિત્રવાળા માટે પૃથ્વી જ પરિવાર છે.
+> A surprise: in the Hitopadesha this last line is spoken by a jackal who wants to trick a deer. The Maha Upanishad says it in earnest. Good words still need a look at who is speaking. || एक चकित करने वाली बात: हितोपदेश में अंतिम पंक्ति एक सियार बोलता है जो हिरण को ठगना चाहता है। महा उपनिषद इसे सच्चे मन से कहता है। अच्छे शब्दों में भी देखें कि बोल कौन रहा है। || એક ચકિત કરતી વાત: હિતોપદેશમાં છેલ્લી પંક્તિ એક શિયાળ બોલે છે જે હરણને છેતરવા ઇચ્છે છે. મહા ઉપનિષદ તેને સાચા મનથી કહે છે. સારા શબ્દોમાં પણ જુઓ કે બોલે છે કોણ.
+#life
+. An offer of a prize from a stranger on the phone is the tiger's gold bangle. Do not step into the mud. || फ़ोन पर अजनबी का इनाम बाघ का कंगन है। कीचड़ में न उतरें। || ફોન પર અજાણ્યાનું ઇનામ વાઘનું કડું છે. કાદવમાં ન ઊતરો.
+. When a family is in the net, blame later and fly first. || परिवार जाल में हो तो दोष बाद में, उड़ान पहले। || પરિવાર જાળમાં હોય તો દોષ પછી, ઉડાન પહેલાં.
+@link sanatan-panchatantra
+@src Wikipedia: Hitopadesha | https://en.wikipedia.org/wiki/Hitopadesha
+@slug sanatan-bhartrihari
+@parent sanatan-smriti-niti#bhartrihari-s-three-hundreds
+@title Bhartrihari's Three Hundreds: Niti, Shringara, Vairagya
+@desc The king and the fruit of long life, and verses on good conduct, love and letting go from the three Shatakas of Bhartrihari.
+@name Bhartrihari || भर्तृहरि || ભર્તૃહરિ
+@sub A poet of the whole life || पूरे जीवन का कवि || આખા જીવનનો કવિ
+@lead A king receives a fruit that gives long life. He gives it to the queen he loves. She gives it to the man she loves. He gives it to a courtesan, and she, thinking she does not deserve it, brings it to the king. He holds it in his hand and understands everything. || राजा को दीर्घायु देने वाला फल मिलता है। वे उसे प्रिय रानी को देते हैं। रानी उसे देती है जिससे वह प्रेम करती है। वह एक गणिका को देता है, और गणिका स्वयं को योग्य न मानकर राजा को ही भेंट कर देती है। राजा उसे हाथ में लेकर सब समझ जाते हैं। || રાજાને દીર્ઘાયુ આપતું ફળ મળે છે. તે તેને પ્રિય રાણીને આપે છે. રાણી તેને આપે છે જેને તે પ્રેમ કરે છે. તે એક ગણિકાને આપે છે, અને ગણિકા પોતાને યોગ્ય ન માનીને રાજાને જ ભેટ આપે છે. રાજા તેને હાથમાં લઈને બધું સમજી જાય છે.
+@fact Work || रचना || રચના :: Shataka Trayam, about 300 verses || शतकत्रयम्, लगभग 300 श्लोक || શતકત્રયમ્, લગભગ 300 શ્લોક
+@fact Parts || भाग || ભાગ :: Niti, Shringara, Vairagya || नीति, शृंगार, वैराग्य || નીતિ, શૃંગાર, વૈરાગ્ય
+@fact Age || काल || કાળ :: Uncertain; often placed around the 5th century CE || अनिश्चित; प्रायः 5वीं शताब्दी के आसपास || અનિશ્ચિત; ઘણી વાર 5મી સદીની આસપાસ
+@fact Legend || लोककथा || લોકકથા :: King of Ujjain, elder brother of Vikramaditya || उज्जैन के राजा, विक्रमादित्य के बड़े भाई || ઉજ્જૈનના રાજા, વિક્રમાદિત્યના મોટા ભાઈ
+# Legend and poet || लोककथा और कवि || લોકકથા અને કવિ
+= The tale is legend. History does not know whether this poet was a king, or whether he was the same person as the great grammarian of that name. The verses do not need a biography. || यह लोककथा है। इतिहास नहीं जानता कि कवि राजा थे या नहीं, या इसी नाम के महान वैयाकरण वही थे या नहीं। श्लोकों को जीवनी की आवश्यकता नहीं। || આ લોકકથા છે. ઇતિહાસ જાણતો નથી કે કવિ રાજા હતા કે નહીં, કે આ જ નામના મહાન વૈયાકરણ તે જ હતા કે નહીં. શ્લોકોને જીવનચરિત્રની જરૂર નથી.
+# Niti: living well || नीति: अच्छा जीवन || નીતિ: સારું જીવન
+% निन्दन्तु नीतिनिपुणा यदि वा स्तुवन्तु लक्ष्मीः समाविशतु गच्छतु वा यथेष्टम् । अद्यैव वा मरणमस्तु युगान्तरे वा न्याय्यात्पथः प्रविचलन्ति पदं न धीराः ॥
+: Let experts blame or praise, let wealth come or go as it likes, let death come today or after an age: the steady do not move one step from the right path. || नीतिज्ञ निंदा करें या स्तुति, लक्ष्मी आए या जहाँ चाहे जाए, मृत्यु आज आए या युगों बाद: धीर पुरुष न्याय के मार्ग से एक पग नहीं हटते। || નીતિજ્ઞો નિંદા કરે કે સ્તુતિ, લક્ષ્મી આવે કે ગમે ત્યાં જાય, મૃત્યુ આજે આવે કે યુગો પછી: ધીર પુરુષ ન્યાયના માર્ગથી એક ડગલું ખસતા નથી.
+. Bracelets and flowers do not adorn a person. Well-trained speech does; other ornaments wear out. || कंगन और पुष्प मनुष्य को नहीं सजाते। संस्कारी वाणी सजाती है; अन्य आभूषण घिस जाते हैं। || કંગન અને પુષ્પો મનુષ્યને શણગારતાં નથી. સંસ્કારી વાણી શણગારે છે; બીજાં આભૂષણ ઘસાઈ જાય છે.
+. Low people do not begin, for fear of obstacles; middling people stop at the first one; the best are struck again and again and do not give up. || निम्न जन विघ्न के भय से आरंभ नहीं करते; मध्यम विघ्न आते ही रुकते हैं; उत्तम बार-बार आहत होकर भी नहीं छोड़ते। || સામાન્ય લોકો વિઘ્નના ભયથી શરૂ કરતા નથી; મધ્યમ વિઘ્ન આવતાં જ અટકે છે; ઉત્તમ વારંવાર આઘાત પામીને પણ છોડતા નથી.
+. You can ease oil out of sand, he says, before you change the mind of a stubborn fool. || रेत से तेल निकल सकता है, पर हठी मूर्ख का मन नहीं बदलता। || રેતીમાંથી તેલ નીકળી શકે, પણ હઠીલા મૂર્ખનું મન બદલાતું નથી.
+# Shringara: love || शृंगार: प्रेम || શૃંગાર: પ્રેમ
+= He writes about love with open eyes: its sweetness, its foolishness and its power over even the wise. This part is for adults, and it is honest enough to prepare you for the next. || वे प्रेम पर खुली आँखों से लिखते हैं: उसकी मिठास, मूर्खता, और विद्वानों पर भी उसका बल। यह भाग वयस्कों के लिए है, और इतना सच्चा कि अगले के लिए तैयार कर दे। || તે પ્રેમ પર ખુલ્લી આંખે લખે છે: તેની મીઠાશ, મૂર્ખતા, અને વિદ્વાનો પર પણ તેનું બળ. આ ભાગ પુખ્તો માટે છે, અને એટલો સાચો કે આગળના માટે તૈયાર કરી દે.
+# Vairagya: letting go || वैराग्य: छोड़ना || વૈરાગ્ય: છોડવું
+% भोगा न भुक्ता वयमेव भुक्तास्तपो न तप्तं वयमेव तप्ताः । कालो न यातो वयमेव यातास्तृष्णा न जीर्णा वयमेव जीर्णाः ॥
+: We did not eat pleasures; they ate us. We did no penance; we were burnt. Time did not pass; we passed. Desire did not grow old; we did. || हमने भोग नहीं भोगे, भोगों ने हमें भोगा। तप नहीं तपा, हम ही तपे। काल नहीं बीता, हम ही बीते। तृष्णा बूढ़ी नहीं हुई, हम ही हुए। || આપણે ભોગ ભોગવ્યા નહીં, ભોગોએ આપણને ભોગવ્યા. તપ તપ્યું નહીં, આપણે જ તપ્યા. કાળ વીત્યો નહીં, આપણે જ વીત્યા. તૃષ્ણા ઘરડી ન થઈ, આપણે જ થયા.
+. In enjoyment there is fear of illness, in family fear of falling, in wealth fear of kings, in beauty fear of age. Only non-clinging is without fear. || भोग में रोग का भय, कुल में पतन का, धन में राजा का, रूप में वृद्धावस्था का। केवल वैराग्य निर्भय है। || ભોગમાં રોગનો ભય, કુળમાં પતનનો, ધનમાં રાજાનો, રૂપમાં વૃદ્ધાવસ્થાનો. ફક્ત વૈરાગ્ય નિર્ભય છે.
+#life
+. Learn the first verse for the day when doing right becomes costly. || पहला श्लोक उस दिन के लिए याद रखें जब सही करना महँगा पड़े। || પહેલો શ્લોક એ દિવસ માટે યાદ રાખો જ્યારે સાચું કરવું મોંઘું પડે.
+. Ask of one habit: am I enjoying this, or is it eating me? || एक आदत से पूछें: मैं इसे भोग रहा हूँ, या यह मुझे? || એક ટેવને પૂછો: હું તેને ભોગવું છું, કે તે મને?
+. Stop arguing with someone who will not hear. Keep the oil press for seeds. || जो सुने नहीं उससे विवाद छोड़ें। कोल्हू तिल के लिए रखें। || જે સાંભળે નહીં તેની સાથે વિવાદ છોડો. ઘાણી તલ માટે રાખો.
+@link sanatan-bhaja-govindam
+@src Wikipedia: Śatakatraya | https://en.wikipedia.org/wiki/%C5%9Aatakatraya
+@slug sanatan-tirukkural
+@parent sanatan-smriti-niti#tirukkural
+@title Tirukkural: Two Lines for Every Part of Life
+@desc Thiruvalluvar's 1,330 Tamil couplets on virtue, public life and love, with meanings in simple words and the weaver's story.
+@name Tirukkural || तिरुक्कुरल || તિરુક્કુરલ
+@sub The book Tamil Nadu carries in its heart || वह ग्रंथ जो तमिलनाडु के हृदय में है || એ ગ્રંથ જે તમિલનાડુના હૃદયમાં છે
+@lead Seven words in two lines, and a whole life is there. Buses in Tamil Nadu carry these couplets above the driver's seat. Hindus, Jains, Christians and people of no religion have all claimed the author as their own, because he wrote for everyone. || दो पंक्तियों में सात शब्द, और उनमें पूरा जीवन। तमिलनाडु की बसों में चालक के ऊपर ये दोहे लिखे होते हैं। हिंदू, जैन, ईसाई और किसी धर्म को न मानने वाले, सबने रचयिता को अपना माना है, क्योंकि उन्होंने सबके लिए लिखा। || બે પંક્તિમાં સાત શબ્દ, અને તેમાં આખું જીવન. તમિલનાડુની બસોમાં ડ્રાઇવરની ઉપર આ દોહા લખેલા હોય છે. હિંદુ, જૈન, ખ્રિસ્તી અને કોઈ ધર્મને ન માનનારા, સૌએ રચયિતાને પોતાના માન્યા છે, કારણ કે તેમણે સૌના માટે લખ્યું.
+@fact Author || रचयिता || રચયિતા :: Thiruvalluvar || तिरुवल्लुवर || તિરુવલ્લુવર
+@fact Size || आकार || કદ :: 1,330 couplets, 133 chapters, 3 books || 1,330 दोहे, 133 अध्याय, 3 भाग || 1,330 દોહા, 133 અધ્યાય, 3 ભાગ
+@fact Language || भाषा || ભાષા :: Tamil || तमिल || તમિળ
+@fact Age || काल || કાળ :: Debated: 300 BCE to the 5th century CE || मतभेद: 300 ईसा पूर्व से 5वीं शताब्दी ईस्वी || મતભેદ: 300 ઈસા પૂર્વેથી 5મી સદી ઈસવી
+# Three books || तीन भाग || ત્રણ ભાગ
+. Aram, virtue: home, kindness, truth, not hurting, letting go. 38 chapters. || अरम्, धर्म: गृहस्थी, दया, सत्य, अहिंसा, त्याग। 38 अध्याय। || અરમ્, ધર્મ: ગૃહસ્થી, દયા, સત્ય, અહિંસા, ત્યાગ. 38 અધ્યાય.
+. Porul, wealth and public life: rulers, friends, farming, medicine, honour. 70 chapters. || पोरुल्, अर्थ और लोकजीवन: शासक, मित्र, कृषि, चिकित्सा, सम्मान। 70 अध्याय। || પોરુળ્, અર્થ અને લોકજીવન: શાસક, મિત્ર, ખેતી, ચિકિત્સા, સન્માન. 70 અધ્યાય.
+. Inbam, love between two people, tender and playful. 25 chapters. || इन्बम्, दो लोगों का प्रेम, कोमल और विनोदी। 25 अध्याय। || ઇન્બમ્, બે લોકોનો પ્રેમ, કોમળ અને રમતિયાળ. 25 અધ્યાય.
+= Dharma, artha and kama are here. Moksha is not a separate book; he seems to say that if the first three are lived well, the fourth needs no chapter. || धर्म, अर्थ और काम यहाँ हैं। मोक्ष का अलग भाग नहीं; मानो वे कहते हों कि पहले तीन अच्छे जिए जाएँ तो चौथे को अध्याय की आवश्यकता नहीं। || ધર્મ, અર્થ અને કામ અહીં છે. મોક્ષનો અલગ ભાગ નથી; જાણે તે કહેતા હોય કે પહેલા ત્રણ સારા જીવાય તો ચોથાને અધ્યાયની જરૂર નથી.
+# Couplets, in plain words || सरल शब्दों में कुछ दोहे || સરળ શબ્દોમાં કેટલાક દોહા
+. As A is the first of letters, so God is first in the world (1). || जैसे अक्षरों में अ पहला है, वैसे जगत में भगवान प्रथम हैं (1)। || જેમ અક્ષરોમાં અ પહેલો છે, તેમ જગતમાં ભગવાન પ્રથમ છે (1).
+. The flute is sweet, the lute is sweet, say those who have not heard their own child's baby talk (66). || बाँसुरी मधुर है, वीणा मधुर है, यह वे कहते हैं जिन्होंने अपने शिशु की तुतली बोली नहीं सुनी (66)। || વાંસળી મધુર છે, વીણા મધુર છે, એ તે કહે છે જેમણે પોતાના શિશુની કાલી બોલી નથી સાંભળી (66).
+. To use harsh words when kind ones are at hand is to eat raw fruit when ripe fruit is there (100). || मीठे शब्द पास हों और कड़वे बोलना, पके फल छोड़ कच्चे खाना है (100)। || મીઠા શબ્દો પાસે હોય અને કડવા બોલવા, પાકાં ફળ છોડી કાચાં ખાવાં છે (100).
+. A burn from fire will heal; a burn from the tongue does not (129). || आग का घाव भर जाता है; जीभ का नहीं (129)। || આગનો ઘા રુઝાય છે; જીભનો નહીં (129).
+. The best way to punish those who hurt you: shame them by doing them good, and forget both (314). || दुख देने वालों का श्रेष्ठ दंड: उनका भला करके उन्हें लज्जित करो, और दोनों को भूल जाओ (314)। || દુઃખ આપનારનો શ્રેષ્ઠ દંડ: તેમનું ભલું કરીને તેમને લજ્જિત કરો, અને બંનેને ભૂલી જાઓ (314).
+. Whatever is said, by whomever it is said, wisdom is to see the truth in it (423). || कुछ भी कहा जाए, कोई भी कहे, उसमें सत्य देखना ही ज्ञान है (423)। || કંઈ પણ કહેવાય, કોઈ પણ કહે, તેમાં સત્ય જોવું એ જ જ્ઞાન છે (423).
+. Find out the illness, find its cause, find what will relieve it, and then act with care (948). || रोग जानो, उसका कारण जानो, शमन का उपाय जानो, फिर सावधानी से करो (948)। || રોગ જાણો, તેનું કારણ જાણો, શમનનો ઉપાય જાણો, પછી સાવધાનીથી કરો (948).
+= That last one could hang in any clinic. || अंतिम दोहा किसी भी चिकित्सालय में टाँगा जा सकता है। || છેલ્લો દોહો કોઈ પણ દવાખાનામાં ટાંગી શકાય.
+# The weaver of Mylapore || मयिलापुर के बुनकर || મયિલાપુરના વણકર
+= Legend makes him a weaver, happily married to Vasuki. A rich young man wanted to make him angry, picked up a sari and tore it in half. How much now? Half, said Valluvar. He tore it again and again, asking each time, and each time the price was calmly halved. Ashamed, the boy offered to pay the full price. Money will not make it a sari again, he said, but if you have changed, the cloth was well used. || लोककथा में वे बुनकर हैं, वासुकी के साथ सुखी। एक धनी युवक उन्हें क्रोधित करना चाहता था, साड़ी उठाकर आधी फाड़ दी। अब कितने की? वल्लुवर बोले, आधे की। वह बार-बार फाड़ता और पूछता गया, और हर बार शांति से दाम आधा होता गया। लज्जित युवक पूरा मूल्य देने लगा। उन्होंने कहा, धन से यह फिर साड़ी नहीं बनेगी, पर तुम बदल गए तो कपड़ा सफल हुआ। || લોકકથામાં તે વણકર છે, વાસુકી સાથે સુખી. એક ધનવાન યુવક તેમને ક્રોધિત કરવા ઇચ્છતો હતો, સાડી ઉપાડીને અડધી ફાડી નાખી. હવે કેટલાની? વલ્લુવર બોલ્યા, અડધાની. તે વારંવાર ફાડતો અને પૂછતો ગયો, અને દર વખતે શાંતિથી ભાવ અડધો થતો ગયો. લજ્જિત યુવક પૂરી કિંમત આપવા લાગ્યો. તેમણે કહ્યું, ધનથી આ ફરી સાડી નહીં બને, પણ તું બદલાયો તો કાપડ સફળ થયું.
+#life
+. Read one couplet a day. In less than four years you will have finished. || प्रतिदिन एक दोहा पढ़ें। चार वर्ष से पहले पूरा हो जाएगा। || રોજ એક દોહો વાંચો. ચાર વર્ષ પહેલાં પૂરું થઈ જશે.
+. Pick ripe words today. || आज पके शब्द चुनें। || આજે પાકા શબ્દો પસંદ કરો.
+@src Wikipedia: Tirukkural | https://en.wikipedia.org/wiki/Tirukkural

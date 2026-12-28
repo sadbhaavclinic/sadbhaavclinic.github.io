@@ -1,0 +1,65 @@
+# Coding lessons for the age pages. "== n" is the age group (0 = 0 to 3 ... 6 = 18 to 20).
+# lead: and next: once per group; then 6 lessons: Title | what to do | question | answer. The Gujarati and Hindi files have the same shape.
+== 0
+lead: Coding begins long before a screen: with order, repeating and cause and effect. All six games here are played on the floor or in your lap. No phone or tablet is needed at this age.
+next: Next step, at about 3: laying out three steps in order, and guiding a grown-up "robot" across the room.
+First, then | Say two steps while you do them: "First the sock, then the shoe." After a week, say only "First the sock, then ..." and wait. | Which one goes on first, the sock or the shoe? | The sock. Order matters, in clothes and in code.
+Press and see | Find things that do something when touched: a light switch, a bell, a drum. Your child presses, and you name it: "You pressed. The light came on." | What happens if you press it again? | The light goes off. One action, one result.
+Clap, clap, stop | Clap twice, then freeze. Do it again and again in the same way. Then let your child lead. | What comes after two claps? | Stop. A part that repeats is called a loop.
+Stop and go | Walk together when you say go, and stand still when you say stop. Later use a green cloth and a red cloth. | I show the red cloth. What do we do? | We stop. "If red, then stop" is a rule, just as in a program.
+Robot parent | From about 2: you are the robot. Your child says "come", "stop" or "sit", and you do exactly that and nothing more. | I am still walking. What can you tell me? | Stop! The robot only does what it is told.
+Again, but new | Read the same picture book. Change one small thing, such as a wrong animal sound, and wait for your child to notice. | The cow says miaow. Is that right? | No, the cow says moo. You found a bug!
+== 1
+lead: At this age coding means giving clear orders, one after the other. Play the lessons with toys first. The three small games here are for a few minutes together, with you reading aloud.
+next: Next step, at about 5: longer robot paths with turns, bead loops, and ScratchJr with an adult.
+The jam sandwich robot | You are a robot that takes words literally. Your child tells you how to make a sandwich. If the order is "put jam on the bread", put the whole jar on the bread. Laugh, then try again. | What must the robot do before it can spread the jam? | Open the jar and pick up the spoon. A computer guesses nothing.
+Arrow cards | Draw arrows on cards: up, down, left, right. Lay a path from a toy to its house on floor tiles, and walk the toy along it. | The toy is one tile to the left of its house. Which arrow do you need? | One arrow to the right.
+Clap, stamp, clap | Make a short dance of three moves and repeat it four times. Draw it with three signs, not twelve. | We do clap, stamp, clap three times. How many claps is that? | Six. Two in each round, three rounds.
+Red basket, blue basket | Say one rule: "If it is red, it goes here. If not, it goes there." Sort ten things. Then change the rule. | The rule is "if it is soft". Where does the teddy go? | Into the soft basket. The colour does not matter now.
+Find my mistake | Lay out four picture steps for brushing teeth and swap two of them. Your child is the bug hunter. | I rinse, then I put on the paste, then I stop. What did I forget? | To brush! Finding the mistake is a real part of coding.
+A secret sign | Agree on two signs: one tap means "come", two taps mean "stop". Use them all day. | I tap twice. What do I want? | You should stop. A code works because both sides know the rule.
+== 2
+lead: Children of this age can plan a whole path, shorten it with a loop and repair it when it fails. Start each lesson on paper or on the floor, then play the game of the same name for five or ten minutes.
+next: Next step: ScratchJr (made for ages 5 to 7) with an adult, and Scratch from about 8. Both are free.
+Turn on the spot | Mark a grid with tape. Your child is the robot and knows three orders: forward, turn left, turn right. A turn does not move the robot to another tile. | The robot looks at the door and turns right four times. Where does it look? | At the door again. Four right turns make a full circle.
+Write less with a loop | Write "forward, forward, forward, forward" and then "4 times forward". Look for other loops: stairs, brushing teeth, beads. | How can you say "red, blue, red, blue, red, blue" in a short way? | 3 times: red, blue.
+If and else | Make a weather program: if it rains, take the umbrella; else, take the cap. Act it out with a pretend forecast. | It does not rain. What does the program say? | Take the cap. Else means: in every other case.
+Bug hunt | Write a path with one wrong arrow. Your child walks it, finds the first place where it goes wrong, and changes only that. | Why do we change only one thing at a time? | Then we know which change repaired it.
+Two conditions | Play "tap if": tap your head if I say an animal and it can fly. Then change "and" to "or". | "It is an animal and it can fly." Do you tap for an aeroplane? | No. It can fly, but it is not an animal. With "and", both must be true.
+Tell a computer story | Draw four boxes: start, two things that happen, end. Add one choice: "Does the dragon wake up?" with two different endings. | How many endings can a story with one yes-or-no choice have? | Two. With two choices one after the other, up to four.
+== 3
+lead: Now the ideas get names: variable, loop, condition, algorithm. Do the lesson with pencil and paper, then try the game, and then build something small in Scratch. Making a thing of one's own teaches the most.
+next: Next step: a first game of one's own in Scratch (for ages 8 to 16), then Python from about 11 or 12.
+A box with a name | Put 3 beads in a cup labelled "score". Say orders: add 2, take away 1, double it. The cup is a variable: the name stays, the number inside changes. | score is 5. Double it, then take away 3. What is score now? | 7. The old value is gone; a variable remembers only the newest one.
+Degrees and shapes | Walk a square: 4 times forward and turn right 90 degrees. Then plan a triangle. Try it in the game Draw with code. | A full turn is 360 degrees. How far do you turn at each corner of a hexagon? | 60 degrees, because 360 ÷ 6 = 60.
+Only on and off | Make cards with 16, 8, 4, 2 and 1 dots. Face up means 1, face down means 0. Show your age. | Which cards show the number 11? | 8, 2 and 1. In binary: 1011.
+Half of what is left | One person thinks of a number from 1 to 100. Always ask about the middle. Count the questions. | Why is the middle a better guess than a number you like? | Each answer throws away half of what is left, so seven questions are enough.
+Sort like a computer | Shuffle ten number cards. Only two cards may be compared at a time. Find a way that always works, and count the swaps. | What is a simple method that always works? | Find the smallest and put it first. Then do the same with the rest.
+Secret writing | Shift every letter by 3: A becomes D. Write a message and let someone break it without the number. | Why is this secret code easy to break? | There are only 25 shifts to try. A good code needs far more keys.
+== 4
+lead: This is a good age to move from blocks to text. Python is a common first choice, because it reads almost like English. Predict what a program will do before you run it. That one habit saves hours.
+next: Next step: one small project that somebody really uses, such as a quiz for a cousin, a timetable or a pocket money tracker.
+Predict, then run | Read a five-line program and write down what it will print. Run it only after that. If you were wrong, find the line where your picture and the computer parted. | x = 4, then x = x + 3, then x = x * 2. What is x? | 14. The equals sign means "put into", not "is the same as".
+Functions are small machines | Write a function that turns minutes into hours and minutes. Give it a clear name. Use it three times. | Why write a function instead of copying the lines? | You repair a mistake in one place, and the name explains the job.
+Lists and loops | Put the marks of a week into a list. Use a loop to find the total, the highest mark and how many are above 60. | nums = [5, 8, 2]. What is nums[1]? | 8. Counting starts at 0.
+Break it on purpose | Give your program an empty list, a negative number and a word. Write down what fails, then handle it. | What should "average of a list" do with an empty list? | Say that there are no numbers. Dividing by 0 would stop the program.
+Logic with and, or, not | Write rules for a lamp: on if it is dark and someone is home, but not if the holiday switch is on. Make a table of all cases. | Three switches, each on or off. How many cases are there? | 8, because 2 × 2 × 2 = 8.
+Use AI as a tutor, not as a ghostwriter | With an adult, ask an AI tool to explain an error message or to give a smaller example. Then write the code yourself and explain every line aloud. | How do you know that code from an AI tool is right? | You do not, until you have read it, tested it with odd cases and can explain it.
+== 5
+lead: Now the question changes from "does it work?" to "is it right, clear and fast enough, and who does it affect?". Use these lessons beside school work, not instead of it.
+next: Next step: put one finished project online with a short, honest description, and ask two people to try it while you watch in silence.
+How the time grows | Search a list of 1,000, then 2,000, then 4,000 names, one by one and by halving. Count the steps and draw both curves. | A list doubles in length. How many more steps does halving need? | Only one more.
+Recursion | Write factorial and then "all files in all folders" with a function that calls itself. Say the stop rule first. | What happens if the stop rule is missing? | The function calls itself until the program runs out of space and stops with an error.
+Real data is messy | Download an open data set, for example weather or exam numbers. Before any chart, look for gaps, doubles and impossible values. | A table shows a person aged 214. What do you do? | Look for the source and mark it. Do not quietly guess a better number.
+Train a model by hand | Play Teach a machine, then write the same thing in 20 lines: points, a line, and small corrections for each mistake. | A model gets 100% on the data it learnt from. Is it good? | You cannot tell. It may only have learnt by heart. Test it on new data.
+Safe by habit | Never put text from a stranger straight into a command or a query. Keep passwords out of the code. Try to break your own login form. | Why must a password never be saved as plain text? | If the list leaks, everybody can read it. Save a salted hash instead.
+Work like a team | Use version control for one week. Small changes, each with a message that says why. Ask a friend to read your code. | What makes a good change message? | It says why the change was made. The code already shows what changed.
+== 6
+lead: At this stage coding is a way of working in every field: medicine, law, design, farming, research. Pick one real problem near you and use these lessons on it.
+next: Next step: find one real user. A small tool that helps five people every week teaches more than ten unfinished ideas.
+Start from the problem | Talk to three people about a task that annoys them. Write one sentence: who, what, how often. Only then think about code. | What is the cheapest way to test an idea before you build it? | Do the job by hand for one person, or show a drawing and watch what they try to do.
+Choose the right structure | Solve the same task with a list, a set and a dictionary: find doubles among a million items. Measure the time. | Why is a set so much faster for "have I seen this before?" | It finds the place from the item itself and does not look at all the others.
+Tests as a safety net | Write the test before the repair. Each bug gets a test, so that it cannot come back unseen. | All tests pass. Is the program free of bugs? | No. Tests show that the tested cases work. They say nothing about cases nobody thought of.
+Working with AI tools | Let an AI tool write a draft. Read each line, delete what you cannot explain, run the tests, and check every library name and every claim. | Who is responsible if the code harms someone? | The people who chose to use it. "The tool wrote it" is not an answer.
+Judge a model fairly | Take a rare event, 1 in 100. A model that always says "no" is 99% right. Look at how many real cases it finds and how many alarms are false. | Which two numbers would you ask for besides accuracy? | How many of the real cases it finds, and how many of its alarms are true.
+Privacy and fairness | Before you collect anything, list what you really need, how long you keep it and who can see it. Test your tool on people unlike yourself. | Is a data set without names always private? | No. A birth date, a post code and a gender together can point to one person.

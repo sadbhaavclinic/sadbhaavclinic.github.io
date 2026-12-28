@@ -1,0 +1,130 @@
+@slug sanatan-rama
+@parent sanatan-ramayana#rama
+@title Rama: His Life, Qualities and Hard Choices
+@desc Who Rama is as son, brother, friend, husband and king, the questions people ask about him, and what we can learn today.
+@name Rama || राम || રામ
+@sub The one who kept his word || जिन्होंने वचन निभाया || જેમણે વચન પાળ્યું
+@lead Rama is loved as a god and studied as a human being. In Valmiki he often calls himself simply the son of Dasharatha. That is why his life can be a mirror: he feels grief, anger and doubt, and still asks each time what is right. || राम को भगवान मानकर पूजा जाता है और मनुष्य मानकर समझा जाता है। वाल्मीकि में वे अक्सर स्वयं को केवल दशरथ का पुत्र कहते हैं। इसीलिए उनका जीवन दर्पण बन सकता है: वे शोक, क्रोध और दुविधा अनुभव करते हैं, फिर भी हर बार पूछते हैं कि उचित क्या है। || રામને ભગવાન માનીને પૂજાય છે અને મનુષ્ય માનીને સમજાય છે. વાલ્મીકિમાં તે ઘણી વાર પોતાને ફક્ત દશરથના પુત્ર કહે છે. તેથી જ તેમનું જીવન અરીસો બની શકે છે: તે શોક, ક્રોધ અને દ્વિધા અનુભવે છે, છતાં દર વખતે પૂછે છે કે યોગ્ય શું છે.
+@fact Parents || माता-पिता || માતા-પિતા :: Dasharatha and Kausalya of Ayodhya || अयोध्या के दशरथ और कौसल्या || અયોધ્યાના દશરથ અને કૌસલ્યા
+@fact Known as || प्रसिद्ध नाम || પ્રસિદ્ધ નામ :: Maryada Purushottama, the one who lives within what is right || मर्यादा पुरुषोत्तम, जो मर्यादा में जीते हैं || મર્યાદા પુરુષોત્તમ, જે મર્યાદામાં જીવે છે
+@fact Tradition || परंपरा || પરંપરા :: Seventh avatar of Vishnu in the usual list of ten || दशावतार की प्रचलित सूची में विष्णु के सातवें अवतार || દશાવતારની પ્રચલિત યાદીમાં વિષ્ણુના સાતમા અવતાર
+@fact Festivals || पर्व || તહેવારો :: Rama Navami, Dussehra, Diwali || राम नवमी, दशहरा, दीपावली || રામ નવમી, દશેરા, દિવાળી
+# In five relationships || पाँच संबंधों में || પાંચ સંબંધોમાં
+* As a son || पुत्र के रूप में || પુત્ર તરીકે
+- He gives up a throne so that his father's word stays true. He says that what a mother and father do for us can never be fully repaid (2.111.9). || पिता का वचन सत्य रहे, इसलिए वे सिंहासन छोड़ देते हैं। वे कहते हैं कि माता-पिता ने हमारे लिए जो किया उसे पूरी तरह चुकाया नहीं जा सकता (2.111.9)। || પિતાનું વચન સત્ય રહે, એટલે તે સિંહાસન છોડી દે છે. તે કહે છે કે માતા-પિતાએ આપણા માટે જે કર્યું તે પૂરેપૂરું ચૂકવી શકાતું નથી (2.111.9).
+* As a brother || भाई के रूप में || ભાઈ તરીકે
+- When Lakshmana falls in battle, Rama says victory means nothing without him. He never once suspects Bharata. || युद्ध में लक्ष्मण के गिरने पर राम कहते हैं कि उनके बिना विजय का कोई अर्थ नहीं। वे भरत पर एक बार भी संदेह नहीं करते। || યુદ્ધમાં લક્ષ્મણ પડે છે ત્યારે રામ કહે છે કે તેમના વિના વિજયનો કોઈ અર્થ નથી. તે ભરત પર એક વાર પણ શંકા કરતા નથી.
+* As a friend || मित्र के रूप में || મિત્ર તરીકે
+- His friends are a boatman chief, a forest king, a vulture and the brother of his enemy. He embraces Guha as an equal. || उनके मित्र हैं निषादराज, वनराज, एक गिद्ध और शत्रु का भाई। वे गुह को बराबरी से गले लगाते हैं। || તેમના મિત્રો છે નિષાદરાજ, વનના રાજા, એક ગીધ અને શત્રુનો ભાઈ. તે ગુહને બરાબરીથી ભેટે છે.
+* As a husband || पति के रूप में || પતિ તરીકે
+- He crosses an ocean for Sita and never marries again. He also hurts her deeply, twice, for the sake of what people say. || वे सीता के लिए समुद्र पार करते हैं और फिर कभी विवाह नहीं करते। लोक-चर्चा के कारण वे उन्हें दो बार गहरा दुःख भी देते हैं। || તે સીતા માટે સમુદ્ર પાર કરે છે અને ફરી કદી લગ્ન કરતા નથી. લોક-ચર્ચાને કારણે તે તેમને બે વાર ઊંડું દુઃખ પણ આપે છે.
+* As a king || राजा के रूप में || રાજા તરીકે
+- Rama-rajya became the Indian word for a just state, where the weak need not be afraid. || राम-राज्य न्यायपूर्ण शासन का भारतीय नाम बन गया, जहाँ दुर्बल को भय नहीं। || રામ-રાજ્ય ન્યાયપૂર્ણ શાસનનું ભારતીય નામ બન્યું, જ્યાં નબળાને ભય નથી.
+# What others said of him || दूसरों ने क्या कहा || બીજાઓએ શું કહ્યું
+% रामो विग्रहवान् धर्मः साधुः सत्यपराक्रमः (3.37.13)
+: Rama is dharma in human form, good, and truthful in his valour. || राम देहधारी धर्म हैं, साधु और सत्य-पराक्रमी। || રામ દેહધારી ધર્મ છે, સાધુ અને સત્ય-પરાક્રમી.
+= Maricha says this to Ravana, trying to save them both. || यह मारीच रावण से कहता है, दोनों को बचाने के प्रयास में। || આ મારીચ રાવણને કહે છે, બંનેને બચાવવાના પ્રયત્નમાં.
+= Valmiki also praises small habits: he spoke first and gently, did not brood over a hundred wrongs, and remembered a single kindness. || वाल्मीकि छोटी आदतों की भी प्रशंसा करते हैं: वे पहले और कोमलता से बोलते, सौ अपकार मन में नहीं रखते, और एक उपकार भी याद रखते। || વાલ્મીકિ નાની ટેવોની પણ પ્રશંસા કરે છે: તે પહેલાં અને કોમળતાથી બોલતા, સો અપકાર મનમાં ન રાખતા, અને એક ઉપકાર પણ યાદ રાખતા.
+# The hard questions || कठिन प्रश्न || કઠિન પ્રશ્નો
+? Why did he shoot Vali from hiding? || उन्होंने वाली को छिपकर क्यों मारा? || તેમણે વાલીને છુપાઈને કેમ માર્યો?
+! He said he was punishing a crime, not fighting a duel. Many accept this. Many do not. || उन्होंने कहा कि यह अपराध का दंड था, द्वंद्व नहीं। अनेक इसे मानते हैं, अनेक नहीं। || તેમણે કહ્યું કે આ અપરાધનો દંડ હતો, દ્વંદ્વ નહીં. ઘણા તે માને છે, ઘણા નહીં.
+? Why did he send Sita away? || उन्होंने सीता को क्यों भेज दिया? || તેમણે સીતાને કેમ મોકલી દીધાં?
+! As king he placed the trust of the people above his own heart. Great poets such as Bhavabhuti wrote of him weeping for it. Loving Rama does not require us to say it did not hurt. || राजा के रूप में उन्होंने प्रजा के विश्वास को अपने हृदय से ऊपर रखा। भवभूति जैसे महाकवियों ने इसके लिए उनके विलाप को लिखा है। राम से प्रेम करने के लिए यह कहना आवश्यक नहीं कि इससे पीड़ा नहीं हुई। || રાજા તરીકે તેમણે પ્રજાના વિશ્વાસને પોતાના હૃદયથી ઉપર રાખ્યો. ભવભૂતિ જેવા મહાકવિઓએ તે માટે તેમના વિલાપને લખ્યો છે. રામને પ્રેમ કરવા એ કહેવું જરૂરી નથી કે તેનાથી પીડા ન થઈ.
+? God or man? || भगवान या मनुष्य? || ભગવાન કે મનુષ્ય?
+! For a devotee he is Vishnu who chose to live our life. For a student of poetry he is the ideal hero. For Kabir and many saints, Ram is also a name for the formless One. || भक्त के लिए वे विष्णु हैं जिन्होंने हमारा जीवन जीना चुना। काव्य के विद्यार्थी के लिए आदर्श नायक। कबीर और अनेक संतों के लिए राम निराकार का भी नाम है। || ભક્ત માટે તે વિષ્ણુ છે જેમણે આપણું જીવન જીવવાનું પસંદ કર્યું. કાવ્યના વિદ્યાર્થી માટે આદર્શ નાયક. કબીર અને ઘણા સંતો માટે રામ નિરાકારનું પણ નામ છે.
+#life
+. Speak first, and speak gently. || पहले बोलें, और कोमल बोलें। || પહેલાં બોલો, અને કોમળ બોલો.
+. Before a difficult decision ask: what have I promised, and to whom? || कठिन निर्णय से पहले पूछें: मैंने क्या वचन दिया है, और किसे? || કઠિન નિર્ણય પહેલાં પૂછો: મેં શું વચન આપ્યું છે, અને કોને?
+. Keep your face calm when news is bad. The people around you are watching. || समाचार बुरा हो तो मुख शांत रखें। आसपास के लोग आपको देख रहे हैं। || સમાચાર ખરાબ હોય ત્યારે ચહેરો શાંત રાખો. આસપાસના લોકો તમને જુએ છે.
+@link sanatan-ayodhya-kanda
+@link sanatan-yuddha-kanda
+@src INFLIBNET: Rama as dharma in Valmiki | https://ebooks.inflibnet.ac.in/icp05/?p=88
+@src Wikipedia: Ramayana | https://en.wikipedia.org/wiki/Ramayana
+@slug sanatan-sita
+@parent sanatan-ramayana#sita
+@title Sita: Her Life, Courage and Voice
+@desc Sita beyond the picture of a silent wife: what she says, refuses and chooses in Valmiki's Ramayana, told with respect.
+@name Sita || सीता || સીતા
+@sub Daughter of the Earth, and nobody's shadow || धरती की पुत्री, किसी की छाया नहीं || ધરતીની પુત્રી, કોઈની છાયા નહીં
+@lead Sita is often painted with lowered eyes. Read Valmiki and you meet someone else: a woman who argues, refuses, warns, forgives and decides. Valmiki himself says that the whole poem is the great story of Sita. || सीता को अक्सर झुकी आँखों के साथ चित्रित किया जाता है। वाल्मीकि पढ़ें तो किसी और से भेंट होती है: एक स्त्री जो तर्क करती है, मना करती है, चेताती है, क्षमा करती है और निर्णय लेती है। स्वयं वाल्मीकि कहते हैं कि यह पूरा काव्य सीता का महान चरित है। || સીતાને ઘણી વાર ઝૂકેલી આંખો સાથે ચીતરાય છે. વાલ્મીકિ વાંચો તો કોઈ બીજાને મળો છો: એક સ્ત્રી જે દલીલ કરે છે, ના પાડે છે, ચેતવે છે, ક્ષમા કરે છે અને નિર્ણય લે છે. વાલ્મીકિ પોતે કહે છે કે આ આખું કાવ્ય સીતાનું મહાન ચરિત છે.
+@fact Birth || जन्म || જન્મ :: Found in a furrow by King Janaka of Mithila || मिथिला के राजा जनक को हल की रेखा में मिलीं || મિથિલાના રાજા જનકને હળની રેખામાં મળ્યાં
+@fact Other names || अन्य नाम || અન્ય નામ :: Janaki, Vaidehi, Maithili, Bhumija || जानकी, वैदेही, मैथिली, भूमिजा || જાનકી, વૈદેહી, મૈથિલી, ભૂમિજા
+@fact Name means || नाम का अर्थ || નામનો અર્થ :: Furrow || हल से बनी रेखा || હળથી બનેલી રેખા
+@fact Tradition || परंपरा || પરંપરા :: Lakshmi, born on earth with Rama || राम के साथ पृथ्वी पर जन्मी लक्ष्मी || રામ સાથે પૃથ્વી પર જન્મેલાં લક્ષ્મી
+# Five times Sita speaks || पाँच बार सीता बोलती हैं || પાંચ વાર સીતા બોલે છે
+* "I will go ahead of you" || "मैं आपके आगे चलूँगी" || "હું તમારી આગળ ચાલીશ"
+- Told to stay in the palace, she answers that the forest with him is better than a palace without him. When he keeps refusing, she loses her temper. He gives in. || महल में रहने को कहे जाने पर वे कहती हैं कि उनके साथ वन, उनके बिना महल से अच्छा है। वे मना करते रहते हैं तो वे क्रोधित होती हैं। राम मान जाते हैं। || મહેલમાં રહેવાનું કહેવાતાં તે કહે છે કે તેમની સાથે વન, તેમના વિના મહેલથી સારું છે. તે ના પાડતા રહે છે તો તે ક્રોધિત થાય છે. રામ માની જાય છે.
+* "Why carry weapons here?" || "यहाँ शस्त्र क्यों?" || "અહીં શસ્ત્ર કેમ?"
+- She warns Rama against violence toward those who have not harmed him, and tells an old story of an ascetic who was changed by a sword left in his keeping. She adds that she speaks from love, not to teach. || वे राम को उन पर हिंसा से सावधान करती हैं जिन्होंने उनका बुरा नहीं किया, और उस तपस्वी की पुरानी कथा कहती हैं जिसे पास रखी तलवार ने बदल दिया। वे जोड़ती हैं कि यह प्रेम से कह रही हैं, सिखाने के लिए नहीं। || તે રામને એવા લોકો પર હિંસાથી સાવધ કરે છે જેમણે તેમનું ખરાબ કર્યું નથી, અને એ તપસ્વીની જૂની કથા કહે છે જેને પાસે રાખેલી તલવારે બદલી નાખ્યો. તે ઉમેરે છે કે આ પ્રેમથી કહે છે, શીખવવા નહીં.
+* To Ravana, across a blade of grass || तिनके की ओट से, रावण से || તણખલાની આડે, રાવણને
+- Alone and a prisoner, she places a blade of grass between them and tells him to go and make peace while he can. || अकेली और बंदी होकर भी वे बीच में एक तिनका रखती हैं और उससे कहती हैं कि समय रहते संधि कर ले। || એકલાં અને કેદમાં હોવા છતાં તે વચ્ચે એક તણખલું મૂકે છે અને તેને કહે છે કે સમય રહેતાં સંધિ કરી લે.
+* To Hanuman || हनुमान से || હનુમાનને
+- He offers to carry her home on his back. She thanks him and refuses. Rama must come himself, and the wrong must be answered openly. || वे उन्हें पीठ पर ले जाने को कहते हैं। वे धन्यवाद देकर मना करती हैं। राम स्वयं आएँ और अन्याय का उत्तर खुले में दिया जाए। || તે તેમને પીઠ પર લઈ જવા કહે છે. તે આભાર માનીને ના પાડે છે. રામ પોતે આવે અને અન્યાયનો જવાબ ખુલ્લેઆમ અપાય.
+* About the women who tormented her || उन्हें सताने वाली स्त्रियों के बारे में || તેમને સતાવનારી સ્ત્રીઓ વિશે
+- After the war Hanuman wants to punish her guards. She stops him. They were only obeying orders, she says; a noble person shows compassion, for there is no one who never does wrong. || युद्ध के बाद हनुमान पहरेदार राक्षसियों को दंड देना चाहते हैं। वे रोकती हैं। वे तो आज्ञा मान रही थीं; श्रेष्ठ व्यक्ति दया करता है, क्योंकि ऐसा कोई नहीं जिससे कभी भूल न हुई हो। || યુદ્ધ પછી હનુમાન પહેરેદાર રાક્ષસીઓને દંડ આપવા માગે છે. તે રોકે છે. એ તો આજ્ઞા પાળતી હતી; શ્રેષ્ઠ વ્યક્તિ દયા કરે છે, કારણ કે એવું કોઈ નથી જેનાથી કદી ભૂલ ન થઈ હોય.
++ She forgave her jailers. It is among the greatest acts of forgiveness in our literature. || उन्होंने अपने पहरेदारों को क्षमा किया। यह हमारे साहित्य की सबसे बड़ी क्षमाओं में से है। || તેમણે પોતાનાં પહેરેદારોને ક્ષમા કરી. આ આપણા સાહિત્યની સૌથી મોટી ક્ષમાઓમાંની એક છે.
+# The last answer || अंतिम उत्तर || અંતિમ જવાબ
+= Twice she is asked to prove herself. The first time she walks into fire. The second time she does not try to convince anyone. She calls on her mother, the Earth, and goes home. Some see perfect devotion here, some a quiet refusal. Both are readings of the same few verses. || दो बार उनसे प्रमाण माँगा जाता है। पहली बार वे अग्नि में प्रवेश करती हैं। दूसरी बार वे किसी को मनाने का प्रयास नहीं करतीं। वे माता पृथ्वी को पुकारती हैं और घर चली जाती हैं। कुछ इसमें पूर्ण निष्ठा देखते हैं, कुछ एक शांत अस्वीकार। दोनों उन्हीं कुछ श्लोकों के अर्थ हैं। || બે વાર તેમની પાસે પ્રમાણ માગવામાં આવે છે. પહેલી વાર તે અગ્નિમાં પ્રવેશે છે. બીજી વાર તે કોઈને મનાવવાનો પ્રયત્ન કરતાં નથી. તે માતા પૃથ્વીને પોકારે છે અને ઘેર ચાલ્યાં જાય છે. કેટલાક આમાં પૂર્ણ નિષ્ઠા જુએ છે, કેટલાક એક શાંત અસ્વીકાર. બંને એ જ થોડા શ્લોકોના અર્થ છે.
+# Mother of two || दो पुत्रों की माता || બે પુત્રોની માતા
+= She raised Lava and Kusha in an ashram, without bitterness against their father. When they stood before the king, they were learned, fearless and polite. That was her work. || उन्होंने लव और कुश को आश्रम में पाला, पिता के प्रति कटुता के बिना। राजा के सामने खड़े वे बालक विद्वान, निर्भय और विनम्र थे। यह उनका कार्य था। || તેમણે લવ અને કુશને આશ્રમમાં ઉછેર્યા, પિતા પ્રત્યે કડવાશ વિના. રાજા સામે ઊભેલા એ બાળકો વિદ્વાન, નિર્ભય અને વિનમ્ર હતા. આ તેમનું કાર્ય હતું.
+#life
+. You can disagree with someone you love, and still say it with love. || जिनसे प्रेम है उनसे असहमत हो सकते हैं, और प्रेम से कह भी सकते हैं। || જેમને પ્રેમ કરો તેમનાથી અસહમત થઈ શકો, અને પ્રેમથી કહી પણ શકો.
+. Patience is not weakness. Sita's patience had a clear "no" inside it. || धैर्य दुर्बलता नहीं है। सीता के धैर्य के भीतर एक स्पष्ट "नहीं" था। || ધીરજ નબળાઈ નથી. સીતાની ધીરજની અંદર એક સ્પષ્ટ "ના" હતી.
+. Do not teach girls only to endure. Teach them all five of Sita's answers. || बेटियों को केवल सहना न सिखाएँ। उन्हें सीता के पाँचों उत्तर सिखाएँ। || દીકરીઓને ફક્ત સહન કરવાનું ન શીખવો. તેમને સીતાના પાંચેય જવાબ શીખવો.
+@link sanatan-sundara-kanda
+@link sanatan-uttara-kanda
+@src Valmiki Ramayana, text and translation, IIT Kanpur | https://valmiki.iitk.ac.in/about
+@slug sanatan-lakshmana
+@parent sanatan-ramayana#lakshmana
+@title Lakshmana: The Brother Who Went Along
+@desc Lakshmana's service, temper and loyalty, the quiet sacrifice of Urmila, and what a brother or sister can mean in a life.
+@name Lakshmana || लक्ष्मण || લક્ષ્મણ
+@sub Nobody sent him to the forest. He went. || उन्हें किसी ने वन नहीं भेजा। वे गए। || તેમને કોઈએ વન નહોતા મોકલ્યા. તે ગયા.
+@lead The boons were about Rama and Bharata. Lakshmana's name was in neither of them. He went into fourteen years of exile because he could not imagine living apart from his brother. || वर राम और भरत के बारे में थे। लक्ष्मण का नाम किसी में नहीं था। वे चौदह वर्ष के वनवास में इसलिए गए कि भाई से अलग जीवन की कल्पना नहीं कर सकते थे। || વરદાન રામ અને ભરત વિશે હતાં. લક્ષ્મણનું નામ કોઈમાં ન હતું. તે ચૌદ વર્ષના વનવાસમાં એટલે ગયા કે ભાઈથી અલગ જીવનની કલ્પના કરી શકતા ન હતા.
+@fact Mother || माता || માતા :: Sumitra; twin of Shatrughna || सुमित्रा; शत्रुघ्न के जुड़वाँ || સુમિત્રા; શત્રુઘ્નના જોડિયા
+@fact Wife || पत्नी || પત્ની :: Urmila || ऊर्मिला || ઊર્મિલા
+@fact Tradition || परंपरा || પરંપરા :: Shesha, on whom Vishnu rests || शेष, जिन पर विष्णु विश्राम करते हैं || શેષ, જેમના પર વિષ્ણુ વિશ્રામ કરે છે
+@fact Other names || अन्य नाम || અન્ય નામ :: Lakhan, Laxman, Saumitra || लखन, लछमन, सौमित्र || લખન, લછમન, સૌમિત્ર
+# Fire and shade || अग्नि और छाया || અગ્નિ અને છાયા
+= Lakshmana is quick to anger. He wants to seize the throne by force, he wants to fight Bharata, he storms the gate of Kishkindha. Rama's calm holds him back each time. Yet when Rama himself breaks down and wants to destroy the worlds, it is Lakshmana who reasons with him. Each is strong where the other is weak. || लक्ष्मण को शीघ्र क्रोध आता है। वे बल से राज्य लेना चाहते हैं, भरत से लड़ना चाहते हैं, किष्किंधा के द्वार पर गरजते हैं। हर बार राम की शांति उन्हें रोकती है। पर जब राम स्वयं टूटकर लोकों का नाश करना चाहते हैं, तब लक्ष्मण ही उन्हें समझाते हैं। जहाँ एक दुर्बल है वहाँ दूसरा बलवान। || લક્ષ્મણને ઝડપથી ક્રોધ આવે છે. તે બળથી રાજ્ય લેવા માગે છે, ભરત સાથે લડવા માગે છે, કિષ્કિંધાના દ્વારે ગર્જે છે. દર વખતે રામની શાંતિ તેમને રોકે છે. પણ જ્યારે રામ પોતે તૂટીને લોકોનો નાશ કરવા માગે છે, ત્યારે લક્ષ્મણ જ તેમને સમજાવે છે. જ્યાં એક નબળો છે ત્યાં બીજો બળવાન.
++ A good brother is not one who always agrees. He is one who does not leave. || अच्छा भाई वह नहीं जो सदा सहमत हो। वह है जो साथ न छोड़े। || સારો ભાઈ એ નથી જે હંમેશાં સહમત હોય. એ છે જે સાથ ન છોડે.
+# His work in the forest || वन में उनका काम || વનમાં તેમનું કામ
+. He builds each hut, brings water and firewood, and walks behind to guard. || वे हर कुटी बनाते हैं, जल और लकड़ी लाते हैं, और पीछे चलकर रक्षा करते हैं। || તે દરેક કુટી બનાવે છે, પાણી અને લાકડાં લાવે છે, અને પાછળ ચાલીને રક્ષણ કરે છે.
+. When Rama praises the hut at Panchavati, he embraces him and says that with such a brother their father is not dead. || पंचवटी की कुटी देखकर राम उन्हें गले लगाते हैं और कहते हैं कि ऐसा भाई हो तो पिता गए नहीं। || પંચવટીની કુટી જોઈને રામ તેમને ભેટે છે અને કહે છે કે આવો ભાઈ હોય તો પિતા ગયા નથી.
+. In the war he defeats Indrajit, the most dangerous fighter of Lanka. || युद्ध में वे लंका के सबसे भयंकर योद्धा इंद्रजित को हराते हैं। || યુદ્ધમાં તે લંકાના સૌથી ભયંકર યોદ્ધા ઇન્દ્રજિતને હરાવે છે.
+# The two hardest orders || दो सबसे कठिन आज्ञाएँ || બે સૌથી કઠિન આજ્ઞાઓ
+= Sita, in fear, orders him to leave her and go to Rama. He goes, and she is taken. Years later Rama orders him to leave Sita by the Ganga. He obeys, and weeps like a child. Near the end, to save Ayodhya from a sage's curse he enters a room that no one was allowed to enter, knowing the penalty, and walks to the Sarayu to give up his life. || भय में सीता उन्हें छोड़कर राम के पास जाने को कहती हैं। वे जाते हैं और उनका हरण हो जाता है। वर्षों बाद राम आज्ञा देते हैं कि सीता को गंगा तट पर छोड़ आएँ। वे मानते हैं और बालक की तरह रोते हैं। अंत के निकट, अयोध्या को ऋषि के शाप से बचाने के लिए वे उस कक्ष में जाते हैं जिसमें किसी को जाने की अनुमति नहीं थी, दंड जानते हुए, और सरयू जाकर प्राण त्यागते हैं। || ભયમાં સીતા તેમને છોડીને રામ પાસે જવા કહે છે. તે જાય છે અને તેમનું હરણ થાય છે. વર્ષો પછી રામ આજ્ઞા આપે છે કે સીતાને ગંગાકિનારે મૂકી આવે. તે માને છે અને બાળકની જેમ રડે છે. અંતની નજીક, અયોધ્યાને ઋષિના શાપથી બચાવવા તે એ ઓરડામાં જાય છે જેમાં કોઈને જવાની છૂટ ન હતી, દંડ જાણીને, અને સરયૂ જઈને પ્રાણ ત્યજે છે.
+# Urmila || ऊर्मिला || ઊર્મિલા
+= His wife stayed in Ayodhya. Valmiki says almost nothing about her fourteen years. Later poets noticed the silence. In folk tellings she takes his share of sleep so that he can keep watch, and in 1931 Maithili Sharan Gupt gave her a voice in his Hindi epic Saket. || उनकी पत्नी अयोध्या में रहीं। वाल्मीकि उनके चौदह वर्षों के बारे में लगभग कुछ नहीं कहते। बाद के कवियों ने इस मौन को देखा। लोककथाओं में वे उनके हिस्से की नींद ले लेती हैं ताकि वे पहरा दे सकें, और 1931 में मैथिलीशरण गुप्त ने हिंदी महाकाव्य साकेत में उन्हें वाणी दी। || તેમનાં પત્ની અયોધ્યામાં રહ્યાં. વાલ્મીકિ તેમનાં ચૌદ વર્ષ વિશે લગભગ કંઈ કહેતા નથી. પછીના કવિઓએ આ મૌન જોયું. લોકકથાઓમાં તે તેમના ભાગની ઊંઘ લઈ લે છે જેથી તે પહેરો ભરી શકે, અને 1931 માં મૈથિલીશરણ ગુપ્તે હિન્દી મહાકાવ્ય સાકેતમાં તેમને વાણી આપી.
+#life
+. Thank the person who does the unseen work in your home. || घर में जो अनदेखा काम करते हैं उन्हें धन्यवाद दें। || ઘરમાં જે અદૃશ્ય કામ કરે છે તેમનો આભાર માનો.
+. When you support someone, look also at who is left waiting for you, like Urmila. || किसी का साथ देते समय यह भी देखें कि ऊर्मिला की तरह आपकी प्रतीक्षा में कौन है। || કોઈને સાથ આપતી વખતે એ પણ જુઓ કે ઊર્મિલાની જેમ તમારી રાહ કોણ જુએ છે.
+. If you are quick to anger, keep a calm person near, and listen to them. || शीघ्र क्रोध आता हो तो किसी शांत व्यक्ति को पास रखें और उसकी सुनें। || ઝડપથી ક્રોધ આવતો હોય તો કોઈ શાંત વ્યક્તિને પાસે રાખો અને તેનું સાંભળો.
+@link sanatan-aranya-kanda
+@src Valmiki Ramayana, text and translation, IIT Kanpur | https://valmiki.iitk.ac.in/about
+@slug sanatan-bharata
+@parent sanatan-ramayana#bharata
+@title Bharata: The King Who Would Not Sit on the Throne
+@desc Bharata was given a kingdom he never asked for. How he answered, why Rama trusted him, and what he teaches about duty.
+@name Bharata || भरत || ભરત
+@sub Fourteen years beside an empty throne || खाली सिंहासन के पास चौदह वर्ष || ખાલી સિંહાસન પાસે ચૌદ વર્ષ
+@lead Everyone in Ayodhya had a reason to suspect Bharata. The plot was made in his name and for his gain. He had to prove his innocence, not with words, but with how he lived every day for fourteen years. || अयोध्या में सबके पास भरत पर संदेह करने का कारण था। षड्यंत्र उनके नाम पर और उनके लाभ के लिए था। उन्हें अपनी निर्दोषता शब्दों से नहीं, चौदह वर्ष के प्रतिदिन के जीवन से सिद्ध करनी थी। || અયોધ્યામાં સૌ પાસે ભરત પર શંકા કરવાનું કારણ હતું. કાવતરું તેમના નામે અને તેમના લાભ માટે હતું. તેમણે પોતાની નિર્દોષતા શબ્દોથી નહીં, ચૌદ વર્ષના રોજના જીવનથી સાબિત કરવાની હતી.
+@fact Mother || माता || માતા :: Kaikeyi of Kekaya || केकय की कैकेयी || કેકયનાં કૈકેયી
+@fact Wife || पत्नी || પત્ની :: Mandavi || माण्डवी || માંડવી
+@fact Lived at || निवास || નિવાસ :: Nandigrama, outside Ayodhya || नंदिग्राम, अयोध्या के बाहर || નંદિગ્રામ, અયોધ્યાની બહાર
+@fact Remembered for || स्मरणीय || સ્મરણીય :: Rama's sandals on the throne || सिंहासन पर राम की पादुकाएँ || સિંહાસન પર રામની પાદુકા
+# The return || वापसी || પાછા ફરવું
+= He comes home after a bad dream. The streets are silent. He asks his mother where his father is, and she tells him gladly what she has won for him. He tells her she has destroyed him. Then he goes to Kausalya. At first she speaks bitterly to him. He swears oath after oath that he knew nothing, until she takes him in her lap and they weep together. || एक बुरे स्वप्न के बाद वे घर लौटते हैं। गलियाँ मौन हैं। वे माता से पूछते हैं कि पिता कहाँ हैं, और वे प्रसन्नता से बताती हैं कि उनके लिए क्या जीता है। वे कहते हैं कि आपने मुझे नष्ट कर दिया। फिर वे कौसल्या के पास जाते हैं। पहले वे कड़वा बोलती हैं। वे शपथ पर शपथ लेते हैं कि कुछ नहीं जानते थे, जब तक वे उन्हें गोद में लेकर साथ नहीं रो पड़तीं। || એક ખરાબ સપના પછી તે ઘેર આવે છે. શેરીઓ મૌન છે. તે માતાને પૂછે છે કે પિતા ક્યાં છે, અને તે ખુશીથી કહે છે કે તેમના માટે શું જીત્યું છે. તે કહે છે કે તમે મને નષ્ટ કર્યો. પછી તે કૌસલ્યા પાસે જાય છે. પહેલાં તે કડવું બોલે છે. તે સોગંદ પર સોગંદ લે છે કે કંઈ જાણતા ન હતા, જ્યાં સુધી તે તેમને ખોળામાં લઈને સાથે રડી ન પડે.
+# Suspected on every road || हर मार्ग पर संदेह || દરેક રસ્તે શંકા
+= On the way to Rama, Guha is ready to fight him, Bharadvaja questions him, and Lakshmana reaches for his bow. Bharata is not offended by any of them. He understands why they ask. He asks Guha to show him the grass on which Rama and Sita slept, and from that day he too sleeps on the ground. || राम के पास जाते हुए गुह उनसे युद्ध को तैयार हैं, भरद्वाज प्रश्न करते हैं, और लक्ष्मण धनुष उठाते हैं। भरत किसी से अप्रसन्न नहीं होते। वे समझते हैं कि सब क्यों पूछ रहे हैं। वे गुह से वह घास देखने को कहते हैं जिस पर राम और सीता सोए थे, और उस दिन से वे भी भूमि पर सोते हैं। || રામ પાસે જતાં ગુહ તેમની સાથે યુદ્ધ માટે તૈયાર છે, ભરદ્વાજ પ્રશ્ન કરે છે, અને લક્ષ્મણ ધનુષ ઊંચકે છે. ભરત કોઈથી નારાજ થતા નથી. તે સમજે છે કે સૌ કેમ પૂછે છે. તે ગુહને એ ઘાસ બતાવવા કહે છે જેના પર રામ અને સીતા સૂતાં હતાં, અને એ દિવસથી તે પણ ભૂમિ પર સૂએ છે.
+# The sandals || पादुकाएँ || પાદુકા
+= When Rama will not return, Bharata does not go home with a crown. He says: then rule through me. He lives in bark cloth at Nandigrama, brings each matter of state before the sandals, and makes the treasury and the army grow. If you are one day late, he tells Rama, I will enter the fire. On the last day Hanuman arrives in time with the news. || राम नहीं लौटते तो भरत मुकुट लेकर घर नहीं जाते। वे कहते हैं: तो मेरे माध्यम से आप राज्य कीजिए। वे नंदिग्राम में वल्कल पहनकर रहते हैं, राज्य का हर विषय पादुकाओं के सामने रखते हैं, और कोष तथा सेना को बढ़ाते हैं। वे राम से कहते हैं कि एक दिन की भी देर हुई तो अग्नि में प्रवेश करूँगा। अंतिम दिन हनुमान समय पर समाचार लेकर पहुँचते हैं। || રામ પાછા આવતા નથી તો ભરત મુગટ લઈને ઘેર જતા નથી. તે કહે છે: તો મારા દ્વારા તમે રાજ્ય કરો. તે નંદિગ્રામમાં વલ્કલ પહેરીને રહે છે, રાજ્યનો દરેક વિષય પાદુકા સામે મૂકે છે, અને ખજાનો તથા સેના વધારે છે. તે રામને કહે છે કે એક દિવસ પણ મોડું થયું તો અગ્નિમાં પ્રવેશ કરીશ. છેલ્લા દિવસે હનુમાન સમયસર સમાચાર લઈને પહોંચે છે.
++ He handed back more than he was given, and asked for nothing. || उन्हें जितना मिला था उससे अधिक लौटाया, और कुछ नहीं माँगा। || તેમને જેટલું મળ્યું હતું તેનાથી વધુ પાછું આપ્યું, અને કંઈ ન માગ્યું.
+# Why Tulsidas loved him || तुलसीदास को वे क्यों प्रिय थे || તુલસીદાસને તે કેમ વહાલા હતા
+= The Ayodhya Kand of the Ramcharitmanas turns largely into Bharata's book. For Tulsidas he is the picture of devotion: he wants not the kingdom of Rama, but Rama. It is worth reading when a family is divided over property. || रामचरितमानस का अयोध्याकांड बड़े भाग में भरत का ही कांड बन जाता है। तुलसीदास के लिए वे भक्ति का चित्र हैं: उन्हें राम का राज्य नहीं, राम चाहिए। परिवार में संपत्ति का विवाद हो, तो यह भाग पढ़ने योग्य है। || રામચરિતમાનસનો અયોધ્યાકાંડ મોટા ભાગે ભરતનો જ કાંડ બની જાય છે. તુલસીદાસ માટે તે ભક્તિનું ચિત્ર છે: તેમને રામનું રાજ્ય નહીં, રામ જોઈએ છે. પરિવારમાં મિલકતનો વિવાદ હોય, તો આ ભાગ વાંચવા જેવો છે.
+#life
+. Property divides brothers. Read this chapter together before you go to a lawyer. || संपत्ति भाइयों को बाँटती है। वकील के पास जाने से पहले यह कथा साथ पढ़ें। || મિલકત ભાઈઓને વહેંચે છે. વકીલ પાસે જતાં પહેલાં આ કથા સાથે વાંચો.
+. If people doubt you wrongly, do not only argue. Let your days answer. || लोग गलत संदेह करें तो केवल तर्क न करें। अपने दिनों को उत्तर देने दें। || લોકો ખોટી શંકા કરે તો ફક્ત દલીલ ન કરો. તમારા દિવસોને જવાબ આપવા દો.
+. Whatever you manage for others, a trust, a shop, an office, keep the sandals in your mind. || दूसरों के लिए जो भी सँभालें, न्यास, दुकान, कार्यालय, मन में पादुकाएँ रखें। || બીજાઓ માટે જે પણ સંભાળો, ટ્રસ્ટ, દુકાન, કાર્યાલય, મનમાં પાદુકા રાખો.
+@link sanatan-ayodhya-kanda
+@src Valmiki Ramayana, text and translation, IIT Kanpur | https://valmiki.iitk.ac.in/about

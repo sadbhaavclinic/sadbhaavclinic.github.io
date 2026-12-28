@@ -1,0 +1,325 @@
+@slug yoga-pranayam
+@title Yoga and Pranayam at Home: Simple Routines by Age
+@desc Simple yoga and breathing routines for children, teenagers, adults and older people, with clear advice on what to leave out. English, Hindi and Gujarati.
+@name Yoga and Pranayam || योग और प्राणायाम || યોગ અને પ્રાણાયામ
+@sub Short, safe routines for every age at home || घर पर हर उम्र के लिए छोटे, सुरक्षित क्रम || ઘરે દરેક ઉંમર માટે ટૂંકા, સલામત ક્રમ
+@hero sn1 sn2 sn3 sn4 parvatasana bhujangasana parvatasana sn4 sn3 sn2 sn1
+@who adult
+= Ten quiet minutes on most days do more than one hard hour on a Sunday. Choose your age, tell the page about any health problem, and it will show what to leave out and what to change. || रविवार के एक कठिन घंटे से ज़्यादा काम आते हैं ज़्यादातर दिनों के दस शांत मिनट। अपनी उम्र चुनें, कोई तकलीफ़ हो तो बताएँ, और पेज दिखाएगा कि क्या छोड़ना है और क्या बदलना है। || રવિવારના એક અઘરા કલાક કરતાં મોટા ભાગના દિવસોની દસ શાંત મિનિટ વધુ કામ આવે છે. તમારી ઉંમર પસંદ કરો, કોઈ તકલીફ હોય તો જણાવો, અને પેજ બતાવશે કે શું છોડવું અને શું બદલવું.
+# ages | Choose your age || अपनी उम्र चुनें || તમારી ઉંમર પસંદ કરો
+WIDGET ages
+# breath | Breathing and Surya Namaskar || श्वास और सूर्य नमस्कार || શ્વાસ અને સૂર્ય નમસ્કાર
+WIDGET two
+# health | Do you have a health problem? || क्या कोई तकलीफ़ है? || કોઈ તકલીફ છે?
+= Tick what applies to you. Every pose in this section will then carry a note for you. The ticks stay only on this device, and only until you close the browser tab. || जो आप पर लागू हो, उस पर निशान लगाएँ। फिर इस भाग के हर आसन के साथ आपके लिए एक सूचना दिखेगी। निशान केवल इसी उपकरण में, और ब्राउज़र टैब बंद करने तक ही रहते हैं। || તમને લાગુ પડતું હોય તેના પર ટિક કરો. પછી આ વિભાગના દરેક આસન સાથે તમારા માટે એક સૂચના દેખાશે. ટિક ફક્ત આ ઉપકરણમાં, અને બ્રાઉઝર ટેબ બંધ કરો ત્યાં સુધી જ રહે છે.
+WIDGET health
+LINKS yoga-glaucoma-after-eye-surgery.html | Yoga and your eyes || योग और आपकी आँखें || યોગ અને તમારી આંખો | Glaucoma, after eye surgery, candle gazing and eye exercises || काला मोतिया, आँख के ऑपरेशन के बाद, त्राटक और आँखों के व्यायाम || ઝામર, આંખના ઓપરેશન પછી, ત્રાટક અને આંખની કસરત
+LINKS yoga-safety-health-problems.html | Yoga with a health problem || तकलीफ़ के साथ योग || તકલીફ સાથે યોગ | Pregnancy, blood pressure, heart, back, bones, knees and after surgery || गर्भावस्था, ब्लड प्रेशर, हृदय, कमर, हड्डियाँ, घुटने और ऑपरेशन के बाद || ગર્ભાવસ્થા, બ્લડ પ્રેશર, હૃદય, કમર, હાડકાં, ઘૂંટણ અને ઓપરેશન પછી
+# rules | Six rules for everyone || सबके लिए छह नियम || સૌ માટે છ નિયમ
+1 Practise on an empty or light stomach, two to three hours after a full meal. || खाली या हल्के पेट करें, पूरे भोजन के दो से तीन घंटे बाद। || ખાલી કે હળવા પેટે કરો, પૂરા ભોજનના બેથી ત્રણ કલાક પછી.
+1 Move slowly and keep breathing. Do not hold your breath in any pose. || धीरे हिलें और साँस लेते रहें। किसी आसन में साँस न रोकें। || ધીમે હલનચલન કરો અને શ્વાસ લેતા રહો. કોઈ આસનમાં શ્વાસ ન રોકો.
+1 A stretch is fine. Pain is not. || खिंचाव ठीक है। दर्द नहीं। || ખેંચાણ ચાલે. દુખાવો નહીં.
+1 Never compare yourself with a picture or with the person beside you. || चित्र से या पास वाले व्यक्ति से अपनी तुलना कभी न करें। || ચિત્ર સાથે કે બાજુવાળા સાથે તમારી સરખામણી કદી ન કરો.
+1 End every session by lying or sitting quietly for a few minutes. || हर बार अंत में कुछ मिनट शांत लेटें या बैठें। || દર વખતે અંતે થોડી મિનિટ શાંત સૂઓ કે બેસો.
+1 Learn headstand, shoulder stand, fast breathing and breath holding only from a trained teacher, if at all. || शीर्षासन, सर्वांगासन, तेज़ श्वास और साँस रोकना सीखना ही हो, तो केवल प्रशिक्षित शिक्षक से सीखें। || શીર્ષાસન, સર્વાંગાસન, ઝડપી શ્વાસ અને શ્વાસ રોકવો શીખવો જ હોય, તો ફક્ત તાલીમ પામેલા શિક્ષક પાસેથી શીખો.
+WIDGET stop
+# more | Yoga is more than poses || योग केवल आसन नहीं है || યોગ ફક્ત આસન નથી
+= In Patanjali's Yoga Sutras, asana and pranayama are two of eight limbs. The first two are about how we treat others and ourselves, such as not harming, truthfulness and contentment. || पतंजलि के योगसूत्र में आसन और प्राणायाम आठ अंगों में से दो हैं। पहले दो अंग इस बारे में हैं कि हम दूसरों से और अपने साथ कैसा व्यवहार करें, जैसे अहिंसा, सत्य और संतोष। || પતંજલિના યોગસૂત્રમાં આસન અને પ્રાણાયામ આઠ અંગોમાંના બે છે. પહેલાં બે અંગ આપણે બીજા સાથે અને પોતાની સાથે કેવું વર્તન કરીએ તેના વિશે છે, જેમ કે અહિંસા, સત્ય અને સંતોષ.
+LINKS sanatan-yoga-sutras.html | The Yoga Sutras || योगसूत्र || યોગસૂત્ર | Patanjali's text, chapter by chapter || पतंजलि का ग्रंथ, पाद के अनुसार || પતંજલિનો ગ્રંથ, પાદ પ્રમાણે
+LINKS sanatan-gita-chapter-6.html | Gita, chapter 6 || गीता, अध्याय 6 || ગીતા, અધ્યાય 6 | Krishna on meditation and a steady mind || ध्यान और स्थिर मन पर श्रीकृष्ण || ધ્યાન અને સ્થિર મન વિશે શ્રીકૃષ્ણ
+LINKS sanatan-four-yogas.html | The four yogas || चार योग || ચાર યોગ | Knowledge, devotion, action and meditation || ज्ञान, भक्ति, कर्म और ध्यान || જ્ઞાન, ભક્તિ, કર્મ અને ધ્યાન
+# truth | What yoga can and cannot do || योग क्या कर सकता है और क्या नहीं || યોગ શું કરી શકે અને શું નહીં
+= Regular yoga can help you move more easily, keep your balance and feel calmer. In people with high blood pressure, studies found a small to moderate fall in blood pressure over the first few months, but the quality of these studies was very low. || नियमित योग से शरीर आसानी से हिलता है, संतुलन बना रहता है और मन शांत होता है। हाई ब्लड प्रेशर वाले लोगों में अध्ययनों ने पहले कुछ महीनों में ब्लड प्रेशर में थोड़ी से मध्यम कमी देखी, पर इन अध्ययनों की गुणवत्ता बहुत कम थी। || નિયમિત યોગથી શરીર સહેલાઈથી હલે છે, સંતુલન જળવાય છે અને મન શાંત થાય છે. હાઈ બ્લડ પ્રેશરવાળા લોકોમાં અભ્યાસોએ પહેલા થોડા મહિનામાં બ્લડ પ્રેશરમાં થોડોથી મધ્યમ ઘટાડો જોયો, પણ આ અભ્યાસોની ગુણવત્તા ઘણી નીચી હતી.
+! Yoga does not cure diabetes, blood pressure, glaucoma or any other disease, and it does not remove glasses. Never stop a medicine or eye drops because you have started yoga. || योग से मधुमेह, ब्लड प्रेशर, काला मोतिया या कोई और रोग ठीक नहीं होता, और चश्मा भी नहीं उतरता। योग शुरू करने के कारण कोई दवा या आँख की बूँदें कभी बंद न करें। || યોગથી ડાયાબિટીસ, બ્લડ પ્રેશર, ઝામર કે બીજો કોઈ રોગ મટતો નથી, અને ચશ્માં પણ ઊતરતાં નથી. યોગ શરૂ કર્યો એટલે કોઈ દવા કે આંખનાં ટીપાં કદી બંધ ન કરો.
+SRC Relaxation and stress management for hypertension: systematic review and network meta-analysis. BMJ Med 2025. | https://doi.org/10.1136/bmjmed-2024-001098
+SRC Cramer H et al. Adverse events associated with yoga: systematic review of case reports. PLoS One 2013. | https://doi.org/10.1371/journal.pone.0075515
+SRC Common Yoga Protocol, Ministry of Ayush, Government of India. | https://www.mea.gov.in/images/pdf/common-yoga-protocol-english.pdf
+===
+@slug yoga-for-children
+@title Yoga for Children: A Ten-Minute Forest Story
+@desc A ten-minute yoga story for children of 5 to 12: tree, cat, snake, butterfly, lion and rabbit, with safety rules for parents. English, Hindi and Gujarati.
+@name Yoga for children || बच्चों के लिए योग || બાળકો માટે યોગ
+@age 5 to 12 years || 5 से 12 वर्ष || 5 થી 12 વર્ષ
+@sub A walk in the forest, in ten minutes || दस मिनट में जंगल की सैर || દસ મિનિટમાં જંગલની સફર
+@hero bhujangasana vrikshasana simhasana
+@who child
+= Read the story aloud and do each pose together. Let the child make the sounds. If it turns into a game, you are doing it right. || कहानी ज़ोर से पढ़ें और हर आसन साथ-साथ करें। आवाज़ें बच्चे को निकालने दें। यह खेल बन जाए, तो समझिए सही चल रहा है। || વાર્તા મોટેથી વાંચો અને દરેક આસન સાથે કરો. અવાજ બાળકને કાઢવા દો. આ રમત બની જાય, તો સમજો બરાબર ચાલે છે.
+# parents | For parents, before you start || माता-पिता के लिए, शुरू करने से पहले || માતા-પિતા માટે, શરૂ કરતા પહેલાં
+. Use a mat or a carpet that does not slip, with no furniture nearby. || न फिसलने वाली चटाई या क़ालीन लें, आसपास फ़र्नीचर न हो। || લપસે નહીં તેવી ચટાઈ કે ગાલીચો લો, આજુબાજુ ફર્નિચર ન હોય.
+. No headstands or shoulder stands at home. || घर पर शीर्षासन या सर्वांगासन नहीं। || ઘરે શીર્ષાસન કે સર્વાંગાસન નહીં.
+. No breath holding and no fast breathing for children. || बच्चों के लिए साँस रोकना या तेज़ साँस नहीं। || બાળકો માટે શ્વાસ રોકવો કે ઝડપી શ્વાસ નહીં.
+. Do not push a child deeper into a pose, and do not hold competitions. || बच्चे को आसन में और ज़ोर से न दबाएँ, और मुक़ाबला न कराएँ। || બાળકને આસનમાં વધુ દબાવો નહીં, અને હરીફાઈ ન કરાવો.
+. Ask your child's doctor first if there is asthma, epilepsy, a heart problem, a recent operation or any eye disease. || दमा, मिर्गी, हृदय की तकलीफ़, हाल का ऑपरेशन या आँख का रोग हो, तो पहले बच्चे के डॉक्टर से पूछें। || દમ, વાઈ, હૃદયની તકલીફ, તાજેતરનું ઓપરેશન કે આંખનો રોગ હોય, તો પહેલાં બાળકના ડૉક્ટરને પૂછો.
+# story | A walk in the forest || जंगल की सैर || જંગલની સફર
+WIDGET start
+STORY tadasana | We reach the forest. A tall palm tree reaches for the sun. || हम जंगल पहुँचे। एक ऊँचा ताड़ का पेड़ सूरज को छूना चाहता है। || આપણે જંગલમાં પહોંચ્યા. એક ઊંચું તાડનું ઝાડ સૂરજને અડવા માગે છે.
+STORY vrikshasana | Beside it stands a banyan. The wind blows, but it does not fall. || पास में एक बरगद खड़ा है। हवा चलती है, पर वह गिरता नहीं। || બાજુમાં એક વડ ઊભો છે. પવન વાય છે, પણ એ પડતો નથી.
+STORY marjari+bitila | A cat wakes up and stretches. A cow says hello. || एक बिल्ली जागकर अंगड़ाई लेती है। एक गाय नमस्ते करती है। || એક બિલાડી જાગીને આળસ મરડે છે. એક ગાય નમસ્તે કહે છે.
+STORY bhujangasana | A snake lifts its head from the grass. Ssss. || घास में से एक साँप सिर उठाता है। स्स्स्स। || ઘાસમાંથી એક સાપ માથું ઊંચકે છે. સ્સ્સ્સ.
+STORY bhadrasana | A butterfly sits on a flower and rests its wings. || एक तितली फूल पर बैठकर पंख सुस्ताती है। || એક પતંગિયું ફૂલ પર બેસીને પાંખોને આરામ આપે છે.
+STORY simhasana | The lion wakes up. Haaa! || शेर जाग गया। हाऽऽ! || સિંહ જાગ્યો. હાઽઽ!
+STORY shashankasana | A little rabbit curls up and hides. || एक नन्हा ख़रगोश सिमटकर छिप जाता है। || એક નાનું સસલું સંકોચાઈને છુપાઈ જાય છે.
+STORY shavasana | Night falls. The whole forest sleeps. Listen for the quietest sound in the room. || रात हो गई। पूरा जंगल सो गया। कमरे की सबसे धीमी आवाज़ सुनो। || રાત પડી. આખું જંગલ સૂઈ ગયું. ઓરડાનો સૌથી ધીમો અવાજ સાંભળો.
+# eyes | Yoga, eyes and playing outside || योग, आँखें और बाहर खेलना || યોગ, આંખો અને બહાર રમવું
+= Yoga does not reduce a child's glasses number. Time outdoors in daylight is what helps to delay short sight, so do yoga as well as outdoor play, not in place of it. || योग से बच्चे के चश्मे का नंबर कम नहीं होता। दिन की रोशनी में बाहर बिताया समय मायोपिया को टालने में मदद करता है, इसलिए योग बाहर खेलने के साथ करें, उसकी जगह नहीं। || યોગથી બાળકના ચશ્માંનો નંબર ઘટતો નથી. દિવસના અજવાળામાં બહાર વિતાવેલો સમય માયોપિયાને ટાળવામાં મદદ કરે છે, એટલે યોગ બહાર રમવાની સાથે કરો, તેની જગ્યાએ નહીં.
+LINKS bright-kids-corner.html,bright-kids-corner-hindi.html,bright-kids-corner-gujarati.html | Bright Kids Corner || ब्राइट किड्स कॉर्नर || બ્રાઇટ કિડ્સ કોર્નર | Games, puzzles and plans for every age || हर उम्र के लिए खेल, पहेलियाँ और योजनाएँ || દરેક ઉંમર માટે રમતો, કોયડા અને યોજના
+LINKS child-eye-test-age-guide.html | When should a child's eyes be tested? || बच्चे की आँखों की जाँच कब कराएँ? || બાળકની આંખની તપાસ ક્યારે કરાવવી? | A guide by age, in English || उम्र के अनुसार जानकारी, अंग्रेज़ी में || ઉંમર પ્રમાણે માહિતી, અંગ્રેજીમાં
+WIDGET stop
+===
+@slug yoga-for-teenagers
+@title Yoga for Teenagers: 15 Minutes for Study Days
+@desc A 15-minute yoga routine for ages 13 to 19: strength, posture and balance, plus three minutes for exam nerves and gentle poses for periods.
+@name Yoga for teenagers || किशोरों के लिए योग || કિશોરો માટે યોગ
+@age 13 to 19 years || 13 से 19 वर्ष || 13 થી 19 વર્ષ
+@sub Strong legs, a straight back, a calm head || मज़बूत पैर, सीधी पीठ, शांत दिमाग़ || મજબૂત પગ, સીધી પીઠ, શાંત મગજ
+@hero virabhadrasana utkatasana vakrasana
+@who adult
+= Hours of sitting and looking down at a book or a phone make the neck and back stiff. This routine works the parts that sitting forgets. || घंटों बैठकर किताब या फ़ोन में नीचे देखने से गर्दन और पीठ अकड़ जाती है। यह क्रम उन अंगों से काम लेता है जिन्हें बैठना भुला देता है। || કલાકો બેસીને ચોપડી કે ફોનમાં નીચે જોવાથી ગરદન અને પીઠ જકડાઈ જાય છે. આ ક્રમ એવા અંગોને કામ આપે છે જેને બેસવું ભુલાવી દે છે.
+# routine | The 15-minute routine || 15 मिनट का क्रम || 15 મિનિટનો ક્રમ
+WIDGET start
+POSES tadasana utkatasana virabhadrasana trikonasana vrikshasana bhujangasana shalabhasana vakrasana shavasana
+# exam | Three minutes before an exam || परीक्षा से पहले तीन मिनट || પરીક્ષા પહેલાં ત્રણ મિનિટ
+= Sit in your chair with both feet on the floor. Breathe in while you count to 4 and out while you count to 6. Do this for about 15 breaths. It will not teach you the chapter, but it can settle a racing heart. || कुर्सी पर बैठें, दोनों पैर ज़मीन पर। 4 तक गिनते हुए साँस लें और 6 तक गिनते हुए छोड़ें। लगभग 15 साँसें ऐसे लें। इससे पाठ याद नहीं होगा, पर तेज़ धड़कता दिल शांत हो सकता है। || ખુરશી પર બેસો, બંને પગ જમીન પર. 4 સુધી ગણતાં શ્વાસ લો અને 6 સુધી ગણતાં છોડો. આશરે 15 શ્વાસ આમ લો. આનાથી પાઠ યાદ નહીં થાય, પણ ઝડપથી ધબકતું હૃદય શાંત થઈ શકે.
+LINKS pranayam-breathing-guide.html | Breathing guide || श्वास की गाइड || શ્વાસની માર્ગદર્શિકા | With a circle that breathes with you || एक गोले के साथ, जो आपके साथ साँस लेता है || એક વર્તુળ સાથે, જે તમારી સાથે શ્વાસ લે છે
+# periods | During your period || माहवारी के दिनों में || માસિક દરમિયાન
+= Exercise during your period is not harmful. Do as much as feels right. Studies suggest that regular exercise, yoga included, may ease period pain, though the evidence is weak. On a painful day, try cat and cow, butterfly, and lying with the calves on a chair. || माहवारी में व्यायाम नुकसान नहीं करता। जितना अच्छा लगे, उतना करें। अध्ययन बताते हैं कि नियमित व्यायाम, जिसमें योग भी है, दर्द कुछ कम कर सकता है, हालाँकि प्रमाण कमज़ोर हैं। दर्द वाले दिन बिल्ली और गाय, तितली, और पिंडलियाँ कुर्सी पर रखकर लेटना आज़माएँ। || માસિકમાં કસરત નુકસાન કરતી નથી. જેટલું ગમે તેટલું કરો. અભ્યાસો કહે છે કે નિયમિત કસરત, જેમાં યોગ પણ છે, દુખાવો થોડો ઘટાડી શકે, જોકે પુરાવા નબળા છે. દુખાવાના દિવસે બિલાડી અને ગાય, પતંગિયું, અને પિંડી ખુરશી પર રાખીને સૂવાનું અજમાવો.
+> See a doctor if period pain keeps you away from school or college, or needs tablets every month. || माहवारी के दर्द से स्कूल या कॉलेज छूटता हो, या हर महीने गोली लेनी पड़ती हो, तो डॉक्टर को दिखाएँ। || માસિકના દુખાવાથી શાળા કે કૉલેજ છૂટી જતી હોય, કે દર મહિને ગોળી લેવી પડતી હોય, તો ડૉક્ટરને બતાવો.
+# care | Do not copy videos || वीडियो की नक़ल न करें || વીડિયોની નકલ ન કરો
+. Leave out headstands, deep backbends and full lotus unless a teacher is beside you. Headstand and lotus are among the poses most often named in reports of yoga injuries. || शीर्षासन, पीछे ज़्यादा मुड़ना और पूरा पद्मासन तब तक छोड़ दें जब तक शिक्षक पास न हो। योग से चोट की रिपोर्टों में शीर्षासन और पद्मासन जैसे आसनों का नाम सबसे ज़्यादा आता है। || શીર્ષાસન, પાછળ વધુ વળવું અને પૂરું પદ્માસન શિક્ષક બાજુમાં ન હોય ત્યાં સુધી છોડી દો. યોગથી થતી ઈજાના અહેવાલોમાં શીર્ષાસન અને પદ્માસન જેવાં આસનોનું નામ સૌથી વધુ આવે છે.
+. If you wear a high minus number, avoid sudden or long head-down poses. New floaters, flashes or a curtain need an eye doctor the same day. || माइनस नंबर ज़्यादा हो, तो अचानक या देर तक सिर नीचे वाले आसन न करें। नए काले धब्बे, चमक या परदा दिखे, तो उसी दिन आँख के डॉक्टर को दिखाएँ। || માઇનસ નંબર વધારે હોય, તો અચાનક કે લાંબો સમય માથું નીચું રહે તેવાં આસન ન કરો. નવાં કાળાં ધાબાં, ઝબકારા કે પડદો દેખાય, તો તે જ દિવસે આંખના ડૉક્ટરને બતાવો.
+. Yoga will not make you taller or remove your glasses. || योग से लंबाई नहीं बढ़ेगी और चश्मा नहीं उतरेगा। || યોગથી ઊંચાઈ નહીં વધે અને ચશ્માં નહીં ઊતરે.
+WIDGET stop
+SRC Armour M et al. Exercise for dysmenorrhoea. Cochrane Database Syst Rev 2019. | https://doi.org/10.1002/14651858.CD004142.pub4
+SRC Cramer H et al. Adverse events associated with yoga: systematic review of case reports. PLoS One 2013. | https://doi.org/10.1371/journal.pone.0075515
+SRC Posterior vitreous detachment precipitated by yoga. Cureus 2018. | https://doi.org/10.7759/cureus.2109
+===
+@slug yoga-for-adults
+@title Yoga for Adults: A 20-Minute Home Routine
+@desc A 20-minute home yoga routine for adults of 20 to 60, and five minutes for the office chair, with an easier way for most poses. English, Hindi and Gujarati.
+@name Yoga for adults || वयस्कों के लिए योग || પુખ્ત વયના માટે યોગ
+@age 20 to 60 years || 20 से 60 वर्ष || 20 થી 60 વર્ષ
+@sub Twenty minutes at home, five at your desk || घर पर बीस मिनट, दफ़्तर में पाँच || ઘરે વીસ મિનિટ, ઑફિસમાં પાંચ
+@hero trikonasana setu marjari
+@who adult
+= Do the whole routine three days a week, or half of it on six days. Both are good. New to yoga? Use the easier way for the first two weeks. || पूरा क्रम हफ़्ते में तीन दिन करें, या आधा छह दिन। दोनों ठीक हैं। योग नया है? पहले दो हफ़्ते आसान तरीक़ा अपनाएँ। || આખો ક્રમ અઠવાડિયે ત્રણ દિવસ કરો, અથવા અડધો છ દિવસ. બંને સારું છે. યોગ નવો છે? પહેલાં બે અઠવાડિયાં સહેલી રીત અપનાવો.
+# routine | The 20-minute routine || 20 मिनट का क्रम || 20 મિનિટનો ક્રમ
+WIDGET start
+POSES tadasana marjari+bitila trikonasana virabhadrasana vrikshasana bhujangasana setu vakrasana pavanmukt shashankasana shavasana
+# desk | Five minutes at your desk || दफ़्तर में पाँच मिनट || ઑફિસમાં પાંચ મિનિટ
+= Use a chair without wheels, or push it against a wall. || बिना पहियों वाली कुर्सी लें, या उसे दीवार से सटा दें। || પૈડાં વગરની ખુરશી લો, અથવા તેને દીવાલે અડાડી દો.
+POSES seat-cat+seat-cow seat-twist seat-breathe
+. Then rest the eyes: look at something far away for 20 seconds and blink fully ten times. This eases tired eyes. It does not change your number. || फिर आँखों को आराम दें: 20 सेकंड दूर देखें और दस बार पूरी पलकें झपकाएँ। इससे थकी आँखों को आराम मिलता है। नंबर नहीं बदलता। || પછી આંખોને આરામ આપો: 20 સેકન્ડ દૂર જુઓ અને દસ વાર પૂરી પાંપણ પટપટાવો. આનાથી થાકેલી આંખોને આરામ મળે છે. નંબર બદલાતો નથી.
+LINKS surya-namaskar-12-steps.html | Surya Namaskar || सूर्य नमस्कार || સૂર્ય નમસ્કાર | All 12 steps, and an easier way with a chair || सभी 12 चरण, और कुर्सी के साथ आसान तरीक़ा || બધાં 12 પગલાં, અને ખુરશી સાથે સહેલી રીત
+LINKS pranayam-breathing-guide.html | Pranayam || प्राणायाम || પ્રાણાયામ | Four calm breaths to end with || अंत में करने के लिए चार शांत श्वास || અંતે કરવા માટે ચાર શાંત શ્વાસ
+LINKS eyeexercises.html | Eye exercises || आँखों के व्यायाम || આંખની કસરત | What helps and what cannot, in English || क्या मदद करता है और क्या नहीं, अंग्रेज़ी में || શું મદદ કરે છે અને શું નહીં, અંગ્રેજીમાં
+WIDGET stop
+===
+@slug yoga-for-older-people
+@title Yoga After 60: A Gentle Routine With a Chair
+@desc Eight gentle yoga poses for older people, all done with a firm chair or a wall, with no head-down poses and clear safety notes. English, Hindi and Gujarati.
+@name Yoga after 60 || 60 के बाद योग || 60 પછી યોગ
+@age 60 years and over || 60 वर्ष और अधिक || 60 વર્ષ અને વધુ
+@sub With a firm chair and a wall beside you || मज़बूत कुर्सी और पास में दीवार के साथ || મજબૂત ખુરશી અને બાજુમાં દીવાલ સાથે
+@hero seat-breathe vriksha-wall lunge-chair
+@who elder
+= You need a firm chair without wheels, a wall and bare feet or non-slip shoes. No pose here takes the head below the heart, and only the last one is on the floor. || आपको चाहिए बिना पहियों की मज़बूत कुर्सी, एक दीवार और नंगे पैर या न फिसलने वाले जूते। यहाँ किसी आसन में सिर हृदय से नीचे नहीं जाता, और केवल आख़िरी आसन ज़मीन पर है। || તમને જોઈએ પૈડાં વગરની મજબૂત ખુરશી, એક દીવાલ અને ખુલ્લા પગ કે લપસે નહીં તેવાં પગરખાં. અહીં કોઈ આસનમાં માથું હૃદયથી નીચે જતું નથી, અને ફક્ત છેલ્લું આસન જમીન પર છે.
+# before | Before you begin || शुरू करने से पहले || શરૂ કરતા પહેલાં
+. Push the chair against a wall so it cannot slide. || कुर्सी को दीवार से सटा दें, ताकि वह न खिसके। || ખુરશીને દીવાલે અડાડી દો, જેથી તે ખસે નહીં.
+. Have someone at home for the first few days. || पहले कुछ दिन घर में कोई साथ हो। || પહેલા થોડા દિવસ ઘરમાં કોઈ સાથે હોય.
+. Wear your distance glasses, not your reading glasses. || दूर का चश्मा पहनें, पढ़ने का नहीं। || દૂરનાં ચશ્માં પહેરો, વાંચવાનાં નહીં.
+. Ask your doctor first if you have fallen in the past year, get chest pain or breathlessness, or feel faint when you stand up. || पिछले साल गिरे हों, सीने में दर्द या साँस फूलती हो, या खड़े होने पर चक्कर आता हो, तो पहले डॉक्टर से पूछें। || પાછલા વર્ષમાં પડ્યા હો, છાતીમાં દુખાવો કે શ્વાસ ચડતો હોય, કે ઊભા થતાં ચક્કર આવતાં હોય, તો પહેલાં ડૉક્ટરને પૂછો.
+# routine | The 12-minute routine || 12 मिनट का क्रम || 12 મિનિટનો ક્રમ
+WIDGET start
+POSES seat-breathe seat-cat+seat-cow seat-twist tada-chair vriksha-wall lunge-chair half-bend legschair
+# falls | Does it prevent falls? || क्या इससे गिरना रुकता है? || શું આનાથી પડવાનું અટકે છે?
+= Exercise that trains balance and leg strength lowers the risk of falling. The best evidence is for supervised balance and strength classes and for tai chi, kept up for more than three months. Gentle yoga is a good start, but it does not replace a programme advised by your doctor or physiotherapist. || संतुलन और पैरों की ताक़त बढ़ाने वाला व्यायाम गिरने का ख़तरा घटाता है। सबसे अच्छे प्रमाण देखरेख में होने वाली संतुलन और ताक़त की कक्षाओं और ताई ची के हैं, जो तीन महीने से ज़्यादा चलें। हल्का योग अच्छी शुरुआत है, पर डॉक्टर या फ़िज़ियोथेरेपिस्ट के बताए कार्यक्रम की जगह नहीं लेता। || સંતુલન અને પગની તાકાત વધારતી કસરત પડવાનું જોખમ ઘટાડે છે. સૌથી સારા પુરાવા દેખરેખ હેઠળના સંતુલન અને તાકાતના વર્ગો અને તાઈ ચીના છે, જે ત્રણ મહિનાથી વધુ ચાલે. હળવો યોગ સારી શરૂઆત છે, પણ ડૉક્ટર કે ફિઝિયોથેરાપિસ્ટે કહેલા કાર્યક્રમની જગ્યા લેતો નથી.
+LINKS elders-corner.html | Elders' Corner || बुज़ुर्गों का कॉर्नर || વડીલોનો કોર્નર | Safety at home, large print and memory games || घर में सुरक्षा, बड़े अक्षर और याददाश्त के खेल || ઘરમાં સલામતી, મોટા અક્ષર અને યાદશક્તિની રમતો
+LINKS? gentle-exercises-older-people.html | Gentle exercises || हल्के व्यायाम || હળવી કસરત | Everyday chair, balance and breathing exercises || कुर्सी, संतुलन और श्वास के रोज़ के व्यायाम || ખુરશી, સંતુલન અને શ્વાસની રોજની કસરત
+LINKS preventing-falls-older-people.html | Preventing falls || गिरने से बचाव || પડી જવાથી બચાવ | A checklist for every room || हर कमरे की जाँच-सूची || દરેક રૂમનું ચેકલિસ્ટ
+WIDGET stop
+SRC Falls prevention interventions for community-dwelling older adults: systematic review and meta-analysis. Syst Rev 2024. | https://doi.org/10.1186/s13643-024-02681-3
+===
+@slug surya-namaskar-12-steps
+@title Surya Namaskar: 12 Steps, Mantras and a Chair Version
+@desc Surya Namaskar step by step with drawings, breathing and the 12 mantras, an easier way with a chair, and who should not do the head-down steps.
+@name Surya Namaskar || सूर्य नमस्कार || સૂર્ય નમસ્કાર
+@sub Twelve steps, one breath at a time || बारह चरण, एक-एक साँस के साथ || બાર પગલાં, એક-એક શ્વાસ સાથે
+@hero sn2 sn4 bhujangasana parvatasana
+@who adult
+= One round is these twelve steps. In the next round, take the other leg back first. Start with two slow rounds and add one a week. Six rounds are plenty for most people. || एक चक्र में ये बारह चरण हैं। अगले चक्र में दूसरा पैर पहले पीछे ले जाएँ। दो धीमे चक्रों से शुरू करें और हर हफ़्ते एक बढ़ाएँ। ज़्यादातर लोगों के लिए छह चक्र काफ़ी हैं। || એક ચક્રમાં આ બાર પગલાં છે. પછીના ચક્રમાં બીજો પગ પહેલાં પાછળ લઈ જાઓ. બે ધીમા ચક્રથી શરૂ કરો અને દર અઠવાડિયે એક વધારો. મોટા ભાગના લોકો માટે છ ચક્ર પૂરતાં છે.
+! In steps 3, 5, 8 and 10 the head is below the heart. Leave out the full form if you have glaucoma, a retina problem, a recent eye operation, uncontrolled blood pressure, heart disease, a slipped disc or weak bones, or if you are pregnant. The chair version below keeps the head up. || चरण 3, 5, 8 और 10 में सिर हृदय से नीचे रहता है। काला मोतिया, पर्दे की तकलीफ़, हाल का आँख का ऑपरेशन, बेक़ाबू ब्लड प्रेशर, हृदय रोग, स्लिप डिस्क या कमज़ोर हड्डियाँ हों, या आप गर्भवती हों, तो पूरा रूप छोड़ दें। नीचे दिए कुर्सी वाले तरीक़े में सिर ऊपर रहता है। || પગલાં 3, 5, 8 અને 10 માં માથું હૃદયથી નીચે રહે છે. ઝામર, પડદાની તકલીફ, તાજેતરનું આંખનું ઓપરેશન, કાબૂમાં ન હોય તેવું બ્લડ પ્રેશર, હૃદયરોગ, સ્લિપ ડિસ્ક કે નબળાં હાડકાં હોય, અથવા તમે ગર્ભવતી હો, તો પૂરું સ્વરૂપ છોડી દો. નીચેની ખુરશીવાળી રીતમાં માથું ઊંચું રહે છે.
+# steps | The twelve steps || बारह चरण || બાર પગલાં
+SN sn1 | ॐ मित्राय नमः | Pranamasana || प्रणामासन || પ્રણામાસન | Stand tall and join the palms at the chest. || सीधे खड़े हों और हथेलियाँ छाती के सामने जोड़ें। || ટટ્ટાર ઊભા રહો અને હથેળીઓ છાતી પાસે જોડો. | Breathe easily || सहज साँस || સહજ શ્વાસ
+SN sn2 | ॐ रवये नमः | Hasta Uttanasana || हस्त उत्तानासन || હસ્ત ઉત્તાનાસન | Raise the arms and lean back a little. || हाथ उठाएँ और थोड़ा पीछे झुकें। || હાથ ઊંચા કરો અને થોડા પાછળ નમો. | Breathe in || साँस लें || શ્વાસ લો
+SN sn3 | ॐ सूर्याय नमः | Padahastasana || पादहस्तासन || પાદહસ્તાસન | Bend forward from the hips. Bend the knees if you need to. || कूल्हों से आगे झुकें। ज़रूरत हो तो घुटने मोड़ें। || થાપાથી આગળ નમો. જરૂર હોય તો ઘૂંટણ વાળો. | Breathe out || साँस छोड़ें || શ્વાસ છોડો | low
+SN sn4 | ॐ भानवे नमः | Ashwa Sanchalanasana || अश्व संचालनासन || અશ્વ સંચાલનાસન | Take one leg far back, knee on the mat. Look ahead. || एक पैर काफ़ी पीछे ले जाएँ, घुटना चटाई पर। सामने देखें। || એક પગ ઘણો પાછળ લઈ જાઓ, ઘૂંટણ ચટાઈ પર. સામે જુઓ. | Breathe in || साँस लें || શ્વાસ લો
+SN parvatasana | ॐ खगाय नमः | Parvatasana || पर्वतासन || પર્વતાસન | Take the other leg back and lift the hips, like a mountain. || दूसरा पैर भी पीछे ले जाएँ और कूल्हे उठाएँ, पर्वत की तरह। || બીજો પગ પણ પાછળ લઈ જાઓ અને થાપા ઊંચા કરો, પર્વતની જેમ. | Breathe out || साँस छोड़ें || શ્વાસ છોડો | low
+SN sn6 | ॐ पूष्णे नमः | Ashtanga Namaskara || अष्टांग नमस्कार || અષ્ટાંગ નમસ્કાર | Bring the knees, chest and chin to the mat. The hips stay up. || घुटने, छाती और ठुड्डी चटाई पर लाएँ। कूल्हे ऊपर रहें। || ઘૂંટણ, છાતી અને હડપચી ચટાઈ પર લાવો. થાપા ઊંચા રહે. | Breathe easily, do not hold || सहज साँस, रोकें नहीं || સહજ શ્વાસ, રોકશો નહીં
+SN bhujangasana | ॐ हिरण्यगर्भाय नमः | Bhujangasana || भुजंगासन || ભુજંગાસન | Slide forward and lift the chest, elbows bent. || आगे सरकें और छाती उठाएँ, कोहनियाँ मुड़ी रहें। || આગળ સરકો અને છાતી ઊંચકો, કોણી વાળેલી રહે. | Breathe in || साँस लें || શ્વાસ લો
+SN parvatasana | ॐ मरीचये नमः | Parvatasana || पर्वतासन || પર્વતાસન | Lift the hips again. || फिर कूल्हे उठाएँ। || ફરી થાપા ઊંચા કરો. | Breathe out || साँस छोड़ें || શ્વાસ છોડો | low
+SN sn4 | ॐ आदित्याय नमः | Ashwa Sanchalanasana || अश्व संचालनासन || અશ્વ સંચાલનાસન | Bring the first leg forward between the hands. || पहला पैर हाथों के बीच आगे लाएँ। || પહેલો પગ હાથ વચ્ચે આગળ લાવો. | Breathe in || साँस लें || શ્વાસ લો
+SN sn3 | ॐ सवित्रे नमः | Padahastasana || पादहस्तासन || પાદહસ્તાસન | Bring the other leg forward and let the back hang. || दूसरा पैर आगे लाएँ और पीठ को ढीला लटकने दें। || બીજો પગ આગળ લાવો અને પીઠને ઢીલી લટકવા દો. | Breathe out || साँस छोड़ें || શ્વાસ છોડો | low
+SN sn2 | ॐ अर्काय नमः | Hasta Uttanasana || हस्त उत्तानासन || હસ્ત ઉત્તાનાસન | Rise slowly, arms up, and lean back a little. || धीरे उठें, हाथ ऊपर, और थोड़ा पीछे झुकें। || ધીમે ઊઠો, હાથ ઊંચા, અને થોડા પાછળ નમો. | Breathe in || साँस लें || શ્વાસ લો
+SN sn1 | ॐ भास्कराय नमः | Pranamasana || प्रणामासन || પ્રણામાસન | Come back to the start. Rest for a breath or two. || शुरुआत में लौटें। एक-दो साँस आराम करें। || શરૂઆતમાં પાછા આવો. એક-બે શ્વાસ આરામ કરો. | Breathe out || साँस छोड़ें || શ્વાસ છોડો
+> The mantras are names of the sun. Say them, think them, or simply count. The movement is the same. || ये मंत्र सूर्य के नाम हैं। बोलें, मन में लें, या बस गिनती करें। अभ्यास वही रहता है। || આ મંત્ર સૂર્યનાં નામ છે. બોલો, મનમાં લો, અથવા ફક્ત ગણતરી કરો. અભ્યાસ એ જ રહે છે.
+# chair | An easier way, with a chair || आसान तरीक़ा, कुर्सी के साथ || સહેલી રીત, ખુરશી સાથે
+= Stand behind a firm chair that is pushed against a wall. The head stays up the whole time. || दीवार से सटी मज़बूत कुर्सी के पीछे खड़े हों। सिर पूरे समय ऊपर रहता है। || દીવાલે અડાડેલી મજબૂત ખુરશી પાછળ ઊભા રહો. માથું આખો સમય ઊંચું રહે છે.
+CH sn1 | Join the palms at the chest. || हथेलियाँ छाती के सामने जोड़ें। || હથેળીઓ છાતી પાસે જોડો.
+CH tada-chair | Hold the chair and raise one arm. Then the other. || कुर्सी पकड़ें और एक हाथ उठाएँ। फिर दूसरा। || ખુરશી પકડો અને એક હાથ ઊંચો કરો. પછી બીજો.
+CH half-bend | Hold the chair back and bend from the hips, head level with the back. || कुर्सी की पीठ पकड़ें और कूल्हों से झुकें, सिर पीठ की सीध में। || ખુરશીની પીઠ પકડો અને થાપાથી નમો, માથું પીઠની સીધમાં.
+CH lunge-chair | Take one foot back and lift the chest. Then the other foot. || एक पैर पीछे ले जाएँ और छाती उठाएँ। फिर दूसरा पैर। || એક પગ પાછળ લઈ જાઓ અને છાતી ઊંચી કરો. પછી બીજો પગ.
+CH sn1 | Come back, join the palms and rest. || वापस आएँ, हथेलियाँ जोड़ें और आराम करें। || પાછા આવો, હથેળીઓ જોડો અને આરામ કરો.
+# sun | Greet the sun, do not stare at it || सूर्य को नमस्कार करें, घूरें नहीं || સૂર્યને નમસ્કાર કરો, તાકીને ન જુઓ
+! Never look straight at the sun, not even at sunrise or sunset. It can burn the centre of the retina, and the loss of sight can be permanent. Keep the eyes lowered or closed when you face the sun. || सूरज को सीधे कभी न देखें, उगते या डूबते समय भी नहीं। इससे पर्दे का बीच का हिस्सा जल सकता है और नज़र हमेशा के लिए कम हो सकती है। सूरज की ओर मुँह हो तो आँखें झुकी या बंद रखें। || સૂરજ સામે સીધું કદી ન જુઓ, ઊગતા કે આથમતા સમયે પણ નહીં. તેનાથી પડદાનો વચ્ચેનો ભાગ બળી શકે અને નજર કાયમ માટે ઘટી શકે. સૂરજ તરફ મોં હોય ત્યારે આંખો નમેલી કે બંધ રાખો.
+LINKS sanatan-daily-shlokas-mantras.html | Daily shlokas and mantras || दैनिक श्लोक और मंत्र || દૈનિક શ્લોક અને મંત્ર | With meanings in three languages || तीन भाषाओं में अर्थ के साथ || ત્રણ ભાષામાં અર્થ સાથે
+WIDGET stop
+===
+@slug pranayam-breathing-guide
+@title Pranayam for Beginners: Four Calm Breaths, Step by Step
+@desc Belly breathing, long breath out, Anulom Vilom and Bhramari step by step, with a guide circle, and who should avoid Kapalabhati and breath holding.
+@name Pranayam || प्राणायाम || પ્રાણાયામ
+@sub Four calm breaths, with no holding || चार शांत श्वास, साँस रोके बिना || ચાર શાંત શ્વાસ, શ્વાસ રોક્યા વિના
+@hero bhramari sukhasana nadi
+@who adult
+= Learn them in this order, one a week. Sit on the floor or on a chair, with the back straight and the face soft. If you feel dizzy, stop and breathe in your usual way. || इन्हें इसी क्रम में सीखें, हफ़्ते में एक। ज़मीन या कुर्सी पर बैठें, पीठ सीधी, चेहरा ढीला। चक्कर आए तो रुकें और सामान्य साँस लें। || આ જ ક્રમમાં શીખો, અઠવાડિયે એક. જમીન કે ખુરશી પર બેસો, પીઠ સીધી, ચહેરો ઢીલો. ચક્કર આવે તો અટકો અને સામાન્ય શ્વાસ લો.
+# circle | Breathe with the circle || गोले के साथ साँस लें || વર્તુળ સાથે શ્વાસ લો
+WIDGET pacer
+# four | The four breaths || चार श्वास || ચાર શ્વાસ
+POSES belly sukhasana nadi bhramari
+# strong | Leave these to a teacher || इन्हें शिक्षक के साथ ही करें || આ શિક્ષક સાથે જ કરો
+= Many people start with these because they are famous. They are strong practices. Forceful breathing is one of the practices most often named in reports of harm from yoga. || बहुत से लोग इनसे शुरू करते हैं, क्योंकि ये मशहूर हैं। ये तीव्र अभ्यास हैं। योग से नुकसान की रिपोर्टों में ज़ोर से साँस लेने-छोड़ने का नाम अक्सर आता है। || ઘણા લોકો આનાથી શરૂ કરે છે, કારણ કે તે જાણીતાં છે. આ તીવ્ર અભ્યાસ છે. યોગથી થતા નુકસાનના અહેવાલોમાં જોરથી શ્વાસ લેવા-છોડવાનું નામ ઘણી વાર આવે છે.
+TH Practice || अभ्यास || અભ્યાસ :: What it is || क्या है || શું છે :: Who should not do it || किन्हें नहीं करना चाहिए || કોણે ન કરવું
+TR Kapalabhati || कपालभाति || કપાલભાતિ :: Quick, forceful breaths out || तेज़, ज़ोर से साँस छोड़ना || ઝડપથી, જોરથી શ્વાસ છોડવો :: High blood pressure, heart disease, pregnancy, periods, hernia, stomach ulcer, epilepsy, glaucoma, retina problem, and after any operation || हाई ब्लड प्रेशर, हृदय रोग, गर्भावस्था, माहवारी, हर्निया, पेट का अल्सर, मिर्गी, काला मोतिया, पर्दे की तकलीफ़, और किसी भी ऑपरेशन के बाद || હાઈ બ્લડ પ્રેશર, હૃદયરોગ, ગર્ભાવસ્થા, માસિક, હર્નિયા, પેટનું અલ્સર, વાઈ, ઝામર, પડદાની તકલીફ, અને કોઈ પણ ઓપરેશન પછી
+TR Bhastrika || भस्त्रिका || ભસ્ત્રિકા :: Fast, forceful breaths in and out || तेज़ी से, ज़ोर से साँस लेना और छोड़ना || ઝડપથી, જોરથી શ્વાસ લેવો અને છોડવો :: The same people || यही सब लोग || આ જ બધા લોકો
+TR Kumbhaka and bandhas || कुंभक और बंध || કુંભક અને બંધ :: Holding the breath, with or without a body lock || साँस रोकना, बंध के साथ या बिना || શ્વાસ રોકવો, બંધ સાથે કે વિના :: The same people, and anyone with lung disease || यही सब लोग, और फेफड़ों के रोगी || આ જ બધા લોકો, અને ફેફસાંના દર્દી
+> In one study of 107 people who practised in India, eye pressure was higher just after Bhastrika, breath control and headstand. It was lower after calm practices such as Anulom Vilom and meditation. || भारत में अभ्यास करने वाले 107 लोगों के एक अध्ययन में भस्त्रिका, साँस के नियंत्रण और शीर्षासन के ठीक बाद आँख का दबाव ज़्यादा मिला। अनुलोम विलोम और ध्यान जैसे शांत अभ्यास के बाद कम मिला। || ભારતમાં અભ્યાસ કરતા 107 લોકોના એક અભ્યાસમાં ભસ્ત્રિકા, શ્વાસ નિયંત્રણ અને શીર્ષાસન પછી તરત આંખનું દબાણ વધુ જોવા મળ્યું. અનુલોમ વિલોમ અને ધ્યાન જેવા શાંત અભ્યાસ પછી ઓછું જોવા મળ્યું.
+. If you have asthma, keep your inhaler with you and never use pranayam in its place. || दमा हो तो इनहेलर पास रखें, और उसकी जगह प्राणायाम कभी न करें। || દમ હોય તો ઇન્હેલર પાસે રાખો, અને તેની જગ્યાએ પ્રાણાયામ કદી ન કરો.
+. Children should do only belly breathing, long breath out and humming. || बच्चे केवल पेट से साँस, लंबी साँस छोड़ना और भ्रामरी करें। || બાળકો ફક્ત પેટથી શ્વાસ, લાંબો શ્વાસ છોડવો અને ભ્રામરી કરે.
+WIDGET stop
+SRC Morya AK et al. Effect of asanas in yoga on intraocular pressure of practising healthy individuals. Maedica 2023. | https://doi.org/10.26574/maedica.2023.18.2.238
+SRC Cramer H et al. Adverse events associated with yoga: systematic review of case reports. PLoS One 2013. | https://doi.org/10.1371/journal.pone.0075515
+SRC Johnson DB et al. Kapalabhati pranayama: breath of fire or cause of pneumothorax? Chest 2004. | https://doi.org/10.1378/chest.125.5.1951
+SRC Common Yoga Protocol, Ministry of Ayush, Government of India. | https://www.mea.gov.in/images/pdf/common-yoga-protocol-english.pdf
+===
+@slug yoga-glaucoma-after-eye-surgery
+@title Yoga With Glaucoma and After Eye Surgery: What Is Safe
+@desc Which yoga poses raise eye pressure, what to do if you have glaucoma, when to restart after cataract, retina or LASIK surgery, and the truth about eye yoga.
+@name Yoga and your eyes || योग और आपकी आँखें || યોગ અને તમારી આંખો
+@sub Glaucoma, after eye surgery, candle gazing and glasses || काला मोतिया, ऑपरेशन के बाद, त्राटक और चश्मा || ઝામર, ઓપરેશન પછી, ત્રાટક અને ચશ્માં
+@hero parvatasana half-bend seat-breathe
+@who adult
+= Most yoga is safe for the eyes. Two things need care: poses with the head low, and straining with the breath held. || ज़्यादातर योग आँखों के लिए सुरक्षित है। दो बातों में सावधानी चाहिए: सिर नीचे वाले आसन, और साँस रोककर ज़ोर लगाना। || મોટા ભાગનો યોગ આંખો માટે સલામત છે. બે બાબતમાં સાવધાની જોઈએ: માથું નીચું રહે તેવાં આસન, અને શ્વાસ રોકીને જોર કરવું.
+# glaucoma | If you have glaucoma || अगर आपको काला मोतिया है || જો તમને ઝામર હોય
+= Glaucoma damages the nerve of the eye, and high eye pressure makes it worse. When the head is low, eye pressure rises within a minute and stays up for as long as you hold the pose. It returns to normal about two minutes after you sit up. || काला मोतिया में आँख की नस ख़राब होती है, और आँख का ज़्यादा दबाव इसे बढ़ाता है। सिर नीचे होते ही एक मिनट के भीतर आँख का दबाव बढ़ता है और जब तक आसन में रहें, बढ़ा रहता है। सीधे बैठने के लगभग दो मिनट बाद सामान्य हो जाता है। || ઝામરમાં આંખની નસને નુકસાન થાય છે, અને આંખનું વધુ દબાણ તેને વધારે છે. માથું નીચું થતાં એક મિનિટમાં આંખનું દબાણ વધે છે અને આસનમાં રહો ત્યાં સુધી વધેલું રહે છે. સીધા બેઠા પછી લગભગ બે મિનિટમાં સામાન્ય થાય છે.
+WIDGET iop
+> The bars show the average in 10 people with glaucoma, measured during each pose. People without glaucoma had a similar rise. In another study of 75 people who practised regularly, headstand doubled the eye pressure. || पट्टियाँ काला मोतिया वाले 10 लोगों का औसत दिखाती हैं, जो हर आसन के दौरान नापा गया। बिना काला मोतिया वाले लोगों में भी ऐसी ही बढ़त थी। नियमित अभ्यास करने वाले 75 लोगों के दूसरे अध्ययन में शीर्षासन से आँख का दबाव दोगुना हो गया। || પટ્ટીઓ ઝામરવાળા 10 લોકોની સરેરાશ બતાવે છે, જે દરેક આસન દરમિયાન માપી હતી. ઝામર વગરના લોકોમાં પણ આવો જ વધારો હતો. નિયમિત અભ્યાસ કરતા 75 લોકોના બીજા અભ્યાસમાં શીર્ષાસનથી આંખનું દબાણ બમણું થયું.
+= No study has yet shown for certain that these short rises make glaucoma worse. But a damaged nerve has little to spare, and there is always another pose to choose. || अभी तक किसी अध्ययन ने पक्का नहीं दिखाया कि थोड़ी देर की यह बढ़त काला मोतिया को बिगाड़ती है। पर ख़राब हो चुकी नस में सहने की गुंजाइश कम होती है, और करने के लिए दूसरा आसन हमेशा है। || હજુ સુધી કોઈ અભ્યાસે ચોક્કસ બતાવ્યું નથી કે આ ટૂંકો વધારો ઝામરને બગાડે છે. પણ નુકસાન પામેલી નસમાં સહન કરવાની ક્ષમતા ઓછી હોય છે, અને કરવા માટે બીજું આસન હંમેશાં છે.
+TH Leave out || छोड़ दें || છોડી દો :: Do this instead || इसके बजाय करें || તેના બદલે કરો
+TR Headstand, shoulder stand, plough || शीर्षासन, सर्वांगासन, हलासन || શીર્ષાસન, સર્વાંગાસન, હલાસન :: Tadasana, tree, warrior || ताड़ासन, वृक्षासन, वीरभद्रासन || તાડાસન, વૃક્ષાસન, વીરભદ્રાસન
+TR Downward dog (Parvatasana), standing forward bend || पर्वतासन (अधोमुख श्वानासन), खड़े होकर आगे झुकना || પર્વતાસન (અધોમુખ શ્વાનાસન), ઊભા રહીને આગળ નમવું :: Half bend with hands on a chair, head level with the back || कुर्सी पर हाथ रखकर आधा झुकना, सिर पीठ की सीध में || ખુરશી પર હાથ રાખીને અડધું નમવું, માથું પીઠની સીધમાં
+TR Legs up the wall || पैर दीवार पर ऊपर || પગ દીવાલ પર ઊંચા :: Lying flat with a pillow under the head || सिर के नीचे तकिया रखकर सीधे लेटना || માથા નીચે ઓશીકું રાખીને સીધા સૂવું
+TR Full Surya Namaskar || पूरा सूर्य नमस्कार || પૂરા સૂર્ય નમસ્કાર :: The [chair version](surya-namaskar-12-steps.html#chair) || [कुर्सी वाला तरीक़ा](surya-namaskar-12-steps.html#chair) || [ખુરશીવાળી રીત](surya-namaskar-12-steps.html#chair)
+TR Kapalabhati, Bhastrika, holding the breath || कपालभाति, भस्त्रिका, साँस रोकना || કપાલભાતિ, ભસ્ત્રિકા, શ્વાસ રોકવો :: Belly breathing, Anulom Vilom without holding || पेट से साँस, बिना रोके अनुलोम विलोम || પેટથી શ્વાસ, રોક્યા વિના અનુલોમ વિલોમ
+! Do not stop your drops. In small studies, meditation and calm breathing lowered eye pressure a little when added to treatment. They have not been shown to replace drops, laser or surgery. || अपनी बूँदें बंद न करें। छोटे अध्ययनों में इलाज के साथ ध्यान और शांत श्वास करने से आँख का दबाव कुछ कम हुआ। ये बूँदों, लेज़र या ऑपरेशन की जगह ले सकते हैं, ऐसा सिद्ध नहीं हुआ है। || તમારાં ટીપાં બંધ ન કરો. નાના અભ્યાસોમાં સારવાર સાથે ધ્યાન અને શાંત શ્વાસ કરવાથી આંખનું દબાણ થોડું ઘટ્યું. તે ટીપાં, લેસર કે ઓપરેશનની જગ્યા લઈ શકે, એવું સાબિત થયું નથી.
+> Some studies measured the pressure only after the pose and found it lower. That does not tell us what happened during the pose. || कुछ अध्ययनों ने दबाव केवल आसन के बाद नापा और उसे कम पाया। इससे यह पता नहीं चलता कि आसन के दौरान क्या हुआ। || કેટલાક અભ્યાસોએ દબાણ ફક્ત આસન પછી માપ્યું અને ઓછું જોયું. તેનાથી આસન દરમિયાન શું થયું તે ખબર પડતી નથી.
+# surgery | After an eye operation || आँख के ऑपरेशन के बाद || આંખના ઓપરેશન પછી
+= These are usual times. Your own surgeon's advice comes first. || ये आम समय हैं। आपके अपने सर्जन की सलाह पहले है। || આ સામાન્ય સમય છે. તમારા પોતાના સર્જનની સલાહ પહેલી.
+TH Operation || ऑपरेशन || ઓપરેશન :: At first || शुरू में || શરૂઆતમાં :: Later || बाद में || પછી
+TR Cataract || मोतियाबिंद || મોતિયો :: Week 1: walk and sit quietly. No bending with the head low, no strain. || पहला हफ़्ता: टहलें और शांत बैठें। सिर नीचे करके झुकना नहीं, ज़ोर नहीं। || પહેલું અઠવાડિયું: ચાલો અને શાંત બેસો. માથું નીચું કરીને નમવું નહીં, જોર નહીં. :: Weeks 2 to 4: easy standing and sitting poses, if your doctor agrees at the check-up. Head-down poses and strong breathing: only after the final check-up, at 4 to 6 weeks. || हफ़्ता 2 से 4: जाँच में डॉक्टर हाँ कहें तो खड़े और बैठे हुए आसान आसन। सिर नीचे वाले आसन और तेज़ श्वास: केवल 4 से 6 हफ़्ते की अंतिम जाँच के बाद। || અઠવાડિયું 2 થી 4: તપાસમાં ડૉક્ટર હા પાડે તો ઊભા અને બેઠેલાં સહેલાં આસન. માથું નીચું રહે તેવાં આસન અને તીવ્ર શ્વાસ: ફક્ત 4 થી 6 અઠવાડિયાની છેલ્લી તપાસ પછી.
+TR Glaucoma surgery (trabeculectomy, tube) || काला मोतिया का ऑपरेशन (ट्रैबेक्युलेक्टॉमी, ट्यूब) || ઝામરનું ઓપરેશન (ટ્રેબેક્યુલેક્ટોમી, ટ્યુબ) :: No yoga, bending or lifting until your surgeon says yes. This can take several weeks. || सर्जन के हाँ कहने तक योग, झुकना या वज़न उठाना नहीं। इसमें कई हफ़्ते लग सकते हैं। || સર્જન હા પાડે ત્યાં સુધી યોગ, નમવું કે વજન ઊંચકવું નહીં. આમાં ઘણાં અઠવાડિયાં લાગી શકે. :: Upright poses only. Leave out head-down poses for good. || केवल सीधे रहकर किए जाने वाले आसन। सिर नीचे वाले आसन हमेशा के लिए छोड़ दें। || ફક્ત સીધા રહીને કરાતાં આસન. માથું નીચું રહે તેવાં આસન કાયમ માટે છોડી દો.
+TR Retina surgery || पर्दे का ऑपरेशन || પડદાનું ઓપરેશન :: Keep the head exactly as your surgeon has told you, above all if there is gas in the eye. No yoga. || सिर ठीक वैसे रखें जैसा सर्जन ने बताया है, ख़ासकर जब आँख में गैस हो। योग नहीं। || માથું બરાબર સર્જને કહ્યું હોય તેમ જ રાખો, ખાસ કરીને આંખમાં ગેસ હોય ત્યારે. યોગ નહીં. :: Restart only when the surgeon says the retina is safe and any gas has gone. || तभी शुरू करें जब सर्जन कहें कि पर्दा सुरक्षित है और गैस निकल चुकी है। || સર્જન કહે કે પડદો સલામત છે અને ગેસ નીકળી ગયો છે, ત્યારે જ શરૂ કરો.
+TR LASIK and other laser for glasses || लेसिक और चश्मा हटाने के दूसरे लेज़र || લેસિક અને ચશ્માં ઉતારવાનાં બીજાં લેસર :: For the first week, no sweat, water or rubbing in the eyes. Sit and breathe quietly. || पहले हफ़्ते आँखों में पसीना, पानी या रगड़ नहीं। शांत बैठें और साँस लें। || પહેલા અઠવાડિયે આંખમાં પરસેવો, પાણી કે ચોળવું નહીં. શાંત બેસો અને શ્વાસ લો. :: Easy poses after the check-up. Ask before hard exercise, which may need up to a month. || जाँच के बाद आसान आसन। कठिन व्यायाम से पहले पूछें, उसमें एक महीना तक लग सकता है। || તપાસ પછી સહેલાં આસન. અઘરી કસરત પહેલાં પૂછો, તેમાં એક મહિના સુધી લાગી શકે.
+TR Injection in the eye || आँख में इंजेक्शन || આંખમાં ઇન્જેક્શન :: Keep water, sweat and hands out of the eye for two to three days. || दो से तीन दिन आँख में पानी, पसीना और हाथ न लगने दें। || બેથી ત્રણ દિવસ આંખમાં પાણી, પરસેવો અને હાથ ન લાગવા દો. :: Then as before, within what your retina doctor allows. || फिर पहले की तरह, जितना पर्दे के डॉक्टर अनुमति दें। || પછી પહેલાંની જેમ, પડદાના ડૉક્ટર જેટલી છૂટ આપે તેટલું.
+# retina | High minus number, diabetes in the eye or a weak retina || ज़्यादा माइनस नंबर, आँख में मधुमेह का असर या कमज़ोर पर्दा || વધુ માઇનસ નંબર, આંખમાં ડાયાબિટીસની અસર કે નબળો પડદો
+= A strain with the breath held can burst a tiny vessel on the retina, even in a healthy young person. This has been reported after a yoga backbend. A sudden head-down pose has been linked with bleeding in the eye in one person with short sight. These events are rare. || साँस रोककर ज़ोर लगाने से पर्दे की एक महीन नली फट सकती है, स्वस्थ युवा में भी। योग में पीछे मुड़ने के बाद ऐसा एक मामला बताया गया है। मायोपिया वाले एक व्यक्ति में अचानक सिर नीचे करने के बाद आँख में ख़ून आने की बात भी दर्ज है। ऐसा बहुत कम होता है। || શ્વાસ રોકીને જોર કરવાથી પડદાની એક ઝીણી નળી ફાટી શકે, સ્વસ્થ યુવાનમાં પણ. યોગમાં પાછળ વળ્યા પછી આવો એક કિસ્સો નોંધાયો છે. માયોપિયાવાળી એક વ્યક્તિમાં અચાનક માથું નીચું કર્યા પછી આંખમાં લોહી આવ્યાનું પણ નોંધાયું છે. આવું ભાગ્યે જ બને છે.
+. If you have bleeding in the eye from diabetes, a new retinal tear or recent retinal laser, ask your eye doctor before any head-down pose, breath holding or fast breathing. || मधुमेह से आँख में ख़ून आया हो, पर्दे में नया छेद हो या हाल में पर्दे का लेज़र हुआ हो, तो सिर नीचे वाले आसन, साँस रोकने या तेज़ श्वास से पहले आँख के डॉक्टर से पूछें। || ડાયાબિટીસથી આંખમાં લોહી આવ્યું હોય, પડદામાં નવું કાણું હોય કે હમણાં પડદાનું લેસર થયું હોય, તો માથું નીચું રહે તેવાં આસન, શ્વાસ રોકવા કે ઝડપી શ્વાસ પહેલાં આંખના ડૉક્ટરને પૂછો.
+# tratak | Tratak, or candle gazing || त्राटक, यानी दीपक को देखना || ત્રાટક, એટલે કે દીવા સામે જોવું
+= Tratak is a practice for attention. It has not been shown to improve sight. If you enjoy it, sit an arm's length or more from a steady flame, look softly for a minute or less, and close the eyes as soon as they water. || त्राटक ध्यान टिकाने का अभ्यास है। इससे नज़र सुधरती है, ऐसा सिद्ध नहीं हुआ। अच्छा लगे तो स्थिर लौ से एक हाथ या ज़्यादा दूर बैठें, एक मिनट या कम नरम नज़र से देखें, और पानी आते ही आँखें बंद कर लें। || ત્રાટક ધ્યાન ટકાવવાનો અભ્યાસ છે. તેનાથી નજર સુધરે છે, એવું સાબિત થયું નથી. ગમે તો સ્થિર જ્યોતથી એક હાથ કે વધુ દૂર બેસો, એક મિનિટ કે ઓછું નરમ નજરે જુઓ, અને પાણી આવે કે તરત આંખો બંધ કરો.
+. Leave it out with dry eyes, a red eye, epilepsy, migraine set off by light, or in the weeks after an eye operation. || सूखी आँखें, लाल आँख, मिर्गी, रोशनी से होने वाला माइग्रेन हो, या ऑपरेशन के बाद के हफ़्ते हों, तो छोड़ दें। || સૂકી આંખો, લાલ આંખ, વાઈ, પ્રકાશથી થતું માઇગ્રેન હોય, કે ઓપરેશન પછીનાં અઠવાડિયાં હોય, તો છોડી દો.
+. Never do tratak on the sun. It can burn the retina for good. || सूर्य पर त्राटक कभी न करें। इससे पर्दा हमेशा के लिए जल सकता है। || સૂર્ય પર ત્રાટક કદી ન કરો. તેનાથી પડદો કાયમ માટે બળી શકે.
+. Children should not do it with an open flame. || बच्चे इसे खुली लौ के साथ न करें। || બાળકો આ ખુલ્લી જ્યોત સાથે ન કરે.
+# glasses | Can yoga remove glasses? || क्या योग से चश्मा उतर सकता है? || શું યોગથી ચશ્માં ઊતરી શકે?
+= No. The number comes from the length and shape of the eye, and no pose, palming or eye movement changes that. Eye rolling and palming can feel restful, and that is all they need to be. A child who stops wearing glasses to "train" the eyes can end up with a lazy eye. || नहीं। नंबर आँख की लंबाई और आकार से आता है, और कोई आसन, पामिंग या आँखें घुमाना उसे नहीं बदलता। आँखें घुमाना और पामिंग आराम दे सकते हैं, और उनका काम इतना ही है। आँखों को "ट्रेन" करने के लिए चश्मा छोड़ देने वाले बच्चे की आँख कमज़ोर (लेज़ी आई) हो सकती है। || ના. નંબર આંખની લંબાઈ અને આકારથી આવે છે, અને કોઈ આસન, પામિંગ કે આંખો ફેરવવાથી તે બદલાતો નથી. આંખો ફેરવવી અને પામિંગ આરામ આપી શકે, અને તેનું કામ એટલું જ છે. આંખોને "ટ્રેન" કરવા ચશ્માં છોડી દેનાર બાળકની આંખ નબળી (લેઝી આઇ) થઈ શકે.
+LINKS eyeexercises.html | Eye exercises || आँखों के व्यायाम || આંખની કસરત | What helps and what cannot, in English || क्या मदद करता है और क्या नहीं, अंग्रेज़ी में || શું મદદ કરે છે અને શું નહીં, અંગ્રેજીમાં
+LINKS glaucoma-treatment.html,glaucoma-hindi.html,glaucomagujarati.html | Glaucoma || काला मोतिया || ઝામર | Drops, laser and surgery || बूँदें, लेज़र और ऑपरेशन || ટીપાં, લેસર અને ઓપરેશન
+# sameday | See an eye doctor the same day for || इनमें उसी दिन आँख के डॉक्टर को दिखाएँ || આમાં તે જ દિવસે આંખના ડૉક્ટરને બતાવો
+. New flashes of light, many new black spots, or a curtain over part of your view || रोशनी की नई चमक, बहुत से नए काले धब्बे, या नज़र के एक हिस्से पर परदा || પ્રકાશના નવા ઝબકારા, ઘણાં નવાં કાળાં ધાબાં, કે નજરના એક ભાગ પર પડદો
+. Sudden loss or blurring of sight || अचानक दिखना बंद होना या धुंधला होना || અચાનક દેખાતું બંધ થવું કે ઝાંખું થવું
+. A painful red eye, or coloured rings around lights || दर्द वाली लाल आँख, या बत्ती के चारों ओर रंगीन घेरे || દુખાવાવાળી લાલ આંખ, કે લાઇટની આસપાસ રંગીન કૂંડાળાં
+. After an operation: more pain, more redness or falling sight || ऑपरेशन के बाद: बढ़ता दर्द, बढ़ती लाली या घटती नज़र || ઓપરેશન પછી: વધતો દુખાવો, વધતી લાલાશ કે ઘટતી નજર
+WIDGET call
+SRC Jasien JV et al. Intraocular pressure rise in subjects with and without glaucoma during four common yoga positions. PLoS One 2015. | https://doi.org/10.1371/journal.pone.0144505
+SRC Shajiei TD et al. The effect of yoga on intraocular pressure using the iCare HOME2 tonometer. Klin Monbl Augenheilkd 2024. | https://doi.org/10.1055/a-2200-3970
+SRC Baskaran M et al. Intraocular pressure changes and ocular biometry during Sirsasana. Ophthalmology 2006. | https://doi.org/10.1016/j.ophtha.2006.02.063
+SRC Swathi N et al. Intraocular pressure changes following three head below the heart postures. Int J Yoga 2023. | https://doi.org/10.4103/ijoy.ijoy_28_23
+SRC Zaher O et al. Relaxation techniques and intraocular pressure in glaucoma: systematic review and meta-analysis. Can J Ophthalmol 2024. | https://doi.org/10.1016/j.jcjo.2023.06.007
+SRC Parvus MN et al. Valsalva retinopathy after yoga. J Vitreoretin Dis 2023. | https://doi.org/10.1177/24741264231166782
+SRC Posterior vitreous detachment precipitated by yoga. Cureus 2018. | https://doi.org/10.7759/cureus.2109
+SRC American Academy of Ophthalmology. When can I resume exercise after eye surgery? | https://www.aao.org/eye-health/tips-prevention/when-can-i-resume-exercise-2
+===
+@slug yoga-safety-health-problems
+@title Yoga With High BP, Heart, Back or Pregnancy: What to Avoid
+@desc Which yoga poses to leave out or change in pregnancy, high blood pressure, heart disease, back pain, weak bones, knee pain and after surgery.
+@name Yoga with a health problem || तकलीफ़ के साथ योग || તકલીફ સાથે યોગ
+@sub What to leave out, and what you can still enjoy || क्या छोड़ें, और क्या फिर भी कर सकते हैं || શું છોડવું, અને શું તોય કરી શકાય
+@hero half-bend sidelie seat-twist
+@who adult
+= Almost everyone can do some yoga. This page is a guide for talking with your own doctor, not a replacement for that talk. Take it to your next visit. || लगभग हर व्यक्ति कुछ योग कर सकता है। यह पेज अपने डॉक्टर से बात करने में मदद के लिए है, उस बातचीत की जगह नहीं। अगली बार डॉक्टर के पास इसे साथ ले जाएँ। || લગભગ દરેક વ્યક્તિ થોડો યોગ કરી શકે. આ પેજ તમારા ડૉક્ટર સાથે વાત કરવામાં મદદ માટે છે, એ વાતની જગ્યાએ નહીં. બીજી વાર ડૉક્ટર પાસે જાઓ ત્યારે સાથે લઈ જાઓ.
+# pick | Mark your own list || अपनी सूची बनाएँ || તમારી યાદી બનાવો
+WIDGET health
+# pregnancy | Pregnancy || गर्भावस्था || ગર્ભાવસ્થા
+= Ask your obstetrician first, even if you have done yoga for years. In small studies, gentle yoga in a normal pregnancy was safe and helped with stress and back pain. A class for pregnant women is the best place to do it. || बरसों से योग करती हों, तब भी पहले अपनी स्त्री रोग विशेषज्ञ से पूछें। छोटे अध्ययनों में सामान्य गर्भावस्था में हल्का योग सुरक्षित रहा और तनाव और कमर दर्द में मदद मिली। गर्भवती महिलाओं की कक्षा इसके लिए सबसे अच्छी जगह है। || વર્ષોથી યોગ કરતાં હો, તો પણ પહેલાં તમારા સ્ત્રીરોગ નિષ્ણાતને પૂછો. નાના અભ્યાસોમાં સામાન્ય ગર્ભાવસ્થામાં હળવો યોગ સલામત રહ્યો અને તણાવ અને કમરના દુખાવામાં મદદ મળી. ગર્ભવતી બહેનો માટેનો વર્ગ આ માટે સૌથી સારી જગ્યા છે.
+- Lying on the belly, strong twists, deep backbends, jumping and head-down poses || पेट के बल लेटना, ज़ोर से मुड़ना, पीछे ज़्यादा झुकना, कूदना और सिर नीचे वाले आसन || પેટ પર સૂવું, જોરથી વળવું, પાછળ વધુ નમવું, કૂદવું અને માથું નીચું રહે તેવાં આસન
+- Lying flat on the back for more than a few minutes from the fourth month || चौथे महीने से पीठ के बल कुछ मिनट से ज़्यादा सीधे लेटना || ચોથા મહિનાથી પીઠ પર થોડી મિનિટથી વધુ સીધા સૂવું
+- Holding the breath, Kapalabhati, Bhastrika and hot rooms || साँस रोकना, कपालभाति, भस्त्रिका और बहुत गर्म कमरा || શ્વાસ રોકવો, કપાલભાતિ, ભસ્ત્રિકા અને બહુ ગરમ ઓરડો
++ Cat and cow, butterfly, warrior beside a wall, belly breathing, resting on the left side || बिल्ली और गाय, तितली, दीवार के पास वीरभद्रासन, पेट से साँस, बाईं करवट विश्राम || બિલાડી અને ગાય, પતંગિયું, દીવાલ પાસે વીરભદ્રાસન, પેટથી શ્વાસ, ડાબે પડખે વિશ્રામ
+! Stop and call your doctor for bleeding, fluid leaking, regular tightening of the belly, chest pain, a bad headache, blurred sight, or if the baby moves less. || ख़ून आए, पानी जाए, पेट बार-बार कसे, सीने में दर्द, तेज़ सिरदर्द, धुंधला दिखे, या बच्चा कम हिले, तो रुकें और डॉक्टर को फ़ोन करें। || લોહી પડે, પાણી જાય, પેટ વારંવાર કડક થાય, છાતીમાં દુખાવો, સખત માથાનો દુખાવો, ઝાંખું દેખાય, કે બાળક ઓછું ફરકે, તો અટકો અને ડૉક્ટરને ફોન કરો.
+# bp | High blood pressure || हाई ब्लड प्रेशर || હાઈ બ્લડ પ્રેશર
+= Keep taking your tablets. If your pressure is not yet controlled, ask your doctor before you start. || अपनी गोलियाँ लेते रहें। ब्लड प्रेशर अभी क़ाबू में न हो, तो शुरू करने से पहले डॉक्टर से पूछें। || તમારી ગોળીઓ લેતા રહો. બ્લડ પ્રેશર હજુ કાબૂમાં ન હોય, તો શરૂ કરતા પહેલાં ડૉક્ટરને પૂછો.
+- Headstand, shoulder stand and long head-down poses || शीर्षासन, सर्वांगासन और देर तक सिर नीचे वाले आसन || શીર્ષાસન, સર્વાંગાસન અને લાંબો સમય માથું નીચું રહે તેવાં આસન
+- Kapalabhati, Bhastrika and breath holding || कपालभाति, भस्त्रिका और साँस रोकना || કપાલભાતિ, ભસ્ત્રિકા અને શ્વાસ રોકવો
+- Long holds with the arms overhead or the muscles hard || हाथ सिर के ऊपर रखकर या मांसपेशियाँ कड़ी करके देर तक रुकना || હાથ માથા ઉપર રાખીને કે સ્નાયુ કડક કરીને લાંબું રોકાવું
++ Easy standing and sitting poses, long breath out, Anulom Vilom without holding, Shavasana || खड़े और बैठे हुए आसान आसन, लंबी साँस छोड़ना, बिना रोके अनुलोम विलोम, शवासन || ઊભા અને બેઠેલાં સહેલાં આસન, લાંબો શ્વાસ છોડવો, રોક્યા વિના અનુલોમ વિલોમ, શવાસન
+> Blood pressure tablets can make you dizzy when you stand up fast. Come up slowly. || ब्लड प्रेशर की गोलियों से अचानक खड़े होने पर चक्कर आ सकता है। धीरे उठें। || બ્લડ પ્રેશરની ગોળીઓથી ઝડપથી ઊભા થતાં ચક્કર આવી શકે. ધીમે ઊઠો.
+# heart | Heart disease || हृदय रोग || હૃદયરોગ
+= After a heart attack, stent, bypass, pacemaker or heart failure, start only when your heart doctor agrees, and best within a cardiac rehabilitation programme. || हार्ट अटैक, स्टेंट, बाईपास, पेसमेकर या हार्ट फ़ेलियर के बाद हृदय के डॉक्टर के हाँ कहने पर ही शुरू करें, बेहतर हो कि कार्डियक रिहैबिलिटेशन कार्यक्रम में। || હાર્ટ એટેક, સ્ટેન્ટ, બાયપાસ, પેસમેકર કે હાર્ટ ફેલ્યોર પછી હૃદયના ડૉક્ટર હા પાડે ત્યારે જ શરૂ કરો, બને તો કાર્ડિયાક રિહેબિલિટેશન કાર્યક્રમમાં.
+- Everything on the blood pressure list || ब्लड प्रेशर की सूची की सब बातें || બ્લડ પ્રેશરની યાદીની બધી બાબતો
+- Fast rounds of Surya Namaskar || तेज़ सूर्य नमस्कार || ઝડપી સૂર્ય નમસ્કાર
+- Pressing down through the arms in the first weeks after bypass surgery || बाईपास के बाद पहले हफ़्तों में हाथों पर ज़ोर देना || બાયપાસ પછીનાં પહેલાં અઠવાડિયાંમાં હાથ પર જોર આપવું
++ Chair poses, quiet breathing, and Shavasana with the back raised || कुर्सी वाले आसन, शांत श्वास, और पीठ ऊँची रखकर शवासन || ખુરશીવાળાં આસન, શાંત શ્વાસ, અને પીઠ ઊંચી રાખીને શવાસન
+! Chest pain, pain in the arm or jaw, or sudden breathlessness: stop and call 108 or 112. || सीने में दर्द, बाँह या जबड़े में दर्द, या अचानक साँस फूलना: रुकें और 108 या 112 पर फ़ोन करें। || છાતીમાં દુખાવો, હાથ કે જડબામાં દુખાવો, કે અચાનક શ્વાસ ચડવો: અટકો અને 108 કે 112 પર ફોન કરો.
+# back | Back and neck problems || कमर और गर्दन की तकलीफ़ || કમર અને ગરદનની તકલીફ
+= For ordinary long-lasting back pain, gentle movement is better than rest. A slipped disc, sciatica or a recent injury needs a doctor or physiotherapist first. || लंबे समय के आम कमर दर्द में आराम से बेहतर है हल्का हिलना-डुलना। स्लिप डिस्क, साइटिका या हाल की चोट में पहले डॉक्टर या फ़िज़ियोथेरेपिस्ट को दिखाएँ। || લાંબા સમયના સામાન્ય કમરના દુખાવામાં આરામ કરતાં હળવું હલનચલન સારું. સ્લિપ ડિસ્ક, સાયટિકા કે તાજેતરની ઈજામાં પહેલાં ડૉક્ટર કે ફિઝિયોથેરાપિસ્ટને બતાવો.
+- Touching the toes, plough, strong twists and lifting both legs together || पैर छूना, हलासन, ज़ोर से मुड़ना और दोनों पैर साथ उठाना || પગ અડવા, હલાસન, જોરથી વળવું અને બંને પગ સાથે ઊંચકવા
+- Headstand, shoulder stand and neck rolling || शीर्षासन, सर्वांगासन और गर्दन गोल घुमाना || શીર્ષાસન, સર્વાંગાસન અને ગરદન ગોળ ફેરવવી
++ Small cat and cow, low cobra on the elbows, lying with the calves on a chair || छोटी बिल्ली और गाय, कोहनियों पर नीचा भुजंगासन, पिंडलियाँ कुर्सी पर रखकर लेटना || નાની બિલાડી અને ગાય, કોણી પર નીચું ભુજંગાસન, પિંડી ખુરશી પર રાખીને સૂવું
+! New weakness or numbness in a leg, or trouble passing or holding urine or stool, needs a hospital the same day. || पैर में नई कमज़ोरी या सुन्नपन, या पेशाब-मल करने या रोकने में दिक़्क़त हो, तो उसी दिन अस्पताल जाएँ। || પગમાં નવી નબળાઈ કે ખાલી ચડવી, કે પેશાબ-ઝાડો કરવામાં કે રોકવામાં તકલીફ હોય, તો તે જ દિવસે હૉસ્પિટલ જાઓ.
+# bones | Weak bones (osteoporosis) || कमज़ोर हड्डियाँ (ऑस्टियोपोरोसिस) || નબળાં હાડકાં (ઓસ્ટિયોપોરોસિસ)
+= Doctors have reported spine fractures in people with weak bones who did poses that round the back forward. Standing poses beside a support are a better choice. || कमज़ोर हड्डियों वाले लोगों में पीठ को आगे गोल मोड़ने वाले आसनों के बाद रीढ़ की हड्डी टूटने के मामले बताए गए हैं। सहारे के पास खड़े होकर किए जाने वाले आसन बेहतर हैं। || નબળાં હાડકાંવાળા લોકોમાં પીઠ આગળ ગોળ વાળતાં આસન પછી કરોડનાં હાડકાં તૂટ્યાના કિસ્સા નોંધાયા છે. ટેકા પાસે ઊભા રહીને કરાતાં આસન વધુ સારાં છે.
+- Toe touching, rabbit, plough and any pose that rounds the back strongly || पैर छूना, शशांकासन, हलासन और पीठ को ज़्यादा गोल करने वाला कोई भी आसन || પગ અડવા, શશાંકાસન, હલાસન અને પીઠ વધુ ગોળ કરતું કોઈ પણ આસન
+- Strong twists, and lifting the head to the knee while lying down || ज़ोर से मुड़ना, और लेटकर सिर घुटने तक उठाना || જોરથી વળવું, અને સૂતાં સૂતાં માથું ઘૂંટણ સુધી ઊંચકવું
++ Tadasana, tree by a wall, warrior with a chair, bending from the hips with a straight back || ताड़ासन, दीवार के पास वृक्षासन, कुर्सी के सहारे वीरभद्रासन, पीठ सीधी रखकर कूल्हों से झुकना || તાડાસન, દીવાલ પાસે વૃક્ષાસન, ખુરશીના ટેકે વીરભદ્રાસન, પીઠ સીધી રાખીને થાપાથી નમવું
+# knees | Knee and hip pain || घुटने और कूल्हे का दर्द || ઘૂંટણ અને થાપાનો દુખાવો
+- Vajrasana, full lotus and deep squatting if they hurt || वज्रासन, पूरा पद्मासन और गहरा उकड़ू बैठना, अगर दर्द हो || વજ્રાસન, પૂરું પદ્માસન અને ઊંડું ઉભડક બેસવું, જો દુખે
+- After a hip or knee replacement, any bend or twist your surgeon has ruled out || कूल्हा या घुटना बदलने के बाद, वह मोड़ जो सर्जन ने मना किया हो || થાપો કે ઘૂંટણ બદલાવ્યા પછી, સર્જને ના પાડી હોય તેવો વળાંક
++ Chair poses, and lying poses with a pillow under the knee || कुर्सी वाले आसन, और घुटने के नीचे तकिया रखकर लेटने वाले आसन || ખુરશીવાળાં આસન, અને ઘૂંટણ નીચે ઓશીકું રાખીને સૂવાનાં આસન
+# dizzy | Dizziness and epilepsy || चक्कर और मिर्गी || ચક્કર અને વાઈ
+- Quick changes between lying, sitting and standing, and balancing without support || लेटने, बैठने और खड़े होने में जल्दी-जल्दी बदलाव, और बिना सहारे संतुलन || સૂવા, બેસવા અને ઊભા થવામાં ઝડપી ફેરફાર, અને ટેકા વગર સંતુલન
+- Fast breathing if you have epilepsy, as it can bring on a fit || मिर्गी हो तो तेज़ श्वास, क्योंकि इससे दौरा आ सकता है || વાઈ હોય તો ઝડપી શ્વાસ, કારણ કે તેનાથી ખેંચ આવી શકે
++ Sitting poses, and standing poses with a hand on the wall || बैठकर किए जाने वाले आसन, और दीवार पर हाथ रखकर खड़े आसन || બેસીને કરાતાં આસન, અને દીવાલ પર હાથ રાખીને ઊભાં આસન
+# surgery | After an operation, or with a hernia || ऑपरेशन के बाद, या हर्निया में || ઓપરેશન પછી, કે હર્નિયામાં
+= After surgery on the belly, including a caesarean, you usually need to avoid strain for at least six weeks, and longer after a big operation. Walk first. Ask at your check-up when you may start poses. || पेट के ऑपरेशन के बाद, जिसमें सिज़ेरियन भी है, आम तौर पर कम से कम छह हफ़्ते ज़ोर नहीं लगाना चाहिए, और बड़े ऑपरेशन के बाद और ज़्यादा समय। पहले टहलें। जाँच के समय पूछें कि आसन कब शुरू कर सकते हैं। || પેટના ઓપરેશન પછી, જેમાં સિઝેરિયન પણ છે, સામાન્ય રીતે ઓછામાં ઓછાં છ અઠવાડિયાં જોર ન કરવું, અને મોટા ઓપરેશન પછી વધુ સમય. પહેલાં ચાલો. તપાસ વખતે પૂછો કે આસન ક્યારે શરૂ કરી શકાય.
+- Cobra, locust, bridge, twists, Kapalabhati and lifting both legs || भुजंगासन, शलभासन, सेतु बंधासन, मोड़ वाले आसन, कपालभाति और दोनों पैर उठाना || ભુજંગાસન, શલભાસન, સેતુ બંધાસન, વળાંકવાળાં આસન, કપાલભાતિ અને બંને પગ ઊંચકવા
++ Walking, belly breathing without pushing, and quiet sitting || टहलना, बिना ज़ोर के पेट से साँस, और शांत बैठना || ચાલવું, જોર વગર પેટથી શ્વાસ, અને શાંત બેસવું
+LINKS yoga-glaucoma-after-eye-surgery.html | Eye problems and eye operations || आँख की तकलीफ़ और ऑपरेशन || આંખની તકલીફ અને ઓપરેશન | Glaucoma, retina, cataract and LASIK || काला मोतिया, पर्दा, मोतियाबिंद और लेसिक || ઝામર, પડદો, મોતિયો અને લેસિક
+# diabetes | Diabetes || मधुमेह || ડાયાબિટીસ
+. If you take insulin or tablets that can lower sugar, do not practise on a long empty stomach. Keep sugar or glucose beside you. || इंसुलिन या शुगर घटाने वाली ऐसी गोलियाँ लेते हों जिनसे शुगर बहुत गिर सकती है, तो देर तक ख़ाली पेट रहकर न करें। चीनी या ग्लूकोज़ पास रखें। || ઇન્સ્યુલિન કે શુગર બહુ ઘટાડી શકે તેવી ગોળીઓ લેતા હો, તો લાંબા સમયથી ખાલી પેટે ન કરો. ખાંડ કે ગ્લુકોઝ પાસે રાખો.
+. If your feet have lost feeling, look at the soles after practice. || पैरों में सुन्नपन हो, तो अभ्यास के बाद तलवे देखें। || પગમાં સંવેદના ઓછી હોય, તો અભ્યાસ પછી તળિયાં જુઓ.
+. If diabetes has caused bleeding in the eye, read [Yoga and your eyes](yoga-glaucoma-after-eye-surgery.html#retina) first. || मधुमेह से आँख में ख़ून आया हो, तो पहले [योग और आपकी आँखें](yoga-glaucoma-after-eye-surgery.html#retina) पढ़ें। || ડાયાબિટીસથી આંખમાં લોહી આવ્યું હોય, તો પહેલાં [યોગ અને તમારી આંખો](yoga-glaucoma-after-eye-surgery.html#retina) વાંચો.
+WIDGET stop
+SRC Common Yoga Protocol, Ministry of Ayush, Government of India (limits listed for each pose). | https://www.mea.gov.in/images/pdf/common-yoga-protocol-english.pdf
+SRC Yoga in pregnancy. Clin Obstet Gynecol 2016. | https://doi.org/10.1097/GRF.0000000000000210
+SRC NHS. Exercise in pregnancy. | https://www.nhs.uk/pregnancy/keeping-well/exercise/
+SRC Sfeir JG et al. Vertebral compression fractures associated with yoga: a case series. Eur J Phys Rehabil Med 2018. | https://doi.org/10.23736/S1973-9087.18.05034-7
+SRC Sinaki M. Yoga spinal flexion positions and vertebral compression fracture. Pain Pract 2013. | https://doi.org/10.1111/j.1533-2500.2012.00545.x
+SRC Cramer H et al. Adverse events associated with yoga: systematic review of case reports. PLoS One 2013. | https://doi.org/10.1371/journal.pone.0075515

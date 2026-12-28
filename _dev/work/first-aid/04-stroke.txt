@@ -1,0 +1,28 @@
+@slug first-aid-stroke-paralysis
+@icon fa-brain
+@group 1
+@title Stroke (Paralysis Attack) Signs and First Aid: Act FAST
+@desc How to spot a stroke with the face, arm and speech check, why the first hours matter, and what the family must not give. In English, Hindi and Gujarati.
+@name Stroke, paralysis attack || लकवा, ब्रेन स्ट्रोक || લકવો, બ્રેઇન સ્ટ્રોક
+@sub Face, arm, speech: check and go at once || चेहरा, बाँह, बोली: जाँचें और तुरंत निकलें || ચહેરો, હાથ, બોલી: તપાસો અને તરત નીકળો
+@say Face droops, arm weak, speech unclear || चेहरा टेढ़ा, बाँह कमज़ोर, बोली अस्पष्ट || ચહેરો વાંકો, હાથ નબળો, બોલી અસ્પષ્ટ
+C **Face:** ask for a smile. One side droops || **चेहरा:** मुस्कुराने को कहें। एक तरफ़ लटके || **ચહેરો:** હસવાનું કહો. એક બાજુ લબડે
+C **Arm:** ask to raise both arms. One falls or cannot lift || **बाँह:** दोनों बाँहें उठाने को कहें। एक गिरे या न उठे || **હાથ:** બંને હાથ ઊંચા કરવા કહો. એક પડી જાય કે ઊંચો ન થાય
+C **Speech:** ask to say a short sentence. It is slurred, strange or absent || **बोली:** छोटा वाक्य बोलने को कहें। लड़खड़ाए, अजीब हो या न निकले || **બોલી:** નાનું વાક્ય બોલવા કહો. લથડે, વિચિત્ર હોય કે ન નીકળે
+C Sudden loss of **balance**, sudden loss of **sight** or double vision, or the worst **headache** of their life || अचानक **संतुलन** बिगड़े, अचानक **दिखना** बंद हो या दो-दो दिखे, या जीवन का सबसे तेज़ **सिरदर्द** हो || અચાનક **સંતુલન** બગડે, અચાનક **દેખાતું** બંધ થાય કે બે-બે દેખાય, અથવા જીવનનો સૌથી તીવ્ર **માથાનો દુખાવો** થાય
+> One sign is enough. Go even if it passes off in a few minutes: it can be a warning of a bigger stroke. || एक लक्षण भी काफ़ी है। कुछ मिनट में ठीक हो जाए तब भी जाएँ: यह बड़े स्ट्रोक की चेतावनी हो सकती है। || એક લક્ષણ પણ પૂરતું છે. થોડી મિનિટમાં મટી જાય તો પણ જાઓ: એ મોટા સ્ટ્રોકની ચેતવણી હોઈ શકે.
+# Do this now || अभी यह करें || હમણાં આ કરો
+1 **Call 112** (or 108) and say "stroke" or "paralysis attack". || **112** (या 108) पर कॉल करें और कहें "लकवा" या "स्ट्रोक"। || **112** (અથવા 108) પર ફોન કરો અને કહો "લકવો" કે "સ્ટ્રોક".
+1 **Note the time** when the person was last well. The hospital will ask this first. || व्यक्ति आख़िरी बार **किस समय ठीक था, नोट करें**। अस्पताल सबसे पहले यही पूछेगा। || વ્યક્તિ છેલ્લે **કયા સમયે બરાબર હતી તે નોંધો**. હોસ્પિટલ સૌથી પહેલાં એ જ પૂછશે.
+1 Go to a hospital with a **CT scan and a stroke team**, open day and night. Ask the ambulance team which one. || दिन-रात **CT स्कैन और स्ट्रोक टीम** वाले अस्पताल जाएँ। कौन सा, एम्बुलेंस टीम से पूछें। || દિવસ-રાત **CT સ્કૅન અને સ્ટ્રોક ટીમ** હોય તેવી હોસ્પિટલ જાઓ. કઈ, તે એમ્બ્યુલન્સ ટીમને પૂછો.
+1 Lay the person down with someone beside them. If drowsy or vomiting, turn them **on one side**. || व्यक्ति को लिटाएँ, कोई पास रहे। सुस्ती या उल्टी हो तो **करवट** दिलाएँ। || વ્યક્તિને સુવડાવો, કોઈ પાસે રહે. ઘેન કે ઊલટી હોય તો **પડખે** ફેરવો.
+P side | Drowsy or vomiting: on one side || सुस्ती या उल्टी: करवट लिटाएँ || ઘેન કે ઊલટી: પડખે સુવડાવો
+1 If they have diabetes and you have a meter, check the sugar. Low sugar can look like a stroke. Do not delay leaving for it. || डायबिटीज़ हो और मशीन हो तो शुगर जाँचें। कम शुगर भी स्ट्रोक जैसी दिख सकती है। इसके लिए निकलने में देर न करें। || ડાયાબિટીસ હોય અને મશીન હોય તો સુગર તપાસો. ઓછી સુગર પણ સ્ટ્રોક જેવી દેખાઈ શકે. તે માટે નીકળવામાં મોડું ન કરો.
+X **No food, water or tablets.** Swallowing may be weak, and the food can go into the lungs. || **खाना, पानी या गोली न दें।** निगलना कमज़ोर हो सकता है और चीज़ फेफड़ों में जा सकती है। || **ખોરાક, પાણી કે ગોળી ન આપો.** ગળવાની શક્તિ નબળી હોઈ શકે અને વસ્તુ ફેફસાંમાં જઈ શકે.
+X **No aspirin.** Some strokes are from bleeding, and only a scan can tell. || **एस्पिरिन न दें।** कुछ स्ट्रोक ख़ून बहने से होते हैं, यह केवल स्कैन से पता चलता है। || **એસ્પિરિન ન આપો.** કેટલાક સ્ટ્રોક લોહી વહેવાથી થાય છે, તે ફક્ત સ્કૅનથી ખબર પડે.
+X No extra blood pressure tablet, massage, injection at a small clinic, or waiting for morning. || ब्लड प्रेशर की अतिरिक्त गोली, मालिश, छोटे क्लिनिक का इंजेक्शन या सुबह का इंतज़ार नहीं। || બ્લડ પ્રેશરની વધારાની ગોળી, માલિશ, નાના ક્લિનિકનું ઇન્જેક્શન કે સવારની રાહ નહીં.
+. The clot-dissolving injection works best early and is usually given within **4 and a half hours**. Some people can have the clot removed up to 24 hours later. Every minute saved protects the brain. || थक्का घोलने वाला इंजेक्शन जितनी जल्दी, उतना अच्छा; आमतौर पर **साढ़े चार घंटे** के अंदर दिया जाता है। कुछ लोगों में 24 घंटे तक थक्का निकाला जा सकता है। हर बचा मिनट दिमाग़ को बचाता है। || ગઠ્ઠો ઓગાળતું ઇન્જેક્શન જેટલું વહેલું તેટલું સારું; સામાન્ય રીતે **સાડા ચાર કલાક**માં અપાય છે. કેટલાક લોકોમાં 24 કલાક સુધી ગઠ્ઠો કાઢી શકાય છે. દરેક બચેલી મિનિટ મગજને બચાવે છે.
+. Sudden loss of sight in one eye can also be a kind of stroke, in the eye. Treat it as an emergency. || एक आँख से अचानक दिखना बंद होना भी आँख का स्ट्रोक हो सकता है। इसे इमरजेंसी मानें। || એક આંખે અચાનક દેખાતું બંધ થવું એ પણ આંખનો સ્ટ્રોક હોઈ શકે. તેને ઇમરજન્સી ગણો.
+@src American Stroke Association, stroke guideline 2026 | https://newsroom.heart.org/news/new-guideline-expands-stroke-treatment-for-adults-offers-first-pediatric-stroke-guidance
+@src Resuscitation Council UK, first aid guidelines 2025 | https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+@src The Week, World Stroke Day 2026: what to do immediately | https://www.theweek.in/news/health/2026/10/25/world-stroke-day-2026-how-to-recognise-a-stroke-and-what-to-do-immediately.html

@@ -2,7 +2,7 @@ title: Three
 sub: Count it, sort it, name the feeling
 lead: At three, everything is taught through hands, songs and your voice. Nothing here needs a desk. If you do only one thing a day, talk about what you are both looking at and wait for the answer.
 brain: Words are growing fast. A three-year-old learns new ones best from real conversation, not from a list. | They can hold one or two instructions in mind. Three is often too many. | Counting is still partly a song. Touching one thing for each number turns it into maths. | Big feelings arrive before the words for them. Naming a feeling helps it pass.
-goals: Counts up to 5 things by touching each one, and gives you 3 when asked | Matches and sorts by colour, size or shape | Continues a simple pattern such as red, blue, red, blue | Speaks in short sentences and asks what, where and why | Names happy, sad, angry and scared in self or others | Waits for a short turn, and tidies up with help
+goals: Counts up to 5 things by touching each one, and gives you 3 when asked | Matches and sorts by colour, size or shape | Continues a simple pattern such as red, blue, red, blue | Speaks in short sentences and asks what, where and why | Names happy, sad, angry and scared in self or others | Waits for a short turn, and tidies up with help | Follows two or three orders in the right order, and gives them to a toy robot
 shelf: Wooden blocks | A big 6 to 9 piece puzzle | Picture books you can read again and again | Play dough | Picture lotto or matching cards | A ball | Crayons and plain paper
 projects: A nature box: one treasure from each walk, sorted together at the end of the month | My feelings book: five drawn faces, one feeling on each page | A block city: build, count the towers, name the shapes, take a photo, knock it down
 skip: Do not teach letters by force. Hearing rhymes and stories comes first. | Do not correct counting mid-way. Count along once, slowly, touching each thing. | Do not expect sharing without help. It is still being learnt.
@@ -17,6 +17,10 @@ A: Give one clear instruction, then let your child give you one. You are the rob
 q Give me two spoons. Now give me one. How many do I have altogether? = Three. Count them together by touching each one.
 q Look at these two socks and this shoe. Which one is different? = The shoe. The socks are a pair.
 q Which part of your body do you hear with? = Ears. Cover them and see what changes.
+R: Shadow match: hold a spoon, a cup and a toy near a lamp. Which shadow belongs to which?
+C: First, then: "First touch your nose, then jump." Two orders, in the right order.
+q I say: first clap, then jump. What do you do first? = Clap. Do it together, then let your child give you two orders.
+q What makes this shadow? (Hold a spoon behind a sheet of paper.) = A spoon. The shape of the shadow tells us.
 2 Big and small
 M: Line up three cups from small to big. Say big, bigger, biggest.
 L: Which lid fits which box? Let your child try, fail and try again.
@@ -27,6 +31,10 @@ A: Tidy-up rule: every toy has a home. Make picture labels for the boxes.
 q Which is bigger, your hand or my hand? How can we check? = Put them palm to palm. The bigger one sticks out.
 q Three teddies: big, middle, small. And three bowls. Which bowl is for the small teddy? = The small bowl. Match small with small.
 q What do we do when we drop something? = Pick it up or ask for help. Dropping things happens to everyone.
+R: Nesting cups: which cup hides inside which? Let your child find the order by trying.
+C: Teddy walks: "One step. Stop. One step." A robot only moves when it is told.
+q Can a big cup go inside a small cup? = No. Try it. The small one goes inside the big one.
+q Teddy only moves when we say "step". I say "step, step". How many steps? = Two steps. Move the teddy and count.
 3 Colours and sorting
 M: Sort blocks or bottle caps the size of your palm by colour. Which pile has more?
 L: Sort the same things a second way, by size. One group can be sorted in many ways.
@@ -37,6 +45,10 @@ A: Ask "How did you sort them?" Explaining a rule is the start of computer think
 q Here are three red blocks and one blue block. Which colour has more? = Red. Three is more than one.
 q Apple, tomato, banana. Which one is not red? = The banana.
 q Your friend is crying. How does your friend feel, and what could you do? = Sad or hurt. You could ask, bring a toy, or fetch a grown-up.
+R: Colour spy: "I see something red in this room." Take turns with small clues.
+C: If and then: "If I show red, stop. If I show green, walk."
+q Red means stop and green means walk. I show red. What do you do? = Stop. Then swap, and let your child hold up the colours.
+q I am thinking of something yellow that we eat and peel. What is it? = A banana. Three clues together point to one answer.
 4 Counting to three
 M: Three claps, three jumps, three grapes cut in quarters. Always touch and count.
 L: Hide one of three toys while eyes are closed. Which is missing?
@@ -47,6 +59,10 @@ A: Ask before touching other people's things. "May I?"
 q Clap three times. Now jump two times. Which did you do more? = Clapping. Three is more than two.
 q Here are a car, a spoon and a ball. Close your eyes. I take one away. What is missing? = Whatever you hid. Start with three things, later four.
 q Is ice hot or cold? What happens when we hold it? = Cold. It melts into water. Use one big block, not small cubes.
+R: Cup game: hide a toy under one of three cups. Move two cups slowly. Where is it?
+C: Again, again: "Do this three times: tap, tap, tap." A loop is doing the same thing again.
+q Clap three times. Did you do the same thing again and again? = Yes, one clap, three times. Computers call that a loop.
+q The toy is not under the first cup and not under the second. There are three cups. Where is it? = Under the third cup. It is the only place left.
 5 Circles, squares, triangles
 M: Shape hunt at home: clock, window, slice of bread. How many corners?
 L: Fit the shape in the hole. Turn it until it goes in.
@@ -57,6 +73,10 @@ A: Follow a picture plan: three drawings of what we will do today.
 q How many corners does this book have? = Four. Touch each one.
 q Will the ball roll or slide? And the box? = The ball rolls because it is round. The box slides.
 q Someone pushes you in play. What can you say? = "Stop, I don't like that." Then tell a grown-up if it goes on.
+R: Turn a triangle block round and upside down. Is it still a triangle?
+C: Make a path of cushions. Say "forward" or "turn" and let your child move.
+q I turn the triangle upside down. Is it still a triangle? = Yes. It still has three sides and three corners.
+q You want to get to the door. Do you go forward or do you stay still? = Forward. Say each step aloud on the way.
 6 Patterns
 M: Make a pattern with spoons and cups. Let your child add the next one.
 L: Clap patterns: clap, tap, clap, tap. Stop and let your child finish.
@@ -67,6 +87,10 @@ A: Morning order: brush, dress, eat. What happens if we mix it up?
 q Spoon, cup, spoon, cup, spoon ... what comes next? = Cup.
 q Clap, clap, stamp, clap, clap ... what comes next? = Stamp.
 q When you feel very angry, what can your body do to feel calm? = Slow breaths, a hug, a drink of water, or a quiet corner.
+R: What is missing from my row: red, blue, red, blue, gap, blue?
+C: Make a bead or block pattern, then "run it again" to make a second one just the same.
+q Red, blue, red, blue, red. What comes next? = Blue. The two colours take turns.
+q Stir, stir, tap. Stir, stir, tap. What comes after the next stir, stir? = Tap. The same three moves come round again.
 7 Four and five
 M: Five fingers. Show four. Show two on one hand and two on the other.
 L: Puzzle pieces: find the corner or the piece with the face first.
@@ -77,6 +101,10 @@ A: Safe and unsafe: hot stove, road, scissors. "Stop and ask."
 q Show me four fingers. Show me one more. How many now? = Five. That is the whole hand.
 q Dog, cat, chair. Which one does not belong? = The chair. The others are alive. Accept any answer with a sensible reason.
 q What does a plant need so that it can grow? = Water, light and air. Check it tomorrow.
+R: Half a picture: cover part of a photo. Who or what is hiding there?
+C: Bug hunt: put a sock on a teddy's ear. "Something is wrong. Can you fix it?"
+q I put my shoe on my hand. What is wrong, and how do we fix it? = A shoe goes on a foot. Finding a mistake and fixing it is called debugging.
+q You can see a long trunk behind the curtain. Who is hiding? = An elephant. One part can tell us about the whole.
 8 More and less
 M: Two bowls of large pasta. Which has more? Make them the same.
 L: Guess, then check: will this towel cover the table?
@@ -87,6 +115,10 @@ A: Wait for one minute while you finish something. Praise the waiting.
 q I have four crackers and you have two. Who has more? How can we make it fair? = I have more. I give you one, and we both have three.
 q Which is heavier, a full bottle or an empty bottle? = The full one. The water has weight.
 q Your friend wants the same toy. What can you both do? = Take turns, play together, or find another toy.
+R: Tower race: with ten blocks, is it better to build wide first or tall first?
+C: Snack robot: your child tells you how to put a banana on a plate. Do exactly what is said, with a smile.
+q I want a tall tower that does not fall. Do I put the big block at the bottom or at the top? = At the bottom. Try both and see.
+q The robot must drink water. What comes first, pour or drink? = Pour. If you drink first, the cup is empty.
 9 Sounds and words
 M: Count sounds with eyes closed: I drop coins into a tin. How many?
 L: Who says moo? Who says meow? Then the reverse: what does a duck say?
@@ -97,6 +129,10 @@ A: Is it alive? A phone talks, but does it eat, sleep or feel?
 q Listen: tap, tap, tap, tap. How many taps? = Four. Try again with eyes closed.
 q Cat, hat, dog. Which one does not rhyme? = Dog.
 q The phone can talk. Is the phone alive? = No. It does not eat, grow or feel. People made it.
+R: Which two go together, and why? Sock and shoe, spoon and plate, key and lock.
+C: Sound code: one clap means sit, two claps mean stand.
+q One clap means sit, two claps mean stand. I clap two times. What do you do? = Stand. A code is a message we both agree on.
+q A key goes with a lock. What goes with a toothbrush? = Toothpaste, or teeth. Any answer with a good reason is right.
 10 Building and making
 M: Build a tower. How many blocks before it falls? Try again and compare.
 L: Copy my building: three blocks. Then four.
@@ -107,6 +143,10 @@ A: Make something from waste: a box car, a paper hat. Ideas before toys.
 q This tower has three blocks. I put two more. How many blocks? = Five. Count from the bottom.
 q I put red, then blue on top, then green on top. Which block is at the bottom? = Red. It went first.
 q Your tower fell down. What can we do now? = Try again, or build it wider at the bottom so that it stands better.
+R: Look at a toy from the front and from the back. What can you see now that you could not see before?
+C: Build from orders: "Put the red block on the blue block."
+q Put the red block on the blue one. Which block is at the bottom? = The blue one. Listen for the word "on".
+q You sit in front of teddy and I sit behind. Who can see teddy's face? = You can. I can see only the back.
 11 People and places
 M: Set the table: one plate for each person. How many plates?
 L: Who uses it? Match stethoscope, broom, ladle and bus to a person.
@@ -117,6 +157,10 @@ A: Know a safe grown-up: whom do you ask if you cannot see me?
 q There are four people at the table and three plates. How many more plates? = One more.
 q It is raining. Do we need sunglasses, an umbrella or a blanket? = An umbrella. It keeps us dry.
 q If you cannot see me in a shop, what do you do? = Stand still and call me, then ask someone who works there. Practise it as a game.
+R: Find the way: draw a fat, easy maze with one wrong turn. Follow it with a finger.
+C: Map with three pictures: bed, table, door. Walk the way the pictures say.
+q The path is blocked by a pillow. What can we do? = Go around, climb over or move it. More than one answer works.
+q Our map says bed, then table, then door. Where do we go after the table? = To the door. Point at each picture as you go.
 12 Look what I can do
 M: Count to five anywhere: stairs, buttons, birds. Then back: 5, 4, 3, 2, 1, go!
 L: Memory tray: four things under a cloth. Name what you remember.
@@ -127,3 +171,7 @@ A: Let your child choose tomorrow's plan from two choices.
 q Count backwards from five like a rocket. = 5, 4, 3, 2, 1, go!
 q A baby, a grandfather, a child. Who is the oldest? Who is the youngest? = The grandfather is the oldest. The baby is the youngest.
 q What is one kind thing you did today? = Any true answer. Say yours too.
+R: Remember and add: "I went to the market and bought an apple." Each person adds one thing.
+C: Your child makes a dance of three moves. Draw it, then the whole family dances it.
+q Our dance is jump, turn, clap. What comes after turn? = Clap. A drawing helps everyone to remember the order.
+q I went to the market and bought an apple and a ball. What did I buy? = An apple and a ball. Next time add a third thing.

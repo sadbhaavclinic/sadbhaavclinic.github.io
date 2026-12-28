@@ -1,0 +1,140 @@
+@slug sanatan-hanuman
+@parent sanatan-ramayana#hanuman
+@title Hanuman: His Story, Strength and Service
+@desc Hanuman's birth, his first words, the leap to Lanka, and why the strongest hero of the Ramayana is also the humblest.
+@name Hanuman || हनुमान || હનુમાન
+@sub Strength that never spoke of itself || वह बल जिसने कभी अपनी चर्चा नहीं की || એ બળ જેણે કદી પોતાની વાત ન કરી
+@lead Ask a child who is the strongest in the Ramayana and the answer is Hanuman. Ask Valmiki and he shows us something more: a scholar, a careful messenger, and a person who comes back from the greatest feat of the epic and gives the credit to others. || बच्चे से पूछें कि रामायण में सबसे बलवान कौन है तो उत्तर होगा हनुमान। वाल्मीकि से पूछें तो वे कुछ और भी दिखाते हैं: एक विद्वान, एक सावधान दूत, और वह जो महाकाव्य का सबसे बड़ा पराक्रम करके लौटता है और श्रेय दूसरों को देता है। || બાળકને પૂછો કે રામાયણમાં સૌથી બળવાન કોણ છે તો જવાબ હશે હનુમાન. વાલ્મીકિને પૂછો તો તે કંઈક વધુ બતાવે છે: એક વિદ્વાન, એક સાવધાન દૂત, અને એ જે મહાકાવ્યનું સૌથી મોટું પરાક્રમ કરીને પાછા ફરે છે અને શ્રેય બીજાઓને આપે છે.
+@fact Parents || माता-पिता || માતા-પિતા :: Anjana and Kesari; son of Vayu, the wind || अंजना और केसरी; वायु के पुत्र || અંજના અને કેસરી; વાયુના પુત્ર
+@fact First appears || प्रथम दर्शन || પ્રથમ દર્શન :: Kishkindha Kanda || किष्किंधा कांड || કિષ્કિંધા કાંડ
+@fact Festival || पर्व || તહેવાર :: Hanuman Jayanti, in Chaitra in much of India || हनुमान जयंती, भारत के बड़े भाग में चैत्र में || હનુમાન જયંતી, ભારતના મોટા ભાગમાં ચૈત્રમાં
+@fact Tradition || परंपरा || પરંપરા :: Chiranjivi, one who still lives || चिरंजीवी, जो आज भी जीवित हैं || ચિરંજીવી, જે આજે પણ જીવંત છે
+# The child who leapt at the sun || सूर्य की ओर उछला बालक || સૂર્ય તરફ કૂદેલું બાળક
+= Hungry one morning, the baby sees the red sun and takes it for a ripe fruit. He leaps. Indra strikes him with his thunderbolt, and the blow marks his jaw; hanu means jaw. His father the wind withdraws in grief and nothing can breathe, until the gods bless the boy. Later he plays such tricks in the ashrams that the sages lay a gentle curse: he will not know his strength until someone reminds him. || एक सुबह भूखा बालक लाल सूर्य को पका फल समझता है। वह उछलता है। इंद्र वज्र मारते हैं और उसकी ठोड़ी पर चिह्न बन जाता है; हनु का अर्थ है ठोड़ी। पिता वायु शोक में हट जाते हैं और कोई श्वास नहीं ले पाता, जब तक देवता बालक को वरदान नहीं देते। बाद में वह आश्रमों में ऐसी शरारत करता है कि ऋषि कोमल शाप देते हैं: जब तक कोई याद न दिलाए, उसे अपने बल का ज्ञान नहीं रहेगा। || એક સવારે ભૂખ્યું બાળક લાલ સૂર્યને પાકેલું ફળ સમજે છે. તે કૂદે છે. ઇન્દ્ર વજ્ર મારે છે અને તેની હડપચી પર નિશાન પડે છે; હનુ એટલે હડપચી. પિતા વાયુ શોકમાં ખસી જાય છે અને કોઈ શ્વાસ લઈ શકતું નથી, જ્યાં સુધી દેવો બાળકને વરદાન ન આપે. પછી તે આશ્રમોમાં એવી મસ્તી કરે છે કે ઋષિઓ કોમળ શાપ આપે છે: જ્યાં સુધી કોઈ યાદ ન અપાવે, તેને પોતાના બળનું ભાન નહીં રહે.
+# Four gifts || चार गुण || ચાર ગુણ
+* Speech || वाणी || વાણી
+- Rama praises his grammar and his tone at their first meeting. When he finds Sita, he does not jump down in front of a frightened woman. He sits in the tree and softly sings Rama's story until she looks up. || पहली भेंट में राम उनके व्याकरण और स्वर की प्रशंसा करते हैं। सीता को पाकर वे भयभीत स्त्री के सामने कूद नहीं पड़ते। वृक्ष पर बैठे धीरे-धीरे राम की कथा गाते हैं जब तक वे ऊपर नहीं देखतीं। || પહેલી મુલાકાતમાં રામ તેમના વ્યાકરણ અને સ્વરની પ્રશંસા કરે છે. સીતાને શોધીને તે ભયભીત સ્ત્રી સામે કૂદી પડતા નથી. વૃક્ષ પર બેસીને ધીમે ધીમે રામની કથા ગાય છે જ્યાં સુધી તે ઉપર ન જુએ.
+* Not giving up || हार न मानना || હાર ન માનવી
+- In Lanka he searches every hall and fails. He even thinks of ending his life, and then tells himself that one who lives may yet see good days. He searches again, and finds the grove. || लंका में वे हर भवन खोजते हैं और असफल होते हैं। वे प्राण त्यागने तक का विचार करते हैं, फिर स्वयं से कहते हैं कि जो जीवित रहता है वह शुभ दिन देख सकता है। वे फिर खोजते हैं और वाटिका पा जाते हैं। || લંકામાં તે દરેક ભવન શોધે છે અને નિષ્ફળ જાય છે. તે પ્રાણ ત્યજવા સુધીનો વિચાર કરે છે, પછી પોતાને કહે છે કે જે જીવે છે તે શુભ દિવસો જોઈ શકે છે. તે ફરી શોધે છે અને વાટિકા મળી જાય છે.
+* Judgement || विवेक || વિવેક
+- After setting Lanka on fire he is struck with worry: what if Sita was harmed? He blames his own anger, and goes back to make sure. || लंका में आग लगाने के बाद उन्हें चिंता होती है: कहीं सीता को हानि तो नहीं हुई? वे अपने क्रोध को दोष देते हैं और लौटकर देखते हैं। || લંકામાં આગ લગાડ્યા પછી તેમને ચિંતા થાય છે: ક્યાંક સીતાને નુકસાન તો નથી થયું? તે પોતાના ક્રોધને દોષ આપે છે અને પાછા જઈને જુએ છે.
+* Humility || विनम्रता || વિનમ્રતા
+- He reports in the fewest words: "Seen is Sita." Rama has nothing to give him that is worth the news, and embraces him. || वे सबसे कम शब्दों में समाचार देते हैं: "देखी गई हैं सीता।" राम के पास इस समाचार के योग्य देने को कुछ नहीं, वे उन्हें गले लगा लेते हैं। || તે સૌથી ઓછા શબ્દોમાં સમાચાર આપે છે: "જોયાં છે સીતાને." રામ પાસે આ સમાચારને લાયક આપવા કંઈ નથી, તે તેમને ભેટી પડે છે.
++ He forgot his own strength, and never forgot his work. || वे अपना बल भूल गए, पर अपना कार्य कभी नहीं भूले। || તે પોતાનું બળ ભૂલી ગયા, પણ પોતાનું કાર્ય કદી ન ભૂલ્યા.
+# How he is remembered || उनका स्मरण || તેમનું સ્મરણ
+= A well-known verse for him is recited before travel, study and difficult work. || उनका यह प्रसिद्ध श्लोक यात्रा, अध्ययन और कठिन कार्य से पहले बोला जाता है। || તેમનો આ પ્રસિદ્ધ શ્લોક યાત્રા, અભ્યાસ અને કઠિન કાર્ય પહેલાં બોલાય છે.
+% मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् । वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये ॥
+: Swift as the mind, fast as the wind, master of his senses, foremost among the wise, son of the wind, leader of the forest army, messenger of Rama: in him I take shelter. || मन जैसे वेग वाले, वायु जैसी गति वाले, इंद्रियों को जीतने वाले, बुद्धिमानों में श्रेष्ठ, पवनपुत्र, वानर सेना के प्रमुख, श्रीराम के दूत की मैं शरण लेता हूँ। || મન જેવા વેગવાળા, વાયુ જેવી ગતિવાળા, ઇન્દ્રિયોને જીતનાર, બુદ્ધિમાનોમાં શ્રેષ્ઠ, પવનપુત્ર, વાનર સેનાના મુખ્ય, શ્રીરામના દૂતનું હું શરણ લઉં છું.
+. The Hanuman Chalisa, forty verses in Awadhi, is traditionally by Tulsidas. || अवधी की चालीस चौपाइयों वाली हनुमान चालीसा परंपरा से तुलसीदास की मानी जाती है। || અવધીની ચાલીસ ચોપાઈઓવાળી હનુમાન ચાલીસા પરંપરાથી તુલસીદાસની મનાય છે.
+. Many wrestling grounds in India keep his image, and many devotees visit him on Tuesday or Saturday. || भारत के अनेक अखाड़ों में उनकी मूर्ति होती है, और अनेक भक्त मंगलवार या शनिवार को दर्शन करते हैं। || ભારતના ઘણા અખાડામાં તેમની મૂર્તિ હોય છે, અને ઘણા ભક્તો મંગળવારે કે શનિવારે દર્શન કરે છે.
+. Gujarat has much-loved temples at Sarangpur and at Jamnagar's Bala Hanuman, where the name of Rama is sung without a break. || गुजरात में सारंगपुर और जामनगर के बाला हनुमान प्रिय मंदिर हैं; जामनगर में राम-धुन अखंड गाई जाती है। || ગુજરાતમાં સારંગપુર અને જામનગરના બાલા હનુમાન વહાલાં મંદિરો છે; જામનગરમાં રામ-ધૂન અખંડ ગવાય છે.
+#ask
+? Was Hanuman a monkey? || क्या हनुमान बंदर थे? || શું હનુમાન વાંદરા હતા?
+! Valmiki calls his people vanara and describes tails, cities, music and grammar together. Some read them as divine monkeys, some as a forest people. Worship does not depend on the answer. || वाल्मीकि उनके लोगों को वानर कहते हैं और पूँछ, नगर, संगीत और व्याकरण सबका एक साथ वर्णन करते हैं। कुछ उन्हें दिव्य वानर मानते हैं, कुछ वनवासी जन। पूजा इस उत्तर पर निर्भर नहीं। || વાલ્મીકિ તેમના લોકોને વાનર કહે છે અને પૂંછડી, નગર, સંગીત અને વ્યાકરણ બધાનું સાથે વર્ણન કરે છે. કેટલાક તેમને દિવ્ય વાનર માને છે, કેટલાક વનવાસી લોકો. પૂજા આ જવાબ પર નિર્ભર નથી.
+? Did he tear open his chest? || क्या उन्होंने अपना हृदय चीरकर दिखाया था? || શું તેમણે પોતાની છાતી ચીરીને બતાવી હતી?
+! The picture of Rama and Sita in his heart is from later devotional stories. It says in one image what the whole epic says about him. || हृदय में राम-सीता का चित्र बाद की भक्ति-कथाओं से है। पूरा महाकाव्य उनके बारे में जो कहता है, वह एक चित्र में कह देता है। || હૃદયમાં રામ-સીતાનું ચિત્ર પછીની ભક્તિ-કથાઓમાંથી છે. આખું મહાકાવ્ય તેમના વિશે જે કહે છે, તે એક ચિત્રમાં કહી દે છે.
+#life
+. Give news of a frightened person's safety first, and details after. || चिंतित व्यक्ति को पहले कुशल समाचार दें, विवरण बाद में। || ચિંતિત વ્યક્તિને પહેલાં કુશળ સમાચાર આપો, વિગતો પછી.
+. When you fail, search again before you despair. If dark thoughts stay with you, tell someone close and see a doctor. || असफल हों तो निराश होने से पहले फिर प्रयत्न करें। अँधेरे विचार बने रहें तो किसी अपने को बताएँ और डॉक्टर से मिलें। || નિષ્ફળ જાઓ તો નિરાશ થતાં પહેલાં ફરી પ્રયત્ન કરો. અંધારા વિચારો રહે તો કોઈ સ્વજનને કહો અને ડૉક્ટરને મળો.
+. Put strength at the service of something larger than yourself. || बल को अपने से बड़े किसी उद्देश्य की सेवा में लगाएँ। || બળને પોતાનાથી મોટા કોઈ ઉદ્દેશ્યની સેવામાં લગાડો.
+@link sanatan-sundara-kanda
+@link sanatan-kishkindha-kanda
+@src Valmiki Ramayana, text and translation, IIT Kanpur | https://valmiki.iitk.ac.in/about
+@src Sanskrit Documents: Dohavali page with the Hanuman Chalisa | https://sanskritdocuments.org/doc_z_otherlang_hindi/Dohavali_i.html
+@slug sanatan-ravana
+@parent sanatan-ramayana#ravana
+@title Ravana: Great Learning, One Great Fault
+@desc Ravana was a scholar, a musician and a mighty king. How one desire and a deaf ear to good advice brought him down.
+@name Ravana || रावण || રાવણ
+@sub Everything except the ability to listen || सब कुछ था, सुनने की क्षमता के अतिरिक्त || બધું હતું, સાંભળવાની ક્ષમતા સિવાય
+@lead When Hanuman first sees Ravana in his court, he is struck with admiration: what beauty, what courage, what light! If only he did not lack dharma, Hanuman thinks, he could have protected heaven itself. The epic wants us to see that a fall can happen to the gifted. || दरबार में रावण को पहली बार देखकर हनुमान मुग्ध हो जाते हैं: कैसा रूप, कैसा धैर्य, कैसा तेज! वे सोचते हैं कि यदि इसमें अधर्म न होता तो यह स्वर्ग की भी रक्षा कर सकता था। महाकाव्य दिखाना चाहता है कि पतन प्रतिभाशाली का भी हो सकता है। || દરબારમાં રાવણને પહેલી વાર જોઈને હનુમાન મુગ્ધ થઈ જાય છે: કેવું રૂપ, કેવું ધૈર્ય, કેવું તેજ! તે વિચારે છે કે જો આમાં અધર્મ ન હોત તો તે સ્વર્ગનું પણ રક્ષણ કરી શક્યો હોત. મહાકાવ્ય બતાવવા માગે છે કે પતન પ્રતિભાશાળીનું પણ થઈ શકે છે.
+@fact Father || पिता || પિતા :: The sage Vishrava, of the line of Pulastya || पुलस्त्य वंश के ऋषि विश्रवा || પુલસ્ત્ય વંશના ઋષિ વિશ્રવા
+@fact Mother || माता || માતા :: Kaikasi || कैकसी || કૈકસી
+@fact Queen || रानी || રાણી :: Mandodari || मंदोदरी || મંદોદરી
+@fact Brothers || भाई || ભાઈઓ :: Kumbhakarna and Vibhishana; Kubera was his half-brother || कुंभकर्ण और विभीषण; कुबेर सौतेले भाई || કુંભકર્ણ અને વિભીષણ; કુબેર સાવકા ભાઈ
+# What he had || उसके पास क्या था || તેની પાસે શું હતું
+. Learning: he knew the Vedas, and Rama himself speaks of him as a great man after his death. || विद्या: वह वेद जानता था, और मृत्यु के बाद स्वयं राम उसे महान पुरुष कहते हैं। || વિદ્યા: તે વેદ જાણતો હતો, અને મૃત્યુ પછી રામ પોતે તેને મહાન પુરુષ કહે છે.
+. Discipline: long and terrible austerities won him the boon that no god or demon could kill him. || तप: लंबी और कठोर तपस्या से उसे वर मिला कि कोई देव या दानव उसे न मार सके। || તપ: લાંબી અને કઠોર તપસ્યાથી તેને વરદાન મળ્યું કે કોઈ દેવ કે દાનવ તેને ન મારી શકે.
+. A golden city, a loyal family and a wise queen. || सोने का नगर, निष्ठावान परिवार और बुद्धिमती रानी। || સોનાનું નગર, નિષ્ઠાવાન પરિવાર અને બુદ્ધિમાન રાણી.
+. Devotion: tradition says he sang the Shiva Tandava Stotra when Kailasa pressed down on him. || भक्ति: परंपरा कहती है कि कैलास के नीचे दबने पर उसने शिव तांडव स्तोत्र गाया। || ભક્તિ: પરંપરા કહે છે કે કૈલાસ નીચે દબાતાં તેણે શિવ તાંડવ સ્તોત્ર ગાયું.
+# Seven people told him || सात लोगों ने उसे कहा || સાત જણે તેને કહ્યું
+= The Ramayana is almost a list of chances he was given. || रामायण लगभग उन अवसरों की सूची है जो उसे मिले। || રામાયણ લગભગ એવી તકોની યાદી છે જે તેને મળી.
+* Maricha || मारीच || મારીચ
+- "Those who say pleasant things are easy to find, O king." || "हे राजन, मीठी बातें कहने वाले सहज मिल जाते हैं।" || "હે રાજા, મીઠી વાતો કહેનારા સહેલાઈથી મળી જાય છે."
+* Jatayu || जटायु || જટાયુ
+- An old bird told him that a king must protect other men's wives as his own. || एक वृद्ध पक्षी ने कहा कि राजा को दूसरों की पत्नियों की रक्षा अपनी जैसी करनी चाहिए। || એક વૃદ્ધ પક્ષીએ કહ્યું કે રાજાએ બીજાની પત્નીઓનું રક્ષણ પોતાની જેમ કરવું જોઈએ.
+* Sita || सीता || સીતા
+- She told him to make friends with Rama while there was time. || उन्होंने कहा कि समय रहते राम से मित्रता कर लो। || તેમણે કહ્યું કે સમય રહેતાં રામ સાથે મિત્રતા કરી લે.
+* Hanuman || हनुमान || હનુમાન
+- As a messenger in chains he advised him in open court. || बंधन में खड़े दूत ने भरी सभा में सलाह दी। || બંધનમાં ઊભેલા દૂતે ભરી સભામાં સલાહ આપી.
+* Vibhishana || विभीषण || વિભીષણ
+- His brother begged, and was insulted. || भाई ने विनती की, और अपमान पाया। || ભાઈએ વિનંતી કરી, અને અપમાન પામ્યો.
+* Kumbhakarna || कुंभकर्ण || કુંભકર્ણ
+- He said the counsel should have been asked before the deed, not after. || उसने कहा कि सलाह कार्य से पहले लेनी थी, बाद में नहीं। || તેણે કહ્યું કે સલાહ કાર્ય પહેલાં લેવાની હતી, પછી નહીં.
+* Mandodari || मंदोदरी || મંદોદરી
+- Weeping over his body she says that his own senses, which he had once conquered, conquered him in the end. || उसके शव पर विलाप करते हुए वे कहती हैं कि जिन इंद्रियों को उसने कभी जीता था, अंत में उन्होंने ही उसे जीत लिया। || તેના શબ પર વિલાપ કરતાં તે કહે છે કે જે ઇન્દ્રિયોને તેણે ક્યારેક જીતી હતી, અંતે તેમણે જ તેને જીતી લીધો.
++ Ravana did not lack knowledge. He lacked the willingness to be told. || रावण में ज्ञान की कमी नहीं थी। सुनने की तैयारी की कमी थी। || રાવણમાં જ્ઞાનની કમી ન હતી. સાંભળવાની તૈયારીની કમી હતી.
+# Ten heads || दस सिर || દસ માથાં
+= Teachers have read the ten heads in several ways: as mastery of the four Vedas and six sciences, or as desire, anger, greed and the other restless faces of one mind. These are later explanations and good ones to think with. || आचार्यों ने दस सिरों के कई अर्थ बताए हैं: चार वेद और छह शास्त्रों का ज्ञान, या काम, क्रोध, लोभ और एक ही मन के अन्य अशांत मुख। ये बाद की व्याख्याएँ हैं, और विचार करने योग्य हैं। || આચાર્યોએ દસ માથાંના ઘણા અર્થ કહ્યા છે: ચાર વેદ અને છ શાસ્ત્રોનું જ્ઞાન, અથવા કામ, ક્રોધ, લોભ અને એક જ મનના બીજા અશાંત ચહેરા. આ પછીની વ્યાખ્યાઓ છે, અને વિચારવા જેવી છે.
+> On Dussehra his effigy is burnt in much of India. In some places, such as Bisrakh near Delhi, people remember him with respect. Some Jain and folk Ramayanas also give him a gentler face. || दशहरे पर भारत के बड़े भाग में उसका पुतला जलाया जाता है। दिल्ली के पास बिसरख जैसे कुछ स्थानों पर लोग उसे आदर से याद करते हैं। कुछ जैन और लोक रामायणें भी उसे कोमल रूप देती हैं। || દશેરાએ ભારતના મોટા ભાગમાં તેનું પૂતળું બાળવામાં આવે છે. દિલ્હી પાસે બિસરખ જેવાં કેટલાંક સ્થળે લોકો તેને આદરથી યાદ કરે છે. કેટલીક જૈન અને લોક રામાયણો પણ તેને કોમળ રૂપ આપે છે.
+#wrong
+? Is Ravana to be praised because he did not touch Sita? || सीता को न छूने के लिए क्या रावण की प्रशंसा होनी चाहिए? || સીતાને ન અડવા માટે શું રાવણની પ્રશંસા થવી જોઈએ?
+! No. He carried her off by force and threatened her life. The Uttara Kanda adds that a curse held him back from forcing any woman. || नहीं। वह उन्हें बलपूर्वक ले गया और प्राणों की धमकी दी। उत्तर कांड बताता है कि एक शाप उसे किसी स्त्री पर बल करने से रोकता था। || ના. તે તેમને બળથી લઈ ગયો અને પ્રાણની ધમકી આપી. ઉત્તર કાંડ કહે છે કે એક શાપ તેને કોઈ સ્ત્રી પર બળ કરતાં રોકતો હતો.
+#life
+. When several people who love you say the same thing, stop. || आपसे प्रेम करने वाले कई लोग एक ही बात कहें तो रुक जाएँ। || તમને પ્રેમ કરનારા ઘણા લોકો એક જ વાત કહે તો થોભો.
+. Talent needs a brake as much as an engine. || प्रतिभा को इंजन जितनी ही ब्रेक की भी आवश्यकता है। || પ્રતિભાને એન્જિન જેટલી જ બ્રેકની પણ જરૂર છે.
+. Burn one habit with the effigy this Dussehra. || इस दशहरे पर पुतले के साथ एक आदत भी जलाएँ। || આ દશેરાએ પૂતળા સાથે એક ટેવ પણ બાળો.
+@link sanatan-aranya-kanda
+@link sanatan-yuddha-kanda
+@src Valmiki Ramayana, text and translation, IIT Kanpur | https://valmiki.iitk.ac.in/about
+@src Wikipedia: Ravana | https://en.wikipedia.org/wiki/Ravana
+@slug sanatan-ramcharitmanas
+@parent sanatan-ramayana#ramcharitmanas
+@title Ramcharitmanas: Seven Kands, Loved Lines, Meaning
+@desc Tulsidas's Ramcharitmanas in simple words: how it began, its four tellers, its verse forms and lines that homes know by heart.
+@name Ramcharitmanas || रामचरितमानस || રામચરિતમાનસ
+@sub The lake of Rama's deeds || राम के चरित का सरोवर || રામના ચરિતનું સરોવર
+@lead In 1574 a poet in Ayodhya did a bold thing. He told the holiest story he knew not in Sanskrit but in Awadhi, the speech of the fields and kitchens around him. More than four centuries later his lines are still sung in village squares, at weddings and by the bedside of the sick. || 1574 में अयोध्या में एक कवि ने साहस किया। उन्होंने अपनी सबसे पवित्र कथा संस्कृत में नहीं, आसपास के खेतों और रसोइयों की भाषा अवधी में कही। चार सदियों से अधिक बाद भी उनकी पंक्तियाँ गाँव की चौपालों में, विवाहों में और रोगी के सिरहाने गाई जाती हैं। || 1574 માં અયોધ્યામાં એક કવિએ સાહસ કર્યું. તેમણે પોતાની સૌથી પવિત્ર કથા સંસ્કૃતમાં નહીં, આસપાસનાં ખેતરો અને રસોડાંની ભાષા અવધીમાં કહી. ચાર સદીથી વધુ સમય પછી પણ તેમની પંક્તિઓ ગામના ચોકમાં, લગ્નમાં અને દર્દીના ઓશીકે ગવાય છે.
+@fact Poet || कवि || કવિ :: Goswami Tulsidas || गोस्वामी तुलसीदास || ગોસ્વામી તુલસીદાસ
+@fact Begun || आरंभ || આરંભ :: Rama Navami, Samvat 1631 (1574 CE), Ayodhya || राम नवमी, संवत 1631 (सन 1574), अयोध्या || રામ નવમી, સંવત 1631 (ઈ.સ. 1574), અયોધ્યા
+@fact Language || भाषा || ભાષા :: Awadhi, with Sanskrit verses opening each kand || अवधी, हर कांड के आरंभ में संस्कृत श्लोक || અવધી, દરેક કાંડના આરંભે સંસ્કૃત શ્લોક
+@fact Shape || रचना || રચના :: 7 kands, mostly in chaupai and doha || 7 कांड, अधिकतर चौपाई और दोहा || 7 કાંડ, મોટા ભાગે ચોપાઈ અને દોહા
+# The poet gives his own date || कवि स्वयं तिथि बताते हैं || કવિ પોતે તિથિ કહે છે
+% संबत सोरह सै एकतीसा । करउँ कथा हरि पद धरि सीसा ॥ नौमी भौम बार मधु मासा । अवधपुरीं यह चरित प्रकासा ॥
+: In Samvat 1631, with my head at Hari's feet, I begin this story. On the ninth of Chaitra, a Tuesday, in the city of Avadh, this tale came to light. || संवत 1631 में हरि के चरणों में शीश रखकर कथा आरंभ करता हूँ। चैत्र की नवमी, मंगलवार को, अवधपुरी में यह चरित प्रकट हुआ। || સંવત 1631 માં હરિનાં ચરણોમાં માથું મૂકીને કથા આરંભું છું. ચૈત્રની નોમે, મંગળવારે, અવધપુરીમાં આ ચરિત પ્રગટ થયું.
+# A lake with four ghats || चार घाटों वाला सरोवर || ચાર ઘાટવાળું સરોવર
+= Manas means both mind and lake. Tulsidas pictures the story as a lake with four flights of steps, and at each one somebody is telling it to somebody. || मानस का अर्थ मन भी है और सरोवर भी। तुलसीदास कथा को चार घाटों वाला सरोवर मानते हैं, और हर घाट पर कोई किसी को यह कथा सुना रहा है। || માનસ એટલે મન પણ અને સરોવર પણ. તુલસીદાસ કથાને ચાર ઘાટવાળું સરોવર માને છે, અને દરેક ઘાટે કોઈ કોઈને આ કથા કહે છે.
+. Shiva tells Parvati, who asks how the infinite can be born as a prince. || शिव पार्वती को सुनाते हैं, जो पूछती हैं कि अनंत राजकुमार बनकर कैसे जन्म ले सकता है। || શિવ પાર્વતીને કહે છે, જે પૂછે છે કે અનંત રાજકુમાર બનીને કેવી રીતે જન્મી શકે.
+. Yajnavalkya tells Bharadvaja at Prayag. || याज्ञवल्क्य प्रयाग में भरद्वाज को सुनाते हैं। || યાજ્ઞવલ્ક્ય પ્રયાગમાં ભરદ્વાજને કહે છે.
+. Kakabhushundi, a crow, teaches Garuda, the king of birds. || काकभुशुंडि, एक कौआ, पक्षिराज गरुड़ को सिखाते हैं। || કાકભુશુંડિ, એક કાગડો, પક્ષીરાજ ગરુડને શીખવે છે.
+. Tulsidas tells us, and his own mind. || तुलसीदास हमें और अपने मन को सुनाते हैं। || તુલસીદાસ આપણને અને પોતાના મનને કહે છે.
+# The seven kands || सात कांड || સાત કાંડ
+. Bal: the praise of saints and the Name, Shiva and Parvati's wedding, Rama's birth, the flower garden, the bow. || बाल: संतों और नाम की महिमा, शिव-पार्वती विवाह, राम का जन्म, पुष्पवाटिका, धनुष। || બાલ: સંતો અને નામનો મહિમા, શિવ-પાર્વતી વિવાહ, રામનો જન્મ, પુષ્પવાટિકા, ધનુષ.
+. Ayodhya: exile, Guha and the boatman Kevat, Bharata's love. || अयोध्या: वनवास, गुह और केवट, भरत का प्रेम। || અયોધ્યા: વનવાસ, ગુહ અને કેવટ, ભરતનો પ્રેમ.
+. Aranya: Sita's abduction, and the nine kinds of bhakti taught to Shabari. || अरण्य: सीता-हरण, और शबरी को नवधा भक्ति का उपदेश। || અરણ્ય: સીતાહરણ, અને શબરીને નવધા ભક્તિનો ઉપદેશ.
+. Kishkindha: the shortest, friendship with Sugriva. || किष्किंधा: सबसे छोटा, सुग्रीव से मित्रता। || કિષ્કિંધા: સૌથી નાનો, સુગ્રીવ સાથે મિત્રતા.
+. Sundar: Hanuman in Lanka, the part most often recited alone. || सुंदर: लंका में हनुमान, अलग से सबसे अधिक पढ़ा जाने वाला भाग। || સુંદર: લંકામાં હનુમાન, અલગથી સૌથી વધુ વંચાતો ભાગ.
+. Lanka: the bridge and the war. || लंका: सेतु और युद्ध। || લંકા: સેતુ અને યુદ્ધ.
+. Uttar: the return, Rama-rajya, and Kakabhushundi's teaching on devotion. Sita's second exile is not told. || उत्तर: वापसी, राम-राज्य, और काकभुशुंडि का भक्ति-उपदेश। सीता के दूसरे वनवास की कथा नहीं है। || ઉત્તર: પાછા ફરવું, રામ-રાજ્ય, અને કાકભુશુંડિનો ભક્તિ-ઉપદેશ. સીતાના બીજા વનવાસની કથા નથી.
+# Lines to keep || याद रखने योग्य पंक्तियाँ || યાદ રાખવા જેવી પંક્તિઓ
+% सीय राममय सब जग जानी । करउँ प्रनाम जोरि जुग पानी ॥
+: Knowing the whole world to be filled with Sita and Rama, I join both hands and bow. (Bal Kand) || सारे जगत को सीता-राममय जानकर मैं दोनों हाथ जोड़कर प्रणाम करता हूँ। (बालकांड) || આખા જગતને સીતા-રામમય જાણીને હું બંને હાથ જોડીને પ્રણામ કરું છું. (બાલકાંડ)
+% रघुकुल रीति सदा चलि आई । प्रान जाहुँ बरु बचनु न जाई ॥
+: This has always been the way of Raghu's line: let life go, but not the given word. (Ayodhya Kand) || रघुकुल की यह रीति सदा से है: प्राण चले जाएँ, पर वचन न जाए। (अयोध्याकांड) || રઘુકુળની આ રીત સદાથી છે: પ્રાણ જાય, પણ વચન ન જાય. (અયોધ્યાકાંડ)
+% पर हित सरिस धर्म नहिं भाई । पर पीड़ा सम नहिं अधमाई ॥
+: Brother, there is no dharma like doing good to others, and nothing so low as causing pain. (Uttar Kand) || भाई, दूसरों की भलाई जैसा कोई धर्म नहीं, और दूसरों को पीड़ा देने जैसी कोई नीचता नहीं। (उत्तरकांड) || ભાઈ, બીજાના ભલા જેવો કોઈ ધર્મ નથી, અને બીજાને પીડા આપવા જેવી કોઈ નીચતા નથી. (ઉત્તરકાંડ)
+% हरि अनंत हरिकथा अनंता । कहहिं सुनहिं बहुबिधि सब संता ॥
+: Hari is endless and his stories are endless; all the saints tell and hear them in many ways. (Bal Kand) || हरि अनंत हैं और उनकी कथाएँ अनंत; सब संत उन्हें अनेक प्रकार से कहते-सुनते हैं। (बालकांड) || હરિ અનંત છે અને તેમની કથાઓ અનંત; સર્વ સંતો તેને અનેક રીતે કહે-સાંભળે છે. (બાલકાંડ)
+# How people read it || लोग इसे कैसे पढ़ते हैं || લોકો તેને કેવી રીતે વાંચે છે
+. Navah parayan: the whole book in nine days. Mas parayan: in a month. || नवाह पारायण: पूरा ग्रंथ नौ दिनों में। मास पारायण: एक मास में। || નવાહ પારાયણ: આખો ગ્રંથ નવ દિવસમાં. માસ પારાયણ: એક મહિનામાં.
+. Akhand path: read aloud without a break, by turns. || अखंड पाठ: बारी-बारी से बिना रुके पाठ। || અખંડ પાઠ: વારાફરતી અટક્યા વિના પાઠ.
+. Ramlila: the story acted out in the open air before Dussehra. || रामलीला: दशहरे से पहले खुले में मंचन। || રામલીલા: દશેરા પહેલાં ખુલ્લામાં ભજવણી.
+. Or five verses a day with a meaning in your own language. That is enough to begin. || या प्रतिदिन पाँच चौपाइयाँ, अपनी भाषा के अर्थ के साथ। आरंभ के लिए इतना पर्याप्त है। || અથવા રોજ પાંચ ચોપાઈ, પોતાની ભાષાના અર્થ સાથે. શરૂઆત માટે આટલું પૂરતું છે.
+#wrong
+? Is it a translation of Valmiki? || क्या यह वाल्मीकि का अनुवाद है? || શું આ વાલ્મીકિનો અનુવાદ છે?
+! No. It is a new poem that draws on many sources. In Valmiki Rama is a prince in whom we slowly see God. In Tulsidas he is God from the first line, playing the part of a prince. || नहीं। यह अनेक स्रोतों पर आधारित नई काव्य-रचना है। वाल्मीकि में राम एक राजकुमार हैं जिनमें धीरे-धीरे ईश्वर दिखते हैं। तुलसीदास में वे आरंभ से ईश्वर हैं, जो राजकुमार की लीला कर रहे हैं। || ના. આ અનેક સ્રોતો પર આધારિત નવી કાવ્ય-રચના છે. વાલ્મીકિમાં રામ એક રાજકુમાર છે જેમનામાં ધીમે ધીમે ઈશ્વર દેખાય છે. તુલસીદાસમાં તે શરૂઆતથી ઈશ્વર છે, જે રાજકુમારની લીલા કરે છે.
+? Is every line a rule for today? || क्या हर पंक्ति आज का नियम है? || શું દરેક પંક્તિ આજનો નિયમ છે?
+! Some lines about women and caste are painful to modern readers, and scholars debate who speaks them and what they mean. The book's own test is the line above: do good, do not cause pain. || स्त्रियों और जाति से जुड़ी कुछ पंक्तियाँ आज के पाठक को पीड़ा देती हैं, और विद्वान चर्चा करते हैं कि उन्हें कौन कह रहा है और अर्थ क्या है। ग्रंथ की अपनी कसौटी ऊपर की पंक्ति है: भला करें, पीड़ा न दें। || સ્ત્રીઓ અને જાતિ વિશેની કેટલીક પંક્તિઓ આજના વાચકને પીડા આપે છે, અને વિદ્વાનો ચર્ચા કરે છે કે તે કોણ કહે છે અને અર્થ શું છે. ગ્રંથની પોતાની કસોટી ઉપરની પંક્તિ છે: ભલું કરો, પીડા ન આપો.
+@src Hindu Tone: the seven kands of the Ramcharitmanas | https://hindutone.com/stories/ramcharitmanas-seven-kands-guide/
+@src Sanskrit Documents: Ramcharitmanas, Bal Kand | https://sanskritdocuments.org/doc_z_otherlang_hindi/manas1_i.html
+@src Sanskrit Documents: Ramcharitmanas, Uttar Kand | https://sanskritdocuments.org/doc_z_otherlang_hindi/manas7_i.html

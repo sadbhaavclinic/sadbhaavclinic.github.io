@@ -2,7 +2,7 @@ title: Five
 sub: Numbers to twenty, sounds into words, and reasons
 lead: Five-year-olds love rules, jokes and being useful. Give them small real jobs and small real puzzles, and ask how they found the answer.
 brain: They can follow a rule even when it is hard, for a few minutes. | They start to join sounds and letters. Hearing sounds comes before reading them. | They count well, and now begin to see numbers inside numbers: 7 is 5 and 2. | They care what is fair, and they need help when life is not.
-goals: Counts to 20 and beyond, and counts out exactly 15 things | Adds and takes away within 10 using objects or fingers | Finds the missing piece in a pattern and explains it | Blends sounds into short words when ready | Guesses before testing, and tells what happened | Uses words before hands in a quarrel
+goals: Counts to 20 and beyond, and counts out exactly 15 things | Adds and takes away within 10 using objects or fingers | Finds the missing piece in a pattern and explains it | Blends sounds into short words when ready | Guesses before testing, and tells what happened | Uses words before hands in a quarrel | Uses a loop such as "3 times: step, clap" and an "if" rule in play
 shelf: Two dice and a pack of cards | Ten-frames drawn on card | A balance made from a hanger and two cups | Building bricks | First chess set or draughts | Story books with real plots | A torch
 projects: A book of my own: six pages, pictures first, words if they come | A balance scale from a hanger, with ten things to compare | A family survey: which fruit do you like, with a drawn chart
 skip: Do not turn reading into a race. The age when children begin to read varies a great deal. | Do not hurry to written sums. Numbers should mean something first. | Do not praise only cleverness. Praise the trying, the plan and the fix.
@@ -17,6 +17,10 @@ A: Give a robot orders to make a sandwich, one step at a time.
 q I hide some of 5 beans. You see 3. How many are hidden? = 2, because 3 and 2 make 5.
 q I cut a stick two times. How many pieces? = Three. Start with one piece and add one for each cut.
 q You feel two things at once, excited and scared. Can that happen? = Yes, often. Name both.
+R: Four in a row or noughts and crosses: before each turn, say what the other person wants to do.
+C: Play the robot path trainer below, or lay arrow cards on the floor. Say the whole plan before the first step.
+q The robot must go two boxes right and one box up. Which arrows do you give it? = Right, right, up. Up, right, right also works. There can be more than one good program.
+q In a game, why should you look at the other person's last move? = It shows what they plan. Then you can stop it or use it.
 2 Five and some more
 M: Show 7 as a full hand and 2. Then 6, 8 and 9.
 L: Sort buttons two ways: by colour, then by holes.
@@ -27,6 +31,10 @@ A: Draw a plan before you build, then build it.
 q A full hand and two more fingers. How many? = 7.
 q Red button, blue button, red shoe. Which two belong together? = The buttons, or the two red things. Both are right with a reason.
 q How can you see the wind? = By what it moves: leaves, flags, hair.
+R: Memory trick: to remember milk, egg and soap, make one silly picture with all three.
+C: Loops with claps: "2 times: clap, clap, stamp." Write it with a circle round the part that repeats.
+q Do this 2 times: clap, clap, stamp. How many claps do you hear? = Four. Two claps in each round, and two rounds.
+q How would you remember milk, egg and soap without writing them down? = Make a funny picture in your head, such as an egg taking a milk bath with soap.
 3 Add to ten
 M: Roll two dice and add. Start from the bigger number.
 L: Always, sometimes or never: dogs are bigger than cats.
@@ -37,6 +45,10 @@ A: Sort rubbish: what can be used again?
 q You roll 4 and 3. How much is it? = 7. Start at 4 and count on three.
 q "Dogs are bigger than cats." Always, sometimes or never? = Sometimes. A small dog can be smaller than a cat.
 q How do you make a shadow bigger? = Move the thing nearer to the torch.
+R: Balance: two cubes weigh the same as one ball. How many cubes for two balls?
+C: Write a program for brushing teeth with six pictures. Test it. What did you forget?
+q Two cubes weigh the same as one ball. How many cubes weigh the same as two balls? = Four. Each ball needs two cubes.
+q My tooth-brushing program says: brush, rinse, stop. What did I forget? = To open the tube and put on the paste, or to pick up the brush. Computers need every step.
 4 Take away
 M: Bowling: ten bottles, three fall. How many stand?
 L: Three cups and one sweet: follow the cup with your eyes.
@@ -47,6 +59,10 @@ A: Share one screen programme and talk about it, instead of watching alone.
 q Ten bottles stand up. Three fall. How many are still standing? = 7.
 q I say: it is not red and it is not blue. Which is it: red, blue or green? = Green. Cross out what it cannot be.
 q You are very angry. What can you do that hurts nobody? = Stamp outside, breathe, squeeze a pillow, or say "I am angry because".
+R: If there are five sweets and two hands, one hand has more. Is that always true?
+C: "If" cards: if the card is red, hop, else turn round. Draw ten cards and run the program.
+q If the card is red, hop, else turn round. I show a blue card. What do you do? = Turn round. "Else" means every other colour.
+q I hide 5 sweets in my two hands. Can both hands have the same number? = No. 2 and 2 make 4, and 3 and 3 make 6.
 5 Build and balance
 M: Which weighs more, the apple or the spoon? Guess, then test on a balance.
 L: Copy a bridge from a picture, then make it stronger.
@@ -57,6 +73,10 @@ A: Try, fail, change one thing, try again. Say what you changed.
 q The apple side goes down on the balance. Which is heavier? = The apple. The heavier side goes down.
 q It is round, it bounces, you kick it. What is it? = A ball. Now describe something for me.
 q Your bridge fell down. What is a good next step? = Look at where it broke and change one thing. That is what engineers do.
+R: Cube buildings: build with 5 cubes, look from above and from the side, and draw both.
+C: Give building orders behind a screen: "Red on blue, green beside it." Are both towers the same?
+q I look at a tower of 3 blocks from above. How many blocks do I see? = One, the top block. The others hide below it.
+q You told me "put the block next to the red one", and I put it on the wrong side. How can you make the order better? = Say left or right. A clear order can be read in only one way.
 6 Patterns grow
 M: Stairs of blocks: 1, 2, 3, 4. How many in the next step?
 L: Shape puzzle: make a square from two triangles.
@@ -67,6 +87,10 @@ A: Make a secret code with pictures for letters.
 q My towers have 1, 3 and 5 blocks. How many has the next one? = 7. Each tower has two more.
 q How can you make a square from two triangles? = Cut a square corner to corner, then put the long sides together again.
 q Change the first sound of "cat" to make a thing you wear on your head. = Hat.
+R: Find two rules: circle, square, square, circle, square, square. Now make the colours follow another rule.
+C: A loop inside a dance: 3 times (step, step, clap), then bow once.
+q Do 3 times: step, clap. Then bow. How many bows? = One. The bow is outside the loop.
+q Circle, square, square, circle, square, square. What are the next two shapes? = Circle, square. The group of three starts again.
 7 Teen numbers
 M: Ten and some more: 13 is ten and three. Use a full ten-frame.
 L: Who is hiding? "It is bigger than 12 and smaller than 15, and it is not 13."
@@ -77,6 +101,10 @@ A: Password talk: a home rule is like a key. We do not give it away.
 q Ten eggs in a box and 4 outside. How many eggs? = 14.
 q I am bigger than 12, smaller than 15 and I am not 13. Who am I? = 14.
 q Why does your heart beat faster after running? = The muscles need more oxygen, and blood carries it.
+R: Guess my number up to 20 with "bigger" or "smaller". Why is 10 a good first guess?
+C: Computers use only on and off. Make a code with a torch: one flash yes, two flashes no.
+q I think of a number from 1 to 20. Why is 10 a better first guess than 1? = Bigger or smaller, half of the numbers go away. With 1 you remove almost nothing.
+q One flash means yes, two flashes mean no. I ask "Are you hungry?" and see two flashes. What is the answer? = No. We can send a message with only light.
 8 Doubles
 M: Double 1, 2, 3, 4, 5 using a mirror or two hands.
 L: If all my socks are red, can there be a blue one? Play with "all", "some" and "none".
@@ -87,6 +115,10 @@ A: Count money: one coin of 5 equals five coins of 1.
 q Double 4 is how much? = 8. Four and four.
 q All the balls in this bag are red. I take one out without looking. What colour is it? = Red. All means every single one.
 q A new child has come and knows nobody. What can you do? = Say your name, ask theirs, and show them around.
+R: Mirror on the line: draw half a butterfly with dots on squared paper and finish the other half.
+C: Shortcuts: give a name to three moves, then use the name in a longer dance.
+q The dot is two boxes to the left of the mirror line. Where is its mirror dot? = Two boxes to the right of the line, at the same height.
+q "Frog" means crouch, jump. My dance is Frog, turn, Frog. How many jumps? = Two. Each Frog has one jump inside.
 9 Time and days
 M: Learn o'clock. What do we do at 8 o'clock?
 L: Put four pictures of a day in order.
@@ -97,6 +129,10 @@ A: Set a timer for tidying. Can we beat our own time?
 q Today is Monday. What day is tomorrow? What was yesterday? = Tomorrow is Tuesday, yesterday was Sunday.
 q It is 3 o'clock. What time will it be one hour later? = 4 o'clock.
 q Does the sun really go around us each day? = No. The Earth turns, so the sun seems to move across the sky.
+R: Four friends stand in a line. Ana is first, Cy is last, Ben is just behind Ana. Where is Dia?
+C: Clock robot: "When the timer rings, wash your hands." An event starts the program.
+q Ana is first and Cy is last. Ben is right behind Ana. Dia is the fourth child. Where is Dia? = Third, between Ben and Cy.
+q "When the bell rings, line up." What starts this program? = The bell. Computers call it an event, like a tap on a screen.
 10 Fair shares
 M: Share 8 grapes, cut lengthwise into quarters, between 2 plates, then between 4 plates.
 L: Two jugs, tall and thin or short and wide. Which holds more? Test with cups.
@@ -107,6 +143,10 @@ A: Vote for a family game. How do we count votes?
 q Share 8 toy cars between 2 children. How many each? = 4 each.
 q I pour the same water from a wide glass to a tall one. Is there more water now? = No, the same. It only looks taller.
 q Three people vote for Ludo and two for cards. What do we play? = Ludo won. Perhaps cards next time, so the others also feel heard.
+R: Fair game or unfair game: with one dice, you win on 1, I win on all other numbers. Would you play?
+C: Be a debugger: read out a recipe with one wrong step. Your child shouts "Bug!"
+q With one dice, you win on 1 and I win on 2, 3, 4, 5 and 6. Is it fair? = No. I have five ways to win and you have one.
+q Recipe for lemonade: water, sugar, salt fish, lemon. Where is the bug? = The salt fish. We take it out and the recipe works.
 11 Little chess, big plans
 M: Count in 2s to 20, and in 10s to 100.
 L: Chess with pawns only: first to reach the other side wins.
@@ -117,6 +157,10 @@ A: Ask a question whose answer you truly do not know. Find it together.
 q Count in 2s: 2, 4, 6, 8. What comes next? = 10.
 q In the pawn game, why look at the other side before you move? = To see what they may do next. Then you can plan.
 q Is it all right to say "I do not know"? = Yes. Add "let us find out". Scientists say it every day.
+R: Think two moves ahead: "If I go here, they go there, then I ..." Say it aloud in any board game.
+C: ScratchJr with a grown-up, if you like a screen: make a cat walk across and stop. Paper works just as well.
+q In a board game, what does it mean to think two moves ahead? = I think of my move, then of what the other person may do after it.
+q The cat should stop at the tree but walks past it. What do you change? = The number of steps. Make it smaller and test again.
 12 The show of six
 M: Make number stories: "There were 9 birds, and 4 flew away."
 L: Make up a riddle with three clues.
@@ -127,3 +171,7 @@ A: Make a list of things you want to learn next year.
 q There were 9 birds and 4 flew away. How many stayed? = 5.
 q It has keys but it opens no door. You can play it. What is it? = A piano.
 q Who helped you this year, and how? = Any true answer. Tell the person if you can.
+R: Puzzle hour: each person brings one puzzle and may give only one hint.
+C: Make your own arrow game with a start, a goal, a wall and a treasure. Let someone else play it.
+q Someone cannot solve your puzzle. What is a good hint? = A small one that helps with the first step and does not give the answer away.
+q Your friend plays your arrow game and gets lost. What does that tell you? = Something is not clear yet. Watch where they get lost and fix that place.

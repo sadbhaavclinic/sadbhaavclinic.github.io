@@ -5,7 +5,7 @@
   function set(l) {
     // keep the entry being read in the same place on the screen
     var keep = null, top = 0;
-    [].some.call(document.querySelectorAll('.sg-item, .sg-group, .sg h2'), function (x) {
+    [].some.call(document.querySelectorAll('.sg-item, .sg-group, .sg h2, .sg-read>p, .sg-shloka, .sg-read>ul'), function (x) {
       var r = x.getBoundingClientRect(); if (r.bottom > 140) { keep = x; top = r.top; return true; }
     });
     root.setAttribute('data-sl', l); root.lang = l;
@@ -40,6 +40,17 @@
       a.href = h[1][0].replace(/^([^#]+)/, '$1.html'); a.textContent = h[1][1][i]; m.textContent = p[i]; a.appendChild(m); li.appendChild(a); out.appendChild(li);
     });
     if (!hits.length) { var li = document.createElement('li'); li.textContent = q.getAttribute('data-none-' + cur()); out.appendChild(li); }
+  }
+  // festival year: what usually falls in the present month, copied from the page itself
+  var now = document.getElementById('sg-next');
+  if (now) {
+    var ul = now.querySelector('ul'), m = String(new Date().getMonth() + 1);
+    document.querySelectorAll('.sg-item[data-m]').forEach(function (x) {
+      if (x.dataset.m.split(' ').indexOf(m) < 0) return;
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = '#' + x.id; a.innerHTML = x.querySelector('h3').innerHTML; li.appendChild(a); ul.appendChild(li);
+    });
+    now.hidden = !ul.children.length;
   }
   if (q) { q.addEventListener('focus', load); q.addEventListener('input', function () { load(); find(); }); }
   paint();

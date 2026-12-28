@@ -1,0 +1,29 @@
+@slug healthy-indian-kitchen
+@title Healthy Indian Kitchen: Food for Diabetes, BP and Eyes
+@desc Everyday Gujarati and Indian vegetarian food for diabetes, blood pressure and eye health: thali guide, recipes and week menu in English, Hindi and Gujarati.
+@name Healthy Indian Kitchen || सेहतमंद भारतीय रसोई || સ્વસ્થ ભારતીય રસોડું
+@short Main page || मुख्य पेज || મુખ્ય પેજ
+@sub Everyday home food for diabetes, blood pressure and your eyes || डायबिटीज़, ब्लड प्रेशर और आँखों के लिए रोज़ का घर का खाना || ડાયાબિટીસ, બ્લડ પ્રેશર અને આંખ માટે રોજનું ઘરનું જમવાનું
+@lead You do not need special food, and the family does not need two kitchens. The same dal, shaak, rotli and rice work well when the amounts change. || न अलग खाना चाहिए, न घर में दो रसोई। वही दाल, सब्ज़ी, रोटी और चावल अच्छे हैं, बस मात्रा बदलनी है। || અલગ ખોરાક નથી જોઈતો, અને ઘરમાં બે રસોડાં પણ નહીં. એ જ દાળ, શાક, રોટલી અને ભાત સારાં છે, બસ પ્રમાણ બદલવાનું છે.
+@pic dal greens beet curd bhindi
+@src ICMR-National Institute of Nutrition: My Plate for the Day :: https://nin.res.in/downloads/My plate for the day-english-09-10-2023.pdf
+@src ICMR-National Institute of Nutrition: Dietary Guidelines for Indians, 2024 :: https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf
+@src Medical nutrition therapy for type 2 diabetes in Indian practice, with RSSDI and ICMR advice (Diabetes Therapy, 2019) :: https://pmc.ncbi.nlm.nih.gov/articles/PMC6824451
+@src Roadmap to medical nutrition therapy in type 2 diabetes, including the plate method (2023) :: https://pmc.ncbi.nlm.nih.gov/articles/PMC10651699/
+@src World Health Organization: salt reduction :: https://www.who.int/news-room/fact-sheets/detail/salt-reduction
+# thali | Make your thali || अपनी थाली बनाइए || તમારી થાળી બનાવો
+= Tap what you plan to eat. Half the plate for vegetables, a quarter for dal, beans or dairy, and a quarter for roti or rice. || जो खाने वाले हैं, उस पर टैप कीजिए। आधी थाली सब्ज़ियाँ, चौथाई दाल, दलहन या दूध की चीज़ें, और चौथाई रोटी या चावल। || જે જમવાના હો તેના પર ટૅપ કરો. અડધી થાળી શાક, પા થાળી દાળ, કઠોળ કે દૂધની વસ્તુ, અને પા થાળી રોટલી કે ભાત.
+@w thali
+# pages | Choose what you need || जो चाहिए, चुनिए || તમને જોઈએ તે પસંદ કરો
+@w nav
+# day | How much in one day || एक दिन में कितना || એક દિવસમાં કેટલું
+= The National Institute of Nutrition gives this plate for a healthy adult who needs about 2,000 kcal a day. Weights are before cooking. It is not made for any illness, and your own need may be lower or higher. || राष्ट्रीय पोषण संस्थान ने यह थाली ऐसे स्वस्थ वयस्क के लिए दी है, जिसे दिन में लगभग 2,000 किलोकैलोरी चाहिए। वज़न पकाने से पहले का है। यह किसी बीमारी के लिए नहीं बनी, और आपकी ज़रूरत कम या ज़्यादा हो सकती है। || નેશનલ ઇન્સ્ટિટ્યૂટ ઑફ ન્યુટ્રિશને આ થાળી એવા સ્વસ્થ પુખ્ત માટે આપી છે, જેને દિવસમાં આશરે 2,000 કિલોકૅલરી જોઈએ. વજન રાંધ્યા પહેલાંનું છે. તે કોઈ બીમારી માટે નથી, અને તમારી જરૂર ઓછી કે વધુ હોઈ શકે.
+TH Food || भोजन || ખોરાક :: In one day || एक दिन में || એક દિવસમાં :: Remember || याद रखें || યાદ રાખો
+TR Vegetables, not counting potato || सब्ज़ियाँ, आलू छोड़कर || શાકભાજી, બટાકા સિવાય :: 400 g || 400 ग्राम || 400 ગ્રામ :: Cooked or as salad, with some green leaves || पकी या सलाद में, कुछ हरी पत्तेदार || રાંધેલાં કે કચુંબર, થોડી લીલી ભાજી સાથે
+TR Fresh fruit || ताज़ा फल || તાજાં ફળ :: 100 g || 100 ग्राम || 100 ગ્રામ :: Whole fruit, not juice || साबुत फल, रस नहीं || આખું ફળ, રસ નહીં
+TR Grains and millets || अनाज और मिलेट || અનાજ અને મિલેટ :: 250 g || 250 ग्राम || 250 ગ્રામ :: Eat less of these if you are trying to lose weight || वज़न घटाना हो तो यही कम करें || વજન ઘટાડવું હોય તો આ ઓછું કરો
+TR Dal and beans || दाल और दलहन || દાળ અને કઠોળ :: 85 g || 85 ग्राम || 85 ગ્રામ :: Some at both meals || दोनों समय के भोजन में थोड़ी || બંને ટંકમાં થોડું
+TR Milk or curd || दूध या दही || દૂધ કે દહીં :: 300 ml || 300 मि.ली. || 300 મિ.લી. :: Plain, without sugar || सादा, बिना चीनी || સાદું, ખાંડ વગર
+TR Nuts and seeds || मेवे और बीज || સૂકો મેવો અને બીજ :: 35 g || 35 ग्राम || 35 ગ્રામ :: A small handful, unsalted || एक छोटी मुट्ठी, बिना नमक || એક નાની મુઠ્ઠી, મીઠા વગર
+TR Oil and ghee together || तेल और घी मिलाकर || તેલ અને ઘી મળીને :: 27 g || 27 ग्राम || 27 ગ્રામ :: About 2 tablespoons in all your food || पूरे दिन के खाने में लगभग 2 बड़े चम्मच || આખા દિવસના ખોરાકમાં આશરે 2 મોટી ચમચી
+= Salt should stay under 5 g a day for an adult, which is just under one level teaspoon, counting the salt in bought food. Keep added sugar under 20 to 25 g, about 4 to 5 teaspoons, and lower if you have diabetes. || वयस्क के लिए नमक दिन में 5 ग्राम से कम रहे, यानी एक समतल छोटी चम्मच से थोड़ा कम, बाज़ार के खाने का नमक जोड़कर। ऊपर से डाली चीनी 20–25 ग्राम, यानी 4–5 छोटी चम्मच से कम रहे, और डायबिटीज़ हो तो और भी कम। || પુખ્ત માટે મીઠું દિવસમાં 5 ગ્રામથી ઓછું રાખો, એટલે એક સપાટ નાની ચમચીથી થોડું ઓછું, બહારના ખોરાકનું મીઠું ગણીને. ઉપરથી ઉમેરેલી ખાંડ 20–25 ગ્રામ, એટલે 4–5 નાની ચમચીથી ઓછી રાખો, અને ડાયાબિટીસ હોય તો એથી પણ ઓછી.

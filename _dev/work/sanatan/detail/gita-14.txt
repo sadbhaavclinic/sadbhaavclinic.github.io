@@ -1,0 +1,51 @@
+@slug sanatan-gita-chapter-14
+@parent sanatan-bhagavad-gita#14-the-three-gunas-27
+@title Gita Chapter 14: Sattva, Rajas, Tamas in Simple Words
+@desc The three gunas and how to tell which one is leading you today. Gita chapter 14 with key shlokas, daily examples and questions.
+@name Gita, Chapter 14: The three gunas || गीता, अध्याय 14: गुणत्रय विभाग योग || ગીતા, અધ્યાય 14: ગુણત્રય વિભાગ યોગ
+@sub Clarity, restlessness, dullness: which one leads today? || निर्मलता, चंचलता, जड़ता: आज कौन आगे है? || નિર્મળતા, ચંચળતા, જડતા: આજે કોણ આગળ છે?
+@lead Some days the mind is clear. Some days it runs. Some days it will not get up. The Gita calls these three strands of nature the gunas. This chapter shows how each one ties us, how to recognise it, and how to step beyond all three. || किसी दिन मन निर्मल होता है। किसी दिन दौड़ता है। किसी दिन उठता ही नहीं। गीता प्रकृति के इन तीन धागों को गुण कहती है। यह अध्याय बताता है कि हर एक हमें कैसे बाँधता है, उसे कैसे पहचानें, और तीनों से आगे कैसे जाएँ। || કોઈ દિવસ મન નિર્મળ હોય છે. કોઈ દિવસ દોડે છે. કોઈ દિવસ ઊઠતું જ નથી. ગીતા પ્રકૃતિના આ ત્રણ દોરાને ગુણ કહે છે. આ અધ્યાય કહે છે કે દરેક આપણને કેવી રીતે બાંધે છે, તેને કેવી રીતે ઓળખવો, અને ત્રણેયથી આગળ કેવી રીતે જવું.
+@fact Shlokas || श्लोक || શ્લોક :: 27
+@fact Meaning of guna || गुण का अर्थ || ગુણનો અર્થ :: Quality, and also a strand of rope || विशेषता, और रस्सी का धागा भी || વિશેષતા, અને દોરડાનો તાર પણ
+@fact The three || तीन गुण || ત્રણ ગુણ :: Sattva, rajas, tamas || सत्त्व, रजस्, तमस् || સત્ત્વ, રજસ્, તમસ્
+@fact If you read only three || केवल तीन पढ़ने हों तो || ફક્ત ત્રણ વાંચવા હોય તો :: 14.5, 14.10 and 14.24 || 14.5, 14.10 और 14.24 || 14.5, 14.10 અને 14.24
+# Three strands of one rope (14.1 to 14.9) || एक रस्सी के तीन धागे (14.1 से 14.9) || એક દોરડાના ત્રણ તાર (14.1 થી 14.9)
+% सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः । निबध्नन्ति महाबाहो देहे देहिनमव्ययम् ॥ (14.5)
+: Sattva, rajas and tamas, the strands born of nature, tie the undying dweller to the body. || सत्त्व, रजस् और तमस्, प्रकृति से उत्पन्न ये गुण अविनाशी आत्मा को शरीर में बाँधते हैं। || સત્ત્વ, રજસ્ અને તમસ્, પ્રકૃતિમાંથી ઉત્પન્ન આ ગુણ અવિનાશી આત્માને શરીરમાં બાંધે છે.
+* Sattva: clear and light || सत्त्व: निर्मल और प्रकाशमय || સત્ત્વ: નિર્મળ અને પ્રકાશમય
+- It ties us through attachment to happiness and to being the one who knows (14.6). A golden chain is still a chain. || यह सुख और ज्ञान की आसक्ति से बाँधता है (14.6)। सोने की ज़ंजीर भी ज़ंजीर ही है। || તે સુખ અને જ્ઞાનની આસક્તિથી બાંધે છે (14.6). સોનાની સાંકળ પણ સાંકળ જ છે.
+* Rajas: burning and moving || रजस्: तपता और दौड़ता || રજસ્: તપતું અને દોડતું
+- Born of thirst and clinging, it ties us through endless doing (14.7). || तृष्णा और आसक्ति से उत्पन्न, यह निरंतर कर्म की आसक्ति से बाँधता है (14.7)। || તૃષ્ણા અને આસક્તિમાંથી ઉત્પન્ન, તે સતત કર્મની આસક્તિથી બાંધે છે (14.7).
+* Tamas: heavy and dark || तमस्: भारी और अँधेरा || તમસ્: ભારે અને અંધારું
+- Born of not-knowing, it ties us through carelessness, laziness and too much sleep (14.8). || अज्ञान से उत्पन्न, यह प्रमाद, आलस्य और अति निद्रा से बाँधता है (14.8)। || અજ્ઞાનમાંથી ઉત્પન્ન, તે બેદરકારી, આળસ અને અતિ નિદ્રાથી બાંધે છે (14.8).
+# They take turns (14.10 to 14.13) || ये बारी-बारी आते हैं (14.10 से 14.13) || તે વારાફરતી આવે છે (14.10 થી 14.13)
+% रजस्तमश्चाभिभूय सत्त्वं भवति भारत । रजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा ॥ (14.10)
+: Sattva rises by overcoming rajas and tamas; rajas, by overcoming sattva and tamas; tamas, by overcoming sattva and rajas. || सत्त्व रजस् और तमस् को दबाकर बढ़ता है; रजस् सत्त्व और तमस् को दबाकर; तमस् सत्त्व और रजस् को दबाकर। || સત્ત્વ રજસ્ અને તમસ્ને દબાવીને વધે છે; રજસ્ સત્ત્વ અને તમસ્ને દબાવીને; તમસ્ સત્ત્વ અને રજસ્ને દબાવીને.
+= So no one simply "is" tamasic or sattvic. All three live in everyone, and the leader changes, even within a day. Krishna gives signs to read: || इसलिए कोई मनुष्य सदा के लिए तामसिक या सात्त्विक नहीं है। तीनों सबमें हैं, और अगुआ बदलता रहता है, एक ही दिन में भी। कृष्ण पहचान के संकेत देते हैं: || તેથી કોઈ માણસ કાયમ માટે તામસિક કે સાત્ત્વિક નથી. ત્રણેય સૌમાં છે, અને આગેવાન બદલાતો રહે છે, એક જ દિવસમાં પણ. કૃષ્ણ ઓળખના સંકેત આપે છે:
+. Light shining at every door of the body: sattva has grown (14.11). || शरीर के हर द्वार पर प्रकाश: सत्त्व बढ़ा है (14.11)। || શરીરના દરેક દ્વારે પ્રકાશ: સત્ત્વ વધ્યું છે (14.11).
+. Greed, starting many things, no rest, always wanting: rajas has grown (14.12). || लोभ, बहुत से काम शुरू करना, बेचैनी, चाह: रजस् बढ़ा है (14.12)। || લોભ, ઘણાં કામ શરૂ કરવાં, બેચેની, ઇચ્છા: રજસ્ વધ્યું છે (14.12).
+. Darkness, no wish to act, neglect, confusion: tamas has grown (14.13). || अँधेरा, कुछ न करने की इच्छा, लापरवाही, मोह: तमस् बढ़ा है (14.13)। || અંધારું, કંઈ ન કરવાની ઇચ્છા, બેદરકારી, મોહ: તમસ્ વધ્યું છે (14.13).
+# What each one gives (14.14 to 14.18) || हर एक क्या देता है (14.14 से 14.18) || દરેક શું આપે છે (14.14 થી 14.18)
+% सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च । प्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥ (14.17)
+: From sattva comes knowledge, from rajas greed, and from tamas carelessness, delusion and ignorance. || सत्त्व से ज्ञान, रजस् से लोभ, और तमस् से प्रमाद, मोह और अज्ञान उपजते हैं। || સત્ત્વથી જ્ઞાન, રજસ્થી લોભ, અને તમસ્થી પ્રમાદ, મોહ અને અજ્ઞાન જન્મે છે.
+> A practical ladder used by many teachers: if you are stuck in dullness, do not try to jump to peace. Move first. Walk, wash, begin a small task. Rajas lifts tamas. Then let sattva calm the rajas. || अनेक आचार्यों की व्यावहारिक सीढ़ी: जड़ता में फँसे हों तो सीधे शांति तक छलाँग न लगाएँ। पहले हिलें। टहलें, नहाएँ, छोटा काम शुरू करें। रजस् तमस् को उठाता है। फिर सत्त्व से रजस् को शांत करें। || ઘણા આચાર્યોની વ્યવહારુ સીડી: જડતામાં ફસાયા હો તો સીધી શાંતિ સુધી છલાંગ ન મારો. પહેલાં હલનચલન કરો. ચાલો, નહાઓ, નાનું કામ શરૂ કરો. રજસ્ તમસ્ને ઊઠાડે છે. પછી સત્ત્વથી રજસ્ને શાંત કરો.
+# Beyond all three (14.19 to 14.27) || तीनों से परे (14.19 से 14.27) || ત્રણેયથી પર (14.19 થી 14.27)
+= Arjuna asks: by what signs do we know one who has gone beyond the gunas, and how is it done (14.21)? The answer is surprising. The gunas still come and go. The person no longer hates them when they come or longs for them when they leave (14.22), but sits like a neutral watcher (14.23). || अर्जुन पूछते हैं: गुणों से परे गए मनुष्य के लक्षण क्या हैं, और यह कैसे होता है (14.21)? उत्तर चौंकाता है। गुण तब भी आते-जाते हैं। वह मनुष्य उनके आने पर द्वेष नहीं करता, न जाने पर चाहता है (14.22), वह तटस्थ द्रष्टा की तरह रहता है (14.23)। || અર્જુન પૂછે છે: ગુણોથી પર ગયેલા માણસનાં લક્ષણ શું છે, અને તે કેવી રીતે થાય છે (14.21)? જવાબ ચોંકાવે છે. ગુણો ત્યારે પણ આવે-જાય છે. તે માણસ તેમના આવવા પર દ્વેષ કરતો નથી, ન જવા પર ઇચ્છે છે (14.22), તે તટસ્થ સાક્ષીની જેમ રહે છે (14.23).
+% समदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः । तुल्यप्रियाप्रियो धीरस्तुल्यनिन्दात्मसंस्तुतिः ॥ (14.24)
+: The same in pain and pleasure, settled in the self; to whom clay, stone and gold are alike; steady, whether met by the welcome or the unwelcome, by blame or by praise. || जो सुख-दुःख में समान और अपने आप में स्थित है; जिसके लिए मिट्टी, पत्थर और सोना समान हैं; जो प्रिय-अप्रिय, निंदा और स्तुति में एक सा और धीर है। || જે સુખ-દુઃખમાં સમાન અને પોતાનામાં સ્થિત છે; જેના માટે માટી, પથ્થર અને સોનું સમાન છે; જે પ્રિય-અપ્રિય, નિંદા અને સ્તુતિમાં એકસરખો અને ધીર છે.
+= The word used, svastha, "settled in oneself", is also our everyday word for healthy. And the way to get there is given in one line. || यहाँ आया शब्द स्वस्थ, "अपने में स्थित", हमारा रोज़ का शब्द भी है: स्वस्थ, यानी नीरोग। और वहाँ पहुँचने का उपाय एक पंक्ति में है। || અહીં આવેલો શબ્દ સ્વસ્થ, "પોતાનામાં સ્થિત", આપણો રોજનો શબ્દ પણ છે: સ્વસ્થ, એટલે નીરોગી. અને ત્યાં પહોંચવાનો ઉપાય એક પંક્તિમાં છે.
+% मां च योऽव्यभिचारेण भक्तियोगेन सेवते । स गुणान्समतीत्यैतान् ब्रह्मभूयाय कल्पते ॥ (14.26)
+: One who serves me with unwavering devotion goes beyond these gunas and becomes fit for Brahman. || जो अविचल भक्ति से मेरी सेवा करता है, वह इन गुणों को पार करके ब्रह्म होने योग्य बनता है। || જે અવિચળ ભક્તિથી મારી સેવા કરે છે, તે આ ગુણોને પાર કરીને બ્રહ્મ થવા યોગ્ય બને છે.
+#life
+. Three times today, ask: which guna is leading right now? Only notice. || आज तीन बार पूछें: अभी कौन सा गुण आगे है? केवल देखें। || આજે ત્રણ વાર પૂછો: અત્યારે કયો ગુણ આગળ છે? ફક્ત જુઓ.
+. Do not send an important message when rajas is high. || रजस् तेज़ हो तब कोई महत्त्वपूर्ण संदेश न भेजें। || રજસ્ તેજ હોય ત્યારે કોઈ મહત્ત્વનો સંદેશ ન મોકલો.
+. Morning light, fresh simple food, good company and an early night all help sattva. || सुबह का प्रकाश, ताज़ा सादा भोजन, अच्छी संगति और जल्दी सोना, सब सत्त्व बढ़ाते हैं। || સવારનો પ્રકાશ, તાજું સાદું ભોજન, સારી સંગત અને વહેલું સૂવું, બધું સત્ત્વ વધારે છે.
+#wrong
+? Is constant heaviness and lack of interest just "tamas"? || क्या लगातार भारीपन और अरुचि केवल "तमस्" है? || શું સતત ભારેપણું અને અરુચિ ફક્ત "તમસ્" છે?
+! Not always. If low mood, poor sleep or loss of interest lasts more than two weeks, it may be depression or another illness, and a doctor can help. Please do not call it laziness. || हमेशा नहीं। यदि उदासी, नींद की गड़बड़ी या अरुचि दो सप्ताह से अधिक रहे, तो यह अवसाद या कोई और रोग हो सकता है, और डॉक्टर सहायता कर सकते हैं। इसे आलस्य न कहें। || હંમેશાં નહીં. જો ઉદાસી, ઊંઘની તકલીફ કે અરુચિ બે અઠવાડિયાથી વધુ રહે, તો તે ડિપ્રેશન કે બીજો રોગ હોઈ શકે, અને ડૉક્ટર મદદ કરી શકે. તેને આળસ ન કહેશો.
+? Can I call other people tamasic or rajasic? || क्या मैं दूसरों को तामसिक या राजसिक कह सकता हूँ? || શું હું બીજાને તામસિક કે રાજસિક કહી શકું?
+! The chapter is a mirror, not a label maker. All three gunas are in everyone. || यह अध्याय दर्पण है, दूसरों पर नाम चिपकाने का साधन नहीं। तीनों गुण सबमें हैं। || આ અધ્યાય અરીસો છે, બીજા પર નામ ચોંટાડવાનું સાધન નથી. ત્રણેય ગુણ સૌમાં છે.
+#home
+. What time of day are you most clear? || दिन में आपका मन कब सबसे निर्मल होता है? || દિવસમાં તમારું મન ક્યારે સૌથી નિર્મળ હોય છે?
+. What pulls our house into restlessness? What brings it back? || हमारे घर को क्या बेचैन करता है? क्या फिर शांत करता है? || આપણા ઘરને શું બેચેન કરે છે? શું ફરી શાંત કરે છે?
+@src Shlokam: Bhagavad Gita chapter 14, all verses with meaning | https://shlokam.org/gita/chapter-14.htm

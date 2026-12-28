@@ -1,0 +1,33 @@
+@slug first-aid-fall-fracture-head-injury
+@icon fa-crutch
+@group 2
+@title Fall, Broken Bone or Head Injury: First Aid at Home
+@desc What to do after a fall: when not to move the person, how to support a broken bone, and head injury danger signs over 24 hours. In three languages.
+@name Fall, fracture, head injury || गिरना, हड्डी टूटना, सिर की चोट || પડી જવું, હાડકું તૂટવું, માથામાં ઈજા
+@sub Keep still, support the part, watch the head || हिलाएँ नहीं, सहारा दें, सिर की चोट पर नज़र रखें || હલાવો નહીં, ટેકો આપો, માથાની ઈજા પર નજર રાખો
+@say Fell from stairs, bed, bike or tree || सीढ़ी, पलंग, बाइक या पेड़ से गिरे || દાદર, પલંગ, બાઇક કે ઝાડ પરથી પડ્યા
+C The person was **knocked out**, has a **fit**, is **drowsy or confused**, or keeps **vomiting** || व्यक्ति **बेहोश** हुआ, **दौरा** पड़ा, **सुस्त या भ्रमित** है, या बार-बार **उल्टी** कर रहा है || વ્યક્તિ **બેભાન** થઈ, **ખેંચ** આવી, **ઘેનમાં કે મૂંઝાયેલી** છે, અથવા વારંવાર **ઊલટી** કરે છે
+C **Neck or back pain**, or numb or weak arms or legs || **गर्दन या पीठ में दर्द**, या हाथ-पैर सुन्न या कमज़ोर || **ગરદન કે પીઠમાં દુખાવો**, અથવા હાથ-પગ બહેરા કે નબળા
+C **Clear fluid or blood** from the ear or nose after a head injury || सिर की चोट के बाद कान या नाक से **साफ़ पानी या ख़ून** आए || માથાની ઈજા પછી કાન કે નાકમાંથી **ચોખ્ખું પાણી કે લોહી** આવે
+C Bone is **sticking out**, the limb is bent, or cannot bear weight after a fall (**hip**) || हड्डी **बाहर दिखे**, अंग टेढ़ा हो, या गिरने के बाद पैर पर वज़न न ले सके (**कूल्हा**) || હાડકું **બહાર દેખાય**, અંગ વાંકું હોય, અથવા પડ્યા પછી પગ પર વજન ન લઈ શકે (**થાપો**)
+C Fell from **more than 1 metre or 5 stairs** and hit the head || **1 मीटर या 5 सीढ़ियों से ज़्यादा** ऊँचाई से गिरे और सिर पर लगी || **1 મીટર કે 5 પગથિયાંથી વધુ** ઊંચાઈથી પડ્યા અને માથામાં વાગ્યું
+# Do this now || अभी यह करें || હમણાં આ કરો
+1 Do not pull the person up at once. Ask **where it hurts** and whether they can move fingers and toes. || व्यक्ति को तुरंत खींचकर न उठाएँ। पूछें **कहाँ दर्द है** और हाथ-पैर की उँगलियाँ हिल रही हैं या नहीं। || વ્યક્તિને તરત ખેંચીને ઊભી ન કરો. પૂછો **ક્યાં દુખે છે** અને હાથ-પગની આંગળીઓ હલે છે કે નહીં.
+1 If the **neck or back** may be hurt, keep them lying as they are. Hold the head steady with both hands until help comes. || **गर्दन या पीठ** में चोट की आशंका हो तो जैसे लेटे हैं वैसे ही रहने दें। मदद आने तक दोनों हाथों से सिर स्थिर पकड़ें। || **ગરદન કે પીઠ**માં ઈજાની શંકા હોય તો જેમ સૂતા હોય તેમ જ રહેવા દો. મદદ આવે ત્યાં સુધી બંને હાથે માથું સ્થિર પકડો.
+1 **Broken bone:** support it in the position you find it, with your hands, cushions or folded clothes. Hold a broken arm against the body with a dupatta as a sling. || **हड्डी टूटी हो:** जिस स्थिति में है उसी में हाथ, तकिये या मुड़े कपड़ों से सहारा दें। टूटी बाँह को दुपट्टे की झोली से शरीर के साथ बाँधें। || **હાડકું તૂટ્યું હોય:** જે સ્થિતિમાં હોય તેમાં જ હાથ, ઓશીકાં કે વાળેલાં કપડાંથી ટેકો આપો. તૂટેલા હાથને દુપટ્ટાની ઝોળીથી શરીર સાથે બાંધો.
+P still | If you must travel: a padded board beside the limb, tied loosely || जाना ही पड़े तो अंग के साथ कपड़ा लगा पटरा, ढीला बाँधकर || જવું જ પડે તો અંગની બાજુમાં કપડું વીંટેલું પાટિયું, ઢીલું બાંધીને
+1 If a wound is bleeding, press beside the bone, not on it, and cover it with a clean cloth. || घाव से ख़ून बहे तो हड्डी पर नहीं, उसके बगल में दबाएँ और साफ़ कपड़े से ढकें। || ઘામાંથી લોહી વહે તો હાડકા પર નહીં, તેની બાજુમાં દબાવો અને સ્વચ્છ કપડાથી ઢાંકો.
+1 For swelling or a bump, use ice **wrapped in a cloth** for 15 minutes. || सूजन या गूमड़ पर **कपड़े में लपेटी** बर्फ़ 15 मिनट रखें। || સોજા કે ઢીમચા પર **કપડામાં વીંટેલો** બરફ 15 મિનિટ મૂકો.
+# After a head injury, watch for 24 hours || सिर की चोट के बाद 24 घंटे नज़र रखें || માથાની ઈજા પછી 24 કલાક નજર રાખો
+1 Do not leave the person alone. They may sleep, but wake them now and then to see that they answer normally. || व्यक्ति को अकेला न छोड़ें। सो सकते हैं, पर बीच-बीच में जगाकर देखें कि ठीक से जवाब देते हैं। || વ્યક્તિને એકલી ન છોડો. સૂઈ શકે, પણ વચ્ચે વચ્ચે જગાડીને જુઓ કે બરાબર જવાબ આપે છે.
+1 Go to hospital **at once** for a worsening headache, repeated vomiting, drowsiness, a fit, odd behaviour, weakness, or trouble seeing or speaking. || सिरदर्द बढ़े, बार-बार उल्टी, सुस्ती, दौरा, अजीब व्यवहार, कमज़ोरी, या देखने-बोलने में दिक्कत हो तो **तुरंत** अस्पताल जाएँ। || માથાનો દુખાવો વધે, વારંવાર ઊલટી, ઘેન, ખેંચ, વિચિત્ર વર્તન, નબળાઈ, અથવા જોવા-બોલવામાં તકલીફ થાય તો **તરત** હોસ્પિટલ જાઓ.
+X Do not try to straighten a bone or push it back in. || हड्डी सीधी करने या अंदर धकेलने की कोशिश न करें। || હાડકું સીધું કરવાનો કે અંદર ધકેલવાનો પ્રયત્ન ન કરો.
+X No massage, hot fomentation or tight bandage on a fresh injury. || ताज़ा चोट पर मालिश, गरम सेंक या कसी पट्टी नहीं। || તાજી ઈજા પર માલિશ, ગરમ શેક કે કસેલો પાટો નહીં.
+X No food or drink if an operation may be needed. || ऑपरेशन की ज़रूरत पड़ सकती हो तो कुछ खाने-पीने को न दें। || ઓપરેશનની જરૂર પડી શકે તેમ હોય તો ખાવા-પીવાનું ન આપો.
+H A baby under 1 year hits the head, or the person takes blood-thinning tablets, even if they seem well. || 1 साल से छोटे शिशु के सिर पर लगे, या व्यक्ति ख़ून पतला करने की गोली लेता हो, चाहे ठीक लगे। || 1 વર્ષથી નાના શિશુને માથામાં વાગે, અથવા વ્યક્તિ લોહી પાતળું કરવાની ગોળી લેતી હોય, ભલે સારી લાગે.
+H An older person has hip, wrist or back pain after even a small fall. || बुज़ुर्ग को हल्का गिरने के बाद भी कूल्हे, कलाई या पीठ में दर्द हो। || વૃદ્ધને સામાન્ય પડ્યા પછી પણ થાપા, કાંડા કે પીઠમાં દુખાવો હોય.
+@more preventing-falls-older-people.html Preventing falls at home || घर में गिरने से बचाव || ઘરમાં પડવાથી બચાવ
+@more first-aid-bleeding-cuts-nosebleed.html Bleeding || ख़ून बहना || લોહી વહેવું
+@src NHS, head injury and concussion | https://www.nhs.uk/conditions/head-injury-and-concussion/
+@src Mayo Clinic, fractures: first aid | https://www.mayoclinic.org/first-aid/first-aid-fractures/basics/art-20056641
+@src British Red Cross, broken bone | https://www.redcross.org.uk/first-aid/learn-first-aid/broken-bone

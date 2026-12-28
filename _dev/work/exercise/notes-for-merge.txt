@@ -1,0 +1,14 @@
+QUEUE 227 (for _dev/website-queue.md)
+## 227. Home Exercise, no equipment (2026-12-27)
+- New clinic-side section for middle-aged men and women: home-exercise.html (plans of 15, 20, 30, 45 and 60 minutes, strong days and heart days, week, 12-week build-up, safety check, follow-along timer), home-exercise-moves.html (39 exercises, each with a moving figure) and home-exercise-safety.html. English, Hindi and Gujarati.
+- No equipment anywhere, only a floor and a wall. No jumping, no head-down position, no breath holding. No promise of cure or weight loss.
+- Links: Explore, home page tiles and More menu through _dev/work/explore/links/exercise.txt.
+- Open: the owner is to read the medical points (safety page) and the Hindi and Gujarati.
+
+CLAUDE.md LINE
+- Home Exercise (27 Dec 2026, queue 227): clinic side, own court look (css/home-exercise.css, fonts/exercise/, also uses fonts/sanskrit/). `home-exercise.html`, `home-exercise-moves.html`, `home-exercise-safety.html`, English, Hindi and Gujarati with one switch (shares localStorage `sg-lang`). Text of the exercises in `_dev/work/exercise/moves.txt`, plans and page text in `_dev/tools/build_exercise.py <site>`; run it before build_explore.py. The figure and its poses are own code in js/home-exercise-figure.js, the 3D man and woman in js/home-exercise-body.js + images/exercise/ (made by _dev/tools/exercise-people/, CC0 data); test them with `node _dev/work/exercise/check.js <site>`. ?v=20261228c (VER). Keep it free of any equipment, jumps, head-down positions and breath holding. Eye surgery waiting times must agree with yoga-glaucoma-after-eye-surgery.html. No "Medically reviewed" line until the owner has read it.
+
+READ ME LINES
+- Queue 227, Home Exercise without equipment: new pages home-exercise.html, home-exercise-moves.html and home-exercise-safety.html (English, Hindi, Gujarati). New css/home-exercise.css,
+  js/home-exercise.js, js/home-exercise-figure.js, js/home-exercise-body.js, js/home-exercise-data.js, images/home-exercise-card.jpg, new folder images/exercise (the 3D man and woman, 2.7 MB) and folder fonts/exercise (add it inside the existing fonts folder; it also uses fonts/sanskrit).
+  If pages are rebuilt, run _dev/tools/build_exercise.py before build_explore.py.

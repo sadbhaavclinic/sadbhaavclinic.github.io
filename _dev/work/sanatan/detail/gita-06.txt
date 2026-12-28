@@ -1,0 +1,59 @@
+@slug sanatan-gita-chapter-6
+@parent sanatan-bhagavad-gita#6-meditation-47
+@title Gita Chapter 6 (Dhyana Yoga): Meditation Explained
+@desc How to sit, eat, sleep and calm a restless mind, and what happens if you fail. Gita chapter 6 with key shlokas and meaning.
+@name Gita, Chapter 6: Meditation || गीता, अध्याय 6: ध्यान योग || ગીતા, અધ્યાય 6: ધ્યાન યોગ
+@sub For everyone whose mind will not sit still || उन सबके लिए जिनका मन टिकता नहीं || એ સૌ માટે જેમનું મન ટકતું નથી
+@lead This is the most practical chapter of the Gita. Krishna tells how to sit, where to look and how much to eat and sleep. Then Arjuna says what every beginner feels: the mind is like the wind. The answer is honest and kind. || यह गीता का सबसे व्यावहारिक अध्याय है। कृष्ण बताते हैं कि कैसे बैठें, दृष्टि कहाँ रखें और कितना खाएँ-सोएँ। फिर अर्जुन वह कहते हैं जो हर आरंभ करने वाला अनुभव करता है: मन वायु जैसा है। उत्तर सच्चा और दयालु है। || આ ગીતાનો સૌથી વ્યવહારુ અધ્યાય છે. કૃષ્ણ કહે છે કે કેવી રીતે બેસવું, નજર ક્યાં રાખવી અને કેટલું ખાવું-ઊંઘવું. પછી અર્જુન એ કહે છે જે દરેક શરૂઆત કરનાર અનુભવે છે: મન વાયુ જેવું છે. જવાબ સાચો અને દયાળુ છે.
+@fact Shlokas || श्लोक || શ્લોક :: 47
+@fact Two tools for the mind || मन के दो साधन || મનનાં બે સાધન :: Practice (abhyasa) and letting go (vairagya) || अभ्यास और वैराग्य || અભ્યાસ અને વૈરાગ્ય
+@fact Main picture || मुख्य चित्र || મુખ્ય ચિત્ર :: A lamp in a windless place (6.19) || बिना हवा के स्थान में दीपक (6.19) || પવન વિનાની જગ્યાએ દીવો (6.19)
+@fact If you read only three || केवल तीन पढ़ने हों तो || ફક્ત ત્રણ વાંચવા હોય તો :: 6.5, 6.17 and 6.35 || 6.5, 6.17 और 6.35 || 6.5, 6.17 અને 6.35
+# Be your own friend (6.1 to 6.9) || अपने मित्र स्वयं बनो (6.1 से 6.9) || પોતાના મિત્ર પોતે બનો (6.1 થી 6.9)
+% उद्धरेदात्मनात्मानं नात्मानमवसादयेत् । आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥ (6.5)
+: Lift yourself by yourself. Do not let yourself sink. You are your own friend, and you are your own enemy. || अपने द्वारा अपना उद्धार करो, स्वयं को गिरने मत दो। मनुष्य स्वयं ही अपना मित्र है और स्वयं ही अपना शत्रु। || પોતાના વડે પોતાનો ઉદ્ધાર કરો, પોતાને પડવા ન દો. માણસ પોતે જ પોતાનો મિત્ર છે અને પોતે જ પોતાનો શત્રુ.
+= A mind that has been befriended helps us; a mind left wild works against us (6.6). Krishna describes a person for whom a clod of earth, a stone and gold are the same, and who looks with an even eye on friend, stranger and enemy (6.8 and 6.9). || जिस मन से मित्रता कर ली वह सहायता करता है; जिसे खुला छोड़ दिया वह हमारे विरुद्ध काम करता है (6.6)। कृष्ण ऐसे मनुष्य का वर्णन करते हैं जिसके लिए मिट्टी, पत्थर और सोना समान हैं, और जो मित्र, अनजान और शत्रु को सम दृष्टि से देखता है (6.8 और 6.9)। || જે મન સાથે મિત્રતા કરી તે મદદ કરે છે; જેને છૂટું મૂક્યું તે આપણી વિરુદ્ધ કામ કરે છે (6.6). કૃષ્ણ એવા માણસનું વર્ણન કરે છે જેના માટે માટી, પથ્થર અને સોનું સમાન છે, અને જે મિત્ર, અજાણ્યા અને શત્રુને સમ દૃષ્ટિથી જુએ છે (6.8 અને 6.9).
+# How to sit (6.10 to 6.15) || कैसे बैठें (6.10 से 6.15) || કેવી રીતે બેસવું (6.10 થી 6.15)
+. A clean, quiet place, alone. || एक स्वच्छ, शांत स्थान, अकेले। || એક સ્વચ્છ, શાંત જગ્યા, એકલા.
+. A firm seat, neither too high nor too low. || स्थिर आसन, न बहुत ऊँचा, न बहुत नीचा। || સ્થિર આસન, ન બહુ ઊંચું, ન બહુ નીચું.
+. Body, head and neck in one straight line, still but not stiff. || शरीर, सिर और गर्दन एक सीध में, स्थिर पर अकड़े हुए नहीं। || શરીર, માથું અને ગરદન એક સીધમાં, સ્થિર પણ અક્કડ નહીં.
+. The gaze gathered, as if resting near the tip of the nose, and not wandering around. || दृष्टि समेटी हुई, मानो नाक के अग्रभाग के पास टिकी हो, इधर-उधर न भटके। || દૃષ્ટિ સંકેલેલી, જાણે નાકના ટેરવા પાસે ટકી હોય, આમતેમ ન ભટકે.
+. A calm heart, free from fear, with the mind turned to the Divine. || शांत हृदय, भय से मुक्त, मन ईश्वर की ओर। || શાંત હૃદય, ભયથી મુક્ત, મન ઈશ્વર તરફ.
+> The verse about the tip of the nose describes a settled gaze. Do not strain or cross the eyes; many teachers simply advise closing them softly. || नाक के अग्रभाग वाला श्लोक स्थिर दृष्टि बताता है। आँखों पर ज़ोर न डालें, न उन्हें तिरछा करें; अनेक आचार्य बस धीरे से आँखें बंद करने को कहते हैं। || નાકના ટેરવાવાળો શ્લોક સ્થિર દૃષ્ટિ બતાવે છે. આંખો પર જોર ન આપો, ન તેને ત્રાંસી કરો; ઘણા આચાર્યો બસ ધીમેથી આંખો બંધ કરવા કહે છે.
+# The middle way (6.16 to 6.17) || मध्यम मार्ग (6.16 से 6.17) || મધ્યમ માર્ગ (6.16 થી 6.17)
+= Yoga is not for one who eats too much or starves, nor for one who sleeps too much or stays awake (6.16). || योग न बहुत खाने वाले के लिए है, न भूखे रहने वाले के लिए; न बहुत सोने वाले के लिए, न जागते रहने वाले के लिए (6.16)। || યોગ ન બહુ ખાનાર માટે છે, ન ભૂખ્યા રહેનાર માટે; ન બહુ ઊંઘનાર માટે, ન જાગતા રહેનાર માટે (6.16).
+% युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु । युक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥ (6.17)
+: For one who is balanced in food and rest, balanced in work, balanced in sleep and waking, yoga puts an end to sorrow. || जिसका भोजन और विश्राम, काम, सोना और जागना संतुलित है, उसके लिए योग दुःख का नाश करता है। || જેનું ભોજન અને આરામ, કામ, ઊંઘવું અને જાગવું સંતુલિત છે, તેના માટે યોગ દુઃખનો નાશ કરે છે.
++ Long before the cushion, meditation begins at the dinner table and the bedtime. || आसन से बहुत पहले, ध्यान भोजन की थाली और सोने के समय से शुरू होता है। || આસન કરતાં ઘણું પહેલાં, ધ્યાન ભોજનની થાળી અને ઊંઘવાના સમયથી શરૂ થાય છે.
+# The lamp that does not flicker (6.18 to 6.32) || दीपक जो काँपता नहीं (6.18 से 6.32) || દીવો જે હાલતો નથી (6.18 થી 6.32)
+% यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता । योगिनो यतचित्तस्य युञ्जतो योगमात्मनः ॥ (6.19)
+: Like a lamp in a windless place that does not flicker: this is the picture of a yogi whose mind is held steady. || जैसे वायु रहित स्थान में दीपक नहीं काँपता: यही उपमा उस योगी की है जिसका चित्त स्थिर है। || જેમ વાયુ વિનાની જગ્યાએ દીવો હાલતો નથી: આ જ ઉપમા એ યોગીની છે જેનું ચિત્ત સ્થિર છે.
+= The method is gentle. Little by little, with patience, bring the mind to rest (6.25). And when it runs away? || विधि कोमल है। धीरे-धीरे, धैर्य से, मन को शांत करो (6.25)। और जब वह भाग जाए? || રીત કોમળ છે. ધીમે ધીમે, ધીરજથી, મનને શાંત કરો (6.25). અને જ્યારે તે ભાગી જાય?
+% यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् । ततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥ (6.26)
+: Wherever the restless, unsteady mind wanders, from there bring it back, and let it rest in the self again. || चंचल और अस्थिर मन जहाँ-जहाँ भटके, वहाँ-वहाँ से उसे लौटाकर फिर आत्मा में टिकाओ। || ચંચળ અને અસ્થિર મન જ્યાં જ્યાં ભટકે, ત્યાં ત્યાંથી તેને પાછું લાવીને ફરી આત્મામાં ટેકવો.
+= This is the whole practice. Bringing the mind back is not a failure of meditation; it is meditation. Its fruit is a new way of seeing. One finds the self in all beings and all beings in the self (6.29), and feels another's joy and pain as one's own (6.32). || यही पूरी साधना है। मन को लौटाना ध्यान की असफलता नहीं है; वही ध्यान है। इसका फल देखने का नया ढंग है। मनुष्य सब प्राणियों में आत्मा और आत्मा में सब प्राणियों को देखता है (6.29), और दूसरे के सुख-दुःख को अपना मानता है (6.32)। || આ જ આખી સાધના છે. મનને પાછું લાવવું એ ધ્યાનની નિષ્ફળતા નથી; એ જ ધ્યાન છે. તેનું ફળ જોવાની નવી રીત છે. માણસ બધાં પ્રાણીઓમાં આત્માને અને આત્મામાં બધાં પ્રાણીઓને જુએ છે (6.29), અને બીજાનાં સુખ-દુઃખને પોતાનાં માને છે (6.32).
+# "My mind is like the wind" (6.33 to 6.36) || "मेरा मन वायु जैसा है" (6.33 से 6.36) || "મારું મન વાયુ જેવું છે" (6.33 થી 6.36)
+% चञ्चलं हि मनः कृष्ण प्रमाथि बलवद् दृढम् । तस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम् ॥ (6.34)
+: The mind is restless, Krishna, stormy, strong and stubborn. I think it is as hard to hold as the wind. || हे कृष्ण, मन चंचल है, उथल-पुथल मचाने वाला, बलवान और हठी है। मुझे इसे रोकना वायु को रोकने जैसा कठिन लगता है। || હે કૃષ્ણ, મન ચંચળ છે, ઊથલપાથલ મચાવનારું, બળવાન અને હઠીલું છે. મને તેને રોકવું વાયુને રોકવા જેવું અઘરું લાગે છે.
+% असंशयं महाबाहो मनो दुर्निग्रहं चलम् । अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥ (6.35)
+: No doubt, mighty one, the mind is restless and hard to hold. But by practice, and by letting go, it can be held. || निःसंदेह, महाबाहो, मन चंचल है और कठिनाई से वश में आता है। पर अभ्यास और वैराग्य से उसे साधा जा सकता है। || નિઃસંદેહ, મહાબાહો, મન ચંચળ છે અને મુશ્કેલીથી વશમાં આવે છે. પણ અભ્યાસ અને વૈરાગ્યથી તેને સાધી શકાય છે.
+= First he agrees. Only then does he help. || पहले वे सहमत होते हैं। तभी सहायता करते हैं। || પહેલાં તે સહમત થાય છે. પછી જ મદદ કરે છે.
+# What if I try and fail? (6.37 to 6.47) || यदि प्रयास करके असफल रहूँ तो? (6.37 से 6.47) || જો પ્રયત્ન કરીને નિષ્ફળ જાઉં તો? (6.37 થી 6.47)
+= Arjuna worries about a sincere person who begins and does not finish. Is that person lost on both sides, like a torn cloud (6.38)? || अर्जुन को उस सच्चे साधक की चिंता है जो शुरू करके पूरा नहीं कर पाता। क्या वह फटे बादल की तरह दोनों ओर से गया (6.38)? || અર્જુનને એ સાચા સાધકની ચિંતા છે જે શરૂ કરીને પૂરું કરી શકતો નથી. શું તે ફાટેલા વાદળની જેમ બંને બાજુથી ગયો (6.38)?
+% पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते । न हि कल्याणकृत्कश्चिद् दुर्गतिं तात गच्छति ॥ (6.40)
+: Partha, neither here nor beyond is there ruin for such a person. No one who does good, my dear one, ever comes to a bad end. || हे पार्थ, न यहाँ, न परलोक में उसका विनाश होता है। प्रिय, भला करने वाला कोई भी दुर्गति को नहीं जाता। || હે પાર્થ, ન અહીં, ન પરલોકમાં તેનો વિનાશ થાય છે. પ્રિય, ભલું કરનાર કોઈ પણ દુર્ગતિ પામતો નથી.
+= Krishna calls him tata, "dear child", here. Whatever was gained is kept, and the journey starts again from that point in another life (6.41 to 6.45). || यहाँ कृष्ण उन्हें "तात" कहते हैं, यानी प्रिय बालक। जो पाया वह बना रहता है, और अगले जीवन में यात्रा वहीं से फिर शुरू होती है (6.41 से 6.45)। || અહીં કૃષ્ણ તેમને "તાત" કહે છે, એટલે પ્રિય બાળક. જે મેળવ્યું તે રહે છે, અને બીજા જીવનમાં યાત્રા ત્યાંથી ફરી શરૂ થાય છે (6.41 થી 6.45).
+#life
+. Start with five minutes at the same time each day. Regular is better than long. || रोज़ एक ही समय पर पाँच मिनट से शुरू करें। लंबे से नियमित अच्छा है। || રોજ એક જ સમયે પાંચ મિનિટથી શરૂ કરો. લાંબા કરતાં નિયમિત સારું છે.
+. Count how many times you gently came back, not how many times you wandered. || यह गिनें कि कितनी बार कोमलता से लौटे, यह नहीं कि कितनी बार भटके। || એ ગણો કે કેટલી વાર કોમળતાથી પાછા આવ્યા, એ નહીં કે કેટલી વાર ભટક્યા.
+. If sitting is hard for your back or knees, use a chair. The verse asks for steadiness, not pain. || पीठ या घुटनों में कष्ट हो तो कुर्सी पर बैठें। श्लोक स्थिरता चाहता है, पीड़ा नहीं। || પીઠ કે ઘૂંટણમાં તકલીફ હોય તો ખુરશી પર બેસો. શ્લોક સ્થિરતા માગે છે, પીડા નહીં.
+#wrong
+? Must meditation make the mind blank? || क्या ध्यान में मन को खाली करना होता है? || શું ધ્યાનમાં મનને ખાલી કરવું પડે?
+! The text asks for a gathered mind, brought back again and again. Beginners who expect a blank mind often give up for no reason. || ग्रंथ एकाग्र मन की बात करता है, जिसे बार-बार लौटाया जाए। खाली मन की आशा रखने वाले अक्सर अकारण छोड़ देते हैं। || ગ્રંથ એકાગ્ર મનની વાત કરે છે, જેને વારંવાર પાછું લવાય. ખાલી મનની આશા રાખનારા ઘણી વાર કારણ વિના છોડી દે છે.
+? Can meditation replace treatment? || क्या ध्यान उपचार का स्थान ले सकता है? || શું ધ્યાન સારવારની જગ્યા લઈ શકે?
+! No. It can sit beside your treatment, but do not stop any medicine because of it. If sitting quietly makes you feel worse, stop and speak to a doctor. || नहीं। यह उपचार के साथ चल सकता है, पर इसके कारण कोई दवा बंद न करें। शांत बैठने से मन और बिगड़े, तो रुकें और डॉक्टर से बात करें। || ના. તે સારવારની સાથે ચાલી શકે, પણ તેના કારણે કોઈ દવા બંધ ન કરો. શાંત બેસવાથી મન વધુ બગડે, તો અટકો અને ડૉક્ટર સાથે વાત કરો.
+#home
+. In what way are you a friend to yourself? In what way an enemy? || आप अपने मित्र किस बात में हैं? और शत्रु किस बात में? || તમે પોતાના મિત્ર કઈ વાતમાં છો? અને શત્રુ કઈ વાતમાં?
+. Which is out of balance now: food, work or sleep? || अभी क्या असंतुलित है: भोजन, काम या नींद? || અત્યારે શું અસંતુલિત છે: ભોજન, કામ કે ઊંઘ?
+. Sit together in silence for two minutes tonight. What did each one notice? || आज रात सब साथ में दो मिनट मौन बैठें। किसने क्या देखा? || આજે રાત્રે સૌ સાથે બે મિનિટ મૌન બેસો. કોણે શું જોયું?
+@src Shlokam: Bhagavad Gita chapter 6, all verses with meaning | https://shlokam.org/gita/chapter-6.htm

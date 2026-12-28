@@ -1,0 +1,64 @@
+@slug kitchen-one-week-menu
+@title One-Week Indian Vegetarian Menu for Diabetes and BP
+@desc A simple seven-day Gujarati and Indian vegetarian menu with less salt, oil and sugar, plus a shopping list to print. English, Hindi and Gujarati.
+@name One-week menu || एक हफ़्ते का मेन्यू || એક અઠવાડિયાનું મેનુ
+@short Seven days of home food, with a shopping list to print || सात दिन का घर का खाना, प्रिंट करने की ख़रीदारी सूची के साथ || સાત દિવસનું ઘરનું જમવાનું, પ્રિન્ટ કરવાની ખરીદીની યાદી સાથે
+@sub Seven days of home food, all vegetarian || सात दिन का घर का शाकाहारी खाना || સાત દિવસનું ઘરનું શાકાહારી જમવાનું
+@lead Print this and put it on the fridge. Swap any day or any vegetable, and use what is fresh and in season. || इसे प्रिंट कर फ्रिज पर लगाइए। दिन या सब्ज़ी बदल सकते हैं, मौसम की ताज़ी चीज़ लीजिए। || આ પ્રિન્ટ કરી ફ્રિજ પર લગાવો. દિવસ કે શાક બદલી શકો, ઋતુનું તાજું વાપરો.
+@icon ringan
+@pic dal ringan greens curd gajar
+@src ICMR-National Institute of Nutrition: My Plate for the Day :: https://nin.res.in/downloads/My plate for the day-english-09-10-2023.pdf
+@src ICMR-National Institute of Nutrition: Dietary Guidelines for Indians, 2024 :: https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf
+@src Medical nutrition therapy for type 2 diabetes in Indian practice, with RSSDI and ICMR advice (2019) :: https://pmc.ncbi.nlm.nih.gov/articles/PMC6824451
+# menu | The week || पूरा हफ़्ता || આખું અઠવાડિયું
+= Amounts are for you to set: half the plate vegetables, a quarter dal or dairy, a quarter roti or rice. If you take insulin or diabetes tablets, keep your usual amount of roti and rice until you have asked your doctor. || मात्रा आप तय करें: आधी थाली सब्ज़ी, चौथाई दाल या दूध की चीज़, चौथाई रोटी या चावल। इंसुलिन या डायबिटीज़ की गोली लेते हैं, तो डॉक्टर से पूछने तक रोटी-चावल की मात्रा पहले जैसी रखें। || પ્રમાણ તમે નક્કી કરો: અડધી થાળી શાક, પા થાળી દાળ કે દૂધની વસ્તુ, પા થાળી રોટલી કે ભાત. ઇન્સ્યુલિન કે ડાયાબિટીસની ગોળી લેતા હો, તો ડૉક્ટરને પૂછો ત્યાં સુધી રોટલી-ભાતનું પ્રમાણ પહેલાં જેટલું જ રાખો.
+@w print
+@w wk
+DAY Monday || सोमवार || સોમવાર
+ML Mag dal pudla, green chutney || मूँग दाल का चीला, हरी चटनी || મગની દાળના પૂડલા, લીલી ચટણી
+ML Tuver dal, bhindi shaak, kachumber, rotli || अरहर दाल, भिंडी, कचूमर, रोटी || તુવેર દાળ, ભીંડાનું શાક, કચુંબર, રોટલી
+ML Roasted chana, one guava || भुने चने, एक अमरूद || શેકેલા ચણા, એક જામફળ
+ML Vegetable khichdi, kadhi, salad || सब्ज़ियों वाली खिचड़ी, कढ़ी, सलाद || શાકવાળી ખીચડી, કઢી, કચુંબર
+DAY Tuesday || मंगलवार || મંગળવાર
+ML Two khakhra, plain curd, one fruit || दो खाखरे, सादा दही, एक फल || બે ખાખરા, સાદું દહીં, એક ફળ
+ML Sprouted mag usal, cabbage and carrot sambharo, rotli || अंकुरित मूँग की उसल, पत्तागोभी-गाजर का संभारो, रोटी || ફણગાવેલા મગ, કોબી-ગાજરનો સંભારો, રોટલી
+ML Mint chaas, a handful of unsalted peanuts || पुदीना छाछ, मुट्ठी भर बिना नमक की मूँगफली || ફુદીના છાશ, મુઠ્ઠીભર મીઠા વગરની સિંગ
+ML Bajra and methi rotlo, ringan shaak, curd || बाजरा-मेथी की रोटी, बैंगन की सब्ज़ी, दही || બાજરી-મેથીનો રોટલો, રીંગણનું શાક, દહીં
+DAY Wednesday || बुधवार || બુધવાર
+ML Vegetable dalia upma with peas || मटर और सब्ज़ी वाला दलिया उपमा || વટાણા અને શાકવાળો ફાડાનો ઉપમા
+ML Palak mag dal, dudhi shaak, salad, a small katori of rice || पालक मूँग दाल, लौकी, सलाद, छोटी कटोरी चावल || પાલક મગની દાળ, દૂધીનું શાક, કચુંબર, નાની વાટકી ભાત
+ML Boiled chana with lemon and onion || नींबू-प्याज़ वाले उबले चने || લીંબુ-ડુંગળીવાળા બાફેલા ચણા
+ML Paneer with capsicum, rotli, cucumber || शिमला मिर्च के साथ पनीर, रोटी, खीरा || કેપ્સિકમ સાથે પનીર, રોટલી, કાકડી
+DAY Thursday || गुरुवार || ગુરુવાર
+ML Methi thepla with little oil, curd || कम तेल के मेथी थेपले, दही || ઓછા તેલનાં મેથીનાં થેપલાં, દહીં
+ML Dudhi chana dal, guvar shaak, kachumber, rotli || लौकी चना दाल, ग्वार की सब्ज़ी, कचूमर, रोटी || દૂધી ચણાની દાળ, ગવારનું શાક, કચુંબર, રોટલી
+ML One orange, five or six almonds || एक संतरा, पाँच-छह बादाम || એક સંતરું, પાંચ-છ બદામ
+ML Steamed muthiya, vegetable soup || भाप में पके मुठिया, सब्ज़ियों का सूप || બાફેલાં મૂઠિયાં, શાકનો સૂપ
+DAY Friday || शुक्रवार || શુક્રવાર
+ML Poha with peas, carrot and peanuts || मटर, गाजर और मूँगफली वाला पोहा || વટાણા, ગાજર અને સિંગવાળા પૌંઆ
+ML Chhole in little oil, palak shaak, salad, rotli || कम तेल के छोले, पालक की सब्ज़ी, सलाद, रोटी || ઓછા તેલના છોલે, પાલકનું શાક, કચુંબર, રોટલી
+ML Mint chaas, one plain khakhra || पुदीना छाछ, एक सादा खाखरा || ફુદીના છાશ, એક સાદો ખાખરો
+ML Jowar rotla, karela shaak, tuver dal || ज्वार की रोटी, करेले की सब्ज़ी, अरहर दाल || જુવારનો રોટલો, કારેલાંનું શાક, તુવેર દાળ
+DAY Saturday || शनिवार || શનિવાર
+ML Fermented dhokla, green chutney || ख़मीर वाले ढोकले, हरी चटनी || આથાવાળાં ઢોકળાં, લીલી ચટણી
+ML Drumstick kadhi, mixed vegetable shaak, a small katori of rice, salad || सहजन की कढ़ी, मिली-जुली सब्ज़ी, छोटी कटोरी चावल, सलाद || સરગવાની કઢી, મિક્સ શાક, નાની વાટકી ભાત, કચુંબર
+ML A slice of papaya, pumpkin seeds || पपीते की एक फाँक, कद्दू के बीज || પપૈયાની એક ચીરી, કોળાનાં બીજ
+ML Mag, tindora shaak, rotli || मूँग, कुंदरू की सब्ज़ी, रोटी || મગ, ટીંડોરાંનું શાક, રોટલી
+DAY Sunday || रविवार || રવિવાર
+ML Handvo with dudhi, chaas || लौकी वाला हांडवो, छाछ || દૂધીવાળો હાંડવો, છાશ
+ML Low-oil undhiyu or mixed beans, rotli, kachumber, one small sweet if you wish || कम तेल का उंधियू या मिले-जुले दलहन, रोटी, कचूमर, मन हो तो एक छोटी मिठाई || ઓછા તેલનું ઊંધિયું કે મિક્સ કઠોળ, રોટલી, કચુંબર, મન હોય તો એક નાની મીઠાઈ
+ML Chana kachumber || चना कचूमर || ચણા કચુંબર
+ML Tomato and vegetable soup, bhakhri, dudhi shaak || टमाटर-सब्ज़ी का सूप, भाखरी, लौकी || ટામેટાં-શાકનો સૂપ, ભાખરી, દૂધીનું શાક
+@w /wk
+= Recipes for many of these dishes are on the [[kitchen-healthy-recipes.html|recipes page]]. || इनमें से कई व्यंजनों की विधि [[kitchen-healthy-recipes.html|व्यंजन पेज]] पर है। || આમાંની ઘણી વાનગીની રીત [[kitchen-healthy-recipes.html|વાનગીના પેજ]] પર છે.
+# list | Shopping list || ख़रीदारी की सूची || ખરીદીની યાદી
+= Tick what you have. The ticks stay on this device. || जो घर में है, उस पर टिक करें। टिक इसी उपकरण में रहते हैं। || ઘરમાં હોય તેના પર ટિક કરો. ટિક આ ઉપકરણમાં રહે છે.
+[ Green leaves: palak, methi, coriander, mint, curry leaves || हरी पत्तियाँ: पालक, मेथी, धनिया, पुदीना, करी पत्ता || ભાજી: પાલક, મેથી, કોથમીર, ફુદીનો, મીઠો લીમડો
+[ Vegetables: bhindi, dudhi, karela, guvar, tindora, ringan, cabbage, capsicum, drumstick || सब्ज़ियाँ: भिंडी, लौकी, करेला, ग्वार, कुंदरू, बैंगन, पत्तागोभी, शिमला मिर्च, सहजन || શાક: ભીંડા, દૂધી, કારેલાં, ગવાર, ટીંડોરાં, રીંગણ, કોબી, કેપ્સિકમ, સરગવો
+[ For salad: cucumber, tomato, carrot, onion, lemon || सलाद के लिए: खीरा, टमाटर, गाजर, प्याज़, नींबू || કચુંબર માટે: કાકડી, ટામેટાં, ગાજર, ડુંગળી, લીંબુ
+[ Fruit: guava, orange, papaya, apple || फल: अमरूद, संतरा, पपीता, सेब || ફળ: જામફળ, સંતરાં, પપૈયું, સફરજન
+[ Dal and beans: tuver dal, mag, mag dal, chana dal, chana, chhole || दाल और दलहन: अरहर, साबुत मूँग, मूँग दाल, चना दाल, चना, छोले || દાળ-કઠોળ: તુવેર દાળ, મગ, મગની દાળ, ચણાની દાળ, ચણા, છોલે
+[ Flour and grain: whole wheat, bajra, jowar, dalia, a little rice and poha || आटा और अनाज: साबुत गेहूँ, बाजरा, ज्वार, दलिया, थोड़ा चावल और पोहा || લોટ-અનાજ: આખા ઘઉં, બાજરી, જુવાર, ફાડા, થોડા ચોખા અને પૌંઆ
+[ Milk, curd, paneer || दूध, दही, पनीर || દૂધ, દહીં, પનીર
+[ Nuts and seeds, unsalted: peanuts, almonds, til, alsi, pumpkin seeds || मेवे और बीज, बिना नमक: मूँगफली, बादाम, तिल, अलसी, कद्दू के बीज || મેવો-બીજ, મીઠા વગર: સિંગ, બદામ, તલ, અળસી, કોળાનાં બીજ
+[ For sourness and aroma: kokum, amchur, garlic, ginger, hing, cumin || खटास और सुगंध के लिए: कोकम, अमचूर, लहसुन, अदरक, हींग, जीरा || ખટાશ અને સુગંધ માટે: કોકમ, આમચૂર, લસણ, આદુ, હિંગ, જીરું

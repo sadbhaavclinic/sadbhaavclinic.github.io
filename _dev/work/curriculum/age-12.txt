@@ -2,7 +2,7 @@ title: Twelve
 sub: Algebra as a tool, real experiments, and thinking about thinking
 lead: Twelve-year-olds can smell a fake lesson. Bring real problems: a bill, a map, a news story, a broken machine. Ask for their opinion and use it.
 brain: They can reason with "if" and follow it to the end, even when it is not real. | They see more than one side, and enjoy arguing. Give them good material. | Feelings are stronger while the brake is still being built. | Learning methods matter now. They can choose how to study.
-goals: Solves equations with two steps and writes them from words | Uses ratio, scale and percent change | Lists outcomes and finds a chance | Spots a weak argument and names why | Plans own week and revises with gaps | Uses AI tools openly, with checking, and never for the first attempt
+goals: Solves equations with two steps and writes them from words | Uses ratio, scale and percent change | Lists outcomes and finds a chance | Spots a weak argument and names why | Plans own week and revises with gaps | Uses AI tools openly, with checking, and never for the first attempt | Uses lists and dictionaries, and writes tests before the code
 shelf: A scientific calculator | A programming site or book | Biography and good fiction | A chess clock or strategy game | A tool box | A sketch or design notebook
 projects: Model of a room or house to scale, with costs | A weather station with a two-month record | A small website or game that solves one problem for somebody
 skip: Do not argue at midnight. Agree to continue tomorrow. | Do not praise only results. Praise the honest check and the second try. | Do not let every device into the study hour. One task, one window.
@@ -17,6 +17,10 @@ A: Write what you will do in the first ten minutes of study, exactly.
 q A taxi costs 50 plus 12 for each km. The bill is 170. How far was the ride? = 10 km. 50 + 12d = 170.
 q A brick weighs 1 kg plus half a brick. How much does it weigh? = 2 kg. Half a brick is 1 kg.
 q A metal spoon in hot soup gets hot at the handle. How does the heat travel? = By conduction, passed along through the metal.
+R: Age puzzles: write the story as a table of now, then, later, before you use x.
+C: Dictionaries in Python: a small phone book or a word list with meanings.
+q Mia is 12 and her aunt is 40. In how many years will the aunt be twice as old as Mia? = 16 years. Then they are 28 and 56.
+q stock = {"pen": 4, "book": 2}. The program adds 3 pens. What is stock["pen"]? = 7. The word is the key and the number is the value.
 2 Percent change
 M: A price rises from 80 to 100. What percent? It falls back. What percent?
 L: Find the flaw: "Everyone I know likes it, so it is popular."
@@ -27,6 +31,10 @@ A: Turn off all but three notifications for a week.
 q A price goes from 80 to 100 and back to 80. What percent up, and what percent down? = Up 25%, down 20%. The starting number is different.
 q "Everyone I know likes this song, so it is the most popular one." What is the flaw? = The sample is too small and too much like you.
 q Why should you repeat the other person's argument in its strongest form first? = It shows you understood, and you test your view against the real thing.
+R: Successive changes: up 50%, down 50%. Guess first. Why is the middle not back?
+C: Write a function that takes a price and a list of percent changes and gives the last price.
+q A price goes up by 50%, then down by 50%. Is it back where it began? = No. 100, 150, 75. The second half is taken from a bigger number.
+q A loop goes through [10, -10] and changes 200 by each percent. What comes out? = 198. First 220, then 22 less.
 3 Scale and maps
 M: On a map 1 : 50,000, 3 cm is how far?
 L: Paint a 3 × 3 × 3 cube outside and cut it into 27. How many have no paint?
@@ -37,6 +45,10 @@ A: How does satellite navigation find you? It needs several satellites.
 q On a map of scale 1 : 50,000, two towns are 3 cm apart. What is the real distance? = 1.5 km. 150,000 cm.
 q A 3 × 3 × 3 cube is painted outside and cut into 27 small cubes. How many have no paint? = 1, the one in the very centre.
 q Double every length of an animal. How much heavier does it get? = About 8 times. Weight grows with length × width × height.
+R: Cross-sections: cut a cube so that the cut is a triangle, a rectangle, and a hexagon. Try with clay.
+C: Pixels: a picture as a table of numbers. Make it lighter, then flip it left to right.
+q Can you cut a cube with one flat cut so that the cut face is a triangle? = Yes. Cut off a corner.
+q A picture is 200 pixels wide and 100 high. How many pixels is that? How many after you halve both sides? = 20,000, then 5,000. Half of each side gives a quarter.
 4 Integers and rules
 M: Why is minus times minus plus? Continue the pattern 3 × -2, 2 × -2, 1 × -2 ...
 L: Knights always tell the truth, knaves always lie. A says, "We are both knaves." What are they?
@@ -47,6 +59,10 @@ A: If, else: write the rules of a door that opens itself.
 q -3 × -4? = 12.
 q Knights tell the truth, knaves lie. A says, "We are both knaves." What are A and B? = A is a knave and B is a knight. A knight could never say it, so A lies, and they are not both knaves.
 q One bulb of three breaks and the other two stay on. Series or parallel? = Parallel. Each bulb has its own path.
+R: Island of three: A says "B lies." B says "C lies." C says "A and B both lie." Who tells the truth?
+C: Boolean logic: write "is a leap year" in one line. Test 1900, 2000, 2023 and 2024.
+q A says "B lies." B says "C lies." C says "A and B both lie." Each person always lies or always tells the truth. Who tells the truth? = Only B. If B is true, C lies, and A lies, and all fits.
+q A year is a leap year if 4 divides it, but not if 100 divides it, unless 400 divides it. Is 1900 a leap year? And 2000? = 1900 is not. 2000 is.
 5 Chance with a tree
 M: Draw a tree for three coin tosses.
 L: Three doors, one prize. You choose, the host opens an empty one. Do you switch? Play it 30 times.
@@ -57,6 +73,10 @@ A: How does a spam filter use chance?
 q Three fair coins. What is the chance of exactly two heads? = 3 out of 8.
 q Three doors, one prize. The host, who knows, opens an empty door. Should you switch? = Yes. Switching wins two times out of three.
 q A spam filter puts a real letter in the spam box. Is a filter that never does this better? = It may let more spam through. Each filter balances two kinds of mistakes.
+R: Expected value: compare a sure 10 with a 1 in 3 chance of 40. When would you still take the sure 10?
+C: Monte Carlo: find the chance of at least one 6 in four throws by playing 10,000 times.
+q What is the average value of a 1 in 4 chance to win 20? = 5. A quarter of 20.
+q The chance of no 6 in one throw is 5/6. How do you get the chance of no 6 in two throws? = 5/6 × 5/6 = 25/36. So at least one 6 has a chance of 11/36.
 6 Data and doubt
 M: Scatter chart: height and shoe size of 15 people.
 L: Give three explanations for: children who eat breakfast get better marks.
@@ -67,6 +87,10 @@ A: Learn to sort and filter a table of data.
 q Children who eat breakfast get better marks. Give another reason besides the breakfast. = Their homes may have more time, sleep or money. Two things together do not prove a cause.
 q Why write down your prediction before the test? = So that you cannot fool yourself afterwards.
 q You were wrong in front of others. What is a strong thing to say? = "You are right, I missed that. Thank you."
+R: Rival reasons: for any "A causes B", write "B causes A", "C causes both" and "luck". Which test decides?
+C: Read a table from a file and answer one question about it with ten lines of code.
+q Towns with more fire engines have more fires. Do fire engines cause fires? = No. Bigger towns have more of both.
+q Your table has an empty box in the column "age". What should your program do? = Skip it or mark it as missing, and say so. Never treat it as 0.
 7 Area, volume, cost
 M: Area of a circle: cut into slices and lay them as a rectangle.
 L: One 30 cm pizza or two 20 cm pizzas for the same price?
@@ -77,6 +101,10 @@ A: Plan the cost of painting your room.
 q One pizza is 30 cm across, or two are 20 cm across. Which gives more? = The single one. 15 × 15 = 225 against 2 × 10 × 10 = 200, each times pi.
 q A tap drips 5 ml every minute. How much in a day? = 7.2 litres. 5 × 1,440 = 7,200 ml.
 q Two people want the same orange. One needs the peel, the other the juice. How would you find that out? = Ask each why they want it, before you cut it in half.
+R: Packing puzzle: how many 2 × 2 × 1 bricks fill a 4 × 4 × 2 box? Find two ways.
+C: Optimise by trying all: which box made from a 20 by 20 card holds most? Loop over the cut size.
+q You cut squares of side 2 from the corners of a 10 by 10 card and fold it up. What is the volume? = 72. The base is 6 by 6 and the height is 2.
+q A program tries cut sizes 1, 2, 3, 4 and keeps the best. How do we call this way of solving? = Brute force, or trying everything. It is fine when there are few cases.
 8 Thinking traps
 M: Estimate, then check: how many hairs are on a head?
 L: Learn four traps: jumping to the pattern, first number, everybody does it, already paid.
@@ -87,6 +115,10 @@ A: Which of your habits did an app design for you?
 q One grain on square 1, two on square 2, four on square 3. How many on square 10? = 512. Two multiplied by itself nine times.
 q You paid for a film and it is awful. Should you stay because you paid? = The money is gone either way. Ask only how to use the next hour.
 q A shirt "was 5,000, now 1,500". What does the first number do to you? = It makes 1,500 feel cheap. Ask what the shirt is worth to you.
+R: Calibration: answer ten questions and give each a "how sure" in percent. Were you right that often?
+C: Write tests first: three inputs with known answers, then the function.
+q You said "80% sure" for ten answers and four were right. What does that tell you? = You were too sure. Of ten such answers about eight should be right.
+q You have a function that sorts a list. Name three lists you would test. = An empty list, a list with one item and a list with equal numbers. Also one that is already sorted.
 9 Straight lines and slopes
 M: Plot y = 2x + 1. What do the 2 and the 1 do?
 L: Four cards: E, K, 4, 7. Rule: a vowel has an even number behind it. Which must you turn?
@@ -97,6 +129,10 @@ A: Make a chart in a spreadsheet and choose the right kind.
 q In y = 2x + 1, what is y when x is 5? = 11.
 q Cards show E, K, 4 and 7. Rule: if a vowel is on one side, an even number is on the other. Which must you turn over? = E and 7. The 4 may have anything behind it.
 q Hot tea cools quickly at first and then slowly. Why? = The bigger the difference to the room, the faster it loses heat.
+R: Best path: a table of town distances. Find the shortest way through five towns. How do you know?
+C: Plot a line with code: for each x compute y. Change the slope and watch.
+q From A to B is 4, B to C is 3 and A to C is 8. Which way from A to C is the shortest? = Through B, which is 7.
+q A program prints y = 2x + 1 for x = 0, 1, 2, 3. Which numbers do you see? = 1, 3, 5, 7. They grow by the slope, 2.
 10 Words that move people
 M: Percentages in speeches: "doubled" from 1 to 2 or from 1,000 to 2,000.
 L: Find the hidden assumption in five short arguments.
@@ -107,6 +143,10 @@ A: Spot a scam message: hurry, fear, link, reward.
 q "Cases doubled!" What do you ask next? = From what to what? From 1 to 2 is also double.
 q "He is rich, so he must be clever." What is assumed? = That only clever people get rich. Luck and family are left out.
 q A message says your account closes in one hour and you must tap a link. What do you do? = Do not tap. Tell an adult and check through the real site or number.
+R: Two-sided debate with a coin: you learn which side you must argue one minute before you start.
+C: A text adventure: rooms, choices and an object you need. Draw the map as dots and lines first.
+q Why does it help to argue for a side you do not believe in? = You find its strongest reasons, and the weak places in your own view.
+q In your adventure the door opens only with the key. How does the program remember that you have it? = With a variable, such as has_key, that is true or false.
 11 Machines that learn
 M: Accuracy: 95 right out of 100. Which 5 were wrong, and does it matter?
 L: Sort sweets by a rule that a machine could learn. Where does it fail?
@@ -117,6 +157,10 @@ A: Use an AI tool with an adult to quiz you, not to answer for you.
 q A machine says "healthy" to everybody. 99 of 100 people are healthy. How accurate is it, and is it useful? = 99% accurate and useless, because it misses the one who is ill.
 q A program learnt animals only from photos taken by day. Where may it fail? = At night, or with anything unlike its examples.
 q Write a better request than "Tell me about India". = For example: "In five lines, for a 12-year-old, explain why the monsoon matters to farmers."
+R: Train, then test: learn a rule from 10 sweets and check it on 10 new ones. Why new ones?
+C: A tiny learning program: guess if a message is spam by counting words. Test it on new messages.
+q A machine got every example right that it had seen, and half of the new ones wrong. What went wrong? = It learnt the examples by heart, not the rule. That is called overfitting.
+q A filter learnt only from English mail. What may happen with a message in Hindi? = It may judge badly. A machine knows only what was in its data.
 12 A thing I made
 M: Do ten mixed problems without help and mark them honestly.
 L: Lead a family puzzle night.
@@ -127,3 +171,7 @@ A: Look at your screen time, choose one change and try it for a month.
 q A number is multiplied by itself, then 1 is added, and you get 50. What could it be? = 7 or -7.
 q Anna's father has five daughters: Nana, Nene, Nini, Nono. What is the fifth called? = Anna.
 q If you could give one rule to every family that uses screens, what would it be? = Any thoughtful rule with a reason.
+R: Puzzle night: prepare one puzzle for each age, with hints in three steps.
+C: Version control: keep dated copies, or learn Git with an adult. Write what changed and why.
+q What makes a good hint ladder? = First a question, then a small step, and only then a big step. The solver should do as much as possible.
+q You broke your program yesterday and do not know how. What would have helped? = Small saved versions with a note for each change. Then you can go back and compare.

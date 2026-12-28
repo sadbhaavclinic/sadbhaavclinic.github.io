@@ -1,0 +1,190 @@
+@slug elders-corner
+@title Elders' Corner: Mind Games, Exercise, Care and Safety
+@desc For older people and their families, in large letters: mind games, gentle exercises, daily care, safety and conversation. English, Hindi, Gujarati.
+@name Elders' Corner || बुज़ुर्गों का कॉर्नर || વડીલોનો કોર્નર
+@sub An active mind, a steady step, good company || सक्रिय मन, सधे क़दम, अच्छा साथ || સક્રિય મન, સ્થિર પગલાં, સારો સાથ
+@lead Everything here is written in large letters and short lines. Read it yourself, or sit with a son, daughter or grandchild and go through one page a week. || यहाँ सब कुछ बड़े अक्षरों और छोटी पंक्तियों में है। खुद पढ़ें, या बेटे, बेटी या पोते-पोती के साथ बैठकर हर सप्ताह एक पेज देखें। || અહીં બધું મોટા અક્ષરે અને ટૂંકી લીટીઓમાં છે. જાતે વાંચો, અથવા દીકરા, દીકરી કે પૌત્ર-પૌત્રી સાથે બેસીને દર અઠવાડિયે એક પેજ જુઓ.
+@w cards elders
+# See an eye doctor the same day for || इनमें उसी दिन आँख के डॉक्टर को दिखाएँ || આમાં તે જ દિવસે આંખના ડૉક્ટરને બતાવો
+. Sudden loss of sight, even if it comes back || अचानक दिखना बंद होना, भले ही फिर दिखने लगे || અચાનક દેખાતું બંધ થવું, ભલે પછી પાછું દેખાય
+. New flashes of light, many new black spots, or a curtain over part of the view || रोशनी की नई चमक, बहुत से नए काले धब्बे, या नज़र के एक हिस्से पर परदा || પ્રકાશના નવા ઝબકારા, ઘણાં નવાં કાળાં ટપકાં, કે નજરના એક ભાગ પર પડદો
+. A painful red eye, especially with vomiting or coloured rings around lights || दर्द वाली लाल आँख, खासकर उल्टी या बत्ती के चारों ओर रंगीन घेरे के साथ || દુખાવાવાળી લાલ આંખ, ખાસ કરીને ઊલટી કે લાઇટની આસપાસ રંગીન કુંડાળાં સાથે
+. Double vision that starts suddenly || अचानक एक की जगह दो दिखना || અચાનક એકના બે દેખાવા
+. A new headache with pain on chewing or a tender scalp, after the age of 50 || 50 की उम्र के बाद नया सिरदर्द, साथ में चबाने पर दर्द या सिर की त्वचा छूने पर दर्द || 50ની ઉંમર પછી નવો માથાનો દુખાવો, સાથે ચાવતાં દુખાવો કે માથું અડતાં દુખાવો
+! Sudden weakness of the face, arm or leg, or sudden trouble speaking, may be a stroke. Do not come to an eye clinic. Call 108 or 112 at once. || चेहरे, हाथ या पैर में अचानक कमज़ोरी, या अचानक बोलने में दिक्कत, लकवा (स्ट्रोक) हो सकता है। आँख के क्लिनिक न आएँ। तुरंत 108 या 112 पर फ़ोन करें। || ચહેરા, હાથ કે પગમાં અચાનક નબળાઈ, કે અચાનક બોલવામાં તકલીફ, લકવો (સ્ટ્રોક) હોઈ શકે. આંખના ક્લિનિકે ન આવો. તરત 108 કે 112 પર ફોન કરો.
+# Numbers to write in large letters near the phone || फ़ोन के पास बड़े अक्षरों में लिखने वाले नंबर || ફોન પાસે મોટા અક્ષરે લખી રાખવાના નંબર
+@w phones
+# Is it only age? || क्या यह सिर्फ़ उम्र है? || શું આ ફક્ત ઉંમર છે?
+= Needing reading glasses after 40 is normal. Slowly getting blurred sight is not something to accept. Cataract can be treated. Glaucoma and diabetic eye disease can take sight without any pain, and treatment works best when it starts early. || 40 के बाद पढ़ने का चश्मा लगना सामान्य है। धीरे-धीरे धुँधला दिखने को उम्र मानकर सहना ठीक नहीं। मोतियाबिंद का इलाज है। काला मोतिया और डायबिटीज़ की आँख की बीमारी बिना दर्द के नज़र छीन सकती है, और जल्दी शुरू किया इलाज सबसे अच्छा काम करता है। || 40 પછી વાંચવાનાં ચશ્માં આવે તે સામાન્ય છે. ધીમે ધીમે ઝાંખું દેખાય તેને ઉંમર માનીને સહન કરવું બરાબર નથી. મોતિયાની સારવાર છે. ઝામર અને ડાયાબિટીસની આંખની બીમારી દુખાવા વગર નજર છીનવી શકે, અને વહેલી સારવાર સૌથી સારું કામ કરે છે.
+> After 60, have a full eye check-up every year, even if you see well. || 60 के बाद हर साल आँखों की पूरी जाँच कराएँ, भले ही ठीक दिखता हो। || 60 પછી દર વર્ષે આંખની પૂરી તપાસ કરાવો, ભલે બરાબર દેખાતું હોય.
+@more? family-eye-health.html?age=60 Family Eye Health: which eye check is due at each age || परिवार की आँखों की सेहत: किस उम्र में कौन-सी जाँच || પરિવારની આંખોની સંભાળ: કઈ ઉંમરે કઈ તપાસ
+@more living-with-low-vision.html Living with low vision || कम दिखाई देने पर जीवन (अंग्रेज़ी में) || ઓછું દેખાતું હોય ત્યારે (અંગ્રેજીમાં)
+@more @caring Caring for a parent after eye surgery || आँख के ऑपरेशन के बाद माता-पिता की देखभाल || આંખના ઓપરેશન પછી માતા-પિતાની સંભાળ
+@more @plan My Surgery Plan: drops and check-up dates || मेरा सर्जरी प्लान: बूँदों और जाँच की तारीखें || મારો સર્જરી પ્લાન: ટીપાં અને તપાસની તારીખો
+===
+@slug preventing-falls-older-people
+@title Preventing Falls at Home: Room-by-Room Checklist
+@desc A room-by-room home checklist to prevent falls in older people, with eyes, glasses, shoes and medicines. English, Hindi and Gujarati, printable.
+@name Preventing Falls || गिरने से बचाव || પડી જવાથી બચાવ
+@sub A room-by-room checklist for the home || घर के हर कमरे की जाँच-सूची || ઘરના દરેક રૂમનું ચેકલિસ્ટ
+@lead One fall can change a whole year. Many falls can be prevented in one afternoon, with better light, a clear floor and a grab bar. Walk through the house with this list and tick what is already safe. || एक बार गिरना पूरे साल को बदल सकता है। अच्छी रोशनी, खाली फ़र्श और पकड़ने के हैंडल से, एक ही दोपहर में, कई बार का गिरना रोका जा सकता है। यह सूची लेकर घर में घूमें और जो पहले से सुरक्षित है उस पर टिक करें। || એક વાર પડવું આખું વર્ષ બદલી શકે. સારો પ્રકાશ, ખાલી ફરસ અને પકડવાના હેન્ડલથી, એક જ બપોરમાં, ઘણી વાર પડતાં બચી શકાય. આ યાદી લઈને ઘરમાં ફરો અને જે પહેલેથી સલામત છે તેના પર ટિક કરો.
+@w progress
+# Bathroom: start here || बाथरूम: यहीं से शुरू करें || બાથરૂમ: અહીંથી શરૂ કરો
+[ Grab bars fixed to the wall near the toilet and the bathing place || शौचालय और नहाने की जगह के पास दीवार में पक्के हैंडल || ટોઇલેટ અને નહાવાની જગ્યા પાસે દીવાલમાં પાકા હેન્ડલ
+[ A non-slip mat, or floor tiles that do not slip when wet || फिसलन रोकने वाली चटाई, या गीले होने पर न फिसलने वाली टाइल || લપસે નહીં તેવી મેટ, કે ભીની થાય તોય ન લપસે તેવી ટાઇલ
+[ A firm plastic chair or stool for bathing || नहाने के लिए मज़बूत कुर्सी या स्टूल || નહાવા માટે મજબૂત ખુરશી કે સ્ટૂલ
+[ The floor is wiped dry after each bath || हर स्नान के बाद फ़र्श सुखाया जाता है || દરેક સ્નાન પછી ફરસ કોરી કરાય છે
+[ The door can be opened from outside in an emergency || ज़रूरत पड़ने पर दरवाज़ा बाहर से खुल सकता है || જરૂર પડે ત્યારે દરવાજો બહારથી ખૂલી શકે છે
+# Bedroom and the way to the toilet || शयनकक्ष और शौचालय तक का रास्ता || બેડરૂમ અને ટોઇલેટ સુધીનો રસ્તો
+[ A night light from the bed to the toilet || बिस्तर से शौचालय तक रात की बत्ती || પથારીથી ટોઇલેટ સુધી નાઇટ લેમ્પ
+[ Lamp or switch, glasses and phone within reach of the bed || बत्ती का स्विच, चश्मा और फ़ोन बिस्तर से हाथ की पहुँच में || લાઇટની સ્વિચ, ચશ્માં અને ફોન પથારીમાંથી હાથ પહોંચે ત્યાં
+[ The bed is at a height where both feet touch the floor || बिस्तर इतनी ऊँचाई का कि बैठने पर दोनों पैर ज़मीन पर टिकें || પલંગ એટલો ઊંચો કે બેસો ત્યારે બંને પગ જમીનને અડે
+# Living room and kitchen || बैठक और रसोई || બેઠક રૂમ અને રસોડું
+[ No loose rugs, wires or low tables in the walking path || चलने के रास्ते में खुले पायदान, तार या नीची मेज़ नहीं || ચાલવાના રસ્તામાં છૂટાં પાથરણાં, વાયર કે નીચાં ટેબલ નહીં
+[ Things used daily are kept between waist and shoulder height || रोज़ की चीज़ें कमर और कंधे के बीच की ऊँचाई पर || રોજની વસ્તુઓ કમર અને ખભા વચ્ચેની ઊંચાઈએ
+[ No one climbs on a stool or chair to reach a shelf || कोई भी सामान उतारने के लिए स्टूल या कुर्सी पर नहीं चढ़ता || વસ્તુ ઉતારવા કોઈ સ્ટૂલ કે ખુરશી પર ચઢતું નથી
+[ Spilt water or oil is wiped at once || गिरा हुआ पानी या तेल तुरंत पोंछा जाता है || ઢોળાયેલું પાણી કે તેલ તરત લૂછાય છે
+# Stairs and entrance || सीढ़ी और प्रवेश || સીડી અને પ્રવેશ
+[ A handrail along the full length of the stairs || सीढ़ी की पूरी लंबाई में रेलिंग || સીડીની આખી લંબાઈમાં રેલિંગ
+[ A bright strip of tape on the edge of each step || हर सीढ़ी के किनारे पर चमकीली पट्टी || દરેક પગથિયાની ધાર પર ચળકતી પટ્ટી
+[ Light switches at the top and the bottom || ऊपर और नीचे, दोनों जगह बत्ती के स्विच || ઉપર અને નીચે, બંને જગ્યાએ લાઇટની સ્વિચ
+[ Shoes, pots and scooters are kept clear of the entrance || प्रवेश पर जूते, गमले या स्कूटर रास्ते में नहीं || પ્રવેશ પર ચંપલ, કૂંડાં કે સ્કૂટર રસ્તામાં નહીં
+# Eyes and glasses || आँखें और चश्मा || આંખો અને ચશ્માં
+[ An eye check-up in the last 12 months || पिछले 12 महीनों में आँखों की जाँच हुई है || છેલ્લા 12 મહિનામાં આંખની તપાસ થઈ છે
+[ Reading glasses are taken off before walking || चलने से पहले पढ़ने का चश्मा उतारते हैं || ચાલતા પહેલાં વાંચવાનાં ચશ્માં ઉતારો છો
+[ New glasses are worn at home for a few days before going out in them || नया चश्मा बाहर पहनने से पहले कुछ दिन घर में पहनते हैं || નવાં ચશ્માં બહાર પહેરતા પહેલાં થોડા દિવસ ઘરમાં પહેરો છો
+> Bifocal and progressive glasses blur the floor and the edge of a step when you look down. Tuck in your chin and look through the top part on stairs. If you walk outdoors a lot, ask your eye doctor whether separate distance glasses would suit you. They helped active walkers in one trial, but not people who mostly stay at home. || बाइफ़ोकल और प्रोग्रेसिव चश्मे से नीचे देखने पर फ़र्श और सीढ़ी का किनारा धुँधला दिखता है। सीढ़ी पर ठोड़ी झुकाकर चश्मे के ऊपरी हिस्से से देखें। बाहर बहुत चलते हैं तो डॉक्टर से पूछें कि दूर का अलग चश्मा ठीक रहेगा या नहीं। एक अध्ययन में इससे बाहर घूमने वालों को लाभ हुआ, पर ज़्यादातर घर में रहने वालों को नहीं। || બાયફોકલ અને પ્રોગ્રેસિવ ચશ્માંથી નીચે જોતાં ફરસ અને પગથિયાની ધાર ઝાંખી દેખાય છે. સીડી પર દાઢી નમાવીને ચશ્માંના ઉપરના ભાગમાંથી જુઓ. બહાર ઘણું ચાલતા હો તો ડૉક્ટરને પૂછો કે દૂરનાં અલગ ચશ્માં યોગ્ય છે કે નહીં. એક અભ્યાસમાં તેનાથી બહાર ફરનારાને ફાયદો થયો, પણ મોટે ભાગે ઘરમાં રહેનારાને નહીં.
+# Body, shoes and medicines || शरीर, चप्पल और दवाएँ || શરીર, ચંપલ અને દવાઓ
+[ Closed or strapped footwear with a grip, also at home || घर में भी पकड़ वाली, पीछे पट्टे वाली या बंद चप्पल || ઘરમાં પણ પકડવાળાં, પાછળ પટ્ટાવાળાં કે બંધ ચંપલ
+[ Sits for a minute before standing up from bed || बिस्तर से उठने से पहले एक मिनट बैठते हैं || પથારીમાંથી ઊભા થતા પહેલાં એક મિનિટ બેસો છો
+[ The doctor has checked all medicines this year, above all sleeping tablets and blood pressure tablets || डॉक्टर ने इस साल सब दवाएँ देखी हैं, खासकर नींद और ब्लड प्रेशर की || ડૉક્ટરે આ વર્ષે બધી દવાઓ જોઈ છે, ખાસ કરીને ઊંઘ અને બ્લડ પ્રેશરની
+[ Balance and leg exercises on most days || ज़्यादातर दिन संतुलन और पैरों की कसरत || મોટા ભાગના દિવસે સંતુલન અને પગની કસરત
+> Two exercises to ask your doctor or physiotherapist about: standing up from a chair 5 to 10 times, and standing near a kitchen counter with one foot in front of the other. Always keep something firm to hold. || दो कसरतें जिनके बारे में डॉक्टर या फ़िज़ियोथेरेपिस्ट से पूछें: कुर्सी से 5 से 10 बार उठना-बैठना, और रसोई के प्लेटफ़ॉर्म के पास एक पैर दूसरे के आगे रखकर खड़े होना। पकड़ने के लिए हमेशा कोई मज़बूत चीज़ पास रखें। || બે કસરત વિશે ડૉક્ટર કે ફિઝિયોથેરાપિસ્ટને પૂછો: ખુરશીમાંથી 5થી 10 વાર ઊઠવું-બેસવું, અને રસોડાના પ્લેટફોર્મ પાસે એક પગ બીજાની આગળ રાખીને ઊભા રહેવું. પકડવા માટે હંમેશાં કંઈક મજબૂત પાસે રાખો.
+@w print
+# If you fall || अगर गिर जाएँ || જો પડી જાઓ
+. Stay still for a moment. Check for pain before you move. || एक पल रुकें। हिलने से पहले देखें कि कहाँ दर्द है। || એક ક્ષણ રોકાઓ. હલતા પહેલાં જુઓ કે ક્યાં દુખે છે.
+. If nothing hurts badly, roll to your side, get on to your knees, hold a firm chair and rise slowly. || ज़्यादा दर्द न हो तो करवट लें, घुटनों पर आएँ, मज़बूत कुर्सी पकड़ें और धीरे उठें। || બહુ દુખાવો ન હોય તો પડખું ફરો, ઘૂંટણ પર આવો, મજબૂત ખુરશી પકડો અને ધીમેથી ઊઠો.
+. If you cannot get up, call out, or bang on the floor, and keep warm until help comes. || न उठ पाएँ तो आवाज़ दें या फ़र्श थपथपाएँ, और मदद आने तक शरीर गर्म रखें। || ઊઠી ન શકો તો બૂમ પાડો કે ફરસ થપથપાવો, અને મદદ આવે ત્યાં સુધી શરીર ગરમ રાખો.
+. Tell your family and doctor about every fall, even without injury. || चोट न लगे तब भी हर बार गिरने की बात परिवार और डॉक्टर को बताएँ। || વાગ્યું ન હોય તોય દરેક વખતે પડવાની વાત પરિવાર અને ડૉક્ટરને કરો.
+! Go to hospital at once after a blow to the head, if you take a blood thinner, if you fainted, or if you cannot put weight on a leg. Call 108 or 112. || सिर पर चोट लगे, खून पतला करने की दवा चलती हो, बेहोशी आई हो, या पैर पर वज़न न डाल सकें तो तुरंत अस्पताल जाएँ। 108 या 112 पर फ़ोन करें। || માથામાં વાગ્યું હોય, લોહી પાતળું કરવાની દવા ચાલતી હોય, બેભાન થયા હો, કે પગ પર વજન ન મૂકી શકો તો તરત હૉસ્પિટલ જાઓ. 108 કે 112 પર ફોન કરો.
+@src World Health Organization: Falls | https://www.who.int/en/news-room/fact-sheets/detail/falls
+@src BMJ 2010: trial of single lens distance glasses for people who wear multifocals | https://www.bmj.com/content/340/bmj.c2265.full
+===
+@slug eye-drops-safety-older-people
+@title Eye Drops for Older People: Safe Use and Mix-Ups
+@desc How older people can use eye drops safely: shaky hands, look-alike bottles, many drops, missed doses and warning signs. English, Hindi, Gujarati.
+@name Safe Eye Drops || आँख की बूँदें, सुरक्षित तरीके से || આંખનાં ટીપાં, સલામત રીતે
+@sub For shaky hands, many bottles and busy days || काँपते हाथ, कई बोतलें और व्यस्त दिनों के लिए || ધ્રૂજતા હાથ, ઘણી બોટલો અને વ્યસ્ત દિવસો માટે
+@lead Good drops only work if they reach the right eye at the right time. This page is about the problems older people tell us about most. || अच्छी दवा तभी काम करती है जब वह सही आँख में, सही समय पर पहुँचे। यह पेज उन दिक्कतों के बारे में है जो बुज़ुर्ग अक्सर बताते हैं। || સારી દવા ત્યારે જ કામ કરે જ્યારે તે સાચી આંખમાં, સાચા સમયે પહોંચે. આ પેજ એ તકલીફો વિશે છે જે વડીલો ઘણી વાર જણાવે છે.
+# Putting in a drop || बूँद डालने का तरीका || ટીપું નાખવાની રીત
+1 Wash your hands. Read the name on the bottle in good light, with your glasses on. || हाथ धोएँ। चश्मा लगाकर, अच्छी रोशनी में बोतल पर नाम पढ़ें। || હાથ ધોવો. ચશ્માં પહેરીને, સારા પ્રકાશમાં બોટલ પરનું નામ વાંચો.
+1 Sit with your head back, or lie down. Lying down is easiest for shaky hands. || सिर पीछे करके बैठें, या लेट जाएँ। हाथ काँपते हों तो लेटना सबसे आसान है। || માથું પાછળ રાખીને બેસો, કે સૂઈ જાઓ. હાથ ધ્રૂજતા હોય તો સૂવું સૌથી સહેલું છે.
+1 Pull the lower lid down gently to make a pocket. Look up. || निचली पलक हल्के से नीचे खींचकर जेब जैसी बनाएँ। ऊपर देखें। || નીચેનું પોપચું હળવેથી ખેંચીને ખિસ્સા જેવું બનાવો. ઉપર જુઓ.
+1 Rest the hand with the bottle on your forehead or on the other hand. Let one drop fall. The tip must not touch the eye. || बोतल वाला हाथ माथे या दूसरे हाथ पर टिकाएँ। एक बूँद गिरने दें। बोतल की नोक आँख को न छुए। || બોટલવાળો હાથ કપાળ કે બીજા હાથ પર ટેકવો. એક ટીપું પડવા દો. બોટલની ટોચ આંખને ન અડે.
+1 Close the eye gently and press lightly on the corner near the nose for 1 to 2 minutes. || आँख हल्के से बंद करें और नाक के पास वाले कोने को 1 से 2 मिनट हल्का दबाएँ। || આંખ હળવેથી બંધ કરો અને નાક પાસેના ખૂણે 1થી 2 મિનિટ હળવું દબાણ રાખો.
+1 Wait 5 minutes before a different drop. Use ointment last. || दूसरी दवा से पहले 5 मिनट रुकें। मलहम सबसे अंत में लगाएँ। || બીજી દવા પહેલાં 5 મિનિટ રાહ જુઓ. મલમ સૌથી છેલ્લે લગાવો.
+# The mix-ups we worry about || जिन गलतियों की हमें चिंता रहती है || જે ભૂલોની અમને ચિંતા રહે છે
+. Glue, ear drops or skin lotion put in the eye by mistake. Keep eye drops in their own box, away from every other small bottle. || गलती से गोंद, कान की दवा या त्वचा का लोशन आँख में डालना। आँख की दवा का डिब्बा अलग रखें, बाकी सब छोटी बोतलों से दूर। || ભૂલથી ગુંદર, કાનની દવા કે ચામડીનું લોશન આંખમાં નાખવું. આંખની દવાનો ડબ્બો અલગ રાખો, બીજી બધી નાની બોટલોથી દૂર.
+. Two bottles that look the same. Tie a rubber band around one, or write 1 and 2 in thick black pen. || दो बोतलें एक जैसी दिखना। एक पर रबर बैंड लगाएँ, या मोटे काले पेन से 1 और 2 लिखें। || બે બોટલ સરખી દેખાવી. એક પર રબર બેન્ડ લગાવો, કે જાડી કાળી પેનથી 1 અને 2 લખો.
+. Right eye and left eye. Write it on the bottle in large letters. || दाईं और बाईं आँख। बोतल पर बड़े अक्षरों में लिखें। || જમણી અને ડાબી આંખ. બોટલ પર મોટા અક્ષરે લખો.
+. Old drops from last year, or a neighbour's drops. Do not use them. || पिछले साल की पुरानी दवा, या पड़ोसी की दवा। इन्हें न डालें। || ગયા વર્ષની જૂની દવા, કે પડોશીની દવા. તે ન નાખો.
+. A bottle open for more than 4 weeks. Write the opening date on it and throw it away after 4 weeks, unless the label says otherwise. || 4 सप्ताह से ज़्यादा समय से खुली बोतल। खोलने की तारीख लिखें और 4 सप्ताह बाद फेंक दें, जब तक लेबल पर कुछ और न लिखा हो। || 4 અઠવાડિયાંથી વધુ સમયથી ખુલ્લી બોટલ. ખોલ્યાની તારીખ લખો અને 4 અઠવાડિયાં પછી ફેંકી દો, સિવાય કે લેબલ પર બીજું લખ્યું હોય.
+! If glue or any chemical goes in the eye, rinse with clean running water for 20 to 30 minutes and go to an eye doctor or hospital at once. Do not pull glued lids apart. || गोंद या कोई केमिकल आँख में चला जाए तो 20 से 30 मिनट साफ़ बहते पानी से धोएँ और तुरंत आँख के डॉक्टर या अस्पताल जाएँ। चिपकी हुई पलकें खींचकर न खोलें। || ગુંદર કે કોઈ કેમિકલ આંખમાં જાય તો 20થી 30 મિનિટ ચોખ્ખા વહેતા પાણીથી ધોવો અને તરત આંખના ડૉક્ટર કે હૉસ્પિટલ જાઓ. ચોંટેલાં પોપચાં ખેંચીને ન ખોલો.
+# Never stop these on your own || ये दवाएँ अपने आप कभी बंद न करें || આ દવાઓ જાતે કદી બંધ ન કરો
+. Glaucoma drops. You feel nothing when you miss them, but the eye pressure rises. They are usually for life. Buy the next bottle before the last one ends. || काले मोतिया (ग्लूकोमा) की दवा। छोड़ने पर कुछ महसूस नहीं होता, पर आँख का दबाव बढ़ता है। यह अक्सर जीवन भर चलती है। बोतल खत्म होने से पहले नई ले लें। || ઝામર (ગ્લુકોમા)ની દવા. ન નાખો તો કંઈ લાગતું નથી, પણ આંખનું દબાણ વધે છે. તે મોટે ભાગે જીવનભર ચાલે છે. બોટલ પૂરી થાય તે પહેલાં નવી લઈ લો.
+. Steroid drops after an operation or for swelling. They are reduced step by step, as your doctor writes. Do not restart them later on your own. || ऑपरेशन के बाद या सूजन की स्टेरॉयड दवा। इसे डॉक्टर के लिखे अनुसार धीरे-धीरे घटाया जाता है। बाद में अपने आप दोबारा शुरू न करें। || ઓપરેશન પછીની કે સોજાની સ્ટીરોઇડ દવા. તે ડૉક્ટર લખે તેમ ધીમે ધીમે ઘટાડાય છે. પછીથી જાતે ફરી શરૂ ન કરો.
+# If you miss a dose || एक बार दवा छूट जाए तो || એક વાર દવા રહી જાય તો
+= Put the drop in when you remember. If the next dose is almost due, skip the missed one. Do not put in extra drops to make up. || याद आने पर डाल लें। अगली बार का समय लगभग हो गया हो तो छूटी हुई छोड़ दें। भरपाई के लिए ज़्यादा बूँदें न डालें। || યાદ આવે ત્યારે નાખી દો. પછીનો સમય લગભગ થઈ ગયો હોય તો રહી ગયેલું છોડી દો. સાટું વાળવા વધારે ટીપાં ન નાખો.
+# Making it a habit || इसे आदत बनाएँ || તેને આદત બનાવો
+. Join it to something you do daily, such as morning tea, puja or brushing teeth. || इसे रोज़ के किसी काम से जोड़ें, जैसे सुबह की चाय, पूजा या दाँत साफ़ करना। || તેને રોજના કોઈ કામ સાથે જોડો, જેમ કે સવારની ચા, પૂજા કે બ્રશ કરવું.
+. Set a phone alarm with the name of the drop. || फ़ोन में दवा के नाम के साथ अलार्म लगाएँ। || ફોનમાં દવાના નામ સાથે એલાર્મ મૂકો.
+. Put a tick on a chart on the fridge, above all when more than one person helps. || फ्रिज पर चार्ट लगाकर टिक करें, खासकर जब एक से ज़्यादा लोग मदद करते हों। || ફ્રિજ પર ચાર્ટ લગાવી ટિક કરો, ખાસ કરીને એકથી વધુ જણ મદદ કરતા હોય ત્યારે.
+. If drops keep missing the eye, ask for help or for a drop guide that fits on the bottle. || बूँद बार-बार आँख से बाहर गिरे तो मदद लें, या बोतल पर लगने वाला ड्रॉप गाइड माँगें। || ટીપું વારંવાર આંખની બહાર પડે તો મદદ લો, કે બોટલ પર લાગતું ડ્રોપ ગાઇડ માગો.
+# Tell your doctor if || डॉक्टर को बताएँ अगर || ડૉક્ટરને જણાવો જો
+. You have asthma, a slow heartbeat or a heart block. Some glaucoma drops are not safe with these. || आपको दमा, धीमी धड़कन या हार्ट ब्लॉक है। ग्लूकोमा की कुछ दवाएँ इनमें सुरक्षित नहीं हैं। || તમને અસ્થમા, ધીમા ધબકારા કે હાર્ટ બ્લૉક છે. ગ્લુકોમાની કેટલીક દવા આમાં સલામત નથી.
+. You feel breathless, giddy or very tired after starting a new drop. || नई दवा शुरू करने के बाद साँस फूले, चक्कर आए या बहुत थकान हो। || નવી દવા શરૂ કર્યા પછી શ્વાસ ચઢે, ચક્કર આવે કે બહુ થાક લાગે.
+. The eye becomes more red, painful, sticky or blurred. || आँख ज़्यादा लाल हो, दुखे, चिपचिपी हो या धुँधला दिखे। || આંખ વધુ લાલ થાય, દુખે, ચીકણી થાય કે ઝાંખું દેખાય.
+> Bring every bottle, including the ones you have stopped, to each visit. || हर बार दिखाने आएँ तो सब बोतलें साथ लाएँ, जो बंद कर दी हैं वे भी। || દર વખતે બતાવવા આવો ત્યારે બધી બોટલ સાથે લાવો, જે બંધ કરી હોય તે પણ.
+@more @drops How to put in eye drops || आँख में दवा कैसे डालें || આંખમાં ટીપાં કેવી રીતે નાખવાં
+@more eye-drop-timetable.html Make a printed timetable for your drops || अपनी दवा का समय-चार्ट बनाएँ (अंग्रेज़ी में) || તમારી દવાનો સમય-ચાર્ટ બનાવો (અંગ્રેજીમાં)
+@more @glaucoma Glaucoma drops: types and side effects || ग्लूकोमा की दवाएँ || ગ્લુકોમાનાં ટીપાં
+===
+@slug large-print-reader
+@title Large-Print Reader: Easy Stories in Big Letters
+@desc Short stories in very large print, with buttons for size, colours and reading aloud. Paste your own text too. English, Hindi and Gujarati.
+@name Large-Print Reader || बड़े अक्षरों में पढ़ें || મોટા અક્ષરે વાંચો
+@sub Choose your size and colours, then read at ease || अपना आकार और रंग चुनें, फिर आराम से पढ़ें || તમારું કદ અને રંગ પસંદ કરો, પછી નિરાંતે વાંચો
+@lead Pick a story, or paste a message or news item of your own. Make the letters as large as you like. The page remembers your choice. || एक कहानी चुनें, या अपना कोई संदेश या समाचार यहाँ चिपकाएँ। अक्षर जितने चाहें उतने बड़े करें। पेज आपकी पसंद याद रखता है। || એક વાર્તા પસંદ કરો, અથવા તમારો કોઈ મેસેજ કે સમાચાર અહીં પેસ્ટ કરો. અક્ષર જોઈએ તેટલા મોટા કરો. પેજ તમારી પસંદ યાદ રાખે છે.
+@w reader
+# Reading more easily || आसानी से पढ़ने के लिए || સહેલાઈથી વાંચવા માટે
+. Use a bright lamp from the side, pointing at the page and not at your eyes. || तेज़ लैंप बगल से रखें, रोशनी पन्ने पर पड़े, आँखों पर नहीं। || તેજ લેમ્પ બાજુમાં રાખો, પ્રકાશ પાના પર પડે, આંખ પર નહીં.
+. Hold the page at the distance your reading glasses are made for, usually 33 to 40 cm. || पन्ना उतनी दूरी पर रखें जिसके लिए पढ़ने का चश्मा बना है, आमतौर पर 33 से 40 सेमी। || પાનું એટલા અંતરે રાખો જેના માટે વાંચવાનાં ચશ્માં બન્યાં છે, સામાન્ય રીતે 33થી 40 સેમી.
+. Losing the line? Put a ruler or a dark card under it. || पंक्ति छूट जाती है? उसके नीचे स्केल या गहरे रंग का कार्ड रखें। || લીટી ચૂકી જવાય છે? તેની નીચે ફૂટપટ્ટી કે ઘેરા રંગનું કાર્ડ રાખો.
+. On your phone, open Settings, then Display, then Font size, and move it up. || फ़ोन में Settings, फिर Display, फिर Font size खोलें और अक्षर बड़े करें। || ફોનમાં Settings, પછી Display, પછી Font size ખોલો અને અક્ષર મોટા કરો.
+. Tired, dry eyes? Blink fully and rest them every 20 minutes. || आँखें थकें या सूखें? पूरी पलकें झपकाएँ और हर 20 मिनट में आराम दें। || આંખ થાકે કે સુકાય? પૂરી પલક ઝબકાવો અને દર 20 મિનિટે આરામ આપો.
+! If straight lines look bent, or a dark patch sits in the middle of the page, see an eye doctor within a day or two. Larger print does not solve this. || सीधी रेखाएँ टेढ़ी दिखें, या पन्ने के बीच में काला धब्बा दिखे तो एक-दो दिन के भीतर आँख के डॉक्टर को दिखाएँ। बड़े अक्षर इसका हल नहीं हैं। || સીધી લીટીઓ વાંકી દેખાય, કે પાનાની વચ્ચે કાળો ડાઘ દેખાય તો એક-બે દિવસમાં આંખના ડૉક્ટરને બતાવો. મોટા અક્ષર તેનો ઉકેલ નથી.
+@more amsler-grid-test.html Amsler grid home test || एम्सलर ग्रिड: घर पर जाँच (अंग्रेज़ी में) || એમ્સ્લર ગ્રિડ: ઘરે તપાસ (અંગ્રેજીમાં)
+===
+@slug memory-games-older-people
+@title Memory Games for Older People, in Large Print
+@desc Five gentle memory games with big pictures and buttons: pairs, tray, shopping list, proverbs and number order. English, Hindi and Gujarati.
+@name Memory Games || याददाश्त के खेल || યાદશક્તિની રમતો
+@sub Big pictures, big buttons, no hurry || बड़े चित्र, बड़े बटन, कोई जल्दी नहीं || મોટાં ચિત્રો, મોટાં બટન, કોઈ ઉતાવળ નહીં
+@lead Play alone, or play with a grandchild and take turns. There is no clock and no marks sheet. || अकेले खेलें, या पोते-पोती के साथ बारी-बारी से। न घड़ी है, न अंक-पत्र। || એકલા રમો, કે પૌત્ર-પૌત્રી સાથે વારાફરતી. ન ઘડિયાળ છે, ન માર્કશીટ.
+@w games
+# What games can and cannot do || खेल क्या कर सकते हैं, क्या नहीं || રમતો શું કરી શકે, શું નહીં
+= Games are a pleasant way to keep the mind busy and to spend time together. They are not a test of memory, and no game has been proven to prevent dementia. What helps the brain most is daily walking, good sleep, company, control of blood pressure and diabetes, no tobacco, and good hearing and sight. || खेल मन को व्यस्त रखने और साथ समय बिताने का अच्छा तरीका हैं। ये याददाश्त की जाँच नहीं हैं, और किसी खेल से डिमेंशिया रुकना साबित नहीं हुआ है। दिमाग को सबसे ज़्यादा मदद मिलती है रोज़ चलने, अच्छी नींद, लोगों के साथ, ब्लड प्रेशर और डायबिटीज़ के नियंत्रण, तंबाकू न लेने, और ठीक सुनने व देखने से। || રમતો મનને વ્યસ્ત રાખવાની અને સાથે સમય ગાળવાની સારી રીત છે. તે યાદશક્તિની તપાસ નથી, અને કોઈ રમતથી ડિમેન્શિયા અટકે તે સાબિત થયું નથી. મગજને સૌથી વધુ મદદ મળે છે રોજ ચાલવાથી, સારી ઊંઘથી, લોકોના સાથથી, બ્લડ પ્રેશર અને ડાયાબિટીસના નિયંત્રણથી, તમાકુ ન લેવાથી, અને બરાબર સાંભળવા-જોવાથી.
+# See a doctor about memory if || याददाश्त के लिए डॉक्टर को दिखाएँ अगर || યાદશક્તિ માટે ડૉક્ટરને બતાવો જો
+. The same question is asked again and again within an hour || एक घंटे में वही सवाल बार-बार पूछा जाए || એક કલાકમાં એ જ સવાલ વારંવાર પુછાય
+. Someone gets lost on a road they know well || जाने-पहचाने रास्ते पर भटक जाएँ || જાણીતા રસ્તે ભૂલા પડી જવાય
+. Money, cooking or medicines have become difficult to manage || पैसे, खाना बनाना या दवाएँ सँभालना कठिन हो जाए || પૈસા, રસોઈ કે દવા સંભાળવી અઘરી થઈ જાય
+. There is a clear change in mood or behaviour || मन या व्यवहार में साफ़ बदलाव हो || મન કે વર્તનમાં સ્પષ્ટ ફેરફાર થાય
+! Confusion that starts suddenly, over hours or days, is an emergency. An infection, a low blood sugar or a stroke can cause it. || घंटों या दिनों में अचानक शुरू हुआ भ्रम आपात स्थिति है। संक्रमण, शुगर कम होना या स्ट्रोक इसका कारण हो सकता है। || કલાકો કે દિવસોમાં અચાનક શરૂ થયેલી મૂંઝવણ ઇમરજન્સી છે. ચેપ, સુગર ઘટી જવી કે સ્ટ્રોક તેનું કારણ હોઈ શકે.
+===
+@slug caring-for-parents-family-checklist
+@title Caring for Ageing Parents: A Family Checklist
+@desc A checklist for sons, daughters and carers: weekly, monthly and yearly checks, papers, phone fraud and warning signs. English, Hindi, Gujarati.
+@name Family Checklist || परिवार की जाँच-सूची || પરિવારનું ચેકલિસ્ટ
+@sub What to look at each week, month and year || हर सप्ताह, महीने और साल क्या देखें || દર અઠવાડિયે, મહિને અને વર્ષે શું જોવું
+@lead Parents often say "I am fine". Small things tell you more. Go through this list together, with respect, and let them decide wherever they can. || माता-पिता अक्सर कहते हैं "मैं ठीक हूँ"। छोटी बातें ज़्यादा बताती हैं। यह सूची आदर के साथ, मिलकर देखें, और जहाँ हो सके फ़ैसला उन्हें ही करने दें। || માતા-પિતા ઘણી વાર કહે છે "હું બરાબર છું". નાની વાતો વધારે કહી જાય છે. આ યાદી આદર સાથે, ભેગા મળીને જુઓ, અને બને ત્યાં નિર્ણય તેમને જ લેવા દો.
+@w progress
+# Every week || हर सप्ताह || દર અઠવાડિયે
+[ Sat and talked, without the phone, at least once || कम से कम एक बार, बिना फ़ोन के, साथ बैठकर बात की || ઓછામાં ઓછું એક વાર, ફોન વગર, સાથે બેસીને વાત કરી
+[ Medicines and eye drops are being taken; bottles are not running out || दवाएँ और आँख की बूँदें ली जा रही हैं; खत्म होने वाली नहीं || દવા અને આંખનાં ટીપાં લેવાય છે; ખૂટવા આવ્યાં નથી
+[ Eating and drinking water well || खाना-पानी ठीक चल रहा है || ખાવા-પીવાનું બરાબર ચાલે છે
+[ Went out of the house, or met a friend || घर से बाहर गए, या किसी मित्र से मिले || ઘરની બહાર ગયા, કે કોઈ મિત્રને મળ્યા
+[ No fall, or near fall, this week || इस सप्ताह न गिरे, न गिरते-गिरते बचे || આ અઠવાડિયે ન પડ્યા, ન પડતાં પડતાં બચ્યા
+# Every month || हर महीने || દર મહિને
+[ Blood pressure, and sugar if diabetic, written in a notebook || ब्लड प्रेशर, और डायबिटीज़ हो तो शुगर, कॉपी में लिखी || બ્લડ પ્રેશર, અને ડાયાબિટીસ હોય તો સુગર, નોટબુકમાં લખી
+[ Weight checked; no loss without a reason || वज़न देखा; बिना कारण घटा नहीं || વજન જોયું; કારણ વગર ઘટ્યું નથી
+[ Glasses are clean, fit well and are not scratched || चश्मा साफ़ है, ठीक बैठता है, खरोंच नहीं || ચશ્માં ચોખ્ખાં છે, બરાબર બેસે છે, ઘસરકા નથી
+[ Each eye checked: cover one, then the other, and look at a calendar across the room || हर आँख अलग देखी: एक ढककर, फिर दूसरी ढककर, सामने की दीवार का कैलेंडर पढ़ा || દરેક આંખ અલગ જોઈ: એક ઢાંકીને, પછી બીજી ઢાંકીને, સામેની દીવાલનું કૅલેન્ડર વાંચ્યું
+[ Night lights and grab bars are working and firm || रात की बत्ती चालू और हैंडल मज़बूत हैं || નાઇટ લેમ્પ ચાલુ અને હેન્ડલ મજબૂત છે
+[ Feet looked at for wounds, if diabetic || डायबिटीज़ हो तो पैरों में घाव देखे || ડાયાબિટીસ હોય તો પગમાં ઘા જોયા
+# Every year || हर साल || દર વર્ષે
+[ Full eye check-up, with eye pressure and the back of the eye || आँखों की पूरी जाँच, आँख के दबाव और परदे सहित || આંખની પૂરી તપાસ, આંખના દબાણ અને પડદા સાથે
+[ Dental check-up, also for denture wearers || दाँतों की जाँच, नकली दाँत हों तब भी || દાંતની તપાસ, ચોકઠું હોય તોય
+[ Hearing check || सुनने की जाँच || સાંભળવાની તપાસ
+[ Asked the doctor which vaccines are due || डॉक्टर से पूछा कि कौन-से टीके लगने हैं || ડૉક્ટરને પૂછ્યું કે કઈ રસી લેવાની છે
+[ One doctor has looked at the full list of medicines || एक डॉक्टर ने सब दवाओं की पूरी सूची देखी || એક ડૉક્ટરે બધી દવાઓની આખી યાદી જોઈ
+# Papers in one folder || एक फ़ाइल में काग़ज़ || એક ફાઇલમાં કાગળો
+[ Medicine list, allergies and doctors' phone numbers || दवाओं की सूची, एलर्जी और डॉक्टरों के फ़ोन नंबर || દવાની યાદી, એલર્જી અને ડૉક્ટરોના ફોન નંબર
+[ Health insurance card and policy, with the renewal date || स्वास्थ्य बीमा कार्ड और पॉलिसी, नवीनीकरण की तारीख के साथ || આરોગ્ય વીમા કાર્ડ અને પૉલિસી, રિન્યૂઅલની તારીખ સાથે
+[ Eye operation papers, with the lens card || आँख के ऑपरेशन के काग़ज़, लेंस कार्ड सहित || આંખના ઓપરેશનના કાગળ, લેન્સ કાર્ડ સાથે
+[ Bank nominee and identity papers are up to date || बैंक नॉमिनी और पहचान के काग़ज़ सही हैं || બેંક નૉમિની અને ઓળખના કાગળ બરાબર છે
+# Safe from phone fraud || फ़ोन की ठगी से सुरक्षा || ફોનની છેતરપિંડીથી બચાવ
+[ They know: never share an OTP, PIN or card number with any caller || वे जानते हैं: OTP, PIN या कार्ड नंबर किसी फ़ोन करने वाले को न दें || તેઓ જાણે છે: OTP, PIN કે કાર્ડ નંબર કોઈ ફોન કરનારને ન આપવો
+[ They know: police never "arrest" anyone on a video call || वे जानते हैं: पुलिस कभी वीडियो कॉल पर "गिरफ़्तार" नहीं करती || તેઓ જાણે છે: પોલીસ કદી વીડિયો કૉલ પર "ધરપકડ" કરતી નથી
+[ They will put the phone down and call you first || वे फ़ोन रखकर पहले आपको फ़ोन करेंगे || તેઓ ફોન મૂકીને પહેલાં તમને ફોન કરશે
+> If money has gone, call the cyber fraud helpline 1930 at once. The first hours matter most. Do not scold; shame keeps people silent. || पैसा चला गया हो तो तुरंत साइबर हेल्पलाइन 1930 पर फ़ोन करें। शुरू के घंटे सबसे अहम हैं। डाँटें नहीं; शर्म से लोग बात छिपाते हैं। || પૈસા ગયા હોય તો તરત સાયબર હેલ્પલાઇન 1930 પર ફોન કરો. શરૂઆતના કલાકો સૌથી મહત્ત્વના છે. ઠપકો ન આપો; શરમથી લોકો વાત છુપાવે છે.
+@w print
+# Signs that sight is failing || नज़र घटने के संकेत || નજર ઘટવાના સંકેત
+= People often do not notice slow loss of sight. Watch for these. || धीरे-धीरे घटती नज़र का अक्सर खुद को पता नहीं चलता। इन बातों पर ध्यान दें। || ધીમે ધીમે ઘટતી નજરની ઘણી વાર પોતાને ખબર પડતી નથી. આ વાતો પર ધ્યાન આપો.
+. Tea poured outside the cup, or food stains on clothes || चाय कप के बाहर गिरना, या कपड़ों पर खाने के दाग || ચા કપની બહાર ઢોળાવી, કે કપડાં પર ખાવાના ડાઘ
+. No longer reading the newspaper, or saying the light is poor || अखबार पढ़ना छोड़ देना, या कहना कि रोशनी कम है || છાપું વાંચવાનું છોડી દેવું, કે કહેવું કે પ્રકાશ ઓછો છે
+. Not greeting people until they speak || किसी के बोलने तक पहचान न पाना || કોઈ બોલે ત્યાં સુધી ઓળખી ન શકવું
+. Feeling for the step with a foot, or holding the wall || पैर से सीढ़ी टटोलना, या दीवार पकड़कर चलना || પગથી પગથિયું શોધવું, કે દીવાલ પકડીને ચાલવું
+. Stopping driving at night, or new scrapes on the scooter || रात में गाड़ी चलाना छोड़ देना, या स्कूटर पर नई खरोंचें || રાત્રે વાહન ચલાવવાનું છોડી દેવું, કે સ્કૂટર પર નવા ઘસરકા
+# And you || और आप || અને તમે
+= Looking after a parent is tiring work. Share it: make one brother, sister or cousin responsible for one line of this list. Rest is not selfish. || माता-पिता की देखभाल थकाने वाला काम है। इसे बाँटें: इस सूची की एक-एक ज़िम्मेदारी भाई, बहन या चचेरे भाई-बहन को दें। आराम करना स्वार्थ नहीं है। || માતા-પિતાની સંભાળ થકવનારું કામ છે. તેને વહેંચો: આ યાદીની એક એક જવાબદારી ભાઈ, બહેન કે પિતરાઈને આપો. આરામ કરવો સ્વાર્થ નથી.
+@more @caring Caring for a parent after eye surgery || आँख के ऑपरेशन के बाद देखभाल || આંખના ઓપરેશન પછી સંભાળ

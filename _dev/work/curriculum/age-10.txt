@@ -2,7 +2,7 @@ title: Ten
 sub: Big problems in small steps, first algebra, wise use of tools
 lead: Ten is old enough for hard thinking and young enough to enjoy it with you. Do one hard problem a week together, slowly, and stop while it is still fun.
 brain: Attention and planning are now strong enough for a problem that lasts days. | They can think about their own thinking: "I rushed" or "I guessed". | They can handle unknowns: a letter or an empty box that stands for a number. | Friends matter more, and so does feeling capable.
-goals: Works with fractions, decimals and percent as three names for one thing | Uses order of operations and finds an unknown number | Lists all cases without missing any | Separates cause from coincidence | Writes and speaks for a reader, not only for a teacher | Notices own mood and chooses what to do
+goals: Works with fractions, decimals and percent as three names for one thing | Uses order of operations and finds an unknown number | Lists all cases without missing any | Separates cause from coincidence | Writes and speaks for a reader, not only for a teacher | Notices own mood and chooses what to do | Combines loops, "if", "and" and "or" in a program that someone else uses
 shelf: Chess | A pair of compasses and a protractor | A cube puzzle | A simple calculator, for checking only | Science magazines | A block-coding site used together | A first-aid booklet
 projects: Energy detective: find the hungriest machines at home and write a saving plan | A ten-question survey with a fair sample and a chart | A documentary of three minutes about someone in your street
 skip: Do not accept only the answer. Ask for the way there. | Do not let a machine write the first draft. The struggle is the lesson. | Do not cut sleep for study. Nine to twelve hours is the usual advice at this age.
@@ -17,6 +17,10 @@ A: Search with three better keywords. Did the results improve?
 q Write 3/4 as a decimal and as a percent. = 0.75 and 75%.
 q Which is bigger, 3/5 or 5/8? = 5/8. As decimals they are 0.6 and 0.625.
 q Which nail do you expect to rust fastest: dry, wet or salty wet? = The salty wet one. Salt water speeds up the reaction.
+R: Swap puzzle: three black and three white counters with one gap. Swap the sides by steps and jumps.
+C: "Read the code" trainer below, then write the same small program yourself in blocks or Python.
+q x is 10. While x is bigger than 3, take 4 away. What is x at the end? = 2. 10, 6, 2, then the loop stops.
+q Three shapes: a triangle is worth 3 and a square is worth 4. Two triangles and one square are together worth what? = 10. 3 + 3 + 4.
 2 Order of operations
 M: 3 + 4 × 2 is 11. Where do brackets make it 14?
 L: Use four 4s to make 1, 2, 3 and 4.
@@ -27,6 +31,10 @@ A: Write rules that order a list of names.
 q 3 + 4 × 2? = 11. Multiply first, then add.
 q Make 2 from four 4s, using any signs. = 4 ÷ 4 + 4 ÷ 4. There are other ways too.
 q You thought your friend was ignoring you, but they were worried. What did you learn? = Ask before you decide what someone means.
+R: Truth table for "and", "or", "not". Fill it with lights on and off.
+C: Combine tests: you may ride if you are over 120 cm and (older than 8 or with an adult).
+q You may ride if you are over 120 cm and (older than 8 or with an adult). You are 125 cm, 7 years old and with an adult. May you? = Yes. The height is right, and one of the two in brackets is enough.
+q "Not (cold and wet)". It is cold but dry. Is this true? = Yes. Cold and wet are not both true, so "not" makes it true.
 3 Unlike fractions
 M: 1/2 + 1/3 needs equal pieces: sixths.
 L: A snail crawls half the way, then half of what is left, again and again. Does it arrive?
@@ -37,6 +45,10 @@ A: Compare two news stories about the same thing.
 q 1/2 + 1/3? = 5/6. Three sixths and two sixths.
 q I walk half the way, then half of the rest, then half again. How much of the way is still left? = One eighth.
 q How do you get the salt back out of salt water? = Let the water evaporate. The salt stays behind.
+R: Cube nets: opposite sides of a dice add to 7. Fill in the missing numbers on a net.
+C: Search twice: look for a name in a list one by one, then by halving a sorted list. Count the steps.
+q A sorted list has 1,000 names. You always look in the middle and drop half. About how many looks do you need? = About 10. 2 multiplied by itself ten times is 1,024.
+q On a dice opposite sides add to 7. You see 1, 2 and 3. Which numbers are hidden? = 6, 5 and 4.
 4 Lists without holes
 M: Factors of 36 in pairs. Stop when the pairs meet.
 L: 3 shirts and 4 trousers: how many outfits? List them in order.
@@ -47,6 +59,10 @@ A: Make a checklist for packing a school bag. Test it for a week.
 q How many factors does 36 have? = Nine: 1, 2, 3, 4, 6, 9, 12, 18, 36.
 q 3 shirts and 4 trousers. How many outfits? = 12. Each shirt goes with 4 trousers.
 q Why do pilots and surgeons use checklists although they are experts? = Because memory slips under pressure. A list catches the simple misses.
+R: How many passwords have two digits? Three? What does one letter more do?
+C: Nested loops make all pairs: 3 shirts and 4 trousers. Print the list.
+q A lock has 3 wheels with 10 digits each. How many codes are there? = 1,000. 10 × 10 × 10.
+q For a from 1 to 3: for b from 1 to 3: print a and b. How many lines are printed? = 9. Three times three.
 5 The unknown number
 M: x + 7 = 15. Then 3x = 24. Then 2x + 1 = 11.
 L: Together a father and son are 40. The father is 30 years older. How old is the son?
@@ -57,6 +73,10 @@ A: Build a simple spreadsheet for pocket money.
 q 2x + 1 = 11. What is x? = 5. Take 1 away, then halve.
 q A father and son are 40 years old together. The father is 30 years older. How old is the son? = 5. Then the father is 35.
 q Somebody says sorry and does it again every day. Is it a real apology? = Words need a change in what we do. Talk about how to rebuild trust.
+R: Mystery machine: guess the rule from as few tries as you can. Try to prove yourself wrong.
+C: Write a mystery machine as a function. A partner must find the rule by calling it.
+q The rule fits 2, 4, 6. You think "even numbers going up". Which test teaches you most, 8, 10, 12 or 1, 2, 3? = 1, 2, 3. If it also fits, your idea was too narrow. Try to break your own idea.
+q A machine turns 1 into 2, 2 into 5, 3 into 10. What does it do to 4? = It gives 17. The number times itself, plus 1.
 6 Area and shape
 M: A triangle is half of its rectangle. Show it by cutting.
 L: How many triangles are in this drawing? Draw a triangle with one line from the top to the base.
@@ -67,6 +87,10 @@ A: Design a packet that uses less paper.
 q A triangle has base 10 cm and height 6 cm. What is its area? = 30 square cm. Half of 10 × 6.
 q Draw a triangle and one line from the top corner to the base. How many triangles can you see? = Three: two small ones and the whole.
 q When in the day is a stick's shadow shortest? = Around midday, when the sun is highest.
+R: Cut a square into 4 equal parts in five different ways. Then into 7 squares, not all of one size.
+C: Draw with a program: a spiral where each side is a little longer.
+q A robot goes forward 1, turns right, forward 2, turns right, forward 3 and so on. How far has it gone after five sides? = 15. 1 + 2 + 3 + 4 + 5.
+q Cut a square into 4 squares, then cut one of these into 4. How many squares have you now? = 7. Each cut adds three.
 7 Speed and distance
 M: 60 km in one hour. How far in 20 minutes?
 L: Two trains 100 km apart drive towards each other at 50 km an hour each. When do they meet?
@@ -77,6 +101,10 @@ A: Plan a trip: route, time, cost, and what could go wrong.
 q A car drives 60 km in an hour. How far in 20 minutes at the same speed? = 20 km. Twenty minutes is a third of an hour.
 q Two trains are 100 km apart and come towards each other at 50 km an hour each. When do they meet? = After one hour, in the middle.
 q Why should nobody read messages while driving? = The eyes and the mind leave the road, and the car travels many metres in each second.
+R: Bridge crossing: four people need 1, 2, 5 and 10 minutes, one torch, two at a time. Can they do it in 17?
+C: Plan before you code: input, steps, output, test cases. Do it for a trip timer.
+q Two people cross a bridge together. One needs 2 minutes, the other 10. How long does it take? = 10 minutes. They go at the pace of the slower one.
+q You write a program that turns minutes into hours and minutes. What should 135 give? = 2 hours and 15 minutes. Divide by 60: 2, with 15 left over.
 8 Chance and choice
 M: Two dice: which total comes up most often? List all 36 ways.
 L: A coin fell heads five times. Is tails now more likely?
@@ -87,6 +115,10 @@ A: How does a video app decide what to show you next?
 q Two dice are thrown. Which total is the most likely? = 7. Six of the 36 ways make it.
 q A fair coin fell heads five times. What is the chance of heads next time? = Still one half. The coin has no memory.
 q Why does a video app keep offering one more video? = It earns when you stay longer. Decide the time before you open it.
+R: A game costs 2. You win 5 when a dice shows 6. Would you play it a hundred times?
+C: Simulate that game 1,000 times. Does the answer match your sum?
+q A game costs 2. You win 5 when a dice shows 6. After 60 games, how much will you probably have lost? = About 70. You pay 120 and win about 10 times 5, which is 50.
+q A program picks a random number from 1 to 6 and adds it to a second one. How many different sums can come out? = 11, from 2 to 12.
 9 Negative numbers and deep seas
 M: Temperature line: from -5 to 3 is how many steps?
 L: Pattern: 1, 1, 2, 3, 5, 8. What next, and where in nature?
@@ -97,6 +129,10 @@ A: Compare a paper map and a phone map. When is each better?
 q It is -5 degrees and it gets 8 degrees warmer. How warm is it? = 3 degrees.
 q 1, 1, 2, 3, 5, 8. What comes next? = 13. Each number is the sum of the two before.
 q You feel low for no clear reason. What is on your list that may help? = Any healthy answer. If it lasts many days, tell an adult you trust.
+R: Three-way tie: rock, paper, scissors has no best choice. Why? Invent a game with five signs.
+C: Program rock, paper, scissors. How many cases are there, and which rule makes it short?
+q How many different pairs of choices can happen in rock, paper, scissors? = 9. Three for you times three for me.
+q Your friend plays rock nearly every time. What do you do, and what should your friend learn? = Play paper. A pattern can be used against you.
 10 Claims and causes
 M: Read two charts and find one thing they do not tell you.
 L: Ice cream sales and swimming accidents rise together. Does one cause the other?
@@ -107,6 +143,10 @@ A: Ask an AI tool for a source, with an adult, and check that the source exists.
 q Ice cream sales and swimming accidents both rise in the same months. Does ice cream cause accidents? = No. Hot weather raises both.
 q A packet says "9 out of 10 people agree". What do you ask? = Which people, how many, who asked, and what was the question?
 q An AI tool names a book as its source. What do you do? = Look for the book. These tools can invent sources that look real.
+R: Source ladder: put a rumour, a news story, a report and the raw data in order. How far is each from the event?
+C: What data does your game keep? Decide what you need and do not collect the rest.
+q A game asks for your school, address and birthday. What does it really need to keep a high score? = Only a nickname and the score. Say no to the rest and tell an adult.
+q Three websites tell the same story, and all copied it from one page. How many sources do you have? = One. Copies do not add proof.
 11 Loops, logic and leadership
 M: Add 1 to 10 by pairing: 1 + 10, 2 + 9. How many pairs?
 L: One guard always lies and one always tells the truth. Which question finds the safe door?
@@ -117,6 +157,10 @@ A: Use a loop in block code to draw a square, then a hexagon.
 q Add all numbers from 1 to 10. = 55. Five pairs of 11.
 q One guard lies and one tells the truth. What do you ask to find the safe door? = "Which door would the other guard call safe?" Then take the other door.
 q Why ask the quiet person first? = After louder people speak, others often agree and good ideas get lost.
+R: River crossing as a map: draw every safe state as a dot and every trip as a line. Find the path.
+C: Recursion with paper: "To fold n times: fold once, then fold n - 1 times." When does it stop?
+q "To count down from n: say n, then count down from n - 1. At 0, stop." What do you hear for 3? = 3, 2, 1. A rule that uses itself needs a stop.
+q In a map of puzzle states, what does a dot with no line out mean? = A dead end. Go back to an earlier state.
 12 The long problem
 M: Work on one problem for a whole week. Keep every try.
 L: Nine dots, four straight lines, without lifting the pen.
@@ -127,3 +171,7 @@ A: Write a family rule for using AI: when, for what, and how we check.
 q What is the sum of all numbers from 1 to 100? = 5,050. Fifty pairs of 101.
 q Nine dots in a square. How can four straight lines join them without lifting the pen? = Let the lines go outside the square of dots. The box was only in your head.
 q When is it fine to use an AI tool for school work, and when not? = Fine to get an explanation or a quiz on your own draft, if your school allows it. Not fine to hand in its work as yours.
+R: Solve one hard puzzle over a week. Write one line each day: what I tried and what I learnt.
+C: Build a tool someone at home really needs: a chores wheel, a spelling tester or a timer.
+q You are stuck. Name three things to try. = A smaller case, a drawing, working backwards, looking for a pattern, or a break.
+q Someone at home uses your tool and says it is confusing. What do you say first? = "Thank you. Show me where." Watching users is part of building.

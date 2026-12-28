@@ -2,7 +2,7 @@ title: Sixteen
 sub: Sequences, models, argument and a direction to try
 lead: The question now is less "What must I learn?" and more "What do I want to be able to do?" Offer trust in steps, and say clearly what earns the next step.
 brain: Deep focus is possible for an hour or more, if the phone is away. | They can build a model of a situation and say where it breaks. | Values become their own. They will test them on you. | Risk is highest with friends, at night and in vehicles. Rules there are love.
-goals: Uses sequences, logarithms and trigonometric graphs | Builds a simple model and lists its assumptions | Reads a research abstract | Writes a 1,000-word argument with sources | Finishes a project that others use | Manages money, sleep and travel for a normal week
+goals: Uses sequences, logarithms and trigonometric graphs | Builds a simple model and lists its assumptions | Reads a research abstract | Writes a 1,000-word argument with sources | Finishes a project that others use | Manages money, sleep and travel for a normal week | Chooses a suitable method, tests it, and checks every line that an AI tool writes
 shelf: A first university-style textbook in a loved subject | A coding or design portfolio | A good newspaper from another country | Tools or lab kit for the project | A bank account with small limits
 projects: A mini research project with one mentor | A useful tool, event or product for at least ten real people | A holiday job or internship
 skip: Do not choose the subject by today's salary table alone. | Do not read their diary. Ask how they are, and be there when they answer. | Do not pay for every wish. Earning teaches better.
@@ -17,6 +17,10 @@ A: Set up a proper folder, naming and backup system.
 q 3, 6, 12, 24 ... what is the 10th term? = 1,536. 3 × 2 to the power 9.
 q Is 0.999 ... less than 1? = No, it equals 1. One third is 0.333 ..., and three times that is 0.999 ... and also 1.
 q A formula gives a distance as speed ÷ time. Can that be right? = No. The units give metres per second squared, not metres.
+R: Induction: knock over the first domino and show that each one knocks over the next. Prove the sum of the first n odd numbers.
+C: Recursion and memory: write Fibonacci in three ways and time them for n = 35.
+q What is the sum of the first 10 odd numbers? = 100. The sum of the first n odd numbers is n squared.
+q A naive recursive Fibonacci gets slow quickly. Why? = It works out the same small cases again and again. Save them and it is fast.
 2 Logs: counting zeros
 M: Log scales for sound, earthquakes and acidity.
 L: Benford's surprise: the first digits of real numbers. Test with a list of populations.
@@ -27,6 +31,10 @@ A: Plot the same data on a normal and a log scale.
 q log₁₀ 1,000 + log₁₀ 100? = 5.
 q pH 4 against pH 6: how many times more acidic? = 100 times.
 q Someone has just told you something hard and stops talking. What do you do? = Wait. Then say, "Tell me more, if you like."
+R: Estimate with logs: how many digits has 2 to the power 100?
+C: Hash tables: why does looking up a key take about the same time in a small and in a huge dictionary?
+q About how many digits does 2 to the power 100 have? = 31. 100 × 0.301 = 30.1, so it lies between 10^30 and 10^31.
+q You check 10,000 times whether a word is in a collection. Is a list or a set better? = A set. It jumps to the place, while a list is read from the start.
 3 Models and their edges
 M: Model the cooling of tea or the spread of a rumour with a rule for each step.
 L: "All models are wrong, but some are useful." Find an example.
@@ -37,6 +45,10 @@ A: Build the rumour model in a sheet and change one number.
 q One person tells a rumour to 2 new people each hour, and each of those does the same once. How many new people hear it in hour 5? = 32. 2 to the power 5.
 q Why does the rumour model fail in the end? = People run out. Many have already heard it.
 q You think a classmate is arrogant. What else could explain the behaviour? = Shyness, tiredness, a bad day, another custom. Test it with a friendly question.
+R: Sensitivity: change each number in your model by 10%. Which one moves the result most?
+C: Fit a line by least squares, first by hand on five points, then by code.
+q A model fits the old data perfectly and predicts badly. What is the likely reason? = Overfitting. It has learnt the noise as well.
+q Your line predicts 10, 12 and 15, and the real values are 11, 12 and 13. What is the sum of the squared errors? = 5. 1 + 0 + 4.
 4 Circles and waves
 M: Radians: why is a full turn 2 times pi?
 L: A rope around the Earth is made 1 m longer. How high does it lift everywhere?
@@ -47,6 +59,10 @@ A: Look inside a sound file: rate, bits, size.
 q How many radians are in 90 degrees? = Pi ÷ 2, about 1.57.
 q A rope lies tight around the Earth at the equator. You add 1 m. How high above the ground is it now, all around? = About 16 cm. 1 ÷ 2 pi, whatever the size of the ball.
 q Finish the sentence: "I care about you, and ...". = A clear limit, for example "I will not answer messages after ten at night."
+R: Projection puzzles: draw a cube seen exactly along its long diagonal. What outline do you get?
+C: Make sound or waves by code: add two sine waves of nearly equal speed and see the beat.
+q You look at a cube exactly along its long diagonal. What is its outline? = A regular hexagon.
+q Two tones of 440 and 443 hertz sound together. What do you hear? = One tone that gets louder and softer 3 times a second.
 5 Conditional thinking
 M: Bayes with a table of 1,000 people.
 L: Two children, at least one is a girl. What is the chance of two girls?
@@ -57,6 +73,10 @@ A: Simulate two children 10,000 times.
 q A family has two children and at least one is a girl. Chance that both are girls? = 1 in 3, with boys and girls equally likely. GG, GB, BG are left.
 q A disease is in 1 of 1,000 people. The test finds every case and is wrong for 5% of healthy people. You test positive. About what is your chance of being ill? = About 2%. One true case and about 50 false ones.
 q A friend had a positive screening test and is panicking. What helps? = Explain that screening only finds who needs a second test, and offer to be with them.
+R: Bayes with counts: before each strange claim write your prior, then update after each piece of evidence.
+C: Write a naive Bayes spam filter in fifty lines. Look at the words it trusts most.
+q A family has two children. We learn that the older one is a girl. What is the chance that both are girls, if boys and girls are equally likely? = One half. It says something about one certain child, unlike "at least one is a girl".
+q "Free" is in 40% of spam and in 4% of good mail. Half of all mail is spam. A mail has "free". How likely is it spam? = About 91%, which is 40 out of 44.
 6 Research, small and honest
 M: Margin of error: a poll of 1,000 people is good to about 3 points.
 L: Why does trying 20 tests find something by luck?
@@ -67,6 +87,10 @@ A: Use a reference manager or a tidy list of sources.
 q A poll of 1,000 shows 51 to 49. Who leads? = Nobody for sure. The margin is about 3 points.
 q You test 20 useless foods for a link with marks, at the 5% level. How many links will you find by luck on average? = One.
 q Why do good researchers publish results that show nothing? = Otherwise only the lucky hits are seen and everybody is misled.
+R: Garden of paths: list ten choices a researcher can make with one data set. How many results are possible?
+C: Reproducible work: one command makes every table and chart again from the raw file.
+q Two researchers clean the same data in different ways and get different results. What should an honest report do? = Show both, and say which way was planned before anyone saw the data.
+q Why do you never edit the raw data file? = So that you and others can repeat each step, and find where an error came in.
 7 Money with a future
 M: Compound growth: early and small against late and large.
 L: Sunk cost, opportunity cost, risk: an example of each from your life.
@@ -77,6 +101,10 @@ A: Track every expense for 30 days, then decide one change.
 q Rule of 72: how long does money need to double at 6% a year? = About 12 years.
 q A credit card charges 3% a month. Is that 36% a year? = More, about 43%, because interest earns interest.
 q "Guaranteed 10% every month." What do you think? = It is almost surely a fraud. Real returns carry risk, and nobody can guarantee that.
+R: Kelly's question: with an edge, how much do you bet? Play with 100 beans and see why "all in" ruins you.
+C: Simulate three ways to save and invest over 30 years with random yearly results. Show the range, not only the mean.
+q You win or lose with a 60:40 chance in your favour, and you bet all you have each time. What happens after many rounds? = You are almost surely broke. One loss is enough.
+q A fund gains 50% and then loses 40%. Where are you? = At 90%. 1.5 × 0.6 = 0.9, although the mean of the two is plus 5%.
 8 Rhetoric and truth
 M: Graph crimes: collect three misleading charts and redraw them.
 L: Steelman, then answer. Do it for a view you dislike.
@@ -87,6 +115,10 @@ A: Ask an AI tool to mark your essay by a rubric. Accept or reject each point wi
 q "Science was wrong before, so this could be wrong too." What is the reply? = Yes, it could. Then show better evidence. Being able to correct itself is its strength.
 q An AI tool praises your essay. What is that worth? = Little. Many tools tend to agree with you. Ask for the three weakest points instead.
 q You win the debate and your friend is hurt. What next? = Thank them for the argument, name one good point of theirs, and check that you are fine.
+R: Definitions decide: collect three debates in which people only mean different things by one word.
+C: Work with a language model as a programmer: write the spec and the tests yourself, let it draft, then read every line.
+q An AI tool gives you code that runs. Name three things to check before you use it. = Does it pass your own tests, do you understand each line, and are data and licence safe?
+q "Is a hot dog a sandwich?" Why can no measurement settle this? = It depends on how we define the word, not on facts.
 9 Systems and feedback
 M: Recursion: each year 10% leave and 50 join. Where does the number settle?
 L: Draw loops: more roads, more cars, more jams?
@@ -97,6 +129,10 @@ A: Find the smallest change that breaks a bad loop.
 q Each year 10% of members leave and 50 join. Where does the club settle? = At 500. Then 50 leave and 50 join.
 q A city pays for each dead rat to end a plague. What may happen? = People may breed rats. Rewards change behaviour in ways you did not plan.
 q Bad sleep, coffee, late night, bad sleep. Where would you cut the loop? = At one easy place, for example no caffeine after lunch, or a fixed waking time.
+R: Queues: a desk serves 10 people an hour and 9 arrive. Why is there still a long line? Simulate with dice.
+C: Build the queue model in code and change one thing: a second desk at half speed.
+q One desk serves each person in 6 minutes, and people arrive exactly every 7 minutes. Is there a queue? And if they come at random? = None when they come evenly. At random times they bunch together and a queue forms.
+q Your simulation gives a different answer each time you run it. How do you report it? = Run it many times and give the mean and the range. Fix the seed so others can repeat it.
 10 Algorithms
 M: Sorting 1,000 cards: compare two methods by the number of steps.
 L: Eight coins, one heavier, two weighings.
@@ -107,6 +143,10 @@ A: Write a program that solves one of this year's puzzles by trying everything.
 q Eight coins, one is heavier. How do you find it in two weighings? = Three against three. If one side is heavy, weigh one of it against another. If equal, weigh the last two.
 q You search a sorted list of 1,000 names by halving. How many looks are enough? = 10, because 2 to the power 10 is 1,024.
 q One doctor and five patients. First come first served, or most ill first? = Most ill first saves lives. Say why it can still feel unfair, and explain it to those who wait.
+R: Lower bounds: why can no method sort by comparing faster than about n × log n?
+C: Write merge sort and a greedy change-maker. Find coins for which greedy is wrong.
+q Coins are 1, 3 and 4. You must pay 6 with as few as possible. What does "biggest first" do, and what is best? = Biggest first gives 4 + 1 + 1, three coins. Best is 3 + 3.
+q Merge two sorted lists: 1, 5, 8 and 2, 3, 9. How many comparisons at most? = 5. After each one, one number is done, and the last is free.
 11 Lead and serve
 M: Plan a project line with tasks that wait for each other. What is the shortest time?
 L: Pre-mortem: it is June and the project failed. Why?
@@ -117,6 +157,10 @@ A: Work openly in a team tool with clear names and dates.
 q Task A takes 3 days, B 2 days, and C 4 days after A. A and B can run together. What is the shortest time? = 7 days. A then C, with B on the side.
 q What is a pre-mortem? = You imagine that the plan has already failed and list the reasons, while you can still fix them.
 q A team member made a costly mistake. What do you say in front of everybody? = Little. Fix the problem together, talk about the cause in private, and own your part.
+R: Second-order plan: write what each of three groups will do after your change, and what you do then.
+C: Join an open project: fix one typo or one small bug and read the review with thanks.
+q You pay a team for each bug they find. What may go wrong? = They may create or split bugs to earn more. People follow the measure, not the aim.
+q What belongs in a good bug report? = The steps to repeat it, what you expected, what happened, and your version.
 12 Direction
 M: Take a mock admission or aptitude paper and study the errors only.
 L: Write the strongest case against your own plan.
@@ -127,3 +171,7 @@ A: List ten small experiments to test a career in one week each.
 q Five machines take 5 minutes for 5 parts. How long do 10 machines take for 20 parts? = 10 minutes. Each machine makes one part in 5 minutes and must make two.
 q You are sure about your plan. How do you test it cheaply? = Talk with three people who do it, try it for a week, and read what those who left it say.
 q Which work makes you forget the time? = Any honest answer. It is a clue, not an order.
+R: Invariants: 8 lights in a ring, a switch flips two neighbours. Can you go from one light on to none?
+C: Portfolio: three projects with a problem, your choices, a result and what you would do differently.
+q Lights stand in a ring, and each switch flips two neighbours. One light is on. Can you turn all off? = No. Each move changes the number of lit lights by 2 or 0, so it stays odd.
+q In an interview they ask about a project that failed. What is a strong answer? = What happened, your part in it, what you learnt, and what you did differently next time.

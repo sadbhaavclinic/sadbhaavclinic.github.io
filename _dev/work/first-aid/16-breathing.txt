@@ -1,0 +1,30 @@
+@slug first-aid-asthma-allergy-breathless
+@icon fa-wind
+@group 4
+@title Asthma Attack and Severe Allergy: First Aid at Home
+@desc What to do for sudden breathlessness: sit up, use the reliever inhaler, and act at once for a severe allergy with swelling. In three languages.
+@name Breathless: asthma, allergy || साँस फूलना: दमा, एलर्जी || શ્વાસ ચઢવો: દમ, એલર્જી
+@sub Sit up, use the inhaler, call early || सीधे बैठें, इनहेलर लें, जल्दी कॉल करें || સીધા બેસો, ઇન્હેલર લો, વહેલો ફોન કરો
+@say Wheezing, swelling of face or tongue || सीटी जैसी साँस, चेहरे या जीभ पर सूजन || સિસોટી જેવો શ્વાસ, ચહેરા કે જીભ પર સોજો
+C The person **cannot speak a full sentence**, or the lips are **blue** || व्यक्ति **पूरा वाक्य न बोल सके**, या होंठ **नीले** हों || વ્યક્તિ **આખું વાક્ય ન બોલી શકે**, અથવા હોઠ **ભૂરા** હોય
+C The inhaler **does not help**, or there is no inhaler || इनहेलर से **आराम न हो**, या इनहेलर न हो || ઇન્હેલરથી **રાહત ન થાય**, અથવા ઇન્હેલર ન હોય
+C After food, medicine or a sting: **swelling of the face, lips or tongue, breathlessness, or fainting** || खाने, दवा या डंक के बाद: **चेहरे, होंठ या जीभ पर सूजन, साँस फूलना या चक्कर** || ખોરાક, દવા કે ડંખ પછી: **ચહેરા, હોઠ કે જીભ પર સોજો, શ્વાસ ચઢવો કે ચક્કર**
+# Asthma attack: do this now || दमे का दौरा: अभी यह करें || દમનો હુમલો: હમણાં આ કરો
+1 Help the person **sit upright**, leaning a little forward. Stay calm. Open a window and keep smoke and incense away. || व्यक्ति को थोड़ा आगे झुकाकर **सीधा बैठाएँ**। शांत रहें। खिड़की खोलें, धुआँ और अगरबत्ती दूर रखें। || વ્યક્તિને થોડી આગળ નમાવીને **સીધી બેસાડો**. શાંત રહો. બારી ખોલો, ધુમાડો અને અગરબત્તી દૂર રાખો.
+1 Give their own **reliever inhaler** (usually blue, salbutamol): **1 puff every 30 to 60 seconds, up to 10 puffs**. Shake it before each puff. Use a spacer if there is one. || उनका अपना **राहत वाला इनहेलर** (आमतौर पर नीला, साल्ब्यूटामोल) दें: **हर 30 से 60 सेकंड में 1 पफ़, ज़्यादा से ज़्यादा 10 पफ़**। हर पफ़ से पहले हिलाएँ। स्पेसर हो तो लगाएँ। || તેમનું પોતાનું **રાહત આપતું ઇન્હેલર** (સામાન્ય રીતે વાદળી, સાલ્બ્યુટામોલ) આપો: **દર 30 થી 60 સેકન્ડે 1 પફ, વધુમાં વધુ 10 પફ**. દરેક પફ પહેલાં હલાવો. સ્પેસર હોય તો વાપરો.
+1 If they feel worse at any time, or no better after 10 puffs, **call 112**. If help has not come in 10 minutes, repeat the puffs. || किसी भी समय हालत बिगड़े, या 10 पफ़ के बाद आराम न हो, तो **112 पर कॉल करें**। 10 मिनट में मदद न आए तो पफ़ दोहराएँ। || કોઈ પણ સમયે હાલત બગડે, અથવા 10 પફ પછી રાહત ન થાય, તો **112 પર ફોન કરો**. 10 મિનિટમાં મદદ ન આવે તો પફ ફરી આપો.
+> If the doctor has written a different plan or a different inhaler for this person, follow that plan. || डॉक्टर ने इस व्यक्ति के लिए अलग योजना या अलग इनहेलर लिखा हो, तो उसी के अनुसार चलें। || ડૉક્ટરે આ વ્યક્તિ માટે અલગ યોજના કે અલગ ઇન્હેલર લખ્યું હોય, તો તે પ્રમાણે કરો.
+# Severe allergy: do this now || तेज़ एलर्जी: अभी यह करें || ગંભીર એલર્જી: હમણાં આ કરો
+1 **Call 112 at once** and say "severe allergy, anaphylaxis". Minutes matter. || **तुरंत 112 पर कॉल करें** और कहें "तेज़ एलर्जी, एनाफ़िलैक्सिस"। हर मिनट क़ीमती है। || **તરત 112 પર ફોન કરો** અને કહો "ગંભીર એલર્જી, એનાફિલેક્સિસ". દરેક મિનિટ કિંમતી છે.
+1 If a doctor has given them an **adrenaline auto-injector**, use it on the **outer thigh** now. If they are no better in **5 minutes**, use a second one. || डॉक्टर ने **एड्रेनालिन ऑटो-इंजेक्टर** दिया हो तो अभी **जाँघ के बाहरी हिस्से** में लगाएँ। **5 मिनट** में आराम न हो तो दूसरा लगाएँ। || ડૉક્ટરે **એડ્રેનાલિન ઑટો-ઇન્જેક્ટર** આપ્યું હોય તો હમણાં જ **સાથળની બહારની બાજુ** લગાવો. **5 મિનિટ**માં રાહત ન થાય તો બીજું લગાવો.
+1 **Lay the person flat.** If breathing is hard, let them sit with the legs stretched out. They should not stand or walk. || **व्यक्ति को सीधा लिटाएँ।** साँस में तकलीफ़ हो तो पैर फैलाकर बैठने दें। खड़े न हों, न चलें। || **વ્યક્તિને સીધી સુવડાવો.** શ્વાસમાં તકલીફ હોય તો પગ લંબાવીને બેસવા દો. ઊભા ન રહે, ન ચાલે.
+P legs | Flat, legs raised, if breathing is easy || साँस ठीक हो तो सीधे लेटें, पैर ऊपर || શ્વાસ બરાબર હોય તો ચત્તા સૂઓ, પગ ઊંચા
+1 If a bee sting is still in the skin, scrape it out quickly. || मधुमक्खी का डंक त्वचा में हो तो जल्दी से खुरचकर निकालें। || મધમાખીનો ડંખ ચામડીમાં હોય તો ઝડપથી ખોતરીને કાઢો.
+X Do not depend on a cetirizine tablet in a severe allergy. It is too slow. || तेज़ एलर्जी में सेटिरिज़ीन की गोली के भरोसे न रहें। वह बहुत धीमी है। || ગંભીર એલર્જીમાં સેટિરિઝિનની ગોળીના ભરોસે ન રહો. તે બહુ ધીમી છે.
+X Do not make a breathless person lie flat or walk. || जिसकी साँस फूल रही हो उसे सीधा न लिटाएँ, न चलाएँ। || જેને શ્વાસ ચઢતો હોય તેને સીધી ન સુવડાવો, ન ચલાવો.
+H After every severe allergy, even if the person is better. It can come back some hours later. || तेज़ एलर्जी के बाद हर बार, चाहे आराम हो गया हो। कुछ घंटे बाद दोबारा हो सकती है। || દરેક ગંભીર એલર્જી પછી, ભલે રાહત થઈ હોય. થોડા કલાક પછી ફરી થઈ શકે છે.
+. Sudden breathlessness can also come from the heart. With chest pain or sweating, read the heart attack page. || अचानक साँस फूलना दिल से भी हो सकता है। छाती में दर्द या पसीना हो तो हार्ट अटैक वाला पेज देखें। || અચાનક શ્વાસ ચઢવો હૃદયને લીધે પણ હોઈ શકે. છાતીમાં દુખાવો કે પરસેવો હોય તો હાર્ટ ઍટેકનું પેજ જુઓ.
+@more first-aid-heart-attack-chest-pain.html Chest pain, heart attack || छाती में दर्द, हार्ट अटैक || છાતીમાં દુખાવો, હાર્ટ ઍટેક
+@more first-aid-choking.html Choking || गले में कुछ अटकना || ગળામાં કંઈ અટકવું
+@src NHS, asthma attack | https://www.nhs.uk/conditions/asthma/asthma-attack
+@src Resuscitation Council UK, first aid guidelines 2025 | https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines

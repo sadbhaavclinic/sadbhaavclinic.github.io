@@ -1,0 +1,35 @@
+@slug first-aid-emergency-card
+@icon fa-kit-medical
+@group 4
+@title Emergency Card for the Fridge and Home First Aid Box List
+@desc Print an emergency card with Indian helpline numbers and your family's details, and check what a home first aid box should hold. In three languages.
+@name First aid box and emergency card || फ़र्स्ट एड बॉक्स और इमरजेंसी कार्ड || ફર્સ્ટ એઇડ બૉક્સ અને ઇમરજન્સી કાર્ડ
+@sub Fill it today, before you need it || आज ही भर लें, ज़रूरत पड़ने से पहले || આજે જ ભરી લો, જરૂર પડે તે પહેલાં
+@say Get ready today, print for the fridge || आज तैयारी करें, फ़्रिज के लिए प्रिंट करें || આજે તૈયારી કરો, ફ્રિજ માટે પ્રિન્ટ કરો
+# Emergency card || इमरजेंसी कार्ड || ઇમરજન્સી કાર્ડ
+> Print it, fill it in with a pen, and stick it on the fridge or near the door. It prints in the language you are reading. || इसे प्रिंट करें, पेन से भरें, और फ़्रिज पर या दरवाज़े के पास लगाएँ। यह उसी भाषा में छपेगा जो आप पढ़ रहे हैं। || તેને પ્રિન્ટ કરો, પેનથી ભરો, અને ફ્રિજ પર કે બારણા પાસે લગાવો. તમે જે ભાષા વાંચો છો તેમાં છપાશે.
+= Our address and landmark || हमारा पता और पास की पहचान || અમારું સરનામું અને નજીકની ઓળખ
+= Family doctor, phone || फ़ैमिली डॉक्टर, फ़ोन || ફૅમિલી ડૉક્ટર, ફોન
+= Nearest hospital open day and night || दिन-रात खुला नज़दीकी अस्पताल || દિવસ-રાત ખુલ્લી નજીકની હોસ્પિટલ
+= Neighbour or relative with a car || गाड़ी वाले पड़ोसी या रिश्तेदार || ગાડીવાળા પાડોશી કે સગાં
+= Allergies in the family || परिवार में एलर्जी || પરિવારમાં એલર્જી
+= Illnesses and daily medicines || बीमारियाँ और रोज़ की दवाइयाँ || બીમારીઓ અને રોજની દવાઓ
+= Blood groups || ब्लड ग्रुप || બ્લડ ગ્રુપ
+# What to keep in the box || बॉक्स में क्या रखें || બૉક્સમાં શું રાખવું
+1 Sterile gauze pads and cotton bandages in two sizes || स्टेराइल गॉज़ और दो साइज़ की सूती पट्टियाँ || સ્ટરાઇલ ગૉઝ અને બે સાઇઝના સુતરાઉ પાટા
+1 Sticking plasters and a roll of medical tape || छोटी चिपकने वाली पट्टियाँ और मेडिकल टेप || નાની ચોંટાડવાની પટ્ટીઓ અને મેડિકલ ટેપ
+1 A crepe bandage and a triangular cloth or dupatta for a sling || क्रेप बैंडेज, और झोली के लिए तिकोना कपड़ा या दुपट्टा || ક્રેપ બૅન્ડેજ, અને ઝોળી માટે ત્રિકોણ કપડું કે દુપટ્ટો
+1 Disposable gloves, scissors and tweezers || डिस्पोज़ेबल दस्ताने, कैंची और चिमटी || ડિસ્પોઝેબલ મોજાં, કાતર અને ચીપિયો
+1 Povidone iodine and a bar of soap || पोविडोन आयोडीन और साबुन || પોવિડોન આયોડિન અને સાબુ
+1 A roll of cling film for burns || जलने पर लगाने के लिए क्लिंग फ़िल्म || દાઝ્યા પર મૂકવા ક્લિંગ ફિલ્મ
+1 ORS packets and glucose powder || ORS के पैकेट और ग्लूकोज़ पाउडर || ORS નાં પૅકેટ અને ગ્લુકોઝ પાઉડર
+1 A digital thermometer and a torch || डिजिटल थर्मामीटर और टॉर्च || ડિજિટલ થર્મોમીટર અને ટૉર્ચ
+1 Paracetamol, with the child's dose written on it by your doctor || पैरासिटामोल, जिस पर डॉक्टर से बच्चे की मात्रा लिखवाई हो || પેરાસિટામોલ, જેના પર ડૉક્ટર પાસે બાળકની માત્રા લખાવી હોય
+1 One strip of 300 to 325 mg aspirin, for an adult with chest pain only || 300 से 325 mg एस्पिरिन का एक पत्ता, केवल छाती में दर्द वाले वयस्क के लिए || 300 થી 325 mg એસ્પિરિનનું એક પત્તું, ફક્ત છાતીમાં દુખાવાવાળી પુખ્ત વ્યક્તિ માટે
+1 Your family's own medicines, such as a reliever inhaler || परिवार की अपनी दवाइयाँ, जैसे राहत वाला इनहेलर || પરિવારની પોતાની દવાઓ, જેમ કે રાહત આપતું ઇન્હેલર
+> Tick what you have. The ticks stay on this phone only. || जो है उस पर टिक करें। निशान केवल इसी फ़ोन में रहते हैं। || જે હોય તેના પર ટિક કરો. નિશાન ફક્ત આ ફોનમાં રહે છે.
+# Keep it ready || तैयार रखें || તૈયાર રાખો
+. Keep the box dry, in a place every adult knows, and out of reach of children. || बॉक्स सूखी जगह रखें, जो हर बड़े को पता हो और बच्चों की पहुँच से दूर हो। || બૉક્સ સૂકી જગ્યાએ રાખો, જે દરેક મોટાને ખબર હોય અને બાળકોની પહોંચથી દૂર હોય.
+. Check the expiry dates twice a year, for example at Holi and Diwali. || साल में दो बार, जैसे होली और दिवाली पर, एक्सपायरी तारीख़ देखें। || વર્ષમાં બે વાર, જેમ કે હોળી અને દિવાળી પર, એક્સપાયરી તારીખ જુઓ.
+. Keep a small second box in the car. || एक छोटा बॉक्स गाड़ी में भी रखें। || એક નાનું બૉક્સ ગાડીમાં પણ રાખો.
+. Leftover antibiotics, eye drops opened over a month ago and old syrups do not belong in the box. || बची हुई एंटीबायोटिक, एक महीने से ज़्यादा पहले खोली आँख की दवा और पुराने सिरप बॉक्स में न रखें। || વધેલી એન્ટિબાયોટિક, એક મહિનાથી વધુ પહેલાં ખોલેલાં આંખનાં ટીપાં અને જૂના સિરપ બૉક્સમાં ન રાખો.

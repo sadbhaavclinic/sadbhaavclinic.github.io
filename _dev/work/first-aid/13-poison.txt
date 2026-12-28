@@ -1,0 +1,33 @@
+@slug first-aid-poisoning-swallowed
+@icon fa-skull-crossbones
+@group 3
+@title Poisoning First Aid at Home: Cleaner, Pills, Pesticide
+@desc First aid for swallowed cleaner, kerosene, pills, pesticide or a button battery: no vomiting, keep the packet, and the AIIMS poison number. In three languages.
+@name Poison or wrong thing swallowed || ज़हर या ग़लत चीज़ निगल ली || ઝેર કે ખોટી વસ્તુ ગળી ગયા
+@sub Do not make them vomit. Keep the packet || उल्टी न कराएँ। पैकेट साथ रखें || ઊલટી ન કરાવો. પૅકેટ સાથે રાખો
+@say Cleaner, kerosene, pills, pesticide, battery || क्लीनर, मिट्टी का तेल, गोलियाँ, कीटनाशक, बैटरी || ક્લીનર, કેરોસીન, ગોળીઓ, જંતુનાશક, બેટરી
+C The person is **drowsy, confused, having a fit, or breathing badly** || व्यक्ति **सुस्त या भ्रमित है, दौरा पड़ रहा है, या साँस में तकलीफ़** है || વ્યક્તિ **ઘેનમાં કે મૂંઝાયેલી છે, ખેંચ આવે છે, અથવા શ્વાસમાં તકલીફ** છે
+C They swallowed **pesticide, acid, drain or toilet cleaner, kerosene, or many tablets** || **कीटनाशक, एसिड, नाली या टॉयलेट क्लीनर, मिट्टी का तेल, या बहुत सी गोलियाँ** निगली हों || **જંતુનાશક, ઍસિડ, ગટર કે ટૉઇલેટ ક્લીનર, કેરોસીન, અથવા ઘણી ગોળીઓ** ગળી હોય
+C A child may have swallowed a **button battery or magnets**, even with no symptoms || बच्चे ने **बटन बैटरी या चुंबक** निगले हों, चाहे कोई लक्षण न हो || બાળકે **બટન બેટરી કે ચુંબક** ગળ્યાં હોય, ભલે કોઈ લક્ષણ ન હોય
+# Do this now || अभी यह करें || હમણાં આ કરો
+1 Take the thing away. Wipe or spit out what is left **in the mouth**. || चीज़ दूर करें। **मुँह में** बचा हुआ पोंछकर या थुकवाकर निकालें। || વસ્તુ દૂર કરો. **મોંમાં** રહેલું લૂછીને કે થૂંકાવીને કાઢો.
+1 **Call 112.** For advice day or night, call the poison centre at AIIMS Delhi, free: **1800 116 117**. || **112 पर कॉल करें।** दिन-रात सलाह के लिए AIIMS दिल्ली का ज़हर सूचना केंद्र, मुफ़्त: **1800 116 117**। || **112 પર ફોન કરો.** દિવસ-રાત સલાહ માટે AIIMS દિલ્હીનું ઝેર માહિતી કેન્દ્ર, મફત: **1800 116 117**.
+1 Say **what, how much, when**, and the person's age and weight. Keep the **bottle, packet or tablet strip** and take it to the hospital. || **क्या, कितना, कब** लिया, और उम्र व वज़न बताएँ। **बोतल, पैकेट या गोली का पत्ता** रखें और अस्पताल ले जाएँ। || **શું, કેટલું, ક્યારે** લીધું, અને ઉંમર તથા વજન કહો. **બોટલ, પૅકેટ કે ગોળીનું પત્તું** રાખો અને હોસ્પિટલ લઈ જાઓ.
+1 **On the skin:** wear gloves or plastic bags, take off the wet clothes, and wash skin and hair with soap and plenty of water. || **त्वचा पर:** दस्ताने या प्लास्टिक थैली पहनें, भीगे कपड़े उतारें, और त्वचा व बाल साबुन और खूब पानी से धोएँ। || **ચામડી પર:** મોજાં કે પ્લાસ્ટિકની કોથળી પહેરો, ભીનાં કપડાં કાઢો, અને ચામડી તથા વાળ સાબુ અને પુષ્કળ પાણીથી ધુઓ.
+1 **Gas or fumes:** go out into fresh air. Do not enter a tank, well or closed room full of fumes to save someone. Call 112. || **गैस या धुआँ:** खुली हवा में जाएँ। किसी को बचाने के लिए गैस भरी टंकी, कुएँ या बंद कमरे में न उतरें। 112 पर कॉल करें। || **ગેસ કે ધુમાડો:** ખુલ્લી હવામાં જાઓ. કોઈને બચાવવા ગેસ ભરેલી ટાંકી, કૂવા કે બંધ ઓરડામાં ન જાઓ. 112 પર ફોન કરો.
+1 Drowsy or vomiting: lay the person **on one side**. Not breathing normally: **start CPR**. || सुस्ती या उल्टी: **करवट** लिटाएँ। ठीक से साँस नहीं: **CPR शुरू करें**। || ઘેન કે ઊલટી: **પડખે** સુવડાવો. બરાબર શ્વાસ નથી: **CPR શરૂ કરો**.
+P side | On one side, so that vomit runs out || करवट, ताकि उल्टी बाहर निकले || પડખે, જેથી ઊલટી બહાર નીકળે
+# Button battery swallowed || बटन बैटरी निगल ली || બટન બેટરી ગળી ગયા
+1 Go to a large hospital **at once**. It can burn through the food pipe within **2 hours**. || **तुरंत** बड़े अस्पताल जाएँ। यह **2 घंटे** में खाने की नली जला सकती है। || **તરત** મોટી હોસ્પિટલ જાઓ. તે **2 કલાક**માં અન્નનળી બાળી શકે છે.
+1 If the child is **over 1 year**, can swallow, and it happened in the last 12 hours, give **2 teaspoons of honey every 10 minutes on the way**, up to 6 times. Never delay leaving for it. || बच्चा **1 साल से बड़ा** हो, निगल सके, और 12 घंटे के अंदर की बात हो, तो **रास्ते में हर 10 मिनट पर 2 छोटे चम्मच शहद** दें, ज़्यादा से ज़्यादा 6 बार। इसके लिए निकलने में देर न करें। || બાળક **1 વર્ષથી મોટું** હોય, ગળી શકે, અને 12 કલાકની અંદરની વાત હોય, તો **રસ્તામાં દર 10 મિનિટે 2 નાની ચમચી મધ** આપો, વધુમાં વધુ 6 વાર. તે માટે નીકળવામાં મોડું ન કરો.
+X **Do not make the person vomit**, by finger, salt water or anything else. Acid and kerosene do more harm coming up. || **उल्टी न कराएँ**, न उँगली से, न नमक के पानी से। एसिड और मिट्टी का तेल वापस आते हुए और नुकसान करते हैं। || **ઊલટી ન કરાવો**, આંગળીથી નહીં, મીઠાના પાણીથી નહીં. ઍસિડ અને કેરોસીન પાછાં આવતાં વધુ નુકસાન કરે છે.
+X Do not give milk, water, lemon, ghee or raw egg unless the poison centre or a doctor tells you to. || ज़हर केंद्र या डॉक्टर न कहें तो दूध, पानी, नींबू, घी या कच्चा अंडा न दें। || ઝેર કેન્દ્ર કે ડૉક્ટર ન કહે તો દૂધ, પાણી, લીંબુ, ઘી કે કાચું ઈંડું ન આપો.
+X Do not wait for symptoms. Some poisons, such as too much paracetamol, show their harm a day or two later. || लक्षण आने का इंतज़ार न करें। ज़्यादा पैरासिटामोल जैसे कुछ ज़हर का असर एक-दो दिन बाद दिखता है। || લક્ષણ આવવાની રાહ ન જુઓ. વધુ પડતા પેરાસિટામોલ જેવાં કેટલાંક ઝેરની અસર એક-બે દિવસ પછી દેખાય છે.
+. If it was taken on purpose, stay with the person, listen without scolding, and tell the doctor. After the emergency, Tele MANAS on **14416** listens day and night, free, in many Indian languages. || जान-बूझकर लिया हो तो व्यक्ति के साथ रहें, बिना डाँटे सुनें और डॉक्टर को बताएँ। इमरजेंसी के बाद टेली मानस **14416** दिन-रात, मुफ़्त, कई भारतीय भाषाओं में बात सुनता है। || જાણી જોઈને લીધું હોય તો વ્યક્તિ સાથે રહો, ઠપકો આપ્યા વિના સાંભળો અને ડૉક્ટરને કહો. ઇમરજન્સી પછી ટેલી માનસ **14416** દિવસ-રાત, મફત, ઘણી ભારતીય ભાષાઓમાં વાત સાંભળે છે.
+. Keep cleaners, kerosene and medicines locked and high up, and **never in a cold-drink or water bottle**. || क्लीनर, मिट्टी का तेल और दवाइयाँ ऊँचाई पर ताले में रखें, **कोल्ड ड्रिंक या पानी की बोतल में कभी नहीं**। || ક્લીનર, કેરોસીન અને દવાઓ ઊંચે તાળામાં રાખો, **ઠંડા પીણાની કે પાણીની બોટલમાં ક્યારેય નહીં**.
+@more chemical-eye-injury-first-aid.html Chemical in the eye || आँख में केमिकल || આંખમાં કેમિકલ
+@src National Centre for Disease Control, poison centre numbers | https://ncdc.mohfw.gov.in/wp-content/uploads/2025/07/List-of-Poison-Information-Information-Centres.pdf
+@src NHS, poisoning | https://www.nhs.uk/conditions/poisoning/
+@src National Capital Poison Center, button battery guideline | https://www.poison.org/battery/guideline
+@src Indian Journal of Critical Care Medicine, kerosene poisoning in children, 2019 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6996713
+@src US Environmental Protection Agency, pesticide first aid | https://19january2021snapshot.epa.gov/pesticide-incidents/first-aid-case-pesticide-exposure_.html

@@ -178,3 +178,7 @@ body.theme-clinic .cr-reviewed{font-size:13.5px;color:#6b5547;margin:6px 0 22px;
 body.theme-clinic .cr-reviewed a{color:#A3430F;text-decoration:underline}
 body.theme-clinic .ftco-counter .block-18 .text .number-plus{color:#fff!important}
 @media (max-width:991.98px){body.theme-clinic .ftco_navbar .navbar-brand{margin-left:14px}body.theme-clinic .ftco_navbar .navbar-toggler{margin-right:14px}}
+
+/* Open menu stays above the boxes and language bars below it (28 Dec 2026) */
+body.theme-clinic.refresh .ftco-navbar-light:has(.show){z-index:1000}
+@media (min-width:992px){body.theme-clinic.refresh .navbar-nav .dropdown-menu{max-height:calc(100vh - 140px);overflow-y:auto}}

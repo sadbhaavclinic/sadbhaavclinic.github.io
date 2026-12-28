@@ -2,7 +2,7 @@ title: Thirteen
 sub: Proof, powers, persuasion and a head of your own
 lead: A teenager needs less teaching and more real talk. Do problems side by side, admit when you are stuck, and let them beat you.
 brain: Reasoning with ideas now works well in calm moments, and less well with friends watching. | Reward feels stronger than risk. Plan ahead for hot moments. | They build their identity and test yours. | Good study habits formed now will last.
-goals: Uses powers, roots and standard form | Simplifies and expands expressions | Understands linear graphs and speed graphs | Tells a proof from a list of examples | Argues with sources and names the weak side of own view | Keeps a study rhythm with spaced self-tests
+goals: Uses powers, roots and standard form | Simplifies and expands expressions | Understands linear graphs and speed graphs | Tells a proof from a list of examples | Argues with sources and names the weak side of own view | Keeps a study rhythm with spaced self-tests | Finishes a small coding project and explains it to someone else
 shelf: A book of maths puzzles | A text programming course | A quality newspaper | A musical instrument or sport | A basic budget sheet | Science videos chosen together
 projects: Test a popular health claim from the internet and write a one-page verdict | Build something that moves: a car, crane or robot arm of card | Volunteer for ten hours and write what you saw
 skip: Do not lecture. Ask one question and wait. | Do not use their secrets in front of others. | Do not solve every quarrel for them. Ask, "Do you want ideas, or do you want me to listen?"
@@ -17,6 +17,10 @@ A: Plan the week on Sunday: three goals, times and one free evening.
 q A sheet is 0.1 mm thick. How thick after 10 folds? = About 10 cm. 1,024 layers × 0.1 mm = 102 mm.
 q Prove that even + even is even. = 2a + 2b = 2(a + b), which is again two times a whole number.
 q About how long is a million seconds, and a billion seconds? = About 11.5 days, and about 32 years.
+R: Parity proofs: a chessboard loses two opposite corners. Can 31 dominoes cover the rest? Look at the colours.
+C: Lists inside lists: make a noughts and crosses board in Python and print it.
+q A chessboard loses two opposite corners. Can dominoes cover the other 62 squares? = No. Both lost corners have the same colour, and each domino covers one of each colour.
+q board is a list of 3 rows with 3 boxes each. Counting from 0, where is the middle box? = board[1][1]. Row 1, column 1.
 2 Expand and fold back
 M: (x + 3)(x + 2) as a rectangle.
 L: Square a number ending in 5 fast: 35 × 35 = 1,225. Why does it work?
@@ -27,6 +31,10 @@ A: Clean your digital footprint: search your own name with a parent.
 q Expand (x + 3)(x + 2). = x² + 5x + 6.
 q What is 65 × 65? = 4,225. 6 × 7 = 42, then write 25.
 q Why does a balloon fly when you let the air out? = It pushes the air back and the air pushes it forward.
+R: Mental squares: 48 × 52 is 50² − 2². Make ten more of this kind for each other.
+C: Write a function that checks a noughts and crosses board for a winner. How many lines must it test?
+q 48 × 52 in your head? = 2,496. (50 − 2)(50 + 2) = 2,500 − 4.
+q How many winning lines does noughts and crosses have? = 8. Three rows, three columns, two diagonals.
 3 Pythagoras
 M: Cut squares on the sides of a 3, 4, 5 triangle.
 L: A ladder 5 m long stands 3 m from a wall. How high does it reach?
@@ -37,6 +45,10 @@ A: Draw how a message travels from your phone to a friend.
 q A 5 m ladder stands with its foot 3 m from the wall. How high does it reach? = 4 m. 25 - 9 = 16.
 q You walk 1 km south, 1 km east, 1 km north, and are back where you began. Where could you be? = At the North Pole. There are also some spots near the South Pole.
 q A friend is loud and angry. What may be underneath? = Hurt, fear or shame. A calm "What happened?" helps more than advice.
+R: Ant on a box: what is the shortest way over the surface from corner to opposite corner? Unfold the box.
+C: Turtle or canvas: draw a tree that branches, using a function that calls itself.
+q An ant walks on a cube of side 1 from one corner to the opposite corner. How long is the shortest way? = About 2.24, the square root of 5. Unfold two faces into a 1 by 2 rectangle.
+q A tree function draws a branch, then calls itself twice for smaller branches. What must it have so that it ends? = A stop rule, such as "if the branch is shorter than 5, return".
 4 Speed graphs
 M: Draw the graph of your way to school. What does a flat line mean?
 L: A walks 4 km an hour. B starts an hour later at 6 km an hour. When does B catch up?
@@ -47,6 +59,10 @@ A: Use a formula in a sheet to forecast savings.
 q On a distance and time graph the line is flat. What does that mean? = You are standing still.
 q A walks at 4 km an hour. B leaves one hour later at 6 km an hour. After how long does B catch up? = After 2 hours of B's walking, 12 km from the start.
 q A test went badly. What helps on the next day? = Go through the mistakes, find the type, and plan two short practices.
+R: Read a graph story: a line goes up, flat, down to zero. Write two journeys that fit and one that cannot.
+C: Simulate motion: position = position + speed each tick. Add gravity and make a ball bounce.
+q In a game, each tick adds speed to y, and 1 to speed. Start with y 0 and speed 0, adding to y first. What is y after 4 ticks? = 6. y grows by 0, 1, 2, 3.
+q A distance-time graph is flat for ten minutes. What does the person do? = Stand still. The time goes on and the distance does not change.
 5 Chance and medicine
 M: Relative and absolute risk: from 2 in 1,000 to 1 in 1,000.
 L: 1 in 100 people is ill. The test is 90% right both ways. You test positive. Draw 1,000 people.
@@ -57,6 +73,10 @@ A: Judge a health website: who, why, when, sources.
 q "Cuts your risk by half!" It went from 2 in 1,000 to 1 in 1,000. How many people in 1,000 are helped? = One.
 q 1 in 100 is ill. The test is right 90% of the time for ill and for healthy people. In 1,000 people, how many positive tests come from healthy people? = 99 false ones against 9 true ones. Most positives are false here.
 q Someone in a friend's family has died. What can you say? = "I am so sorry. I am here." You do not need the right words.
+R: Base rates: a rare bird app is 95% right. One bird in 1,000 is rare. The app says "rare". How excited are you?
+C: Simulate a medical test on 10,000 people and count the true and false alarms.
+q In 1,000 people 10 are ill. A test finds 9 of them, and also wrongly flags 99 healthy ones. You are flagged. What is the chance that you are ill? = About 8%, which is 9 out of 108.
+q A program sets ill = random() < 0.01, where random gives a number from 0 to 1. How many ill people do you expect in 10,000? = About 100.
 6 Shape and similarity
 M: Find the height of a tree from its shadow.
 L: Double the side of a square: what happens to the area, and to a cube's volume?
@@ -67,6 +87,10 @@ A: Design a phone stand on paper, then in card.
 q A 1 m stick has a shadow of 2 m, and a tree has a shadow of 18 m. How tall is the tree? = 9 m.
 q Each side of a cube is doubled. How many times bigger is the volume? = 8 times. The surface is 4 times bigger.
 q Name one thing that was hard last year and is easier now. = Any true answer. Practice did that.
+R: Scaling: why can an ant carry many times its weight and an elephant cannot? Think of area and volume.
+C: Resize an image by code. What happens to the number of pixels when each side is three times as long?
+q A model is made 3 times as large in every direction. How much more paint and how much more clay do you need? = 9 times the paint and 27 times the clay.
+q A photo of 4 megapixels is doubled in width and height. How many megapixels? = 16. Two times two gives four times as many.
 7 Arguments under the microscope
 M: Average of averages is not always the average. Test with two classes.
 L: Name five errors: attack the person, false choice, slippery slope, straw man, after so because.
@@ -77,6 +101,10 @@ A: Ask an AI tool to argue against you. Which point was good? Verify it.
 q Class A has 10 pupils with mean 60, class B has 30 pupils with mean 80. What is the mean of all? = 75, not 70. 600 + 2,400 = 3,000 over 40.
 q "Either you agree with me or you hate our school." What error is this? = A false choice. There are more than two positions.
 q "I washed my car and then it rained." Did washing cause the rain? = No. After does not mean because.
+R: Turn five everyday arguments into "if, then" steps. Mark the step that nobody has proved.
+C: Read other people's code for ten minutes. Write one line about what each part does.
+q "If you study, you pass. Tom passed. So Tom studied." Is the argument valid? = No. He may have passed for another reason. The rule does not run backwards.
+q What makes a good variable name: x1, thing or price_total? = price_total. The next reader understands it at once, and that reader may be you.
 8 Code that thinks
 M: Remainders: what day is it in 100 days?
 L: Guess a number from 1 to 100 with yes or no questions. How many are enough?
@@ -87,6 +115,10 @@ A: Write a guessing game in real code, or on paper step by step.
 q Today is Monday. What day is it in 100 days? = Wednesday. 98 days are 14 weeks, then two more.
 q How many yes or no questions are always enough for a number from 1 to 100? = 7. Halving: 2 to the power 7 is 128.
 q How many different values can 8 bits show? = 256.
+R: Which grows faster: 100 more each day, or doubling from 1? Guess the day when doubling is ahead.
+C: Big O by counting: count the steps of one loop and of two nested loops for 10, 100, 1,000 items.
+q A program compares every name with every other in a list. The list gets 10 times as long. How much more work is it? = About 100 times as much.
+q Halving a list of 1,000,000 sorted names needs about how many looks? = About 20, because 2 to the power 20 is about a million.
 9 Earth in numbers
 M: Read a climate chart: slope, wiggle, trend.
 L: Common field: each farmer adds one more cow. What happens, and which rules help?
@@ -97,6 +129,10 @@ A: Compare the energy of a bus, a car and a bicycle per person.
 q A chart wiggles up and down each year but climbs over 50 years. What is the trend? = Upwards. Single years can mislead.
 q Each farmer gains by adding a cow to the shared field. Why can all lose in the end? = The grass runs out. Shared things need shared rules.
 q The news makes you anxious. What helps? = Limit the time, do one useful thing, and talk with someone.
+R: Game of the commons: play ten rounds with counters. Which rule stops the pot from running empty?
+C: Model fish in a lake: fish grow by 20% a year, and you catch a fixed number. When does it crash?
+q A lake has 100 fish. They grow by 20% each year, then 20 are caught. What happens? = It stays at 100. Catch 25 and the number falls faster each year.
+q Your model says there are minus 40 fish. What do you change? = Add a limit at 0, and ask which rule let it go wrong.
 10 Money and markets
 M: Unit price, tax, discount: do the order of discount and tax matter?
 L: Would you rather have 1,000 now or 1,100 in a year? What else would you ask?
@@ -107,6 +143,10 @@ A: Make a budget for a trip of three friends and split it fairly.
 q 10% off, then 18% tax, or 18% tax, then 10% off. Which costs less? = The same. Multiplication can change its order: 0.9 × 1.18 = 1.18 × 0.9.
 q A friend often borrows money and forgets. What can you say? = "I like you, and I do not want money between us, so I will not lend any more."
 q "Only 3 left in stock!" What is this message for? = To hurry you. Wait a day and see if you still want it.
+R: Auction game: each bids in secret for a jar of coins. Why does the winner often pay too much?
+C: Write a budget splitter: who owes whom after a trip, with the fewest payments.
+q Ana paid 60 and Ben paid 30 for a shared trip. Cy paid nothing. Who pays what so that all pay the same? = Each owes 30. Cy pays Ana 30, and Ben is even.
+q Ten people guess what is in a jar, and the highest bid wins. Why is the winner in danger? = The highest guess is often too high. This is called the winner's curse.
 11 Memory and mastery
 M: Mix old and new problems instead of doing one kind.
 L: Build a memory palace for ten items.
@@ -117,6 +157,10 @@ A: Make 20 question cards and revise them after 1, 3, 7 and 21 days.
 q You study a topic for 60 minutes. Is one hour today better, or 20 minutes on three days? = Three days. Gaps make memory stronger.
 q Simplify 3(2x - 1) - 2(x - 4). = 4x + 5.
 q Your friend learns by copying notes in colours. What would you suggest instead? = Close the notes and write what you remember, then check.
+R: Learn a shuffled deck of 13 cards with a memory palace. Time yourself today and after a week.
+C: Build a flash-card program that asks again after 1, 3 and 7 days.
+q A card is right today in box 1. The boxes come back after 1, 3 and 7 days. Right answers move it one box up. When do you see it if you are right each time? = Tomorrow, then 3 days later, then 7 days after that, by the usual rule.
+q Why is testing yourself better than reading the page again? = Bringing it back from memory makes it stronger, and it shows what you do not know.
 12 My position
 M: Write a proof you like and present it.
 L: Solve a puzzle nobody at home has solved, with a time limit of a week.
@@ -127,3 +171,7 @@ A: Update your family AI and screen agreement. You write the first draft.
 q Is the sum of any three numbers in a row always a multiple of 3? Why? = Yes. (n - 1) + n + (n + 1) = 3n.
 q "This statement is false." Is it true or false? = Neither works. If true it is false, and if false it is true. It is a paradox.
 q What would change your mind about something you believe strongly? = If the answer is "nothing", it is worth asking why.
+R: Find a famous puzzle with a wrong answer that most people give. Explain why the wrong one feels right.
+C: Finish one project and write a short page: what it does, how to run it, what is still missing.
+q A lily pad patch doubles each day and fills the pond on day 48. When is the pond a quarter full? = Day 46. Half on day 47, a quarter one day before.
+q A friend says "It does not work." What three things do you ask? = What did you do, what did you expect, and what happened instead?

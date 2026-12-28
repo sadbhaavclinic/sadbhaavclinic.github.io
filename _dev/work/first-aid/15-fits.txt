@@ -1,0 +1,30 @@
+@slug first-aid-fits-seizure-epilepsy
+@icon fa-person-falling-burst
+@group 4
+@title Fits (Seizure, Epilepsy) First Aid: What to Do, What Not to
+@desc How to keep someone safe during a fit: time it, protect the head, put nothing in the mouth, and turn on one side after. In three languages.
+@name Fits, seizure || दौरा, मिर्गी || ખેંચ, વાઈ
+@sub Protect the head, time it, nothing in the mouth || सिर बचाएँ, समय देखें, मुँह में कुछ नहीं || માથું બચાવો, સમય જુઓ, મોંમાં કંઈ નહીં
+@say Body stiff and shaking, epilepsy, fever fit || शरीर अकड़े और काँपे, मिर्गी, बुखार का दौरा || શરીર અકડાય અને ધ્રૂજે, વાઈ, તાવની ખેંચ
+C The fit lasts **more than 5 minutes**, or another starts before the person wakes || दौरा **5 मिनट से ज़्यादा** चले, या होश आने से पहले दूसरा शुरू हो || ખેંચ **5 મિનિટથી વધુ** ચાલે, અથવા ભાન આવે તે પહેલાં બીજી શરૂ થાય
+C It is the **first fit** of their life || जीवन का **पहला दौरा** हो || જીવનની **પહેલી ખેંચ** હોય
+C The person is **pregnant, has diabetes, is injured**, or it happened in water || व्यक्ति **गर्भवती हो, डायबिटीज़ हो, चोट लगी हो**, या पानी में दौरा पड़ा हो || વ્યક્તિ **ગર્ભવતી હોય, ડાયાબિટીસ હોય, ઈજા થઈ હોય**, અથવા પાણીમાં ખેંચ આવી હોય
+C They do **not wake or breathe well** after it stops || दौरा रुकने के बाद **होश न आए या साँस ठीक न हो** || ખેંચ અટક્યા પછી **ભાન ન આવે કે શ્વાસ બરાબર ન હોય**
+# During the fit || दौरे के समय || ખેંચ વખતે
+1 **Look at the clock.** Most fits stop by themselves in 1 to 3 minutes. || **घड़ी देखें।** ज़्यादातर दौरे 1 से 3 मिनट में अपने आप रुक जाते हैं। || **ઘડિયાળ જુઓ.** મોટા ભાગની ખેંચ 1 થી 3 મિનિટમાં જાતે અટકે છે.
+T 5 | At zero, call 112 || शून्य पर 112 पर कॉल करें || શૂન્ય થાય ત્યારે 112 પર ફોન કરો
+1 Move hard and sharp things away. Put something **soft under the head**. Loosen the collar and take off spectacles. || सख़्त और नुकीली चीज़ें हटाएँ। **सिर के नीचे कुछ नरम** रखें। कॉलर ढीला करें और चश्मा उतारें। || કઠણ અને અણીદાર વસ્તુઓ ખસેડો. **માથા નીચે કંઈક નરમ** મૂકો. કૉલર ઢીલો કરો અને ચશ્માં કાઢો.
+1 Move the person only if they are in danger, such as near fire, water, traffic or stairs. || आग, पानी, सड़क या सीढ़ी जैसा ख़तरा हो तभी व्यक्ति को हटाएँ। || આગ, પાણી, રસ્તો કે દાદર જેવું જોખમ હોય તો જ વ્યક્તિને ખસેડો.
+# When the shaking stops || जब झटके रुकें || જ્યારે આંચકા અટકે
+1 Turn them **on one side** with the mouth towards the floor. Check that they are breathing. || **करवट** दिलाएँ, मुँह ज़मीन की ओर। देखें कि साँस चल रही है। || **પડખે** ફેરવો, મોં જમીન તરફ. જુઓ કે શ્વાસ ચાલે છે.
+P side | On one side until fully awake || पूरा होश आने तक करवट || પૂરું ભાન આવે ત્યાં સુધી પડખે
+1 Stay and speak calmly. They may be sleepy or confused for some time. Give food or drink only when fully awake. || साथ रहें और शांति से बोलें। कुछ देर सुस्ती या भ्रम रह सकता है। पूरा होश आने पर ही कुछ खिलाएँ-पिलाएँ। || સાથે રહો અને શાંતિથી બોલો. થોડો સમય ઘેન કે મૂંઝવણ રહી શકે. પૂરું ભાન આવે પછી જ ખાવા-પીવા આપો.
+# Child with fever and a fit || बुखार में बच्चे को दौरा || તાવમાં બાળકને ખેંચ
+1 Do the same. A fever fit looks frightening but usually leaves no harm. Show the child to a doctor **the same day**. Call 112 if it is the first one, lasts over 5 minutes, comes twice in a day, shakes one side only, or the child stays very drowsy. || यही करें। बुखार का दौरा डरावना लगता है पर आमतौर पर नुकसान नहीं छोड़ता। **उसी दिन** डॉक्टर को दिखाएँ। पहला दौरा हो, 5 मिनट से ज़्यादा चले, दिन में दो बार आए, एक ही तरफ़ झटके हों, या बच्चा बहुत सुस्त रहे तो 112 पर कॉल करें। || આ જ કરો. તાવની ખેંચ ડરામણી લાગે છે પણ સામાન્ય રીતે નુકસાન છોડતી નથી. **એ જ દિવસે** ડૉક્ટરને બતાવો. પહેલી વાર હોય, 5 મિનિટથી વધુ ચાલે, દિવસમાં બે વાર આવે, એક જ બાજુ આંચકા હોય, અથવા બાળક ખૂબ ઘેનમાં રહે તો 112 પર ફોન કરો.
+X **Nothing in the mouth:** no spoon, finger, cloth or water. They will not swallow the tongue. || **मुँह में कुछ न डालें:** चम्मच, उँगली, कपड़ा या पानी नहीं। जीभ निगली नहीं जाती। || **મોંમાં કંઈ ન નાખો:** ચમચી, આંગળી, કપડું કે પાણી નહીં. જીભ ગળી જવાતી નથી.
+X Do not hold the person down or try to stop the shaking. || व्यक्ति को दबाकर न पकड़ें, झटके रोकने की कोशिश न करें। || વ્યક્તિને દબાવીને ન પકડો, આંચકા રોકવાનો પ્રયત્ન ન કરો.
+X No onion, shoe or iron keys. They do not stop a fit. || प्याज़, जूता या लोहे की चाबी नहीं। इनसे दौरा नहीं रुकता। || ડુંગળી, જોડો કે લોખંડની ચાવી નહીં. તેનાથી ખેંચ અટકતી નથી.
+. Epilepsy is a medical condition, not possession and not catching. With daily medicine most people live a normal life. Do not stop the tablets suddenly. || मिर्गी एक बीमारी है, भूत-प्रेत नहीं, और छूने से नहीं फैलती। रोज़ दवा से ज़्यादातर लोग सामान्य जीवन जीते हैं। गोलियाँ अचानक बंद न करें। || વાઈ એક બીમારી છે, વળગાડ નથી, અને અડવાથી ફેલાતી નથી. રોજ દવાથી મોટા ભાગના લોકો સામાન્ય જીવન જીવે છે. ગોળીઓ અચાનક બંધ ન કરો.
+. A short video of the fit helps the doctor, if a second person is free to take it. || दूसरा व्यक्ति ख़ाली हो तो दौरे का छोटा वीडियो डॉक्टर के काम आता है। || બીજી વ્યક્તિ હાજર હોય તો ખેંચનો ટૂંકો વીડિયો ડૉક્ટરને કામ લાગે છે.
+@src NHS, what to do if someone has a seizure | https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit
+@src NHS, febrile seizures | https://www.nhs.uk/conditions/febrile-seizures/

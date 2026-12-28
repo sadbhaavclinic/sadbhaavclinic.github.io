@@ -1,0 +1,75 @@
+@slug sanskrit-letters-devanagari
+@title Devanagari Letters for Sanskrit: Vowels, Consonants, Signs
+@desc Learn the Devanagari letters used for Sanskrit: vowels, consonants, vowel signs and the two breath marks, with tracing practice. In English, Hindi and Gujarati.
+@name The letters || वर्णमाला || વર્ણમાળા
+@sub Read Devanagari, even from zero || देवनागरी, शून्य से || દેવનાગરી, શૂન્યથી
+@glyph अ आ इ ई
+@lead Sanskrit is written exactly as it is spoken, so once you know the letters you can read any word aloud. If you already read Hindi or Marathi, look only at the notes and go to Lesson 1. || संस्कृत जैसी बोली जाती है वैसी ही लिखी जाती है। आप हिंदी पढ़ लेते हैं तो अक्षर जानते ही हैं; केवल सूचनाएँ देखिए और पाठ 1 पर जाइए। || સંસ્કૃત જેવું બોલાય છે તેવું જ લખાય છે. તમે હિન્દી વાંચી શકતા હો તો અક્ષર જાણો જ છો; ફક્ત નોંધ જુઓ અને પાઠ 1 પર જાઓ. ગુજરાતી અક્ષર આવડે છે તો દેવનાગરી બહુ નજીક છે: ઉપર એક લીટી ઉમેરો.
+# how | How the script works || लिपि कैसे चलती है || લિપિ કેવી રીતે ચાલે છે
+. You write from left to right. The letters hang from a line on top. || बाएँ से दाएँ लिखते हैं। अक्षर ऊपर की रेखा (शिरोरेखा) से लटकते हैं। || ડાબેથી જમણે લખાય છે. અક્ષરો ઉપરની લીટી (શિરોરેખા) થી લટકે છે.
+. Every consonant already carries a short "a". So [[क]] is "ka", not "k". || हर व्यंजन में "अ" पहले से है। इसलिए [[क]] = क् + अ। || દરેક વ્યંજનમાં "અ" પહેલેથી છે. એટલે [[क]] = ક્ + અ.
+. A small stroke below takes that "a" away: [[क्]] is just "k". The stroke is called [[हलन्तः]] or virama. || नीचे की छोटी तिरछी रेखा (हलन्त) वह "अ" हटा देती है: [[क्]]। || નીચેની નાની ત્રાંસી લીટી (હલંત, ખોડો) તે "અ" કાઢી નાખે છે: [[क्]].
+. To use another vowel, you add its sign: [[कि]] is "ki", [[कु]] is "ku". || दूसरा स्वर चाहिए तो उसकी मात्रा लगाइए: [[कि]], [[कु]]। || બીજો સ્વર જોઈએ તો તેની માત્રા લગાવો: [[कि]], [[कु]].
+# vowels | The vowels || स्वर || સ્વર
+= Learn them in pairs, short then long. A long vowel lasts two beats. || जोड़ी में सीखिए, पहले ह्रस्व फिर दीर्घ। दीर्घ स्वर दो मात्रा का होता है। || જોડીમાં શીખો, પહેલાં હ્રસ્વ પછી દીર્ઘ. દીર્ઘ સ્વર બે માત્રાનો હોય છે.
+TH Letter || वर्ण || અક્ષર :: With क || क के साथ || क સાથે :: Say it like || उच्चारण || ઉચ્ચાર
+TR s:अ :: s:क :: u in "but" || अ, जैसे अमर || અ, જેમ કે અમર
+TR s:आ :: s:का :: a in "father" || आ, जैसे आम || આ, જેમ કે આંબો
+TR s:इ :: s:कि :: i in "bit" || इ, जैसे इधर || ઇ, જેમ કે ઇનામ
+TR s:ई :: s:की :: ee in "feet" || ई, जैसे ईश्वर || ઈ, જેમ કે ઈશ્વર
+TR s:उ :: s:कु :: u in "put" || उ, जैसे उधर || ઉ, જેમ કે ઉપર
+TR s:ऊ :: s:कू :: oo in "moon" || ऊ, जैसे ऊन || ઊ, જેમ કે ઊન
+TR s:ऋ :: s:कृ :: a short rolled "r" that is itself a vowel || जीभ की नोक ऊपर, स्वर की तरह || જીભની ટોચ ઉપર, સ્વરની જેમ
+TR s:ॠ :: s:कॄ :: the same, held longer; rare || वही, लंबा; कम मिलता है || એ જ, લાંબો; ઓછો મળે છે
+TR s:ऌ :: s:कॢ :: a short "l" as a vowel; very rare || "ल" जैसा स्वर; बहुत कम || "લ" જેવો સ્વર; બહુ ઓછો
+TR s:ए :: s:के :: a in "gate", always long || ए, हमेशा दीर्घ || એ, હંમેશાં દીર્ઘ
+TR s:ऐ :: s:कै :: "ai", like "eye" said lightly || अ + इ मिलाकर, "ऐनक" वाला ऐ नहीं || અ + ઇ ભેગા, જેમ કે ઐક્ય
+TR s:ओ :: s:को :: o in "go", always long || ओ, हमेशा दीर्घ || ઓ, હંમેશાં દીર્ઘ
+TR s:औ :: s:कौ :: "au", like ow in "cow" || अ + उ मिलाकर, "औरत" वाला औ नहीं || અ + ઉ ભેગા, જેમ કે ઔષધ
+> Look closely at [[कि]] and [[की]]. The short i sign stands before the letter, but you say it after the letter. || [[कि]] और [[की]] ध्यान से देखिए। छोटी इ की मात्रा अक्षर से पहले लिखी जाती है, पर बोली बाद में जाती है। || [[कि]] અને [[की]] ધ્યાનથી જુઓ. હ્રસ્વ ઇ ની માત્રા અક્ષરની પહેલાં લખાય છે, પણ બોલાય છે પછી.
+# marks | Two breath marks || दो चिह्न || બે ચિહ્ન
+TH Mark || चिह्न || ચિહ્ન :: Example || उदाहरण || ઉદાહરણ :: What it does || क्या करता है || શું કરે છે
+TR s:अं :: s:अहं :: Anusvara: a nasal sound that suits the next letter || अनुस्वार: आगे के वर्ण के अनुसार नासिक्य ध्वनि || અનુસ્વાર: આગળના વર્ણ પ્રમાણે નાકનો અવાજ
+TR s:अः :: s:रामः :: Visarga: a soft breath that echoes the vowel, "rāmaha" || विसर्ग: स्वर की प्रतिध्वनि वाली हल्की साँस, "रामह" || વિસર્ગ: સ્વરના પડઘા જેવો હળવો શ્વાસ, "રામહ"
+# consonants | The consonants || व्यंजन || વ્યંજન
+= Say each row aloud. The first row is made at the throat, and each row moves forward until the lips. In columns 2 and 4 a puff of air follows the letter. || हर पंक्ति ज़ोर से बोलिए। पहली पंक्ति कंठ से, और हर अगली पंक्ति आगे बढ़ते हुए होंठों तक। दूसरे और चौथे खाने में हवा का झोंका है। || દરેક હરોળ મોટેથી બોલો. પહેલી હરોળ ગળામાંથી, અને દરેક આગળની હરોળ હોઠ તરફ જાય છે. બીજા અને ચોથા ખાનામાં હવાનો ધક્કો છે.
+TH Place || स्थान || સ્થાન :: 1 :: 2 :: 3 :: 4 :: 5
+TR throat || कंठ || કંઠ :: s:क :: s:ख :: s:ग :: s:घ :: s:ङ
+TR palate || तालु || તાળવું :: s:च :: s:छ :: s:ज :: s:झ :: s:ञ
+TR tongue curled up || मूर्धा || મૂર્ધા :: s:ट :: s:ठ :: s:ड :: s:ढ :: s:ण
+TR teeth || दाँत || દાંત :: s:त :: s:थ :: s:द :: s:ध :: s:न
+TR lips || होंठ || હોઠ :: s:प :: s:फ :: s:ब :: s:भ :: s:म
+= Eight more stand outside the rows. || आठ वर्ण इन पंक्तियों से बाहर हैं। || આઠ વર્ણ આ હરોળની બહાર છે.
+TH Letter || वर्ण || અક્ષર :: Say it like || उच्चारण || ઉચ્ચાર
+TR s:य :: y in "yes" || य || ય
+TR s:र :: a tapped r || र || ર
+TR s:ल :: l in "love" || ल || લ
+TR s:व :: between v and w || व || વ
+TR s:श :: sh in "ship" || श, जीभ तालु के पास || શ, જીભ તાળવા પાસે
+TR s:ष :: sh with the tongue curled up || ष, जीभ मुड़ी हुई || ષ, જીભ વળેલી
+TR s:स :: s in "sun" || स, जीभ दाँतों के पास || સ, જીભ દાંત પાસે
+TR s:ह :: h in "home" || ह || હ
+> [[फ]] is "p" with a puff of air, never the "f" of "fan". [[थ]] is "t" with a puff, never the "th" of "this". || [[फ]] में दोनों होंठ मिलते हैं; यह अंग्रेज़ी का "f" नहीं है। || [[फ]] માં બંને હોઠ ભેગા થાય છે; આ અંગ્રેજીનો "f" નથી.
+# read | Read your first words || पहले शब्द पढ़िए || પહેલા શબ્દો વાંચો
+S जलम् :: water || पानी || પાણી
+S फलम् :: fruit || फल || ફળ
+S गजः :: elephant || हाथी || હાથી
+S सीता :: Sita || सीता || સીતા
+S गुरुः :: teacher || गुरु || ગુરુ
+S नदी :: river || नदी || નદી
+S कविः :: poet || कवि || કવિ
+S भोजनम् :: food || भोजन || ભોજન
+> Notice [[रु]]: the letter र takes its u signs at the side, [[रु]] and [[रू]], not below. || [[रु]] पर ध्यान दीजिए: र में उ और ऊ की मात्रा बीच में लगती है, [[रु]] और [[रू]]। || [[रु]] પર ધ્યાન આપો: र માં ઉ અને ઊ ની માત્રા વચ્ચે લાગે છે, [[रु]] અને [[रू]].
+# practice | Your turn || अब आपकी बारी || હવે તમારો વારો
+QC Which one is "ki" with a short i? || ह्रस्व इ वाला "कि" कौन-सा है? || હ્રસ્વ ઇ વાળો "કિ" કયો છે? :: कि|की|के :: The short sign stands on the left. || ह्रस्व मात्रा बाईं ओर होती है। || હ્રસ્વ માત્રા ડાબી બાજુ હોય છે.
+QC Which one has no vowel in it? || किसमें स्वर नहीं है? || કયામાં સ્વર નથી? :: म्|म|मा :: The stroke below removes the "a". || नीचे का हलन्त "अ" हटा देता है। || નીચેનો હલંત "અ" કાઢી નાખે છે.
+QC Which letter is made at the teeth? || दाँतों से बोला जाने वाला वर्ण? || દાંતથી બોલાતો વર્ણ? :: त|ट|क :: The त row is made at the teeth, the ट row with the tongue curled up. || त वर्ग दाँतों से, ट वर्ग मुड़ी जीभ से। || ત વર્ગ દાંતથી, ટ વર્ગ વળેલી જીભથી.
+QB Put it together: jalam || जोड़िए: जलम् || જોડો: જલમ્ :: ज|ल|म् :: म|न् :: fixed
+QT Write the word for "elephant" || "हाथी" के लिए संस्कृत शब्द लिखिए || "હાથી" માટે સંસ્કૃત શબ્દ લખો :: गजः
+QT Write the word for "river" || "नदी" संस्कृत में लिखिए || "નદી" સંસ્કૃતમાં લખો :: नदी
+# write | Trace the letters || अक्षर पर लिखिए || અક્ષર પર લખો
+= Draw the letter first and the top line last. || पहले अक्षर बनाइए, शिरोरेखा सबसे अंत में। || પહેલાં અક્ષર દોરો, શિરોરેખા સૌથી છેલ્લે.
+L अ|आ|इ|ई|उ|ऊ|ऋ|ए|ऐ|ओ|औ|क|ख|ग|घ|ङ|च|छ|ज|झ|ञ|ट|ठ|ड|ढ|ण|त|थ|द|ध|न|प|फ|ब|भ|म|य|र|ल|व|श|ष|स|ह
+# check | Before you go on || आगे बढ़ने से पहले || આગળ વધતાં પહેલાં
+C I can read the eight words above without help. || मैं ऊपर के आठों शब्द बिना मदद पढ़ सकता / सकती हूँ। || હું ઉપરના આઠ શબ્દ મદદ વિના વાંચી શકું છું.
+C I can say the five rows of consonants. || मैं व्यंजनों की पाँचों पंक्तियाँ बोल सकता / सकती हूँ। || હું વ્યંજનોની પાંચ હરોળ બોલી શકું છું.

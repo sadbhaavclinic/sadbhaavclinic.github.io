@@ -1,0 +1,194 @@
+@slug sanatan-janmashtami
+@parent sanatan-festivals-vrats#janmashtami
+@title Janmashtami: Born in Prison at Midnight
+@desc The locks that opened, the river that parted, dahi handi and Dwarka: the story of Krishna's birth, how it is kept, and its meaning.
+@name Janmashtami || जन्माष्टमी || જન્માષ્ટમી
+@sub The light came when it was darkest || प्रकाश तब आया जब सबसे अँधेरा था || પ્રકાશ ત્યારે આવ્યો જ્યારે સૌથી અંધારું હતું
+@lead God could have chosen a palace, a clear morning and a band. He chose a prison, midnight and rain. Anyone who has had a bad night should remember this birthday. || भगवान महल, निर्मल प्रभात और बाजे चुन सकते थे। उन्होंने कारागार, आधी रात और वर्षा चुनी। जिसकी रात बुरी गई हो, वह इस जन्मदिन को याद रखे। || ભગવાન મહેલ, નિર્મળ સવાર અને વાજાં પસંદ કરી શકત. તેમણે કારાગાર, મધરાત અને વરસાદ પસંદ કર્યાં. જેની રાત ખરાબ ગઈ હોય, તે આ જન્મદિવસ યાદ રાખે.
+@fact When || कब || ક્યારે :: Shravana dark eighth (August or September) || श्रावण कृष्ण अष्टमी (अगस्त या सितंबर) || શ્રાવણ વદ આઠમ (ઓગસ્ટ કે સપ્ટેમ્બર)
+@fact In the north || उत्तर में || ઉત્તરમાં :: The same day is called Bhadrapada || वही दिन भाद्रपद का कहलाता है || એ જ દિવસ ભાદરવાનો કહેવાય છે
+@fact Hour || समय || સમય :: Midnight, Rohini star || मध्यरात्रि, रोहिणी नक्षत्र || મધરાત, રોહિણી નક્ષત્ર
+@fact In Gujarat || गुजरात में || ગુજરાતમાં :: Randhan Chhath, Shitala Satam, Atham, Nom || रांधण छठ, शीतला सातम, आठम, नोम || રાંધણ છઠ, શીતળા સાતમ, આઠમ, નોમ
+# The night || वह रात || એ રાત
+= A voice had told King Kamsa that his sister Devaki's eighth child would kill him. He put her and Vasudeva in chains and killed six babies. The seventh, Balarama, was carried away safely. At the eighth the guards fell asleep, the chains dropped and the doors opened by themselves. Vasudeva put the baby in a basket on his head and walked into the storm. || आकाशवाणी ने राजा कंस से कहा था कि बहन देवकी की आठवीं संतान उसे मारेगी। उसने देवकी और वसुदेव को बेड़ियों में डाला और छह शिशु मार डाले। सातवें, बलराम, सुरक्षित पहुँचा दिए गए। आठवें पर पहरेदार सो गए, बेड़ियाँ गिरीं और द्वार स्वयं खुल गए। वसुदेव ने शिशु को टोकरी में सिर पर रखा और तूफ़ान में चल पड़े। || આકાશવાણીએ રાજા કંસને કહ્યું હતું કે બહેન દેવકીનું આઠમું સંતાન તેને મારશે. તેણે દેવકી અને વસુદેવને સાંકળે બાંધ્યાં અને છ શિશુ મારી નાખ્યાં. સાતમા, બલરામ, સલામત પહોંચાડાયા. આઠમે પહેરેદારો ઊંઘી ગયા, સાંકળો પડી અને દરવાજા જાતે ખૂલી ગયા. વસુદેવે શિશુને ટોપલીમાં માથે મૂક્યું અને વાવાઝોડામાં ચાલી નીકળ્યા.
+= The Yamuna rose to his chin, touched the little foot, and sank. The serpent Shesha held his hoods over them like an umbrella. In Gokul Yashoda slept beside a newborn girl. He changed the babies and walked back, and the doors closed behind him. Think of him at that moment: he has saved the world, and his arms are empty. || यमुना ठोड़ी तक चढ़ी, नन्हे चरण को छुआ, और उतर गई। शेषनाग ने छत्र की तरह फण फैलाए। गोकुल में यशोदा नवजात कन्या के पास सो रही थीं। उन्होंने शिशु बदले और लौट आए, और द्वार पीछे बंद हो गए। उस क्षण उन्हें सोचें: जगत बचा लिया, और हाथ खाली हैं। || યમુના હડપચી સુધી ચડી, નાના ચરણને સ્પર્શી, અને ઊતરી ગઈ. શેષનાગે છત્રની જેમ ફેણ ફેલાવી. ગોકુળમાં યશોદા નવજાત કન્યા પાસે ઊંઘતાં હતાં. તેમણે શિશુ બદલ્યાં અને પાછા આવ્યા, અને દરવાજા પાછળ બંધ થઈ ગયા. એ ક્ષણે તેમને વિચારો: જગત બચાવી લીધું, અને હાથ ખાલી છે.
+% यदा यदा हि धर्मस्य ग्लानिर्भवति भारत । अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ॥ (गीता 4.7)
+: Whenever dharma grows weak and adharma rises, I bring myself forth. || जब-जब धर्म की हानि और अधर्म की वृद्धि होती है, तब मैं स्वयं को प्रकट करता हूँ। || જ્યારે જ્યારે ધર્મની હાનિ અને અધર્મની વૃદ્ધિ થાય છે, ત્યારે હું પોતાને પ્રગટ કરું છું.
+# Four days in a Gujarati home || गुजराती घर के चार दिन || ગુજરાતી ઘરના ચાર દિવસ
+. Randhan Chhath: cook everything for tomorrow. || रांधण छठ: कल का सब भोजन बनाएँ। || રાંધણ છઠ: કાલનું બધું ભોજન રાંધો.
+. Shitala Satam: the stove rests, food is eaten cold, and mothers pray for healthy children. || शीतला सातम: चूल्हा विश्राम करता है, भोजन ठंडा, और माताएँ बच्चों के स्वास्थ्य की प्रार्थना करती हैं। || શીતળા સાતમ: ચૂલો આરામ કરે છે, ભોજન ઠંડું, અને માતાઓ બાળકોના સ્વાસ્થ્યની પ્રાર્થના કરે છે.
+. Atham: fast, bhajans, and at twelve the cradle, with makhan-mishri and panjiri. || आठम: उपवास, भजन, और बारह बजे पालना, माखन-मिश्री और पंजीरी के साथ। || આઠમ: ઉપવાસ, ભજન, અને બાર વાગ્યે પારણું, માખણ-મિસરી અને પંજરી સાથે.
+. Nom: "Nand gher anand bhayo", and matki is broken. || नोम: "नंद घेर आनंद भयो", और मटकी फोड़ी जाती है। || નોમ: "નંદ ઘેર આનંદ ભયો", અને મટકી ફોડાય છે.
+> At Dwarka, Dakor and Shamlaji people stand all night for one glimpse. If you go with children or elders, fix a meeting place. And a human pyramid is for trained adults with nets and helmets, never for small children. || द्वारका, डाकोर और शामलाजी में लोग एक झलक के लिए रात भर खड़े रहते हैं। बच्चों या वृद्धों के साथ जाएँ तो मिलने का स्थान तय करें। मानव-पिरामिड जाल और हेलमेट सहित प्रशिक्षित वयस्कों के लिए है, छोटे बच्चों के लिए कभी नहीं। || દ્વારકા, ડાકોર અને શામળાજીમાં લોકો એક ઝલક માટે રાતભર ઊભા રહે છે. બાળકો કે વૃદ્ધો સાથે જાઓ તો મળવાની જગ્યા નક્કી કરો. માનવ-પિરામિડ જાળ અને હેલ્મેટ સાથે તાલીમ પામેલા પુખ્તો માટે છે, નાનાં બાળકો માટે કદી નહીં.
+#home
+. Ask the children: who is the bravest in this story? Many say Krishna. Wait for the one who says Vasudeva, Devaki or Yashoda. || बच्चों से पूछें: इस कथा में सबसे वीर कौन? अनेक कृष्ण कहेंगे। उसकी प्रतीक्षा करें जो वसुदेव, देवकी या यशोदा कहे। || બાળકોને પૂછો: આ કથામાં સૌથી વીર કોણ? ઘણાં કૃષ્ણ કહેશે. તેની રાહ જુઓ જે વસુદેવ, દેવકી કે યશોદા કહે.
+#life
+. In a dark hour, look for one lock that has quietly opened. || अँधेरी घड़ी में वह एक ताला खोजें जो चुपचाप खुल गया है। || અંધારી ઘડીમાં એ એક તાળું શોધો જે ચૂપચાપ ખૂલી ગયું છે.
+@link sanatan-bhagavat-skandha-10
+@link sanatan-krishna
+@src Wikipedia: Krishna Janmashtami | https://en.wikipedia.org/wiki/Krishna_Janmashtami
+@slug sanatan-ganesh-chaturthi
+@parent sanatan-festivals-vrats#ganesh-chaturthi
+@title Ganesh Chaturthi: The Guest of Clay
+@desc Why Ganesha comes home for ten days and then dissolves in water, the moon story, how Tilak made it public, and an eco-friendly way.
+@name Ganesh Chaturthi || गणेश चतुर्थी || ગણેશ ચતુર્થી
+@sub Welcome him, love him, let him go || स्वागत करो, प्रेम करो, जाने दो || આવકારો, ચાહો, જવા દો
+@lead We bring a little earth from the river bank, shape it into God, feed him, sing to him, quarrel over who holds the aarti plate, and after some days put him back in the water with tears in our eyes. The whole of life is in that. || नदी किनारे की थोड़ी मिट्टी लाते हैं, उसे भगवान का रूप देते हैं, भोग लगाते, गाते, आरती की थाली के लिए झगड़ते हैं, और कुछ दिन बाद भीगी आँखों से जल में लौटा देते हैं। पूरा जीवन इसमें है। || નદીકાંઠાની થોડી માટી લાવીએ છીએ, તેને ભગવાનનું રૂપ આપીએ છીએ, ભોગ ધરીએ, ગાઈએ, આરતીની થાળી માટે ઝઘડીએ છીએ, અને થોડા દિવસ પછી ભીની આંખે જળમાં પાછા આપીએ છીએ. આખું જીવન આમાં છે.
+@fact When || कब || ક્યારે :: Bhadrapada bright fourth (August or September) || भाद्रपद शुक्ल चतुर्थी (अगस्त या सितंबर) || ભાદરવા સુદ ચોથ (ઓગસ્ટ કે સપ્ટેમ્બર)
+@fact How long || कितने दिन || કેટલા દિવસ :: One and a half, 3, 5, 7 or 10 days || डेढ़, 3, 5, 7 या 10 दिन || દોઢ, 3, 5, 7 કે 10 દિવસ
+@fact Ends || समापन || સમાપન :: Anant Chaturdashi || अनंत चतुर्दशी || અનંત ચૌદશ
+@fact Loves || प्रिय || પ્રિય :: 21 modak, durva grass, red flowers || 21 मोदक, दूर्वा, लाल फूल || 21 મોદક, ધરો, લાલ ફૂલ
+# How it is done at home || घर पर कैसे || ઘરે કેવી રીતે
+. A clean place, a small clay image, a lamp. || स्वच्छ स्थान, मिट्टी की छोटी मूर्ति, दीप। || ચોખ્ખી જગ્યા, માટીની નાની મૂર્તિ, દીવો.
+. Prana pratishtha: asking him to be present. || प्राण-प्रतिष्ठा: उनसे विराजने की प्रार्थना। || પ્રાણ-પ્રતિષ્ઠા: તેમને બિરાજવાની પ્રાર્થના.
+. Water, flowers, durva, sweets, aarti morning and evening. || जल, फूल, दूर्वा, मिठाई, सुबह-शाम आरती। || જળ, ફૂલ, ધરો, મીઠાઈ, સવાર-સાંજ આરતી.
+. Visarjan: turn the idol once towards the house for a blessing, thank him, and say "come early next year". || विसर्जन: आशीर्वाद के लिए मूर्ति को एक बार घर की ओर घुमाएँ, धन्यवाद दें, और कहें "अगले बरस जल्दी आना"। || વિસર્જન: આશીર્વાદ માટે મૂર્તિને એક વાર ઘર તરફ ફેરવો, આભાર માનો, અને કહો "પુઢચ્યા વર્ષી લવકર યા", આવતા વર્ષે વહેલા આવજો.
+% वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ । निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+: Lord of the curved trunk and mighty body, bright as countless suns, make my work free of obstacles, always. || वक्र सूँड़ और विशाल देह वाले, करोड़ों सूर्यों से प्रकाशमान देव, मेरे सब कार्य सदा निर्विघ्न करें। || વક્ર સૂંઢ અને વિશાળ દેહવાળા, કરોડો સૂર્ય જેવા પ્રકાશમાન દેવ, મારાં સર્વ કાર્ય સદા નિર્વિઘ્ન કરો.
+# Do not laugh at the full stomach || भरे पेट पर मत हँसो || ભરેલા પેટ પર ન હસો
+= Full of modaks, Ganesha was riding home on his mouse. A snake crossed, the mouse jumped, Ganesha fell, and his belly burst open. He calmly put the sweets back and tied the snake round as a belt. The Moon laughed. No one will look at you on this night, said Ganesha, without being falsely blamed. The Moon begged pardon, and the curse was kept to one evening a year. Even Krishna once looked, they say, and was accused of stealing the Syamantaka jewel. || मोदक से भरे गणेश मूषक पर घर लौट रहे थे। साँप निकला, मूषक उछला, गणेश गिरे और पेट खुल गया। उन्होंने शांति से मिठाई भीतर रखी और साँप को कमरबंद बना लिया। चंद्र हँसा। गणेश ने कहा, इस रात जो तुम्हें देखेगा उस पर झूठा दोष लगेगा। चंद्र ने क्षमा माँगी, और शाप वर्ष की एक संध्या तक सीमित हुआ। कहते हैं कृष्ण ने भी एक बार देखा और उन पर स्यमंतक मणि चुराने का दोष लगा। || મોદકથી ભરેલા ગણેશ મૂષક પર ઘરે જતા હતા. સાપ નીકળ્યો, મૂષક કૂદ્યો, ગણેશ પડ્યા અને પેટ ખૂલી ગયું. તેમણે શાંતિથી મીઠાઈ અંદર મૂકી અને સાપને કમરપટો બનાવી લીધો. ચંદ્ર હસ્યો. ગણેશે કહ્યું, આ રાતે જે તને જોશે તેના પર ખોટું આળ આવશે. ચંદ્રે ક્ષમા માગી, અને શાપ વર્ષની એક સાંજ પૂરતો રહ્યો. કહેવાય છે કૃષ્ણે પણ એક વાર જોયું અને તેમના પર સ્યમંતક મણિ ચોર્યાનું આળ આવ્યું.
+# Into the street || गली में || શેરીમાં
+= Families have kept this day for centuries, and the Peshwas of Pune celebrated it grandly. In 1893 Lokmanya Tilak called people to celebrate together in public, at a time when the British rulers were suspicious of gatherings. Neighbours who had never sat side by side now did. || परिवार सदियों से यह दिन मनाते आए हैं, और पुणे के पेशवा इसे धूमधाम से मनाते थे। 1893 में लोकमान्य तिलक ने सबको मिलकर सार्वजनिक रूप से मनाने का आह्वान किया, जब अंग्रेज़ शासक सभाओं पर संदेह करते थे। जो पड़ोसी कभी साथ न बैठे थे, अब बैठे। || પરિવારો સદીઓથી આ દિવસ ઊજવતા આવ્યા છે, અને પુણેના પેશવા તેને ધૂમધામથી ઊજવતા. 1893માં લોકમાન્ય તિલકે સૌને મળીને જાહેરમાં ઊજવવાનું આહ્વાન કર્યું, જ્યારે અંગ્રેજ શાસકો સભાઓ પર શંકા કરતા. જે પાડોશી કદી સાથે બેઠા ન હતા, હવે બેઠા.
+# A Ganesha the river will like || नदी को प्रिय गणेश || નદીને ગમે એવા ગણેશ
+. Unbaked clay, small, unpainted or with haldi and geru. Plaster of Paris does not dissolve. || कच्ची मिट्टी, छोटी, बिना रंग या हल्दी-गेरू से। प्लास्टर ऑफ़ पेरिस नहीं घुलता। || કાચી માટી, નાની, રંગ વિના કે હળદર-ગેરુથી. પ્લાસ્ટર ઑફ પેરિસ ઓગળતું નથી.
+. Immerse in a bucket at home and pour the water on a tulsi or a mango. Press a seed into the clay. || घर पर बाल्टी में विसर्जन करें और जल तुलसी या आम को दें। मिट्टी में एक बीज दबा दें। || ઘરે ડોલમાં વિસર્જન કરો અને જળ તુલસી કે આંબાને આપો. માટીમાં એક બીજ દબાવી દો.
+. Keep the loudspeaker low. There is always a baby or a patient near. || लाउडस्पीकर धीमा रखें। पास में सदा कोई शिशु या रोगी होता है। || લાઉડસ્પીકર ધીમું રાખો. નજીકમાં હંમેશાં કોઈ શિશુ કે દર્દી હોય છે.
+#life
+. Love fully, and practise letting go in small things. It will be needed for the large ones. || पूरा प्रेम करें, और छोटी बातों में छोड़ने का अभ्यास करें। बड़ी बातों में काम आएगा। || પૂરો પ્રેમ કરો, અને નાની વાતોમાં છોડવાનો અભ્યાસ કરો. મોટી વાતોમાં કામ આવશે.
+@link sanatan-ganesha
+@src Wikipedia: Ganesh Chaturthi | https://en.wikipedia.org/wiki/Ganesh_Chaturthi
+@slug sanatan-shraddha-paksha
+@parent sanatan-festivals-vrats#shraddha-paksha
+@title Shraddha Paksha: Sixteen Days of Remembering
+@desc Why we feed crows, what pinda and tarpan mean, Karna's lesson in heaven, who may do shraddha, and a simple way at home.
+@name Shraddha Paksha || श्राद्ध पक्ष || શ્રાદ્ધ પક્ષ
+@sub What is given with shraddha is shraddha || श्रद्धा से दिया ही श्राद्ध है || શ્રદ્ધાથી અપાય તે શ્રાદ્ધ
+@lead On the terrace someone calls "kaag vaas, kaag vaas" and puts out kheer and puri. A crow comes down, tilts its head and takes a piece. The family smiles, and for a moment nobody speaks. She loved kheer, says somebody. || छत पर कोई "काग वास, काग वास" पुकारता है और खीर-पूरी रखता है। एक कौआ उतरता है, सिर टेढ़ा करता है और टुकड़ा ले लेता है। परिवार मुस्कराता है, और एक क्षण कोई नहीं बोलता। कोई कहता है, उन्हें खीर बहुत प्रिय थी। || અગાશી પર કોઈ "કાગ વાસ, કાગ વાસ" બોલાવે છે અને ખીર-પૂરી મૂકે છે. એક કાગડો ઊતરે છે, માથું ત્રાંસું કરે છે અને ટુકડો લઈ લે છે. પરિવાર સ્મિત કરે છે, અને એક ક્ષણ કોઈ બોલતું નથી. કોઈ કહે છે, તેમને ખીર બહુ ભાવતી.
+@fact When || कब || ક્યારે :: Bhadrapada full moon to new moon (September or October) || भाद्रपद पूर्णिमा से अमावस्या (सितंबर या अक्टूबर) || ભાદરવા સુદ પૂનમથી અમાસ (સપ્ટેમ્બર કે ઑક્ટોબર)
+@fact Which day || कौन सी तिथि || કઈ તિથિ :: The lunar date on which the person died || जिस तिथि को देहांत हुआ || જે તિથિએ દેહાંત થયો
+@fact Date unknown || तिथि ज्ञात न हो || તિથિ ખબર ન હોય :: Sarva Pitru Amavasya, for all || सर्वपितृ अमावस्या, सबके लिए || સર્વપિતૃ અમાસ, સૌના માટે
+@fact In Gujarat || गुजरात में || ગુજરાતમાં :: Matru shraddha at Siddhpur || सिद्धपुर में मातृ-श्राद्ध || સિદ્ધપુરમાં માતૃ-શ્રાદ્ધ
+# Karna is hungry || कर्ण भूखे हैं || કર્ણ ભૂખ્યા છે
+= A favourite folk story. In heaven Karna was served gold and jewels at every meal. I cannot eat these, he said. Indra explained: all your life you gave gold, but you never gave food in memory of your fathers. I did not know who they were, said Karna. So he was allowed to come back to earth for sixteen days, and he fed everyone he could find. || लोकप्रिय कथा है। स्वर्ग में कर्ण को हर भोजन में स्वर्ण और रत्न परोसे गए। उन्होंने कहा, मैं इन्हें खा नहीं सकता। इंद्र ने समझाया: जीवन भर आपने स्वर्ण दिया, पर पितरों की स्मृति में अन्न कभी नहीं दिया। कर्ण बोले, मुझे पता ही न था कि वे कौन हैं। तब उन्हें सोलह दिन पृथ्वी पर लौटने दिया गया, और उन्होंने जो मिला उसे भोजन कराया। || લોકપ્રિય કથા છે. સ્વર્ગમાં કર્ણને દરેક ભોજનમાં સોનું અને રત્નો પીરસાયાં. તેમણે કહ્યું, હું આ ખાઈ શકતો નથી. ઇન્દ્રે સમજાવ્યું: જીવનભર તમે સોનું આપ્યું, પણ પિતૃઓની સ્મૃતિમાં અન્ન કદી ન આપ્યું. કર્ણ બોલ્યા, મને ખબર જ ન હતી કે તે કોણ છે. ત્યારે તેમને સોળ દિવસ પૃથ્વી પર પાછા આવવા દેવાયા, અને તેમણે જે મળ્યું તેને જમાડ્યું.
+# What is done || क्या करते हैं || શું કરાય છે
+* Tarpan || तर्पण || તર્પણ
+- Water with sesame let fall from the hand, saying the names. "Be satisfied." || तिल मिला जल हाथ से गिराते हुए नाम लेना। "तृप्त हों।" || તલ ભેળવેલું જળ હાથેથી પાડતાં નામ લેવાં. "તૃપ્ત થાઓ."
+* Pinda || पिंड || પિંડ
+- Balls of rice for father, grandfather and great-grandfather, and for mother's side too. Three generations are named, so that at least their names are not forgotten. || पिता, दादा और परदादा के लिए, और मातृ-पक्ष के लिए भी चावल के पिंड। तीन पीढ़ियों के नाम लेते हैं, ताकि कम से कम नाम न भूलें। || પિતા, દાદા અને પરદાદા માટે, અને માતૃપક્ષ માટે પણ ચોખાના પિંડ. ત્રણ પેઢીનાં નામ લેવાય છે, જેથી ઓછામાં ઓછું નામ ન ભુલાય.
+* Feeding || भोजन || ભોજન
+- A portion for the cow, the dog, the crow and the ants, then guests and those in need, then the family. || गाय, कुत्ते, कौए और चींटियों का भाग, फिर अतिथि और ज़रूरतमंद, फिर परिवार। || ગાય, કૂતરા, કાગડા અને કીડીનો ભાગ, પછી અતિથિ અને જરૂરિયાતમંદ, પછી પરિવાર.
+#ask
+? Is it an unlucky time? || क्या यह अशुभ समय है? || શું આ અશુભ સમય છે?
+! No. People avoid weddings and big purchases so that attention stays on memory. Parents and grandparents wish us only well. || नहीं। लोग विवाह और बड़ी ख़रीद टालते हैं ताकि ध्यान स्मृति पर रहे। माता-पिता और दादा-दादी हमारा भला ही चाहते हैं। || ના. લોકો લગ્ન અને મોટી ખરીદી ટાળે છે જેથી ધ્યાન સ્મૃતિ પર રહે. માતા-પિતા અને દાદા-દાદી આપણું ભલું જ ઇચ્છે છે.
+? May a daughter do it? || क्या पुत्री कर सकती है? || શું દીકરી કરી શકે?
+! Many do. In a folk telling, Sita herself offered a pinda of sand to Dasharatha at Gaya, and he accepted it. || अनेक करती हैं। लोककथा में सीता ने स्वयं गया में दशरथ को बालू का पिंड दिया, और उन्होंने स्वीकार किया। || ઘણી કરે છે. લોકકથામાં સીતાએ પોતે ગયામાં દશરથને રેતીનો પિંડ આપ્યો, અને તેમણે સ્વીકાર્યો.
+? I have no money or priest. || मेरे पास धन या पुरोहित नहीं। || મારી પાસે ધન કે ગોર નથી.
+! The Vishnu Purana says: one with nothing may raise empty arms and say, I have no wealth to offer; may my ancestors be satisfied with my love. || विष्णु पुराण कहता है: जिसके पास कुछ नहीं वह खाली हाथ उठाकर कहे, मेरे पास अर्पण को धन नहीं; पितर मेरी भक्ति से तृप्त हों। || વિષ્ણુ પુરાણ કહે છે: જેની પાસે કંઈ નથી તે ખાલી હાથ ઊંચા કરીને કહે, મારી પાસે અર્પણ કરવા ધન નથી; પિતૃઓ મારી ભક્તિથી તૃપ્ત થાય.
+#life
+. Cook their favourite dish and tell one story about them to the youngest at the table. || उनका प्रिय व्यंजन बनाएँ और सबसे छोटे को उनकी एक कथा सुनाएँ। || તેમની પ્રિય વાનગી બનાવો અને સૌથી નાનાને તેમની એક વાત કહો.
+. Those still living need our kheer more. Visit them this week. || जो जीवित हैं उन्हें हमारी खीर की अधिक आवश्यकता है। इस सप्ताह मिल आएँ। || જે જીવિત છે તેમને આપણી ખીરની વધુ જરૂર છે. આ અઠવાડિયે મળી આવો.
+@link sanatan-antyeshti
+@link sanatan-karna
+@src Wikipedia: Pitru Paksha | https://en.wikipedia.org/wiki/Pitru_Paksha
+@slug sanatan-navratri
+@parent sanatan-festivals-vrats#navratri-and-dussehra
+@title Navratri and Dussehra: Nine Nights of the Mother
+@desc The lamp in the garbo, Durga and Mahishasura, nine forms and nine days, Vijayadashami, and how to fast and dance all night with care.
+@name Navratri and Dussehra || नवरात्रि और दशहरा || નવરાત્રિ અને દશેરા
+@sub Everyone dances round one small lamp || सब एक छोटे दीप के चारों ओर नाचते हैं || સૌ એક નાના દીવાની આસપાસ નાચે છે
+@lead Take away the lights, the chaniya cholis and the big speakers, and what is left in the middle is an earthen pot full of holes with a lamp inside. That is garbo, from garbha, the womb. We dance round the Mother who has all of us in her. || रोशनी, चनिया-चोली और बड़े स्पीकर हटा दें, तो बीच में छेदों वाला मिट्टी का घड़ा और भीतर एक दीप बचता है। यही गरबो है, गर्भ से। हम उस माँ के चारों ओर नाचते हैं जिसके भीतर हम सब हैं। || રોશની, ચણિયાચોળી અને મોટાં સ્પીકર હટાવી દો, તો વચ્ચે કાણાંવાળો માટીનો ઘડો અને અંદર એક દીવો બચે છે. એ જ ગરબો છે, ગર્ભ પરથી. આપણે એ માની આસપાસ નાચીએ છીએ જેની અંદર આપણે સૌ છીએ.
+@fact When || कब || ક્યારે :: Ashwin bright first to ninth; Dussehra on the tenth || आश्विन शुक्ल प्रतिपदा से नवमी; दशमी को दशहरा || આસો સુદ એકમથી નોમ; દશમે દશેરા
+@fact Other Navratris || अन्य नवरात्रि || બીજી નવરાત્રિ :: Chaitra, and two lesser known || चैत्र, और दो कम प्रसिद्ध || ચૈત્ર, અને બે ઓછી જાણીતી
+@fact Read || पाठ || પાઠ :: Devi Mahatmya, 700 verses || देवी माहात्म्य, 700 श्लोक || દેવી માહાત્મ્ય, 700 શ્લોક
+@fact World heritage || विश्व धरोहर || વિશ્વ ધરોહર :: UNESCO listed Garba of Gujarat in 2023 || 2023 में यूनेस्को ने गुजरात के गरबा को सूची में लिया || 2023માં યુનેસ્કોએ ગુજરાતના ગરબાને યાદીમાં લીધા
+# The buffalo and the Goddess || महिष और देवी || મહિષ અને દેવી
+= Mahishasura had been promised that no man could kill him. He laughed at the idea of a woman. The gods, beaten, gave out their anger as light; the lights came together and became Durga. Each gave her a weapon, and the Himalaya gave a lion. He came at her as a buffalo, a lion, a man, an elephant and a buffalo again. She drank something sweet, laughed, put her foot on his neck and ended it. || महिषासुर को वर था कि कोई पुरुष उसे न मार सकेगा। स्त्री की बात पर वह हँसा था। हारे देवताओं का क्रोध तेज बनकर निकला; सब तेज मिलकर दुर्गा बनीं। हर एक ने शस्त्र दिया, हिमालय ने सिंह। वह महिष, सिंह, पुरुष, हाथी और फिर महिष बनकर आया। देवी ने मधु पिया, हँसीं, उसके कंठ पर पैर रखा और अंत कर दिया। || મહિષાસુરને વરદાન હતું કે કોઈ પુરુષ તેને નહીં મારી શકે. સ્ત્રીની વાત પર તે હસ્યો હતો. હારેલા દેવોનો ક્રોધ તેજ બનીને નીકળ્યો; બધું તેજ મળીને દુર્ગા બન્યાં. દરેકે શસ્ત્ર આપ્યું, હિમાલયે સિંહ. તે મહિષ, સિંહ, પુરુષ, હાથી અને ફરી મહિષ બનીને આવ્યો. દેવીએ મધુ પીધું, હસ્યાં, તેના ગળા પર પગ મૂક્યો અને અંત કર્યો.
+= The buffalo in us changes shape too: when I push out anger, it comes back as sulking. || हमारे भीतर का महिष भी रूप बदलता है: क्रोध को निकालो तो रूठना बनकर लौटता है। || આપણી અંદરનો મહિષ પણ રૂપ બદલે છે: ક્રોધને કાઢો તો રિસામણું બનીને પાછો આવે છે.
+% या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता । नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः ॥
+: To the Goddess who lives in all beings as strength, I bow, I bow, I bow again and again. || जो देवी सब प्राणियों में शक्ति रूप से स्थित हैं, उन्हें बार-बार नमस्कार। || જે દેવી સર્વ પ્રાણીઓમાં શક્તિ રૂપે રહેલાં છે, તેમને વારંવાર નમસ્કાર.
+= The same hymn sees her in us as sleep, hunger, patience, shyness, peace, memory, kindness, and also as mistakes. || यही स्तुति उन्हें हममें निद्रा, क्षुधा, क्षमा, लज्जा, शांति, स्मृति, दया, और भ्रांति रूप में भी देखती है। || આ જ સ્તુતિ તેમને આપણામાં નિદ્રા, ક્ષુધા, ક્ષમા, લજ્જા, શાંતિ, સ્મૃતિ, દયા, અને ભ્રાંતિ રૂપે પણ જુએ છે.
+# Nine nights, three by three || नौ रातें, तीन-तीन || નવ રાત, ત્રણ-ત્રણ
+. First three, to Durga or Kali: clear out what harms. || पहली तीन, दुर्गा या काली: हानिकारक को हटाएँ। || પહેલી ત્રણ, દુર્ગા કે કાલી: હાનિકારકને હટાવો.
+. Next three, to Lakshmi: grow what is good. || अगली तीन, लक्ष्मी: अच्छे को बढ़ाएँ। || પછીની ત્રણ, લક્ષ્મી: સારાને વધારો.
+. Last three, to Saraswati: understand. || अंतिम तीन, सरस्वती: समझें। || છેલ્લી ત્રણ, સરસ્વતી: સમજો.
+= On the eighth or ninth day small girls are welcomed as the Goddess, their feet are washed and they are fed. It should not be the only day in the year. || अष्टमी या नवमी को कन्याओं का देवी रूप में स्वागत होता है, चरण धोकर भोजन कराते हैं। वर्ष में यह एक ही दिन नहीं होना चाहिए। || આઠમ કે નોમે નાની કન્યાઓનું દેવી રૂપે સ્વાગત થાય છે, પગ ધોઈને જમાડાય છે. વર્ષમાં આ એક જ દિવસ ન હોવો જોઈએ.
+# Dussehra || दशहरा || દશેરા
+= On the tenth day Durga won, Rama defeated Ravana, and the Pandavas took their weapons down from the shami tree. Tools, books, vehicles and instruments are thanked. Children learn their first letter. In Gujarat we eat fafda and jalebi, and burn the ten heads. He was very learned, that Ravana. It was not knowledge that he lacked. || दशमी को दुर्गा की विजय हुई, राम ने रावण को हराया, और पांडवों ने शमी से शस्त्र उतारे। औज़ार, पुस्तक, वाहन और यंत्रों को धन्यवाद देते हैं। बच्चे पहला अक्षर सीखते हैं। गुजरात में फाफड़ा-जलेबी खाते हैं और दस सिर जलाते हैं। रावण बड़ा विद्वान था। कमी ज्ञान की नहीं थी। || દશમે દુર્ગાનો વિજય થયો, રામે રાવણને હરાવ્યો, અને પાંડવોએ શમી પરથી શસ્ત્રો ઉતાર્યાં. ઓજાર, પુસ્તક, વાહન અને યંત્રોનો આભાર મનાય છે. બાળકો પહેલો અક્ષર શીખે છે. ગુજરાતમાં ફાફડા-જલેબી ખાઈએ છીએ અને દસ માથાં બાળીએ છીએ. રાવણ બહુ વિદ્વાન હતો. ખામી જ્ઞાનની ન હતી.
+> Dancing for hours: drink water, stretch first, stop if there is chest pain, giddiness or breathlessness, and get medical help at once. If you take diabetes or blood pressure medicines, ask your doctor before a nine-day fast. || घंटों नाचते समय जल पिएँ, पहले शरीर खोलें, छाती में दर्द, चक्कर या साँस फूले तो रुकें और तुरंत चिकित्सा सहायता लें। मधुमेह या रक्तचाप की दवा लेते हैं तो नौ दिन के उपवास से पहले डॉक्टर से पूछें। || કલાકો નાચતી વખતે પાણી પીઓ, પહેલાં શરીર ખોલો, છાતીમાં દુખાવો, ચક્કર કે શ્વાસ ચડે તો અટકો અને તરત તબીબી મદદ લો. ડાયાબિટીસ કે બ્લડપ્રેશરની દવા લો છો તો નવ દિવસના ઉપવાસ પહેલાં ડૉક્ટરને પૂછો.
+#life
+. Put a lamp in the middle of your busy circle. What do you go round every day? || अपने व्यस्त घेरे के बीच एक दीप रखें। आप प्रतिदिन किसके चारों ओर घूमते हैं? || તમારા વ્યસ્ત ઘેરાની વચ્ચે એક દીવો મૂકો. તમે રોજ કોની આસપાસ ફરો છો?
+. Thank one tool of your work on Dussehra. || दशहरे पर अपने काम के एक औज़ार को धन्यवाद दें। || દશેરાએ તમારા કામના એક ઓજારનો આભાર માનો.
+@link sanatan-navadurga
+@link sanatan-markandeya-purana
+@src Wikipedia: Navaratri | https://en.wikipedia.org/wiki/Navaratri
+@src UNESCO: Garba of Gujarat | https://ich.unesco.org/en/RL/garba-of-gujarat-01962
+@slug sanatan-diwali
+@parent sanatan-festivals-vrats#diwali-and-the-gujarati-new-year
+@title Diwali and the Gujarati New Year, Day by Day
+@desc Vagh Baras to Bhai Bij: what each day of Diwali means, the stories behind it, Chopda Pujan, Bestu Varas and Labh Pancham.
+@name Diwali and the new year || दीपावली और नया वर्ष || દિવાળી અને નવું વર્ષ
+@sub Many small lamps against one big dark || एक बड़े अंधकार के सामने अनेक छोटे दीप || એક મોટા અંધકાર સામે અનેક નાના દીવા
+@lead It is the night with no moon at all. Nobody complains about it. Everyone just lights a small lamp and puts it outside, where it helps the neighbour to see as well. By eight o'clock the darkest night of the month is the brightest night of the year. || यह बिल्कुल बिना चंद्र की रात है। कोई शिकायत नहीं करता। हर कोई बस एक छोटा दीप जलाकर बाहर रखता है, जहाँ उससे पड़ोसी को भी दिखे। आठ बजे तक मास की सबसे अँधेरी रात वर्ष की सबसे उजली रात हो जाती है। || આ ચંદ્ર વિનાની રાત છે. કોઈ ફરિયાદ કરતું નથી. દરેક બસ એક નાનો દીવો પ્રગટાવીને બહાર મૂકે છે, જ્યાં તેનાથી પાડોશીને પણ દેખાય. આઠ વાગતાં સુધીમાં મહિનાની સૌથી અંધારી રાત વર્ષની સૌથી ઊજળી રાત થઈ જાય છે.
+@fact When || कब || ક્યારે :: Ashwin new moon (October or November) || आश्विन अमावस्या (अक्टूबर या नवंबर) || આસો વદ અમાસ (ઑક્ટોબર કે નવેમ્બર)
+@fact In the north || उत्तर में || ઉત્તરમાં :: The same day is called Kartika new moon || वही दिन कार्तिक अमावस्या कहलाता है || એ જ દિવસ કારતક અમાસ કહેવાય છે
+@fact Next day || अगला दिन || બીજો દિવસ :: Vikram Samvat new year, Bestu Varas || विक्रम संवत का नया वर्ष, बेस्तु वरस || વિક્રમ સંવતનું નવું વર્ષ, બેસતું વરસ
+@fact Also kept by || अन्य || બીજા :: Jains (Mahavira's nirvana), Sikhs (Bandi Chhor), some Buddhists || जैन (महावीर निर्वाण), सिख (बंदी छोड़), कुछ बौद्ध || જૈન (મહાવીર નિર્વાણ), શીખ (બંદી છોડ), કેટલાક બૌદ્ધ
+# Day by day || दिन-प्रतिदिन || દિવસે દિવસે
+* Vagh Baras || वाघ बारस || વાઘ બારસ
+- The cow and calf are honoured, and old dues are cleared before the new year. || गाय-बछड़े का पूजन, और नए वर्ष से पहले पुराना हिसाब चुकाना। || ગાય-વાછરડાનું પૂજન, અને નવા વર્ષ પહેલાં જૂનો હિસાબ ચૂકવવો.
+* Dhanteras || धनतेरस || ધનતેરસ
+- Dhanvantari rose from the ocean with the pot of amrita. Physicians remember him. Health was called the first wealth before gold was. || धन्वंतरि अमृत-कलश लिए सागर से प्रकट हुए। वैद्य उन्हें स्मरण करते हैं। स्वर्ण से पहले स्वास्थ्य को पहला धन कहा गया। || ધન્વંતરિ અમૃત-કળશ લઈને સાગરમાંથી પ્રગટ થયા. વૈદ્યો તેમને યાદ કરે છે. સોના પહેલાં સ્વાસ્થ્યને પહેલું ધન કહેવાયું.
+* Kali Chaudas or Narak Chaturdashi || काली चौदस या नरक चतुर्दशी || કાળી ચૌદસ કે નરક ચતુર્દશી
+- Krishna and Satyabhama defeat Narakasura and free the women he had locked away. Vadas are left at the crossroads to throw out quarrel, kakalat, from the house. || कृष्ण और सत्यभामा नरकासुर को हराकर बंदी स्त्रियों को मुक्त करते हैं। घर से कलह, ककळाट, निकालने को चौराहे पर वड़े रखते हैं। || કૃષ્ણ અને સત્યભામા નરકાસુરને હરાવીને બંદી સ્ત્રીઓને મુક્ત કરે છે. ઘરમાંથી કકળાટ કાઢવા ચાર રસ્તે વડાં મુકાય છે.
+* Diwali || दिवाली || દિવાળી
+- Rama comes home after fourteen years. Lakshmi visits clean, honest houses. Traders open new account books with "Shri" and "Labh-Shubh": Chopda Pujan. || राम चौदह वर्ष बाद घर लौटते हैं। लक्ष्मी स्वच्छ और सच्चे घरों में आती हैं। व्यापारी "श्री" और "लाभ-शुभ" लिखकर नई बही खोलते हैं: चोपड़ा पूजन। || રામ ચૌદ વર્ષ પછી ઘરે આવે છે. લક્ષ્મી ચોખ્ખાં અને સાચાં ઘરોમાં આવે છે. વેપારીઓ "શ્રી" અને "લાભ-શુભ" લખીને નવા ચોપડા ખોલે છે: ચોપડા પૂજન.
+* Bestu Varas || बेस्तु वरस || બેસતું વરસ
+- Before dawn children sell "sabras", salt, for luck. Everyone goes from house to house: "Saal Mubarak, Nutan Varshabhinandan". It is also Annakut, when Krishna lifted Govardhan. || भोर से पहले बच्चे शुभ के लिए "सबरस", नमक, बेचते हैं। सब घर-घर जाते हैं: "साल मुबारक, नूतन वर्षाभिनंदन"। अन्नकूट भी है, जब कृष्ण ने गोवर्धन उठाया। || પરોઢ પહેલાં બાળકો શુકન માટે "સબરસ", મીઠું, વેચે છે. સૌ ઘરે ઘરે જાય છે: "સાલ મુબારક, નૂતન વર્ષાભિનંદન". અન્નકૂટ પણ છે, જ્યારે કૃષ્ણે ગોવર્ધન ઊંચક્યો.
+* Bhai Bij || भाई दूज || ભાઈ બીજ
+- Yama visits his sister Yamuna, and eats well. Death himself takes a day off to see his sister. || यम बहन यमुना के घर जाते हैं और प्रेम से भोजन करते हैं। स्वयं मृत्यु भी बहन के लिए एक दिन की छुट्टी लेती है। || યમ બહેન યમુનાના ઘરે જાય છે અને પ્રેમથી જમે છે. ખુદ મૃત્યુ પણ બહેન માટે એક દિવસની રજા લે છે.
+* Labh Pancham || लाभ पंचमी || લાભ પાંચમ
+- Shops open and work begins again. || दुकानें खुलती हैं और काम फिर आरंभ। || દુકાનો ખૂલે છે અને કામ ફરી શરૂ.
+% असतो मा सद्गमय । तमसो मा ज्योतिर्गमय । मृत्योर्मा अमृतं गमय ॥ (बृहदारण्यक 1.3.28)
+: From the unreal lead me to the real; from darkness lead me to light; from death lead me to immortality. || असत्य से सत्य की ओर, अंधकार से प्रकाश की ओर, मृत्यु से अमरता की ओर ले चलो। || અસત્યથી સત્ય તરફ, અંધકારથી પ્રકાશ તરફ, મૃત્યુથી અમરતા તરફ લઈ જાઓ.
+# Crackers and care || पटाखे और सावधानी || ફટાકડા અને સાવધાની
+. Every Diwali eye doctors treat children hurt by crackers, and often the child was only watching. || हर दिवाली नेत्र चिकित्सक पटाखों से घायल बच्चों का उपचार करते हैं, और प्रायः वह बच्चा केवल देख रहा था। || દર દિવાળીએ આંખના ડૉક્ટરો ફટાકડાથી ઘાયલ બાળકોની સારવાર કરે છે, અને ઘણી વાર એ બાળક ફક્ત જોતું હતું.
+. Glasses on, cotton clothes, a bucket of water, an adult near. Never bend over a cracker that did not go off. || चश्मा, सूती वस्त्र, पानी की बाल्टी, पास में बड़ा व्यक्ति। न फूटे पटाखे पर कभी न झुकें। || ચશ્માં, સુતરાઉ કપડાં, પાણીની ડોલ, પાસે મોટી વ્યક્તિ. ન ફૂટેલા ફટાકડા પર કદી ન ઝૂકો.
+. Eye hurt? Do not rub, do not press, do not put any cream. Cover it with a clean cup and go to an eye doctor immediately. || आँख में चोट? न मलें, न दबाएँ, न मलहम लगाएँ। स्वच्छ प्याले से ढकें और तुरंत नेत्र चिकित्सक के पास जाएँ। || આંખમાં ઈજા? ન ચોળો, ન દબાવો, ન મલમ લગાવો. ચોખ્ખા કપથી ઢાંકો અને તરત આંખના ડૉક્ટર પાસે જાઓ.
+. Lamps, rangoli and sweets need no safety advice. The birds and the old people will thank you. || दीप, रंगोली और मिठाई को चेतावनी नहीं चाहिए। पक्षी और वृद्ध धन्यवाद देंगे। || દીવા, રંગોળી અને મીઠાઈને ચેતવણીની જરૂર નથી. પક્ષીઓ અને વૃદ્ધો આભાર માનશે.
+#life
+. On new year's morning, call first the person with whom you are not speaking. || नववर्ष की सुबह सबसे पहले उसे फ़ोन करें जिससे बोलचाल बंद है। || બેસતા વરસની સવારે સૌથી પહેલાં તેને ફોન કરો જેની સાથે અબોલા છે.
+. Put one of your lamps in front of a dark house. || अपना एक दीप किसी अँधेरे घर के आगे रखें। || તમારો એક દીવો કોઈ અંધારા ઘર આગળ મૂકો.
+@link sanatan-rama
+@src Wikipedia: Diwali | https://en.wikipedia.org/wiki/Diwali
+@slug sanatan-ekadashi-upvas
+@parent sanatan-festivals-vrats#ekadashi
+@title Ekadashi and Upvas: How to Fast, and Why
+@desc What upvas really means, the 24 Ekadashis, King Ambarisha's story, what to eat, who should not fast, and fasts that need no hunger.
+@name Ekadashi and upvas || एकादशी और उपवास || એકાદશી અને ઉપવાસ
+@sub Upa-vasa: sitting near || उप-वास: निकट बैठना || ઉપ-વાસ: નજીક બેસવું
+@lead The word upvas has no hunger in it. "Upa" is near, "vasa" is staying. To fast is to stay near God for a day; the stomach is only being quiet so that we can hear. Seen in this way, a plate of eleven farali dishes is not quite what was meant. || उपवास शब्द में भूख नहीं है। "उप" अर्थात निकट, "वास" अर्थात रहना। उपवास है एक दिन भगवान के निकट रहना; पेट केवल शांत है कि हम सुन सकें। इस दृष्टि से ग्यारह फलाहारी व्यंजनों की थाली वह नहीं जो सोचा गया था। || ઉપવાસ શબ્દમાં ભૂખ નથી. "ઉપ" એટલે નજીક, "વાસ" એટલે રહેવું. ઉપવાસ એટલે એક દિવસ ભગવાનની નજીક રહેવું; પેટ ફક્ત શાંત છે કે આપણે સાંભળી શકીએ. આ દૃષ્ટિએ અગિયાર ફરાળી વાનગીની થાળી એ નથી જે વિચારાયું હતું.
+@fact When || कब || ક્યારે :: Eleventh day after each new and full moon || हर अमावस्या और पूर्णिमा के बाद ग्यारहवाँ दिन || દરેક અમાસ અને પૂનમ પછી અગિયારમો દિવસ
+@fact In a year || वर्ष में || વર્ષમાં :: 24, and 26 with an extra month || 24, अधिक मास में 26 || 24, અધિક માસમાં 26
+@fact Dear to || प्रिय || પ્રિય :: Vishnu || विष्णु || વિષ્ણુ
+@fact Best known || प्रसिद्ध || પ્રસિદ્ધ :: Nirjala, Devshayani, Dev Uthi, Mokshada || निर्जला, देवशयनी, देवउठी, मोक्षदा || નિર્જળા, દેવશયની, દેવઊઠી, મોક્ષદા
+# Bhima's problem || भीम की कठिनाई || ભીમની મુશ્કેલી
+= Everyone in the family kept Ekadashi but Bhima. I can worship, he told Vyasa, I can give, but there is a fire in my belly called wolf. Vyasa smiled and gave him one fast a year instead of twenty-four: Nirjala, without even water, in the worst of the summer. It is a story that forgives us and challenges us at once. || परिवार में भीम को छोड़ सब एकादशी रखते थे। उन्होंने व्यास से कहा, मैं पूजा कर सकता हूँ, दान दे सकता हूँ, पर पेट में वृक नाम की अग्नि है। व्यास मुस्कराए और चौबीस के बदले वर्ष में एक व्रत दिया: निर्जला, बिना जल, घोर ग्रीष्म में। यह कथा एक साथ क्षमा भी करती है और चुनौती भी देती है। || પરિવારમાં ભીમ સિવાય સૌ એકાદશી રાખતા. તેમણે વ્યાસને કહ્યું, હું પૂજા કરી શકું, દાન આપી શકું, પણ પેટમાં વૃક નામનો અગ્નિ છે. વ્યાસ હસ્યા અને ચોવીસને બદલે વર્ષમાં એક વ્રત આપ્યું: નિર્જળા, પાણી વિના, ભર ઉનાળે. આ કથા એક સાથે ક્ષમા પણ કરે છે અને પડકાર પણ આપે છે.
+# Ambarisha || अंबरीष || અંબરીષ
+= King Ambarisha had to end his Ekadashi fast at the right moment, but his guest, the hot-tempered Durvasa, had not returned from the river. To eat before a guest is wrong; to miss the time is wrong too. He took a sip of water: it is eating, and it is not eating. Durvasa was furious and sent a demon. Vishnu's discus chased the sage across all the worlds, and Vishnu himself said: I cannot help, I am in the hands of my devotee. Ambarisha, who had not eaten for a year while he waited, prayed for Durvasa's safety. That is what the fast had made of him. || राजा अंबरीष को ठीक समय पर एकादशी का पारण करना था, पर अतिथि, क्रोधी दुर्वासा, नदी से नहीं लौटे थे। अतिथि से पहले खाना अनुचित; समय चूकना भी अनुचित। उन्होंने जल की एक घूँट ली: यह खाना भी है, और नहीं भी। दुर्वासा क्रुद्ध हुए और राक्षसी भेजी। विष्णु के चक्र ने मुनि का सब लोकों में पीछा किया, और स्वयं विष्णु बोले: मैं असमर्थ हूँ, मैं भक्त के अधीन हूँ। अंबरीष, जो प्रतीक्षा में एक वर्ष बिना अन्न रहे, दुर्वासा की रक्षा की प्रार्थना करने लगे। व्रत ने उन्हें यह बनाया था। || રાજા અંબરીષે બરાબર સમયે એકાદશીનાં પારણાં કરવાનાં હતાં, પણ અતિથિ, ક્રોધી દુર્વાસા, નદીએથી પાછા આવ્યા ન હતા. અતિથિ પહેલાં ખાવું ખોટું; સમય ચૂકવો પણ ખોટો. તેમણે જળનો એક ઘૂંટડો લીધો: આ ખાવું પણ છે, અને નથી પણ. દુર્વાસા ગુસ્સે થયા અને રાક્ષસી મોકલી. વિષ્ણુના ચક્રે મુનિનો સર્વ લોકમાં પીછો કર્યો, અને ખુદ વિષ્ણુ બોલ્યા: હું અસમર્થ છું, હું ભક્તને અધીન છું. અંબરીષ, જે રાહમાં એક વર્ષ અન્ન વિના રહ્યા, દુર્વાસાની રક્ષાની પ્રાર્થના કરવા લાગ્યા. વ્રતે તેમને આ બનાવ્યા હતા.
+# How to keep it || कैसे रखें || કેવી રીતે રાખવી
+. The day before, eat a light supper. || एक दिन पहले हल्का रात्रि-भोजन। || આગલા દિવસે હળવું રાત્રિભોજન.
+. On the day: no grains or pulses. Fruit, milk, nuts, a little sabudana or rajgira. Drink water. || उस दिन: अन्न-दाल नहीं। फल, दूध, मेवे, थोड़ा साबूदाना या राजगिरा। जल पिएँ। || એ દિવસે: અનાજ-કઠોળ નહીં. ફળ, દૂધ, સૂકો મેવો, થોડા સાબુદાણા કે રાજગરો. પાણી પીઓ.
+. More of: name of God, reading, silence, giving. Less of: phone, gossip, temper. || अधिक: नाम-जप, पाठ, मौन, दान। कम: फ़ोन, निंदा, क्रोध। || વધુ: નામ-જપ, પાઠ, મૌન, દાન. ઓછું: ફોન, નિંદા, ક્રોધ.
+. Next morning, feed somebody and then eat. || अगली सुबह किसी को खिलाकर फिर खाएँ। || બીજી સવારે કોઈને જમાડીને પછી ખાઓ.
+% नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः (गीता 6.16)
+: Yoga is not for the one who eats too much, nor for the one who does not eat at all. || योग न अति खाने वाले का है, न बिल्कुल न खाने वाले का। || યોગ ન અતિ ખાનારનો છે, ન બિલકુલ ન ખાનારનો.
+# Who should not go hungry || किन्हें भूखा नहीं रहना चाहिए || કોણે ભૂખ્યા ન રહેવું
+. People with diabetes on tablets or insulin, kidney or heart disease, stomach ulcers. || मधुमेह की गोली या इंसुलिन लेने वाले, गुर्दे या हृदय रोगी, पेट के अल्सर वाले। || ડાયાબિટીસની ગોળી કે ઇન્સ્યુલિન લેનાર, કિડની કે હૃદયના દર્દી, પેટના અલ્સરવાળા.
+. Pregnant and breastfeeding mothers, children, frail elders, anyone who has had problems with eating. || गर्भवती और स्तनपान कराती माताएँ, बच्चे, दुर्बल वृद्ध, जिन्हें खाने संबंधी रोग रहा हो। || સગર્ભા અને સ્તનપાન કરાવતી માતાઓ, બાળકો, અશક્ત વૃદ્ધો, જેમને ખાવા સંબંધી રોગ રહ્યો હોય.
+. After surgery, or on any regular medicine, ask the doctor. Eye drops do not break a fast. || शल्यक्रिया के बाद, या नियमित दवा हो तो डॉक्टर से पूछें। आँख की बूँदों से व्रत नहीं टूटता। || ઑપરેશન પછી, કે નિયમિત દવા હોય તો ડૉક્ટરને પૂછો. આંખનાં ટીપાંથી વ્રત તૂટતું નથી.
++ The scriptures have always excused the sick, the old and the very young. Keep a fast of the tongue instead: a day without a harsh word. || शास्त्रों ने रोगी, वृद्ध और बालक को सदा छूट दी है। इसके बदले वाणी का व्रत रखें: एक दिन बिना कठोर शब्द के। || શાસ્ત્રોએ રોગી, વૃદ્ધ અને બાળકને સદા છૂટ આપી છે. તેના બદલે વાણીનું વ્રત રાખો: એક દિવસ કઠોર શબ્દ વિના.
+#life
+. Give away the cost of the meal you did not eat. || जो भोजन नहीं किया उसका मूल्य दान करें। || જે ભોજન ન કર્યું તેની કિંમત દાન કરો.
+@link sanatan-bhagavat-skandha-9
+@link sanatan-gita-chapter-6
+@src Wikipedia: Ekadashi | https://en.wikipedia.org/wiki/Ekadashi

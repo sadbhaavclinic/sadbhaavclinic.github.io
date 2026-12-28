@@ -1,0 +1,27 @@
+@slug first-aid-heat-stroke-loo
+@icon fa-temperature-high
+@group 3
+@title Heat Stroke (Loo) First Aid: Cool the Body Fast
+@desc Signs of heat stroke in an Indian summer and what to do before the ambulance comes: shade, water on the body, wet cloths and fan. In three languages.
+@name Heat stroke (loo) || लू लगना || લૂ લાગવી
+@sub Cool first, then take to hospital || पहले ठंडा करें, फिर अस्पताल ले जाएँ || પહેલાં ઠંડક કરો, પછી હોસ્પિટલ લઈ જાઓ
+@say Hot body, confused or fainting in the heat || गरमी में शरीर तपे, भ्रम या बेहोशी || ગરમીમાં શરીર તપે, મૂંઝવણ કે બેભાન
+C In the heat, the person is **confused, talks nonsense, faints or has a fit** || गरमी में व्यक्ति **भ्रमित हो, बहकी बातें करे, बेहोश हो या दौरा पड़े** || ગરમીમાં વ્યક્તિ **મૂંઝાય, અસંબદ્ધ બોલે, બેભાન થાય કે ખેંચ આવે**
+C The body is **very hot**. The skin may be dry or still sweating || शरीर **बहुत गरम** हो। त्वचा सूखी हो सकती है या पसीने वाली भी || શરીર **ખૂબ ગરમ** હોય. ચામડી સૂકી હોય અથવા પરસેવાવાળી પણ હોય
+# Heat stroke: do this now || लू लगी: अभी यह करें || લૂ લાગી: હમણાં આ કરો
+1 **Call 112** (or 108). Carry the person into **shade or a cool room**. Take off extra clothes. || **112** (या 108) पर कॉल करें। व्यक्ति को **छाया या ठंडे कमरे** में ले जाएँ। अतिरिक्त कपड़े उतारें। || **112** (અથવા 108) પર ફોન કરો. વ્યક્તિને **છાંયડામાં કે ઠંડા ઓરડામાં** લઈ જાઓ. વધારાનાં કપડાં કાઢો.
+1 **Cool the whole body at once, any way you can.** Best: a tub of cold water up to the neck, with someone holding the head. Otherwise pour water over the body without a break and **fan hard**. || **तुरंत पूरे शरीर को जैसे भी हो ठंडा करें।** सबसे अच्छा: गर्दन तक ठंडे पानी के टब में, कोई सिर थामे रहे। नहीं तो शरीर पर लगातार पानी डालें और **तेज़ पंखा** करें। || **તરત આખા શરીરને જે રીતે બને તે રીતે ઠંડું કરો.** સૌથી સારું: ગળા સુધી ઠંડા પાણીના ટબમાં, કોઈ માથું પકડી રાખે. નહીં તો શરીર પર સતત પાણી રેડો અને **જોરથી પંખો** નાખો.
+1 Put **ice or cold wet cloths** on the neck, armpits and groin. Change the cloths often. || गर्दन, बगल और जाँघों के जोड़ पर **बर्फ़ या ठंडे गीले कपड़े** रखें। कपड़े बार-बार बदलें। || ગળા, બગલ અને સાથળના સાંધા પર **બરફ કે ઠંડાં ભીનાં કપડાં** મૂકો. કપડાં વારંવાર બદલો.
+1 Keep cooling for **at least 15 minutes**, or until the person is clear in the head, and **on the way** to hospital too. || **कम से कम 15 मिनट**, या होश साफ़ होने तक ठंडा करते रहें, अस्पताल के **रास्ते में भी**। || **ઓછામાં ઓછી 15 મિનિટ**, અથવા ભાન બરાબર આવે ત્યાં સુધી ઠંડક ચાલુ રાખો, હોસ્પિટલના **રસ્તામાં પણ**.
+T 15 | Cooling time || ठंडा करने का समय || ઠંડું કરવાનો સમય
+1 Unconscious but breathing: lay them **on one side**. Not breathing normally: **start CPR**. || बेहोश पर साँस चल रही है: **करवट** लिटाएँ। ठीक से साँस नहीं: **CPR शुरू करें**। || બેભાન પણ શ્વાસ ચાલે છે: **પડખે** સુવડાવો. બરાબર શ્વાસ નથી: **CPR શરૂ કરો**.
+# Weak and sweating, but clear in the head || कमज़ोरी और पसीना, पर होश ठीक || નબળાઈ અને પરસેવો, પણ ભાન બરાબર
+1 This is heat exhaustion. Lie down in a cool place and raise the legs a little. || यह गरमी की थकावट है। ठंडी जगह लेटें और पैर थोड़े ऊपर रखें। || આ ગરમીનો થાક છે. ઠંડી જગ્યાએ સૂઓ અને પગ થોડા ઊંચા રાખો.
+P legs | Lie down, legs raised a little || लेटें, पैर थोड़े ऊपर || સૂઓ, પગ થોડા ઊંચા
+1 Sip **ORS, salted chaas, lemon water with salt and sugar**, or plain water. If not better in 30 minutes, go to a doctor. || **ORS, नमक वाली छाछ, नमक-चीनी वाला नींबू पानी** या सादा पानी घूँट-घूँट पिएँ। 30 मिनट में आराम न हो तो डॉक्टर के पास जाएँ। || **ORS, મીઠાવાળી છાશ, મીઠું-ખાંડવાળું લીંબુ પાણી** કે સાદું પાણી ઘૂંટડે ઘૂંટડે પીઓ. 30 મિનિટમાં રાહત ન થાય તો ડૉક્ટર પાસે જાઓ.
+X No water or ORS by mouth to someone who is confused or unconscious. || भ्रमित या बेहोश व्यक्ति को मुँह से पानी या ORS न दें। || મૂંઝાયેલી કે બેભાન વ્યક્તિને મોંથી પાણી કે ORS ન આપો.
+X No paracetamol or aspirin. They do not bring down heat stroke and can harm. || पैरासिटामोल या एस्पिरिन नहीं। ये लू में असर नहीं करतीं और नुकसान कर सकती हैं। || પેરાસિટામોલ કે એસ્પિરિન નહીં. તે લૂમાં કામ કરતી નથી અને નુકસાન કરી શકે છે.
+X Do not leave a child or an old person in a parked car, even for a minute. || खड़ी कार में बच्चे या बुज़ुर्ग को एक मिनट भी न छोड़ें। || ઊભેલી કારમાં બાળક કે વૃદ્ધને એક મિનિટ પણ ન છોડો.
+. Between 12 and 3 in summer, stay indoors if you can. Drink water before you feel thirsty. Check on elders who live alone. || गरमी में 12 से 3 बजे के बीच हो सके तो घर में रहें। प्यास लगने से पहले पानी पिएँ। अकेले रहने वाले बुज़ुर्गों का हाल पूछते रहें। || ઉનાળામાં 12 થી 3 વચ્ચે બની શકે તો ઘરમાં રહો. તરસ લાગે તે પહેલાં પાણી પીઓ. એકલાં રહેતાં વડીલોની ખબર પૂછતા રહો.
+@src Resuscitation Council UK, first aid guidelines 2025 | https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+@src National Centre for Disease Control, India: heat illness manual for the community | https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/2-Training-Manual-for-Community-Members-Recognising-and-Preventing-Heat-Related-Illnesses.pdf

@@ -1,0 +1,33 @@
+@slug first-aid-child-fever-diarrhoea
+@icon fa-baby
+@group 4
+@title Child With Fever or Loose Motions: First Aid at Home
+@desc What parents can do for a child with fever, vomiting or loose motions: fluids, ORS amounts, and the danger signs that need a hospital. In three languages.
+@name Child: fever, loose motions || बच्चा: बुखार, दस्त || બાળક: તાવ, ઝાડા
+@sub Fluids first, and know the danger signs || पहले तरल दें, और ख़तरे के लक्षण पहचानें || પહેલાં પ્રવાહી આપો, અને જોખમનાં લક્ષણ ઓળખો
+@say Fever, vomiting, diarrhoea, dry mouth || बुखार, उल्टी, दस्त, सूखा मुँह || તાવ, ઊલટી, ઝાડા, સૂકું મોં
+CT Go to hospital at once, or call 112, if the child || तुरंत अस्पताल जाएँ, या 112 पर कॉल करें, अगर बच्चा || તરત હોસ્પિટલ જાઓ, અથવા 112 પર ફોન કરો, જો બાળક
+C is **under 3 months** with a temperature of **38°C (100.4°F) or more** || **3 महीने से छोटा** हो और बुखार **38°C (100.4°F) या ज़्यादा** हो || **3 મહિનાથી નાનું** હોય અને તાવ **38°C (100.4°F) કે વધુ** હોય
+C is **very drowsy, limp, or cannot drink**, or has a fit || **बहुत सुस्त या ढीला हो, पी न सके**, या दौरा पड़े || **ખૂબ ઘેનમાં કે ઢીલું હોય, પી ન શકે**, અથવા ખેંચ આવે
+C **breathes fast or with effort**, or has blue or grey lips || **तेज़ या ज़ोर लगाकर साँस ले**, या होंठ नीले या सलेटी हों || **ઝડપથી કે જોર કરીને શ્વાસ લે**, અથવા હોઠ ભૂરા કે રાખોડી હોય
+C has **sunken eyes, no tears, or no urine for 6 to 8 hours** || की **आँखें धँसी हों, आँसू न आएँ, या 6 से 8 घंटे पेशाब न हो** || ની **આંખો ઊંડી ઊતરી હોય, આંસુ ન આવે, કે 6 થી 8 કલાક પેશાબ ન થાય**
+C has a **stiff neck, or a rash that does not fade** when pressed with a glass || की **गर्दन अकड़ी हो, या दाने** काँच से दबाने पर भी न मिटें || ની **ગરદન અકડાઈ હોય, અથવા ફોલ્લી-ચકામાં** કાચથી દબાવવાથી પણ ઝાંખાં ન થાય
+# Fever || बुखार || તાવ
+1 Give **plenty to drink**: breast milk, water, dal water, chaas. Offer food, but do not force it. || **खूब तरल दें**: माँ का दूध, पानी, दाल का पानी, छाछ। खाना दें, पर ज़बरदस्ती नहीं। || **પુષ્કળ પ્રવાહી આપો**: માતાનું દૂધ, પાણી, દાળનું પાણી, છાશ. ખોરાક આપો, પણ જબરદસ્તી નહીં.
+1 Dress the child in **light cotton** and keep the room airy. || बच्चे को **हल्के सूती कपड़े** पहनाएँ और कमरा हवादार रखें। || બાળકને **હળવાં સુતરાઉ કપડાં** પહેરાવો અને ઓરડો હવાઉજાસવાળો રાખો.
+1 If the child is uncomfortable, give **paracetamol in the dose your doctor has written for the child's weight**. Under 2 months, only when a doctor says so. || बच्चा बेचैन हो तो **डॉक्टर की वज़न के अनुसार लिखी मात्रा में पैरासिटामोल** दें। 2 महीने से छोटे को केवल डॉक्टर के कहने पर। || બાળક બેચેન હોય તો **ડૉક્ટરે વજન પ્રમાણે લખેલી માત્રામાં પેરાસિટામોલ** આપો. 2 મહિનાથી નાનાને ફક્ત ડૉક્ટર કહે તો.
+1 Look at the child often, at night too. See a doctor if the fever lasts more than 2 days, or sooner if you are worried. || बच्चे को बार-बार देखें, रात में भी। बुखार 2 दिन से ज़्यादा रहे, या पहले भी चिंता हो, तो डॉक्टर को दिखाएँ। || બાળકને વારંવાર જુઓ, રાત્રે પણ. તાવ 2 દિવસથી વધુ રહે, અથવા પહેલાં પણ ચિંતા થાય, તો ડૉક્ટરને બતાવો.
+# Loose motions and vomiting || दस्त और उल्टी || ઝાડા અને ઊલટી
+1 Mix **one full ORS packet in the amount of clean water printed on it** (the large packet needs 1 litre). Use it within 24 hours. || **ORS का पूरा पैकेट उतने ही साफ़ पानी में** घोलें जितना उस पर लिखा है (बड़े पैकेट के लिए 1 लीटर)। 24 घंटे में इस्तेमाल करें। || **ORS નું આખું પૅકેટ તેના પર લખેલા માપના સ્વચ્છ પાણીમાં** ઓગાળો (મોટા પૅકેટ માટે 1 લિટર). 24 કલાકમાં વાપરો.
+1 After **every loose motion** give: **under 2 years, 50 to 100 ml** (a quarter to half a cup); **2 years and over, 100 to 200 ml** (half to one cup). || **हर दस्त के बाद** दें: **2 साल से छोटे को 50 से 100 ml** (चौथाई से आधा कप); **2 साल या बड़े को 100 से 200 ml** (आधा से एक कप)। || **દરેક ઝાડા પછી** આપો: **2 વર્ષથી નાનાને 50 થી 100 ml** (પા થી અડધો કપ); **2 વર્ષ કે મોટાને 100 થી 200 ml** (અડધો થી એક કપ).
+1 Give it in **small sips with a spoon**. If the child vomits, wait 10 minutes and start again slowly. || **चम्मच से छोटे घूँट** दें। उल्टी हो तो 10 मिनट रुकें और फिर धीरे-धीरे शुरू करें। || **ચમચીથી નાના ઘૂંટડા** આપો. ઊલટી થાય તો 10 મિનિટ રોકાઈને ફરી ધીમે ધીમે શરૂ કરો.
+1 **Keep breastfeeding and keep feeding**: khichdi, curd rice, banana. Ask the doctor about **zinc for 14 days**. || **स्तनपान और खाना जारी रखें**: खिचड़ी, दही-चावल, केला। **14 दिन ज़िंक** के बारे में डॉक्टर से पूछें। || **સ્તનપાન અને ખોરાક ચાલુ રાખો**: ખીચડી, દહીં-ભાત, કેળું. **14 દિવસ ઝિંક** વિશે ડૉક્ટરને પૂછો.
+X No ice, cold water or spirit rub to bring fever down. || बुखार उतारने के लिए बर्फ़, ठंडा पानी या स्पिरिट न मलें। || તાવ ઉતારવા બરફ, ઠંડું પાણી કે સ્પિરિટ ન ઘસો.
+X No **aspirin** for a child under 16. No ibuprofen in fever that could be dengue, or when the child is dehydrated, unless a doctor says so. || 16 साल से छोटे को **एस्पिरिन** नहीं। डेंगू की आशंका या पानी की कमी में डॉक्टर के कहे बिना आइबुप्रोफ़ेन नहीं। || 16 વર્ષથી નાનાને **એસ્પિરિન** નહીં. ડેન્ગ્યુની શંકા કે પાણીની ઊણપમાં ડૉક્ટરના કહ્યા વિના આઇબુપ્રોફેન નહીં.
+X No medicine to stop loose motions, and no antibiotic on your own. || दस्त रोकने की दवा या एंटीबायोटिक अपने आप न दें। || ઝાડા બંધ કરવાની દવા કે એન્ટિબાયોટિક જાતે ન આપો.
+X No cold drinks, packet juice or "energy" drinks in place of ORS. || ORS की जगह कोल्ड ड्रिंक, पैकेट का जूस या "एनर्जी" ड्रिंक नहीं। || ORS ને બદલે ઠંડાં પીણાં, પૅકેટનો રસ કે "એનર્જી" ડ્રિંક નહીં.
+H There is **blood in the motions**, the child vomits everything, is very thirsty, or has many watery motions. || दस्त में **ख़ून** हो, बच्चा सब उल्टी कर दे, बहुत प्यास लगे, या बहुत पतले दस्त हों। || ઝાડામાં **લોહી** હોય, બાળક બધું ઊલટી કરી નાખે, ખૂબ તરસ લાગે, અથવા ઘણા પાતળા ઝાડા થાય.
+@more first-aid-fits-seizure-epilepsy.html Fits with fever || बुखार में दौरा || તાવમાં ખેંચ
+@src NHS, high temperature in children | https://www.nhs.uk/common-health-questions/childrens-health/what-is-a-fever-high-temperature-in-children/
+@src Delhi Government health department, dengue questions and answers | https://health.delhi.gov.in/sites/default/files/Health/generic_multiple_files/faq-dengue.pdf
+@src Indian Council of Medical Research, treatment workflow: diarrhoea in children | https://icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf

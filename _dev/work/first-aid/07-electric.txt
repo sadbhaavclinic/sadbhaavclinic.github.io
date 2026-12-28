@@ -1,0 +1,27 @@
+@slug first-aid-electric-shock
+@icon fa-bolt
+@group 2
+@title Electric Shock First Aid: Switch Off First, Then Touch
+@desc What to do when someone gets an electric shock at home: cut the power, do not touch, call 112 and start CPR if needed. In English, Hindi and Gujarati.
+@name Electric shock || बिजली का झटका || વીજળીનો કરંટ
+@sub Switch off first. Do not touch the person before that || पहले बिजली बंद करें, उससे पहले व्यक्ति को न छुएँ || પહેલાં વીજળી બંધ કરો, તે પહેલાં વ્યક્તિને ન અડો
+@say Stuck to a wire, switch or machine || तार, स्विच या मशीन से चिपका || વાયર, સ્વિચ કે મશીન સાથે ચોંટેલ
+C The person **collapsed, fainted, or had a fit** || व्यक्ति **गिर गया, बेहोश हुआ, या दौरा पड़ा** || વ્યક્તિ **ઢળી પડી, બેભાન થઈ, અથવા ખેંચ આવી**
+C There is a **burn, chest pain, uneven heartbeat or breathlessness** || **जलन का घाव, छाती में दर्द, धड़कन में गड़बड़ी या साँस फूलना** हो || **દાઝ્યાનું નિશાન, છાતીમાં દુખાવો, ધબકારામાં ગરબડ કે શ્વાસ ચઢવો** હોય
+C It was a **power line, transformer or lightning** || झटका **बिजली की लाइन, ट्रांसफ़ॉर्मर या आकाशीय बिजली** से लगा || કરંટ **વીજળીની લાઇન, ટ્રાન્સફૉર્મર કે આકાશી વીજળી**નો હોય
+C The person is a **child, or pregnant** || व्यक्ति **बच्चा या गर्भवती** हो || વ્યક્તિ **બાળક કે ગર્ભવતી** હોય
+# Do this now || अभी यह करें || હમણાં આ કરો
+1 **Do not touch the person.** Switch off the **main switch (MCB)** or pull out the plug. || **व्यक्ति को न छुएँ।** **मेन स्विच (MCB)** बंद करें या प्लग निकालें। || **વ્યક્તિને ન અડો.** **મેઇન સ્વિચ (MCB)** બંધ કરો અથવા પ્લગ કાઢો.
+1 Cannot switch off a house supply? Stand on something **dry**, such as a wooden board, rubber mat or thick newspaper. Push the wire or the person's hand away with a **dry wooden or plastic stick**. || घर की बिजली बंद न हो सके? **सूखी** चीज़ पर खड़े हों, जैसे लकड़ी का पटरा, रबर मैट या अख़बार की मोटी गड्डी। **सूखी लकड़ी या प्लास्टिक की डंडी** से तार या हाथ को दूर हटाएँ। || ઘરની વીજળી બંધ ન થઈ શકે? **સૂકી** વસ્તુ પર ઊભા રહો, જેમ કે લાકડાનું પાટિયું, રબરની મૅટ કે છાપાંની જાડી થપ્પી. **સૂકી લાકડાની કે પ્લાસ્ટિકની લાકડી**થી વાયર કે હાથને દૂર ખસેડો.
+1 **Call 112.** Check: awake? breathing? If not breathing normally, **start CPR**. || **112 पर कॉल करें।** देखें: होश में है? साँस ले रहा है? ठीक से साँस न ले तो **CPR शुरू करें**। || **112 પર ફોન કરો.** જુઓ: ભાનમાં છે? શ્વાસ લે છે? બરાબર શ્વાસ ન લે તો **CPR શરૂ કરો**.
+1 Cool any burn under running tap water for 20 minutes, **only after the power is off** and well away from the wires. || जले हिस्से को 20 मिनट नल के बहते पानी से ठंडा करें, **केवल बिजली बंद होने के बाद** और तारों से दूर। || દાઝેલા ભાગને 20 મિનિટ નળના વહેતા પાણીથી ઠંડો કરો, **ફક્ત વીજળી બંધ થયા પછી** અને વાયરથી દૂર.
+> Fallen power line or transformer: stay at least 20 metres away and keep others back. Call 112 and wait until the electricity company says the power is off. A stick will not protect you. || गिरी हुई बिजली की लाइन या ट्रांसफ़ॉर्मर: कम से कम 20 मीटर दूर रहें, दूसरों को भी रोकें। 112 पर कॉल करें और बिजली कंपनी के बिजली बंद बताने तक रुकें। डंडी आपको नहीं बचाएगी। || પડેલી વીજ લાઇન કે ટ્રાન્સફૉર્મર: ઓછામાં ઓછા 20 મીટર દૂર રહો, બીજાને પણ રોકો. 112 પર ફોન કરો અને વીજ કંપની વીજળી બંધ થયાનું કહે ત્યાં સુધી રાહ જુઓ. લાકડી તમને નહીં બચાવે.
+X Do not use anything wet or made of metal. Do not stand in water. || गीली या धातु की चीज़ का इस्तेमाल न करें। पानी में खड़े न हों। || ભીની કે ધાતુની વસ્તુ ન વાપરો. પાણીમાં ઊભા ન રહો.
+X Do not bury the person in sand or mud, or rub them with oil. || व्यक्ति को रेत या मिट्टी में न दबाएँ, तेल न मलें। || વ્યક્તિને રેતી કે માટીમાં ન દાટો, તેલ ન ઘસો.
+H The shock made a mark on the skin, or the person feels unwell in any way. The skin mark can be small while the damage inside is large. || त्वचा पर निशान हो, या व्यक्ति को कुछ भी ठीक न लगे। बाहर छोटा निशान और अंदर बड़ा नुकसान हो सकता है। || ચામડી પર નિશાન હોય, અથવા વ્યક્તિને જરા પણ ઠીક ન લાગે. બહાર નાનું નિશાન અને અંદર મોટું નુકસાન હોઈ શકે.
+. Ask an electrician to fit an earth-leakage switch (RCCB or ELCB). It cuts the power in a fraction of a second. || इलेक्ट्रीशियन से अर्थ-लीकेज स्विच (RCCB या ELCB) लगवाएँ। यह पलक झपकते बिजली काट देता है। || ઇલેક્ટ્રિશિયન પાસે અર્થ-લીકેજ સ્વિચ (RCCB કે ELCB) નખાવો. તે આંખના પલકારામાં વીજળી કાપે છે.
+. Take extra care with geysers, coolers and washing machines, with wet hands, and with kite string near wires. || गीज़र, कूलर और वॉशिंग मशीन, गीले हाथ और तारों के पास पतंग की डोर से विशेष सावधानी रखें। || ગીઝર, કૂલર અને વૉશિંગ મશીન, ભીના હાથ અને વાયર પાસે પતંગની દોરીથી ખાસ સાવધાની રાખો.
+@more first-aid-cpr-not-breathing.html CPR steps || CPR के चरण || CPRનાં પગલાં
+@more first-aid-burns-scalds.html Burns || जलना || દાઝવું
+@src St John Ambulance, electric shock | https://www.sja.org.uk/first-aid-advice/electrocution/
+@src NHS, burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/

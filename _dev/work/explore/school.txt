@@ -1,0 +1,86 @@
+@slug school-eye-kit
+@title School Eye Kit: Checklist, Poster and Parent Letter
+@desc Free eye health kit for schools: a teacher's checklist with an E chart, a classroom poster and letters to parents. English, Hindi and Gujarati.
+@name School Eye Kit || स्कूल आई किट || સ્કૂલ આઇ કિટ
+@sub Free to print and share, for any school || किसी भी स्कूल के लिए, छापने और बाँटने के लिए मुफ़्त || કોઈ પણ શાળા માટે, છાપવા અને વહેંચવા માટે મફત
+@lead A child who cannot see the board rarely says so. A teacher often notices first. This kit helps a school find these children in one class period, and tell their parents kindly. || जिस बच्चे को बोर्ड नहीं दिखता, वह अक्सर बताता नहीं। सबसे पहले शिक्षक की नज़र पड़ती है। यह किट एक पीरियड में ऐसे बच्चों को पहचानने और माता-पिता को प्यार से बताने में मदद करती है। || જે બાળકને બોર્ડ દેખાતું નથી, તે મોટે ભાગે કહેતું નથી. સૌથી પહેલાં શિક્ષકનું ધ્યાન જાય છે. આ કિટ એક પિરિયડમાં આવાં બાળકોને ઓળખવામાં અને માતા-પિતાને પ્રેમથી જણાવવામાં મદદ કરે છે.
+@w cards school
+# How to use it in one week || एक सप्ताह में कैसे करें || એક અઠવાડિયામાં કેવી રીતે કરવું
+1 Monday: put up the poster and read it aloud with the class. || सोमवार: पोस्टर लगाएँ और कक्षा के साथ ज़ोर से पढ़ें। || સોમવાર: પોસ્ટર લગાવો અને વર્ગ સાથે મોટેથી વાંચો.
+1 Tuesday: send the first letter, which tells parents about the eye check. || मंगलवार: पहला पत्र भेजें, जिसमें आँख की जाँच की सूचना है। || મંગળવાર: પહેલો પત્ર મોકલો, જેમાં આંખની તપાસની જાણ છે.
+1 Wednesday and Thursday: check each child with the E chart, and fill the class record. || बुधवार और गुरुवार: E चार्ट से हर बच्चे की जाँच करें और कक्षा का रिकॉर्ड भरें। || બુધવાર અને ગુરુવાર: E ચાર્ટથી દરેક બાળકની તપાસ કરો અને વર્ગનો રેકોર્ડ ભરો.
+1 Friday: give the second letter, privately, to children who need an eye doctor. || शुक्रवार: जिन बच्चों को डॉक्टर की ज़रूरत है, उन्हें दूसरा पत्र अलग से दें। || શુક્રવાર: જે બાળકોને ડૉક્ટરની જરૂર છે, તેમને બીજો પત્ર ખાનગીમાં આપો.
+1 A month later: ask those parents what the doctor said. || एक महीने बाद: उन माता-पिता से पूछें कि डॉक्टर ने क्या कहा। || એક મહિના પછી: એ માતા-પિતાને પૂછો કે ડૉક્ટરે શું કહ્યું.
+> A school check finds children who need an examination. It does not replace one. Parents may go to any eye doctor or government hospital they choose. || स्कूल की जाँच उन बच्चों को ढूँढती है जिन्हें डॉक्टर की जाँच चाहिए। यह डॉक्टर की जाँच की जगह नहीं लेती। माता-पिता अपनी पसंद के किसी भी आँख के डॉक्टर या सरकारी अस्पताल में जा सकते हैं। || શાળાની તપાસ એવાં બાળકોને શોધે છે જેમને ડૉક્ટરની તપાસ જોઈએ. તે ડૉક્ટરની તપાસની જગ્યા લેતી નથી. માતા-પિતા પોતાની પસંદના કોઈ પણ આંખના ડૉક્ટર કે સરકારી હૉસ્પિટલમાં જઈ શકે.
+# For schools near Motera || मोटेरा के आसपास के स्कूलों के लिए || મોટેરાની આસપાસની શાળાઓ માટે
+= Questions about the kit, or about a child's result? A teacher can write to the clinic on WhatsApp. Please do not send a child's name or photograph. || किट के बारे में, या किसी बच्चे के परिणाम के बारे में सवाल है? शिक्षक क्लिनिक को WhatsApp पर लिख सकते हैं। कृपया बच्चे का नाम या फ़ोटो न भेजें। || કિટ વિશે, કે કોઈ બાળકના પરિણામ વિશે પ્રશ્ન છે? શિક્ષક ક્લિનિકને WhatsApp પર લખી શકે. કૃપા કરી બાળકનું નામ કે ફોટો ન મોકલો.
+@w askschool
+@more child-eye-test-age-guide.html When should a child have an eye test? || बच्चे की आँख की जाँच कब हो? (अंग्रेज़ी में) || બાળકની આંખની તપાસ ક્યારે? (અંગ્રેજીમાં)
+@more @myopia Short sight in children || बच्चों में चश्मे का नंबर बढ़ना || બાળકોમાં ચશ્માંના નંબર વધવા (અંગ્રેજીમાં)
+@more bright-kids-corner.html Bright Kids Corner: puzzles and learning by age || Bright Kids Corner: उम्र के अनुसार पहेलियाँ || Bright Kids Corner: ઉંમર પ્રમાણે કોયડા
+===
+@slug school-eye-checklist-teachers
+@title Teacher's Eye Checklist with E Chart for Schools
+@desc Signs of eye trouble in class, a printable 6/12 E chart with steps, a class record sheet and first aid. English, Hindi and Gujarati.
+@name Teacher's Eye Checklist || शिक्षक की आँख जाँच-सूची || શિક્ષકનું આંખ ચેકલિસ્ટ
+@sub What to notice, how to check, what to do || क्या देखें, कैसे जाँचें, क्या करें || શું જોવું, કેવી રીતે તપાસવું, શું કરવું
+@lead You do not need to be a doctor. You only need to notice, check and tell. || इसके लिए डॉक्टर होना ज़रूरी नहीं। बस देखना, जाँचना और बताना है। || તેના માટે ડૉક્ટર હોવું જરૂરી નથી. ફક્ત જોવું, તપાસવું અને જણાવવું.
+# 1. Notice: how the eyes look || 1. देखें: आँखें कैसी दिखती हैं || 1. જુઓ: આંખો કેવી દેખાય છે
+[ One eye turns in, out, up or down || एक आँख अंदर, बाहर, ऊपर या नीचे मुड़ी है || એક આંખ અંદર, બહાર, ઉપર કે નીચે વળેલી છે
+[ A white spot in the black part of the eye, or a white glow in photographs || आँख के काले हिस्से में सफ़ेद धब्बा, या फ़ोटो में सफ़ेद चमक || આંખના કાળા ભાગમાં સફેદ ડાઘ, કે ફોટામાં સફેદ ચમક
+[ Red, watery or sticky eyes, or crusted lids || लाल, पानी वाली या चिपचिपी आँखें, या पलकों पर पपड़ी || લાલ, પાણીવાળી કે ચીકણી આંખો, કે પોપચાં પર પોપડી
+[ A drooping lid, or eyes that shake || झुकी हुई पलक, या काँपती हुई आँखें || ઢળેલું પોપચું, કે ધ્રૂજતી આંખો
+# 2. Notice: what the child does || 2. देखें: बच्चा क्या करता है || 2. જુઓ: બાળક શું કરે છે
+[ Walks up to the board, or copies from a friend's book || बोर्ड के पास जाता है, या मित्र की कॉपी से उतारता है || બોર્ડ પાસે જાય છે, કે મિત્રની નોટમાંથી ઉતારે છે
+[ Holds the book very close || किताब बहुत पास रखता है || પુસ્તક બહુ નજીક રાખે છે
+[ Screws up the eyes, tilts the head or covers one eye || आँखें मिचकाता है, सिर टेढ़ा करता है या एक आँख ढकता है || આંખ ઝીણી કરે છે, માથું ત્રાંસું કરે છે કે એક આંખ ઢાંકે છે
+[ Rubs or blinks the eyes a great deal || आँखें बहुत मलता या झपकाता है || આંખો બહુ ચોળે કે પટપટાવે છે
+[ Skips lines, loses the place, or avoids reading || पंक्तियाँ छोड़ता है, जगह भूलता है, या पढ़ने से बचता है || લીટીઓ છોડે છે, જગ્યા ભૂલે છે, કે વાંચવાનું ટાળે છે
+[ Has glasses but does not wear them || चश्मा है पर पहनता नहीं || ચશ્માં છે પણ પહેરતું નથી
+# 3. Listen: what the child says || 3. सुनें: बच्चा क्या कहता है || 3. સાંભળો: બાળક શું કહે છે
+[ "I cannot see the board" || "बोर्ड दिखाई नहीं देता" || "બોર્ડ દેખાતું નથી"
+[ Headache after reading or by the end of the day || पढ़ने के बाद या दिन के अंत में सिरदर्द || વાંચ્યા પછી કે દિવસના અંતે માથાનો દુખાવો
+[ Double or blurred letters || अक्षर दो-दो या धुँधले दिखना || અક્ષર બે-બે કે ઝાંખા દેખાવા
+[ Trouble seeing in the evening || शाम को कम दिखना || સાંજે ઓછું દેખાવું
+> Any one of these is enough to advise an eye examination, even if the child passes the E chart below. A white glow or a new squint should be seen within days. || इनमें से एक भी हो तो आँख की जाँच की सलाह दें, भले ही बच्चा नीचे के E चार्ट में पास हो। सफ़ेद चमक या नया भेंगापन कुछ ही दिनों में दिखाएँ। || આમાંથી એક પણ હોય તો આંખની તપાસની સલાહ આપો, ભલે બાળક નીચેના E ચાર્ટમાં પાસ થાય. સફેદ ચમક કે નવી ત્રાંસી આંખ થોડા જ દિવસમાં બતાવો.
+# 4. Check: the E chart at 6 metres || 4. जाँचें: 6 मीटर पर E चार्ट || 4. તપાસો: 6 મીટરે E ચાર્ટ
+@w echart
+1 Print the chart at 100 per cent size. Measure the line at the bottom: it must be exactly 10 cm. || चार्ट 100 प्रतिशत आकार में छापें। नीचे की रेखा नापें: ठीक 10 सेमी होनी चाहिए। || ચાર્ટ 100 ટકા કદમાં છાપો. નીચેની લીટી માપો: બરાબર 10 સેમી હોવી જોઈએ.
+1 Put it on a well-lit wall, at the height of the child's eyes. Mark a line on the floor 6 metres away with a tape. || उसे अच्छी रोशनी वाली दीवार पर, बच्चे की आँखों की ऊँचाई पर लगाएँ। फ़ीते से नापकर 6 मीटर दूर ज़मीन पर रेखा बनाएँ। || તેને સારા પ્રકાશવાળી દીવાલ પર, બાળકની આંખની ઊંચાઈએ લગાવો. મેઝરટેપથી માપીને 6 મીટર દૂર જમીન પર લીટી દોરો.
+1 Show the child close up how to point the way the legs of the E point. || पहले पास से सिखाएँ: E की टाँगें जिधर हैं, हाथ से उधर इशारा करना है। || પહેલાં નજીકથી શીખવો: Eના પગ જે તરફ છે, હાથથી તે તરફ બતાવવાનું.
+1 If the child has glasses for distance, keep them on. || दूर का चश्मा हो तो पहने रहने दें। || દૂરનાં ચશ્માં હોય તો પહેરેલાં રાખો.
+1 Cover the left eye with a card, without pressing. Test the right eye. Then change over. Watch for peeping. || बाईं आँख को कार्ड से ढकें, दबाएँ नहीं। दाईं आँख जाँचें। फिर बदलें। ध्यान रखें कि बच्चा झाँके नहीं। || ડાબી આંખ કાર્ડથી ઢાંકો, દબાવો નહીં. જમણી આંખ તપાસો. પછી બદલો. ધ્યાન રાખો કે બાળક ડોકિયું ન કરે.
+1 Turn the sheet upside down for the second eye, so the order cannot be remembered. || दूसरी आँख के लिए काग़ज़ उल्टा कर दें, ताकि क्रम याद न रहे। || બીજી આંખ માટે કાગળ ઊંધો કરો, જેથી ક્રમ યાદ ન રહે.
+1 Four or five right out of five: that eye passes. Three or fewer: advise an eye examination. || पाँच में से चार या पाँच सही: वह आँख पास। तीन या कम: आँख की जाँच की सलाह दें। || પાંચમાંથી ચાર કે પાંચ સાચા: તે આંખ પાસ. ત્રણ કે ઓછા: આંખની તપાસની સલાહ આપો.
+> This is the 6/12 line, often used for school checks from about 5 years of age. Check children one at a time, and never read out a result in front of the class. || यह 6/12 की पंक्ति है, जो लगभग 5 वर्ष की उम्र से स्कूल की जाँच में अक्सर काम आती है। बच्चों को एक-एक करके जाँचें, और परिणाम कक्षा के सामने कभी न पढ़ें। || આ 6/12ની લીટી છે, જે લગભગ 5 વર્ષની ઉંમરથી શાળાની તપાસમાં ઘણી વાર વપરાય છે. બાળકોને એક પછી એક તપાસો, અને પરિણામ વર્ગની સામે કદી ન વાંચો.
+# 5. Write it down || 5. लिखकर रखें || 5. લખી રાખો
+@w record
+# In the classroom || कक्षा में || વર્ગમાં
+. Until the glasses come, seat the child in front, near the middle. || चश्मा आने तक बच्चे को आगे, बीच के पास बैठाएँ। || ચશ્માં આવે ત્યાં સુધી બાળકને આગળ, વચ્ચેની નજીક બેસાડો.
+. Write large on the board, with clean dark lines, and read it aloud as you write. || बोर्ड पर बड़ा और साफ़ लिखें, और लिखते हुए पढ़ें। || બોર્ડ પર મોટું અને ચોખ્ખું લખો, અને લખતાં લખતાં વાંચો.
+. Send children out to play in daylight at every break. Time outdoors helps prevent short sight. || हर छुट्टी में बच्चों को दिन की रोशनी में खेलने भेजें। बाहर बिताया समय निकट दृष्टि से बचाने में मदद करता है। || દરેક રિસેસમાં બાળકોને દિવસના પ્રકાશમાં રમવા મોકલો. બહાર વિતાવેલો સમય દૂરનું ઝાંખું દેખાવાથી બચાવવામાં મદદ કરે છે.
+. Stop teasing about glasses or patches on the first day. || चश्मे या पट्टी पर चिढ़ाना पहले ही दिन रोकें। || ચશ્માં કે પટ્ટી વિશે ચીડવવાનું પહેલા જ દિવસે અટકાવો.
+# First aid for the eye at school || स्कूल में आँख का प्राथमिक उपचार || શાળામાં આંખની પ્રાથમિક સારવાર
+@w firstaid
+@src Community Eye Health Journal: vision screening in schools | https://archive.cehjournal.org/?p=25204
+===
+@slug classroom-eye-care-poster
+@title Classroom Eye Care Poster to Print Free (A4)
+@desc A colourful A4 poster with six eye care habits for children. Print it for the classroom wall in English, Hindi or Gujarati.
+@name Classroom Poster || कक्षा का पोस्टर || વર્ગનું પોસ્ટર
+@sub Six habits for strong eyes, on one A4 sheet || मज़बूत आँखों की छह आदतें, एक A4 पन्ने पर || સ્વસ્થ આંખોની છ આદતો, એક A4 પાના પર
+@lead Choose the language, press Print, and put it on the wall. It also prints well in black and white, and on A3. || भाषा चुनें, प्रिंट दबाएँ, और दीवार पर लगाएँ। यह ब्लैक एंड व्हाइट में और A3 पर भी अच्छा छपता है। || ભાષા પસંદ કરો, પ્રિન્ટ દબાવો, અને દીવાલ પર લગાવો. તે બ્લૅક ઍન્ડ વ્હાઇટમાં અને A3 પર પણ સારું છપાય છે.
+@w poster
+# Talk about it in class || कक्षा में चर्चा करें || વર્ગમાં ચર્ચા કરો
+. Which of the six did you do yesterday? || छह में से कौन-सी आदत आपने कल निभाई? || છમાંથી કઈ આદત તમે ગઈકાલે પાળી?
+. How far is the board from the last bench? Guess, then measure. || आखिरी बेंच से बोर्ड कितनी दूर है? अंदाज़ा लगाएँ, फिर नापें। || છેલ્લી બેન્ચથી બોર્ડ કેટલું દૂર છે? અંદાજ લગાવો, પછી માપો.
+. Close your eyes for one minute. What did you hear that you had not noticed? || एक मिनट आँखें बंद करें। ऐसा क्या सुना जो पहले ध्यान में नहीं आया था? || એક મિનિટ આંખ બંધ કરો. એવું શું સાંભળ્યું જે પહેલાં ધ્યાનમાં નહોતું આવ્યું?
+. How would you help a friend who cannot see the board? || जिस मित्र को बोर्ड नहीं दिखता, उसकी मदद कैसे करेंगे? || જે મિત્રને બોર્ડ દેખાતું નથી, તેને કેવી રીતે મદદ કરશો?
+===
+@slug school-eye-letter-to-parents
+@title Letter to Parents About a School Eye Check
+@desc Two ready letters from school to parents: a notice of the eye check, and a referral with a reply slip. English, Hindi and Gujarati.
+@name Letters to Parents || माता-पिता को पत्र || માતા-પિતાને પત્ર
+@sub Fill, print and sign || भरें, छापें और हस्ताक्षर करें || ભરો, છાપો અને સહી કરો
+@lead Fill in the school details once. Leave the child's name blank if you want to print many copies and write by hand. || स्कूल का विवरण एक बार भरें। बहुत सी प्रतियाँ छापनी हों तो बच्चे का नाम खाली छोड़ें और हाथ से लिखें। || શાળાની વિગત એક વાર ભરો. ઘણી નકલ છાપવી હોય તો બાળકનું નામ ખાલી રાખો અને હાથે લખો.
+@w letter

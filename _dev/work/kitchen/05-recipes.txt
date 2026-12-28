@@ -1,0 +1,139 @@
+@slug kitchen-healthy-recipes
+@title Healthy Indian Vegetarian Recipes: Low Salt, No Sugar
+@desc Twelve everyday vegetarian recipes for diabetes, blood pressure and eye health: khichdi, rotlo, dal, shaak, pudla, chaas and more, in three languages.
+@name Healthy recipes || सेहतमंद व्यंजन || સ્વસ્થ વાનગીઓ
+@short Twelve everyday dishes, low in salt, with no added sugar || रोज़ के बारह व्यंजन, नमक कम, चीनी नहीं || રોજની બાર વાનગી, મીઠું ઓછું, ખાંડ નહીં
+@sub Twelve everyday vegetarian dishes for the whole family || पूरे परिवार के लिए रोज़ के बारह शाकाहारी व्यंजन || આખા પરિવાર માટે રોજની બાર શાકાહારી વાનગી
+@lead Low in salt, measured in oil and without added sugar. Each recipe serves four unless it says otherwise. || नमक कम, तेल नापकर और ऊपर से चीनी नहीं। अलग से न लिखा हो तो हर व्यंजन चार लोगों के लिए है। || મીઠું ઓછું, તેલ માપીને અને ઉપરથી ખાંડ નહીં. અલગ ન લખ્યું હોય તો દરેક વાનગી ચાર વ્યક્તિ માટે છે.
+@icon bhindi
+@pic greens mag gajar curd ringan
+@src ICMR-National Institute of Nutrition: Dietary Guidelines for Indians, 2024 :: https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf
+@src ICMR-National Institute of Nutrition: Dietary Guidelines for Indians, a manual :: https://nin.res.in/downloads/DietaryGuidelinesforNINwebsite.pdf
+@src World Health Organization: salt reduction :: https://www.who.int/news-room/fact-sheets/detail/salt-reduction
+@src Bottle gourd juice poisoning (case report and advice) :: https://pmc.ncbi.nlm.nih.gov/articles/PMC4677076
+# cook | What shall we cook? || क्या पकाएँ? || શું રાંધીએ?
+= Spoons are level: 1 teaspoon is 5 ml and 1 tablespoon is 15 ml. The recipes themselves are our own. || चम्मच समतल नाप की हैं: छोटी चम्मच 5 मि.ली., बड़ी चम्मच 15 मि.ली.। ये विधियाँ हमारी अपनी लिखी हैं। || ચમચી સપાટ માપની છે: નાની ચમચી 5 મિ.લી., મોટી ચમચી 15 મિ.લી. આ રીતો અમારી પોતાની લખેલી છે.
+@w filter
+@w index
+R khichdi :: d b e q :: Vegetable khichdi || सब्ज़ियों वाली खिचड़ी || શાકવાળી ખીચડી :: 30 minutes, after soaking || भिगोने के बाद 30 मिनट || પલાળ્યા પછી 30 મિનિટ
+RI ½ cup rice || ½ कप चावल || ½ કપ ચોખા
+RI ½ cup split mag dal with skin || ½ कप छिलके वाली मूँग दाल || ½ કપ ફોતરાંવાળી મગની દાળ
+RI 2 cups chopped carrot, peas and dudhi || 2 कप कटी गाजर, मटर और लौकी || 2 કપ સમારેલાં ગાજર, વટાણા અને દૂધી
+RI 2 cups chopped palak || 2 कप कटा पालक || 2 કપ સમારેલી પાલક
+RI 1 tablespoon oil or ghee || 1 बड़ी चम्मच तेल या घी || 1 મોટી ચમચી તેલ કે ઘી
+RI Cumin, hing, ginger, turmeric || जीरा, हींग, अदरक, हल्दी || જીરું, હિંગ, આદુ, હળદર
+RI ½ teaspoon salt || ½ छोटी चम्मच नमक || ½ નાની ચમચી મીઠું
+RS Wash the rice and dal and soak them for 20 minutes. || चावल और दाल धोकर 20 मिनट भिगोएँ। || ચોખા અને દાળ ધોઈને 20 મિનિટ પલાળો.
+RS Heat the oil in a cooker. Add cumin, hing, ginger and turmeric. || कुकर में तेल गरम करें। जीरा, हींग, अदरक और हल्दी डालें। || કૂકરમાં તેલ ગરમ કરો. જીરું, હિંગ, આદુ અને હળદર નાખો.
+RS Add the vegetables, rice, dal and 4 cups of water. Cook for 3 whistles. || सब्ज़ियाँ, चावल, दाल और 4 कप पानी डालें। 3 सीटी आने दें। || શાક, ચોખા, દાળ અને 4 કપ પાણી નાખો. 3 સીટી વગાડો.
+RS Open, stir in the palak and salt, and cook for 3 minutes. || खोलकर पालक और नमक मिलाएँ, 3 मिनट पकाएँ। || ખોલીને પાલક અને મીઠું ભેળવો, 3 મિનિટ ચડવા દો.
+RG Equal rice and dal means more protein and a gentler rise in sugar than plain rice. || चावल और दाल बराबर होने से प्रोटीन ज़्यादा मिलता है, और सादे चावल के मुक़ाबले शुगर धीमे बढ़ती है। || ચોખા અને દાળ સરખાં હોવાથી પ્રોટીન વધુ મળે છે, અને સાદા ભાત કરતાં સુગર ધીમે વધે છે.
+R rotlo :: d b e q :: Bajra and methi rotlo || बाजरा-मेथी की रोटी || બાજરી-મેથીનો રોટલો :: 25 minutes, makes 4 || 25 मिनट, 4 रोटी || 25 મિનિટ, 4 રોટલા
+RI 2 cups bajra flour || 2 कप बाजरे का आटा || 2 કપ બાજરીનો લોટ
+RI 1 cup finely chopped methi || 1 कप बारीक कटी मेथी || 1 કપ ઝીણી સમારેલી મેથી
+RI Garlic, green chilli and 1 tablespoon til || लहसुन, हरी मिर्च और 1 बड़ी चम्मच तिल || લસણ, લીલું મરચું અને 1 મોટી ચમચી તલ
+RI About 1 cup hot water || लगभग 1 कप गरम पानी || આશરે 1 કપ ગરમ પાણી
+RS Mix everything and add hot water slowly. Knead well with the heel of the hand. || सब मिलाएँ और धीरे-धीरे गरम पानी डालें। हथेली से अच्छी तरह मसलकर गूँधें। || બધું ભેળવો અને ધીમે ધીમે ગરમ પાણી નાખો. હથેળીથી મસળીને બાંધો.
+RS Pat into 4 rounds between wet palms or on a sheet. || गीली हथेलियों के बीच या शीट पर 4 गोल रोटी थपें। || ભીની હથેળી વચ્ચે કે શીટ પર 4 રોટલા ટીપો.
+RS Cook on a hot clay or iron tava, 2 to 3 minutes a side, then briefly on the flame. || गरम मिट्टी या लोहे के तवे पर दोनों तरफ़ 2–3 मिनट सेंकें, फिर थोड़ा आँच पर। || ગરમ માટી કે લોખંડની તાવડી પર બંને બાજુ 2–3 મિનિટ શેકો, પછી થોડું સીધી આંચ પર.
+RG One rotlo is a full portion of starch. Eat it with a shaak and kadhi or curd. || एक रोटी स्टार्च की पूरी मात्रा है। सब्ज़ी और कढ़ी या दही के साथ खाएँ। || એક રોટલો સ્ટાર્ચનું પૂરું પ્રમાણ છે. શાક અને કઢી કે દહીં સાથે ખાઓ.
+R usal :: d b q :: Sprouted mag usal || अंकुरित मूँग की उसल || ફણગાવેલા મગનું ઉસળ :: 20 minutes, with ready sprouts || अंकुर तैयार हों तो 20 मिनट || ફણગા તૈયાર હોય તો 20 મિનિટ
+RI 3 cups sprouted mag || 3 कप अंकुरित मूँग || 3 કપ ફણગાવેલા મગ
+RI 1 onion, 2 tomatoes, chopped || 1 प्याज़, 2 टमाटर, कटे हुए || 1 ડુંગળી, 2 ટામેટાં, સમારેલાં
+RI 1 tablespoon oil, rai, curry leaves, garlic || 1 बड़ी चम्मच तेल, राई, करी पत्ता, लहसुन || 1 મોટી ચમચી તેલ, રાઈ, મીઠો લીમડો, લસણ
+RI Turmeric, red chilli, ½ teaspoon salt || हल्दी, लाल मिर्च, ½ छोटी चम्मच नमक || હળદર, લાલ મરચું, ½ નાની ચમચી મીઠું
+RI Lemon and coriander || नींबू और हरा धनिया || લીંબુ અને કોથમીર
+RS Heat the oil and let the rai pop. Add curry leaves, garlic and onion, and cook until soft. || तेल में राई चटकाएँ। करी पत्ता, लहसुन और प्याज़ डालकर नरम होने तक पकाएँ। || તેલમાં રાઈ તતડાવો. મીઠો લીમડો, લસણ અને ડુંગળી નાખી નરમ થાય ત્યાં સુધી સાંતળો.
+RS Add tomato and spices, then the sprouts and 1 cup of water. || टमाटर और मसाले डालें, फिर अंकुरित मूँग और 1 कप पानी। || ટામેટાં અને મસાલા નાખો, પછી ફણગાવેલા મગ અને 1 કપ પાણી.
+RS Cover and cook for 10 minutes until soft. Add the salt, lemon and coriander last. || ढककर 10 मिनट नरम होने तक पकाएँ। अंत में नमक, नींबू और धनिया डालें। || ઢાંકીને 10 મિનિટ નરમ થાય ત્યાં સુધી ચડાવો. છેલ્લે મીઠું, લીંબુ અને કોથમીર નાખો.
+RG Always cook sprouts well for children, older people and pregnant women, because raw sprouts can carry germs. || बच्चों, बुज़ुर्गों और गर्भवती महिलाओं के लिए अंकुर हमेशा अच्छी तरह पकाएँ, कच्चे अंकुर में कीटाणु हो सकते हैं। || બાળકો, વડીલો અને ગર્ભવતી મહિલાઓ માટે ફણગા હંમેશાં બરાબર રાંધો, કાચા ફણગામાં જંતુ હોઈ શકે.
+R palakdal :: d b e q :: Palak mag dal || पालक मूँग दाल || પાલક મગની દાળ :: 25 minutes || 25 मिनट || 25 મિનિટ
+RI ¾ cup yellow mag dal || ¾ कप धुली मूँग दाल || ¾ કપ મોગર દાળ
+RI 4 cups chopped palak || 4 कप कटा पालक || 4 કપ સમારેલી પાલક
+RI 1 tomato, ginger, 6 cloves garlic || 1 टमाटर, अदरक, 6 कली लहसुन || 1 ટામેટું, આદુ, 6 કળી લસણ
+RI 1 tablespoon oil, cumin, hing, 1 dry chilli || 1 बड़ी चम्मच तेल, जीरा, हींग, 1 सूखी मिर्च || 1 મોટી ચમચી તેલ, જીરું, હિંગ, 1 સૂકું મરચું
+RI ½ teaspoon salt, juice of 1 lemon || ½ छोटी चम्मच नमक, 1 नींबू का रस || ½ નાની ચમચી મીઠું, 1 લીંબુનો રસ
+RS Cook the dal, tomato, ginger and turmeric in 3 cups of water until soft. || दाल, टमाटर, अदरक और हल्दी को 3 कप पानी में नरम होने तक पकाएँ। || દાળ, ટામેટું, આદુ અને હળદર 3 કપ પાણીમાં નરમ થાય ત્યાં સુધી બાફો.
+RS Add the palak and salt, and cook for 3 to 4 minutes only. || पालक और नमक डालकर केवल 3–4 मिनट पकाएँ। || પાલક અને મીઠું નાખી ફક્ત 3–4 મિનિટ ચડવા દો.
+RS Heat the oil, brown the garlic with cumin, hing and chilli, and pour it over. Add lemon off the heat. || तेल में जीरा, हींग और मिर्च के साथ लहसुन लाल करें और दाल पर डालें। आँच बंद कर नींबू डालें। || તેલમાં જીરું, હિંગ અને મરચાં સાથે લસણ લાલ કરો અને દાળ પર રેડો. ગેસ બંધ કરીને લીંબુ નાખો.
+RG Palak gives lutein for the retina. A little oil helps the body take it in. || पालक से रेटिना के लिए ल्यूटिन मिलता है। थोड़ा तेल उसे शरीर में पहुँचाने में मदद करता है। || પાલકમાંથી રેટિના માટે લ્યુટિન મળે છે. થોડું તેલ તેને શરીરમાં પહોંચાડવામાં મદદ કરે છે.
+RC **On warfarin?** Keep the amount of palak about the same each week. **Kidney disease or kidney stones?** Ask your doctor how much palak suits you. || **वारफेरिन लेते हैं?** पालक की मात्रा हर हफ़्ते लगभग एक जैसी रखें। **किडनी की बीमारी या पथरी है?** डॉक्टर से पूछें कि कितना पालक ठीक है। || **વોરફેરિન લો છો?** પાલકનું પ્રમાણ દર અઠવાડિયે લગભગ સરખું રાખો. **કિડનીની બીમારી કે પથરી છે?** ડૉક્ટરને પૂછો કે કેટલી પાલક બરાબર.
+R muthiya :: d b e :: Steamed methi muthiya || भाप में पके मेथी मुठिया || બાફેલાં મેથીનાં મૂઠિયાં :: 40 minutes || 40 मिनट || 40 મિનિટ
+RI 2 cups chopped methi || 2 कप कटी मेथी || 2 કપ સમારેલી મેથી
+RI 1 cup grated dudhi || 1 कप कद्दूकस लौकी || 1 કપ છીણેલી દૂધી
+RI ¾ cup coarse wheat flour, ½ cup besan || ¾ कप मोटा गेहूँ का आटा, ½ कप बेसन || ¾ કપ ઘઉંનો જાડો લોટ, ½ કપ બેસન
+RI ¼ cup curd, ginger, green chilli, turmeric || ¼ कप दही, अदरक, हरी मिर्च, हल्दी || ¼ કપ દહીં, આદુ, લીલું મરચું, હળદર
+RI ½ teaspoon salt || ½ छोटी चम्मच नमक || ½ નાની ચમચી મીઠું
+RI 1 tablespoon oil, rai and til to finish || ऊपर से छौंक: 1 बड़ी चम्मच तेल, राई और तिल || વઘાર માટે 1 મોટી ચમચી તેલ, રાઈ અને તલ
+RS Mix all but the last line into a soft dough. The dudhi gives enough water. || छौंक की चीज़ें छोड़कर सब मिलाकर नरम आटा बनाएँ। लौकी का पानी काफ़ी है। || વઘાર સિવાયનું બધું ભેળવી નરમ લોટ બાંધો. દૂધીનું પાણી પૂરતું છે.
+RS Shape into rolls and steam for 20 minutes, until a knife comes out clean. || लंबे रोल बनाकर 20 मिनट भाप में पकाएँ, जब तक चाकू साफ़ न निकले। || લાંબા વાટા બનાવી 20 મિનિટ વરાળમાં બાફો, ચપ્પુ સાફ નીકળે ત્યાં સુધી.
+RS Cool, slice, and toss in the hot oil with rai and til. || ठंडा कर काटें, और राई-तिल वाले गरम तेल में हल्का चलाएँ। || ઠંડાં કરી કાપો, અને રાઈ-તલના ગરમ તેલમાં હલાવો.
+RG Steamed, not fried, and no soda is needed. || भाप में पके, तले नहीं, और सोडे की ज़रूरत नहीं। || બાફેલાં, તળેલાં નહીં, અને સોડાની જરૂર નથી.
+R pudla :: d b q :: Mag dal pudla || मूँग दाल का चीला || મગની દાળના પૂડલા :: 25 minutes, after soaking 3 hours. Makes 8 || 3 घंटे भिगोने के बाद 25 मिनट। 8 चीले || 3 કલાક પલાળ્યા પછી 25 મિનિટ. 8 પૂડલા
+RI 1 cup split mag dal with skin, soaked || 1 कप छिलके वाली मूँग दाल, भीगी हुई || 1 કપ ફોતરાંવાળી મગની દાળ, પલાળેલી
+RI 1 cup grated carrot, dudhi or chopped palak || 1 कप कद्दूकस गाजर, लौकी या कटा पालक || 1 કપ છીણેલું ગાજર, દૂધી કે સમારેલી પાલક
+RI Ginger, green chilli, cumin, coriander || अदरक, हरी मिर्च, जीरा, हरा धनिया || આદુ, લીલું મરચું, જીરું, કોથમીર
+RI ½ teaspoon salt, 4 teaspoons oil || ½ छोटी चम्मच नमक, 4 छोटी चम्मच तेल || ½ નાની ચમચી મીઠું, 4 નાની ચમચી તેલ
+RS Grind the soaked dal with ginger, chilli and a little water to a thick batter. || भीगी दाल को अदरक, मिर्च और थोड़े पानी के साथ गाढ़ा पीसें। || પલાળેલી દાળને આદુ, મરચું અને થોડા પાણી સાથે જાડું વાટો.
+RS Stir in the vegetables, cumin, coriander and salt. || सब्ज़ी, जीरा, धनिया और नमक मिलाएँ। || શાક, જીરું, કોથમીર અને મીઠું ભેળવો.
+RS Spread thin on a hot tava with ½ teaspoon of oil. Cook both sides until golden. || गरम तवे पर ½ छोटी चम्मच तेल में पतला फैलाएँ। दोनों तरफ़ सुनहरा सेंकें। || ગરમ તવા પર ½ નાની ચમચી તેલમાં પાતળો પાથરો. બંને બાજુ સોનેરી શેકો.
+RG A breakfast with good protein. Eat it with green chutney in place of pickle. || अच्छे प्रोटीन वाला नाश्ता। अचार की जगह हरी चटनी के साथ खाएँ। || સારા પ્રોટીનવાળો નાસ્તો. અથાણાને બદલે લીલી ચટણી સાથે ખાઓ.
+R karela :: d b :: Karela and onion shaak || करेला-प्याज़ की सब्ज़ी || કારેલાં-ડુંગળીનું શાક :: 35 minutes || 35 मिनट || 35 મિનિટ
+RI 500 g karela, thinly sliced || 500 ग्राम करेला, पतला कटा || 500 ગ્રામ કારેલાં, પાતળાં સમારેલાં
+RI 2 onions, sliced || 2 प्याज़, लंबे कटे || 2 ડુંગળી, લાંબી સમારેલી
+RI 1½ tablespoons oil, cumin, hing || 1½ बड़ी चम्मच तेल, जीरा, हींग || 1½ મોટી ચમચી તેલ, જીરું, હિંગ
+RI Turmeric, coriander powder, red chilli, amchur || हल्दी, धनिया पाउडर, लाल मिर्च, अमचूर || હળદર, ધાણાજીરું, લાલ મરચું, આમચૂર
+RI 2 tablespoons roasted peanut powder, ½ teaspoon salt || 2 बड़ी चम्मच भुनी मूँगफली का चूरा, ½ छोटी चम्मच नमक || 2 મોટી ચમચી શેકેલી સિંગનો ભૂકો, ½ નાની ચમચી મીઠું
+RS To reduce bitterness, blanch the slices in boiling water for 2 minutes and drain. This needs no extra salt. || कड़वाहट घटाने के लिए टुकड़ों को 2 मिनट उबलते पानी में रखकर छान लें। इसमें ऊपर से नमक नहीं लगता। || કડવાશ ઘટાડવા ટુકડાને 2 મિનિટ ઊકળતા પાણીમાં રાખી નિતારો. આમાં વધારાનું મીઠું નથી જોઈતું.
+RS Cook the cumin, hing and onion in the oil until light brown. Add the karela and cook uncovered for 12 to 15 minutes. || तेल में जीरा, हींग और प्याज़ हल्का भूरा करें। करेला डालकर बिना ढके 12–15 मिनट पकाएँ। || તેલમાં જીરું, હિંગ અને ડુંગળી આછી બદામી કરો. કારેલાં નાખી ઢાંક્યા વગર 12–15 મિનિટ ચડવા દો.
+RS Add the spices, peanut powder and salt, and cook for 2 minutes more. || मसाले, मूँगफली का चूरा और नमक डालकर 2 मिनट और पकाएँ। || મસાલા, સિંગનો ભૂકો અને મીઠું નાખી 2 મિનિટ વધુ ચડવા દો.
+RG A good vegetable, not a medicine. It does not replace diabetes tablets. || अच्छी सब्ज़ी है, दवा नहीं। यह डायबिटीज़ की गोली की जगह नहीं लेती। || સારું શાક છે, દવા નહીં. તે ડાયાબિટીસની ગોળીની જગ્યા લેતું નથી.
+R dudhichana :: d b :: Dudhi chana dal || लौकी चना दाल || દૂધી ચણાની દાળ :: 35 minutes, after soaking 1 hour || 1 घंटा भिगोने के बाद 35 मिनट || 1 કલાક પલાળ્યા પછી 35 મિનિટ
+RI ¾ cup chana dal, soaked || ¾ कप चना दाल, भीगी हुई || ¾ કપ ચણાની દાળ, પલાળેલી
+RI 4 cups dudhi in cubes || 4 कप लौकी के टुकड़े || 4 કપ દૂધીના ટુકડા
+RI 1 tomato, ginger, green chilli || 1 टमाटर, अदरक, हरी मिर्च || 1 ટામેટું, આદુ, લીલું મરચું
+RI 1 tablespoon oil, rai, cumin, hing || 1 बड़ी चम्मच तेल, राई, जीरा, हींग || 1 મોટી ચમચી તેલ, રાઈ, જીરું, હિંગ
+RI Turmeric, coriander powder, ½ teaspoon salt, lemon || हल्दी, धनिया पाउडर, ½ छोटी चम्मच नमक, नींबू || હળદર, ધાણાજીરું, ½ નાની ચમચી મીઠું, લીંબુ
+RS Taste a small piece of the dudhi first. If it is bitter, throw it away. || पहले लौकी का छोटा टुकड़ा चखें। कड़वी हो तो फेंक दें। || પહેલાં દૂધીનો નાનો ટુકડો ચાખો. કડવી હોય તો ફેંકી દો.
+RS Heat the oil in a cooker and add rai, cumin, hing, ginger, chilli and tomato. || कुकर में तेल गरम कर राई, जीरा, हींग, अदरक, मिर्च और टमाटर डालें। || કૂકરમાં તેલ ગરમ કરી રાઈ, જીરું, હિંગ, આદુ, મરચું અને ટામેટું નાખો.
+RS Add the dal, dudhi, spices and 1½ cups of water. Cook for 3 whistles. Finish with salt and lemon. || दाल, लौकी, मसाले और 1½ कप पानी डालें। 3 सीटी दें। अंत में नमक और नींबू डालें। || દાળ, દૂધી, મસાલા અને 1½ કપ પાણી નાખો. 3 સીટી વગાડો. છેલ્લે મીઠું અને લીંબુ નાખો.
+RC **Never drink or eat bitter dudhi, raw or as juice.** Its natural poison can cause severe vomiting and bleeding from the stomach. || **कड़वी लौकी कभी न खाएँ, न उसका रस पिएँ।** उसका प्राकृतिक ज़हर तेज़ उल्टी और पेट में ख़ून बहने का कारण बन सकता है। || **કડવી દૂધી ક્યારેય ન ખાઓ, ન તેનો રસ પીઓ.** તેનું કુદરતી ઝેર ભારે ઊલટી અને પેટમાં લોહી વહેવાનું કારણ બની શકે.
+R kadhi :: b d e q :: Drumstick kadhi || सहजन की कढ़ी || સરગવાની કઢી :: 25 minutes || 25 मिनट || 25 મિનિટ
+RI 2 drumsticks in pieces, and a handful of their leaves if you have them || 2 सहजन की फली के टुकड़े, मिले तो मुट्ठी भर पत्ते भी || 2 સરગવાની સિંગના ટુકડા, મળે તો મુઠ્ઠીભર પાન પણ
+RI 1½ cups curd, 2 tablespoons besan || 1½ कप दही, 2 बड़ी चम्मच बेसन || 1½ કપ દહીં, 2 મોટી ચમચી બેસન
+RI Ginger, green chilli, curry leaves, cinnamon, cloves || अदरक, हरी मिर्च, करी पत्ता, दालचीनी, लौंग || આદુ, લીલું મરચું, મીઠો લીમડો, તજ, લવિંગ
+RI 2 teaspoons ghee or oil, cumin, hing || 2 छोटी चम्मच घी या तेल, जीरा, हींग || 2 નાની ચમચી ઘી કે તેલ, જીરું, હિંગ
+RI ½ teaspoon salt || ½ छोटी चम्मच नमक || ½ નાની ચમચી મીઠું
+RS Boil the drumstick in 2 cups of water until soft. Keep the water. || सहजन को 2 कप पानी में नरम होने तक उबालें। पानी न फेंकें। || સરગવાને 2 કપ પાણીમાં નરમ થાય ત્યાં સુધી બાફો. પાણી ન ફેંકો.
+RS Whisk the curd and besan smooth, and add to the drumstick with ginger and chilli. || दही और बेसन को अच्छी तरह फेंटें, और अदरक-मिर्च के साथ सहजन में डालें। || દહીં અને બેસન એકરસ વલોવો, અને આદુ-મરચાં સાથે સરગવામાં નાખો.
+RS Stir on a low flame until it comes to the boil, then simmer for 8 minutes. || धीमी आँच पर उबाल आने तक चलाते रहें, फिर 8 मिनट पकाएँ। || ધીમી આંચે ઊભરો આવે ત્યાં સુધી હલાવો, પછી 8 મિનિટ ઊકળવા દો.
+RS Temper with ghee, cumin, hing, cinnamon, cloves and curry leaves. Add the salt last. || घी, जीरा, हींग, दालचीनी, लौंग और करी पत्ते का छौंक दें। नमक अंत में डालें। || ઘી, જીરું, હિંગ, તજ, લવિંગ અને મીઠા લીમડાનો વઘાર કરો. મીઠું છેલ્લે નાખો.
+RG No sugar or jaggery. Drumstick leaves are rich in the vitamin A family. || चीनी या गुड़ नहीं। सहजन की पत्तियों में विटामिन A वाले तत्व भरपूर होते हैं। || ખાંડ કે ગોળ નહીં. સરગવાનાં પાનમાં વિટામિન A આપતાં તત્ત્વ ભરપૂર હોય છે.
+R chaat :: d b e q :: Chana kachumber || चना कचूमर || ચણા કચુંબર :: 15 minutes, with boiled chana || चना उबला हो तो 15 मिनट || ચણા બાફેલા હોય તો 15 મિનિટ
+RI 2 cups boiled black or white chana, cooked without salt || 2 कप उबले काले या सफ़ेद चने, बिना नमक के || 2 કપ બાફેલા કાળા કે સફેદ ચણા, મીઠા વગર
+RI 2 cups cucumber, tomato, carrot and capsicum, chopped || 2 कप खीरा, टमाटर, गाजर और शिमला मिर्च, कटे हुए || 2 કપ કાકડી, ટામેટાં, ગાજર અને કેપ્સિકમ, સમારેલાં
+RI 2 tablespoons roasted unsalted peanuts || 2 बड़ी चम्मच भुनी मूँगफली, बिना नमक || 2 મોટી ચમચી શેકેલી સિંગ, મીઠા વગર
+RI Juice of 1 lemon, roasted cumin, pepper, coriander || 1 नींबू का रस, भुना जीरा, काली मिर्च, हरा धनिया || 1 લીંબુનો રસ, શેકેલું જીરું, મરી, કોથમીર
+RI ¼ teaspoon salt, or none || ¼ छोटी चम्मच नमक, या बिना नमक || ¼ નાની ચમચી મીઠું, કે મીઠા વગર
+RS Wash the vegetables well before cutting them. || काटने से पहले सब्ज़ियाँ अच्छी तरह धोएँ। || કાપતાં પહેલાં શાક બરાબર ધોઈ લો.
+RS Mix everything, with the lemon and salt at the last minute. || सब मिलाएँ, नींबू और नमक आख़िर में। || બધું ભેળવો, લીંબુ અને મીઠું છેલ્લે.
+RG A good answer to 5 pm hunger, in place of farsan. || शाम 5 बजे की भूख का अच्छा जवाब, नमकीन की जगह। || સાંજે 5 વાગ્યાની ભૂખનો સારો જવાબ, ફરસાણની જગ્યાએ.
+R chaas :: b d q :: Mint chaas with little salt || कम नमक की पुदीना छाछ || ઓછા મીઠાની ફુદીના છાશ :: 5 minutes || 5 मिनट || 5 મિનિટ
+RI 1½ cups fresh curd || 1½ कप ताज़ा दही || 1½ કપ તાજું દહીં
+RI 3 cups cold water || 3 कप ठंडा पानी || 3 કપ ઠંડું પાણી
+RI A handful of mint and coriander, a little ginger || मुट्ठी भर पुदीना और धनिया, थोड़ी अदरक || મુઠ્ઠીભર ફુદીનો અને કોથમીર, થોડું આદુ
+RI 1 teaspoon roasted cumin powder || 1 छोटी चम्मच भुना जीरा पाउडर || 1 નાની ચમચી શેકેલા જીરાનો પાઉડર
+RI A pinch of salt for the whole jug, or none || पूरे जग में चुटकी भर नमक, या बिना नमक || આખા જગમાં ચપટી મીઠું, કે મીઠા વગર
+RS Blend everything and serve cold. || सब एक साथ मथें और ठंडा परोसें। || બધું એકસાથે વલોવો અને ઠંડું પીરસો.
+RG The mint and cumin give the taste, so you will not miss the salt. || स्वाद पुदीने और जीरे से आता है, नमक की कमी नहीं लगेगी। || સ્વાદ ફુદીના અને જીરામાંથી આવે છે, મીઠાની ખોટ નહીં લાગે.
+R alsi :: d b e q :: Alsi and garlic dry chutney || अलसी-लहसुन की सूखी चटनी || અળસી-લસણની સૂકી ચટણી :: 15 minutes, makes one small jar || 15 मिनट, एक छोटी शीशी || 15 મિનિટ, એક નાની બરણી
+RI ½ cup alsi (flax seeds) || ½ कप अलसी || ½ કપ અળસી
+RI ¼ cup til, 2 tablespoons dry coconut || ¼ कप तिल, 2 बड़ी चम्मच सूखा नारियल || ¼ કપ તલ, 2 મોટી ચમચી સૂકું કોપરું
+RI 8 cloves garlic, 2 teaspoons red chilli powder || 8 कली लहसुन, 2 छोटी चम्मच लाल मिर्च || 8 કળી લસણ, 2 નાની ચમચી લાલ મરચું
+RI 1 teaspoon cumin, ½ teaspoon salt, 1 teaspoon amchur || 1 छोटी चम्मच जीरा, ½ छोटी चम्मच नमक, 1 छोटी चम्मच अमचूर || 1 નાની ચમચી જીરું, ½ નાની ચમચી મીઠું, 1 નાની ચમચી આમચૂર
+RS Dry-roast the alsi until it crackles. Roast the til, cumin and garlic separately. || अलसी को चटकने तक सूखा भूनें। तिल, जीरा और लहसुन अलग-अलग भूनें। || અળસી તતડે ત્યાં સુધી કોરી શેકો. તલ, જીરું અને લસણ અલગ શેકો.
+RS Cool fully, then grind coarsely with the rest. || पूरा ठंडा कर बाकी चीज़ों के साथ दरदरा पीसें। || પૂરું ઠંડું કરી બાકીની વસ્તુ સાથે કરકરું વાટો.
+RS Keep in the fridge and use within two weeks, 1 to 2 teaspoons a day. || फ्रिज में रखें और दो हफ़्ते में ख़त्म करें, दिन में 1–2 छोटी चम्मच। || ફ્રિજમાં રાખો અને બે અઠવાડિયામાં વાપરો, દિવસમાં 1–2 નાની ચમચી.
+RG Plant omega-3, and a better partner for rotlo than salty pickle. || वनस्पति ओमेगा-3, और बाजरे की रोटी के साथ नमकीन अचार से बेहतर। || વનસ્પતિ ઓમેગા-3, અને રોટલા સાથે ખારા અથાણાં કરતાં સારી.
+# allergy | Allergy || एलर्जी || એલર્જી
+! Some recipes have peanuts, til, coconut, milk or wheat. Leave out anything that has ever given you or your child a rash, swelling, wheezing or vomiting, and ask your doctor before trying it again. || कुछ व्यंजनों में मूँगफली, तिल, नारियल, दूध या गेहूँ है। जिस चीज़ से आपको या बच्चे को कभी चकत्ते, सूजन, साँस में सीटी या उल्टी हुई हो, उसे न डालें, और दोबारा देने से पहले डॉक्टर से पूछें। || કેટલીક વાનગીમાં સિંગ, તલ, કોપરું, દૂધ કે ઘઉં છે. જે વસ્તુથી તમને કે બાળકને ક્યારેય ચકામાં, સોજો, શ્વાસમાં સસણી કે ઊલટી થઈ હોય, તે ન નાખો, અને ફરી આપતાં પહેલાં ડૉક્ટરને પૂછો.

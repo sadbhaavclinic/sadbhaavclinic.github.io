@@ -1,0 +1,27 @@
+@slug first-aid-heart-attack-chest-pain
+@icon fa-heart-crack
+@group 1
+@title Heart Attack First Aid: What to Do for Chest Pain at Home
+@desc Signs of a heart attack and what the family should do in the first minutes: call 112, rest, aspirin when it is safe, and no driving. In three languages.
+@name Chest pain, heart attack || छाती में दर्द, हार्ट अटैक || છાતીમાં દુખાવો, હાર્ટ ઍટેક
+@sub Do not wait to see if it is only gas || गैस समझकर इंतज़ार न करें || ગેસ સમજીને રાહ ન જુઓ
+@say Pressure in the chest, sweating, breathless || छाती पर दबाव, पसीना, साँस फूलना || છાતી પર દબાણ, પરસેવો, શ્વાસ ચઢવો
+C **Pressure, tightness or pain in the chest** lasts more than a few minutes, or goes and comes back || **छाती में दबाव, जकड़न या दर्द** कुछ मिनट से ज़्यादा रहे, या जाकर लौटे || **છાતીમાં દબાણ, જકડાણ કે દુખાવો** થોડી મિનિટથી વધુ રહે, અથવા જઈને પાછો આવે
+C Pain spreads to the **arm, shoulder, jaw, neck or back** || दर्द **बाँह, कंधे, जबड़े, गर्दन या पीठ** तक जाए || દુખાવો **હાથ, ખભા, જડબા, ગળા કે પીઠ** સુધી જાય
+C There is **cold sweat, breathlessness, vomiting** or a feeling of fainting || **ठंडा पसीना, साँस फूलना, उल्टी** या चक्कर आए || **ઠંડો પરસેવો, શ્વાસ ચઢવો, ઊલટી** કે ચક્કર આવે
+> Women, elderly people and people with diabetes may have no strong pain, only breathlessness, sweating, or sudden tiredness. || महिलाओं, बुज़ुर्गों और डायबिटीज़ वालों को तेज़ दर्द न होकर केवल साँस फूलना, पसीना या अचानक थकान हो सकती है। || સ્ત્રીઓ, વૃદ્ધો અને ડાયાબિટીસવાળાને બહુ દુખાવો ન થાય, ફક્ત શ્વાસ ચઢે, પરસેવો થાય કે અચાનક થાક લાગે એવું બને.
+# Do this now || अभी यह करें || હમણાં આ કરો
+1 **Call 112** (or 108) and say "chest pain". || **112** (या 108) पर कॉल करें और कहें "छाती में दर्द"। || **112** (અથવા 108) પર ફોન કરો અને કહો "છાતીમાં દુખાવો".
+1 Make the person **stop and sit**, back supported, knees bent. No walking, no stairs. Loosen tight clothes. || व्यक्ति को **रोककर बैठाएँ**, पीठ को सहारा, घुटने मुड़े। चलना या सीढ़ियाँ नहीं। तंग कपड़े ढीले करें। || વ્યક્તિને **રોકીને બેસાડો**, પીઠને ટેકો, ઘૂંટણ વાળેલા. ચાલવું કે દાદર નહીં. તંગ કપડાં ઢીલાં કરો.
+P sit | Half sitting, back supported || आधा बैठा, पीठ को सहारा || અડધા બેઠેલા, પીઠને ટેકો
+1 An awake **adult** can **chew one aspirin tablet of 300 to 325 mg** with a little water, **unless** they are allergic to aspirin, have bleeding or a stomach ulcer, have signs of stroke, or a doctor has told them not to take it. If unsure, ask the 112 or 108 team. || होश में **वयस्क** **300 से 325 mg की एक एस्पिरिन गोली** थोड़े पानी के साथ **चबा** सकते हैं, **पर तब नहीं** जब एस्पिरिन से एलर्जी हो, ख़ून बह रहा हो या पेट में अल्सर हो, लकवे के लक्षण हों, या डॉक्टर ने मना किया हो। शंका हो तो 112 या 108 टीम से पूछें। || ભાનમાં હોય તેવી **પુખ્ત વ્યક્તિ** **300 થી 325 mg ની એક એસ્પિરિન ગોળી** થોડા પાણી સાથે **ચાવી** શકે, **પણ ત્યારે નહીં** જ્યારે એસ્પિરિનની એલર્જી હોય, લોહી વહેતું હોય કે પેટમાં ચાંદું હોય, લકવાનાં લક્ષણ હોય, અથવા ડૉક્ટરે ના પાડી હોય. શંકા હોય તો 112 કે 108 ટીમને પૂછો.
+1 If a doctor has given **this person** a tablet or spray for angina (such as Sorbitrate), help them take it as prescribed, sitting down. || डॉक्टर ने **इसी व्यक्ति को** एंजाइना की गोली या स्प्रे (जैसे सॉर्बिट्रेट) दी हो, तो बैठाकर बताए अनुसार लेने में मदद करें। || ડૉક્ટરે **આ જ વ્યક્તિને** ઍન્જાઇનાની ગોળી કે સ્પ્રે (જેમ કે સોર્બિટ્રેટ) આપી હોય, તો બેસાડીને કહ્યા મુજબ લેવામાં મદદ કરો.
+1 Stay with them. If they **collapse and do not breathe normally, start CPR**. || साथ रहें। वे **गिर जाएँ और ठीक से साँस न लें, तो CPR शुरू करें**। || સાથે રહો. તે **ઢળી પડે અને બરાબર શ્વાસ ન લે, તો CPR શરૂ કરો**.
+X The person must not drive or ride a scooter to the hospital. || व्यक्ति खुद गाड़ी या स्कूटर चलाकर अस्पताल न जाए। || વ્યક્તિએ જાતે ગાડી કે સ્કૂટર ચલાવીને હોસ્પિટલ ન જવું.
+X Do not give someone else's Sorbitrate. It can drop the blood pressure dangerously. || किसी और की सॉर्बिट्रेट न दें। ब्लड प्रेशर ख़तरनाक रूप से गिर सकता है। || બીજા કોઈની સોર્બિટ્રેટ ન આપો. બ્લડ પ્રેશર જોખમી રીતે ઘટી શકે છે.
+X Do not lose time with antacid, soda, massage or "cough CPR". || एंटासिड, सोडा, मालिश या "खाँसकर CPR" में समय न गँवाएँ। || એન્ટાસિડ, સોડા, માલિશ કે "ઉધરસ CPR"માં સમય ન બગાડો.
+. Go to a hospital that can open a blocked heart artery (a "cath lab"), if one is near. Ask the ambulance team. || पास में ऐसा अस्पताल हो जहाँ दिल की बंद नस खोली जाती है ("कैथ लैब"), तो वहाँ जाएँ। एम्बुलेंस टीम से पूछें। || નજીકમાં હૃદયની બંધ નળી ખોલી શકે તેવી હોસ્પિટલ ("કૅથ લૅબ") હોય તો ત્યાં જાઓ. એમ્બ્યુલન્સ ટીમને પૂછો.
+. Take along the person's medicines, old ECG and reports, but do not wait to find them. || दवाइयाँ, पुराना ECG और रिपोर्ट साथ लें, पर उन्हें ढूँढने में न रुकें। || દવાઓ, જૂનો ECG અને રિપોર્ટ સાથે લો, પણ શોધવા માટે ન રોકાઓ.
+@more first-aid-cpr-not-breathing.html CPR steps || CPR के चरण || CPRનાં પગલાં
+@src Resuscitation Council UK, first aid guidelines 2025 | https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+@src American Heart Association and American Red Cross, first aid guidelines 2024 | https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines

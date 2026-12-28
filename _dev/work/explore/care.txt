@@ -1,0 +1,246 @@
+@slug daily-routine-older-people
+@title A Simple Daily Routine for Older People, to Print
+@desc A gentle day plan for older people: morning light, movement, meals, medicines, a game, a talk and good sleep. English, Hindi and Gujarati, printable.
+@name A Simple Daily Routine || एक सरल दिनचर्या || એક સરળ દિનચર્યા
+@sub Small things, at the same time each day || छोटे-छोटे काम, हर दिन एक ही समय पर || નાનાં નાનાં કામ, રોજ એક જ સમયે
+@lead A fixed rhythm makes medicines easier to remember, sleep easier to find and the day less empty. Tick what you did today. The ticks clear by themselves tomorrow. || दिन की बँधी हुई लय से दवा याद रखना आसान होता है, नींद बेहतर आती है और दिन खाली नहीं लगता। आज जो किया, उस पर टिक करें। कल टिक अपने आप हट जाएँगे। || દિવસની બાંધેલી લયથી દવા યાદ રાખવી સહેલી બને છે, ઊંઘ સારી આવે છે અને દિવસ ખાલી લાગતો નથી. આજે જે કર્યું, તેના પર ટિક કરો. કાલે ટિક આપોઆપ નીકળી જશે.
+@w progress day
+# Morning || सुबह || સવાર
+[ Sat on the edge of the bed for a minute, then stood up slowly || एक मिनट बिस्तर के किनारे बैठे, फिर धीरे से उठे || એક મિનિટ પથારીની ધારે બેઠા, પછી ધીમેથી ઊભા થયા
+[ Sat or walked in morning daylight for about 20 minutes || लगभग 20 मिनट सुबह की रोशनी में बैठे या टहले || આશરે 20 મિનિટ સવારના અજવાળામાં બેઠા કે ચાલ્યા
+[ Breakfast, and the morning medicines and eye drops || नाश्ता, और सुबह की दवाएँ और आँख की बूँदें || નાસ્તો, અને સવારની દવાઓ અને આંખનાં ટીપાં
+[ Five to ten minutes of gentle exercise || पाँच से दस मिनट हल्की कसरत || પાંચથી દસ મિનિટ હળવી કસરત
+# Noon and afternoon || दोपहर || બપોર
+[ Lunch with dal, curd, milk, paneer, egg or fish || दाल, दही, दूध, पनीर, अंडे या मछली के साथ दोपहर का खाना || દાળ, દહીં, દૂધ, પનીર, ઈંડાં કે માછલી સાથે બપોરનું ભોજન
+[ A short rest, not longer than half an hour || थोड़ा आराम, आधे घंटे से ज़्यादा नहीं || થોડો આરામ, અડધા કલાકથી વધારે નહીં
+[ One game, puzzle or page of reading || एक खेल, पहेली या पढ़ने का एक पन्ना || એક રમત, કોયડો કે વાંચવાનું એક પાનું
+[ Drank water through the day, as the doctor allows || दिन भर थोड़ा-थोड़ा पानी पिया, डॉक्टर की सलाह के अनुसार || દિવસભર થોડું થોડું પાણી પીધું, ડૉક્ટરની સલાહ પ્રમાણે
+# Evening || शाम || સાંજ
+[ A walk, a garden, a temple or a visit || टहलना, बगीचा, मंदिर या किसी से मिलना || ચાલવું, બગીચો, મંદિર કે કોઈને મળવું
+[ Talked to one person, face to face or by phone || किसी एक व्यक्ति से बात की, सामने या फ़ोन पर || કોઈ એક વ્યક્તિ સાથે વાત કરી, રૂબરૂ કે ફોન પર
+# Night || रात || રાત
+[ Light dinner, and the night medicines and eye drops || हल्का खाना, और रात की दवाएँ और आँख की बूँदें || હળવું ભોજન, અને રાતની દવાઓ અને આંખનાં ટીપાં
+[ Night light on, floor clear, glasses and phone near the bed || रात की बत्ती चालू, फ़र्श खाली, चश्मा और फ़ोन बिस्तर के पास || નાઇટ લેમ્પ ચાલુ, ફરસ ખાલી, ચશ્માં અને ફોન પથારી પાસે
+@w print day
+> Missed something? Nothing is lost. Begin again with the next thing on the list. || कुछ छूट गया? कोई बात नहीं। सूची के अगले काम से फिर शुरू करें। || કંઈ રહી ગયું? કંઈ વાંધો નહીં. યાદીના પછીના કામથી ફરી શરૂ કરો.
+# Make it your own || इसे अपना बनाएँ || તેને પોતાનું બનાવો
+. Tie a new habit to an old one: eye drops after brushing the teeth, exercise after the morning tea. || नई आदत को पुरानी आदत से जोड़ें: दाँत साफ़ करने के बाद आँख की बूँदें, सुबह की चाय के बाद कसरत। || નવી ટેવને જૂની ટેવ સાથે જોડો: દાંત સાફ કર્યા પછી આંખનાં ટીપાં, સવારની ચા પછી કસરત.
+. Start with two or three lines. Add more after two weeks. || दो या तीन काम से शुरू करें। दो सप्ताह बाद और जोड़ें। || બે કે ત્રણ કામથી શરૂ કરો. બે અઠવાડિયાં પછી બીજાં ઉમેરો.
+. Fasting changes the times of food and medicines. Ask your doctor before a fast, above all if you have diabetes. || उपवास से खाने और दवा का समय बदलता है। उपवास से पहले डॉक्टर से पूछें, खासकर डायबिटीज़ हो तो। || ઉપવાસથી ખાવાનો અને દવાનો સમય બદલાય છે. ઉપવાસ પહેલાં ડૉક્ટરને પૂછો, ખાસ કરીને ડાયાબિટીસ હોય તો.
+===
+@slug sleep-older-people
+@title Better Sleep After 60: Simple Steps That Help
+@desc Why sleep changes with age and what helps: daylight, short naps, tea, bedtime, and when to see a doctor. English, Hindi and Gujarati.
+@name Better Sleep || अच्छी नींद || સારી ઊંઘ
+@sub Waking early is common. Tired days are not something to accept || जल्दी जागना आम है। दिन भर की थकान को मान लेना ठीक नहीं || વહેલા જાગવું સામાન્ય છે. આખા દિવસનો થાક સ્વીકારી લેવો બરાબર નથી
+@lead Older people still need about 7 to 8 hours of sleep. It often comes earlier in the evening, is lighter, and breaks more often. || बड़ी उम्र में भी लगभग 7 से 8 घंटे की नींद चाहिए। यह अक्सर शाम को जल्दी आती है, हल्की होती है और बीच-बीच में टूटती है। || મોટી ઉંમરે પણ આશરે 7થી 8 કલાકની ઊંઘ જોઈએ. તે ઘણી વાર સાંજે વહેલી આવે છે, હળવી હોય છે અને વચ્ચે વચ્ચે તૂટે છે.
+# What helps || क्या मदद करता है || શું મદદ કરે છે
+. Get up at the same time every day, even after a bad night. || हर दिन एक ही समय पर उठें, रात खराब गई हो तब भी। || રોજ એક જ સમયે ઊઠો, રાત ખરાબ ગઈ હોય તોય.
+. Sit in daylight in the morning. Move a little every day. || सुबह दिन की रोशनी में बैठें। हर दिन थोड़ा चलें-फिरें। || સવારે અજવાળામાં બેસો. રોજ થોડું હરો-ફરો.
+. Keep the afternoon nap under 30 minutes, and before 3 o'clock. || दोपहर की झपकी 30 मिनट से कम रखें, और 3 बजे से पहले। || બપોરની ઊંઘ 30 મિનિટથી ઓછી રાખો, અને 3 વાગ્યા પહેલાં.
+. Have the last tea or coffee by early afternoon. || आखिरी चाय या कॉफ़ी दोपहर तक पी लें। || છેલ્લી ચા કે કૉફી બપોર સુધીમાં પી લો.
+. Drink less in the two hours before bed, so that you get up less often. || सोने से दो घंटे पहले से पानी कम पिएँ, ताकि बार-बार उठना न पड़े। || સૂતા પહેલાંના બે કલાકમાં પાણી ઓછું પીઓ, જેથી વારંવાર ઊઠવું ન પડે.
+. Switch off the television and phone an hour before bed. Listen to something soft instead. || सोने से एक घंटा पहले टीवी और फ़ोन बंद करें। उसकी जगह कुछ धीमा सुनें। || સૂવાના એક કલાક પહેલાં ટીવી અને ફોન બંધ કરો. તેને બદલે કંઈક ધીમું સાંભળો.
+. If sleep does not come, get up, sit in a dim light, and go back when you feel sleepy. || नींद न आए तो उठ जाएँ, मद्धम रोशनी में बैठें, और नींद आने पर फिर लेटें। || ઊંઘ ન આવે તો ઊઠી જાઓ, ઝાંખા અજવાળામાં બેસો, અને ઊંઘ આવે ત્યારે ફરી સૂઓ.
+> Sleeping tablets can cause falls and confusion in older people. Do not start one yourself, and do not stop one suddenly. Ask your doctor. || नींद की गोलियों से बुज़ुर्गों में गिरने और भ्रम का खतरा बढ़ता है। इन्हें अपने आप शुरू न करें, और अचानक बंद भी न करें। डॉक्टर से पूछें। || ઊંઘની ગોળીથી વડીલોમાં પડી જવાનું અને ગૂંચવણ થવાનું જોખમ વધે છે. તે જાતે શરૂ ન કરો, અને અચાનક બંધ પણ ન કરો. ડૉક્ટરને પૂછો.
+# Tell your doctor if || डॉक्टर को बताएँ अगर || ડૉક્ટરને જણાવો જો
+. You snore loudly and someone has seen your breathing stop. || आप ज़ोर से खर्राटे लेते हैं और किसी ने आपकी साँस रुकते देखी है। || તમે મોટેથી નસકોરાં બોલાવો છો અને કોઈએ તમારો શ્વાસ અટકતો જોયો છે.
+. You get up more than twice a night to pass urine. || रात में दो बार से ज़्यादा पेशाब के लिए उठना पड़ता है। || રાત્રે બે વારથી વધારે પેશાબ માટે ઊઠવું પડે છે.
+. Pain, restless legs, worry or low mood keep you awake. || दर्द, पैरों की बेचैनी, चिंता या उदासी से नींद नहीं आती। || દુખાવો, પગની બેચેની, ચિંતા કે ઉદાસીથી ઊંઘ આવતી નથી.
+. You feel sleepy during the day after a full night. || रात भर सोने के बाद भी दिन में नींद आती है। || આખી રાત સૂઈને પણ દિવસે ઊંઘ આવે છે.
+! Breathlessness that wakes you or gets worse when you lie flat needs a doctor the same day. If it is severe, call 108 or 112. || साँस फूलने से नींद खुले, या सीधे लेटने पर साँस ज़्यादा फूले, तो उसी दिन डॉक्टर को दिखाएँ। तकलीफ़ ज़्यादा हो तो 108 या 112 पर फ़ोन करें। || શ્વાસ ચઢવાથી ઊંઘ ઊડી જાય, કે સીધા સૂવાથી શ્વાસ વધારે ચઢે, તો તે જ દિવસે ડૉક્ટરને બતાવો. તકલીફ વધારે હોય તો 108 કે 112 પર ફોન કરો.
+@src Harvard Health: sleep in later life | https://www.health.harvard.edu/healthy-aging-and-longevity/dreaming-of-a-good-nights-rest
+===
+@slug food-and-water-older-people
+@title Food and Water for Older People: Simple Daily Habits
+@desc Easy meals, enough protein and water, and signs of poor eating in older people, for Indian homes. English, Hindi and Gujarati.
+@name Food and Water || खाना और पानी || ખોરાક અને પાણી
+@sub Smaller plates, more strength || थोड़ा खाना, ज़्यादा ताकत || થોડું ખાવું, વધારે શક્તિ
+@lead With age we feel less hungry and less thirsty, but the body still needs protein to keep the muscles that stop us falling. || उम्र के साथ भूख और प्यास कम लगती है, पर शरीर को प्रोटीन अब भी चाहिए, ताकि वे मांसपेशियाँ बनी रहें जो हमें गिरने से बचाती हैं। || ઉંમર સાથે ભૂખ અને તરસ ઓછી લાગે છે, પણ શરીરને પ્રોટીન હજી પણ જોઈએ, જેથી જે સ્નાયુઓ આપણને પડતાં બચાવે છે તે ટકી રહે.
+# Every day || हर दिन || રોજ
+. A protein food in each meal: dal, chana, milk, curd, paneer, egg or fish. || हर भोजन में प्रोटीन: दाल, चना, दूध, दही, पनीर, अंडा या मछली। || દરેક ભોજનમાં પ્રોટીન: દાળ, ચણા, દૂધ, દહીં, પનીર, ઈંડું કે માછલી.
+. Vegetables and fruit of different colours, cooked soft or grated if chewing is hard. || अलग-अलग रंग की सब्ज़ियाँ और फल। चबाना कठिन हो तो नरम पकाएँ या कद्दूकस करें। || જુદા જુદા રંગનાં શાક અને ફળ. ચાવવું અઘરું હોય તો પોચાં રાંધો કે છીણી નાખો.
+. Four or five small meals if a full plate feels too much. || पूरी थाली ज़्यादा लगे तो चार-पाँच बार थोड़ा-थोड़ा खाएँ। || આખી થાળી વધારે લાગે તો ચાર-પાંચ વાર થોડું થોડું ખાઓ.
+. Less pickle, papad, farsan and added salt. Less sugar and fried food. || अचार, पापड़, फ़रसाण और ऊपर से नमक कम। चीनी और तला हुआ कम। || અથાણાં, પાપડ, ફરસાણ અને ઉપરથી મીઠું ઓછું. ખાંડ અને તળેલું ઓછું.
+. Water, buttermilk or thin dal through the day, not all at once. Keep a filled bottle in sight. || दिन भर थोड़ा-थोड़ा पानी, छाछ या पतली दाल। भरी हुई बोतल सामने रखें। || દિવસભર થોડું થોડું પાણી, છાશ કે પાતળી દાળ. ભરેલી બોટલ નજર સામે રાખો.
+. Eat with someone when you can. People eat better in company. || हो सके तो किसी के साथ बैठकर खाएँ। साथ में खाना अच्छा खाया जाता है। || બને તો કોઈની સાથે બેસીને જમો. સાથે જમીએ ત્યારે સારું ખવાય છે.
+> If you have heart, kidney or liver disease, your doctor may limit water, salt, milk or protein. Follow that advice first. || दिल, गुर्दे या लिवर की बीमारी हो तो डॉक्टर पानी, नमक, दूध या प्रोटीन कम करने को कह सकते हैं। पहले वही सलाह मानें। || હૃદય, કિડની કે લિવરની બીમારી હોય તો ડૉક્ટર પાણી, મીઠું, દૂધ કે પ્રોટીન ઓછું કરવાનું કહી શકે. પહેલાં તે સલાહ માનો.
+# Ask your doctor or dentist about || डॉक्टर या दाँतों के डॉक्टर से पूछें || ડૉક્ટર કે દાંતના ડૉક્ટરને પૂછો
+. Clothes and rings getting loose without trying to lose weight. || बिना कोशिश के वज़न घटना, कपड़े और अंगूठी ढीली होना। || પ્રયત્ન વગર વજન ઘટવું, કપડાં અને વીંટી ઢીલાં થવાં.
+. Pain on chewing, or dentures that move or hurt. || चबाने में दर्द, या नकली दाँत का हिलना या चुभना। || ચાવવામાં દુખાવો, કે ચોકઠું હલવું કે વાગવું.
+. Vitamin B12 and vitamin D, above all if you eat no eggs, fish or meat, or rarely go out in the sun. || विटामिन B12 और विटामिन D, खासकर अगर आप अंडा, मछली या मांस नहीं खाते, या धूप में कम निकलते हैं। || વિટામિન B12 અને વિટામિન D, ખાસ કરીને જો તમે ઈંડાં, માછલી કે માંસ ખાતા નથી, કે તડકામાં ઓછું નીકળો છો.
+. Coughing or choking often while eating or drinking. || खाते-पीते समय बार-बार खाँसी आना या अटकना। || ખાતા-પીતાં વારંવાર ઉધરસ આવવી કે અટકી જવું.
+! New confusion, great weakness, or hardly any urine with a dry mouth can mean serious lack of water, above all in summer or with loose motions. See a doctor the same day. If the person is hard to wake, call 108 or 112. || नया भ्रम, बहुत कमज़ोरी, या सूखे मुँह के साथ बहुत कम पेशाब, शरीर में पानी की गंभीर कमी हो सकती है, खासकर गर्मी में या दस्त में। उसी दिन डॉक्टर को दिखाएँ। व्यक्ति को जगाना कठिन हो तो 108 या 112 पर फ़ोन करें। || નવી ગૂંચવણ, બહુ નબળાઈ, કે સૂકા મોઢા સાથે બહુ ઓછો પેશાબ, શરીરમાં પાણીની ગંભીર અછત હોઈ શકે, ખાસ કરીને ઉનાળામાં કે ઝાડામાં. તે જ દિવસે ડૉક્ટરને બતાવો. વ્યક્તિને જગાડવી અઘરી હોય તો 108 કે 112 પર ફોન કરો.
+@src National Institute of Nutrition: Dietary Guidelines for Indians, 2024 | https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf
+@more? healthy-indian-kitchen.html Healthy Indian Kitchen || स्वस्थ भारतीय रसोई || સ્વસ્થ ભારતીય રસોડું
+===
+@slug medicines-safety-older-people
+@title Taking Medicines Safely After 60: List, Box and Checks
+@desc How to manage many medicines safely: one list, a weekly box, missed doses, side effects, and what to tell the eye doctor. English, Hindi, Gujarati.
+@name Medicines Without Mistakes || दवाएँ, बिना गलती के || દવાઓ, ભૂલ વગર
+@sub One list, one box, one doctor who knows it all || एक सूची, एक डिब्बा, और सब जानने वाला एक डॉक्टर || એક યાદી, એક ડબ્બો, અને બધું જાણતો એક ડૉક્ટર
+@lead Many older people take five or more medicines from different doctors. Most mistakes happen because no one person has seen the whole list. || बहुत से बुज़ुर्ग अलग-अलग डॉक्टरों की पाँच या ज़्यादा दवाएँ लेते हैं। ज़्यादातर गलतियाँ इसलिए होती हैं कि पूरी सूची किसी एक ने नहीं देखी होती। || ઘણા વડીલો જુદા જુદા ડૉક્ટરોની પાંચ કે વધુ દવાઓ લે છે. મોટા ભાગની ભૂલો એટલે થાય છે કે આખી યાદી કોઈ એક જણે જોઈ હોતી નથી.
+# Set it up once || एक बार व्यवस्था बनाएँ || એક વાર ગોઠવણ કરો
+1 Put everything on the table: tablets, eye drops, insulin, ayurvedic and homoeopathic medicines, vitamins, painkillers. || सब कुछ मेज़ पर रखें: गोलियाँ, आँख की बूँदें, इंसुलिन, आयुर्वेदिक और होम्योपैथिक दवाएँ, विटामिन, दर्द की गोलियाँ। || બધું ટેબલ પર મૂકો: ગોળીઓ, આંખનાં ટીપાં, ઇન્સ્યુલિન, આયુર્વેદિક અને હોમિયોપેથિક દવાઓ, વિટામિન, દુખાવાની ગોળીઓ.
+1 Write one list: name, how much, what time, and what it is for. Write allergies at the top. || एक सूची लिखें: नाम, मात्रा, समय, और किसलिए। एलर्जी सबसे ऊपर लिखें। || એક યાદી લખો: નામ, માત્રા, સમય, અને શા માટે. એલર્જી સૌથી ઉપર લખો.
+1 Show the list to your main doctor and ask, "Do I still need each of these?" || यह सूची अपने मुख्य डॉक्टर को दिखाएँ और पूछें, "क्या इनमें से हर दवा अब भी ज़रूरी है?" || આ યાદી તમારા મુખ્ય ડૉક્ટરને બતાવો અને પૂછો, "શું આમાંની દરેક દવા હજી જરૂરી છે?"
+1 Fill a weekly box on the same day each week. Ask someone to check it with you. || हर सप्ताह एक ही दिन साप्ताहिक डिब्बा भरें। किसी से साथ में जाँचने को कहें। || દર અઠવાડિયે એક જ દિવસે સાપ્તાહિક ડબ્બો ભરો. કોઈને સાથે તપાસવાનું કહો.
+1 Keep a photo of the list in your phone and in a family member's phone. || सूची की फ़ोटो अपने और परिवार के किसी सदस्य के फ़ोन में रखें। || યાદીનો ફોટો તમારા અને પરિવારના કોઈ સભ્યના ફોનમાં રાખો.
+# Every day || हर दिन || રોજ
+. Do not take double to make up for a missed dose. Ask your doctor or chemist what to do for each medicine. || छूटी हुई खुराक के बदले दोगुनी न लें। हर दवा के लिए डॉक्टर या केमिस्ट से पूछें कि क्या करना है। || છૂટી ગયેલા ડોઝને બદલે બમણો ન લો. દરેક દવા માટે ડૉક્ટર કે કેમિસ્ટને પૂછો કે શું કરવું.
+. Do not stop tablets for blood pressure, diabetes, heart or blood thinning because you feel well. || तबीयत ठीक लगने पर ब्लड प्रेशर, डायबिटीज़, दिल या खून पतला करने की दवा बंद न करें। || સારું લાગે એટલે બ્લડ પ્રેશર, ડાયાબિટીસ, હૃદય કે લોહી પાતળું કરવાની દવા બંધ ન કરો.
+. Do not share medicines, and do not use a neighbour's tablets. || दवाएँ साझा न करें, और पड़ोसी की गोली न लें। || દવાઓ વહેંચો નહીં, અને પડોશીની ગોળી ન લો.
+. Common painkillers can harm the kidneys and stomach when taken often. Ask before you make them a habit. || दर्द की आम गोलियाँ बार-बार लेने से गुर्दे और पेट को नुकसान हो सकता है। आदत बनाने से पहले पूछें। || દુખાવાની સામાન્ય ગોળીઓ વારંવાર લેવાથી કિડની અને પેટને નુકસાન થઈ શકે. ટેવ પાડતા પહેલાં પૂછો.
+. New dizziness, falls, sleepiness or confusion after a new medicine: tell the doctor who gave it. || नई दवा के बाद चक्कर, गिरना, ज़्यादा नींद या भ्रम हो तो दवा देने वाले डॉक्टर को बताएँ। || નવી દવા પછી ચક્કર, પડી જવું, વધારે ઊંઘ કે ગૂંચવણ થાય તો દવા આપનાર ડૉક્ટરને જણાવો.
+> Before a cataract operation, tell the eye surgeon about prostate or urine tablets such as tamsulosin, and about blood thinners. Do not stop them on your own. || मोतियाबिंद के ऑपरेशन से पहले आँख के सर्जन को प्रोस्टेट या पेशाब की गोली, जैसे टैम्सुलोसिन, और खून पतला करने की दवा के बारे में बताएँ। इन्हें अपने आप बंद न करें। || મોતિયાના ઓપરેશન પહેલાં આંખના સર્જનને પ્રોસ્ટેટ કે પેશાબની ગોળી, જેમ કે ટેમ્સુલોસિન, અને લોહી પાતળું કરવાની દવા વિશે જણાવો. તે જાતે બંધ ન કરો.
+! Sweating, shaking, sudden hunger or confusion in a person with diabetes may be low sugar. If they are awake and can swallow, give glucose or sugar at once and check again after 15 minutes. If they are drowsy, give nothing by mouth and call 108 or 112. || डायबिटीज़ वाले व्यक्ति को पसीना, कँपकँपी, अचानक भूख या भ्रम हो तो शुगर कम हुई हो सकती है। वे होश में हों और निगल सकें तो तुरंत ग्लूकोज़ या चीनी दें और 15 मिनट बाद फिर देखें। सुस्त या बेहोश हों तो मुँह से कुछ न दें और 108 या 112 पर फ़ोन करें। || ડાયાબિટીસવાળી વ્યક્તિને પરસેવો, ધ્રુજારી, અચાનક ભૂખ કે ગૂંચવણ થાય તો શુગર ઘટી હોઈ શકે. તે ભાનમાં હોય અને ગળી શકે તો તરત ગ્લુકોઝ કે ખાંડ આપો અને 15 મિનિટ પછી ફરી જુઓ. ઘેનમાં કે બેભાન હોય તો મોઢેથી કંઈ ન આપો અને 108 કે 112 પર ફોન કરો.
+@src US Food and Drug Administration: medication safety tips for older adults | https://www.fda.gov/consumers/consumer-updates/5-medication-safety-tips-older-adults
+@more eye-drops-safety-older-people.html Safe eye drops || आँख की बूँदें, सुरक्षित तरीके से || આંખનાં ટીપાં, સલામત રીતે
+===
+@slug hearing-older-people
+@title Hearing Loss in Older People: Signs, Help and Talking
+@desc Signs of hearing loss, what a hearing test and hearing aid can do, and how the family can talk so that everyone is heard. English, Hindi, Gujarati.
+@name Hearing Well || अच्छी तरह सुनना || સારી રીતે સાંભળવું
+@sub Being left out of the talk is the hardest part || सबसे कठिन है बातचीत से छूट जाना || સૌથી અઘરું છે વાતચીતમાંથી બાકાત રહી જવું
+@lead Hearing often fades so slowly that the family notices first. Much of it can be helped. || सुनाई देना अक्सर इतना धीरे कम होता है कि परिवार को पहले पता चलता है। इसमें काफ़ी मदद हो सकती है। || સાંભળવાનું ઘણી વાર એટલું ધીમે ઘટે છે કે પરિવારને પહેલાં ખબર પડે છે. તેમાં ઘણી મદદ થઈ શકે છે.
+# Signs to notice || इन संकेतों पर ध्यान दें || આ સંકેતો પર ધ્યાન આપો
+. The television is louder than others like. || टीवी की आवाज़ दूसरों को ज़्यादा लगती है। || ટીવીનો અવાજ બીજાને વધારે લાગે છે.
+. "What?" many times a day, or wrong answers to questions. || दिन में कई बार "क्या?" पूछना, या सवाल का कुछ और जवाब देना। || દિવસમાં ઘણી વાર "શું?" પૂછવું, કે સવાલનો બીજો જ જવાબ આપવો.
+. Trouble in a crowd, at a wedding or on the phone. || भीड़ में, शादी में या फ़ोन पर सुनने में दिक्कत। || ભીડમાં, લગ્નમાં કે ફોન પર સાંભળવામાં તકલીફ.
+. Staying quiet in family talk, or not wanting to go out. || परिवार की बातचीत में चुप रहना, या बाहर जाने का मन न होना। || પરિવારની વાતચીતમાં ચૂપ રહેવું, કે બહાર જવાનું મન ન થવું.
+# What to do || क्या करें || શું કરવું
+. See an ear doctor and have a hearing test. Sometimes it is only wax. || कान के डॉक्टर को दिखाएँ और सुनने की जाँच कराएँ। कभी-कभी सिर्फ़ मैल होता है। || કાનના ડૉક્ટરને બતાવો અને સાંભળવાની તપાસ કરાવો. ક્યારેક ફક્ત મેલ હોય છે.
+. Put nothing in the ear: no cotton buds, pins or hot oil. || कान में कुछ न डालें: न रुई की तीली, न पिन, न गरम तेल। || કાનમાં કંઈ ન નાખો: ન રૂની સળી, ન પિન, ન ગરમ તેલ.
+. A hearing aid takes some weeks to feel normal. Begin at home, one or two hours a day, and go back to have it adjusted. || सुनने की मशीन की आदत पड़ने में कुछ सप्ताह लगते हैं। घर पर रोज़ एक-दो घंटे से शुरू करें, और सेटिंग ठीक कराने फिर जाएँ। || સાંભળવાના મશીનની ટેવ પડતાં થોડાં અઠવાડિયાં લાગે છે. ઘરમાં રોજ એક-બે કલાકથી શરૂ કરો, અને સેટિંગ ઠીક કરાવવા પાછા જાઓ.
+. Good glasses help hearing too, because we all read faces and lips. || अच्छा चश्मा सुनने में भी मदद करता है, क्योंकि हम सब चेहरे और होंठ भी पढ़ते हैं। || સારાં ચશ્માં સાંભળવામાં પણ મદદ કરે છે, કારણ કે આપણે બધા ચહેરો અને હોઠ પણ વાંચીએ છીએ.
+# For the family || परिवार के लिए || પરિવાર માટે
+. Come near, face the person, and let light fall on your face. || पास आएँ, सामने देखकर बोलें, और रोशनी अपने चेहरे पर पड़ने दें। || પાસે આવો, સામે જોઈને બોલો, અને પ્રકાશ તમારા ચહેરા પર પડવા દો.
+. Speak a little slowly. Do not shout. || थोड़ा धीरे बोलें। चिल्लाएँ नहीं। || થોડું ધીમે બોલો. બૂમ ન પાડો.
+. Switch off the television or fan noise first. || पहले टीवी या शोर करने वाली चीज़ बंद करें। || પહેલાં ટીવી કે અવાજ કરતી વસ્તુ બંધ કરો.
+. If a line is not heard, say it in other words. Never say, "Leave it, it is nothing." || बात सुनाई न दे तो दूसरे शब्दों में कहें। "छोड़ो, कुछ नहीं" कभी न कहें। || વાત ન સંભળાય તો બીજા શબ્દોમાં કહો. "રહેવા દો, કંઈ નહીં" ક્યારેય ન કહો.
+! Sudden loss of hearing in one or both ears, over hours or up to three days, is an emergency. See an ear doctor the same day. Treatment works best when it starts early. || एक या दोनों कान से, कुछ घंटों में या तीन दिन के भीतर, अचानक सुनाई देना कम हो जाए तो यह इमरजेंसी है। उसी दिन कान के डॉक्टर को दिखाएँ। इलाज जल्दी शुरू हो तो सबसे अच्छा काम करता है। || એક કે બંને કાને, થોડા કલાકોમાં કે ત્રણ દિવસની અંદર, અચાનક સાંભળવાનું ઘટી જાય તો તે ઇમરજન્સી છે. તે જ દિવસે કાનના ડૉક્ટરને બતાવો. સારવાર વહેલી શરૂ થાય તો સૌથી સારું કામ કરે છે.
+@src US National Institute on Deafness: sudden deafness | https://www.nidcd.nih.gov/health/sudden-deafness
+===
+@slug eyesight-changes-with-age
+@title Eyesight After 60: What Is Normal and What Is Not
+@desc Which changes in sight are part of age and which need an eye doctor, with a one-minute check for each eye. English, Hindi and Gujarati.
+@name Eyesight After 60 || 60 के बाद नज़र || 60 પછીની નજર
+@sub What is only age, and what is not || क्या सिर्फ़ उम्र है, और क्या नहीं || શું ફક્ત ઉંમર છે, અને શું નથી
+@lead Your eyes change with age, but blindness is not a part of ageing. Knowing the difference can save sight. || उम्र के साथ आँखें बदलती हैं, पर अंधापन उम्र का हिस्सा नहीं है। यह फ़र्क जानने से नज़र बच सकती है। || ઉંમર સાથે આંખો બદલાય છે, પણ અંધાપો ઉંમરનો ભાગ નથી. આ ફરક જાણવાથી નજર બચી શકે છે.
+# Usually only age || आमतौर पर सिर्फ़ उम्र || સામાન્ય રીતે ફક્ત ઉંમર
+. Needing glasses to read, and more light than before. || पढ़ने के लिए चश्मा और पहले से ज़्यादा रोशनी लगना। || વાંચવા માટે ચશ્માં અને પહેલાં કરતાં વધારે પ્રકાશ જોઈએ.
+. Taking longer to see when you go from sun to shade. || धूप से छाया में आने पर दिखने में ज़्यादा समय लगना। || તડકામાંથી છાંયડામાં આવતાં દેખાવામાં વધારે સમય લાગવો.
+. Eyes that feel dry or water in wind or while reading. || हवा में या पढ़ते समय आँखें सूखी लगना या पानी आना। || પવનમાં કે વાંચતી વખતે આંખો સૂકી લાગવી કે પાણી આવવું.
+. A few old floating specks that have not changed. || कुछ पुराने तैरते धब्बे, जो बदले न हों। || થોડાં જૂનાં તરતાં ટપકાં, જે બદલાયાં ન હોય.
+# Not only age: book an eye check-up || सिर्फ़ उम्र नहीं: आँखों की जाँच कराएँ || ફક્ત ઉંમર નહીં: આંખની તપાસ કરાવો
+. Cloudy sight, glare from headlights, or glasses that change often. This may be cataract. || धुँधला दिखना, गाड़ी की रोशनी से चौंध, या बार-बार चश्मे का नंबर बदलना। यह मोतियाबिंद हो सकता है। || ઝાંખું દેખાવું, ગાડીની લાઇટથી આંખ અંજાવી, કે વારંવાર નંબર બદલાવા. આ મોતિયો હોઈ શકે.
+. Straight lines look bent, or a dark patch in the centre. This may be a retina problem, and needs a visit within a few days. || सीधी रेखाएँ टेढ़ी दिखना, या बीच में काला धब्बा। यह परदे (रेटिना) की समस्या हो सकती है, कुछ ही दिनों में दिखाएँ। || સીધી લીટીઓ વાંકી દેખાવી, કે વચ્ચે કાળો ડાઘ. આ પડદા (રેટિના)ની તકલીફ હોઈ શકે, થોડા જ દિવસમાં બતાવો.
+. Bumping into things at the side. This may be glaucoma, which gives no pain. || बगल की चीज़ों से टकराना। यह काला मोतिया हो सकता है, जिसमें दर्द नहीं होता। || બાજુની વસ્તુઓ સાથે અથડાવું. આ ઝામર હોઈ શકે, જેમાં દુખાવો થતો નથી.
+. Diabetes, or a parent, brother or sister with glaucoma, even if you see well. || डायबिटीज़, या माता-पिता, भाई या बहन को काला मोतिया, भले ही आपको ठीक दिखता हो। || ડાયાબિટીસ, કે માતા-પિતા, ભાઈ કે બહેનને ઝામર, ભલે તમને બરાબર દેખાતું હોય.
+# One-minute check, once a month || महीने में एक बार, एक मिनट की जाँच || મહિનામાં એક વાર, એક મિનિટની તપાસ
+1 Put on the glasses you use. Cover the left eye with your palm, without pressing. || अपना चश्मा पहनें। बाईं आँख हथेली से ढकें, दबाएँ नहीं। || તમારાં ચશ્માં પહેરો. ડાબી આંખ હથેળીથી ઢાંકો, દબાવો નહીં.
+1 Look at a door frame or window. Are the lines straight? Is any part missing or dark? || दरवाज़े या खिड़की की चौखट देखें। क्या रेखाएँ सीधी हैं? कोई हिस्सा गायब या काला तो नहीं? || દરવાજા કે બારીની ફ્રેમ જુઓ. લીટીઓ સીધી છે? કોઈ ભાગ ગાયબ કે કાળો તો નથી?
+1 Look at a wall calendar. Can you read it as well as last month? || दीवार का कैलेंडर देखें। क्या पिछले महीने जितना साफ़ पढ़ पाते हैं? || દીવાલનું કૅલેન્ડર જુઓ. ગયા મહિના જેટલું સાફ વંચાય છે?
+1 Do the same with the other eye. We often miss a weak eye because the good one covers for it. || अब दूसरी आँख से यही करें। कमज़ोर आँख का अक्सर पता नहीं चलता, क्योंकि अच्छी आँख काम चला लेती है। || હવે બીજી આંખે એ જ કરો. નબળી આંખની ઘણી વાર ખબર પડતી નથી, કારણ કે સારી આંખ કામ ચલાવી લે છે.
+> This home check does not replace an eye examination. After 60, have a full check-up every year. || घर की यह जाँच आँखों की पूरी जाँच की जगह नहीं लेती। 60 के बाद हर साल पूरी जाँच कराएँ। || ઘરની આ તપાસ આંખની પૂરી તપાસની જગ્યા લેતી નથી. 60 પછી દર વર્ષે પૂરી તપાસ કરાવો.
+! Sudden loss of sight, new flashes with many black spots, a curtain over the view, or a painful red eye: see an eye doctor the same day. || अचानक दिखना बंद होना, नई चमक के साथ बहुत से काले धब्बे, नज़र पर परदा, या दर्द वाली लाल आँख: उसी दिन आँख के डॉक्टर को दिखाएँ। || અચાનક દેખાતું બંધ થવું, નવા ઝબકારા સાથે ઘણાં કાળાં ટપકાં, નજર પર પડદો, કે દુખાવાવાળી લાલ આંખ: તે જ દિવસે આંખના ડૉક્ટરને બતાવો.
+@more @cataract Cataract surgery || मोतियाबिंद का ऑपरेशन || મોતિયાનું ઓપરેશન
+@more @glaucoma Glaucoma eye drops || काला मोतिया की बूँदें || ઝામરનાં ટીપાં
+@more living-with-low-vision.html Living with low vision || कम दिखाई देने पर जीवन (अंग्रेज़ी में) || ઓછું દેખાતું હોય ત્યારે (અંગ્રેજીમાં)
+@more? family-eye-health.html?age=60 Family Eye Health: which eye check is due at each age || परिवार की आँखों की सेहत: किस उम्र में कौन-सी जाँच || પરિવારની આંખોની સંભાળ: કઈ ઉંમરે કઈ તપાસ
+===
+@slug feeling-lonely-older-people
+@title Feeling Lonely After 60: Small Steps and Where to Get Help
+@desc Small, real steps against loneliness in older people, what the family can do, and when low mood needs a doctor. English, Hindi and Gujarati.
+@name Company and a Light Heart || साथ और हल्का मन || સાથ અને હળવું મન
+@sub One conversation a day is a good beginning || दिन में एक बातचीत अच्छी शुरुआत है || દિવસમાં એક વાતચીત સારી શરૂઆત છે
+@lead Friends move away, children work far off, a husband or wife may be gone. Feeling lonely is not a weakness, and it is worth talking about. || दोस्त दूर चले जाते हैं, बच्चे दूसरे शहर में काम करते हैं, जीवनसाथी शायद साथ न रहे हों। अकेलापन लगना कमज़ोरी नहीं है, और इस पर बात करना ठीक है। || મિત્રો દૂર જતા રહે છે, સંતાનો બીજા શહેરમાં કામ કરે છે, જીવનસાથી કદાચ સાથે ન હોય. એકલું લાગવું નબળાઈ નથી, અને તેના વિશે વાત કરવી સારી છે.
+# Small steps || छोटे कदम || નાનાં પગલાં
+. Fix a time for one phone call each day. A fixed time is easier than a promise. || हर दिन एक फ़ोन का समय तय करें। तय समय निभाना आसान होता है। || રોજ એક ફોનનો સમય નક્કી કરો. નક્કી સમય પાળવો સહેલો છે.
+. Go to the same place at the same time: a garden, a temple, a library, a laughter club. Faces become friends. || एक ही जगह, एक ही समय पर जाएँ: बगीचा, मंदिर, पुस्तकालय, हास्य क्लब। चेहरे धीरे-धीरे दोस्त बन जाते हैं। || એક જ જગ્યાએ, એક જ સમયે જાઓ: બગીચો, મંદિર, પુસ્તકાલય, હાસ્ય ક્લબ. ચહેરા ધીમે ધીમે મિત્રો બની જાય છે.
+. Teach something: a recipe, a craft, a shloka, a language, how to fly a kite. || कुछ सिखाएँ: कोई व्यंजन, हुनर, श्लोक, भाषा, या पतंग उड़ाना। || કંઈક શીખવો: કોઈ વાનગી, હુન્નર, શ્લોક, ભાષા, કે પતંગ ઉડાડવી.
+. Take on one small duty: watering plants, fetching a grandchild, calling an old friend on their birthday. || एक छोटी ज़िम्मेदारी लें: पौधों को पानी, पोते-पोती को लाना, पुराने दोस्त को जन्मदिन पर फ़ोन। || એક નાની જવાબદારી લો: છોડને પાણી, પૌત્ર-પૌત્રીને લેવા જવું, જૂના મિત્રને જન્મદિવસે ફોન.
+. Have your hearing and sight checked. Many people stop going out because of them, not because of age. || सुनने और देखने की जाँच कराएँ। बहुत से लोग उम्र से नहीं, इनकी वजह से बाहर जाना छोड़ देते हैं। || સાંભળવાની અને જોવાની તપાસ કરાવો. ઘણા લોકો ઉંમરથી નહીં, આના કારણે બહાર જવાનું છોડી દે છે.
+# For sons, daughters and grandchildren || बेटे, बेटी और पोते-पोतियों के लिए || દીકરા, દીકરી અને પૌત્ર-પૌત્રીઓ માટે
+. Ask for advice and stories, not only about health. || सिर्फ़ तबीयत न पूछें। सलाह और किस्से भी पूछें। || ફક્ત તબિયત ન પૂછો. સલાહ અને વાતો પણ પૂછો.
+. Let them do what they still can. Doing everything for a person can make them feel useless. || जो वे खुद कर सकते हैं, करने दें। सब कुछ उनके लिए कर देने से उन्हें लगता है कि उनकी ज़रूरत नहीं। || જે તે જાતે કરી શકે છે, કરવા દો. બધું તેમના માટે કરી આપવાથી તેમને લાગે કે તેમની જરૂર નથી.
+. Keep a short call every day over a long call once a month. || महीने में एक लंबे फ़ोन से रोज़ का छोटा फ़ोन बेहतर है। || મહિને એક લાંબા ફોન કરતાં રોજનો ટૂંકો ફોન સારો.
+# When it is more than loneliness || जब यह अकेलेपन से ज़्यादा हो || જ્યારે તે એકલતાથી વધારે હોય
+= If sadness, or no interest in anything, lasts most of the day for two weeks, tell a doctor. So should poor sleep, poor appetite or saying "I am a burden." Depression is an illness, not old age, and it can be treated. || उदासी, या किसी चीज़ में मन न लगना, दो सप्ताह तक दिन के ज़्यादातर समय रहे तो डॉक्टर को बताएँ। नींद या भूख कम होना, या "मैं बोझ हूँ" कहना भी बताने वाली बात है। डिप्रेशन एक बीमारी है, बुढ़ापा नहीं, और इसका इलाज है। || ઉદાસી, કે કોઈ વસ્તુમાં રસ ન રહેવો, બે અઠવાડિયાં સુધી દિવસનો મોટો ભાગ રહે તો ડૉક્ટરને જણાવો. ઊંઘ કે ભૂખ ઘટવી, કે "હું બોજ છું" કહેવું પણ જણાવવા જેવી વાત છે. ડિપ્રેશન એક બીમારી છે, ઘડપણ નહીં, અને તેની સારવાર છે.
+! Thoughts of ending life, in yourself or someone near you: do not stay alone with them. Call Tele-MANAS on 14416, free, day and night, in many Indian languages. If there is danger now, call 112. || जीवन खत्म करने के विचार आएँ, आपको या आपके किसी अपने को, तो अकेले न रहें। टेली-मानस 14416 पर फ़ोन करें। यह मुफ़्त है, दिन-रात, कई भारतीय भाषाओं में। अभी खतरा हो तो 112 पर फ़ोन करें। || જીવન પૂરું કરવાના વિચાર આવે, તમને કે તમારા કોઈ નજીકનાને, તો એકલા ન રહો. ટેલિ-માનસ 14416 પર ફોન કરો. તે મફત છે, દિવસ-રાત, ઘણી ભારતીય ભાષાઓમાં. અત્યારે જોખમ હોય તો 112 પર ફોન કરો.
+@src World Health Organization: social isolation and loneliness | https://www.who.int/initiatives/decade-of-healthy-ageing/cross-cutting-issues/social-isolation-and-loneliness
+@src World Health Organization: mental health of older adults | https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults
+===
+@slug phone-fraud-safety-older-people
+@title Phone and Online Fraud: How Older People Can Stay Safe
+@desc The tricks used on older people by phone, one rule that stops most of them, and what to do in the first hour. English, Hindi and Gujarati, printable.
+@name Safe From Phone Fraud || फ़ोन की ठगी से बचाव || ફોનની છેતરપિંડીથી બચાવ
+@sub Put the phone down. Then call someone you know || फ़ोन रख दें। फिर किसी अपने को फ़ोन करें || ફોન મૂકી દો. પછી કોઈ પોતાનાને ફોન કરો
+@lead These callers are trained, and they cheat doctors, bankers and judges too. Being cheated is not foolish. Staying silent helps only the thief. || ये लोग इसी काम में माहिर होते हैं, और डॉक्टर, बैंकर और जज तक ठगे जाते हैं। ठगा जाना मूर्खता नहीं है। चुप रहने से सिर्फ़ ठग को फ़ायदा होता है। || આ લોકો આ જ કામમાં પાવરધા હોય છે, અને ડૉક્ટર, બૅન્કર અને જજ પણ છેતરાય છે. છેતરાવું મૂર્ખામી નથી. ચૂપ રહેવાથી ફક્ત ઠગને ફાયદો થાય છે.
+# The one rule || एक ही नियम || એક જ નિયમ
+> Hurry plus fear, or hurry plus luck, means fraud. Put the phone down. Then call your son, daughter, friend or bank on a number you already have. || जल्दी के साथ डर, या जल्दी के साथ इनाम, मतलब ठगी। फ़ोन रख दें। फिर अपने बेटे, बेटी, दोस्त या बैंक को उस नंबर पर फ़ोन करें जो आपके पास पहले से है। || ઉતાવળ સાથે ડર, કે ઉતાવળ સાથે ઇનામ, એટલે છેતરપિંડી. ફોન મૂકી દો. પછી તમારા દીકરા, દીકરી, મિત્ર કે બૅન્કને એ નંબર પર ફોન કરો જે તમારી પાસે પહેલેથી છે.
+# Tricks you may hear || ये चालें सुनने को मिल सकती हैं || આ ચાલ સાંભળવા મળી શકે
+. "This is the police. You are under digital arrest. Stay on the video call." No police or agency in India arrests anyone on a video call. || "मैं पुलिस से बोल रहा हूँ। आप डिजिटल अरेस्ट में हैं। वीडियो कॉल पर बने रहें।" भारत में कोई पुलिस या एजेंसी वीडियो कॉल पर गिरफ़्तार नहीं करती। || "હું પોલીસમાંથી બોલું છું. તમે ડિજિટલ અરેસ્ટમાં છો. વીડિયો કૉલ પર રહો." ભારતમાં કોઈ પોલીસ કે એજન્સી વીડિયો કૉલ પર ધરપકડ કરતી નથી.
+. "Your account, KYC, electricity or SIM will be stopped today." || "आपका खाता, KYC, बिजली या सिम आज बंद हो जाएगा।" || "તમારું ખાતું, KYC, વીજળી કે સિમ આજે બંધ થઈ જશે."
+. "Dadaji, it is me. I had an accident. Send money, do not tell anyone." A voice can be copied. Ask something only the family knows. || "दादाजी, मैं बोल रहा हूँ। मेरा एक्सीडेंट हो गया। पैसे भेजो, किसी को मत बताना।" आवाज़ की नकल हो सकती है। ऐसी बात पूछें जो सिर्फ़ परिवार जानता हो। || "દાદાજી, હું બોલું છું. મારો અકસ્માત થયો છે. પૈસા મોકલો, કોઈને કહેતા નહીં." અવાજની નકલ થઈ શકે છે. એવું પૂછો જે ફક્ત પરિવાર જાણતો હોય.
+. "Install this app so that I can help you." Such apps let a stranger see your screen. || "यह ऐप डाल लीजिए, मैं मदद कर दूँगा।" ऐसे ऐप से अजनबी आपकी स्क्रीन देख सकता है। || "આ ઍપ નાખો, હું મદદ કરી દઈશ." આવી ઍપથી અજાણ્યો માણસ તમારી સ્ક્રીન જોઈ શકે છે.
+. "Scan this code or enter your PIN to receive money." A PIN is only for paying, never for receiving. || "पैसे पाने के लिए यह कोड स्कैन करें या पिन डालें।" पिन सिर्फ़ पैसे देने के लिए होता है, पाने के लिए कभी नहीं। || "પૈસા મેળવવા આ કોડ સ્કેન કરો કે પિન નાખો." પિન ફક્ત પૈસા આપવા માટે હોય છે, મેળવવા માટે ક્યારેય નહીં.
+@w progress
+# Do these with a family member || परिवार के किसी सदस्य के साथ ये करें || પરિવારના કોઈ સભ્ય સાથે આ કરો
+[ We chose a secret family word for emergencies || हमने इमरजेंसी के लिए परिवार का एक गुप्त शब्द तय किया है || અમે ઇમરજન્સી માટે પરિવારનો એક ગુપ્ત શબ્દ નક્કી કર્યો છે
+[ The bank has a low daily limit for UPI and cards || बैंक में UPI और कार्ड की रोज़ की सीमा कम रखी है || બૅન્કમાં UPI અને કાર્ડની રોજની મર્યાદા ઓછી રાખી છે
+[ The savings account is separate from the account used on the phone || बचत का खाता फ़ोन वाले खाते से अलग है || બચતનું ખાતું ફોનવાળા ખાતાથી અલગ છે
+[ No one has my OTP, PIN or card number, not even the bank || मेरा OTP, पिन या कार्ड नंबर किसी के पास नहीं, बैंक के पास भी नहीं || મારો OTP, પિન કે કાર્ડ નંબર કોઈની પાસે નથી, બૅન્ક પાસે પણ નહીં
+[ 1930 and the bank's number are saved in the phone and written on paper || 1930 और बैंक का नंबर फ़ोन में सेव है और काग़ज़ पर लिखा है || 1930 અને બૅન્કનો નંબર ફોનમાં સેવ છે અને કાગળ પર લખ્યો છે
+@w print
+# If money has gone: the first hour || पैसा चला गया हो: पहला घंटा || પૈસા ગયા હોય: પહેલો કલાક
+1 Call 1930 at once. The sooner you call, the better the chance of stopping the money. || तुरंत 1930 पर फ़ोन करें। जितनी जल्दी फ़ोन, पैसा रुकने की उतनी ज़्यादा उम्मीद। || તરત 1930 પર ફોન કરો. જેટલો વહેલો ફોન, પૈસા અટકવાની એટલી વધારે આશા.
+1 Call your bank and ask them to block the card, UPI and net banking. || बैंक को फ़ोन करके कार्ड, UPI और नेट बैंकिंग बंद कराएँ। || બૅન્કને ફોન કરીને કાર્ડ, UPI અને નેટ બૅન્કિંગ બંધ કરાવો.
+1 File a complaint at cybercrime.gov.in. Keep the messages and numbers. || cybercrime.gov.in पर शिकायत दर्ज करें। मैसेज और नंबर संभालकर रखें। || cybercrime.gov.in પર ફરિયાદ નોંધાવો. મેસેજ અને નંબર સાચવી રાખો.
+1 Tell your family. You need company now, not blame. || परिवार को बताएँ। अभी साथ चाहिए, डाँट नहीं। || પરિવારને જણાવો. અત્યારે સાથ જોઈએ, ઠપકો નહીં.
+@src Press Information Bureau, Ministry of Home Affairs: steps against digital arrest, and the 1930 helpline | https://pib.gov.in/PressReleasePage.aspx?PRID=2110809
+===
+@slug gentle-exercises-older-people
+@title 12 Gentle Exercises for Older People, With Pictures
+@desc Twelve gentle chair, balance, breathing and eye-comfort exercises with drawings, slow counting and safety notes. English, Hindi and Gujarati.
+@name Gentle Exercises || हल्की कसरत || હળવી કસરત
+@sub Twelve movements, a firm chair, ten minutes || बारह कसरतें, एक मज़बूत कुर्सी, दस मिनट || બાર કસરત, એક મજબૂત ખુરશી, દસ મિનિટ
+@lead Strong legs and good balance help prevent falls. Begin with two or three of these, and add one more each week. || मज़बूत पैर और अच्छा संतुलन गिरने से बचाने में मदद करते हैं। दो या तीन से शुरू करें, और हर सप्ताह एक और जोड़ें। || મજબૂત પગ અને સારું સંતુલન પડતાં બચાવવામાં મદદ કરે છે. બે કે ત્રણથી શરૂ કરો, અને દર અઠવાડિયે એક વધુ ઉમેરો.
+# Before you begin || शुरू करने से पहले || શરૂ કરતા પહેલાં
+. Ask your doctor first if you have had a fall, a heart problem, a stroke, a new joint, or an operation in the last few months. || पिछले कुछ महीनों में गिरे हों, दिल की तकलीफ़, लकवा, जोड़ बदला हो या ऑपरेशन हुआ हो, तो पहले डॉक्टर से पूछें। || છેલ્લા થોડા મહિનામાં પડ્યા હો, હૃદયની તકલીફ, લકવો, સાંધો બદલાવ્યો હોય કે ઓપરેશન થયું હોય, તો પહેલાં ડૉક્ટરને પૂછો.
+. After an eye operation, wait until your eye surgeon says you may exercise. || आँख के ऑपरेशन के बाद तब तक रुकें जब तक आँख के सर्जन कसरत की अनुमति न दें। || આંખના ઓપરેશન પછી આંખના સર્જન કસરતની હા ન પાડે ત્યાં સુધી રાહ જુઓ.
+. Use a firm chair without wheels, against a wall. Wear shoes that grip. Have someone at home for the standing exercises. || बिना पहिये की मज़बूत कुर्सी दीवार से लगाकर रखें। पकड़ वाली चप्पल या जूते पहनें। खड़े होकर करने वाली कसरत में घर पर कोई साथ हो। || પૈડાં વગરની મજબૂત ખુરશી દીવાલને અડાડીને રાખો. પકડવાળાં ચંપલ કે બૂટ પહેરો. ઊભા રહીને કરવાની કસરતમાં ઘરમાં કોઈ સાથે હોય.
+. Breathe all the time. Never hold your breath. Mild tiredness is fine, pain is not. || साँस चलती रहे। साँस कभी न रोकें। हल्की थकान ठीक है, दर्द नहीं। || શ્વાસ ચાલુ રાખો. શ્વાસ ક્યારેય ન રોકો. હળવો થાક ચાલે, દુખાવો નહીં.
+! Stop and sit down if you feel dizzy, breathless or have pain. Chest pain, or breathlessness that does not settle with rest: call 108 or 112. || चक्कर, साँस फूलना या दर्द हो तो रुककर बैठ जाएँ। सीने में दर्द हो, या आराम से भी साँस ठीक न हो, तो 108 या 112 पर फ़ोन करें। || ચક્કર, શ્વાસ ચઢવો કે દુખાવો થાય તો અટકીને બેસી જાઓ. છાતીમાં દુખાવો થાય, કે આરામથી પણ શ્વાસ ઠીક ન થાય, તો 108 કે 112 પર ફોન કરો.
+@w exercises
+# How often || कितनी बार || કેટલી વાર
+= A few minutes on most days does more good than one long session. Do the strength and balance movements at least twice a week, and walk on the other days if you can. || हफ़्ते में एक बार बहुत देर से बेहतर है ज़्यादातर दिन कुछ मिनट। ताकत और संतुलन की कसरत सप्ताह में कम से कम दो बार करें, और बाकी दिन हो सके तो टहलें। || અઠવાડિયે એક વાર લાંબું કરવા કરતાં મોટા ભાગના દિવસે થોડી મિનિટ સારી. તાકાત અને સંતુલનની કસરત અઠવાડિયામાં ઓછામાં ઓછી બે વાર કરો, અને બાકીના દિવસે બને તો ચાલો.
+@src NHS: strength exercises | https://www.nhs.uk/Livewell/fitness/Pages/strength-exercises-for-older-people.aspx
+@src NHS: balance exercises | https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/
+@more? yoga-for-older-people.html Yoga for older people, with a chair or wall || बुज़ुर्गों के लिए योग, कुर्सी या दीवार के सहारे || વડીલો માટે યોગ, ખુરશી કે દીવાલના ટેકે
+@more? home-exercise.html Home exercise for younger family members || परिवार के छोटे सदस्यों के लिए घर पर कसरत || પરિવારના નાના સભ્યો માટે ઘરે કસરત
+===
+@slug word-number-games-older-people
+@title Word, Number and Attention Games for Older People
+@desc Eight calm games with large buttons and no clock: odd one out, bazaar sums, picture sudoku, lamps and more. English, Hindi and Gujarati.
+@name Word and Number Games || शब्द और संख्या के खेल || શબ્દ અને સંખ્યાની રમતો
+@sub Eight games, large buttons, no clock || आठ खेल, बड़े बटन, कोई घड़ी नहीं || આઠ રમત, મોટાં બટન, કોઈ ઘડિયાળ નહીં
+@lead Take as long as you like. A wrong answer only shows you the right one. || जितना समय चाहें, लें। उत्तर गलत हो तो बस सही उत्तर दिख जाता है। || જેટલો સમય જોઈએ, લો. જવાબ ખોટો હોય તો બસ સાચો જવાબ દેખાય છે.
+@w games2
+# Play it together || साथ मिलकर खेलें || સાથે મળીને રમો
+. Let a grandchild hold the phone and read aloud while you answer. || पोता या पोती फ़ोन पकड़कर ज़ोर से पढ़े और आप जवाब दें। || પૌત્ર કે પૌત્રી ફોન પકડીને મોટેથી વાંચે અને તમે જવાબ આપો.
+. Choose a game that is a little hard but still pleasant. Change it when it feels easy. || ऐसा खेल चुनें जो थोड़ा कठिन हो पर अच्छा लगे। आसान लगने लगे तो बदल दें। || એવી રમત પસંદ કરો જે થોડી અઘરી હોય પણ ગમે. સહેલી લાગવા માંડે તો બદલો.
+> Games are for pleasure and company. They do not test memory, and no game has been shown to prevent dementia. || खेल आनंद और साथ के लिए हैं। ये याददाश्त की जाँच नहीं हैं, और किसी खेल से डिमेंशिया रुकना साबित नहीं हुआ है। || રમતો આનંદ અને સાથ માટે છે. તે યાદશક્તિની તપાસ નથી, અને કોઈ રમતથી ડિમેન્શિયા અટકે તે સાબિત થયું નથી.
+===
+@slug remember-when-conversation-cards
+@title Remember When: Conversation Cards for Grandparents
+@desc Cards to start a talk with parents and grandparents about childhood, work, festivals and food. In large letters, in English, Hindi and Gujarati.
+@name Remember When || याद है वो दिन || યાદ છે એ દિવસો
+@sub Cards that begin a good conversation || अच्छी बातचीत शुरू करने वाले कार्ड || સારી વાતચીત શરૂ કરતાં કાર્ડ
+@lead Sit with a parent, a grandchild or a friend. Open one card, and let the story take its own time. There are no right answers. || माता-पिता, पोते-पोती या दोस्त के साथ बैठें। एक कार्ड खोलें, और किस्से को अपना समय लेने दें। यहाँ कोई सही जवाब नहीं है। || માતા-પિતા, પૌત્ર-પૌત્રી કે મિત્ર સાથે બેસો. એક કાર્ડ ખોલો, અને વાતને તેનો સમય લેવા દો. અહીં કોઈ સાચો જવાબ નથી.
+@w talk
+# For the one who listens || सुनने वाले के लिए || સાંભળનાર માટે
+. Do not correct dates and names. The feeling matters more. || तारीख और नाम न सुधारें। भावना ज़्यादा ज़रूरी है। || તારીખ અને નામ સુધારો નહીં. લાગણી વધારે મહત્ત્વની છે.
+. Ask, "And then?" and wait. || "फिर क्या हुआ?" पूछें और रुकें। || "પછી શું થયું?" પૂછો અને રાહ જુઓ.
+. Record the story on your phone, if they agree. Your children will be glad one day. || वे राज़ी हों तो किस्सा फ़ोन में रिकॉर्ड कर लें। एक दिन आपके बच्चे खुश होंगे। || તેમને વાંધો ન હોય તો વાત ફોનમાં રેકોર્ડ કરો. એક દિવસ તમારાં સંતાનો ખુશ થશે.
+. If a memory brings tears, stay close and let it come. Change the card when they are ready. || कोई याद आँसू ले आए तो पास बैठें और आने दें। वे तैयार हों तब कार्ड बदलें। || કોઈ યાદ આંસુ લાવે તો પાસે બેસો અને આવવા દો. તેઓ તૈયાર થાય ત્યારે કાર્ડ બદલો.

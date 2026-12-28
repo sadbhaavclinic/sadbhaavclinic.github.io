@@ -1088,3 +1088,96 @@ Status: built, waiting for the final zip.
 - NEW: sanatan-dharma-knowledge.html and 19 topic pages (Vedas, Vedangas, Upanishads, Ramayana, Mahabharata, Gita, 18 Puranas, Bhagavat, six darshanas, Vedanta, smriti and niti, agamas, bhakti saints, core ideas, 16 sanskars, festivals, deities, daily shlokas, tirths), 326 entries; css/sanatan.css, js/sanatan.js, js/sanatan-index.json (built), images/sanatan-banner.svg, images/sanatan-corner.jpg.
 - Links: sidebar card on the 90 clinic pages that have a sidebar (EN, GU, HI), a line in the More menu of every clinic page, a card on patientzone.html. No RPC Rounds page was changed.
 - Open: the owner to read the Gujarati and Hindi text.
+
+## 213. Sanatan Gyan Corner: full pages for the main texts (2026-12-26, written, waiting for upload)
+Asked: the short entries are too short; one page for each, linked, for personal use and for patients.
+Done first, to judge the depth: Gita chapter 2, Katha Upanishad, Sundara Kanda, Sabha Parva (about 1,200 to 1,300 words in each language: story or teaching in parts, key verses with meaning, daily life, misunderstandings, questions for home, sources).
+Then, on Dhaval's go-ahead, the whole section: 195 full pages in 18 topics (Vedas 8, Upanishads 13, Ramayana 14, Mahabharata 26, Gita 18, Puranas 19, Bhagavat 12, Darshanas 6, Vedanta 8, Smriti and Niti 7, Agamas and Tantra 4, saints 13, core ideas 8, sanskars 4, festivals 12, deities 12, daily shlokas 4, sacred places 7). The main page lists them topic by topic. Small entries stay as short summaries.
+To add one: write a new @slug block in _dev/work/sanatan/detail/, with @parent topic#entry-id (one page for each entry), then run build_sanatan.py.
+
+## 215. Explore page, Today's Puzzle and Shloka, Elders' Corner, School Eye Kit (2026-12-26, built, waiting for the owner's check and upload)
+- Asked: one Explore page and home page tiles; a daily puzzle and shloka with WhatsApp share; Elders' Corner; School Eye Kit. All in English, Hindi and Gujarati on one page with a language switch (localStorage sg-lang, shared with Sanatan Gyan Corner; ?lang= also works).
+- NEW pages (12): explore, today-puzzle-shloka, elders-corner, preventing-falls-older-people, eye-drops-safety-older-people, large-print-reader, memory-games-older-people, caring-for-parents-family-checklist, school-eye-kit, school-eye-checklist-teachers, classroom-eye-care-poster, school-eye-letter-to-parents. css/explore.css, js/explore.js, js/today-data.js (built), images/{explore,today,elders,school}-banner.svg and -card.jpg.
+- Changed: tiles on index.html and index-gujarati.html (below the doctors, between xp:tiles marks; the clinic and booking stay first), four lines in the More menu of every clinic page, three cards on patientzone.html, one pointer line on 11 patient pages (xp:ptr marks). No RPC Rounds page was changed.
+- Text in _dev/work/explore/ (README.txt there); built by `python3 -I _dev/tools/build_explore.py .`, safe to repeat, run last.
+- Printed sheets: E chart (6/12 at 6 m, letters 17.4 mm, with a 10 cm line to check the print size), class record, two letters, poster in three languages, falls list, family list.
+- Open: the owner to read the medical text and the Hindi and Gujarati. Helplines on the pages (108, 112, Elderline 14567, cyber fraud 1930) to be confirmed by the owner.
+
+## 216. Learning plan: sharp thinking and coding, ages 3 to 19 (2026-12-26)
+- Owner asked for more logic, reasoning, coding and similar in the year plans. Every month from age 3 has two new rows (Sharp thinking, Coding) and two new questions: 408 new questions, 60 a year. Saved progress stays valid.
+- New js/kids-lab.js: robot path (ages 3 to 14), read the code (8 to 19, plain words first, then Python), logic (4 to 19), shapes in the mind (4 to 19). The Today box has a third step, Sharpen.
+- kids-learning-plan.html: eight strands, a coding path by age, and what studies say (three more sources). ?v=20261226c for the kids CSS and JS.
+- Changed: all kids-learning-plan pages, Bright Kids pages (version number only), js/kids-plan.js, js/kids-plan/*.json, css/bright-kids.css, sitemap, search index, _dev/tools and _dev/work/curriculum.
+
+## 214. Bright Kids Corner and year plans in Gujarati and Hindi, all ages (2026-12-26)
+- 56 new pages: corner, games, seven age pages (0 to 3 up to 18 to 20), plan overview and 18 year plans (0 to 3, then 3 to 19), each as `-gujarati.html` and `-hindi.html`, with a language switch and hreflang.
+- All 16 games, the daily questions, practice games and print sheets work in both languages. Gujarati and Hindi clinic pages now link to the corner in their own language.
+- Text: `_dev/work/bright-kids/ui.txt`, `js.txt`, `gu/`, `hi/` and `_dev/work/curriculum/gu/`, `hi/`. Owner read the samples for ages 3 and 6 and agreed the wording.
+- In the English plans for 15 to 19, six questions that repeated another question of the same year were replaced, in the same place. One new idea each, all three languages.
+
+## 219. Sanatan Gyan Corner: festivals from January to December, and a theme of its own (2026-12-27)
+- sanatan-festivals-january-to-december.html: 92 Hindu festivals, regional ones included, month by month in English, Hindi and Gujarati. Each has its 2027 date, tithi, how it began, why and how it is kept, region, notes on the date and on safety, and a link to its full page. Also a list of the whole year, Ekadashi dates, what a tithi is, and the names of the tithis. "Coming up next" is worked out from the visitor's own date.
+- The first version had 2027 dates; they were removed.
+- Changed the same day at the owner's request: the page is for any year. It gives tithis and usual months (from the tithi over 2000 to 2050), no dates of one year, so nothing needs a yearly update. Do not add year dates back. The list above describes the first version; "Coming up next" is now "Usually in this month", and the Ekadashis are listed by month and paksha.
+- Theme for sanatan-*.html only: ivory, maroon and antique gold (last part of css/sanatan.css), fonts in fonts/sanatan/, banner drawn by _dev/tools/make_sanatan_banner.py. Approved by the owner on 27 Dec.
+- Kids' links appear by themselves when kids-festival-activities.html, -hindi.html and -gujarati.html are on the site and build_sanatan.py is run again.
+
+## 220. Bright Kids Corner: 52 weeks, coding for every age, weekly sheets, festivals and a new look (2026-12-27)
+- Every year plan opens on "This week": two things to do together, a few questions and one game. The 12 months are now 52 weeks (4, 4 and 5 in each quarter). Weeks move on only when the parent presses "We finished this week". Ages 0 to 3 have 52 cards, about three weeks each. Everything else on the page is folded below. Saved progress from before is kept.
+- Weeks 13, 26, 39 and 52: a small project, a look back and a short check that lists what to revise.
+- "Print this week's sheet" gives one A4 page with answers upside down for the parent. All 52 weeks of all plans were measured in the three languages.
+- Coding on all seven age pages: six short lessons each, and 11 new games in js/kids-code.js (13 coding games with the two older ones).
+- New page kids-festival-activities.html (-gujarati, -hindi): story, craft or experiment and a puzzle for 17 festivals, with safety notes.
+- New look for these pages only, calmer from 12 years. Approved by the owner on 27 Dec.
+
+## 221. Learn Sanskrit: a full beginner's course (2026-12-27)
+- Owner's brief: 12 lessons, speak first and rule after, for school students, adult beginners and Gita readers. 16 pages: main page, letters, 12 lessons, reading room, revision test. 109 exercises with a Sanskrit keyboard (Gujarati typing accepted), tracing pad, progress on the device.
+- Peacock, white and saffron theme, approved by the owner on 27 Dec.
+- Links: More menu, Explore and home page tiles, Patients' Zone card, a strip on nine Sanatan and Bright Kids pages, sitemap, search.
+- Words and tables compared with a Sanskrit grammar program; well-known verses compared with published texts.
+- Open: the owner is reading the Sanskrit, Hindi and Gujarati (list in _dev/work/sanskrit/to-check.md). Recordings of the sentences: on hold by the owner.
+- Level 2 added the same day at the owner's request: lessons 13 to 20 (more nouns, verbs in -te and passive, participles, irregular verbs, long sentences, writing, reading the Gita alone), 75 more exercises, stories, and dictation without audio (look, hide, write). All Gita verses in the course compared with a published text.
+
+## 222. Family Eye Health page (2026-12-27)
+- New page family-eye-health.html: the eye check due at eight ages from newborn to 60 and over, who needs one sooner, same-day signs, a family planner (kept on the reader's device, can be printed), and a table of where Indian and foreign guidelines differ, with sources. English, Hindi and Gujarati.
+- Links: strips on the Bright Kids main and age pages, a line on child-eye-test-age-guide.html and eye-examination-explained.html, a card on patientzone.html, sitemap, search. Elders' Corner and Explore are linked by build_explore.py.
+- Open: the owner is to read the medical content, above all the adult intervals (clinic advice, more often than AAO), and the Hindi and Gujarati. After that, add the "Medically reviewed" line.
+- Open: check the retinopathy intervals in the ADA Standards of Care 2027; the page cites the 2026 edition.
+
+## 223. Yoga and Pranayam (2026-12-27)
+- Nine new pages, each in English, Hindi and Gujarati: yoga-pranayam.html (main), yoga-for-children, yoga-for-teenagers, yoga-for-adults, yoga-for-older-people, surya-namaskar-12-steps, pranayam-breathing-guide, yoga-glaucoma-after-eye-surgery, yoga-safety-health-problems.
+- 28 drawn poses. The reader ticks a health problem (11 of them) and each pose then says "Leave out" or "Change it"; the ticks go when the tab is closed. One-pose-at-a-time practice and a breathing circle.
+- Sources are listed on the pages. No page says that yoga cures a disease or removes glasses.
+- Own theme (indigo, coral, lilac), for these pages only. Strips on 13 related pages. The Explore tile and menu line come from build_explore.py through _dev/work/explore/links/yoga.txt.
+- Open: the owner is to read the safety points in _dev/work/yoga/to-check.md. After that, add the "Medically reviewed" line.
+
+## 226. Elders' Corner as a full section, Sanskrit word of the day, Report a mistake (2026-12-27)
+- Elders' Corner has its own marigold and green look and 11 new pages in English, Hindi and Gujarati: 12 gentle exercises with drawings and a slow count, eight word and number games, conversation cards, daily routine, sleep, food and water, medicines, hearing, eyesight after 60, company, phone fraud. The main page shows four small things for the day. Older page names are unchanged.
+- Today page: Sanskrit word of the day (53 words from the Learn Sanskrit course).
+- "Found a mistake on this page?" with a WhatsApp button at the end of every Sanatan, Sanskrit and Bright Kids page; the page name and address are filled in.
+- Sources read: NHS strength and balance exercises, US NIDCD (sudden deafness), US FDA (medicines), Harvard Health (sleep), Press Information Bureau (1930, digital arrest).
+- Open: the owner is to read the medical text and the Hindi and Gujarati. An old-songs game was removed the same day at the owner's request: no songs in this section. The food page follows the NIN Dietary Guidelines 2024 from general knowledge; compare it with the document.
+
+## 225. Healthy Indian Kitchen (2026-12-27)
+- Asked: a section on everyday Gujarati and Indian food for diabetes, blood pressure and eye health, and a diet zone with tips. All recipes vegetarian. The owner chose an inviting tone (no pressure on people who eat otherwise).
+- NEW (11 pages, English, Hindi and Gujarati on one page): healthy-indian-kitchen.html (make-your-thali tool) and kitchen-diabetes-food, -blood-pressure-low-salt, -food-for-eye-health, -gujarati-dishes-made-lighter, -healthy-recipes (12), -one-week-menu (prints), -fasting-festivals-diabetes, -food-labels-shopping, -healthy-diet-tips, -eating-vegetarian-well. css/kitchen.css, js/kitchen.js, images/healthy-indian-kitchen.jpg, fonts/kitchen/ (Anek, OFL).
+- Turmeric, brinjal and steel theme, on these pages only. Sources are named at the foot of each page (ICMR-NIN, RSSDI, WHO, FSSAI, NEI and others).
+- Links: More menu, Explore and home page tiles, Patients' Zone card, a strip on five diabetes pages, sitemap, search.
+- Open: the owner to read the medical points, the recipes, and the Hindi and Gujarati.
+
+## 224. Home First Aid (2026-12-27)
+- 21 new pages, each in English, Hindi and Gujarati: home-first-aid.html (main, 112 and 108, how to call, numbers to save), 19 emergencies, and a first aid box list with an emergency card to print.
+- Each page: when to call 112, steps, drawings, what not to do, when to go to hospital, sources. A beat for CPR and timers for cooling, washing and rinsing.
+- Steps checked against AHA 2025, Resuscitation Council UK 2025, NHS, the Government of India snake bite guideline, the National Rabies Control Programme, ICMR and NCDC.
+- Links: a card on patientzone.html, sitemap, search; the tile and the menu line come from build_explore.py through _dev/work/explore/links/firstaid.txt. Eye emergencies link to the existing eye pages.
+- Open: the owner is to read _dev/work/first-aid/to-check.md, and the Hindi and Gujarati. After that, add the "Medically reviewed" line.
+
+## 227. Home Exercise, no equipment (2026-12-27)
+- New clinic-side section for middle-aged men and women: home-exercise.html (plans of 15, 20, 30, 45 and 60 minutes, strong days and heart days, week, 12-week build-up, safety check, follow-along timer), home-exercise-moves.html (39 exercises, each with a moving figure) and home-exercise-safety.html. English, Hindi and Gujarati.
+- No equipment anywhere, only a floor and a wall. No jumping, no head-down position, no breath holding. No promise of cure or weight loss.
+- Links: Explore, home page tiles and More menu through _dev/work/explore/links/exercise.txt.
+- Open: the owner is to read the medical points (safety page) and the Hindi and Gujarati.
+
+## 228. Menu fix on clinic pages, made while building the 28 December zip (2026-12-27)
+- The longer More menu, and the Eye and Dental menus, were partly covered by the trust strip or the language bar. Two rules at the end of css/clinic-refresh.css (now ?v=20261228) keep an open menu on top and let it scroll on short screens.
+- One dead search entry (sanatan-bhagavata-purana.html, renamed earlier to sanatan-bhagavata-introduction.html) was removed.

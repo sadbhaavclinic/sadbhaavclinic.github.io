@@ -2,7 +2,7 @@ title: Eleven
 sub: Percent, first equations, fair tests and a strong inner voice
 lead: At eleven the world widens: a new school for many, new friends, new pressure. Keep one fixed time in the week for thinking together, and let your child choose half of the topics.
 brain: Abstract ideas begin to work: a letter for any number, a rule for every case. | They can test one idea while holding the others still. | Sleep times start to shift later, but the need for sleep does not shrink. | What friends think grows louder. A calm home helps them hear themselves.
-goals: Moves easily between fractions, decimals and percent | Solves one-step and two-step equations and checks them | Works with numbers below zero | Plans a test with one change, repeated tries and a chart | Writes an argument with evidence and answers the other side | Studies by self-testing, not only by re-reading
+goals: Moves easily between fractions, decimals and percent | Solves one-step and two-step equations and checks them | Works with numbers below zero | Plans a test with one change, repeated tries and a chart | Writes an argument with evidence and answers the other side | Studies by self-testing, not only by re-reading | Writes first Python programs with variables, loops and functions
 shelf: A geometry set | A cube puzzle or strategy board game | A soldering-free electronics kit | A paper planner | Non-fiction that they choose | A block or first text coding course | A family newspaper or magazine
 projects: Run a tuck shop for one day: cost, price, percent profit | Design and test a water filter model. The water is not for drinking. | A podcast of five minutes that explains one hard idea simply
 skip: Do not replace school mistakes with extra hours. Find the one missing idea. | Do not let marks be the first question of the day. Ask, "What was interesting?" | Do not open their messages in secret. Agree the rules openly.
@@ -17,6 +17,10 @@ A: Test-yourself method: read, close the book, write what you remember, check.
 q What is 35% of 80? = 28. 10% is 8, so 30% is 24, and 5% is 4.
 q Write a rule for the number of cuts that makes n pieces of a stick. = n - 1 cuts.
 q Which helps you to remember more, reading a page three times or testing yourself on it? = Testing yourself. It feels harder, and that is why it works.
+R: "All", "some", "none": draw circles inside, across and apart. Test ten statements with them.
+C: Python begins: print, a variable and input. Use a free website or app that an adult has checked.
+q All poets read. Some readers sleep late. Must some poets sleep late? = No. The late sleepers may be other readers. Draw the circles.
+q a = 7, then b = a, then a = 2. What is b? = 7. b took a copy of the value before a changed.
 2 Below zero
 M: 5 - 8, then -3 + 7, then -4 - 6. Use a lift with basements.
 L: Lily pads double each day and fill the pond on day 30. When was it half full?
@@ -27,6 +31,10 @@ A: Backup rule: what would you lose if your device broke today?
 q -4 - 6? = -10. You go six steps further down.
 q Lily pads double every day and fill the pond on day 30. On which day was it half full? = Day 29.
 q You say to yourself, "I am useless at this". What would you tell a friend instead? = "This part is hard. Which step is not clear yet?" Use the same voice for yourself.
+R: Dead reckoning: walk by angle and steps in a field with eyes on a compass. How far off are you?
+C: Turtle graphics in Python: a square, a star, then a flower made of squares.
+q A turtle draws a square, turns 30 degrees, and repeats until it has made a full round. How many squares are drawn? = 12. 360 ÷ 30.
+q You go 3 km east, 4 km north, then 3 km west. How far are you from the start? = 4 km. East and west cancel out.
 3 Letters for numbers
 M: Write "three more than twice a number" as 2n + 3.
 L: Think of a number tricks. Prove with a letter why they always work.
@@ -37,6 +45,10 @@ A: Variables in code: make a score that goes up.
 q Think of a number, add 4, double it, take away 8, halve it. What do you get? = Your first number. 2(n + 4) - 8 = 2n, and half is n.
 q Solve 4x - 3 = 21. = x = 6. Add 3, then divide by 4.
 q On a balance, 20 g sits 6 cm from the middle. Where must 30 g sit on the other side? = 4 cm from the middle. 20 × 6 = 30 × 4.
+R: Hidden rule in tables: find the rule for two numbers, such as 3 and 5 giving 16. Is there only one rule?
+C: for loops with range. In Python range(5) gives 0, 1, 2, 3, 4.
+q How many numbers does range(2, 7) give in Python? = Five: 2, 3, 4, 5, 6. The last number is left out.
+q 2 and 3 give 7. 4 and 5 give 21. What do 3 and 6 give, if the rule is multiply and add 1? = 19. 3 × 6 + 1.
 4 Ratio in real life
 M: Mix orange paint 2 : 3 from red and yellow. How much red in 20 litres?
 L: Two ropes each burn in one hour, unevenly. How would you measure 45 minutes? Only think it through, do not burn.
@@ -47,6 +59,10 @@ A: How does a map app know there is a traffic jam?
 q Red and yellow in ratio 2 : 3 make 20 litres. How much red? = 8 litres. Five parts of 4 litres each.
 q Two ropes burn for an hour each, unevenly. How do you time 45 minutes? = Light rope A at both ends and rope B at one end. When A is gone, 30 minutes have passed. Light B's other end, and it finishes in 15 more.
 q How does a map app know about a traffic jam? = Many phones on that road are moving slowly and report it. Ask what else the phone reports.
+R: Fermi question: how many hairdressers work in your city? List your steps and guesses.
+C: while loops: keep asking until the password is right, and count the tries.
+q n = 20. While n is even, halve it. What is n at the end? = 5. 20, 10, 5, then it is odd.
+q A city has 1,000,000 people, each has a haircut about 6 times a year, and one hairdresser does about 3,000 a year. How many hairdressers? = About 2,000. 6,000,000 ÷ 3,000.
 5 Circles
 M: Measure round things: the way around divided by the way across. Always a bit more than 3.
 L: A coin rolls once around an equal coin. How many turns does it make? Try it.
@@ -57,6 +73,10 @@ A: Design a logo and explain each choice.
 q A wheel is 50 cm across. About how far does it roll in one turn? = About 157 cm. 3.14 × 50.
 q A coin rolls around an equal coin without slipping. How many full turns does it make? = Two. One from the distance and one from going around.
 q What changes the time of a pendulum swing most, its length or its weight? = The length. The weight makes almost no difference.
+R: Turn a solid in your mind: spin a right triangle around one side. What do you get?
+C: Functions in Python: def area(r). What does "return" do that "print" does not?
+q Spin a rectangle fast around one of its sides. Which solid do you see? = A cylinder. A right triangle gives a cone.
+q A function prints 5 but returns nothing. Can you add 1 to its result? = No. Printing shows a value, returning hands it back for use.
 6 Averages and outliers
 M: Mean, median, mode of family shoe sizes. Add a giant.
 L: Average speed trap: 60 km there at 30 km an hour, back at 60. What is the average?
@@ -67,6 +87,10 @@ A: Learn how samples go wrong: asking only your friends.
 q 60 km there at 30 km an hour and 60 km back at 60 km an hour. What is the average speed? = 40 km an hour. 120 km took 3 hours.
 q Nine people earn 10 and one earns 1,000. Which describes them better, mean or median? = The median, 10. The mean is 109 and fits nobody.
 q You ask only your football team what sport is most liked in school. What is wrong? = The sample is one-sided.
+R: Biased or not? Judge six samples: a phone poll at noon, a poll of fans, every tenth customer.
+C: Lists: add up marks, find the mean and the biggest without a ready-made function.
+q A phone poll calls homes at 11 in the morning on workdays. Who is missing? = Many people who are at work or school. The sample is not like the whole town.
+q marks = [6, 9, 3]. The program adds them and divides by the length of the list. What comes out? = 6. 18 ÷ 3.
 7 Angles that must be true
 M: Tear off the three corners of a paper triangle and lay them together.
 L: Which month has 28 days? Read questions slowly: collect five trick questions.
@@ -77,6 +101,10 @@ A: Draw a flow chart for a vending machine.
 q Two angles of a triangle are 65 and 45 degrees. What is the third? = 70 degrees. The three make 180.
 q Which months have 28 days? = All of them. Some have more.
 q Why does a straw look bent in water? = Light changes direction when it passes from water to air.
+R: Sudoku logic with names: "only place left" and "only number left". Use the words as you solve.
+C: Vending machine in code with if, elif and else. Test each branch at least once.
+q In a program there are three branches: if, elif, else. How many tests do you need at least? = Three, one for each branch, and better a few more at the edges.
+q Three switches outside a closed room, one lamp inside. You may enter once. How do you find the right switch? = Turn on the first for some minutes, turn it off, turn on the second, go in. Lit is the second, warm is the first, cold is the third. Think it through, do not touch hot bulbs.
 8 Body and brain
 M: Heartbeats in a day: estimate with powers of ten.
 L: Sort claims about the brain into true, false, not sure.
@@ -87,6 +115,10 @@ A: Sleep test: two weeks, same bedtime, no phone in the room. What changed?
 q Your heart beats 80 times a minute. About how many beats in a day? = About 115,000. 80 × 60 × 24 = 115,200.
 q "We use only 10% of our brain." True or false? = False. Scans show that we use all of it, though not all at the same moment.
 q Why keep the phone out of the bedroom at night? = Messages, light and one more video all steal sleep, and sleep helps memory.
+R: Placebo puzzle: how would you test whether a "focus drink" works, without fooling yourself?
+C: Reaction timer: measure ten tries, save them in a list, compare morning and evening.
+q Both groups get a drink that tastes the same, but only one has the active part. Why the same taste? = So that nobody knows which one they have, and hopes do not change the result.
+q You measured ten times and one value is far away from the rest. May you just delete it? = Not in silence. Look for a reason, and say what you did.
 9 Growing patterns
 M: Matchstick squares in a row: 4, 7, 10. Find a rule for n squares.
 L: River crossing for three foxes and three hens, two in the boat: hens on either side must never be outnumbered by foxes.
@@ -97,6 +129,10 @@ A: Write the matchstick rule as a small program or spreadsheet.
 q One square needs 4 matches, two in a row need 7, three need 10. How many for 20 squares? = 61. The rule is 3n + 1.
 q In a pond, all small fish vanish. What may happen to the insects they ate? = There may be more of them at first, and then other things change too.
 q How do you help without taking over? = Ask a question, give one hint, and keep your hands off the pencil.
+R: Handshake to diagonals: 5 people, 10 handshakes. Why does a pentagon have 5 diagonals?
+C: Program the pattern: print the first ten triangle numbers, then the rule without a loop.
+q Six teams each play every other team once. How many games is that? = 15. 6 × 5 ÷ 2, because each game was counted twice.
+q total starts at 0. For i in 1, 2, 3, 4: total = total + i. What does the program show after each round? = 1, 3, 6, 10. These are the triangle numbers.
 10 Money grows
 M: Interest: 1,000 at 10% for two years. Why is it more than 1,200?
 L: Four coins look alike and one is lighter. How few weighings do you need?
@@ -107,6 +143,10 @@ A: Compare paying once and paying each month for a year.
 q 1,000 grows by 10% each year. How much after two years? = 1,210. The second year also earns on the first year's 100.
 q One of four coins is lighter. How many weighings on a balance do you need? = Two. Weigh two against two, then the lighter pair against each other.
 q An app costs 99 a month. How much is that in one year? = 1,188.
+R: Two offers: 10% off twice, or 20% off once. Which is better? Show it with 100.
+C: Savings program: start 100, add 5% each year, stop when it has doubled. How many years?
+q Which is cheaper, 10% off and then again 10% off, or 20% off once? = 20% off once. 100 becomes 81 with the first and 80 with the second.
+q A program adds 10% to 100, two times. What does it print? = 121. The second 10% is taken from 110.
 11 Evidence court
 M: Two shops: "buy 2 get 1 free" or "30% off". Which is better for three?
 L: Hold a trial for a claim: one defends, one attacks, one judges.
@@ -117,6 +157,10 @@ A: Ask an AI tool the same question in two ways, with an adult. Compare.
 q You want three equal things. "Buy 2 get 1 free" or "30% off". Which is cheaper? = Buy 2 get 1 free. That is about 33% off.
 q Why is a new medicine compared with a dummy pill? = People often feel better just from being treated. The comparison shows what the medicine itself does.
 q You ask an AI tool one question in two ways and get two answers. What now? = Check with a trusted source. The way we ask can steer the answer.
+R: Argument map: put a claim on top, reasons below, evidence below that. Where is it thin?
+C: Text tools: count how often each letter comes in a page. Compare two languages.
+q "This app is the most popular, so it is safe." What is missing? = Any proof about safety. Popular and safe are different claims.
+q A program counts letters in "banana". What does it say for a, n and b? = a: 3, n: 2, b: 1.
 12 A week of mastery
 M: Write a test for yourself, take it two weeks later.
 L: Invent a cipher and challenge someone to break it.
@@ -127,3 +171,7 @@ A: Set up your own study system: planner, self-test, revision dates.
 q Three numbers in a row add up to 72. Which are they? = 23, 24 and 25. The middle one is 72 ÷ 3.
 q In a race you overtake the second runner. What place are you in now? = Second.
 q What did you change your mind about this year, and why? = Any honest answer with a reason.
+R: Break a cipher with letter counts. The most common sign is a good first guess for E.
+C: Write a Caesar cipher in Python that can lock and unlock. Then break one by trying all keys.
+q How many different useful keys does a shift cipher with 26 letters have? = 25. A shift of 26 changes nothing. That is why it is so easy to break.
+q Your program locks with a shift of 4. Which shift unlocks? = Back 4, or on 22, because 4 + 22 = 26.

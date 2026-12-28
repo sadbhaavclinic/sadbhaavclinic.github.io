@@ -1,0 +1,52 @@
+@slug kitchen-healthy-diet-tips
+@title Healthy Diet Tips for Indian Families: Simple Daily Habits
+@desc Simple diet tips for the whole family: ten daily habits to tick, advice for children, adults and older people, eating out and safe weight loss.
+@name Daily diet tips || रोज़ के आहार सुझाव || રોજની આહાર ટિપ્સ
+@short Ten small habits, for every age || दस छोटी आदतें, हर उम्र के लिए || દસ નાની ટેવ, દરેક ઉંમર માટે
+@sub Ten small habits for the whole family || पूरे परिवार के लिए दस छोटी आदतें || આખા પરિવાર માટે દસ નાની ટેવ
+@lead You do not need a strict diet. Choose two of these habits this week. Add another when those feel easy. || सख़्त डाइट की ज़रूरत नहीं। इस हफ़्ते इनमें से दो आदतें चुनिए। वे आसान लगने लगें, तब एक और जोड़िए। || કડક ડાયટની જરૂર નથી. આ અઠવાડિયે આમાંથી બે ટેવ પસંદ કરો. તે સહેલી લાગે ત્યારે એક વધુ ઉમેરો.
+@icon gajar
+@pic gajar greens curd fruit mag
+@src ICMR-National Institute of Nutrition: Dietary Guidelines for Indians, 2024 :: https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf
+@src ICMR-National Institute of Nutrition: Dietary Guidelines for Indians, a manual :: https://nin.res.in/downloads/DietaryGuidelinesforNINwebsite.pdf
+@src World Health Organization: salt reduction :: https://www.who.int/news-room/fact-sheets/detail/salt-reduction
+# ten | Ten habits to tick || दस आदतें, टिक कीजिए || દસ ટેવ, ટિક કરો
+[ Vegetables or salad at both main meals || दोनों मुख्य भोजन में सब्ज़ी या सलाद || બંને મુખ્ય ભોજનમાં શાક કે કચુંબર
+[ Dal, beans, curd or paneer at every meal || हर भोजन में दाल, दलहन, दही या पनीर || દરેક ભોજનમાં દાળ, કઠોળ, દહીં કે પનીર
+[ One or two whole fruits a day, and no juice || दिन में एक-दो साबुत फल, रस नहीं || દિવસમાં એક-બે આખાં ફળ, જ્યૂસ નહીં
+[ Whole grain or millet in place of maida || मैदे की जगह साबुत अनाज या मिलेट || મેંદાને બદલે આખું અનાજ કે મિલેટ
+[ Half a teaspoon less sugar in every cup of tea || चाय के हर कप में आधी चम्मच चीनी कम || ચાના દરેક કપમાં અડધી ચમચી ખાંડ ઓછી
+[ No salt pot on the table || मेज़ पर नमकदानी नहीं || ટેબલ પર મીઠાની ડબ્બી નહીં
+[ The day's oil measured out in the morning || दिन भर का तेल सुबह ही नापकर || આખા દિવસનું તેલ સવારે જ માપીને
+[ Tea at least an hour away from meals, so the body can take in iron || चाय भोजन से कम से कम एक घंटा दूर, ताकि शरीर आयरन ले सके || ચા જમવાથી ઓછામાં ઓછા એક કલાક દૂર, જેથી શરીર આયર્ન લઈ શકે
+[ Dinner two to three hours before bed, without the phone or TV || रात का खाना सोने से दो-तीन घंटे पहले, फ़ोन या टीवी के बिना || રાતનું જમવાનું સૂવાના બે-ત્રણ કલાક પહેલાં, ફોન કે ટીવી વગર
+[ A walk of 10 to 15 minutes after a meal || भोजन के बाद 10–15 मिनट की सैर || જમ્યા પછી 10–15 મિનિટ ચાલવું
+# age | For each age || हर उम्र के लिए || દરેક ઉંમર માટે
+## Children || बच्चे || બાળકો
+- Offer vegetables again and again without a fight. Many children need ten or more tries. || सब्ज़ी बिना ज़बरदस्ती बार-बार परोसें। कई बच्चों को दस या ज़्यादा बार चखना पड़ता है। || શાક જબરદસ્તી વગર વારંવાર પીરસો. ઘણાં બાળકોને દસ કે વધુ વાર ચાખવું પડે છે.
+- No sugar or salt for babies under one year, and no honey before the first birthday. || एक साल से छोटे शिशु को न चीनी, न नमक, और पहले जन्मदिन से पहले शहद बिल्कुल नहीं। || એક વર્ષથી નાના શિશુને ખાંડ નહીં, મીઠું નહીં, અને પહેલા જન્મદિવસ પહેલાં મધ બિલકુલ નહીં.
+- Tiffin idea: thepla with curd, mag dal pudla, or roasted chana and fruit in place of wafers and biscuits. No whole nuts before five years, because of choking. || टिफ़िन: वेफ़र-बिस्किट की जगह दही के साथ थेपला, मूँग दाल का चीला, या भुना चना और फल। पाँच साल से पहले साबुत मेवे या चने न दें, गले में अटक सकते हैं। || ટિફિન: વેફર-બિસ્કિટને બદલે દહીં સાથે થેપલાં, મગની દાળના પૂડલા, કે શેકેલા ચણા અને ફળ. પાંચ વર્ષ પહેલાં આખો મેવો કે ચણા ન આપો, ગળામાં અટકી શકે.
+## Adults || वयस्क || પુખ્ત
+- Carry roasted chana or a fruit to work, so hunger does not end in samosa and tea. || दफ़्तर में भुना चना या फल साथ रखें, ताकि भूख समोसे और चाय पर ख़त्म न हो। || કામે શેકેલા ચણા કે ફળ સાથે રાખો, જેથી ભૂખ સમોસા અને ચા પર પૂરી ન થાય.
+- Have your blood pressure, sugar and weight checked once a year from the age of 30. || 30 साल की उम्र से साल में एक बार ब्लड प्रेशर, शुगर और वज़न की जाँच कराएँ। || 30 વર્ષની ઉંમરથી વર્ષમાં એક વાર બ્લડ પ્રેશર, સુગર અને વજનની તપાસ કરાવો.
+## Older people || बुज़ुर्ग || વડીલો
+- Protein matters more with age, to keep the muscles strong. Soft dal, curd, paneer and khichdi with mag are easy to chew. || उम्र के साथ माँसपेशियाँ मज़बूत रखने के लिए प्रोटीन और ज़रूरी हो जाता है। नरम दाल, दही, पनीर और मूँग की खिचड़ी चबाने में आसान हैं। || ઉંમર સાથે સ્નાયુ મજબૂત રાખવા પ્રોટીન વધુ જરૂરી બને છે. પોચી દાળ, દહીં, પનીર અને મગની ખીચડી ચાવવામાં સહેલાં છે.
+- Thirst grows weak with age, so keep a filled bottle in sight. With heart or kidney disease, ask your doctor how much to drink. || उम्र के साथ प्यास कम लगती है, इसलिए भरी बोतल सामने रखें। दिल या किडनी की बीमारी हो तो कितना पानी पीना है, डॉक्टर से पूछें। || ઉંમર સાથે તરસ ઓછી લાગે છે, તેથી ભરેલી બોટલ સામે રાખો. હૃદય કે કિડનીની બીમારી હોય તો કેટલું પાણી પીવું, તે ડૉક્ટરને પૂછો.
+- Weight falling without trying is not normal ageing. See a doctor. || बिना कोशिश वज़न घटना सामान्य बुढ़ापा नहीं है। डॉक्टर को दिखाएँ। || પ્રયત્ન વગર વજન ઘટવું એ સામાન્ય ઘડપણ નથી. ડૉક્ટરને બતાવો.
+= More: [[food-and-water-older-people.html|Food and water for older people]] || और पढ़ें: [[food-and-water-older-people.html?lang=hi|बुज़ुर्गों का खाना और पानी]] || વધુ વાંચો: [[food-and-water-older-people.html?lang=gu|વડીલોનું જમવાનું અને પાણી]]
+# out | Eating out || बाहर खाना || બહાર જમવું
+TH Usual order || आम ऑर्डर || સામાન્ય ઓર્ડર :: Better order || बेहतर ऑर्डर || સારો ઓર્ડર
+TR Butter naan and paneer butter masala || बटर नान और पनीर बटर मसाला || બટર નાન અને પનીર બટર મસાલા :: Tandoori roti without butter, dal tadka, a dry vegetable and salad || बिना मक्खन की तंदूरी रोटी, दाल तड़का, सूखी सब्ज़ी और सलाद || માખણ વગરની તંદૂરી રોટી, દાલ તડકા, સૂકું શાક અને સલાડ
+TR Pav bhaji with extra butter || एक्स्ट्रा मक्खन वाली पाव भाजी || વધારાના માખણવાળી પાઉંભાજી :: One pav, more bhaji, no extra butter || एक पाव, भाजी ज़्यादा, ऊपर से मक्खन नहीं || એક પાઉં, ભાજી વધુ, ઉપરથી માખણ નહીં
+TR Masala dosa and vada || मसाला डोसा और वड़ा || મસાલા ઢોસા અને વડું :: Idli or plain dosa with a big bowl of sambhar || इडली या सादा डोसा, बड़ी कटोरी साँभर के साथ || ઇડલી કે સાદો ઢોસો, મોટી વાટકી સાંભાર સાથે
+TR Manchurian and fried rice || मंचूरियन और फ्राइड राइस || મન્ચુરિયન અને ફ્રાઇડ રાઇસ :: Share one plate, with a vegetable soup. The sauces are very salty. || सब्ज़ियों के सूप के साथ एक प्लेट बाँटकर। इसके सॉस में बहुत नमक होता है। || શાકના સૂપ સાથે એક પ્લેટ વહેંચીને. તેના સૉસમાં બહુ મીઠું હોય છે.
+TR Cold drink || कोल्ड ड्रिंक || કોલ્ડ ડ્રિંક :: Water, plain chaas or lemon soda without sugar || पानी, सादी छाछ या बिना चीनी का नींबू सोडा || પાણી, સાદી છાશ કે ખાંડ વગરની લીંબુ સોડા
+# weight | If you want to lose weight || वज़न घटाना हो तो || વજન ઘટાડવું હોય તો
+- Half a kilo a week is good progress. Very fast loss brings weakness and gallstones, and the weight often returns. || हफ़्ते में आधा किलो अच्छी प्रगति है। बहुत तेज़ी से घटाने पर कमज़ोरी और पित्त की पथरी हो सकती है, और वज़न अक्सर लौट आता है। || અઠવાડિયે અડધો કિલો સારી પ્રગતિ છે. બહુ ઝડપથી ઘટાડવાથી નબળાઈ અને પિત્તની પથરી થઈ શકે, અને વજન ઘણી વાર પાછું આવે છે.
+- Cut sugar drinks, farsan and the third rotli first. Keep dal, curd and vegetables. || पहले मीठे पेय, नमकीन और तीसरी रोटी घटाइए। दाल, दही और सब्ज़ी बनाए रखिए। || પહેલાં ગળ્યાં પીણાં, ફરસાણ અને ત્રીજી રોટલી ઘટાડો. દાળ, દહીં અને શાક જાળવી રાખો.
+- Do not take weight-loss powders, teas or injections on a friend's word. Ask a doctor. || किसी के कहने पर वज़न घटाने का पाउडर, चाय या इंजेक्शन न लें। डॉक्टर से पूछें। || કોઈના કહેવાથી વજન ઘટાડવાનો પાઉડર, ચા કે ઇન્જેક્શન ન લો. ડૉક્ટરને પૂછો.
+# myths | Said often, but not true || अक्सर कहा जाता है, पर सच नहीं || ઘણી વાર કહેવાય છે, પણ સાચું નથી
+QA “Ghee is good for joints, so take plenty.” || “घी जोड़ों के लिए अच्छा है, ख़ूब खाओ।” || “ઘી સાંધા માટે સારું, ખૂબ ખાઓ.” :: Ghee does not oil the joints. A small spoon a day is fine for most healthy people, within the day's total for oil. || घी जोड़ों में तेल की तरह नहीं पहुँचता। ज़्यादातर स्वस्थ लोगों के लिए दिन में एक छोटी चम्मच ठीक है, दिन भर के तेल की सीमा के भीतर। || ઘી સાંધામાં તેલની જેમ પહોંચતું નથી. મોટા ભાગના સ્વસ્થ લોકો માટે દિવસમાં એક નાની ચમચી બરાબર છે, દિવસના કુલ તેલની મર્યાદામાં.
+QA “Detox juice cleans the body.” || “डिटॉक्स जूस शरीर साफ़ करता है।” || “ડિટૉક્સ જ્યૂસ શરીર સાફ કરે છે.” :: The liver and kidneys do that work. Juice only removes the fibre from good vegetables and fruit. || यह काम लिवर और किडनी करते हैं। जूस तो अच्छी सब्ज़ी और फल का रेशा ही निकाल देता है। || આ કામ લિવર અને કિડની કરે છે. જ્યૂસ તો સારાં શાક અને ફળના રેસા જ કાઢી નાખે છે.
+QA “Rice at night makes you fat.” || “रात को चावल खाने से मोटापा आता है।” || “રાત્રે ભાત ખાવાથી જાડા થવાય.” :: The total for the day matters more than the hour. A small katori at night is fine. || समय से ज़्यादा दिन भर की कुल मात्रा मायने रखती है। रात को एक छोटी कटोरी ठीक है। || સમય કરતાં આખા દિવસનું કુલ પ્રમાણ વધુ મહત્ત્વનું છે. રાત્રે એક નાની વાટકી બરાબર છે.
+= Movement goes with food: [[yoga-pranayam.html|Yoga and Pranayam]] || भोजन के साथ शरीर का हिलना-डुलना भी ज़रूरी है: [[yoga-pranayam.html|योग और प्राणायाम]] || ખોરાક સાથે શરીરનું હલનચલન પણ જરૂરી છે: [[yoga-pranayam.html|યોગ અને પ્રાણાયામ]]

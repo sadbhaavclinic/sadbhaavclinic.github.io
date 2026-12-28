@@ -1,0 +1,63 @@
+# @ex picture | group (chair, stand, breath, eyes) | how: reps N, sides N (each side), hold N (seconds, each side), breath N
+# n name    1 step    > safety line
+@ex sitstand | chair | reps 5
+n Stand up, sit down || उठना और बैठना || ઊભા થવું, બેસવું
+1 Sit near the front of the chair, feet flat and apart. || कुर्सी पर थोड़ा आगे बैठें, पैर ज़मीन पर और थोड़े दूर। || ખુરશીમાં થોડા આગળ બેસો, પગ જમીન પર અને થોડા દૂર.
+1 Lean forward a little and stand up slowly. Use your hands if you need them. || थोड़ा आगे झुकें और धीरे से खड़े हों। ज़रूरत हो तो हाथ का सहारा लें। || થોડા આગળ નમો અને ધીમેથી ઊભા થાઓ. જરૂર હોય તો હાથનો ટેકો લો.
+1 Touch the chair with the back of your legs, then sit down slowly. || पैरों के पीछे कुर्सी छूने पर धीरे से बैठें। || પગની પાછળ ખુરશી અડે એટલે ધીમેથી બેસો.
+@ex march | chair | sides 8
+n Seated marching || बैठे-बैठे क़दमताल || બેઠાં બેઠાં કદમતાલ
+1 Sit tall and hold the sides of the seat. || सीधे बैठें और कुर्सी के किनारे पकड़ें। || સીધા બેસો અને ખુરશીની કિનારી પકડો.
+1 Lift one knee, put the foot down softly, then lift the other. || एक घुटना उठाएँ, पैर हल्के से रखें, फिर दूसरा उठाएँ। || એક ઘૂંટણ ઊંચકો, પગ હળવેથી મૂકો, પછી બીજો ઊંચકો.
+@ex legout | chair | sides 5
+n Straighten the knee || घुटना सीधा करना || ઘૂંટણ સીધો કરવો
+1 Sit back in the chair. || कुर्सी पर पीछे टिककर बैठें। || ખુરશીમાં પાછળ ટેકો લઈને બેસો.
+1 Straighten one knee slowly, toes pointing up. Count to two. || एक घुटना धीरे सीधा करें, पंजा ऊपर। दो तक गिनें। || એક ઘૂંટણ ધીમેથી સીધો કરો, પંજો ઉપર. બે સુધી ગણો.
+1 Lower it slowly. Change legs. || धीरे नीचे लाएँ। पैर बदलें। || ધીમેથી નીચે લાવો. પગ બદલો.
+@ex heeltoe | chair | reps 10
+n Heels up, toes up || एड़ी ऊपर, पंजे ऊपर || એડી ઊંચી, પંજા ઊંચા
+1 Keep the toes down and lift both heels. || पंजे ज़मीन पर रखें और दोनों एड़ियाँ उठाएँ। || પંજા જમીન પર રાખો અને બંને એડી ઊંચકો.
+1 Then keep the heels down and lift the toes. || फिर एड़ियाँ ज़मीन पर रखें और पंजे उठाएँ। || પછી એડી જમીન પર રાખો અને પંજા ઊંચકો.
+@ex arms | chair | reps 5
+n Arms up || हाथ ऊपर || હાથ ઉપર
+1 Rest your hands on your thighs. || हाथ जाँघों पर रखें। || હાથ સાથળ પર રાખો.
+1 Breathe in and raise both arms as far as is comfortable. || साँस लेते हुए दोनों हाथ उतने ऊपर ले जाएँ जितना आराम से हो। || શ્વાસ લેતાં બંને હાથ આરામથી જાય એટલા ઊંચા કરો.
+1 Breathe out and lower them. || साँस छोड़ते हुए नीचे लाएँ। || શ્વાસ છોડતાં નીચે લાવો.
+> With a painful shoulder, stop at chest height. || कंधे में दर्द हो तो छाती तक ही उठाएँ। || ખભામાં દુખાવો હોય તો છાતી સુધી જ ઊંચકો.
+@ex turn | chair | sides 5
+n Turn and look || मुड़कर देखना || વળીને જોવું
+1 Sit tall. Put one hand on the opposite knee. || सीधे बैठें। एक हाथ दूसरी ओर के घुटने पर रखें। || સીધા બેસો. એક હાથ સામેના ઘૂંટણ પર મૂકો.
+1 Turn your chest and head gently to that side, as if greeting a friend. || छाती और सिर धीरे से उस ओर मोड़ें, जैसे किसी दोस्त को देख रहे हों। || છાતી અને માથું ધીમેથી તે બાજુ ફેરવો, જાણે કોઈ મિત્રને જોતા હો.
+1 Come back to the centre, then turn to the other side. || बीच में लौटें, फिर दूसरी ओर मुड़ें। || વચ્ચે પાછા આવો, પછી બીજી બાજુ વળો.
+> Do not turn fast or circle the neck. Leave this one out if you have osteoporosis or back trouble, unless your doctor agrees. || तेज़ी से न मुड़ें, गर्दन गोल न घुमाएँ। हड्डियाँ कमज़ोर हों या कमर की तकलीफ़ हो तो डॉक्टर की सलाह के बिना यह न करें। || ઝડપથી ન વળો, ગરદન ગોળ ન ફેરવો. હાડકાં નબળાં હોય કે કમરની તકલીફ હોય તો ડૉક્ટરની સલાહ વગર આ ન કરો.
+@ex heelraise | stand | reps 5
+n Rise on the toes || पंजों पर उठना || પંજા પર ઊંચા થવું
+1 Stand at the kitchen counter and hold it with both hands. || रसोई के प्लेटफ़ॉर्म के पास खड़े हों और दोनों हाथों से पकड़ें। || રસોડાના પ્લેટફોર્મ પાસે ઊભા રહો અને બંને હાથે પકડો.
+1 Lift both heels slowly, then lower them slowly. || दोनों एड़ियाँ धीरे उठाएँ, फिर धीरे नीचे लाएँ। || બંને એડી ધીમેથી ઊંચકો, પછી ધીમેથી નીચે લાવો.
+@ex tandem | stand | hold 10
+n One foot in front || एक पैर आगे || એક પગ આગળ
+1 Stand sideways to the counter and hold it with one hand. || प्लेटफ़ॉर्म के बगल में खड़े हों और एक हाथ से पकड़ें। || પ્લેટફોર્મની બાજુમાં ઊભા રહો અને એક હાથે પકડો.
+1 Put one foot straight in front of the other, heel near toe. Look ahead, not down. || एक पैर दूसरे के ठीक आगे रखें, एड़ी पंजे के पास। सामने देखें, नीचे नहीं। || એક પગ બીજાની બરાબર આગળ મૂકો, એડી પંજા પાસે. સામે જુઓ, નીચે નહીં.
+1 Stay for up to 10 seconds. Change feet. || 10 सेकंड तक रुकें। पैर बदलें। || 10 સેકન્ડ સુધી રહો. પગ બદલો.
+> Do this only with someone at home and something firm to hold. || यह तभी करें जब घर पर कोई हो और पकड़ने को मज़बूत चीज़ हो। || ઘરમાં કોઈ હોય અને પકડવા મજબૂત વસ્તુ હોય ત્યારે જ આ કરો.
+@ex oneleg | stand | hold 5
+n Stand on one leg || एक पैर पर खड़े होना || એક પગ પર ઊભા રહેવું
+1 Hold the counter with both hands. || प्लेटफ़ॉर्म दोनों हाथों से पकड़ें। || પ્લેટફોર્મ બંને હાથે પકડો.
+1 Lift one foot a little off the floor for up to 5 seconds. Change legs. || एक पैर ज़मीन से थोड़ा उठाकर 5 सेकंड तक रुकें। पैर बदलें। || એક પગ જમીનથી થોડો ઊંચકીને 5 સેકન્ડ સુધી રહો. પગ બદલો.
+> Keep holding, even when it becomes easy. || आसान लगने लगे तब भी पकड़े रहें। || સહેલું લાગવા માંડે તોય પકડી રાખો.
+@ex breath | breath | breath 6
+n Slow belly breathing || पेट से धीमी साँस || પેટથી ધીમો શ્વાસ
+1 Sit back. Put one hand on your belly. || पीछे टिककर बैठें। एक हाथ पेट पर रखें। || પાછળ ટેકો લઈને બેસો. એક હાથ પેટ પર રાખો.
+1 Breathe in through the nose and feel the belly rise. || नाक से साँस लें और पेट को फूलते महसूस करें। || નાકથી શ્વાસ લો અને પેટ ફૂલતું અનુભવો.
+1 Breathe out slowly, a little longer than you breathed in. || धीरे साँस छोड़ें, लेने से थोड़ी ज़्यादा देर तक। || ધીમેથી શ્વાસ છોડો, લેવા કરતાં થોડી વધારે વાર સુધી.
+> If you feel light-headed, stop and breathe as usual. || सिर हल्का लगे तो रुकें और सामान्य साँस लें। || માથું હળવું લાગે તો અટકો અને સામાન્ય શ્વાસ લો.
+@ex blink | eyes | reps 10
+n Slow, full blinks || धीरे, पूरी पलक झपकाना || ધીમેથી, પૂરી પાંપણ પટપટાવવી
+1 Look away from the book, phone or television, at something far. || किताब, फ़ोन या टीवी से नज़र हटाकर दूर की चीज़ देखें। || પુસ્તક, ફોન કે ટીવીમાંથી નજર હટાવીને દૂરની વસ્તુ જુઓ.
+1 Close both eyes softly, count one, and open. || दोनों आँखें हल्के से बंद करें, एक गिनें, और खोलें। || બંને આંખો હળવેથી બંધ કરો, એક ગણો, અને ખોલો.
+> This eases dry, tired eyes. No eye exercise removes glasses, cataract or glaucoma. || इससे सूखी, थकी आँखों को आराम मिलता है। किसी कसरत से चश्मा, मोतियाबिंद या काला मोतिया नहीं हटता। || આનાથી સૂકી, થાકેલી આંખોને આરામ મળે છે. કોઈ કસરતથી ચશ્માં, મોતિયો કે ઝામર જતાં નથી.
+@ex warm | eyes | none
+n A warm cloth on the lids || पलकों पर गुनगुना कपड़ा || પોપચાં પર હૂંફાળું કપડું
+1 Dip a clean cloth in warm water and wring it out. Test it on your wrist first. || साफ़ कपड़ा गुनगुने पानी में भिगोकर निचोड़ें। पहले कलाई पर लगाकर देखें। || ચોખ્ખું કપડું હૂંફાળા પાણીમાં બોળીને નિચોવો. પહેલાં કાંડા પર અડાડી જુઓ.
+1 Rest it on closed lids for about 5 minutes, without pressing. || बंद पलकों पर लगभग 5 मिनट रखें, दबाएँ नहीं। || બંધ પોપચાં પર આશરે 5 મિનિટ રાખો, દબાવો નહીં.
+> Not for a red, painful or newly operated eye. || लाल, दर्द वाली या हाल में ऑपरेशन हुई आँख पर न करें। || લાલ, દુખતી કે તાજેતરમાં ઓપરેશન થયેલી આંખ પર ન કરો.

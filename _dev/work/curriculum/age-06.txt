@@ -2,7 +2,7 @@ title: Six
 sub: Tens and ones, reading for meaning, fair tests and first plans
 lead: Six is when school begins in earnest in much of the world. Your home time should not be a second school. Use it for thinking aloud, playing with numbers, reading together and noticing how other people feel.
 brain: They can follow a rule, and soon they can explain it. Ask for the reason every time. | Attention lasts perhaps ten to fifteen minutes on one task. Short and daily wins. | Reading is changing from sounding out to understanding. Keep reading aloud to them as well. | They compare themselves with friends. Show them how they compare with last month instead.
-goals: Counts, reads and writes numbers to 100, and knows that 47 is 4 tens and 7 ones | Knows pairs that make 10 by heart, and adds and subtracts within 20 | Solves a two-step puzzle and explains how | Reads a simple story and tells what happened and why | Asks a question, makes a guess and tests it fairly | Names a feeling, says why, and tries one way to calm down
+goals: Counts, reads and writes numbers to 100, and knows that 47 is 4 tens and 7 ones | Knows pairs that make 10 by heart, and adds and subtracts within 20 | Solves a two-step puzzle and explains how | Reads a simple story and tells what happened and why | Asks a question, makes a guess and tests it fairly | Names a feeling, says why, and tries one way to calm down | Writes a robot path with forward, left and right, and fixes it when it fails
 shelf: Snakes and ladders, Ludo, dominoes | A pack of cards | Draughts, or first chess with pawns only | Straws and rubber bands for tens | A ruler and a kitchen scale | A blank notebook called My Questions | A library card
 projects: Shop at home: make price tags, use real coins, give change | Plant race: two pots, change one thing only, measure every third day | My town map: draw home, school, park and shop, then give directions
 skip: Do not race through tables. Pairs that make 10 are worth more this year. | Do not hide fingers under the table. Fingers are a tool, and they drop away by themselves. | Do not correct every spelling in a story. Read it, enjoy it, then choose one word to fix.
@@ -17,6 +17,10 @@ A: Be the robot: your child gives step-by-step orders to put on a shoe.
 q 7 and what make 10? = 3. Show it on ten fingers.
 q How many cuts turn one paper strip into 4 pieces? = 3 cuts. You begin with one piece, and each cut adds one more.
 q You feel stormy inside. What is one thing that helps? = Slow breaths, moving, drawing, or telling someone. Choose the one that works for you.
+R: Ten-cube tower game: each person may take away 1 or 2 cubes. Who takes the last one wins. Look for the numbers that are good for you.
+C: Robot path trainer below, or a paper grid: use only forward, turn left and turn right. The robot turns on the spot.
+q A robot faces the window. It turns right, then right again. Where does it look now? = Away from the window. Two right turns make half a turn.
+q There are 3 cubes left. You may take 1 or 2, and whoever takes the last cube wins. Is it good to start? = No. If you take 1, I take 2. If you take 2, I take 1.
 2 Tens and ones
 M: Bundle straws in tens. Build 23, then 32. Which is bigger, and why?
 L: Odd one out with reasons: 2, 4, 7, 8. More than one answer may be right.
@@ -27,6 +31,10 @@ A: Label a drawer. A computer also needs things to be named and sorted.
 q Which is bigger, 36 or 63? How do you know? = 63. It has 6 tens and 36 has only 3 tens.
 q 2, 4, 7, 8. Which one is the odd one out? = 7, because the others are even numbers. Other reasons can be right too.
 q A wooden chair: living, once living or never living? = Once living. The wood came from a tree.
+R: Make a memory walk: put five shopping words in five places at home, then walk through in your mind.
+C: Shorten a program: forward, forward, forward, turn becomes 3 times forward, then turn.
+q Write this in a shorter way: forward, forward, forward, forward, turn right. = 4 times forward, then turn right. The loop holds only the part that repeats.
+q You must remember five words in order. How can your house help you? = Put one word in each place, such as door, sofa, table, and walk past them in your mind.
 3 Adding up to 20
 M: Make-ten trick: 8 + 5 is 8 + 2 + 3. Use two rows of ten boxes.
 L: Number detective: I am between 10 and 20, I have a 5. Who am I?
@@ -37,6 +45,10 @@ A: Plan one afternoon with three pictures in order, then follow it.
 q 8 + 5. Can you do it by making ten first? = 13. 8 + 2 = 10, then 3 more.
 q I am between 10 and 20. My two digits add up to 6. Who am I? = 15. 1 + 5 = 6.
 q Your friend won the game. What can you say, even if you are a little sad? = "Well played." It is fine to feel sad and still be kind.
+R: Logic grid for two: Ana and Ben have a dog and a fish. Ana's pet cannot swim. Who has what?
+C: Walk a square: 4 times (forward 5, turn right). Do it on the floor, then draw it.
+q 4 times: forward 5 steps, turn right. What shape do you walk? = A square. Four equal sides and four equal turns.
+q Ana and Ben have a dog and a fish. Ana's pet does not live in water. Who has the fish? = Ben. If Ana does not have the fish, it must be Ben.
 4 Taking away
 M: Subtraction as "how far apart": from 9 to 13 is 4 steps.
 L: River crossing with toys: lion, goat, vegetables. Look for the trouble-maker.
@@ -47,6 +59,10 @@ A: Shop maths: pay 10 for something that costs 6.
 q 13 take away 9. How far apart are they? = 4. Count up: 10, 11, 12, 13.
 q In the river puzzle, which one can never be left alone with either of the others? = The goat. It gets eaten by the lion or eats the vegetables.
 q Why do we not make a raincoat from paper? = Paper soaks up water and tears. A raincoat must keep water out.
+R: What would have to be true? "The plant died." List four possible reasons, then choose one to test.
+C: A box with a name: a cup called "score". Put in 2 beans, add 3, take out 1. A variable is a named box.
+q The box "score" has 2 in it. I add 3, then take away 1. What is in the box? = 4. The name stays the same and the number inside changes.
+q The torch does not work. Name two possible reasons, and how you would test one. = Empty battery or broken bulb. Put in a new battery and change nothing else.
 5 Shapes that build
 M: Name faces, edges and corners of a box. How many of each?
 L: Paper folding: fold in half and cut a shape. Guess before you open it.
@@ -57,6 +73,10 @@ A: Draw a map of your room as seen from the ceiling.
 q How many faces does a dice have? = Six. A cube has 6 faces, 8 corners and 12 edges.
 q Fold a paper in half and make one hole through both layers. How many holes when you open it? = Two.
 q A child is standing alone while others play. What could you do? = Go and ask, "Do you want to play with us?" Asking is enough. They may say no.
+R: Roll up a cube: cut a cross of six squares from card and fold it. Which other shapes of six squares also work?
+C: Pixel picture: code a small heart with 0 for white and 1 for red, row by row.
+q Six squares in one long row. Can you fold them into a cube? = No. Four go round, and two are left over with no way to be top and bottom.
+q In my code 0 is white and 1 is red. A row says 0 1 0 1 0. How many red boxes? = Two. A picture on a screen is stored as numbers.
 6 Measuring
 M: Measure the table in hand spans, then in centimetres. Why do our hand answers differ?
 L: Order puzzle: Ana is taller than Ben, Ben is taller than Cy. Who is the shortest?
@@ -67,6 +87,10 @@ A: Use a clock: when the long hand reaches 6, we stop.
 q A pencil starts at 0 on the ruler and ends at 14. How long is it? What if it starts at 2? = 14 cm. If it starts at 2 and ends at 14, it is 12 cm long.
 q Ana is taller than Ben. Ben is taller than Cy. Is Ana taller than Cy? = Yes. Draw three lines to see it.
 q We test two paper towels. One gets a spoon of water, the other gets a cup. Is it fair? = No. Only one thing should change, so both need the same amount of water.
+R: Compare without measuring: three ropes, only two may be laid side by side at a time. Which is longest?
+C: Sort by swapping: five number cards in a row. Swap neighbours that are in the wrong order until nobody moves.
+q The cards are 3, 1, 2. You may only swap neighbours. How do you put them in order? = Swap 3 and 1, then 3 and 2. That is a sorting program.
+q Ann's rope is longer than Bea's. Bea's is longer than Cam's. Do you need to compare Ann's with Cam's? = No. Ann's must be longer than Cam's.
 7 Twos, fives and tens
 M: Count in 2s with socks, in 5s with hands, in 10s with toes.
 L: Number pattern: 5, 10, 15. And backwards: 20, 18, 16.
@@ -77,6 +101,10 @@ A: Money: ten coins of 1 and one coin of 10 are worth the same.
 q How many fingers are there on 4 hands? = 20. Count 5, 10, 15, 20.
 q 20, 18, 16, 14 ... what comes next? = 12. It goes down by 2.
 q Would you rather have eight coins of 1 or one coin of 10? Why? = The coin of 10 is worth more, although it is only one coin.
+R: Coins: make 20 with as few coins as you can, using 10, 5, 2 and 1. Then make 18.
+C: A loop that counts: "Say the number, add 2, stop after 10."
+q Start at 2. Say the number, then add 2. Stop after 10. What do you say? = 2, 4, 6, 8, 10. A program can count for you.
+q You have coins of 10, 5, 2 and 1. What is the smallest number of coins that makes 18? = Four: 10 + 5 + 2 + 1.
 8 Halves and fair shares
 M: Halve a roti, a paper, 8 grapes. Two halves must be equal.
 L: Fair cut: one child cuts, the other chooses first. Why does it work?
@@ -87,6 +115,10 @@ A: Ask an expert: write one question for a doctor, a cook or a mechanic.
 q What is half of 12? = 6. Share 12 things into two equal groups.
 q One child cuts the cake and the other chooses first. Why is this fair? = The cutter makes the pieces equal, because the other person will take the bigger one.
 q When it is day here, is it day everywhere? = No. Half of the Earth faces away from the sun, and there it is night.
+R: Half and half again: fold a strip once, twice, three times. How many parts each time?
+C: Guess the number from 1 to 15 with "higher" and "lower". Always ask for the middle.
+q I fold a strip in half, then in half again. How many parts do I see when I open it? = Four. Each fold doubles the parts: 2, 4, 8.
+q My number is between 1 and 15. You ask 8 and I say "higher". Which number do you ask next? = 12, the middle of 9 to 15. You remove half each time.
 9 Data detectives
 M: Tally the colours of twenty passing cars, then draw a bar for each colour.
 L: Always, sometimes, never: birds fly. A square has four sides. It rains on Monday.
@@ -97,6 +129,10 @@ A: A machine learns from examples. Show 5 cat pictures and 5 dog pictures. What 
 q In our tally there are 8 white cars, 5 red and 3 blue. How many more white than blue? = 5 more. 8 - 3 = 5.
 q "All birds can fly." True or false? = False. Penguins and ostriches cannot. One example is enough to prove it wrong.
 q "Ice cream is cold." "Ice cream is the nicest food." Which is a fact? = The first one. We can check it. The second is an opinion.
+R: True, false or cannot know: "All the red toys are cars. This toy is a car. So it is red."
+C: "And" and "or": you get a point if the card is red and even. Now change "and" to "or".
+q All the red toys are cars. This toy is a car. Must it be red? = No. A blue car is possible too. The rule does not work backwards.
+q You win if the card is red and even. The card is a red 5. Do you win? = No. "And" needs both. With "or" you would win.
 10 Time and order
 M: Read o'clock and half past. How long until lunch?
 L: If today is Thursday, what day is it in 3 days? 3 days ago?
@@ -107,6 +143,10 @@ A: Build a bedtime checklist. A good checklist lets anyone do the job.
 q The film starts at 3 o'clock and lasts 2 hours. When does it end? = 5 o'clock.
 q If today is Thursday, what day will it be in 3 days? = Sunday. Friday, Saturday, Sunday.
 q How would the wolf tell the story of the three little pigs? = Any version from the wolf's side. Seeing another side is the skill.
+R: Plan backwards: you must be at school at 8. Work back through every step.
+C: An event for each key: one clap, jump; two claps, sit. Build a "game" that you play with claps.
+q School is at 8. The way takes 20 minutes and dressing takes 10. When must you start to dress? = At half past seven. Go back 20 minutes, then 10 more.
+q When someone claps, jump. When someone whistles, sit. Someone whistles, then claps. What happens? = You sit, then you jump. The order of the events counts.
 11 Bigger numbers, bigger ideas
 M: Add tens: 30 + 40. Then 34 + 20. The ones stay the same.
 L: Hens and goats: 3 heads, 8 legs. Draw it.
@@ -117,6 +157,10 @@ A: Truth check: a video says something surprising. Who made it? How could we che
 q 34 + 20? = 54. Two more tens, and the 4 ones do not change.
 q I see 3 heads and 8 legs, hens and goats. How many goats? = 1 goat and 2 hens. 4 + 2 + 2 = 8.
 q You broke your friend's crayon by accident. What makes a good sorry? = Say what happened, show you understand they are upset, and offer to fix or replace it.
+R: One chess idea: the fork, one piece that attacks two others at once. Find one on the board.
+C: ScratchJr or paper: tell a story in three scenes, where something happens when a character is tapped.
+q Your knight attacks two pieces at once. Why is that strong? = The other person can save only one of them in one move.
+q You tap the cat and nothing happens. Where do you look for the bug? = At the start block. The program may be missing its "when tapped" start.
 12 Look how far I came
 M: Mix it all: make 50 in five different ways.
 L: Invent a puzzle for the family and write the answer on the back.
@@ -127,3 +171,7 @@ A: Teach a grown-up something. If they understand, you know it well.
 q Make 50 in three different ways. = For example 25 + 25, 40 + 10, 60 - 10. There is no end to the ways.
 q I think of a number, add 5 and get 12. What was my number? = 7. Go backwards: 12 - 5 = 7.
 q What can you do now that you could not do last year? = Any true answer. Ask how they learnt it: practice, help or a new idea.
+R: Estimate: how many steps to the shop? Guess low, guess high, then count.
+C: Make a program for a younger child with arrows, one loop and one "if". Test it on three people.
+q Why should someone else test your program? = You know what you meant. They do only what it says, so they find the gaps.
+q Someone says there are 10 stairs, someone else says 1,000. Neither has counted. Which guess is more sensible for a house, and why? = 10. A floor often has about 10 to 20 stairs, so 1,000 cannot be right.

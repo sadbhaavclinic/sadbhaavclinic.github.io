@@ -1,0 +1,30 @@
+@slug first-aid-road-accident
+@icon fa-car-burst
+@group 2
+@title Road Accident First Aid and Your Rights as a Helper in India
+@desc How to help safely at a road accident in India: call 112, stop bleeding, do not move the neck. The law protects helpers, and early treatment is cashless.
+@name Road accident || सड़क दुर्घटना || રોડ અકસ્માત
+@sub Help without fear. The law protects you || बिना डर मदद करें, क़ानून आपके साथ है || ડર વિના મદદ કરો, કાયદો તમારી સાથે છે
+@say What to do, and the law that protects you || क्या करें, और आपको बचाने वाला क़ानून || શું કરવું, અને તમને બચાવતો કાયદો
+CT Call 112 for every accident with an injury || चोट वाली हर दुर्घटना में 112 पर कॉल करें || ઈજાવાળા દરેક અકસ્માતમાં 112 પર ફોન કરો
+C Say the **exact place**: road name, direction, km stone or nearest landmark || **सही जगह** बताएँ: सड़क का नाम, दिशा, किमी का पत्थर या पास की पहचान || **ચોક્કસ જગ્યા** કહો: રસ્તાનું નામ, દિશા, કિમીનો પથ્થર કે નજીકની ઓળખ
+C Say **how many** are hurt, and whether anyone is trapped || **कितने** घायल हैं और कोई फँसा है या नहीं, बताएँ || **કેટલા** ઘાયલ છે અને કોઈ ફસાયું છે કે નહીં, તે કહો
+# Do this now || अभी यह करें || હમણાં આ કરો
+1 **Your safety first.** Park away from the traffic, put on the hazard lights, and send someone back along the road to warn vehicles. Switch off the ignition of the crashed vehicle. No smoking. || **पहले अपनी सुरक्षा।** गाड़ी यातायात से हटकर लगाएँ, हैज़र्ड लाइट चालू करें, और किसी को पीछे भेजकर वाहनों को सावधान करें। दुर्घटना वाली गाड़ी का इग्निशन बंद करें। बीड़ी-सिगरेट नहीं। || **પહેલાં તમારી સલામતી.** ગાડી ટ્રાફિકથી દૂર ઊભી રાખો, હૅઝાર્ડ લાઇટ ચાલુ કરો, અને કોઈને પાછળ મોકલી વાહનોને ચેતવો. અકસ્માતવાળી ગાડીનું ઇગ્નિશન બંધ કરો. બીડી-સિગારેટ નહીં.
+1 Go **first to the quiet ones**. Someone who shouts is breathing. Not breathing normally: **start CPR**. || **पहले चुप पड़े लोगों** के पास जाएँ। जो चिल्ला रहा है वह साँस ले रहा है। ठीक से साँस न हो तो **CPR शुरू करें**। || **પહેલાં શાંત પડેલા લોકો** પાસે જાઓ. જે બૂમો પાડે છે તે શ્વાસ લે છે. બરાબર શ્વાસ ન હોય તો **CPR શરૂ કરો**.
+1 **Press hard on heavy bleeding** with a cloth. || **तेज़ बहते ख़ून को** कपड़े से **ज़ोर से दबाएँ**। || **ભારે વહેતા લોહીને** કપડાથી **જોરથી દબાવો**.
+P press | Press on the wound and keep pressing || घाव दबाएँ और दबाए रखें || ઘા દબાવો અને દબાવી રાખો
+1 **Do not move them** unless there is fire, water or traffic danger. If you must, keep head, neck and back in one straight line, with several helpers. || आग, पानी या यातायात का ख़तरा न हो तो **न हिलाएँ**। हटाना ही पड़े तो कई लोग मिलकर सिर, गर्दन और पीठ एक सीध में रखें। || આગ, પાણી કે ટ્રાફિકનું જોખમ ન હોય તો **ન ખસેડો**. ખસેડવા જ પડે તો ઘણા લોકો મળીને માથું, ગરદન અને પીઠ એક સીધમાં રાખો.
+1 Leave a **helmet** on if the person breathes well. Take it off only if you cannot give CPR or keep the airway open: one person holds the head and neck still, another slides it off slowly. || साँस ठीक हो तो **हेलमेट** लगा रहने दें। CPR देने या साँस का रास्ता खुला रखने के लिए ज़रूरी हो तभी उतारें: एक व्यक्ति सिर-गर्दन स्थिर पकड़े, दूसरा धीरे से निकाले। || શ્વાસ બરાબર હોય તો **હેલ્મેટ** રહેવા દો. CPR આપવા કે શ્વાસનો માર્ગ ખુલ્લો રાખવા જરૂરી હોય તો જ કાઢો: એક વ્યક્તિ માથું-ગરદન સ્થિર પકડે, બીજી ધીમેથી કાઢે.
+1 Cover them, talk to them, and keep the crowd back until the ambulance comes. || उन्हें ढकें, बात करते रहें और एम्बुलेंस आने तक भीड़ को दूर रखें। || તેમને ઢાંકો, વાત કરતા રહો અને એમ્બ્યુલન્સ આવે ત્યાં સુધી ટોળાને દૂર રાખો.
+X Do not give water, tea or food. || पानी, चाय या खाना न दें। || પાણી, ચા કે ખોરાક ન આપો.
+X Do not pull a trapped person out by the arms or fold them into a car or rickshaw. || फँसे व्यक्ति को हाथ पकड़कर न खींचें, मोड़कर कार या रिक्शा में न बैठाएँ। || ફસાયેલી વ્યક્તિને હાથ પકડીને ન ખેંચો, વાળીને કાર કે રિક્ષામાં ન બેસાડો.
+X Do not film. || वीडियो न बनाएँ। || વીડિયો ન ઉતારો.
+. **The law protects you.** A helper who acts in good faith is not liable, under Section 134A of the Motor Vehicles Act. A hospital cannot ask you to pay for the emergency care. || **क़ानून आपको बचाता है।** नेक नीयत से मदद करने वाले पर ज़िम्मेदारी नहीं आती, मोटर वाहन अधिनियम की धारा 134A। अस्पताल इमरजेंसी इलाज का पैसा आपसे नहीं माँग सकता। || **કાયદો તમને બચાવે છે.** સારા ઇરાદાથી મદદ કરનાર પર જવાબદારી આવતી નથી, મોટર વાહન અધિનિયમની કલમ 134A. હોસ્પિટલ ઇમરજન્સી સારવારના પૈસા તમારી પાસે માગી ન શકે.
+. **Treatment is cashless at first.** Under the PM RAHAT scheme, an eligible road accident victim can get up to ₹1.5 lakh of treatment in the first 7 days at a designated hospital. The police must confirm the accident. Dial 112 to find the nearest one. || **शुरुआती इलाज कैशलेस।** PM RAHAT योजना में सड़क दुर्घटना के पात्र घायल को निर्धारित अस्पताल में पहले 7 दिन ₹1.5 लाख तक का इलाज मिल सकता है। पुलिस की पुष्टि ज़रूरी है। नज़दीकी अस्पताल जानने के लिए 112 लगाएँ। || **શરૂઆતની સારવાર કૅશલેસ.** PM RAHAT યોજનામાં રોડ અકસ્માતના પાત્ર ઘાયલને નિયત હોસ્પિટલમાં પહેલા 7 દિવસ ₹1.5 લાખ સુધીની સારવાર મળી શકે. પોલીસની ખરાઈ જરૂરી છે. નજીકની હોસ્પિટલ જાણવા 112 લગાવો.
+. A person who takes a badly injured victim to hospital within the first hour may be given a ₹25,000 reward by the government (Rah-Veer scheme). || गंभीर घायल को पहले घंटे में अस्पताल पहुँचाने वाले को सरकार ₹25,000 का पुरस्कार दे सकती है (राह-वीर योजना)। || ગંભીર ઘાયલને પહેલા કલાકમાં હોસ્પિટલ પહોંચાડનારને સરકાર ₹25,000નું ઇનામ આપી શકે છે (રાહ-વીર યોજના).
+@more first-aid-cpr-not-breathing.html CPR steps || CPR के चरण || CPRનાં પગલાં
+@more first-aid-bleeding-cuts-nosebleed.html Bleeding || ख़ून बहना || લોહી વહેવું
+@src Press Information Bureau, Good Samaritan and Rah-Veer | https://pib.gov.in/PressReleasePage.aspx?PRID=2211227
+@src Press Information Bureau, PM RAHAT scheme | https://pib.gov.in/PressReleasePage.aspx?PRID=2228172
+@src Transport for NSW, first aid for motorcycle accidents (helmet) | https://www.nsw.gov.au/driving-boating-and-transport/roads-safety-and-rules/motorcycles-and-scooters/emergency-first-aid-for-motorcycle-accidents

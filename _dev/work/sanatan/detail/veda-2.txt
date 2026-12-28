@@ -1,0 +1,139 @@
+@slug sanatan-nasadiya-sukta
+@parent sanatan-vedas#nasadiya-sukta-rigveda-10-129
+@title Nasadiya Sukta: The Hymn of Creation, All Seven Verses
+@desc Rigveda 10.129 verse by verse: no being, no non-being, one breath without wind, and a last line that dares to say perhaps not.
+@name Nasadiya Sukta || नासदीय सूक्त || નાસદીય સૂક્ત
+@sub The oldest "I do not know" || सबसे पुराना "मैं नहीं जानता" || સૌથી જૂનું "હું જાણતો નથી"
+@lead Most creation stories tell you how it happened. This one stands at the edge of the beginning, looks in, and asks better and better questions. It ends without an answer. People who love science and people who love God both keep it on their walls. || अधिकतर सृष्टि-कथाएँ बताती हैं कि यह कैसे हुआ। यह सूक्त आरंभ के किनारे खड़ा होकर भीतर देखता है और गहरे से गहरे प्रश्न पूछता है। यह बिना उत्तर समाप्त होता है। विज्ञान से प्रेम करने वाले और भगवान से प्रेम करने वाले, दोनों इसे प्रिय मानते हैं। || મોટા ભાગની સૃષ્ટિ-કથાઓ કહે છે કે આ કેવી રીતે થયું. આ સૂક્ત આરંભના કિનારે ઊભું રહીને અંદર જુએ છે અને ઊંડા ને ઊંડા પ્રશ્ન પૂછે છે. તે જવાબ વિના પૂરું થાય છે. વિજ્ઞાનને પ્રેમ કરનારા અને ભગવાનને પ્રેમ કરનારા, બંનેને તે પ્રિય છે.
+@fact Where || कहाँ || ક્યાં :: Rigveda, mandala 10, hymn 129 || ऋग्वेद, मंडल 10, सूक्त 129 || ઋગ્વેદ, મંડળ 10, સૂક્ત 129
+@fact Size || आकार || કદ :: 7 verses || 7 मंत्र || 7 મંત્ર
+@fact Seer || ऋषि || ઋષિ :: Prajapati Parameshthin || प्रजापति परमेष्ठी || પ્રજાપતિ પરમેષ્ઠી
+@fact Name from || नाम || નામ :: Its first words, na asat || पहले शब्द, न असत् || પહેલા શબ્દો, ન અસત્
+# Verse 1 || मंत्र 1 || મંત્ર 1
+% नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत् । किमावरीवः कुह कस्य शर्मन्नम्भः किमासीद्गहनं गभीरम् ॥
+: Then there was neither non-being nor being. There was no air, nor the sky beyond it. What covered it? Where? In whose keeping? Was there water, deep and bottomless? || तब न असत् था, न सत्। न अंतरिक्ष था, न उससे परे आकाश। किसने ढका था? कहाँ? किसकी शरण में? क्या गहन, अथाह जल था? || ત્યારે ન અસત્ હતું, ન સત્. ન અંતરિક્ષ હતું, ન તેનાથી પર આકાશ. કોણે ઢાંક્યું હતું? ક્યાં? કોના શરણમાં? શું ગહન, અથાગ જળ હતું?
+# Verses 2 and 3 || मंत्र 2 और 3 || મંત્ર 2 અને 3
+= There was no death then, and nothing that could be called deathless. No sign divided night from day. That One breathed, without any wind, by its own power. Other than that there was nothing at all. || तब न मृत्यु थी, न अमरता। रात और दिन को अलग करने वाला कोई चिह्न नहीं था। वह एक बिना वायु के अपनी ही शक्ति से श्वास लेता था। उसके अतिरिक्त कुछ भी नहीं था। || ત્યારે ન મૃત્યુ હતું, ન અમરતા. રાત અને દિવસને જુદાં પાડતું કોઈ ચિહ્ન ન હતું. એ એક વાયુ વિના પોતાની જ શક્તિથી શ્વાસ લેતું હતું. તેના સિવાય કંઈ જ ન હતું.
+% आनीदवातं स्वधया तदेकं (2)
+: That One breathed without wind, by its own power. || वह एक, बिना वायु के, अपनी शक्ति से श्वास ले रहा था। || એ એક, વાયુ વિના, પોતાની શક્તિથી શ્વાસ લેતું હતું.
+= Darkness was hidden in darkness. All this was water without a mark. What was coming to be was covered by emptiness, and by the power of heat, tapas, that One was born. || अंधकार अंधकार में छिपा था। यह सब चिह्नहीन जल था। जो होने वाला था वह शून्य से ढका था, और तप की शक्ति से वह एक प्रकट हुआ। || અંધકાર અંધકારમાં છુપાયેલો હતો. આ બધું ચિહ્ન વિનાનું જળ હતું. જે થવાનું હતું તે શૂન્યથી ઢંકાયેલું હતું, અને તપની શક્તિથી એ એક પ્રગટ થયું.
+# Verses 4 and 5 || मंत्र 4 और 5 || મંત્ર 4 અને 5
+% कामस्तदग्रे समवर्तताधि मनसो रेतः प्रथमं यदासीत् । सतो बन्धुमसति निरविन्दन्हृदि प्रतीष्या कवयो मनीषा ॥ (4)
+: In the beginning desire came upon it, the first seed of mind. Poets, searching with wisdom in their own hearts, found the bond of being in non-being. || आरंभ में उस पर काम, अर्थात इच्छा, छाई, जो मन का पहला बीज थी। कवियों ने बुद्धि से अपने हृदय में खोजकर असत् में सत् का बंधन पाया। || આરંભમાં તેના પર કામ, એટલે ઇચ્છા, છવાઈ, જે મનનું પહેલું બીજ હતી. કવિઓએ બુદ્ધિથી પોતાના હૃદયમાં શોધીને અસત્માં સત્નો બંધ પામ્યો.
+= Notice where the seers look: not at the sky with instruments, but in the heart. Then a line is stretched across: was it below, was it above? There were givers of seed, there were great powers; energy below, giving above. || ध्यान दें कि ऋषि कहाँ देखते हैं: यंत्रों से आकाश में नहीं, हृदय में। फिर एक रेखा तिरछी फैलती है: क्या वह नीचे थी, क्या ऊपर? बीज देने वाले थे, महान शक्तियाँ थीं; नीचे स्वधा, ऊपर प्रयति। || ધ્યાન આપો કે ઋષિઓ ક્યાં જુએ છે: યંત્રોથી આકાશમાં નહીં, હૃદયમાં. પછી એક રેખા આડી ફેલાય છે: શું તે નીચે હતી, શું ઉપર? બીજ આપનારા હતા, મહાન શક્તિઓ હતી; નીચે સ્વધા, ઉપર પ્રયતિ.
+# Verses 6 and 7 || मंत्र 6 और 7 || મંત્ર 6 અને 7
+= Who really knows? Who can say it here: where did it come from, this creation? The gods came after it. So who knows from where it arose? || कौन सचमुच जानता है? कौन यहाँ कह सकता है कि यह सृष्टि कहाँ से आई? देवता तो इसके बाद हुए। फिर कौन जाने कि यह कहाँ से उत्पन्न हुई? || કોણ ખરેખર જાણે છે? કોણ અહીં કહી શકે કે આ સૃષ્ટિ ક્યાંથી આવી? દેવો તો આના પછી થયા. તો કોણ જાણે કે આ ક્યાંથી ઉત્પન્ન થઈ?
+% इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न । यो अस्याध्यक्षः परमे व्योमन्सो अङ्ग वेद यदि वा न वेद ॥ (7)
+: This creation, from where it came to be, whether it was made or whether it was not: the one who watches over it from the highest heaven surely knows. Or perhaps even he does not know. || यह सृष्टि जहाँ से हुई, रची गई या नहीं रची गई: परम आकाश में जो इसका अध्यक्ष है, वही जानता है। या शायद वह भी नहीं जानता। || આ સૃષ્ટિ જ્યાંથી થઈ, રચાઈ કે ન રચાઈ: પરમ આકાશમાં જે તેનો અધ્યક્ષ છે, તે જ જાણે છે. કે કદાચ તે પણ જાણતો નથી.
++ A scripture that can say "perhaps not" is not weak. It is unafraid. || जो शास्त्र "शायद नहीं" कह सकता है वह दुर्बल नहीं। वह निर्भय है। || જે શાસ્ત્ર "કદાચ નહીં" કહી શકે તે નબળું નથી. તે નિર્ભય છે.
+#wrong
+? Does this hymn describe the Big Bang? || क्या यह सूक्त महाविस्फोट का वर्णन है? || શું આ સૂક્ત મહાવિસ્ફોટનું વર્ણન છે?
+! It is poetry and meditation, not physics, and it does not need physics to make it great. What it shares with good science is the honesty of the question. || यह काव्य और ध्यान है, भौतिकी नहीं, और महान होने के लिए इसे भौतिकी की आवश्यकता नहीं। अच्छे विज्ञान से इसकी समानता प्रश्न की ईमानदारी में है। || આ કાવ્ય અને ધ્યાન છે, ભૌતિકશાસ્ત્ર નહીં, અને મહાન થવા તેને ભૌતિકશાસ્ત્રની જરૂર નથી. સારા વિજ્ઞાન સાથે તેની સમાનતા પ્રશ્નની પ્રામાણિકતામાં છે.
+? Does it deny God? || क्या यह भगवान को नकारता है? || શું તે ભગવાનને નકારે છે?
+! No. It speaks of That One, and of the one who watches from the highest heaven. It only refuses to claim more than it knows. || नहीं। यह उस एक की और परम आकाश के अध्यक्ष की बात करता है। यह केवल अपने ज्ञान से अधिक का दावा नहीं करता। || ના. તે એ એકની અને પરમ આકાશના અધ્યક્ષની વાત કરે છે. તે ફક્ત પોતાના જ્ઞાનથી વધુનો દાવો કરતું નથી.
+#life
+. Read it outside, on a clear night, slowly. || इसे साफ़ रात में, खुले में, धीरे-धीरे पढ़ें। || તેને ચોખ્ખી રાત્રે, ખુલ્લામાં, ધીમે ધીમે વાંચો.
+. When a child asks where everything came from, ask back: what do you think? Then read verse 7 together. || बच्चा पूछे कि सब कहाँ से आया, तो पूछें: तुम क्या सोचते हो? फिर साथ मंत्र 7 पढ़ें। || બાળક પૂછે કે બધું ક્યાંથી આવ્યું, તો પૂછો: તું શું વિચારે છે? પછી સાથે મંત્ર 7 વાંચો.
+@src Sanskrit Documents: Nasadiya Sukta, Sanskrit text | https://sanskritdocuments.org/doc_veda/naasadiiya.html
+@src Wikipedia: Nasadiya Sukta | https://en.wikipedia.org/wiki/Nasadiya_Sukta
+@slug sanatan-purusha-sukta
+@parent sanatan-vedas#purusha-sukta-rigveda-10-90
+@title Purusha Sukta: The Cosmic Person, Verse by Verse
+@desc Rigveda 10.90 in simple words: the Person with a thousand heads, the first yajna, the verse on society and how it was misused.
+@name Purusha Sukta || पुरुष सूक्त || પુરુષ સૂક્ત
+@sub One body, and all of us in it || एक शरीर, और हम सब उसमें || એક શરીર, અને આપણે સૌ તેમાં
+@lead This hymn is heard in temples every morning while the image is bathed. It says that the universe is not a machine and not a heap of things. It is a Person, and you are a part of that Person. || यह सूक्त मंदिरों में प्रतिदिन अभिषेक के समय सुना जाता है। यह कहता है कि विश्व कोई यंत्र नहीं, न वस्तुओं का ढेर। वह एक पुरुष है, और आप उसी पुरुष का अंश हैं। || આ સૂક્ત મંદિરોમાં રોજ અભિષેક સમયે સંભળાય છે. તે કહે છે કે વિશ્વ કોઈ યંત્ર નથી, ન વસ્તુઓનો ઢગલો. તે એક પુરુષ છે, અને તમે એ પુરુષનો અંશ છો.
+@fact Where || कहाँ || ક્યાં :: Rigveda 10.90; also in the Yajur, Sama and Atharva Vedas || ऋग्वेद 10.90; यजुर्वेद, सामवेद और अथर्ववेद में भी || ઋગ્વેદ 10.90; યજુર્વેદ, સામવેદ અને અથર્વવેદમાં પણ
+@fact Size || आकार || કદ :: 16 verses in the Rigveda || ऋग्वेद में 16 मंत्र || ઋગ્વેદમાં 16 મંત્ર
+@fact Seer || ऋषि || ઋષિ :: Narayana || नारायण || નારાયણ
+@fact Used in || उपयोग || ઉપયોગ :: Abhisheka, puja and many sanskars || अभिषेक, पूजा और अनेक संस्कार || અભિષેક, પૂજા અને ઘણા સંસ્કાર
+# Verses 1 to 5: larger than all || मंत्र 1 से 5: सबसे बड़ा || મંત્ર 1 થી 5: સૌથી મોટો
+% सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् । स भूमिं विश्वतो वृत्वात्यतिष्ठद्दशाङ्गुलम् ॥ (1)
+: The Person has a thousand heads, a thousand eyes, a thousand feet. He covers the earth on every side, and still extends beyond it by ten fingers. || पुरुष के सहस्र सिर, सहस्र नेत्र, सहस्र पैर हैं। वह पृथ्वी को सब ओर से घेरकर भी दस अंगुल आगे तक है। || પુરુષને સહસ્ર માથાં, સહસ્ર આંખો, સહસ્ર પગ છે. તે પૃથ્વીને સર્વ બાજુથી ઘેરીને પણ દસ આંગળ આગળ સુધી છે.
+= A thousand means countless: every head is his. The Person is all that has been and will be. One quarter of him is all beings; three quarters are immortal in heaven. God is in the world, the hymn says, and is not used up by it. || सहस्र का अर्थ है असंख्य: हर सिर उसी का है। जो हुआ और जो होगा, सब पुरुष ही है। उसका एक चौथाई सब प्राणी हैं; तीन चौथाई स्वर्ग में अमर हैं। सूक्त कहता है कि भगवान संसार में हैं, पर संसार में समाप्त नहीं हो जाते। || સહસ્ર એટલે અસંખ્ય: દરેક માથું તેનું જ છે. જે થયું અને જે થશે, બધું પુરુષ જ છે. તેનો એક ચતુર્થાંશ સર્વ પ્રાણી છે; ત્રણ ચતુર્થાંશ સ્વર્ગમાં અમર છે. સૂક્ત કહે છે કે ભગવાન સંસારમાં છે, પણ સંસારમાં પૂરા થઈ જતા નથી.
+# Verses 6 to 10: the first yajna || मंत्र 6 से 10: पहला यज्ञ || મંત્ર 6 થી 10: પહેલો યજ્ઞ
+= The gods offer the Person himself in the first yajna. Spring is the butter, summer the wood, autumn the offering. From it come the verses and the melodies, horses and cattle, birds of the air and beasts of the forest. The world is made not by war but by a gift. || देवता पहले यज्ञ में स्वयं पुरुष को अर्पित करते हैं। वसंत घी है, ग्रीष्म समिधा, शरद हवि। उससे ऋचाएँ और साम, घोड़े और गायें, आकाश के पक्षी और वन के पशु आते हैं। संसार युद्ध से नहीं, दान से बना है। || દેવો પહેલા યજ્ઞમાં પુરુષને જ અર્પણ કરે છે. વસંત ઘી છે, ગ્રીષ્મ સમિધ, શરદ હવિ. તેમાંથી ઋચાઓ અને સામ, ઘોડા અને ગાયો, આકાશનાં પક્ષી અને વનનાં પશુ આવે છે. જગત યુદ્ધથી નહીં, દાનથી બન્યું છે.
+# Verses 11 and 12: the body of society || मंत्र 11 और 12: समाज का शरीर || મંત્ર 11 અને 12: સમાજનું શરીર
+= When they divided the Person, what did his mouth become, his arms, his thighs, his feet? Verse 12 answers with four groups of society: Brahmin, Rajanya, Vaishya and Shudra. || जब पुरुष को विभक्त किया, तब उसका मुख, भुजाएँ, जंघाएँ, पैर क्या हुए? मंत्र 12 समाज के चार वर्गों से उत्तर देता है: ब्राह्मण, राजन्य, वैश्य और शूद्र। || જ્યારે પુરુષને વિભક્ત કર્યો, ત્યારે તેનું મુખ, ભુજાઓ, જાંઘ, પગ શું થયાં? મંત્ર 12 સમાજના ચાર વર્ગોથી જવાબ આપે છે: બ્રાહ્મણ, રાજન્ય, વૈશ્ય અને શૂદ્ર.
+> This verse has been quoted to call some people higher and others lower, and great harm was done in its name. The verse itself speaks of one body, in which no part can say it does not need the others. Many scholars think it was added late, for the word varna does not appear in it and the four groups are named together nowhere else in the Rigveda. And we bow to feet, not to heads. || इस मंत्र को उद्धृत कर कुछ लोगों को ऊँचा और कुछ को नीचा कहा गया, और इसके नाम पर बड़ा अन्याय हुआ। मंत्र स्वयं एक शरीर की बात करता है, जिसमें कोई अंग नहीं कह सकता कि उसे दूसरों की आवश्यकता नहीं। अनेक विद्वान इसे बाद का जोड़ मानते हैं, क्योंकि इसमें वर्ण शब्द नहीं है और ऋग्वेद में और कहीं चारों वर्ग एक साथ नहीं आते। और हम प्रणाम चरणों को करते हैं, सिर को नहीं। || આ મંત્ર ટાંકીને કેટલાક લોકોને ઊંચા અને કેટલાકને નીચા કહેવાયા, અને તેના નામે મોટો અન્યાય થયો. મંત્ર પોતે એક શરીરની વાત કરે છે, જેમાં કોઈ અંગ ન કહી શકે કે તેને બીજાની જરૂર નથી. ઘણા વિદ્વાનો તેને પછીનો ઉમેરો માને છે, કારણ કે તેમાં વર્ણ શબ્દ નથી અને ઋગ્વેદમાં બીજે ક્યાંય ચારેય વર્ગ સાથે આવતા નથી. અને આપણે પ્રણામ ચરણોને કરીએ છીએ, માથાને નહીં.
+# Verses 13 to 16: the sky in a body || मंत्र 13 से 16: शरीर में आकाश || મંત્ર 13 થી 16: શરીરમાં આકાશ
+= The moon was born from his mind, the sun from his eye, Indra and Agni from his mouth, the wind from his breath. From his head came the sky, from his feet the earth. || चंद्रमा उसके मन से जन्मा, सूर्य नेत्र से, इंद्र और अग्नि मुख से, वायु प्राण से। सिर से आकाश हुआ, चरणों से पृथ्वी। || ચંદ્ર તેના મનમાંથી જન્મ્યો, સૂર્ય આંખમાંથી, ઇન્દ્ર અને અગ્નિ મુખમાંથી, વાયુ પ્રાણમાંથી. માથામાંથી આકાશ થયું, ચરણોમાંથી પૃથ્વી.
+% यज्ञेन यज्ञमयजन्त देवास्तानि धर्माणि प्रथमान्यासन् (16)
+: With the yajna the gods performed the yajna. These were the first dharmas. || देवताओं ने यज्ञ से यज्ञ का यजन किया। वही पहले धर्म थे। || દેવોએ યજ્ઞથી યજ્ઞનું યજન કર્યું. એ જ પહેલા ધર્મ હતા.
+= The Yajurveda's version adds a verse many people know: I know this great Person, bright as the sun, beyond darkness. Knowing him alone one crosses death; there is no other way to go. || यजुर्वेद का पाठ एक प्रसिद्ध मंत्र जोड़ता है: मैं उस महान पुरुष को जानता हूँ, सूर्य जैसा प्रकाशमान, अंधकार से परे। उसे जानकर ही मृत्यु पार होती है; और कोई मार्ग नहीं। || યજુર્વેદનો પાઠ એક પ્રસિદ્ધ મંત્ર ઉમેરે છે: હું એ મહાન પુરુષને જાણું છું, સૂર્ય જેવો પ્રકાશમાન, અંધકારથી પર. તેને જાણીને જ મૃત્યુ પાર થાય છે; બીજો કોઈ માર્ગ નથી.
+#life
+. If one part of a body hurts, all of it hurts. Ask who in your town is in pain. || शरीर का एक अंग दुखे तो पूरा दुखता है। सोचें कि आपके नगर में कौन पीड़ा में है। || શરીરનું એક અંગ દુઃખે તો આખું દુઃખે છે. વિચારો કે તમારા નગરમાં કોણ પીડામાં છે.
+. When you listen to it at a temple, picture everyone present as one body. || मंदिर में इसे सुनते समय सब उपस्थित लोगों को एक शरीर मानें। || મંદિરમાં તેને સાંભળતી વખતે સૌ હાજર લોકોને એક શરીર માનો.
+@src Wikipedia: Purusha Sukta | https://en.wikipedia.org/wiki/Purusha_Sukta
+@src Sacred Texts: the Rig Veda in English | https://www.sacred-texts.com/hin/rigveda/index.htm
+@slug sanatan-hymn-of-unity
+@parent sanatan-vedas#hymn-of-unity-rigveda-10-191
+@title Hymn of Unity: The Last Four Verses of the Rigveda
+@desc Move together, speak together. The hymn that ends the Rigveda, in full, with meaning for families, teams and meetings.
+@name Hymn of unity || संज्ञान सूक्त || સંજ્ઞાન સૂક્ત
+@sub After ten thousand mantras, the last wish is: agree || दस हज़ार मंत्रों के बाद अंतिम इच्छा: एक मन हो || દસ હજાર મંત્રો પછી અંતિમ ઇચ્છા: એક મન થાઓ
+@lead The Rigveda begins with a fire and ends with a gathering. After all the praise of all the gods, the final hymn turns to human beings and asks them to walk side by side. || ऋग्वेद अग्नि से आरंभ होता है और सभा पर समाप्त। सब देवों की स्तुति के बाद अंतिम सूक्त मनुष्यों की ओर मुड़ता है और उनसे साथ चलने को कहता है। || ઋગ્વેદ અગ્નિથી શરૂ થાય છે અને સભા પર પૂરો. સર્વ દેવોની સ્તુતિ પછી છેલ્લું સૂક્ત મનુષ્યો તરફ વળે છે અને તેમને સાથે ચાલવા કહે છે.
+@fact Where || कहाँ || ક્યાં :: Rigveda, mandala 10, hymn 191 || ऋग्वेद, मंडल 10, सूक्त 191 || ઋગ્વેદ, મંડળ 10, સૂક્ત 191
+@fact Size || आकार || કદ :: 4 verses || 4 मंत्र || 4 મંત્ર
+@fact Seer || ऋषि || ઋષિ :: Samvanana Angirasa || संवनन आंगिरस || સંવનન આંગિરસ
+@fact Heard at || कहाँ सुनते हैं || ક્યાં સંભળાય છે :: Schools, meetings and yajnas || विद्यालय, सभाएँ और यज्ञ || શાળાઓ, સભાઓ અને યજ્ઞ
+# Verse 1: to Agni || मंत्र 1: अग्नि से || મંત્ર 1: અગ્નિને
+= You bring everything together, Agni, mighty one. Kindled in the place of prayer, bring us good things. || हे बलवान अग्नि, आप सबको मिलाते हैं। प्रार्थना के स्थान पर प्रज्वलित होकर हमें शुभ वस्तुएँ दें। || હે બળવાન અગ્નિ, તમે સૌને મેળવો છો. પ્રાર્થનાના સ્થાને પ્રજ્વલિત થઈને અમને શુભ વસ્તુઓ આપો.
+# Verse 2: go together || मंत्र 2: साथ चलो || મંત્ર 2: સાથે ચાલો
+% सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम् । देवा भागं यथा पूर्वे सञ्जानाना उपासते ॥ (2)
+: Go together, speak together, let your minds know one another; as the gods of old, of one mind, accept their share. || साथ चलो, साथ बोलो, तुम्हारे मन एक-दूसरे को जानें; जैसे पुराने देवता एक मन होकर अपना भाग ग्रहण करते हैं। || સાથે ચાલો, સાથે બોલો, તમારાં મન એકબીજાને જાણે; જેમ પ્રાચીન દેવો એક મન થઈને પોતાનો ભાગ ગ્રહણ કરે છે.
+= "Let your minds know one another" is a careful wish. It does not say: let everyone think the same. It says: know what the other is thinking. And the gods are praised for something very practical. Each took only his own share. || "तुम्हारे मन एक-दूसरे को जानें" बहुत सोची हुई इच्छा है। यह नहीं कहती कि सब एक जैसा सोचें। कहती है: जानो कि दूसरा क्या सोच रहा है। और देवताओं की प्रशंसा एक व्यावहारिक बात के लिए है। हर एक ने केवल अपना भाग लिया। || "તમારાં મન એકબીજાને જાણે" બહુ વિચારેલી ઇચ્છા છે. તે એમ નથી કહેતી કે સૌ એકસરખું વિચારે. કહે છે: જાણો કે બીજો શું વિચારે છે. અને દેવોની પ્રશંસા એક વ્યવહારુ વાત માટે છે. દરેકે ફક્ત પોતાનો ભાગ લીધો.
+# Verse 3: one counsel || मंत्र 3: एक मंत्रणा || મંત્ર 3: એક મંત્રણા
+% समानो मन्त्रः समितिः समानी समानं मनः सह चित्तमेषाम् (3)
+: Shared be the counsel, shared the assembly, shared the mind, and their thoughts together. || मंत्रणा समान हो, सभा समान हो, मन समान हो, और इनका चित्त साथ हो। || મંત્રણા સમાન હો, સભા સમાન હો, મન સમાન હો, અને તેમનું ચિત્ત સાથે હો.
+# Verse 4: the last verse of the Rigveda || मंत्र 4: ऋग्वेद का अंतिम मंत्र || મંત્ર 4: ઋગ્વેદનો છેલ્લો મંત્ર
+% समानी व आकूतिः समाना हृदयानि वः । समानमस्तु वो मनो यथा वः सुसहासति ॥ (4)
+: Let your aim be shared, let your hearts be shared, let your minds be shared, so that it may be well for you to live together. || तुम्हारा संकल्प समान हो, हृदय समान हों, मन समान हो, जिससे तुम्हारा साथ रहना सुखद हो। || તમારો સંકલ્પ સમાન હો, હૃદય સમાન હો, મન સમાન હો, જેથી તમારું સાથે રહેવું સુખદ થાય.
++ The very last word is about living well together. || अंतिम बात है साथ मिलकर सुख से रहना। || છેલ્લી વાત છે સાથે મળીને સુખથી રહેવું.
+# In a family or a team || परिवार या दल में || પરિવાર કે ટીમમાં
+. Walk together first. It is easier to talk while walking. || पहले साथ चलें। चलते हुए बात करना सरल है। || પહેલાં સાથે ચાલો. ચાલતાં વાત કરવી સહેલી છે.
+. Speak in turn, and let each person say back what they heard. || बारी-बारी बोलें, और हर कोई बताए कि उसने क्या सुना। || વારાફરતી બોલો, અને દરેક કહે કે તેણે શું સાંભળ્યું.
+. Agree on the aim. You need not agree on everything. || लक्ष्य पर सहमत हों। हर बात पर सहमत होना आवश्यक नहीं। || લક્ષ્ય પર સહમત થાઓ. દરેક વાત પર સહમત થવું જરૂરી નથી.
+. Take your own share and no more. || अपना ही भाग लें, अधिक नहीं। || પોતાનો જ ભાગ લો, વધુ નહીં.
+@link sanatan-rigveda
+@src Sacred Texts: the Rig Veda in English | https://www.sacred-texts.com/hin/rigveda/index.htm
+@src Wikipedia: Rigveda | https://en.wikipedia.org/wiki/Rigveda
+@slug sanatan-women-rishis
+@parent sanatan-vedas#women-rishis
+@title Women Rishis: The Women Who Composed and Questioned
+@desc Lopamudra, Ghosha, Apala, Vagambhrini, Gargi and Maitreyi: the women seers of the Vedas and Upanishads, and what they said.
+@name Women rishis || ऋषिकाएँ || ઋષિકાઓ
+@sub Voices that were always there || स्वर जो सदा से थे || અવાજો જે સદાથી હતા
+@lead People sometimes say that women had no place in the Vedas. The Vedas themselves disagree. The old lists of seers name women, a goddess speaks in the first person through a sage's daughter, and the hardest questions in the Upanishads are asked by women. || कभी-कभी कहा जाता है कि वेदों में स्त्रियों का स्थान नहीं था। वेद स्वयं असहमत हैं। ऋषियों की प्राचीन सूचियों में स्त्रियाँ हैं, एक ऋषि-पुत्री के मुख से देवी स्वयं बोलती हैं, और उपनिषदों के सबसे कठिन प्रश्न स्त्रियाँ पूछती हैं। || ક્યારેક કહેવાય છે કે વેદોમાં સ્ત્રીઓનું સ્થાન ન હતું. વેદ પોતે અસહમત છે. ઋષિઓની પ્રાચીન યાદીઓમાં સ્ત્રીઓ છે, એક ઋષિપુત્રીના મુખે દેવી પોતે બોલે છે, અને ઉપનિષદોના સૌથી કઠિન પ્રશ્નો સ્ત્રીઓ પૂછે છે.
+@fact Called || नाम || નામ :: Rishika or brahmavadini || ऋषिका या ब्रह्मवादिनी || ઋષિકા કે બ્રહ્મવાદિની
+@fact Where || कहाँ || ક્યાં :: Mostly the Rigveda, books 1, 5, 8 and 10 || अधिकतर ऋग्वेद, मंडल 1, 5, 8 और 10 || મોટા ભાગે ઋગ્વેદ, મંડળ 1, 5, 8 અને 10
+@fact How many || कितनी || કેટલી :: Old lists name more than 20, some of them goddesses || प्राचीन सूचियों में 20 से अधिक, जिनमें कुछ देवियाँ || પ્રાચીન યાદીઓમાં 20 થી વધુ, જેમાં કેટલીક દેવીઓ
+# In the Rigveda || ऋग्वेद में || ઋગ્વેદમાં
+* Lopamudra (1.179) || लोपामुद्रा (1.179) || લોપામુદ્રા (1.179)
+- Wife of Agastya. She tells her husband that austerity is not the whole of life and that love also has its season. He listens. || अगस्त्य की पत्नी। वे पति से कहती हैं कि तप ही पूरा जीवन नहीं, प्रेम का भी समय होता है। वे सुनते हैं। || અગસ્ત્યનાં પત્ની. તે પતિને કહે છે કે તપ જ આખું જીવન નથી, પ્રેમનો પણ સમય હોય છે. તે સાંભળે છે.
+* Ghosha (10.39 and 10.40) || घोषा (10.39 और 10.40) || ઘોષા (10.39 અને 10.40)
+- Kept at home for years by a skin disease, she praised the Ashvins, physicians of the gods, and asked for health, a husband and a full life. She composed two whole hymns. || त्वचा-रोग के कारण वर्षों घर में रहीं; देवताओं के वैद्य अश्विनीकुमारों की स्तुति कर आरोग्य, पति और पूर्ण जीवन माँगा। दो पूरे सूक्त उनके हैं। || ત્વચાના રોગને કારણે વર્ષો ઘરમાં રહ્યાં; દેવોના વૈદ્ય અશ્વિનીકુમારોની સ્તુતિ કરીને આરોગ્ય, પતિ અને પૂર્ણ જીવન માગ્યું. બે આખાં સૂક્ત તેમનાં છે.
+* Apala (8.91) || अपाला (8.91) || અપાલા (8.91)
+- Rejected because of her skin, she pressed Soma with her own teeth and offered it to Indra, and was made radiant. || त्वचा के कारण ठुकराई गईं; उन्होंने दाँतों से सोम दबाकर इंद्र को अर्पित किया और तेजस्वी हो गईं। || ત્વચાને કારણે તરછોડાયાં; તેમણે દાંતથી સોમ દબાવીને ઇન્દ્રને અર્પણ કર્યો અને તેજસ્વી થયાં.
+* Vishvavara (5.28) || विश्ववारा (5.28) || વિશ્વવારા (5.28)
+- Of Atri's family. She stands before the fire with the offering in her own hands and asks for a happy marriage. || अत्रि कुल की। वे अपने हाथों में हवि लेकर अग्नि के सामने खड़ी होती हैं और सुखी दांपत्य माँगती हैं। || અત્રિ કુળનાં. તે પોતાના હાથમાં હવિ લઈને અગ્નિ સામે ઊભાં રહે છે અને સુખી દાંપત્ય માગે છે.
+* Surya (10.85) || सूर्या (10.85) || સૂર્યા (10.85)
+- The bride of the great wedding hymn, whose words are still used when two people marry. || महान विवाह सूक्त की वधू, जिनके शब्द आज भी विवाह में बोले जाते हैं। || મહાન વિવાહ સૂક્તનાં વધૂ, જેમના શબ્દો આજે પણ લગ્નમાં બોલાય છે.
+# "I am the queen" (10.125) || "मैं अधीश्वरी हूँ" (10.125) || "હું અધીશ્વરી છું" (10.125)
+= Vak, daughter of the sage Ambhrina, does not praise a god. She becomes the voice of the Goddess herself. || ऋषि अंभृण की पुत्री वाक् किसी देव की स्तुति नहीं करतीं। वे स्वयं देवी का स्वर बन जाती हैं। || ઋષિ અંભૃણનાં પુત્રી વાક્ કોઈ દેવની સ્તુતિ કરતાં નથી. તે પોતે દેવીનો અવાજ બની જાય છે.
+% अहं राष्ट्री सङ्गमनी वसूनां चिकितुषी प्रथमा यज्ञियानाम् (10.125.3)
+: I am the queen, the gatherer of treasures, the knowing one, first among those worthy of worship. || मैं अधीश्वरी हूँ, धनों को एकत्र करने वाली, ज्ञानमयी, पूजनीयों में प्रथम। || હું અધીશ્વરી છું, ધનને એકત્ર કરનારી, જ્ઞાનમયી, પૂજનીયોમાં પ્રથમ.
+= I blow like the wind, she says, and hold all the worlds together; through me everyone eats, sees, breathes and hears, though they do not know it. This is the Devi Sukta, still recited with the Chandi Path. || वे कहती हैं, मैं वायु की तरह बहती हूँ और सब लोकों को धारण करती हूँ; मुझसे ही सब खाते, देखते, साँस लेते और सुनते हैं, यद्यपि वे नहीं जानते। यही देवी सूक्त है, जो आज भी चंडी पाठ के साथ पढ़ा जाता है। || તે કહે છે, હું વાયુની જેમ વહું છું અને સર્વ લોકને ધારણ કરું છું; મારાથી જ સૌ ખાય, જુએ, શ્વાસ લે અને સાંભળે છે, જોકે તે જાણતા નથી. આ જ દેવી સૂક્ત છે, જે આજે પણ ચંડી પાઠ સાથે વંચાય છે.
+# In the Upanishads || उपनिषदों में || ઉપનિષદોમાં
+. Gargi questions Yajnavalkya before the whole court of Janaka, twice, and gives the final verdict. || गार्गी जनक की पूरी सभा में याज्ञवल्क्य से दो बार प्रश्न करती हैं, और अंतिम निर्णय देती हैं। || ગાર્ગી જનકની આખી સભામાં યાજ્ઞવલ્ક્યને બે વાર પ્રશ્ન કરે છે, અને અંતિમ નિર્ણય આપે છે.
+. Maitreyi refuses wealth and asks for what does not die. || मैत्रेयी धन ठुकराकर वह माँगती हैं जो अमर है। || મૈત્રેયી ધન નકારીને એ માગે છે જે અમર છે.
+. Jabala tells her son the truth about his birth, and the truth opens the teacher's door. || जबाला पुत्र को जन्म का सत्य बताती हैं, और वही सत्य गुरु का द्वार खोलता है। || જબાલા પુત્રને જન્મનું સત્ય કહે છે, અને એ જ સત્ય ગુરુનું દ્વાર ખોલે છે.
+. Uma teaches Indra who Brahman is. || उमा इंद्र को बताती हैं कि ब्रह्म कौन है। || ઉમા ઇન્દ્રને કહે છે કે બ્રહ્મ કોણ છે.
+> In later centuries girls were often kept from Vedic study. That was a loss, and it is changing: women today learn, teach and chant the Vedas and conduct rites in many places. || बाद की सदियों में कन्याओं को प्रायः वेद-अध्ययन से दूर रखा गया। यह हानि थी, और यह बदल रहा है: आज अनेक स्थानों पर स्त्रियाँ वेद सीखती, सिखाती, गाती और संस्कार कराती हैं। || પછીની સદીઓમાં કન્યાઓને ઘણી વાર વેદ-અભ્યાસથી દૂર રખાઈ. આ નુકસાન હતું, અને તે બદલાઈ રહ્યું છે: આજે ઘણાં સ્થળે સ્ત્રીઓ વેદ શીખે, શીખવે, ગાય અને સંસ્કાર કરાવે છે.
+#life
+. Tell a girl in your family one of these names today. || आज अपने परिवार की किसी बेटी को इनमें से एक नाम बताएँ। || આજે તમારા પરિવારની કોઈ દીકરીને આમાંથી એક નામ કહો.
+. Never mock someone's skin. Some hymns of the Rigveda began with that hurt. || किसी की त्वचा का उपहास न करें। ऋग्वेद के कुछ सूक्त उसी पीड़ा से जन्मे। || કોઈની ત્વચાની મજાક ન કરો. ઋગ્વેદનાં કેટલાંક સૂક્ત એ જ પીડામાંથી જન્મ્યાં.
+@link sanatan-brihadaranyaka-upanishad
+@link sanatan-rigveda
+@src Sacred Texts: the Rig Veda in English | https://www.sacred-texts.com/hin/rigveda/index.htm
+@src Wikipedia: Rishika | https://en.wikipedia.org/wiki/Rishika

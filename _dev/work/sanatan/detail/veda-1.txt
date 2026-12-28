@@ -1,0 +1,148 @@
+@slug sanatan-rigveda
+@parent sanatan-vedas#rigveda
+@title Rigveda: The Ten Mandalas, Deities and Loved Hymns
+@desc What is inside the Rigveda: ten mandalas, the families who composed them, Agni, Indra, Ushas and Varuna, and hymns to know.
+@name Rigveda || ऋग्वेद || ઋગ્વેદ
+@sub Songs of people who looked at the dawn and said thank you || उन लोगों के गीत जिन्होंने उषा को देखकर धन्यवाद कहा || એ લોકોનાં ગીત જેમણે ઉષાને જોઈને આભાર કહ્યો
+@lead Imagine a world without print, where a thousand hymns are carried only in human memory, syllable by syllable, from teacher to pupil, for more than three thousand years. That is the Rigveda. And the hymns are not dry. They are full of rain, horses, jokes, worry and wonder. || ऐसे संसार की कल्पना करें जहाँ छपाई नहीं, और एक हज़ार सूक्त केवल मानव स्मृति में, अक्षर-अक्षर, गुरु से शिष्य तक, तीन हज़ार वर्षों से अधिक चले आए। यही ऋग्वेद है। और सूक्त रूखे नहीं हैं। उनमें वर्षा, घोड़े, विनोद, चिंता और आश्चर्य भरे हैं। || એવા જગતની કલ્પના કરો જ્યાં છાપકામ નથી, અને એક હજાર સૂક્ત ફક્ત માનવ સ્મૃતિમાં, અક્ષરે અક્ષરે, ગુરુથી શિષ્ય સુધી, ત્રણ હજાર વર્ષથી વધુ ચાલ્યાં આવ્યાં. આ જ ઋગ્વેદ છે. અને સૂક્તો શુષ્ક નથી. તેમાં વરસાદ, ઘોડા, રમૂજ, ચિંતા અને આશ્ચર્ય ભરેલાં છે.
+@fact Size || आकार || કદ :: 1,028 hymns, about 10,552 mantras, 10 mandalas || 1,028 सूक्त, लगभग 10,552 मंत्र, 10 मंडल || 1,028 સૂક્ત, લગભગ 10,552 મંત્ર, 10 મંડળ
+@fact Language || भाषा || ભાષા :: Vedic Sanskrit || वैदिक संस्कृत || વૈદિક સંસ્કૃત
+@fact Age || काल || કાળ :: Scholars: roughly 1500 to 1000 BCE. Tradition: without beginning || विद्वान: लगभग 1500 से 1000 ईसा पूर्व। परंपरा: अनादि || વિદ્વાનો: લગભગ 1500 થી 1000 ઈસા પૂર્વે. પરંપરા: અનાદિ
+@fact Upanishads || उपनिषद || ઉપનિષદ :: Aitareya, Kaushitaki || ऐतरेय, कौषीतकि || ઐતરેય, કૌષીતકિ
+# The first words || पहले शब्द || પહેલા શબ્દો
+% अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् । होतारं रत्नधातमम् ॥ (1.1.1)
+: I praise Agni, set in front, god and priest of the yajna, the one who invites, the giver of treasures. || मैं अग्नि की स्तुति करता हूँ, जो आगे स्थापित हैं, यज्ञ के देव और ऋत्विज, आवाहन करने वाले, रत्नों के दाता। || હું અગ્નિની સ્તુતિ કરું છું, જે આગળ સ્થાપિત છે, યજ્ઞના દેવ અને ઋત્વિજ, આવાહન કરનાર, રત્નોના દાતા.
+= It begins with a small fire that every house can light. The last verse of this first hymn asks Agni to be as easy to approach as a father is to his child. || आरंभ उस छोटी अग्नि से है जिसे हर घर जला सकता है। इस पहले सूक्त का अंतिम मंत्र अग्नि से कहता है कि पुत्र के लिए पिता की तरह सुलभ हों। || શરૂઆત એ નાના અગ્નિથી છે જેને દરેક ઘર પ્રગટાવી શકે. આ પહેલા સૂક્તનો છેલ્લો મંત્ર અગ્નિને કહે છે કે પુત્ર માટે પિતાની જેમ સુલભ થાઓ.
+# The ten mandalas || दस मंडल || દસ મંડળ
+. Mandalas 2 to 7 are the oldest, the "family books" of Gritsamada, Vishvamitra, Vamadeva, Atri, Bharadvaja and Vasishtha. || मंडल 2 से 7 सबसे पुराने हैं, गृत्समद, विश्वामित्र, वामदेव, अत्रि, भरद्वाज और वसिष्ठ के "कुल-मंडल"। || મંડળ 2 થી 7 સૌથી જૂનાં છે, ગૃત્સમદ, વિશ્વામિત્ર, વામદેવ, અત્રિ, ભરદ્વાજ અને વસિષ્ઠનાં "કુળ-મંડળ".
+. The Gayatri Mantra is in Vishvamitra's book (3.62.10), and the Mahamrityunjaya in Vasishtha's (7.59.12). || गायत्री मंत्र विश्वामित्र के मंडल में है (3.62.10), और महामृत्युंजय वसिष्ठ के मंडल में (7.59.12)। || ગાયત્રી મંત્ર વિશ્વામિત્રના મંડળમાં છે (3.62.10), અને મહામૃત્યુંજય વસિષ્ઠના મંડળમાં (7.59.12).
+. Mandala 8 is mostly by the Kanvas and the Angirasas. Mandala 9 is all about Soma. || मंडल 8 अधिकतर कण्व और अंगिरस कुल का है। मंडल 9 पूरा सोम पर है। || મંડળ 8 મોટા ભાગે કણ્વ અને અંગિરસ કુળનું છે. મંડળ 9 આખું સોમ પર છે.
+. Mandalas 1 and 10, with 191 hymns each, are the youngest, and hold the great questions. || मंडल 1 और 10, जिनमें हर एक में 191 सूक्त हैं, सबसे नए हैं, और उनमें बड़े प्रश्न हैं। || મંડળ 1 અને 10, જેમાં દરેકમાં 191 સૂક્ત છે, સૌથી નવાં છે, અને તેમાં મોટા પ્રશ્નો છે.
+# Whom they sang to || वे किसे गाते थे || તે કોને ગાતા હતા
+* Indra || इंद्र || ઇન્દ્ર
+- Strong, thirsty, generous. He breaks the dragon of drought, Vritra, and lets the rivers run. || बलवान, प्यासे, उदार। वे सूखे के असुर वृत्र को मारकर नदियों को बहने देते हैं। || બળવાન, તરસ્યા, ઉદાર. તે દુકાળના અસુર વૃત્રને મારીને નદીઓને વહેવા દે છે.
+* Agni || अग्नि || અગ્નિ
+- The messenger between people and the gods; the guest in every home. || मनुष्यों और देवताओं के बीच दूत; हर घर के अतिथि। || મનુષ્યો અને દેવો વચ્ચે દૂત; દરેક ઘરના અતિથિ.
+* Varuna || वरुण || વરુણ
+- Keeper of rita, the order of things. To him people confess: if we have wronged a friend, a neighbour or a stranger, loosen the knot. || ऋत, अर्थात जगत के नियम, के रक्षक। लोग उनसे स्वीकार करते हैं: मित्र, पड़ोसी या अजनबी का बुरा किया हो तो गाँठ खोल दीजिए। || ઋત, એટલે જગતના નિયમના રક્ષક. લોકો તેમની પાસે કબૂલે છે: મિત્ર, પાડોશી કે અજાણ્યાનું ખરાબ કર્યું હોય તો ગાંઠ ખોલી આપો.
+* Ushas || उषा || ઉષા
+- The dawn, a young woman who comes every morning and is never late. Some of the loveliest verses are hers. || भोर, एक युवती जो हर सुबह आती है और कभी देर नहीं करती। कुछ सबसे सुंदर मंत्र उनके हैं। || પરોઢ, એક યુવતી જે દરરોજ સવારે આવે છે અને કદી મોડી પડતી નથી. કેટલાક સૌથી સુંદર મંત્રો તેમના છે.
+# Hymns that surprise people || चकित करने वाले सूक्त || ચકિત કરતાં સૂક્ત
+. The gambler (10.34): a man who loves dice weeps over his wife and home, and the hymn tells him to go and plough his field. || जुआरी (10.34): पासों का प्रेमी अपनी पत्नी और घर के लिए रोता है, और सूक्त कहता है कि जाकर खेत जोतो। || જુગારી (10.34): પાસાનો પ્રેમી પોતાની પત્ની અને ઘર માટે રડે છે, અને સૂક્ત કહે છે કે જઈને ખેતર ખેડ.
+. The frogs (7.103): frogs croaking in the first rain are compared to pupils repeating a lesson. || मेंढक (7.103): पहली वर्षा में टर्राते मेंढकों की तुलना पाठ दोहराते शिष्यों से की गई है। || દેડકાં (7.103): પહેલા વરસાદમાં બોલતાં દેડકાંની સરખામણી પાઠ દોહરાવતા શિષ્યો સાથે કરી છે.
+. Giving (10.117): one who eats alone gathers only guilt. Riches roll like chariot wheels, now to one, now to another. || दान (10.117): जो अकेला खाता है वह केवल पाप जुटाता है। धन रथ के पहियों की तरह घूमता है, आज एक के पास, कल दूसरे के। || દાન (10.117): જે એકલો ખાય છે તે ફક્ત પાપ ભેગું કરે છે. ધન રથનાં પૈડાંની જેમ ફરે છે, આજે એક પાસે, કાલે બીજા પાસે.
+. The wedding hymn (10.85), whose mantras are still spoken at Hindu weddings. || विवाह सूक्त (10.85), जिसके मंत्र आज भी हिंदू विवाहों में बोले जाते हैं। || વિવાહ સૂક્ત (10.85), જેના મંત્રો આજે પણ હિંદુ લગ્નોમાં બોલાય છે.
+# A prayer to take away || साथ ले जाने योग्य प्रार्थना || સાથે લઈ જવા જેવી પ્રાર્થના
+% आ नो भद्राः क्रतवो यन्तु विश्वतः (1.89.1)
+: Let good thoughts come to us from every side. || शुभ विचार हमारे पास सब ओर से आएँ। || શુભ વિચારો અમારી પાસે સર્વ બાજુથી આવે.
+#wrong
+? Do the Vedas worship only nature? || क्या वेद केवल प्रकृति की पूजा करते हैं? || શું વેદ ફક્ત પ્રકૃતિની પૂજા કરે છે?
+! They see something alive and holy in fire, rain and dawn. The same book also says that truth is one, though the wise call it by many names (1.164.46). || वे अग्नि, वर्षा और उषा में कुछ जीवंत और पवित्र देखते हैं। यही ग्रंथ कहता है कि सत्य एक है, ज्ञानी उसे अनेक नामों से कहते हैं (1.164.46)। || તે અગ્નિ, વરસાદ અને ઉષામાં કંઈક જીવંત અને પવિત્ર જુએ છે. આ જ ગ્રંથ કહે છે કે સત્ય એક છે, જ્ઞાની તેને અનેક નામે કહે છે (1.164.46).
+#life
+. Look at one sunrise this week, as Ushas. || इस सप्ताह एक सूर्योदय को उषा मानकर देखें। || આ અઠવાડિયે એક સૂર્યોદયને ઉષા માનીને જુઓ.
+. Learn one mantra by ear, not from a page. || एक मंत्र पुस्तक से नहीं, सुनकर सीखें। || એક મંત્ર પુસ્તકમાંથી નહીં, સાંભળીને શીખો.
+. Do not eat alone while someone near you is hungry. || पास कोई भूखा हो तो अकेले न खाएँ। || પાસે કોઈ ભૂખ્યું હોય તો એકલા ન ખાઓ.
+@src Wikipedia: Rigveda | https://en.wikipedia.org/wiki/Rigveda
+@src Sacred Texts: the Rig Veda in English | https://www.sacred-texts.com/hin/rigveda/index.htm
+@slug sanatan-yajurveda
+@parent sanatan-vedas#yajurveda
+@title Yajurveda: The Veda of Work, Rudram and Peace
+@desc White and black Yajurveda, what a yajna really means, the Shri Rudram, the peace prayer for the whole world and mantras for work.
+@name Yajurveda || यजुर्वेद || યજુર્વેદ
+@sub The words that go with the hands || हाथों के साथ चलने वाले शब्द || હાથ સાથે ચાલતા શબ્દો
+@lead The Rigveda priest sings praise. The Yajurveda priest does the work: he builds the altar, measures, pours, lights the fire, and has a sentence for each action. This is the Veda for people who pray with their hands. || ऋग्वेद का पुरोहित स्तुति गाता है। यजुर्वेद का पुरोहित कार्य करता है: वेदी बनाता है, नापता है, आहुति देता है, अग्नि जलाता है, और हर क्रिया के लिए एक वाक्य बोलता है। यह उनका वेद है जो हाथों से प्रार्थना करते हैं। || ઋગ્વેદનો પુરોહિત સ્તુતિ ગાય છે. યજુર્વેદનો પુરોહિત કાર્ય કરે છે: વેદી બનાવે છે, માપે છે, આહુતિ આપે છે, અગ્નિ પ્રગટાવે છે, અને દરેક ક્રિયા માટે એક વાક્ય બોલે છે. આ એમનો વેદ છે જે હાથથી પ્રાર્થના કરે છે.
+@fact Two streams || दो शाखाएँ || બે શાખાઓ :: Shukla (white) and Krishna (black) || शुक्ल और कृष्ण || શુક્લ અને કૃષ્ણ
+@fact Shukla text || शुक्ल पाठ || શુક્લ પાઠ :: Vajasaneyi Samhita, 40 chapters || वाजसनेयी संहिता, 40 अध्याय || વાજસનેયી સંહિતા, 40 અધ્યાય
+@fact Krishna text || कृष्ण पाठ || કૃષ્ણ પાઠ :: Taittiriya and three other surviving versions || तैत्तिरीय और तीन अन्य उपलब्ध पाठ || તૈત્તિરીય અને ત્રણ બીજા ઉપલબ્ધ પાઠ
+@fact Upanishads || उपनिषद || ઉપનિષદ :: Isha, Brihadaranyaka; Katha, Taittiriya, Shvetashvatara, Maitri || ईश, बृहदारण्यक; कठ, तैत्तिरीय, श्वेताश्वतर, मैत्री || ઈશ, બૃહદારણ્યક; કઠ, તૈત્તિરીય, શ્વેતાશ્વતર, મૈત્રી
+# White and black || शुक्ल और कृष्ण || શુક્લ અને કૃષ્ણ
+= In the black Yajurveda, mantras and their explanations come mixed together. In the white, the mantras stand by themselves, tidy and clear, and the explanations are kept in a separate book, the Shatapatha Brahmana. Tradition tells it as a story: Yajnavalkya quarrelled with his teacher, had to give back what he had learnt, and received fresh mantras from the Sun. Families in north India mostly follow the white, and many in the south the black. || कृष्ण यजुर्वेद में मंत्र और व्याख्या मिले हुए हैं। शुक्ल में मंत्र अलग, सुव्यवस्थित और स्पष्ट हैं, और व्याख्या अलग ग्रंथ, शतपथ ब्राह्मण, में है। परंपरा इसे कथा में कहती है: याज्ञवल्क्य का गुरु से मतभेद हुआ, सीखा हुआ लौटाना पड़ा, और उन्हें सूर्य से नए मंत्र मिले। उत्तर भारत के परिवार अधिकतर शुक्ल और दक्षिण के अनेक कृष्ण शाखा मानते हैं। || કૃષ્ણ યજુર્વેદમાં મંત્ર અને વ્યાખ્યા ભળેલાં છે. શુક્લમાં મંત્ર અલગ, સુવ્યવસ્થિત અને સ્પષ્ટ છે, અને વ્યાખ્યા અલગ ગ્રંથ, શતપથ બ્રાહ્મણમાં છે. પરંપરા તેને કથામાં કહે છે: યાજ્ઞવલ્ક્યને ગુરુ સાથે મતભેદ થયો, શીખેલું પાછું આપવું પડ્યું, અને તેમને સૂર્ય પાસેથી નવા મંત્ર મળ્યા. ઉત્તર ભારતના પરિવારો મોટા ભાગે શુક્લ અને દક્ષિણના ઘણા કૃષ્ણ શાખા માને છે.
+# What is a yajna? || यज्ञ क्या है? || યજ્ઞ શું છે?
+= The word comes from a root that means to honour, to bring together, to give. Something of yours goes into the fire, and you say: idam na mama, this is not mine. The rites described here run from the daily lamp-like Agnihotra to royal ceremonies that lasted a year. The Gita later widened the idea: honest work, study and self-control are also yajna. || शब्द जिस धातु से बना है उसका अर्थ है सम्मान करना, जोड़ना, देना। आपकी कोई वस्तु अग्नि में जाती है, और आप कहते हैं: इदं न मम, यह मेरा नहीं। यहाँ दैनिक अग्निहोत्र से लेकर वर्ष भर चलने वाले राजकीय अनुष्ठान तक हैं। गीता ने बाद में इस विचार को विस्तृत किया: ईमानदार कर्म, स्वाध्याय और संयम भी यज्ञ हैं। || શબ્દ જે ધાતુમાંથી બન્યો છે તેનો અર્થ છે સન્માન કરવું, જોડવું, આપવું. તમારી કોઈ વસ્તુ અગ્નિમાં જાય છે, અને તમે કહો છો: ઇદં ન મમ, આ મારું નથી. અહીં દૈનિક અગ્નિહોત્રથી લઈને વર્ષભર ચાલતાં રાજકીય અનુષ્ઠાન સુધી છે. ગીતાએ પછી આ વિચારને વિસ્તાર્યો: પ્રામાણિક કર્મ, સ્વાધ્યાય અને સંયમ પણ યજ્ઞ છે.
+# Shri Rudram || श्री रुद्रम् || શ્રી રુદ્રમ્
+= In the middle of the Yajurveda is a long salutation to Rudra, chanted in Shiva temples every day. It bows to him in everything: in trees and streams, in dust and in dry leaves, in carpenters, potters and hunters, in thieves too, in the one who sleeps and the one who is awake. At its heart is the mantra Namah Shivaya. || यजुर्वेद के मध्य में रुद्र को लंबा नमस्कार है, जो शिव मंदिरों में प्रतिदिन गाया जाता है। वह सबमें उन्हें प्रणाम करता है: वृक्षों और झरनों में, धूल और सूखे पत्तों में, बढ़ई, कुम्हार और शिकारी में, चोरों में भी, सोने वाले और जागने वाले में। इसके हृदय में नमः शिवाय मंत्र है। || યજુર્વેદની વચ્ચે રુદ્રને લાંબા નમસ્કાર છે, જે શિવ મંદિરોમાં રોજ ગવાય છે. તે સૌમાં તેમને પ્રણામ કરે છે: વૃક્ષો અને ઝરણાંમાં, ધૂળ અને સૂકાં પાંદડાંમાં, સુથાર, કુંભાર અને શિકારીમાં, ચોરોમાં પણ, સૂનાર અને જાગનારમાં. તેના હૃદયમાં નમઃ શિવાય મંત્ર છે.
+% नमः शम्भवे च मयोभवे च नमः शङ्कराय च मयस्कराय च नमः शिवाय च शिवतराय च ॥
+: Salutation to the source of peace and the source of joy; to the maker of peace and the maker of joy; to the kind one, and to the kindest of all. || शांति के स्रोत और आनंद के स्रोत को नमस्कार; शांति करने वाले और आनंद करने वाले को; शिव को और परम कल्याणकारी को नमस्कार। || શાંતિના સ્રોત અને આનંદના સ્રોતને નમસ્કાર; શાંતિ કરનાર અને આનંદ કરનારને; શિવને અને પરમ કલ્યાણકારીને નમસ્કાર.
+# Peace for everything || सबके लिए शांति || સૌ માટે શાંતિ
+% द्यौः शान्तिरन्तरिक्षं शान्तिः पृथिवी शान्तिरापः शान्तिरोषधयः शान्तिः (36.17)
+: May there be peace in the sky, peace in the space between, peace on earth, peace in the waters, peace in the plants. || आकाश में शांति हो, अंतरिक्ष में शांति हो, पृथ्वी पर शांति हो, जल में शांति हो, वनस्पतियों में शांति हो। || આકાશમાં શાંતિ હો, અંતરિક્ષમાં શાંતિ હો, પૃથ્વી પર શાંતિ હો, જળમાં શાંતિ હો, વનસ્પતિમાં શાંતિ હો.
+= The same chapter has another line worth learning: may all beings look at me with the eye of a friend, and may I look at all beings with the eye of a friend (36.18). || इसी अध्याय की एक और याद रखने योग्य पंक्ति: सब प्राणी मुझे मित्र की दृष्टि से देखें, और मैं सबको मित्र की दृष्टि से देखूँ (36.18)। || આ જ અધ્યાયની બીજી યાદ રાખવા જેવી પંક્તિ: સર્વ પ્રાણી મને મિત્રની દૃષ્ટિથી જુએ, અને હું સૌને મિત્રની દૃષ્ટિથી જોઉં (36.18).
+# A hymn to the mind || मन के लिए सूक्त || મન માટે સૂક્ત
+% तन्मे मनः शिवसङ्कल्पमस्तु (34.1)
+: May that mind of mine be filled with good intentions. || मेरा वह मन शुभ संकल्प वाला हो। || મારું એ મન શુભ સંકલ્પવાળું હો.
+= Six verses end with this line. The mind goes far when we are awake and just as far when we sleep; it is a light among lights; like a good charioteer it leads people. May it wish for what is good. || छह मंत्र इसी पंक्ति पर समाप्त होते हैं। जागते में मन दूर जाता है और सोते में भी उतनी ही दूर; वह ज्योतियों की ज्योति है; अच्छे सारथी की तरह मनुष्यों को ले चलता है। वह शुभ चाहे। || છ મંત્ર આ જ પંક્તિ પર પૂરા થાય છે. જાગતાં મન દૂર જાય છે અને ઊંઘમાં પણ એટલું જ દૂર; તે જ્યોતિઓની જ્યોતિ છે; સારા સારથિની જેમ મનુષ્યોને દોરે છે. તે શુભ ઇચ્છે.
+#life
+. Before you begin work, say Shivasankalpa once: may my mind intend good. || कार्य आरंभ करने से पहले एक बार कहें: मेरा मन शुभ संकल्प वाला हो। || કાર્ય શરૂ કરતાં પહેલાં એક વાર કહો: મારું મન શુભ સંકલ્પવાળું હો.
+. Finish something, give it away, and say "this is not mine". || कुछ पूरा करें, उसे दे दें, और कहें "यह मेरा नहीं"। || કંઈક પૂરું કરો, તેને આપી દો, અને કહો "આ મારું નથી".
+. Respect every trade. The Rudram bows to all of them. || हर व्यवसाय का सम्मान करें। रुद्रम् सबको प्रणाम करता है। || દરેક વ્યવસાયનું સન્માન કરો. રુદ્રમ્ સૌને પ્રણામ કરે છે.
+@link sanatan-isha-upanishad
+@src Wikipedia: Yajurveda | https://en.wikipedia.org/wiki/Yajurveda
+@src Wikipedia: Shri Rudram | https://en.wikipedia.org/wiki/Shri_Rudram
+@slug sanatan-samaveda
+@parent sanatan-vedas#samaveda
+@title Samaveda: The Veda That Is Sung
+@desc How verses became melody, why Indian music looks back to the Samaveda, how it is taught, and why Krishna chose it in the Gita.
+@name Samaveda || सामवेद || સામવેદ
+@sub The oldest melodies we can still hear || सबसे पुरानी धुनें जो आज भी सुनी जा सकती हैं || સૌથી જૂની ધૂનો જે આજે પણ સાંભળી શકાય
+@lead Take a verse of the Rigveda. Stretch it, bend it, let one vowel last for a whole breath, put in sounds like ho and hau that mean nothing at all. The words almost disappear, and something else arrives. That is a saman. || ऋग्वेद का एक मंत्र लें। उसे खींचें, मोड़ें, एक स्वर को पूरी साँस तक चलने दें, हो और हाउ जैसी ध्वनियाँ जोड़ें जिनका कोई अर्थ नहीं। शब्द लगभग लुप्त हो जाते हैं, और कुछ और आ जाता है। वही साम है। || ઋગ્વેદનો એક મંત્ર લો. તેને લંબાવો, વાળો, એક સ્વરને આખા શ્વાસ સુધી ચાલવા દો, હો અને હાઉ જેવા ધ્વનિ ઉમેરો જેનો કોઈ અર્થ નથી. શબ્દો લગભગ લુપ્ત થાય છે, અને કંઈક બીજું આવે છે. એ જ સામ છે.
+@fact Size || आकार || કદ :: 1,875 verses with repeats; all but about 75 are from the Rigveda || दोहराव सहित 1,875 मंत्र; लगभग 75 को छोड़ सब ऋग्वेद से || પુનરાવર્તન સાથે 1,875 મંત્ર; લગભગ 75 સિવાય બધા ઋગ્વેદમાંથી
+@fact Versions || शाखाएँ || શાખાઓ :: Kauthuma, Ranayaniya, Jaiminiya || कौथुम, राणायनीय, जैमिनीय || કૌથુમ, રાણાયનીય, જૈમિનીય
+@fact In Gujarat || गुजरात में || ગુજરાતમાં :: The Kauthuma school || कौथुम शाखा || કૌથુમ શાખા
+@fact Upanishads || उपनिषद || ઉપનિષદ :: Chandogya, Kena || छांदोग्य, केन || છાંદોગ્ય, કેન
+# How the book is made || ग्रंथ की रचना || ગ્રંથની રચના
+. Archika: the verses, arranged by deity in the first part and by ritual in the second. || आर्चिक: मंत्र, पहले भाग में देवता के क्रम से और दूसरे में यज्ञ के क्रम से। || આર્ચિક: મંત્ર, પહેલા ભાગમાં દેવતાના ક્રમે અને બીજામાં યજ્ઞના ક્રમે.
+. Gana: the song books, with the melodies marked by numbers over the syllables. Some are for the village, some only for the forest. || गान: गीत-ग्रंथ, जिनमें अक्षरों पर अंकों से धुनें लिखी हैं। कुछ ग्राम के लिए, कुछ केवल अरण्य के लिए। || ગાન: ગીત-ગ્રંથ, જેમાં અક્ષરો પર અંકોથી ધૂન લખેલી છે. કેટલાંક ગ્રામ માટે, કેટલાંક ફક્ત અરણ્ય માટે.
+. Stobha: sounds without meaning that carry the tune. || स्तोभ: अर्थ रहित ध्वनियाँ जो धुन को सँभालती हैं। || સ્તોભ: અર્થ વિનાના ધ્વનિ જે ધૂનને સંભાળે છે.
+% अग्न आ याहि वीतये गृणानो हव्यदातये । नि होता सत्सि बर्हिषि ॥ (1)
+: Come, Agni, praised with song, to the feast and the offering; take your seat as priest upon the sacred grass. || हे अग्नि, गीत से स्तुत होकर भोग और आहुति के लिए आओ; होता बनकर कुश पर विराजो। || હે અગ્નિ, ગીતથી સ્તુત થઈને ભોગ અને આહુતિ માટે આવો; હોતા બનીને કુશ પર બિરાજો.
+= That is the opening verse. It is from the Rigveda (6.16.10), but here it is a song. || यह पहला मंत्र है। यह ऋग्वेद (6.16.10) से है, पर यहाँ गीत है। || આ પહેલો મંત્ર છે. તે ઋગ્વેદ (6.16.10) માંથી છે, પણ અહીં ગીત છે.
+# Root of our music || हमारे संगीत का मूल || આપણા સંગીતનું મૂળ
+= Bharata's Natyashastra says that Brahma took song from the Samaveda to make the art of theatre. Musicians of both the northern and southern traditions look back to it as a beginning. The melodies you hear in a concert today are not the same as Vedic chant, but the idea that a sound itself can be sacred comes from here. || भरत के नाट्यशास्त्र के अनुसार ब्रह्मा ने नाट्य-कला के लिए गीत सामवेद से लिया। उत्तर और दक्षिण दोनों परंपराओं के संगीतज्ञ इसे आरंभ मानते हैं। आज सभा में सुनाई देने वाली धुनें वैदिक गान जैसी नहीं, पर यह विचार कि ध्वनि स्वयं पवित्र हो सकती है, यहीं से आता है। || ભરતના નાટ્યશાસ્ત્ર પ્રમાણે બ્રહ્માએ નાટ્યકળા માટે ગીત સામવેદમાંથી લીધું. ઉત્તર અને દક્ષિણ બંને પરંપરાના સંગીતકારો તેને આરંભ માને છે. આજે સભામાં સંભળાતી ધૂનો વૈદિક ગાન જેવી નથી, પણ એ વિચાર કે ધ્વનિ પોતે પવિત્ર હોઈ શકે, અહીંથી આવે છે.
+# Why Krishna chose it || कृष्ण ने इसे क्यों चुना || કૃષ્ણે તેને કેમ પસંદ કર્યો
+% वेदानां सामवेदोऽस्मि (गीता 10.22)
+: Of the Vedas I am the Samaveda. || वेदों में मैं सामवेद हूँ। || વેદોમાં હું સામવેદ છું.
+= In that chapter Krishna names the best of each kind of thing. He does not say the other Vedas are less. A simple way to understand it: when praise is sung, the heart joins in. || उस अध्याय में कृष्ण हर वर्ग में श्रेष्ठ का नाम लेते हैं। वे यह नहीं कहते कि दूसरे वेद कम हैं। सरल अर्थ यह है: जब स्तुति गाई जाती है, हृदय भी जुड़ जाता है। || એ અધ્યાયમાં કૃષ્ણ દરેક વર્ગમાં શ્રેષ્ઠનું નામ લે છે. તે એમ નથી કહેતા કે બીજા વેદ ઓછા છે. સરળ અર્થ આ છે: જ્યારે સ્તુતિ ગવાય છે, હૃદય પણ જોડાય છે.
+# How it is learnt || इसे कैसे सीखते हैं || તે કેવી રીતે શિખાય છે
+= The pupil sits facing the teacher and repeats. The teacher shows each note on the joints of the fingers, and the hand moves with the voice. Learning the whole takes many years, and only a small number of singers are left. If you ever have the chance to hear them, go. || शिष्य गुरु के सामने बैठकर दोहराता है। गुरु अंगुलियों के पोरों पर हर स्वर दिखाते हैं, और हाथ स्वर के साथ चलता है। पूरा सीखने में कई वर्ष लगते हैं, और अब गायक थोड़े ही बचे हैं। सुनने का अवसर मिले तो अवश्य जाएँ। || શિષ્ય ગુરુ સામે બેસીને દોહરાવે છે. ગુરુ આંગળીઓના વેઢા પર દરેક સ્વર બતાવે છે, અને હાથ સ્વર સાથે ચાલે છે. આખું શીખતાં ઘણાં વર્ષ લાગે છે, અને હવે ગાયકો થોડા જ બચ્યા છે. સાંભળવાની તક મળે તો જરૂર જાઓ.
+#life
+. Sing one prayer instead of only saying it. || एक प्रार्थना केवल बोलें नहीं, गाएँ। || એક પ્રાર્થના ફક્ત બોલો નહીં, ગાઓ.
+. Let children hear live music before they hear it from a screen. || बच्चों को परदे से पहले प्रत्यक्ष संगीत सुनाएँ। || બાળકોને સ્ક્રીન પહેલાં પ્રત્યક્ષ સંગીત સંભળાવો.
+. On a hard day, hum. It slows the breath out. || कठिन दिन में गुनगुनाएँ। इससे साँस धीरे छूटती है। || કઠિન દિવસે ગણગણો. તેનાથી શ્વાસ ધીમે છૂટે છે.
+@link sanatan-chandogya-upanishad
+@src Wikipedia: Samaveda | https://en.wikipedia.org/wiki/Samaveda
+@slug sanatan-atharvaveda
+@parent sanatan-vedas#atharvaveda
+@title Atharvaveda: The Veda of Home, Health and Earth
+@desc Prayers for a sick child, a new house, a happy marriage and the Earth herself: what the fourth Veda holds, in simple words.
+@name Atharvaveda || अथर्ववेद || અથર્વવેદ
+@sub What people prayed for at home || लोग घर में किसके लिए प्रार्थना करते थे || લોકો ઘરમાં શા માટે પ્રાર્થના કરતા હતા
+@lead A child has a fever. A cow is lost. A couple has quarrelled. A new house needs a blessing. The Atharvaveda is the Veda that comes to the door at such times, and then, without warning, asks what holds up the sky. || बच्चे को ज्वर है। गाय खो गई है। पति-पत्नी में झगड़ा हुआ है। नए घर को आशीर्वाद चाहिए। अथर्ववेद वह वेद है जो ऐसे समय द्वार पर आता है, और फिर अचानक पूछता है कि आकाश को किसने थामा है। || બાળકને તાવ છે. ગાય ખોવાઈ છે. પતિ-પત્નીમાં ઝઘડો થયો છે. નવા ઘરને આશીર્વાદ જોઈએ. અથર્વવેદ એ વેદ છે જે આવા સમયે બારણે આવે છે, અને પછી અચાનક પૂછે છે કે આકાશને કોણે થામ્યું છે.
+@fact Size || आकार || કદ :: About 730 hymns and 6,000 mantras in 20 kandas || लगभग 730 सूक्त और 6,000 मंत्र, 20 कांड || લગભગ 730 સૂક્ત અને 6,000 મંત્ર, 20 કાંડ
+@fact Seers || ऋषि || ઋષિ :: Atharvan and Angiras || अथर्वा और अंगिरस || અથર્વા અને અંગિરસ
+@fact Versions || शाखाएँ || શાખાઓ :: Shaunaka and Paippalada || शौनकीय और पैप्पलाद || શૌનકીય અને પૈપ્પલાદ
+@fact Upanishads || उपनिषद || ઉપનિષદ :: Mundaka, Mandukya, Prashna || मुंडक, मांडूक्य, प्रश्न || મુંડક, માંડૂક્ય, પ્રશ્ન
+# For the family || परिवार के लिए || પરિવાર માટે
+% अनुव्रतः पितुः पुत्रो मात्रा भवतु संमनाः । जाया पत्ये मधुमतीं वाचं वदतु शन्तिवाम् ॥ (3.30.2)
+: May the son follow his father's good path and be of one mind with his mother. May wife and husband speak to each other in words sweet as honey, and full of peace. || पुत्र पिता के अच्छे मार्ग पर चले और माता के साथ एक मन हो। पत्नी पति से मधु जैसी मीठी और शांत वाणी बोले। || પુત્ર પિતાના સારા માર્ગે ચાલે અને માતા સાથે એક મન થાય. પત્ની પતિ સાથે મધ જેવી મીઠી અને શાંત વાણી બોલે.
+= The hymn goes on: let brother not hate brother, nor sister hate sister. Eat together, drink together, like spokes around a hub. || सूक्त आगे कहता है: भाई भाई से द्वेष न करे, न बहन बहन से। साथ खाओ, साथ पियो, जैसे नाभि के चारों ओर अरे। || સૂક્ત આગળ કહે છે: ભાઈ ભાઈનો દ્વેષ ન કરે, ન બહેન બહેનનો. સાથે ખાઓ, સાથે પીઓ, જેમ નાભિની આસપાસ આરા.
+# For health || स्वास्थ्य के लिए || સ્વાસ્થ્ય માટે
+= Many hymns ask fever, cough and wounds to leave, and speak kindly to healing plants. Tradition counts Ayurveda as a branch of this Veda. They show how people of that time joined care, plants and prayer. They are not a treatment for illness today; for that, please see a doctor, and pray as well if you wish. || अनेक सूक्त ज्वर, खाँसी और घावों से जाने को कहते हैं और औषधियों से स्नेह से बोलते हैं। परंपरा आयुर्वेद को इसी वेद से जोड़ती है। इनसे पता चलता है कि उस समय लोग सेवा, वनस्पति और प्रार्थना को कैसे जोड़ते थे। ये आज के रोग का उपचार नहीं हैं; उसके लिए डॉक्टर से मिलें, और चाहें तो प्रार्थना भी करें। || ઘણાં સૂક્ત તાવ, ઉધરસ અને ઘાને જવા કહે છે અને ઔષધિઓ સાથે પ્રેમથી બોલે છે. પરંપરા આયુર્વેદને આ જ વેદ સાથે જોડે છે. તેનાથી ખબર પડે છે કે એ સમયે લોકો સેવા, વનસ્પતિ અને પ્રાર્થનાને કેવી રીતે જોડતા. આ આજના રોગનો ઉપચાર નથી; તે માટે ડૉક્ટરને મળો, અને ઇચ્છો તો પ્રાર્થના પણ કરો.
+% जीवेम शरदः शतम् । पश्येम शरदः शतम् ॥ (19.67)
+: May we live a hundred autumns. May we see a hundred autumns. || हम सौ शरद जिएँ। हम सौ शरद देखें। || અમે સો શરદ જીવીએ. અમે સો શરદ જોઈએ.
+# To the Earth (12.1) || पृथ्वी के लिए (12.1) || પૃથ્વી માટે (12.1)
+% माता भूमिः पुत्रो अहं पृथिव्याः (12.1.12)
+: The Earth is my mother, and I am a child of the Earth. || भूमि मेरी माता है, और मैं पृथ्वी की संतान हूँ। || ભૂમિ મારી માતા છે, અને હું પૃથ્વીનું સંતાન છું.
+= The Prithvi Sukta has 63 verses. It loves her hills and snow, her smell after rain, her patience. It knows that people of many languages and many customs live on her, as if in one house (12.1.45). And it makes a promise that every farmer and builder could sign: what I dig from you, O Earth, may that grow back quickly; may I not wound your vital places or your heart (12.1.35). || पृथ्वी सूक्त में 63 मंत्र हैं। वह उसके पर्वतों और हिम से, वर्षा के बाद की गंध से, उसके धैर्य से प्रेम करता है। वह जानता है कि अनेक भाषाओं और अनेक रीतियों के लोग उस पर ऐसे रहते हैं जैसे एक घर में (12.1.45)। और एक वचन देता है: हे पृथ्वी, जो तुझसे खोदूँ वह शीघ्र फिर भर जाए; मैं तेरे मर्म और हृदय को चोट न पहुँचाऊँ (12.1.35)। || પૃથ્વી સૂક્તમાં 63 મંત્ર છે. તે તેના પર્વતો અને હિમને, વરસાદ પછીની સુગંધને, તેની ધીરજને પ્રેમ કરે છે. તે જાણે છે કે અનેક ભાષા અને અનેક રીતરિવાજના લોકો તેના પર એમ રહે છે જેમ એક ઘરમાં (12.1.45). અને એક વચન આપે છે: હે પૃથ્વી, જે તારામાંથી ખોદું તે જલદી ફરી ભરાઈ જાય; હું તારા મર્મ અને હૃદયને ઈજા ન પહોંચાડું (12.1.35).
+# The large questions || बड़े प्रश्न || મોટા પ્રશ્નો
+. Skambha (10.7): what is the pillar on which everything rests? || स्कंभ (10.7): वह स्तंभ क्या है जिस पर सब टिका है? || સ્કંભ (10.7): એ સ્તંભ કયો છે જેના પર બધું ટકે છે?
+. Kala (19.53): Time is a horse with seven reins and a thousand eyes, and only the wise can ride it. || काल (19.53): काल सात लगामों और सहस्र नेत्रों वाला अश्व है, जिस पर केवल ज्ञानी सवार होते हैं। || કાળ (19.53): કાળ સાત લગામ અને સહસ્ર નેત્રોવાળો અશ્વ છે, જેના પર ફક્ત જ્ઞાની સવાર થાય છે.
+. Prana (11.4): salutation to Breath, in whose power all this is. || प्राण (11.4): उस प्राण को नमस्कार जिसके वश में यह सब है। || પ્રાણ (11.4): એ પ્રાણને નમસ્કાર જેના વશમાં આ બધું છે.
+#wrong
+? Is it a book of black magic? || क्या यह जादू-टोने का ग्रंथ है? || શું આ જાદુ-ટોણાનો ગ્રંથ છે?
+! It does contain charms against enemies and evil, as folk religion everywhere does. But most of it is about life, health, peace and philosophy. Anyone who sells fear in its name is not serving it. || इसमें शत्रु और अनिष्ट के विरुद्ध कुछ मंत्र हैं, जैसे हर देश के लोकधर्म में। पर अधिकतर जीवन, स्वास्थ्य, शांति और दर्शन पर है। इसके नाम पर भय बेचने वाला इसकी सेवा नहीं करता। || તેમાં શત્રુ અને અનિષ્ટ વિરુદ્ધ કેટલાક મંત્ર છે, જેમ દરેક દેશના લોકધર્મમાં. પણ મોટા ભાગનું જીવન, સ્વાસ્થ્ય, શાંતિ અને દર્શન પર છે. તેના નામે ભય વેચનાર તેની સેવા કરતો નથી.
+#life
+. Say good morning to the ground before your feet touch it. || पैर रखने से पहले भूमि को प्रणाम करें। || પગ મૂકતાં પહેલાં ભૂમિને પ્રણામ કરો.
+. Eat one meal a day together as a family. || दिन में एक भोजन परिवार के साथ करें। || દિવસમાં એક ભોજન પરિવાર સાથે કરો.
+. Replant what you cut. || जो काटें उसके बदले लगाएँ। || જે કાપો તેના બદલે વાવો.
+@src Wikipedia: Atharvaveda | https://en.wikipedia.org/wiki/Atharvaveda
+@src Wikipedia: Prithvi Sukta | https://en.wikipedia.org/wiki/Prithvi_Sukta

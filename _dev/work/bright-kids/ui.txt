@@ -1,0 +1,446 @@
+# Page wording: English ¦ Gujarati ¦ Hindi. {} stands for a number or a name.
+Home ¦ હોમ ¦ होम
+Choose an age ¦ ઉંમર પસંદ કરો ¦ उम्र चुनें
+On this page ¦ આ પેજ પર ¦ इस पेज पर
+Other ages ¦ બીજી ઉંમર ¦ दूसरी उम्र
+Other years ¦ બીજાં વર્ષ ¦ दूसरे साल
+{} to {} years ¦ {} થી {} વર્ષ ¦ {} से {} साल
+{} to {} ¦ {} થી {} ¦ {} से {}
+years ¦ વર્ષ ¦ साल
+Games ¦ રમતો ¦ खेल
+all ages ¦ બધાં માટે ¦ सबके लिए
+Year plan ¦ વર્ષનો પ્લાન ¦ साल का प्लान
+daily ¦ રોજ ¦ रोज़
+Bright Kids Corner, puzzles for {} years · sadbhaavclinic.com ¦ Bright Kids Corner, {} વર્ષ માટે કોયડા · sadbhaavclinic.com ¦ Bright Kids Corner, {} साल के लिए पहेलियाँ · sadbhaavclinic.com
+Go to the puzzles ¦ કોયડા જુઓ ¦ पहेलियाँ देखें
+Play the games ¦ રમતો રમો ¦ खेल खेलें
+Play ideas ¦ રમતના વિચારો ¦ खेल के विचार
+How they think ¦ કેવી રીતે વિચારે છે ¦ कैसे सोचते हैं
+What to teach ¦ શું શીખવવું ¦ क्या सिखाएँ
+Puzzles ¦ કોયડા ¦ पहेलियाँ
+Questions to ask ¦ પૂછવાના સવાલ ¦ पूछने के सवाल
+Experiments ¦ પ્રયોગો ¦ प्रयोग
+Quiz ¦ ક્વિઝ ¦ क्विज़
+A week to try ¦ એક અઠવાડિયાનો પ્લાન ¦ एक हफ़्ते का प्लान
+Eyes and safety ¦ આંખ અને સલામતી ¦ आँखें और सुरक्षा
+A daily plan for this age ¦ આ ઉંમર માટે રોજનો પ્લાન ¦ इस उम्र के लिए रोज़ का प्लान
+Five questions to ask, one thing to teach and old questions brought back for revision, month by month. ¦ પૂછવાના પાંચ સવાલ, શીખવવાની એક વાત, અને પુનરાવર્તન માટે પાછા આવતા જૂના સવાલ. દર મહિને નવું. ¦ पूछने के पाँच सवाल, सिखाने की एक बात, और दोहराने के लिए लौटते पुराने सवाल। हर महीने नया।
+Plan for age {} ¦ {} વર્ષનો પ્લાન ¦ {} साल का प्लान
+Plan for 0 to 3 years ¦ 0 થી 3 વર્ષનો પ્લાન ¦ 0 से 3 साल का प्लान
+How children think at this age ¦ આ ઉંમરે બાળકો કેવી રીતે વિચારે છે ¦ इस उम्र में बच्चे कैसे सोचते हैं
+What you can teach at home ¦ ઘરે તમે શું શીખવી શકો ¦ घर पर आप क्या सिखा सकते हैं
+Give the puzzle, then wait. Open the hint before the answer. The last line in each answer keeps the talk going. ¦ કોયડો પૂછો, પછી રાહ જુઓ. જવાબ પહેલાં ઇશારો ખોલો. દરેક જવાબની છેલ્લી લીટી વાત આગળ વધારે છે. ¦ पहेली पूछें, फिर रुकें। जवाब से पहले इशारा खोलें। हर जवाब की आख़िरी लाइन बात को आगे बढ़ाती है।
+{} puzzles ¦ {} કોયડા ¦ {} पहेलियाँ
+Print without answers ¦ જવાબ વિના છાપો ¦ बिना जवाब के छापें
+Print with answers ¦ જવાબ સાથે છાપો ¦ जवाब के साथ छापें
+, easy ¦ , સહેલો ¦ , आसान
+, medium ¦ , મધ્યમ ¦ , मध्यम
+, hard ¦ , અઘરો ¦ , कठिन
+Hint ¦ ઇશારો ¦ इशारा
+Answer ¦ જવાબ ¦ जवाब
+Ask next: ¦ હવે પૂછો: ¦ अब पूछें:
+Questions for the dinner table or the car ¦ જમતાં જમતાં કે ગાડીમાં પૂછવાના સવાલ ¦ खाना खाते या गाड़ी में पूछने के सवाल
+These have no single right answer. Listen first, then say what you think. ¦ આનો એક જ સાચો જવાબ નથી. પહેલાં સાંભળો, પછી તમને શું લાગે છે તે કહો. ¦ इनका कोई एक सही जवाब नहीं है। पहले सुनें, फिर अपनी बात कहें।
+Science experiments at home ¦ ઘરે વિજ્ઞાનના પ્રયોગો ¦ घर पर विज्ञान के प्रयोग
+Experiments and play ¦ પ્રયોગો અને રમત ¦ प्रयोग और खेल
+Things to test and build ¦ ચકાસવા અને બનાવવા જેવું ¦ परखने और बनाने की चीज़ें
+Always ask for a guess before you start. Being wrong is the interesting part. ¦ શરૂ કરતાં પહેલાં હંમેશાં અનુમાન પૂછો. ખોટું પડે એ જ મજાનો ભાગ છે. ¦ शुरू करने से पहले हमेशा अंदाज़ा पूछें। ग़लत निकलना ही मज़ेदार हिस्सा है।
+You need: ¦ શું જોઈએ: ¦ क्या चाहिए:
+Do this: ¦ આમ કરો: ¦ ऐसे करें:
+Why it works: ¦ આવું કેમ થાય છે: ¦ ऐसा क्यों होता है:
+Safety: ¦ સલામતી: ¦ सुरक्षा:
+Start the quiz again ¦ ક્વિઝ ફરી શરૂ કરો ¦ क्विज़ फिर से शुरू करें
+Games to play here ¦ અહીં રમવાની રમતો ¦ यहाँ खेलने के खेल
+They run on this page with no sign-in and no adverts. ¦ આ જ પેજ પર રમાય છે. લૉગિન નથી, જાહેરાત નથી. ¦ ये इसी पेज पर चलते हैं। न लॉगिन, न विज्ञापन।
+See all {} games ¦ બધી {} રમતો જુઓ ¦ सभी {} खेल देखें
+Ages {} to {} ¦ {} થી {} વર્ષ ¦ {} से {} साल
+Ages {} and up ¦ {} વર્ષથી ઉપર ¦ {} साल से ऊपर
+This game needs JavaScript switched on in your browser. ¦ આ રમત માટે બ્રાઉઝરમાં JavaScript ચાલુ હોવું જોઈએ. ¦ इस खेल के लिए ब्राउज़र में JavaScript चालू होना चाहिए।
+Cross the river ¦ નદી પાર કરો ¦ नदी पार करें
+A man, a lion, a goat and a box of vegetables. The boat takes the man and one more. ¦ એક માણસ, સિંહ, બકરી અને શાકનું ખોખું. હોડીમાં માણસ અને બીજું એક જ આવે. ¦ एक आदमी, शेर, बकरी और सब्ज़ी का डिब्बा। नाव में आदमी के साथ सिर्फ़ एक और आ सकता है।
+Cut the stick ¦ લાકડી કાપો ¦ लकड़ी काटें
+How many cuts for 100 parts? Guess first, then watch. ¦ 100 ટુકડા માટે કેટલા કાપ? પહેલાં અનુમાન કરો, પછી જુઓ. ¦ 100 टुकड़ों के लिए कितने कट? पहले अंदाज़ा लगाएँ, फिर देखें।
+Quick dots ¦ ઝટપટ ટપકાં ¦ झटपट बिंदु
+See the dots for two seconds and say how many, without counting one by one. ¦ બે સેકન્ડ ટપકાં જુઓ અને એક એક ગણ્યા વિના કહો કે કેટલાં છે. ¦ दो सेकंड बिंदु देखें और एक-एक गिने बिना बताएँ कि कितने हैं।
+What comes next? ¦ હવે શું આવે? ¦ अब क्या आएगा?
+Shape patterns for little ones, number patterns for older ones. ¦ નાનાં માટે આકારની ભાત, મોટાં માટે સંખ્યાની. ¦ छोटों के लिए आकारों का पैटर्न, बड़ों के लिए संख्याओं का।
+Find the pairs ¦ જોડ શોધો ¦ जोड़ी ढूँढें
+Turn two cards and remember where they were. ¦ બે પત્તાં ખોલો અને ક્યાં હતાં તે યાદ રાખો. ¦ दो पत्ते पलटें और याद रखें कि वे कहाँ थे।
+Mini sudoku ¦ નાનું સુડોકુ ¦ छोटा सुडोकू
+A 4 by 4 grid with the numbers 1 to 4. Each puzzle has one answer. ¦ 1 થી 4 ની સંખ્યા અને 4 બાય 4 નાં ખાનાં. દરેક કોયડાનો એક જ જવાબ. ¦ 1 से 4 की संख्याएँ और 4 बाय 4 के खाने। हर पहेली का एक ही जवाब।
+Sixty-second tables ¦ સાઠ સેકન્ડમાં ઘડિયા ¦ साठ सेकंड में पहाड़े
+Practise one table or a mix. Compete only with yourself. ¦ એક ઘડિયો કે બધા ભેગા. હરીફાઈ ફક્ત પોતાની સાથે. ¦ एक पहाड़ा या सब मिलाकर। मुक़ाबला सिर्फ़ अपने आप से।
+Magic square ¦ જાદુઈ ચોરસ ¦ जादुई वर्ग
+Place 1 to 9 so that every line adds to 15. ¦ 1 થી 9 એવી રીતે મૂકો કે દરેક લીટીનો સરવાળો 15 થાય. ¦ 1 से 9 ऐसे रखें कि हर लाइन का जोड़ 15 हो।
+Two jugs ¦ બે જગ ¦ दो जग
+Measure 4 litres with a 3 litre and a 5 litre jug. ¦ 3 લિટર અને 5 લિટરના જગથી 4 લિટર માપો. ¦ 3 लीटर और 5 लीटर के जग से 4 लीटर नापें।
+Tower of Hanoi ¦ હનોઈનો મિનારો ¦ हनोई की मीनार
+Move the tower, one disc at a time, never big on small. ¦ એક વખતે એક ચકતી ખસેડો. નાની ઉપર મોટી ક્યારેય નહીં. ¦ एक बार में एक चकती हटाएँ। छोटी के ऊपर बड़ी कभी नहीं।
+I will guess your number ¦ તમારી સંખ્યા હું શોધીશ ¦ मैं आपकी संख्या बता दूँगा
+Think of a number from 1 to 100. Seven questions are enough. Why? ¦ 1 થી 100 માંથી એક સંખ્યા ધારો. સાત સવાલ પૂરતા છે. કેમ? ¦ 1 से 100 में से एक संख्या सोचें। सात सवाल काफ़ी हैं। क्यों?
+Twenty-one sticks ¦ એકવીસ સળી ¦ इक्कीस तीलियाँ
+Take 1, 2 or 3. Take the last one to win. There is a secret plan. ¦ 1, 2 કે 3 સળી લો. છેલ્લી લે તે જીતે. એક ગુપ્ત યુક્તિ છે. ¦ 1, 2 या 3 तीलियाँ लें। आख़िरी लेने वाला जीतता है। एक गुप्त तरकीब है।
+The heavy coin ¦ ભારે સિક્કો ¦ भारी सिक्का
+Nine coins, one heavier, only two weighings. ¦ નવ સિક્કા, એક ભારે, ફક્ત બે વાર તોળવાનું. ¦ नौ सिक्के, एक भारी, सिर्फ़ दो बार तौलना है।
+Quarrelling queens ¦ ઝઘડતી રાણીઓ ¦ झगड़ती रानियाँ
+Place queens so that none can attack another. ¦ રાણીઓ એવી રીતે મૂકો કે કોઈ બીજીને મારી ન શકે. ¦ रानियाँ ऐसे रखें कि कोई दूसरी को मार न सके।
+Three doors ¦ ત્રણ બારણાં ¦ तीन दरवाज़े
+Stay or swap? Play a few rounds, then let the computer play 1,000. ¦ એ જ રાખવું કે બદલવું? થોડી વાર રમો, પછી કમ્પ્યુટરને 1,000 વાર રમવા દો. ¦ वही रखें या बदलें? कुछ बार खेलें, फिर कंप्यूटर को 1,000 बार खेलने दें।
+Same birthday ¦ એક જ જન્મદિવસ ¦ एक ही जन्मदिन
+How many people until two probably share a birthday? ¦ કેટલા માણસ હોય તો બેનો જન્મદિવસ એક હોવાની શક્યતા વધી જાય? ¦ कितने लोग हों तो दो का जन्मदिन एक होने की संभावना ज़्यादा हो जाए?
+Ten to fifteen minutes a day is plenty. Skip a day without guilt. ¦ રોજ દસથી પંદર મિનિટ પૂરતી છે. એક દિવસ રહી જાય તો મન પર ન લેશો. ¦ रोज़ दस से पंद्रह मिनट काफ़ी हैं। एक दिन छूट जाए तो मन पर न लें।
+What does not help ¦ શું કામ નથી આવતું ¦ क्या काम नहीं आता
+Keep it safe. ¦ સલામતી. ¦ सुरक्षा।
+From the eye clinic. ¦ આંખની ક્લિનિક તરફથી. ¦ आँखों की क्लिनिक की ओर से।
+Younger: {} years ¦ નાનાં: {} વર્ષ ¦ छोटे: {} साल
+Older: {} years ¦ મોટાં: {} વર્ષ ¦ बड़े: {} साल
+Puzzles, activities and quiz ¦ કોયડા, પ્રવૃત્તિઓ અને ક્વિઝ ¦ पहेलियाँ, गतिविधियाँ और क्विज़
+Bright Kids Corner: Puzzles, Maths and Science by Age, 0 to 20 ¦ Bright Kids Corner: બાળકો માટે કોયડા, ગણિત અને વિજ્ઞાન ગુજરાતીમાં ¦ Bright Kids Corner: बच्चों के लिए पहेलियाँ, गणित और विज्ञान हिंदी में
+Free puzzles, science experiments, quizzes and games for parents and children, sorted by age from birth to 20. River crossing, stick cutting and more, with answers. ¦ માતા-પિતા અને બાળકો માટે ઉંમર પ્રમાણે મફત કોયડા, વિજ્ઞાનના પ્રયોગો, ક્વિઝ અને રમતો. નદી પાર કરવી, લાકડી કાપવી અને બીજું ઘણું, જવાબ સાથે. ¦ माता-पिता और बच्चों के लिए उम्र के हिसाब से मुफ़्त पहेलियाँ, विज्ञान के प्रयोग, क्विज़ और खेल। नदी पार करना, लकड़ी काटना और बहुत कुछ, जवाब के साथ।
+Puzzles, maths and science for parents and children, from 0 to 20 years ¦ માતા-પિતા અને બાળકો માટે કોયડા, ગણિત અને વિજ્ઞાન ¦ माता-पिता और बच्चों के लिए पहेलियाँ, गणित और विज्ञान
+Give me a puzzle ¦ એક કોયડો આપો ¦ एक पहेली दें
+Here is a question to try tonight: you want to cut one stick into 100 parts. How many times must you cut it? Most people say 100. It is not 100, and working out why is worth more than ten pages of sums. This corner is full of questions like that, sorted by age. ¦ આજે રાત્રે આ સવાલ પૂછી જુઓ: એક લાકડીના 100 ટુકડા કરવા છે. કેટલી વાર કાપવી પડે? મોટા ભાગના લોકો 100 કહે છે. જવાબ 100 નથી, અને કેમ નથી તે શોધવું દાખલાનાં દસ પાનાં કરતાં વધારે કીમતી છે. અહીં ઉંમર પ્રમાણે આવા ઘણા સવાલ છે. ¦ आज रात यह सवाल पूछकर देखें: एक लकड़ी के 100 टुकड़े करने हैं। कितनी बार काटना पड़ेगा? ज़्यादातर लोग 100 कहते हैं। जवाब 100 नहीं है, और क्यों नहीं है यह सोचना दस पन्नों के सवालों से ज़्यादा क़ीमती है। यहाँ उम्र के हिसाब से ऐसे बहुत सारे सवाल हैं।
+It is free for every parent, anywhere. There is no sign-in, and any ticks or scores stay on your own device. You will find {} puzzles with hints and answers, {} quiz questions, {} things to try at home and {} games. ¦ દરેક માતા-પિતા માટે મફત. લૉગિન નથી, અને ટિક કે સ્કોર તમારા જ ફોનમાં રહે છે. અહીં ઇશારા અને જવાબ સાથે {} કોયડા, ક્વિઝના {} સવાલ, ઘરે કરવા જેવા {} પ્રયોગો અને {} રમતો છે. ¦ हर माता-पिता के लिए मुफ़्त। लॉगिन नहीं है, और टिक या स्कोर आपके अपने फ़ोन में ही रहते हैं। यहाँ इशारे और जवाब के साथ {} पहेलियाँ, क्विज़ के {} सवाल, घर पर करने के {} प्रयोग और {} खेल हैं।
+Choose your child's age ¦ બાળકની ઉંમર પસંદ કરો ¦ बच्चे की उम्र चुनें
+Ages are a guide. If a page feels too easy or too hard, move one step up or down. ¦ ઉંમર ફક્ત અંદાજ છે. પેજ બહુ સહેલું કે અઘરું લાગે તો એક પગથિયું ઉપર કે નીચે જાઓ. ¦ उम्र सिर्फ़ अंदाज़ा है। पेज बहुत आसान या कठिन लगे तो एक क़दम ऊपर या नीचे जाएँ।
+All games ¦ બધી રમતો ¦ सभी खेल
+Sixteen to play ¦ સોળ રમતો ¦ सोलह खेल
+River crossing, tower of Hanoi, heavy coin, mini sudoku and more ¦ નદી પાર, હનોઈનો મિનારો, ભારે સિક્કો, નાનું સુડોકુ અને બીજી ¦ नदी पार, हनोई की मीनार, भारी सिक्का, छोटा सुडोकू और दूसरे
+Want a plan for the whole year? ¦ આખા વર્ષનો પ્લાન જોઈએ છે? ¦ पूरे साल का प्लान चाहिए?
+The year-by-year learning plan has a page for birth to 3 and one for each age from 3 to 19. It covers maths, logic, science, words, feelings and skills for the age of AI. Add your child, and it gives you a few questions a day and brings the old ones back for revision. ¦ વર્ષ પ્રમાણેના પ્લાનમાં દરેક ઉંમરનું અલગ પેજ છે: ગણિત, તર્ક, વિજ્ઞાન, શબ્દો, લાગણી અને AI ના જમાનાની આવડત. તમારું બાળક ઉમેરો, એટલે રોજ થોડા સવાલ મળશે અને જૂના સવાલ પુનરાવર્તન માટે પાછા આવશે. ¦ साल के हिसाब से बने प्लान में हर उम्र का अलग पेज है: गणित, तर्क, विज्ञान, शब्द, भावनाएँ और AI के ज़माने के हुनर। अपना बच्चा जोड़ें, तो रोज़ थोड़े सवाल मिलेंगे और पुराने सवाल दोहराने के लिए लौटेंगे।
+Open the learning plan ¦ પ્લાન ખોલો ¦ प्लान खोलें
+A puzzle for right now ¦ અત્યારે જ એક કોયડો ¦ अभी के लिए एक पहेली
+Pick an age and read it aloud. Good for the car, the dinner table or a waiting room. ¦ ઉંમર પસંદ કરો અને મોટેથી વાંચો. ગાડીમાં, જમતાં કે રાહ જોતાં કામ આવે. ¦ उम्र चुनें और ज़ोर से पढ़ें। गाड़ी में, खाने की मेज़ पर या इंतज़ार करते समय काम आएगी।
+Choose an age above to see its puzzles. ¦ કોયડા જોવા ઉપરથી ઉંમર પસંદ કરો. ¦ पहेलियाँ देखने के लिए ऊपर से उम्र चुनें।
+Two favourites to start with ¦ શરૂઆત માટે બે મજાની રમતો ¦ शुरुआत के लिए दो मज़ेदार खेल
+How to ask, so that they enjoy it ¦ મજા આવે તેવી રીતે કેવી રીતે પૂછવું ¦ ऐसे पूछें कि बच्चे को मज़ा आए
+Wait ¦ રાહ જુઓ ¦ रुकें
+Count silently to ten before you help. Most good ideas arrive after the first silence. ¦ મદદ કરતાં પહેલાં મનમાં દસ સુધી ગણો. મોટા ભાગના સારા વિચાર થોડી શાંતિ પછી આવે છે. ¦ मदद करने से पहले मन में दस तक गिनें। ज़्यादातर अच्छे विचार थोड़ी चुप्पी के बाद आते हैं।
+Make it smaller ¦ નાનો દાખલો લો ¦ छोटा करके देखें
+Stuck on 100? Try 2, then 3, then 4. Look for the pattern. This one habit solves a surprising number of problems. ¦ 100 માં અટક્યા? પહેલાં 2, પછી 3, પછી 4 કરી જુઓ. ભાત શોધો. આ એક ટેવ ઘણા બધા સવાલ ઉકેલી આપે છે. ¦ 100 पर अटक गए? पहले 2, फिर 3, फिर 4 करके देखें। पैटर्न ढूँढें। यह एक आदत बहुत सारे सवाल हल कर देती है।
+Ask how, not only what ¦ ફક્ત શું નહીં, કેવી રીતે તે પણ પૂછો ¦ सिर्फ़ क्या नहीं, कैसे भी पूछें
+"How did you get that?" is useful when the answer is right and when it is wrong. ¦ "આ જવાબ કેવી રીતે મળ્યો?" જવાબ સાચો હોય ત્યારે પણ પૂછો અને ખોટો હોય ત્યારે પણ. ¦ "यह जवाब कैसे मिला?" जवाब सही हो तब भी पूछें और ग़लत हो तब भी।
+Praise the method ¦ રીતનાં વખાણ કરો ¦ तरीक़े की तारीफ़ करें
+"You drew a picture, that helped" teaches more than "You are so clever". Children who are praised only for being clever may avoid hard things later. ¦ "તેં ચિત્ર દોર્યું, તે કામ આવ્યું" એ વાક્ય "તું કેટલું હોશિયાર છે" કરતાં વધારે શીખવે છે. ફક્ત હોશિયારીનાં વખાણ સાંભળતાં બાળકો પછીથી અઘરાં કામથી દૂર ભાગી શકે છે. ¦ "तुमने चित्र बनाया, वह काम आया" यह वाक्य "तुम कितने होशियार हो" से ज़्यादा सिखाता है। सिर्फ़ होशियारी की तारीफ़ सुनने वाले बच्चे आगे चलकर कठिन कामों से बच सकते हैं।
+Stay curious yourself ¦ તમે પણ જિજ્ઞાસુ રહો ¦ ख़ुद भी जिज्ञासु रहें
+"I don't know, let us find out" shows that not knowing is where learning starts. ¦ "મને ખબર નથી, ચાલ શોધીએ" એ બતાવે છે કે શીખવાની શરૂઆત ન આવડવાથી જ થાય છે. ¦ "मुझे नहीं पता, चलो ढूँढते हैं" यह दिखाता है कि सीखना न जानने से ही शुरू होता है।
+Stop while it is fun ¦ મજા હોય ત્યાં અટકો ¦ मज़ा रहते हुए रुक जाएँ
+Ten happy minutes a day beat one tense hour on Sunday. ¦ રવિવારના તણાવભર્યા એક કલાક કરતાં રોજની આનંદની દસ મિનિટ સારી. ¦ रविवार के एक तनाव भरे घंटे से रोज़ के दस ख़ुशी भरे मिनट अच्छे।
+An honest word. ¦ એક સાચી વાત. ¦ एक सच्ची बात।
+No puzzle can promise a higher IQ or better marks. What puzzles do give is practice in thinking slowly, checking, and staying with a hard question, along with time spent together. Sleep, play, reading aloud and time outdoors matter just as much. ¦ કોઈ કોયડો વધારે IQ કે વધારે માર્ક્સની ખાતરી ન આપી શકે. કોયડા ધીરજથી વિચારવાની, ચકાસવાની અને અઘરા સવાલ સાથે ટકી રહેવાની ટેવ પાડે છે, અને સાથે વિતાવેલો સમય આપે છે. ઊંઘ, રમત, મોટેથી વાંચવું અને બહાર રમવું એટલું જ મહત્ત્વનું છે. ¦ कोई पहेली ज़्यादा IQ या ज़्यादा अंकों का वादा नहीं कर सकती। पहेलियाँ धीरज से सोचने, जाँचने और कठिन सवाल के साथ टिके रहने की आदत डालती हैं, और साथ बिताया समय देती हैं। नींद, खेल, ज़ोर से पढ़कर सुनाना और बाहर खेलना भी उतना ही ज़रूरी है।
+A child who avoids reading, holds books close or loses interest at school may simply not see well. ¦ જે બાળક વાંચવાનું ટાળે, ચોપડી બહુ નજીક રાખે કે શાળામાં રસ ગુમાવે, તેને કદાચ બરાબર દેખાતું ન હોય. ¦ जो बच्चा पढ़ने से बचता है, किताब बहुत पास रखता है या स्कूल में रुचि खो देता है, हो सकता है उसे ठीक से दिखता न हो।
+When should my child have an eye test? ¦ બાળકની આંખની તપાસ ક્યારે કરાવવી? (અંગ્રેજીમાં) ¦ बच्चे की आँखों की जाँच कब कराएँ? (अंग्रेज़ी में)
+For screens: the World Health Organization does not recommend screen time for babies and one-year-olds, and says no more than one hour a day from 2 to 4 years. More time outdoors in daylight may lower the chance of short-sightedness. ¦ સ્ક્રીન માટે: વિશ્વ આરોગ્ય સંસ્થા (WHO) સાવ નાનાં અને એક વર્ષનાં બાળકો માટે સ્ક્રીનની સલાહ આપતી નથી, અને 2 થી 4 વર્ષે દિવસમાં એક કલાકથી વધારે નહીં એમ કહે છે. દિવસના અજવાળામાં બહાર વધારે સમય માઇનસ નંબરની શક્યતા ઘટાડી શકે છે. ¦ स्क्रीन के लिए: विश्व स्वास्थ्य संगठन (WHO) शिशुओं और एक साल के बच्चों के लिए स्क्रीन की सलाह नहीं देता, और 2 से 4 साल में दिन में एक घंटे से ज़्यादा नहीं कहता है। दिन की रोशनी में बाहर ज़्यादा समय माइनस नंबर की संभावना घटा सकता है।
+Read about myopia ¦ માયોપિયા વિશે વાંચો (અંગ્રેજીમાં) ¦ मायोपिया के बारे में पढ़ें (अंग्रेज़ी में)
+Questions parents ask ¦ માતા-પિતાના સવાલ ¦ माता-पिता के सवाल
+My child is behind the age on the tab. Should I worry? ¦ મારું બાળક તેની ઉંમરના પેજથી પાછળ છે. ચિંતા કરવી? ¦ मेरा बच्चा अपनी उम्र के पेज से पीछे है। क्या चिंता करूँ?
+Start with the page they enjoy, whatever the number says. If school work, speech, hearing, attention or eyesight worries you, talk to the teacher and to your child's doctor. ¦ ઉંમર ગમે તે લખી હોય, જે પેજમાં મજા આવે ત્યાંથી શરૂ કરો. ભણવું, બોલવું, સાંભળવું, ધ્યાન કે નજર વિશે ચિંતા હોય તો શિક્ષક અને બાળકના ડૉક્ટર સાથે વાત કરો. ¦ उम्र जो भी लिखी हो, जिस पेज में मज़ा आए वहीं से शुरू करें। पढ़ाई, बोलने, सुनने, ध्यान या नज़र को लेकर चिंता हो तो शिक्षक और बच्चे के डॉक्टर से बात करें।
+I was never good at maths. Can I still do this? ¦ મને ગણિત નહોતું આવડતું. તો પણ હું આ કરાવી શકું? ¦ मुझे गणित नहीं आता था। क्या फिर भी मैं यह करा सकता/सकती हूँ?
+Yes. Every puzzle has a hint and an answer with the reason. Solving it together, and being stuck together, works very well. ¦ હા. દરેક કોયડામાં ઇશારો અને કારણ સાથે જવાબ છે. સાથે ઉકેલવું, અને સાથે અટકવું, ખૂબ કામ આવે છે. ¦ हाँ। हर पहेली में इशारा और कारण के साथ जवाब है। साथ मिलकर हल करना, और साथ अटकना, बहुत काम आता है।
+Should I use the games or paper? ¦ રમતો વાપરવી કે કાગળ? ¦ खेल इस्तेमाल करें या काग़ज़?
+Real objects first for young children: toys for the river puzzle, a strip of paper for the stick. The games are there to check ideas and for older children. Every age page can also be printed, with or without the answers. ¦ નાનાં બાળકો માટે પહેલાં સાચી વસ્તુઓ: નદીના કોયડા માટે રમકડાં, લાકડી માટે કાગળની પટ્ટી. રમતો વિચાર ચકાસવા અને મોટાં બાળકો માટે છે. ઉંમરનું દરેક પેજ જવાબ સાથે કે જવાબ વિના છાપી શકાય છે. ¦ छोटे बच्चों के लिए पहले असली चीज़ें: नदी की पहेली के लिए खिलौने, लकड़ी के लिए काग़ज़ की पट्टी। खेल विचार जाँचने और बड़े बच्चों के लिए हैं। उम्र का हर पेज जवाब के साथ या बिना जवाब छापा जा सकता है।
+My two children are different ages. ¦ મારાં બે બાળકોની ઉંમર જુદી છે. ¦ मेरे दो बच्चों की उम्र अलग है।
+Give the older one the puzzle and ask them to explain it to the younger one. Both learn. ¦ મોટાને કોયડો આપો અને નાનાને સમજાવવા કહો. બંને શીખશે. ¦ बड़े को पहेली दें और छोटे को समझाने को कहें। दोनों सीखेंगे।
+Where the advice comes from ¦ આ સલાહ ક્યાંથી લીધી છે ¦ यह सलाह कहाँ से ली गई है
+World Health Organization: ¦ વિશ્વ આરોગ્ય સંસ્થા (WHO): ¦ विश्व स्वास्थ्य संगठन (WHO):
+screen time, activity and sleep under 5 years ¦ 5 વર્ષથી નાનાં બાળકોમાં સ્ક્રીન, હલનચલન અને ઊંઘ ¦ 5 साल से छोटे बच्चों में स्क्रीन, गतिविधि और नींद
+UNICEF Parenting: ¦ UNICEF Parenting: ¦ UNICEF Parenting:
+play in everyday moments ¦ રોજિંદી ક્ષણોમાં રમત ¦ रोज़ के पलों में खेल
+Education Endowment Foundation: ¦ Education Endowment Foundation: ¦ Education Endowment Foundation:
+storybooks and board games in early maths ¦ શરૂઆતના ગણિતમાં વાર્તાની ચોપડી અને બોર્ડ ગેમ ¦ शुरुआती गणित में कहानी की किताबें और बोर्ड गेम
+Mueller and Dweck, 1998: ¦ Mueller અને Dweck, 1998: ¦ Mueller और Dweck, 1998:
+praise for intelligence and children's motivation ¦ હોશિયારીનાં વખાણ અને બાળકોનો ઉત્સાહ ¦ होशियारी की तारीफ़ और बच्चों का उत्साह
+Cochrane review: ¦ Cochrane સમીક્ષા: ¦ Cochrane समीक्षा:
+time outdoors and myopia in children ¦ બાળકોમાં બહારનો સમય અને માયોપિયા ¦ बच्चों में बाहर का समय और मायोपिया
+American Academy of Pediatrics: ¦ American Academy of Pediatrics: ¦ American Academy of Pediatrics:
+why water beads are harmful ¦ પાણીમાં ફૂલતા મણકા (water beads) કેમ જોખમી છે ¦ पानी में फूलने वाले मोती (water beads) क्यों ख़तरनाक हैं
+The river, jug, coin and tower puzzles are old classics told and retold for generations. The wording, drawings and games here are our own. ¦ નદી, જગ, સિક્કા અને મિનારાના કોયડા પેઢીઓથી કહેવાતા આવ્યા છે. અહીંના શબ્દો, ચિત્રો અને રમતો અમારાં પોતાનાં છે. ¦ नदी, जग, सिक्के और मीनार की पहेलियाँ पीढ़ियों से सुनाई जाती रही हैं। यहाँ के शब्द, चित्र और खेल हमारे अपने हैं।
+Free Brain Games for Kids: River Crossing, Hanoi, Sudoku and More ¦ બાળકો માટે મફત મગજની રમતો: નદી પાર, હનોઈ, સુડોકુ અને બીજી ¦ बच्चों के लिए मुफ़्त दिमाग़ी खेल: नदी पार, हनोई, सुडोकू और दूसरे
+Sixteen free brain games for children and teenagers: river crossing, stick cutting, Tower of Hanoi, two jugs, heavy coin, mini sudoku, times tables and more. ¦ બાળકો અને કિશોરો માટે સોળ મફત રમતો: નદી પાર, લાકડી કાપવી, હનોઈનો મિનારો, બે જગ, ભારે સિક્કો, નાનું સુડોકુ, ઘડિયા અને બીજી. ¦ बच्चों और किशोरों के लिए सोलह मुफ़्त खेल: नदी पार, लकड़ी काटना, हनोई की मीनार, दो जग, भारी सिक्का, छोटा सुडोकू, पहाड़े और दूसरे।
+Brain games ¦ મગજની રમતો ¦ दिमाग़ी खेल
+Brain games for kids and teens ¦ બાળકો અને કિશોરો માટે મગજની રમતો ¦ बच्चों और किशोरों के लिए दिमाग़ी खेल
+Sixteen small games, one good idea in each ¦ સોળ નાની રમતો, દરેકમાં એક સારો વિચાર ¦ सोलह छोटे खेल, हर एक में एक अच्छा विचार
+Start with the river ¦ નદીથી શરૂ કરો ¦ नदी से शुरू करें
+Puzzles by age ¦ ઉંમર પ્રમાણે કોયડા ¦ उम्र के हिसाब से पहेलियाँ
+Each game teaches one idea. Play them together, and after each win ask "Will that always work?" ¦ દરેક રમત એક વિચાર શીખવે છે. સાથે રમો, અને જીતો ત્યારે પૂછો, "શું આ દર વખતે ચાલશે?" ¦ हर खेल एक विचार सिखाता है। साथ खेलें, और जीतने पर पूछें, "क्या यह हर बार चलेगा?"
+Play for ten or fifteen minutes, then look out of a window or go outside. Children under 2 do not need any screen games. ¦ દસ-પંદર મિનિટ રમો, પછી બારી બહાર દૂર જુઓ કે બહાર જાઓ. 2 વર્ષથી નાનાં બાળકોને સ્ક્રીનની કોઈ રમતની જરૂર નથી. ¦ दस-पंद्रह मिनट खेलें, फिर खिड़की से दूर देखें या बाहर जाएँ। 2 साल से छोटे बच्चों को स्क्रीन के किसी खेल की ज़रूरत नहीं है।
+Back to Bright Kids Corner ¦ Bright Kids Corner પર પાછા જાઓ ¦ Bright Kids Corner पर वापस जाएँ
+Year-by-Year Home Curriculum for Children, 0 to 20 Years ¦ બાળકો માટે ઘરે શીખવાનો વર્ષ પ્રમાણેનો પ્લાન, ગુજરાતીમાં ¦ बच्चों के लिए घर पर सीखने का साल-दर-साल प्लान, हिंदी में
+Year-by-year learning plan ¦ વર્ષ પ્રમાણે શીખવાનો પ્લાન ¦ साल-दर-साल सीखने का प्लान
+A learning plan for every year ¦ દરેક વર્ષ માટે શીખવાનો પ્લાન ¦ हर साल के लिए सीखने का प्लान
+Ask, teach and revise at home, from birth to 20 ¦ ઘરે પૂછો, શીખવો અને ફરી યાદ કરાવો ¦ घर पर पूछें, सिखाएँ और दोहराएँ
+Start with my child ¦ મારા બાળકથી શરૂ કરો ¦ मेरे बच्चे से शुरू करें
+Choose a year ¦ વર્ષ પસંદ કરો ¦ साल चुनें
+Year plans by age ¦ ઉંમર પ્રમાણે વર્ષના પ્લાન ¦ उम्र के हिसाब से साल के प्लान
+All years ¦ બધાં વર્ષ ¦ सभी साल
+Age {} ¦ {} વર્ષ ¦ {} साल
+Start with your child ¦ તમારા બાળકથી શરૂ કરો ¦ अपने बच्चे से शुरू करें
+Choose an age from the row above. ¦ ઉપરની હારમાંથી ઉંમર પસંદ કરો. ¦ ऊपर की क़तार से उम्र चुनें।
+Maths ¦ ગણિત ¦ गणित
+Number sense first, then methods, then ideas such as chance, change and proof. A little ahead of the class where a child enjoys it, never at the cost of understanding. ¦ પહેલાં સંખ્યાની સમજ, પછી રીત, પછી સંભાવના, ફેરફાર અને સાબિતી જેવા વિચાર. બાળકને મજા આવે ત્યાં વર્ગથી થોડું આગળ, પણ સમજણના ભોગે ક્યારેય નહીં. ¦ पहले संख्या की समझ, फिर तरीक़े, फिर संभावना, बदलाव और प्रमाण जैसे विचार। बच्चे को मज़ा आए तो कक्षा से थोड़ा आगे, पर समझ की क़ीमत पर कभी नहीं।
+Logic ¦ તર્ક ¦ तर्क
+Patterns, puzzles, true and false, planning ahead and explaining why. This is the reasoning that many IQ tests ask for. ¦ ભાત, કોયડા, સાચું-ખોટું, આગળનું વિચારવું અને કારણ સમજાવવું. ઘણી IQ કસોટીમાં આવી જ વિચારશક્તિ જોવાય છે. ¦ पैटर्न, पहेलियाँ, सही-ग़लत, आगे की सोचना और कारण समझाना। कई IQ टेस्ट यही सोचने की शक्ति देखते हैं।
+Science and world ¦ વિજ્ઞાન અને દુનિયા ¦ विज्ञान और दुनिया
+Ask, guess, test, measure, and look again. Later: bodies, energy, the Earth, and how we know what we know. ¦ પૂછો, ધારો, ચકાસો, માપો અને ફરી જુઓ. આગળ જતાં: શરીર, ઊર્જા, પૃથ્વી, અને આપણે જે જાણીએ છીએ તે કેવી રીતે જાણીએ છીએ. ¦ पूछें, अंदाज़ा लगाएँ, परखें, नापें और फिर देखें। आगे चलकर: शरीर, ऊर्जा, पृथ्वी, और हम जो जानते हैं वह कैसे जानते हैं।
+Words ¦ શબ્દો ¦ शब्द
+Talking, stories, reading for meaning, writing clearly, and arguing kindly. Every other subject rests on it. ¦ વાતચીત, વાર્તા, સમજીને વાંચવું, ચોખ્ખું લખવું અને પ્રેમથી દલીલ કરવી. બાકીના બધા વિષય આના પર ઊભા છે. ¦ बातचीत, कहानियाँ, समझकर पढ़ना, साफ़ लिखना और प्यार से तर्क करना। बाक़ी सब विषय इसी पर टिके हैं।
+Heart (EQ) ¦ લાગણી (EQ) ¦ भावनाएँ (EQ)
+Naming feelings, calming down, friendship, fairness, courage and saying sorry well. ¦ લાગણીને નામ આપવું, શાંત થવું, મિત્રતા, ન્યાય, હિંમત અને સારી રીતે માફી માગવી. ¦ भावना को नाम देना, शांत होना, दोस्ती, न्याय, हिम्मत और अच्छे से माफ़ी माँगना।
+AI-age and life skills ¦ AI ના જમાનાની અને જીવનની આવડત ¦ AI के ज़माने के और जीवन के हुनर
+Clear instructions, checking facts, money, planning, and using smart tools without letting them do the thinking. ¦ ચોખ્ખી સૂચના આપવી, હકીકત ચકાસવી, પૈસા, આયોજન, અને સ્માર્ટ સાધનો વાપરવાં પણ વિચારવાનું પોતે જ કરવું. ¦ साफ़ निर्देश देना, तथ्य जाँचना, पैसा, योजना, और स्मार्ट साधन इस्तेमाल करना पर सोचना ख़ुद ही।
+The method: ask, wait, teach back, return ¦ રીત: પૂછો, રાહ જુઓ, સામું શીખવવા દો, ફરી પૂછો ¦ तरीक़ा: पूछें, रुकें, बच्चे से सीखें, फिर पूछें
+Ask ¦ પૂછો ¦ पूछें
+before you explain. A guess wakes the mind up, even when it is wrong. ¦ સમજાવતાં પહેલાં. અનુમાન ખોટું હોય તો પણ મગજને જગાડે છે. ¦ समझाने से पहले। अंदाज़ा ग़लत हो तब भी दिमाग़ को जगा देता है।
+ten seconds. Then give a hint, not the answer. ¦ દસ સેકન્ડ. પછી જવાબ નહીં, ઇશારો આપો. ¦ दस सेकंड। फिर जवाब नहीं, इशारा दें।
+Do it ¦ કરી જુઓ ¦ करके देखें
+with hands, a drawing or real things. ¦ હાથથી, ચિત્રથી કે સાચી વસ્તુઓથી. ¦ हाथों से, चित्र बनाकर या असली चीज़ों से।
+Teach back. ¦ સામું શીખવવા દો. ¦ बच्चे से सीखें।
+The child explains it to you, a grandparent or a teddy. ¦ બાળક તમને, દાદા-દાદીને કે ટેડીને સમજાવે. ¦ बच्चा आपको, दादा-दादी को या टेडी को समझाए।
+Return. ¦ ફરી પૂછો. ¦ फिर पूछें।
+The page brings each question back after 1 day, 3 days, a week, three weeks and two months. A missed one comes back tomorrow. ¦ પેજ દરેક સવાલ 1 દિવસ, 3 દિવસ, એક અઠવાડિયું, ત્રણ અઠવાડિયાં અને બે મહિના પછી પાછો લાવે છે. ન આવડે તે કાલે જ પાછો આવે છે. ¦ पेज हर सवाल को 1 दिन, 3 दिन, एक हफ़्ते, तीन हफ़्ते और दो महीने बाद वापस लाता है। जो न आए वह कल ही लौट आता है।
+Mix old and new. Five questions with two old ones among them are better than ten new ones. ¦ જૂના અને નવા ભેગા કરો. દસ નવા સવાલ કરતાં પાંચ સવાલ, જેમાં બે જૂના હોય, વધારે સારા. ¦ पुराने और नए मिलाएँ। दस नए सवालों से पाँच सवाल, जिनमें दो पुराने हों, ज़्यादा अच्छे हैं।
+Can this raise my child's IQ? ¦ આનાથી મારા બાળકનો IQ વધશે? ¦ क्या इससे मेरे बच्चे का IQ बढ़ेगा?
+Learning does help, slowly. ¦ શીખવાથી ફાયદો થાય છે, પણ ધીમે ધીમે. ¦ सीखने से फ़ायदा होता है, पर धीरे-धीरे।
+A review of 42 data sets with more than 600,000 people found that each extra year of education went with a gain of about 1 to 5 IQ points. That is schooling over years. It is not a promise for this plan, which has not been tested in a study. ¦ 6 લાખથી વધારે લોકોની 42 માહિતીના અભ્યાસમાં જણાયું કે ભણતરના દરેક વધારાના વર્ષ સાથે IQ લગભગ 1 થી 5 પૉઇન્ટ વધારે હતો. તે વર્ષોના શિક્ષણની વાત છે. આ પ્લાન માટે તે કોઈ વચન નથી, કારણ કે આ પ્લાનનો અભ્યાસ થયો નથી. ¦ 6 लाख से ज़्यादा लोगों के 42 आँकड़ों के अध्ययन में पाया गया कि पढ़ाई के हर अतिरिक्त साल के साथ IQ लगभग 1 से 5 अंक ज़्यादा था। यह बरसों की पढ़ाई की बात है। इस प्लान के लिए यह कोई वादा नहीं है, क्योंकि इस प्लान पर अध्ययन नहीं हुआ है।
+Brain-training games alone do little. ¦ ફક્ત મગજની રમતોથી ખાસ ફરક પડતો નથી. ¦ सिर्फ़ दिमाग़ी खेलों से ज़्यादा फ़र्क़ नहीं पड़ता।
+Memory training makes children better at the memory task, with little carry-over to other skills. ¦ યાદશક્તિની તાલીમથી બાળક એ જ રમતમાં સારું થાય છે, બીજી આવડતમાં બહુ ઓછો ફાયદો થાય છે. ¦ याददाश्त के अभ्यास से बच्चा उसी खेल में अच्छा होता है, दूसरे हुनर में बहुत कम फ़ायदा होता है।
+Feelings and self-control count too. ¦ લાગણી અને સંયમ પણ મહત્ત્વના છે. ¦ भावनाएँ और संयम भी मायने रखते हैं।
+School programmes that taught social and emotional skills also improved school results on average. Self-control grows with practice that slowly gets harder, including music, sport and thoughtful play. ¦ શાળામાં સામાજિક અને લાગણીની આવડત શીખવનારા કાર્યક્રમોથી સરેરાશ પરિણામ પણ સુધર્યાં. ધીમે ધીમે અઘરી થતી ટેવથી સંયમ વધે છે, જેમ કે સંગીત, રમતગમત અને વિચારીને રમવું. ¦ स्कूल में सामाजिक और भावनात्मक हुनर सिखाने वाले कार्यक्रमों से औसतन नतीजे भी सुधरे। धीरे-धीरे कठिन होते अभ्यास से संयम बढ़ता है, जैसे संगीत, खेलकूद और सोच-समझकर खेलना।
+So this plan spends most of its time on reasoning, words, knowledge and character, and only a few minutes on puzzles. Sleep, food, play, love and good eyesight and hearing come before all of it. ¦ એટલે આ પ્લાન મોટા ભાગનો સમય તર્ક, શબ્દો, જ્ઞાન અને સ્વભાવ પર આપે છે, અને કોયડા પર થોડી જ મિનિટ. ઊંઘ, ખોરાક, રમત, પ્રેમ અને સારી નજર તથા સારું સાંભળવું આ બધાથી પહેલાં આવે છે. ¦ इसलिए यह प्लान ज़्यादातर समय तर्क, शब्द, ज्ञान और स्वभाव पर देता है, और पहेलियों पर सिर्फ़ कुछ मिनट। नींद, खाना, खेल, प्यार और अच्छी नज़र व सुनने की शक्ति इन सबसे पहले आते हैं।
+What will matter in the age of AI? ¦ AI ના જમાનામાં શું કામ આવશે? ¦ AI के ज़माने में क्या काम आएगा?
+Nobody knows which jobs will exist. These abilities are a safe bet, and each year page builds them: asking a good question, checking whether an answer is true, understanding numbers and chance, explaining clearly, making things, and getting on with people. Before about 13 a child should use AI tools only together with an adult; UNESCO suggests 13 as the lower age limit for using generative AI in the classroom. Many services set their own limits, so check them. ¦ કઈ નોકરીઓ હશે તે કોઈને ખબર નથી. પણ આ આવડત કામ આવવાની જ છે, અને દરેક વર્ષનું પેજ તેને કેળવે છે: સારો સવાલ પૂછવો, જવાબ સાચો છે કે નહીં તે ચકાસવું, સંખ્યા અને સંભાવના સમજવી, ચોખ્ખું સમજાવવું, કંઈક બનાવવું, અને લોકો સાથે હળીમળીને રહેવું. લગભગ 13 વર્ષ પહેલાં બાળકે AI સાધનો મોટા માણસ સાથે જ વાપરવાં; UNESCO વર્ગમાં જનરેટિવ AI માટે ઓછામાં ઓછી 13 વર્ષની ઉંમર સૂચવે છે. ઘણી સેવાઓની પોતાની ઉંમરમર્યાદા હોય છે, તે તપાસો. ¦ कौन-सी नौकरियाँ होंगी यह कोई नहीं जानता। पर ये हुनर काम आएँगे ही, और हर साल का पेज इन्हें बढ़ाता है: अच्छा सवाल पूछना, जवाब सही है या नहीं यह जाँचना, संख्या और संभावना समझना, साफ़ समझाना, कुछ बनाना, और लोगों के साथ मिलकर रहना। लगभग 13 साल से पहले बच्चा AI साधन किसी बड़े के साथ ही इस्तेमाल करे; UNESCO कक्षा में जनरेटिव AI के लिए कम से कम 13 साल की उम्र सुझाता है। कई सेवाओं की अपनी उम्र सीमा होती है, उसे जाँच लें।
+Which class is this? ¦ આ કયું ધોરણ ગણાય? ¦ यह कौन-सी कक्षा है?
+The plan draws on the usual order of topics in England, the United States, India, Singapore and the International Baccalaureate. It follows no single one, and it is not a school syllabus. ¦ આ પ્લાન ઇંગ્લૅન્ડ, અમેરિકા, ભારત, સિંગાપોર અને ઇન્ટરનૅશનલ બૅકલોરિએટ (IB) ના વિષયોના સામાન્ય ક્રમ પરથી બન્યો છે. તે કોઈ એકને અનુસરતો નથી, અને તે શાળાનો અભ્યાસક્રમ નથી. ¦ यह प्लान इंग्लैंड, अमेरिका, भारत, सिंगापुर और इंटरनेशनल बैकलॉरिएट (IB) के विषयों के सामान्य क्रम से बना है। यह किसी एक पर नहीं चलता, और यह स्कूल का पाठ्यक्रम नहीं है।
+Age ¦ ઉંમર ¦ उम्र
+England ¦ ઇંગ્લૅન્ડ ¦ इंग्लैंड
+United States ¦ અમેરિકા ¦ अमेरिका
+India ¦ ભારત ¦ भारत
+Singapore ¦ સિંગાપોર ¦ सिंगापुर
+Nursery ¦ Nursery ¦ Nursery
+Preschool ¦ Preschool ¦ Preschool
+Nursery (Balvatika 1) ¦ નર્સરી (બાલવાટિકા 1) ¦ नर्सरी (बालवाटिका 1)
+LKG (Balvatika 2) ¦ LKG (બાલવાટિકા 2) ¦ LKG (बालवाटिका 2)
+UKG (Balvatika 3) ¦ UKG (બાલવાટિકા 3) ¦ UKG (बालवाटिका 3)
+Reception ¦ Reception ¦ Reception
+Pre-K ¦ Pre-K ¦ Pre-K
+Kindergarten ¦ Kindergarten ¦ Kindergarten
+Kindergarten {} ¦ Kindergarten {} ¦ Kindergarten {}
+Nursery {} ¦ Nursery {} ¦ Nursery {}
+Year {} ¦ Year {} ¦ Year {}
+Grade {} ¦ Grade {} ¦ Grade {}
+Primary Years (PYP) ¦ Primary Years (PYP) ¦ Primary Years (PYP)
+PYP or Middle Years (MYP) ¦ PYP કે Middle Years (MYP) ¦ PYP या Middle Years (MYP)
+Middle Years (MYP) ¦ Middle Years (MYP) ¦ Middle Years (MYP)
+Diploma (DP) ¦ Diploma (DP) ¦ Diploma (DP)
+Class {} ¦ ધોરણ {} ¦ कक्षा {}
+Primary {} ¦ Primary {} ¦ Primary {}
+Secondary {} ¦ Secondary {} ¦ Secondary {}
+Junior college or polytechnic ¦ જુનિયર કૉલેજ કે પૉલિટેકનિક ¦ जूनियर कॉलेज या पॉलिटेक्निक
+After school ¦ શાળા પછી ¦ स्कूल के बाद
+College or work ¦ કૉલેજ કે કામ ¦ कॉलेज या काम
+Age when the school year starts. Cut-off dates differ between countries and states. ¦ શાળાનું વર્ષ શરૂ થાય ત્યારની ઉંમર. દેશ અને રાજ્ય પ્રમાણે તારીખના નિયમ જુદા હોય છે. ¦ स्कूल का साल शुरू होने पर उम्र। देश और राज्य के हिसाब से तारीख़ के नियम अलग होते हैं।
+My child finds the year too easy or too hard. ¦ બાળકને વર્ષ બહુ સહેલું કે બહુ અઘરું લાગે છે. ¦ बच्चे को यह साल बहुत आसान या बहुत कठिन लगता है।
+Use the six-question check in the Today box. Move a whole year up or down if you need to. A child can be on different years for different strands, and that is normal. ¦ "આજે" બૉક્સમાં છ સવાલની તપાસ વાપરો. જરૂર લાગે તો આખું વર્ષ ઉપર કે નીચે જાઓ. બાળક જુદા જુદા વિભાગમાં જુદા વર્ષ પર હોઈ શકે, અને તે સ્વાભાવિક છે. ¦ "आज" बॉक्स में छह सवालों की जाँच इस्तेमाल करें। ज़रूरत लगे तो पूरा साल ऊपर या नीचे जाएँ। बच्चा अलग-अलग हिस्सों में अलग साल पर हो सकता है, और यह स्वाभाविक है।
+We missed three weeks. ¦ ત્રણ અઠવાડિયાં રહી ગયાં. ¦ तीन हफ़्ते छूट गए।
+Just start again. The page shows what is due and never adds up a debt. ¦ બસ ફરી શરૂ કરો. પેજ આજના સવાલ બતાવશે, રહી ગયેલાનો ઢગલો નહીં કરે. ¦ बस फिर से शुरू करें। पेज आज के सवाल दिखाएगा, छूटे हुए का ढेर नहीं लगाएगा।
+Where is my child's information kept? ¦ મારા બાળકની માહિતી ક્યાં રહે છે? ¦ मेरे बच्चे की जानकारी कहाँ रहती है?
+Only in this browser, on this device. A nickname is enough. Nothing is sent to the clinic. You can copy the progress to another phone from the Today box. ¦ ફક્ત આ ફોન કે કમ્પ્યુટરના બ્રાઉઝરમાં. હુલામણું નામ પૂરતું છે. ક્લિનિકને કંઈ મોકલાતું નથી. "આજે" બૉક્સમાંથી પ્રગતિ બીજા ફોનમાં લઈ જઈ શકાય છે. ¦ सिर्फ़ इसी फ़ोन या कंप्यूटर के ब्राउज़र में। घर का नाम काफ़ी है। क्लिनिक को कुछ नहीं भेजा जाता। "आज" बॉक्स से प्रगति दूसरे फ़ोन में ले जा सकते हैं।
+Can two children use it? ¦ બે બાળકો વાપરી શકે? ¦ क्या दो बच्चे इस्तेमाल कर सकते हैं?
+Yes. Add each child, and each one keeps separate progress. ¦ હા. દરેક બાળક ઉમેરો, દરેકની પ્રગતિ અલગ રહેશે. ¦ हाँ। हर बच्चे को जोड़ें, हर एक की प्रगति अलग रहेगी।
+Is this a replacement for school or for help with learning difficulties? ¦ શું આ શાળાના બદલે કે ભણવાની તકલીફની મદદના બદલે ચાલે? ¦ क्या यह स्कूल की जगह या पढ़ाई की कठिनाई में मदद की जगह ले सकता है?
+No. If reading, speech, attention or maths stays very hard, talk to the teacher and your child's doctor. Early help works better than more worksheets. ¦ ના. વાંચવું, બોલવું, ધ્યાન કે ગણિત સતત બહુ અઘરું લાગે તો શિક્ષક અને બાળકના ડૉક્ટર સાથે વાત કરો. વધારે વર્કશીટ કરતાં વહેલી મદદ વધારે કામ આવે છે. ¦ नहीं। पढ़ना, बोलना, ध्यान या गणित लगातार बहुत कठिन लगे तो शिक्षक और बच्चे के डॉक्टर से बात करें। ज़्यादा वर्कशीट से जल्दी मिली मदद ज़्यादा काम आती है।
+Ritchie and Tucker-Drob, 2018, on education and intelligence: ¦ Ritchie અને Tucker-Drob, 2018, શિક્ષણ અને બુદ્ધિ વિશે: ¦ Ritchie और Tucker-Drob, 2018, शिक्षा और बुद्धि पर:
+Dunlosky and colleagues, 2013, on self-testing and spacing: ¦ Dunlosky અને સાથીઓ, 2013, જાતે કસોટી અને અંતરે અંતરે પુનરાવર્તન વિશે: ¦ Dunlosky और साथी, 2013, ख़ुद की जाँच और अंतराल से दोहराने पर:
+Working memory training in children aged 3 to 16, a meta-analysis: ¦ 3 થી 16 વર્ષનાં બાળકોમાં યાદશક્તિની તાલીમ, અભ્યાસોનો સાર: ¦ 3 से 16 साल के बच्चों में याददाश्त का अभ्यास, अध्ययनों का सार:
+Diamond and Lee, 2011, on self-control and planning in children: ¦ Diamond અને Lee, 2011, બાળકોમાં સંયમ અને આયોજન વિશે: ¦ Diamond और Lee, 2011, बच्चों में संयम और योजना पर:
+Durlak and colleagues, 2011, on social and emotional learning: ¦ Durlak અને સાથીઓ, 2011, સામાજિક અને લાગણીના શિક્ષણ વિશે: ¦ Durlak और साथी, 2011, सामाजिक और भावनात्मक सीख पर:
+UNESCO on generative AI in education: ¦ શિક્ષણમાં જનરેટિવ AI વિશે UNESCO: ¦ शिक्षा में जनरेटिव AI पर UNESCO:
+England, mathematics programmes of study: ¦ ઇંગ્લૅન્ડનો ગણિતનો અભ્યાસક્રમ: ¦ इंग्लैंड का गणित पाठ्यक्रम:
+Back to ¦ પાછા જાઓ: ¦ वापस जाएँ:
+Age {} plan ¦ {} વર્ષનો પ્લાન ¦ {} साल का प्लान
+Age {}: your year at home ¦ {} વર્ષ: ઘરે તમારું વર્ષ ¦ {} साल: घर पर आपका साल
+Start today ¦ આજથી શરૂ કરો ¦ आज से शुरू करें
+See all 12 months ¦ બધા 12 મહિના જુઓ ¦ सभी 12 महीने देखें
+Bright Kids Corner: Age {} · sadbhaavclinic.com ¦ Bright Kids Corner: {} વર્ષ · sadbhaavclinic.com ¦ Bright Kids Corner: {} साल · sadbhaavclinic.com
+Today ¦ આજે ¦ आज
+Goals ¦ લક્ષ્ય ¦ लक्ष्य
+The 12 months ¦ 12 મહિના ¦ 12 महीने
+Fresh practice ¦ નવી પ્રૅક્ટિસ ¦ नया अभ्यास
+Projects ¦ પ્રોજેક્ટ ¦ प्रोजेक्ट
+School link ¦ શાળા સાથે ¦ स्कूल के साथ
+Today with your child ¦ આજે તમારા બાળક સાથે ¦ आज अपने बच्चे के साथ
+Open this page with JavaScript switched on to get a daily set of questions and revision. The full plan is below. ¦ રોજના સવાલ અને પુનરાવર્તન માટે JavaScript ચાલુ રાખીને આ પેજ ખોલો. આખો પ્લાન નીચે છે. ¦ रोज़ के सवाल और दोहराव के लिए JavaScript चालू रखकर यह पेज खोलें। पूरा प्लान नीचे है।
+How they think now ¦ અત્યારે કેવી રીતે વિચારે છે ¦ अभी कैसे सोचते हैं
+By the end of this year ¦ આ વર્ષના અંત સુધીમાં ¦ इस साल के अंत तक
+By the end of this stage ¦ આ તબક્કાના અંત સુધીમાં ¦ इस दौर के अंत तक
+Many children reach these earlier or later. Use the list to choose what to do next, not to judge. ¦ ઘણાં બાળકો આ વહેલું કે મોડું શીખે છે. યાદી હવે શું કરવું તે પસંદ કરવા માટે છે, માપવા માટે નહીં. ¦ कई बच्चे यह जल्दी या देर से सीखते हैं। यह सूची आगे क्या करें यह चुनने के लिए है, आँकने के लिए नहीं।
+Twelve months, one small theme each ¦ બાર મહિના, દરેકમાં એક નાનો વિષય ¦ बारह महीने, हर एक में एक छोटा विषय
+a few minutes at a time, many times a day ¦ એક વખતે થોડી મિનિટ, દિવસમાં ઘણી વાર ¦ एक बार में कुछ मिनट, दिन में कई बार
+about {} minutes a day ¦ રોજ લગભગ {} મિનિટ ¦ रोज़ लगभग {} मिनट
+20 to 30 minutes, four or five days a week ¦ અઠવાડિયામાં ચાર-પાંચ દિવસ 20 થી 30 મિનિટ ¦ हफ़्ते में चार-पाँच दिन 20 से 30 मिनट
+Month {} ¦ મહિનો {} ¦ महीना {}
+Step {} ¦ પગલું {} ¦ चरण {}
+Ask and revise ¦ પૂછો અને ફરી યાદ કરાવો ¦ पूछें और दोहराएँ
+Print this month ¦ આ મહિનો છાપો ¦ यह महीना छापें
+Fresh practice, new every time ¦ દર વખતે નવી પ્રૅક્ટિસ ¦ हर बार नया अभ्यास
+This part needs JavaScript switched on. ¦ આ ભાગ માટે JavaScript ચાલુ હોવું જોઈએ. ¦ इस हिस्से के लिए JavaScript चालू होना चाहिए।
+Three projects for the year ¦ આ વર્ષના ત્રણ પ્રોજેક્ટ ¦ इस साल के तीन प्रोजेक्ट
+On the shelf ¦ ઘરમાં શું રાખવું ¦ घर में क्या रखें
+What to skip ¦ શું ન કરવું ¦ क्या न करें
+How this fits with school ¦ શાળા સાથે કેવી રીતે મેળ બેસે ¦ स्कूल के साथ कैसे मेल बैठता है
+Usual class for a child who is {} when the school year starts. Cut-off dates differ, so your school may use the class above or below. ¦ શાળાનું વર્ષ શરૂ થાય ત્યારે {} વર્ષના બાળકનું સામાન્ય ધોરણ. તારીખના નિયમ જુદા હોય છે, એટલે તમારી શાળામાં એક ધોરણ ઉપર કે નીચે હોઈ શકે. ¦ स्कूल का साल शुरू होने पर {} साल के बच्चे की सामान्य कक्षा। तारीख़ के नियम अलग होते हैं, इसलिए आपके स्कूल में एक कक्षा ऊपर या नीचे हो सकती है।
+More for this age: ¦ આ ઉંમર માટે બીજું: ¦ इस उम्र के लिए और:
+puzzles, experiments and quiz for {} years ¦ {} વર્ષ માટે કોયડા, પ્રયોગો અને ક્વિઝ ¦ {} साल के लिए पहेलियाँ, प्रयोग और क्विज़
+and the ¦ અને ¦ और
+games page ¦ રમતોનું પેજ ¦ खेलों का पेज
+Next: age {} ¦ આગળ: {} વર્ષ ¦ आगे: {} साल
+Before: age {} ¦ પાછળ: {} વર્ષ ¦ पीछे: {} साल
+Free home learning plan with a page for each year of age: 12 monthly themes in maths, logic, coding, science, words and EQ, with questions and revision. ¦ દરેક ઉંમર માટે અલગ પેજવાળો મફત પ્લાન: ગણિત, તર્ક, કોડિંગ, વિજ્ઞાન, શબ્દો અને EQ ના 12 મહિના, સવાલ અને પુનરાવર્તન સાથે. ¦ हर उम्र के लिए अलग पेज वाला मुफ़्त प्लान: गणित, तर्क, कोडिंग, विज्ञान, शब्द और EQ के 12 महीने, सवाल और दोहराव के साथ।
+One page for each year of childhood, to use at home on top of whatever school teaches. From age 3 each year has 12 monthly themes, eight strands, and 60 questions that you ask, teach and come back to until they stick. ¦ બાળપણના દરેક વર્ષ માટે એક પેજ. શાળામાં જે શીખવે તેની સાથે ઘરે વાપરવા માટે. 3 વર્ષથી દરેક વર્ષમાં 12 મહિનાના વિષય, આઠ વિભાગ અને 60 સવાલ છે. પૂછો, શીખવો અને યાદ રહી જાય ત્યાં સુધી ફરી ફરી પૂછો. ¦ बचपन के हर साल के लिए एक पेज। स्कूल जो सिखाए उसके साथ घर पर इस्तेमाल के लिए। 3 साल से हर साल में 12 महीनों के विषय, आठ हिस्से और 60 सवाल हैं। पूछें, सिखाएँ और याद हो जाने तक फिर-फिर पूछें।
+Eight strands, every month ¦ દર મહિને આઠ વિભાગ ¦ हर महीने आठ हिस्से
+Sharp thinking ¦ તેજ વિચાર ¦ तेज़ सोच
+Strategy games, shapes turned in the mind, memory methods, fair tests of an argument, and finding the flaw. From age 3. ¦ યુક્તિની રમતો, મનમાં આકાર ફેરવવા, યાદ રાખવાની રીતો, દલીલની સાચી ચકાસણી, અને ભૂલ શોધવી. 3 વર્ષથી. ¦ रणनीति के खेल, मन में आकार घुमाना, याद रखने के तरीक़े, तर्क की सही जाँच, और ग़लती ढूँढना। 3 साल से।
+Coding ¦ કોડિંગ ¦ कोडिंग
+Orders, loops, if and else, and finding bugs. Without a screen at first, then blocks, then Python and real projects. From age 3. ¦ હુકમ, લૂપ, જો અને નહીં તો, અને ભૂલ શોધવી. શરૂઆતમાં સ્ક્રીન વિના, પછી બ્લોક, પછી Python અને સાચા પ્રોજેક્ટ. 3 વર્ષથી. ¦ आदेश, लूप, अगर और नहीं तो, और ग़लती ढूँढना। शुरू में बिना स्क्रीन के, फिर ब्लॉक, फिर Python और असली प्रोजेक्ट। 3 साल से।
+Coding, step by step ¦ કોડિંગ, એક એક પગલે ¦ कोडिंग, क़दम-दर-क़दम
+Coding here means thinking in clear steps. A child can start years before the first real program. ¦ અહીં કોડિંગ એટલે ચોખ્ખાં પગલાંમાં વિચારવું. પહેલો સાચો પ્રોગ્રામ લખતાં વર્ષો પહેલાં બાળક આ શરૂ કરી શકે. ¦ यहाँ कोडिंग का मतलब है साफ़ क़दमों में सोचना। पहला असली प्रोग्राम लिखने से बरसों पहले बच्चा यह शुरू कर सकता है।
+What they do ¦ શું કરે ¦ क्या करते हैं
+With what ¦ શાનાથી ¦ किससे
+Orders in the right order, again and again, stop and go ¦ સાચા ક્રમમાં હુકમ, ફરી ફરી કરવું, ઊભા રહો અને ચાલો ¦ सही क्रम में आदेश, बार-बार करना, रुको और चलो
+Toys, claps and arrow cards. No screen ¦ રમકડાં, તાળી અને તીરનાં પત્તાં. સ્ક્રીન નહીં ¦ खिलौने, ताली और तीर के पत्ते। स्क्रीन नहीं
+Paths, loops, if and else, finding the mistake ¦ રસ્તા, લૂપ, જો અને નહીં તો, ભૂલ શોધવી ¦ रास्ते, लूप, अगर और नहीं तो, ग़लती ढूँढना
+Paper, the robot path game, then ScratchJr with an adult ¦ કાગળ, રોબોટના રસ્તાની રમત, પછી મોટા સાથે ScratchJr ¦ काग़ज़, रोबोट के रास्ते का खेल, फिर किसी बड़े के साथ ScratchJr
+Variables, tests, small games, reading a program by hand ¦ વેરિએબલ, ચકાસણી, નાની રમતો, હાથે પ્રોગ્રામ વાંચવો ¦ वेरिएबल, जाँच, छोटे खेल, हाथ से प्रोग्राम पढ़ना
+Scratch and paper ¦ Scratch અને કાગળ ¦ Scratch और काग़ज़
+Python: loops, lists, functions, first projects ¦ Python: લૂપ, લિસ્ટ, ફંક્શન, પહેલા પ્રોજેક્ટ ¦ Python: लूप, लिस्ट, फ़ंक्शन, पहले प्रोजेक्ट
+Python on a computer ¦ કમ્પ્યુટર પર Python ¦ कंप्यूटर पर Python
+Data, web pages, simulations, working with others ¦ માહિતી, વેબ પેજ, સિમ્યુલેશન, બીજા સાથે કામ ¦ डेटा, वेब पेज, सिमुलेशन, दूसरों के साथ काम
+Python, HTML and open data ¦ Python, HTML અને ખુલ્લી માહિતી ¦ Python, HTML और खुला डेटा
+Models, algorithms, AI systems and their limits ¦ મોડેલ, અલ્ગોરિધમ, AI અને તેની મર્યાદા ¦ मॉडल, एल्गोरिदम, AI और उसकी सीमाएँ
+A project for real users ¦ સાચા વાપરનાર માટેનો પ્રોજેક્ટ ¦ असली इस्तेमाल करने वालों के लिए प्रोजेक्ट
+The makers of ScratchJr intend it for ages 5 to 7 and Scratch for ages 8 to 16. Both are free. An adult should set up any account. ¦ બનાવનારાના કહેવા પ્રમાણે ScratchJr 5 થી 7 વર્ષ માટે અને Scratch 8 થી 16 વર્ષ માટે છે. બંને મફત છે. ખાતું બનાવવાનું હોય તો મોટા માણસે બનાવવું. ¦ बनाने वालों के अनुसार ScratchJr 5 से 7 साल के लिए और Scratch 8 से 16 साल के लिए है। दोनों मुफ़्त हैं। खाता बनाना हो तो कोई बड़ा बनाए।
+Does this make a child sharper? ¦ આનાથી બાળક વધારે હોશિયાર થાય? ¦ क्या इससे बच्चा ज़्यादा तेज़ होता है?
+It helps with what is practised, and often a little beyond. A review of 105 studies found that people who learnt programming also did better at tasks such as reasoning and maths, and gained least in school marks and reading. Reviews of spatial training found that turning and building shapes in the mind can be learnt, and that it helps maths a little, more so with real blocks than on a screen. So keep the blocks, paper and board games, and use the screen for a few minutes. ¦ જેની પ્રૅક્ટિસ કરીએ તેમાં ફાયદો થાય છે, અને ઘણી વાર થોડો આગળ પણ. 105 અભ્યાસોના સારમાં જણાયું કે પ્રોગ્રામિંગ શીખનારા તર્ક અને ગણિત જેવાં કામમાં પણ વધારે સારા રહ્યા, અને શાળાના માર્ક્સ અને વાંચનમાં સૌથી ઓછો ફાયદો થયો. બીજા અભ્યાસોમાં જણાયું કે મનમાં આકાર ફેરવવાનું અને બનાવવાનું શીખી શકાય છે, અને તેનાથી ગણિતમાં થોડી મદદ મળે છે, સ્ક્રીન કરતાં સાચા બ્લોકથી વધારે. એટલે બ્લોક, કાગળ અને બોર્ડ ગેમ ચાલુ રાખો, અને સ્ક્રીન થોડી મિનિટ જ વાપરો. ¦ जिसका अभ्यास करते हैं उसमें फ़ायदा होता है, और अक्सर थोड़ा आगे भी। 105 अध्ययनों के सार में पाया गया कि प्रोग्रामिंग सीखने वाले तर्क और गणित जैसे कामों में भी बेहतर रहे, और स्कूल के अंकों और पढ़ने में सबसे कम फ़ायदा हुआ। दूसरे अध्ययनों में पाया गया कि मन में आकार घुमाना और बनाना सीखा जा सकता है, और इससे गणित में थोड़ी मदद मिलती है, स्क्रीन से ज़्यादा असली ब्लॉक से। इसलिए ब्लॉक, काग़ज़ और बोर्ड गेम जारी रखें, और स्क्रीन कुछ मिनट ही इस्तेमाल करें।
+Scherer and colleagues, 2019, on learning to program: ¦ Scherer અને સાથીઓ, 2019, પ્રોગ્રામિંગ શીખવા વિશે: ¦ Scherer और साथी, 2019, प्रोग्रामिंग सीखने पर:
+Uttal and colleagues, 2013, on training spatial skills: ¦ Uttal અને સાથીઓ, 2013, આકાર અને જગ્યાની સમજની તાલીમ વિશે: ¦ Uttal और साथी, 2013, आकार और जगह की समझ के अभ्यास पर:
+Hawes and colleagues, 2022, on spatial training and maths: ¦ Hawes અને સાથીઓ, 2022, આકારની તાલીમ અને ગણિત વિશે: ¦ Hawes और साथी, 2022, आकार के अभ्यास और गणित पर:
+Study details were checked in PubMed or in the publishing institute's own record. All questions and activities are our own wording. ¦ અભ્યાસોની વિગતો PubMed માં કે સંસ્થાની પોતાની નોંધમાં ચકાસી છે. બધા સવાલ અને પ્રવૃત્તિઓ અમારા પોતાના શબ્દોમાં છે. ¦ अध्ययनों की जानकारी PubMed में या संस्था के अपने रिकॉर्ड में जाँची गई है। सभी सवाल और गतिविधियाँ हमारे अपने शब्दों में हैं।
+Age {} Home Learning Plan: Maths, Logic, Coding and EQ ¦ {} વર્ષના બાળક માટે ઘરે શીખવાનો પ્લાન: ગણિત, તર્ક, કોડિંગ અને EQ ¦ {} साल के बच्चे के लिए घर पर सीखने का प्लान: गणित, तर्क, कोडिंग और EQ
+Free month-by-month home curriculum for age {}: maths, logic, coding, science, words and emotional skills, with 60 questions, answers and revision. ¦ {} વર્ષ માટે મહિના પ્રમાણે ઘરે શીખવાનો મફત પ્લાન: ગણિત, તર્ક, કોડિંગ, વિજ્ઞાન, શબ્દો અને લાગણીની સમજ, 60 સવાલ અને જવાબ સાથે. ¦ {} साल के लिए महीने के हिसाब से घर पर सीखने का मुफ़्त प्लान: गणित, तर्क, कोडिंग, विज्ञान, शब्द और भावनाओं की समझ, 60 सवाल और जवाब के साथ।
+Start with the month that fits, or simply begin at 1. Use {}. Eight strands run through every month, and the questions come back later for revision. ¦ જે મહિનો બરાબર લાગે ત્યાંથી, અથવા 1 થી શરૂ કરો. {} આપો. દર મહિને આઠ વિભાગ છે, અને સવાલ પુનરાવર્તન માટે પાછા આવે છે. ¦ जो महीना ठीक लगे वहाँ से, या 1 से शुरू करें। {} दें। हर महीने आठ हिस्से हैं, और सवाल दोहराने के लिए लौटते हैं।
+Small trainers that never run out of questions: sums, series, pictures, memory, logic, turning shapes, and coding with a robot or real code. The level can be changed below. Five minutes is plenty. Practice makes a child better at these puzzles; by itself it does not raise general intelligence, so keep the talking, reading and playing going. ¦ નાની રમતો, જેના સવાલ ક્યારેય ખૂટતા નથી: દાખલા, હાર, ચિત્રો, યાદશક્તિ, તર્ક, આકાર ફેરવવા, અને રોબોટ કે સાચા કોડથી કોડિંગ. સ્તર નીચે બદલી શકાય છે. પાંચ મિનિટ પૂરતી છે. પ્રૅક્ટિસથી બાળક આ કોયડામાં સારું થાય છે; ફક્ત તેનાથી બુદ્ધિ વધતી નથી, એટલે વાતો, વાંચન અને રમત ચાલુ રાખો. ¦ छोटे खेल, जिनके सवाल कभी ख़त्म नहीं होते: जोड़-घटाव, क़तारें, चित्र, याददाश्त, तर्क, आकार घुमाना, और रोबोट या असली कोड से कोडिंग। स्तर नीचे बदल सकते हैं। पाँच मिनट काफ़ी हैं। अभ्यास से बच्चा इन पहेलियों में अच्छा होता है; सिर्फ़ इससे बुद्धि नहीं बढ़ती, इसलिए बातें, पढ़ना और खेलना जारी रखें।
+Home Learning Plan, Birth to 3 Years: 12 Steps for Parents ¦ જન્મથી 3 વર્ષ: ઘરે શીખવાનો પ્લાન, માતા-પિતા માટે 12 પગલાં ¦ जन्म से 3 साल: घर पर सीखने का प्लान, माता-पिता के लिए 12 चरण
+A free home learning plan from birth to 3 years in 12 steps: talk, first maths, play, feelings and safe habits, with questions to ask and revise. ¦ જન્મથી 3 વર્ષ માટે 12 પગલાંનો મફત પ્લાન: વાતો, પહેલું ગણિત, રમત, લાગણી અને સલામત ટેવો, પૂછવાના સવાલ સાથે. ¦ जन्म से 3 साल के लिए 12 चरणों का मुफ़्त प्लान: बातें, पहला गणित, खेल, भावनाएँ और सुरक्षित आदतें, पूछने के सवालों के साथ।
+0 to 3 years plan ¦ 0 થી 3 વર્ષનો પ્લાન ¦ 0 से 3 साल का प्लान
+0 to 3 years: your plan at home ¦ 0 થી 3 વર્ષ: ઘરે તમારો પ્લાન ¦ 0 से 3 साल: घर पर आपका प्लान
+See all 12 steps ¦ બધાં 12 પગલાં જુઓ ¦ सभी 12 चरण देखें
+Bright Kids Corner: 0 to 3 years · sadbhaavclinic.com ¦ Bright Kids Corner: 0 થી 3 વર્ષ · sadbhaavclinic.com ¦ Bright Kids Corner: 0 से 3 साल · sadbhaavclinic.com
+The 12 steps ¦ 12 પગલાં ¦ 12 चरण
+Twelve steps from birth to three ¦ જન્મથી ત્રણ વર્ષ સુધીનાં બાર પગલાં ¦ जन्म से तीन साल तक के बारह चरण
+Each step covers about three months. Use a few minutes at a time, many times a day. Six strands run through every step, and the questions come back later for revision. ¦ દરેક પગલું લગભગ ત્રણ મહિનાનું છે. એક વખતે થોડી મિનિટ, દિવસમાં ઘણી વાર. દરેક પગલામાં છ વિભાગ છે, અને સવાલ પુનરાવર્તન માટે પાછા આવે છે. ¦ हर चरण लगभग तीन महीने का है। एक बार में कुछ मिनट, दिन में कई बार। हर चरण में छह हिस्से हैं, और सवाल दोहराने के लिए लौटते हैं।
+Step {}, {} to {} months ¦ પગલું {}, {} થી {} મહિના ¦ चरण {}, {} से {} महीने
+Print this step ¦ આ પગલું છાપો ¦ यह चरण छापें
+Three projects for the stage ¦ આ તબક્કાના ત્રણ પ્રોજેક્ટ ¦ इस दौर के तीन प्रोजेक्ट
+Before: {} to {} years ¦ પાછળ: {} થી {} વર્ષ ¦ पीछे: {} से {} साल
+# 27 Dec 2026: 52 weeks, folded parts, coding
+52 weeks ¦ 52 અઠવાડિયાં ¦ 52 हफ़्ते
+Not sure where to start? One week at a time ¦ ક્યાંથી શરૂ કરવું? એક વખતે એક અઠવાડિયું ¦ कहाँ से शुरू करें? एक बार में एक हफ़्ता
+The year is cut into 52 small weeks. Each page opens on one week only: two things to do together, a few questions, and one coding game. Begin on any date. ¦ આખું વર્ષ 52 નાનાં અઠવાડિયાંમાં વહેંચ્યું છે. પેજ ફક્ત એક અઠવાડિયું બતાવે: સાથે કરવાની બે વાત, થોડા પ્રશ્નો અને એક કોડિંગ રમત. કોઈ પણ તારીખે શરૂ કરો. ¦ पूरा साल 52 छोटे हफ़्तों में बँटा है। पेज सिर्फ़ एक हफ़्ता दिखाता है: साथ में करने की दो बातें, कुछ सवाल और एक कोडिंग खेल। किसी भी तारीख़ से शुरू कीजिए।
+Or choose one thing for today ¦ અથવા આજ માટે એક વસ્તુ પસંદ કરો ¦ या आज के लिए एक चीज़ चुनिए
+{} puzzles with hints and answers ¦ ઇશારા અને જવાબ સાથે {} કોયડા ¦ इशारों और जवाबों के साथ {} पहेलियाँ
+Coding: play and learn ¦ કોડિંગ: રમો અને શીખો ¦ कोडिंग: खेलो और सीखो
+Six games without a screen ¦ સ્ક્રીન વગરની છ રમત ¦ बिना स्क्रीन के छह खेल
+Six small lessons ¦ છ નાના પાઠ ¦ छह छोटे पाठ
+Ask: ¦ પૂછો: ¦ पूछिए:
+Answer: ¦ જવાબ: ¦ जवाब:
+{} ideas with things from the house ¦ ઘરની વસ્તુઓથી {} પ્રયોગ ¦ घर की चीज़ों से {} प्रयोग
+{} questions ¦ {} પ્રશ્નો ¦ {} सवाल
+{} questions to talk about ¦ વાતો કરવા માટે {} પ્રશ્નો ¦ बातचीत के लिए {} सवाल
+Ideas by subject ¦ વિષય પ્રમાણે વિચારો ¦ विषय के हिसाब से सुझाव
+And what does not help ¦ અને શું કામ લાગતું નથી ¦ और क्या काम नहीं आता
+Ten to fifteen minutes a day ¦ રોજ દસથી પંદર મિનિટ ¦ रोज़ दस से पंद्रह मिनट
+Games and six small lessons ¦ રમતો અને છ નાના પાઠ ¦ खेल और छह छोटे पाठ
+Play ¦ રમો ¦ खेलिए
+Choose a game. Each round is new. If it is too easy or too hard, change the level below it. ¦ રમત પસંદ કરો. દરેક વખતે નવો દાખલો આવે. બહુ સહેલું કે અઘરું લાગે તો નીચેથી ઉંમર બદલો. ¦ खेल चुनिए। हर बार नया सवाल आता है। बहुत आसान या मुश्किल लगे तो नीचे से उम्र बदलिए।
+Small thinking games ¦ વિચારવાની નાની રમતો ¦ सोचने के छोटे खेल
+See all games ¦ બધી રમતો જુઓ ¦ सभी खेल देखिए
+River crossing, sudoku and other thinking games ¦ નદી પાર, સુડોકુ અને બીજી વિચારવાની રમતો ¦ नदी पार, सुडोकू और सोचने के दूसरे खेल
+It is free for every parent, anywhere. There is no sign-in, and any ticks or scores stay on your own device. You will find {} puzzles with hints and answers, {} quiz questions, {} things to try at home, {} thinking games and {} coding games. ¦ દુનિયાના દરેક માતા-પિતા માટે મફત છે. કોઈ લૉગિન નથી, અને નિશાની કે સ્કોર તમારા જ ફોનમાં રહે છે. અહીં ઇશારા અને જવાબ સાથે {} કોયડા, ક્વિઝના {} પ્રશ્નો, ઘરે કરવાના {} પ્રયોગ, વિચારવાની {} રમતો અને કોડિંગની {} રમતો છે. ¦ यह दुनिया के हर माता-पिता के लिए मुफ़्त है। कोई लॉगिन नहीं, और निशान या स्कोर आपके ही फ़ोन में रहते हैं। यहाँ इशारों और जवाबों के साथ {} पहेलियाँ, क्विज़ के {} सवाल, घर पर करने के {} प्रयोग, सोचने के {} खेल और कोडिंग के {} खेल हैं।
+29 to play ¦ રમવા માટે 29 રમતો ¦ खेलने के लिए 29 खेल
+River crossing, tower of Hanoi, mini sudoku, coding games and more ¦ નદી પાર, હનોઈનો ટાવર, નાનું સુડોકુ, કોડિંગ રમતો અને બીજું ઘણું ¦ नदी पार, हनोई की मीनार, छोटा सुडोकू, कोडिंग खेल और बहुत कुछ
+The year-by-year learning plan has a page for birth to 3 and one for each age from 3 to 19. Each year is cut into 52 small weeks, so you see only this week: two things to do together, a few questions and one coding game. Add your child, begin on any date, and print a one-page sheet for each week. ¦ વર્ષ પ્રમાણે શીખવાની યોજનામાં જન્મથી 3 વર્ષનું એક પેજ અને 3 થી 19 સુધી દરેક ઉંમરનું એક પેજ છે. દરેક વર્ષ 52 નાનાં અઠવાડિયાંમાં વહેંચ્યું છે, એટલે તમને ફક્ત આ અઠવાડિયું દેખાય: સાથે કરવાની બે વાત, થોડા પ્રશ્નો અને એક કોડિંગ રમત. બાળકનું નામ ઉમેરો, કોઈ પણ તારીખે શરૂ કરો, અને દરેક અઠવાડિયાનું એક પાનું છાપો. ¦ साल-दर-साल सीखने की योजना में जन्म से 3 साल का एक पेज और 3 से 19 तक हर उम्र का एक पेज है। हर साल 52 छोटे हफ़्तों में बँटा है, इसलिए आपको सिर्फ़ यह हफ़्ता दिखता है: साथ में करने की दो बातें, कुछ सवाल और एक कोडिंग खेल। बच्चे का नाम जोड़िए, किसी भी तारीख़ से शुरू कीजिए, और हर हफ़्ते का एक पन्ना छापिए।
+Free Brain and Coding Games for Kids: Robot, River, Hanoi, Sudoku ¦ બાળકો માટે મફત મગજ અને કોડિંગ રમતો: રોબોટ, નદી પાર, સુડોકુ ¦ बच्चों के लिए मुफ़्त दिमाग़ी और कोडिंग खेल: रोबोट, नदी पार, सुडोकू
+29 free games for children and teenagers: 13 coding games, river crossing, Tower of Hanoi, two jugs, heavy coin, mini sudoku, times tables and more. ¦ બાળકો અને કિશોરો માટે 29 મફત રમતો: કોડિંગની 13 રમતો, નદી પાર, હનોઈનો ટાવર, બે જગ, ભારે સિક્કો, નાનું સુડોકુ, ઘડિયા અને બીજું ઘણું. ¦ बच्चों और किशोरों के लिए 29 मुफ़्त खेल: कोडिंग के 13 खेल, नदी पार, हनोई की मीनार, दो जग, भारी सिक्का, छोटा सुडोकू, पहाड़े और बहुत कुछ।
+29 small games, one good idea in each ¦ 29 નાની રમતો, દરેકમાં એક સારો વિચાર ¦ 29 छोटे खेल, हर एक में एक अच्छा विचार
+Coding games ¦ કોડિંગ રમતો ¦ कोडिंग खेल
+Thirteen small games that teach coding ideas, from first steps in order to a machine that learns. Set the age under the game, and the list changes with it. ¦ કોડિંગના વિચારો શીખવતી તેર નાની રમતો: પગલાં ક્રમમાં ગોઠવવાથી લઈને શીખતા મશીન સુધી. રમતની નીચે ઉંમર પસંદ કરો, એટલે યાદી બદલાશે. ¦ कोडिंग के विचार सिखाने वाले तेरह छोटे खेल: चरणों को क्रम से लगाने से लेकर सीखने वाली मशीन तक। खेल के नीचे उम्र चुनिए, सूची बदल जाएगी।
+Thinking games ¦ વિચારવાની રમતો ¦ सोचने के खेल
+Free home learning plan with a page for each year of age: 52 small weeks of maths, logic, coding, science, words and EQ, with printable sheets. ¦ દરેક ઉંમર માટે ઘરે શીખવાની મફત યોજના: ગણિત, તર્ક, કોડિંગ, વિજ્ઞાન, શબ્દો અને EQ નાં 52 નાનાં અઠવાડિયાં, છાપી શકાય તેવાં પાનાં સાથે. ¦ हर उम्र के लिए घर पर सीखने की मुफ़्त योजना: गणित, तर्क, कोडिंग, विज्ञान, शब्द और EQ के 52 छोटे हफ़्ते, छापने लायक़ पन्नों के साथ।
+One page for each year of childhood, to use at home on top of whatever school teaches. Each year is cut into 52 small weeks, and the page shows you only the week you are on: two things to do together, a few questions that come back until they stick, and one coding game. Begin on any date. ¦ બાળપણના દરેક વર્ષ માટે એક પેજ, શાળામાં જે ભણાવે તે ઉપરાંત ઘરે વાપરવા માટે. દરેક વર્ષ 52 નાનાં અઠવાડિયાંમાં વહેંચ્યું છે, અને પેજ ફક્ત તમારું ચાલુ અઠવાડિયું બતાવે છે: સાથે કરવાની બે વાત, યાદ રહે ત્યાં સુધી પાછા આવતા થોડા પ્રશ્નો, અને એક કોડિંગ રમત. કોઈ પણ તારીખે શરૂ કરો. ¦ बचपन के हर साल के लिए एक पेज, स्कूल की पढ़ाई के साथ घर पर इस्तेमाल के लिए। हर साल 52 छोटे हफ़्तों में बँटा है, और पेज सिर्फ़ आपका चालू हफ़्ता दिखाता है: साथ में करने की दो बातें, याद होने तक लौटने वाले कुछ सवाल, और एक कोडिंग खेल। किसी भी तारीख़ से शुरू कीजिए।
+If you want to know more ¦ વધારે જાણવું હોય તો ¦ ज़्यादा जानना चाहें तो
+Maths, logic, science, words, feelings, life skills, sharp thinking and coding ¦ ગણિત, તર્ક, વિજ્ઞાન, શબ્દો, લાગણી, જીવન કૌશલ્ય, ચપળ વિચાર અને કોડિંગ ¦ गणित, तर्क, विज्ञान, शब्द, भावनाएँ, जीवन कौशल, पैनी सोच और कोडिंग
+Five steps that work at every age ¦ દરેક ઉંમરે ચાલે એવાં પાંચ પગલાં ¦ हर उम्र में काम आने वाले पाँच क़दम
+An honest answer, with the studies ¦ સંશોધન સાથે સાચો જવાબ ¦ शोध के साथ सच्चा जवाब
+From toys and claps to Python ¦ રમકડાં અને તાળીથી Python સુધી ¦ खिलौनों और तालियों से Python तक
+Five abilities that are a safe bet ¦ હંમેશાં કામ લાગે એવી પાંચ આવડત ¦ हमेशा काम आने वाली पाँच क्षमताएँ
+Ages and classes in five school systems ¦ પાંચ શાળા પદ્ધતિમાં ઉંમર અને ધોરણ ¦ पाँच स्कूल प्रणालियों में उम्र और कक्षा
+Too easy, too hard, missed weeks, two children ¦ બહુ સહેલું, બહુ અઘરું, રહી ગયેલાં અઠવાડિયાં, બે બાળકો ¦ बहुत आसान, बहुत मुश्किल, छूटे हफ़्ते, दो बच्चे
+Open "More for this week, and settings" and use the six-question check. Move a whole year up or down if you need to. A child can be on different years for different strands, and that is normal. ¦ "આ અઠવાડિયા માટે વધુ, અને ગોઠવણ" ખોલો અને છ પ્રશ્નની તપાસ કરો. જરૂર લાગે તો આખું વર્ષ ઉપર કે નીચે જાઓ. બાળક જુદા જુદા વિષયમાં જુદા વર્ષ પર હોઈ શકે, અને તે સામાન્ય છે. ¦ "इस हफ़्ते के लिए और चीज़ें, और सेटिंग" खोलिए और छह सवालों की जाँच कीजिए। ज़रूरत लगे तो पूरा एक साल ऊपर या नीचे जाइए। बच्चा अलग-अलग विषय में अलग साल पर हो सकता है, और यह सामान्य है।
+We missed three weeks, or we want to begin in the middle of the year. ¦ ત્રણ અઠવાડિયાં રહી ગયાં, અથવા વર્ષની વચ્ચેથી શરૂ કરવું છે. ¦ तीन हफ़्ते छूट गए, या साल के बीच से शुरू करना है।
+That is fine. The weeks are not tied to dates. The page stays on your week until you press the finished button, and nothing piles up. ¦ કોઈ વાંધો નથી. અઠવાડિયાં તારીખ સાથે બંધાયેલાં નથી. તમે "પૂરું થયું" દબાવો ત્યાં સુધી પેજ તમારા અઠવાડિયા પર જ રહે છે, અને કંઈ ભેગું થતું નથી. ¦ कोई बात नहीं। हफ़्ते तारीख़ों से बँधे नहीं हैं। जब तक आप "पूरा हुआ" न दबाएँ, पेज आपके हफ़्ते पर ही रहता है, और कुछ जमा नहीं होता।
+Only in this browser, on this device. A nickname is enough. Nothing is sent to the clinic. You can copy the progress to another phone from the settings under this week. ¦ ફક્ત આ ફોનના આ બ્રાઉઝરમાં. હુલામણું નામ પૂરતું છે. ક્લિનિકને કંઈ મોકલાતું નથી. અઠવાડિયાની નીચેની ગોઠવણમાંથી પ્રગતિ બીજા ફોનમાં લઈ જઈ શકાય. ¦ सिर्फ़ इस फ़ोन के इस ब्राउज़र में। घर का नाम काफ़ी है। क्लिनिक को कुछ नहीं भेजा जाता। हफ़्ते के नीचे की सेटिंग से प्रगति दूसरे फ़ोन में ले जा सकते हैं।
+Studies and school programmes ¦ સંશોધન અને શાળાના અભ્યાસક્રમ ¦ शोध और स्कूल के पाठ्यक्रम
+Home Learning Plan, Birth to 3 Years: 52 Cards for Parents ¦ જન્મથી 3 વર્ષ: ઘરે શીખવાની યોજના, માતા-પિતા માટે 52 કાર્ડ ¦ जन्म से 3 साल: घर पर सीखने की योजना, माता-पिता के लिए 52 कार्ड
+A free home learning plan from birth to 3 years in 52 small cards: talk, first maths, play, feelings and safe habits, with questions to ask and revise. ¦ જન્મથી 3 વર્ષ સુધી ઘરે શીખવાની મફત યોજના, 52 નાનાં કાર્ડમાં: વાતો, પહેલું ગણિત, રમત, લાગણી અને સલામત ટેવો, પૂછવાના પ્રશ્નો સાથે. ¦ जन्म से 3 साल तक घर पर सीखने की मुफ़्त योजना, 52 छोटे कार्डों में: बातचीत, पहला गणित, खेल, भावनाएँ और सुरक्षित आदतें, पूछने के सवालों के साथ।
+Open our card ¦ અમારું કાર્ડ ખોલો ¦ हमारा कार्ड खोलें
+All 52 cards ¦ બધાં 52 કાર્ડ ¦ सभी 52 कार्ड
+This week with your child ¦ તમારા બાળક સાથે આ અઠવાડિયું ¦ आपके बच्चे के साथ यह हफ़्ता
+Open this page with JavaScript switched on to see one week at a time. The full plan is below. ¦ એક વખતે એક અઠવાડિયું જોવા JavaScript ચાલુ કરીને આ પેજ ખોલો. આખી યોજના નીચે છે. ¦ एक बार में एक हफ़्ता देखने के लिए JavaScript चालू करके यह पेज खोलिए। पूरी योजना नीचे है।
+Everything else, when you want it ¦ બાકીનું બધું, જ્યારે જોઈએ ત્યારે ¦ बाक़ी सब, जब चाहें तब
+Twelve steps, one small theme each ¦ બાર પગથિયાં, દરેકમાં એક નાનો વિષય ¦ बारह सीढ़ियाँ, हर एक में एक छोटा विषय
+Twelve months, one small theme each ¦ બાર મહિના, દરેકમાં એક નાનો વિષય ¦ बारह महीने, हर एक में एक छोटा विषय
+Each step covers about three months, and each card about three weeks. Use {}. ¦ દરેક પગથિયું લગભગ ત્રણ મહિનાનું છે, અને દરેક કાર્ડ લગભગ ત્રણ અઠવાડિયાંનું. સમય: {}. ¦ हर सीढ़ी लगभग तीन महीने की है, और हर कार्ड लगभग तीन हफ़्ते का। समय: {}।
+Each month has one small theme and four weeks. Every third month has a fifth week for a project and a short check. Use {}. ¦ દરેક મહિનામાં એક નાનો વિષય અને ચાર અઠવાડિયાં છે. દર ત્રીજા મહિને પાંચમું અઠવાડિયું પ્રોજેક્ટ અને ટૂંકી તપાસનું છે. સમય: {}. ¦ हर महीने में एक छोटा विषय और चार हफ़्ते हैं। हर तीसरे महीने पाँचवाँ हफ़्ता प्रोजेक्ट और छोटी जाँच का है। समय: {}।
+Cards {} to {} ¦ કાર્ડ {} થી {} ¦ कार्ड {} से {}
+Card {} ¦ કાર્ડ {} ¦ कार्ड {}
+Weeks {} to {} ¦ અઠવાડિયાં {} થી {} ¦ हफ़्ते {} से {}
+Week {} ¦ અઠવાડિયું {} ¦ हफ़्ता {}
+Favourites again ¦ ગમતું ફરીથી ¦ मनपसंद फिर से
+Choose the two things your child liked most in this step. Do them again in a slightly new way: another room, another toy, a slower voice. ¦ આ પગથિયામાં બાળકને સૌથી વધારે ગમેલી બે વાત પસંદ કરો. થોડી નવી રીતે ફરી કરો: બીજો રૂમ, બીજું રમકડું, ધીમો અવાજ. ¦ इस सीढ़ी में बच्चे को सबसे ज़्यादा पसंद आई दो बातें चुनिए। उन्हें थोड़े नए ढंग से फिर कीजिए: दूसरा कमरा, दूसरा खिलौना, धीमी आवाज़।
+Look back ¦ પાછળ નજર ¦ पीछे मुड़कर देखें
+Write down one new thing your child did. Small notes are lovely to read later. ¦ બાળકે કરેલી એક નવી વાત લખી રાખો. આવી નાની નોંધ પછી વાંચવી બહુ ગમે છે. ¦ बच्चे की की हुई एक नई बात लिख लीजिए। ऐसी छोटी बातें बाद में पढ़ना बहुत अच्छा लगता है।
+Project ¦ પ્રોજેક્ટ ¦ प्रोजेक्ट
+Look at the pages and photos of the last weeks together. What was hard at first and is easy now? ¦ છેલ્લાં અઠવાડિયાંનાં પાનાં અને ફોટા સાથે જુઓ. પહેલાં શું અઘરું હતું જે હવે સહેલું છે? ¦ पिछले हफ़्तों के पन्ने और फ़ोटो साथ में देखिए। पहले क्या मुश्किल था जो अब आसान है?
+Show and tell ¦ બતાવો અને કહો ¦ दिखाओ और बताओ
+Let your child show the family three things from this year. Take a photo, or write one line about each. ¦ આ વર્ષની ત્રણ વાત બાળક ઘરનાને બતાવે. ફોટો પાડો, અથવા દરેક વિશે એક લીટી લખો. ¦ बच्चा इस साल की तीन बातें घर वालों को दिखाए। फ़ोटो लीजिए, या हर एक के बारे में एक पंक्ति लिखिए।
+What to expect ¦ શું અપેક્ષા રાખવી ¦ क्या उम्मीद रखें
+How they think now, and goals for the stage ¦ હમણાં બાળક કેવી રીતે વિચારે છે, અને આ તબક્કાનાં લક્ષ્ય ¦ बच्चा अभी कैसे सोचता है, और इस पड़ाव के लक्ष्य
+How they think now, and goals for the year ¦ હમણાં બાળક કેવી રીતે વિચારે છે, અને વર્ષનાં લક્ષ્ય ¦ बच्चा अभी कैसे सोचता है, और साल के लक्ष्य
+Projects and things to have ¦ પ્રોજેક્ટ અને રાખવા જેવી વસ્તુઓ ¦ प्रोजेक्ट और रखने लायक़ चीज़ें
+Three projects, a shelf list and what to skip ¦ ત્રણ પ્રોજેક્ટ, વસ્તુઓની યાદી અને શું છોડી દેવું ¦ तीन प्रोजेक्ट, चीज़ों की सूची और क्या छोड़ें
+Age {} Home Learning Plan: 52 Weeks of Maths, Logic and Coding ¦ {} વર્ષ: ઘરે શીખવાનાં 52 અઠવાડિયાં, ગણિત, તર્ક અને કોડિંગ ¦ {} साल: घर पर सीखने के 52 हफ़्ते, गणित, तर्क और कोडिंग
+Free week-by-week home curriculum for age {}: maths, logic, coding, science, words and feelings in 52 small weeks, with printable sheets. ¦ {} વર્ષનાં બાળકો માટે ઘરે શીખવાની મફત યોજના, અઠવાડિયે અઠવાડિયે: ગણિત, તર્ક, કોડિંગ, વિજ્ઞાન, શબ્દો અને લાગણી, છાપી શકાય તેવાં પાનાં સાથે. ¦ {} साल के बच्चों के लिए घर पर सीखने की मुफ़्त योजना, हफ़्ते-दर-हफ़्ते: गणित, तर्क, कोडिंग, विज्ञान, शब्द और भावनाएँ, छापने लायक़ पन्नों के साथ।
+Open this week ¦ આ અઠવાડિયું ખોલો ¦ यह हफ़्ता खोलें
+All 52 weeks ¦ બધાં 52 અઠવાડિયાં ¦ सभी 52 हफ़्ते
+New rounds every time, for this age ¦ આ ઉંમર માટે, દરેક વખતે નવું ¦ इस उम्र के लिए, हर बार नया
+Six coding lessons for {} years ¦ {} વર્ષ માટે કોડિંગના છ પાઠ ¦ {} साल के लिए कोडिंग के छह पाठ
+Sums, series, memory, logic and shapes that never run out ¦ કદી ન ખૂટતા દાખલા, શ્રેણી, યાદશક્તિ, તર્ક અને આકાર ¦ कभी न ख़त्म होने वाले सवाल, शृंखला, याददाश्त, तर्क और आकार
+The level can be changed below. Five minutes is plenty. Practice makes a child better at these puzzles; by itself it does not raise general intelligence, so keep the talking, reading and playing going. ¦ નીચેથી ઉંમર બદલી શકાય. પાંચ મિનિટ પૂરતી છે. મહાવરાથી બાળક આ કોયડામાં સારું થાય છે; ફક્ત આનાથી બુદ્ધિ વધતી નથી, એટલે વાતો, વાંચન અને રમત ચાલુ રાખો. ¦ नीचे से उम्र बदली जा सकती है। पाँच मिनट काफ़ी हैं। अभ्यास से बच्चा इन पहेलियों में बेहतर होता है; सिर्फ़ इससे बुद्धि नहीं बढ़ती, इसलिए बातचीत, पढ़ना और खेलना जारी रखिए।
+Which class this is in five school systems ¦ પાંચ શાળા પદ્ધતિમાં આ કયું ધોરણ છે ¦ पाँच स्कूल प्रणालियों में यह कौन सी कक्षा है
+Festivals ¦ તહેવારો ¦ त्योहार
+activities ¦ પ્રવૃત્તિ ¦ गतिविधियाँ
+17 through the year ¦ આખા વર્ષના 17 તહેવાર ¦ साल भर के 17 त्योहार
+A story, something to make and a puzzle for each one ¦ દરેક માટે એક વાર્તા, હાથે બનાવવાનું કંઈક અને એક કોયડો ¦ हर एक के लिए एक कहानी, हाथ से बनाने की चीज़ और एक पहेली
+Every festival has a story, and every story has a question in it. Here is something small for 17 festivals of the year: a story to tell in two minutes, something to make with your hands, and a puzzle. ¦ દરેક તહેવારની એક વાર્તા છે, અને દરેક વાર્તામાં એક પ્રશ્ન છે. અહીં વર્ષના 17 તહેવાર માટે નાનું નાનું કંઈક છે: બે મિનિટમાં કહેવાય એવી વાર્તા, હાથે બનાવવાનું કંઈક, અને એક કોયડો. ¦ हर त्योहार की एक कहानी है, और हर कहानी में एक सवाल है। यहाँ साल के 17 त्योहारों के लिए थोड़ा-थोड़ा कुछ है: दो मिनट में सुनाने की कहानी, हाथ से बनाने की चीज़, और एक पहेली।
+The stories are told as many families tell them. Yours may be a little different, and that is a lovely thing to talk about. Most activities suit ages 4 to 12. Older children can read the story aloud and explain the puzzle. ¦ વાર્તાઓ ઘણાં ઘરોમાં કહેવાય છે તે રીતે લખી છે. તમારા ઘરની વાત થોડી જુદી હોઈ શકે, અને તેના વિશે વાત કરવાની મજા આવે. મોટા ભાગની પ્રવૃત્તિ 4 થી 12 વર્ષ માટે છે. મોટાં બાળકો વાર્તા મોટેથી વાંચે અને કોયડો સમજાવે. ¦ कहानियाँ वैसे ही लिखी हैं जैसे कई घरों में सुनाई जाती हैं। आपके घर की कहानी थोड़ी अलग हो सकती है, और उस पर बात करना बहुत अच्छा रहेगा। ज़्यादातर गतिविधियाँ 4 से 12 साल के लिए हैं। बड़े बच्चे कहानी पढ़कर सुनाएँ और पहेली समझाएँ।
+The story ¦ વાર્તા ¦ कहानी
+Talk about it: ¦ વાત કરો: ¦ बात कीजिए:
+Eye safety at this festival ¦ આ તહેવારમાં આંખની સંભાળ ¦ इस त्योहार में आँखों की देखभाल
+The puzzle ¦ કોયડો ¦ पहेली
+How this festival began and why it is celebrated ¦ આ તહેવાર કેવી રીતે શરૂ થયો અને કેમ ઉજવાય છે ¦ यह त्योहार कैसे शुरू हुआ और क्यों मनाया जाता है
+Colours, sparks, kite thread and sticks are the four things that hurt eyes at festivals. If something gets into an eye, do not rub it. Rinse with clean water, and see an eye doctor the same day if there is pain, redness or blurred sight. After a blow or a burn, go at once. ¦ તહેવારોમાં આંખને ઈજા કરતી ચાર વસ્તુ: રંગ, તણખા, પતંગનો દોરો અને દાંડિયા. આંખમાં કંઈ જાય તો ચોળશો નહીં. ચોખ્ખા પાણીથી ધોવો, અને દુખાવો, લાલાશ કે ઝાંખું દેખાય તો એ જ દિવસે આંખના ડૉક્ટરને બતાવો. વાગ્યું હોય કે દાઝ્યા હોય તો તરત જાઓ. ¦ त्योहारों में आँखों को चोट पहुँचाने वाली चार चीज़ें: रंग, चिंगारी, पतंग का माँझा और डांडिया। आँख में कुछ चला जाए तो मलिए मत। साफ़ पानी से धोइए, और दर्द, लाली या धुंधलापन हो तो उसी दिन आँखों के डॉक्टर को दिखाइए। चोट लगे या जल जाए तो तुरंत जाइए।
+Indian Festival Stories, Crafts and Puzzles for Children ¦ બાળકો માટે તહેવારોની વાર્તા, હસ્તકળા અને કોયડા ¦ बच्चों के लिए त्योहारों की कहानियाँ, हस्तकला और पहेलियाँ
+A short story, something to make and a puzzle for 17 Indian festivals, from Uttarayan and Holi to Navratri, Diwali and Gita Jayanti. Free for parents. ¦ ઉત્તરાયણ અને હોળીથી નવરાત્રિ, દિવાળી અને ગીતા જયંતી સુધી 17 તહેવાર માટે ટૂંકી વાર્તા, હાથે બનાવવાનું કંઈક અને એક કોયડો. માતા-પિતા માટે મફત. ¦ उत्तरायण और होली से नवरात्रि, दिवाली और गीता जयंती तक 17 त्योहारों के लिए छोटी कहानी, हाथ से बनाने की चीज़ और एक पहेली। माता-पिता के लिए मुफ़्त।
+Festivals with children ¦ બાળકો સાથે તહેવાર ¦ बच्चों के साथ त्योहार
+A story, something to make and a puzzle for each festival ¦ દરેક તહેવાર માટે એક વાર્તા, હાથે બનાવવાનું કંઈક અને એક કોયડો ¦ हर त्योहार के लिए एक कहानी, हाथ से बनाने की चीज़ और एक पहेली
+Start in January ¦ જાન્યુઆરીથી શરૂ કરો ¦ जनवरी से शुरू करें

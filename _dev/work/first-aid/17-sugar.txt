@@ -1,0 +1,32 @@
+@slug first-aid-low-sugar-fainting
+@icon fa-cubes-stacked
+@group 4
+@title Low Sugar and Fainting: First Aid for Diabetes at Home
+@desc What to do when sugar drops too low in a person with diabetes, or when someone faints: sugar now, legs up, and danger signs. In three languages.
+@name Low sugar, fainting || शुगर कम होना, चक्कर आना || સુગર ઘટવી, ચક્કર આવવા
+@sub Shaky and sweating with diabetes? Give sugar now || डायबिटीज़ में कँपकँपी और पसीना? अभी चीनी दें || ડાયાબિટીસમાં ધ્રુજારી અને પરસેવો? હમણાં ખાંડ આપો
+@say Shaking, sweating, giddy, sudden fall || कँपकँपी, पसीना, चक्कर, अचानक गिरना || ધ્રુજારી, પરસેવો, ચક્કર, અચાનક પડવું
+C The person **cannot swallow, is having a fit, or cannot be woken** || व्यक्ति **निगल न सके, दौरा पड़े, या जगाने पर न जागे** || વ્યક્તિ **ગળી ન શકે, ખેંચ આવે, અથવા જગાડવાથી ન જાગે**
+C **No better after two rounds of sugar** || **दो बार चीनी देने पर भी** आराम न हो || **બે વાર ખાંડ આપ્યા પછી પણ** રાહત ન થાય
+C A faint came with **chest pain, breathlessness, weakness on one side**, during exercise, or in pregnancy || बेहोशी के साथ **छाती में दर्द, साँस फूलना, एक तरफ़ कमज़ोरी** हो, कसरत करते हुए या गर्भावस्था में हो || બેભાન થવા સાથે **છાતીમાં દુખાવો, શ્વાસ ચઢવો, એક બાજુ નબળાઈ** હોય, કસરત કરતાં કે ગર્ભાવસ્થામાં થાય
+# Low sugar in diabetes || डायबिटीज़ में शुगर कम || ડાયાબિટીસમાં સુગર ઓછી
+= Signs: shaking, sweating, hunger, fast heartbeat, blurred sight, irritable or odd behaviour. On the meter, below 70 mg/dL. No meter? Treat as low sugar. || लक्षण: कँपकँपी, पसीना, भूख, तेज़ धड़कन, धुंधला दिखना, चिड़चिड़ापन या अजीब व्यवहार। मशीन पर 70 mg/dL से कम। मशीन नहीं है? कम शुगर मानकर चलें। || લક્ષણ: ધ્રુજારી, પરસેવો, ભૂખ, ઝડપી ધબકારા, ઝાંખું દેખાવું, ચીડ કે વિચિત્ર વર્તન. મશીન પર 70 mg/dL થી ઓછું. મશીન નથી? ઓછી સુગર માનીને ચાલો.
+1 If awake and able to swallow, give **3 to 4 teaspoons of sugar or glucose powder in half a glass of water**, or a small glass of fruit juice or ordinary (not diet) cold drink. || होश में हों और निगल सकें तो **आधा गिलास पानी में 3 से 4 छोटे चम्मच चीनी या ग्लूकोज़**, या छोटा गिलास फलों का रस या साधारण (डाइट नहीं) कोल्ड ड्रिंक दें। || ભાનમાં હોય અને ગળી શકે તો **અડધા ગ્લાસ પાણીમાં 3 થી 4 નાની ચમચી ખાંડ કે ગ્લુકોઝ**, અથવા નાનો ગ્લાસ ફળનો રસ કે સાદું (ડાયેટ નહીં) ઠંડું પીણું આપો.
+1 **Wait 15 minutes** and check again. Still low or unwell? Give the same once more. || **15 मिनट रुकें** और फिर जाँचें। अब भी कम हो या तबीयत ठीक न हो तो एक बार और दें। || **15 મિનિટ રાહ જુઓ** અને ફરી તપાસો. હજી ઓછી હોય કે ઠીક ન લાગે તો એક વાર ફરી આપો.
+T 15 | Check again at zero || शून्य पर फिर जाँचें || શૂન્ય થાય ત્યારે ફરી તપાસો
+1 When better, give a **snack**: roti, biscuits, or milk and a banana. Tell the doctor, as the medicine dose may need a change. || आराम होने पर **कुछ खिलाएँ**: रोटी, बिस्कुट, या दूध और केला। डॉक्टर को बताएँ, दवा की मात्रा बदलनी पड़ सकती है। || રાહત થાય એટલે **કંઈક ખવડાવો**: રોટલી, બિસ્કિટ, અથવા દૂધ અને કેળું. ડૉક્ટરને કહો, દવાની માત્રા બદલવી પડી શકે.
+> Unconscious? Nothing by mouth. Lay the person on one side and call 112. || बेहोश हैं? मुँह से कुछ न दें। करवट लिटाएँ और 112 पर कॉल करें। || બેભાન છે? મોંથી કંઈ ન આપો. પડખે સુવડાવો અને 112 પર ફોન કરો.
+# Fainting || चक्कर खाकर गिरना || ચક્કર ખાઈને પડવું
+1 Lay the person flat and **raise the legs**. Loosen tight clothes and let in fresh air. A woman late in pregnancy should lie on her left side. || व्यक्ति को सीधा लिटाएँ और **पैर ऊपर उठाएँ**। तंग कपड़े ढीले करें, ताज़ी हवा आने दें। गर्भावस्था के आख़िरी महीनों में महिला को बाईं करवट लिटाएँ। || વ્યક્તિને સીધી સુવડાવો અને **પગ ઊંચા કરો**. તંગ કપડાં ઢીલાં કરો, તાજી હવા આવવા દો. ગર્ભાવસ્થાના છેલ્લા મહિનામાં સ્ત્રીને ડાબા પડખે સુવડાવો.
+P legs | Flat on the back, legs raised || पीठ के बल, पैर ऊपर || પીઠ પર સીધા, પગ ઊંચા
+1 They should wake **within a minute or two**. Let them sit up slowly. If they do not wake, **check breathing and call 112**. || **एक-दो मिनट में** होश आ जाना चाहिए। धीरे-धीरे बैठने दें। होश न आए तो **साँस देखें और 112 पर कॉल करें**। || **એક-બે મિનિટમાં** ભાન આવી જવું જોઈએ. ધીમે ધીમે બેસવા દો. ભાન ન આવે તો **શ્વાસ જુઓ અને 112 પર ફોન કરો**.
+X No insulin or diabetes tablet while the sugar is low. || शुगर कम हो तब इंसुलिन या डायबिटीज़ की गोली न दें। || સુગર ઓછી હોય ત્યારે ઇન્સ્યુલિન કે ડાયાબિટીસની ગોળી ન આપો.
+X No sweets, water or food into the mouth of someone who is not fully awake. || जो पूरे होश में न हो उसके मुँह में मिठाई, पानी या खाना न डालें। || જે પૂરા ભાનમાં ન હોય તેના મોંમાં મીઠાઈ, પાણી કે ખોરાક ન નાખો.
+X Do not use chocolate or mithai as the first choice. The fat slows the sugar down. || पहले चॉकलेट या मिठाई न दें। उसकी चिकनाई चीनी का असर धीमा करती है। || પહેલાં ચૉકલેટ કે મીઠાઈ ન આપો. તેની ચરબી ખાંડની અસર ધીમી કરે છે.
+H Low sugar after a diabetes tablet such as glimepiride, or in an older person. It can drop again for many hours. || ग्लिमेपिराइड जैसी गोली के बाद या बुज़ुर्ग में शुगर कम हुई हो। कई घंटे तक फिर गिर सकती है। || ગ્લિમેપિરાઇડ જેવી ગોળી પછી કે વૃદ્ધમાં સુગર ઘટી હોય. કેટલાય કલાક સુધી ફરી ઘટી શકે છે.
+H The person faints again and again, or hit the head while falling. || बार-बार चक्कर खाकर गिरें, या गिरते समय सिर पर लगी हो। || વારંવાર ચક્કર ખાઈને પડે, અથવા પડતી વખતે માથામાં વાગ્યું હોય.
+. A small child needs less sugar than an adult. Ask your child's doctor for the right amount and write it on the emergency card. || छोटे बच्चे को बड़ों से कम चीनी चाहिए। सही मात्रा बच्चे के डॉक्टर से पूछकर इमरजेंसी कार्ड पर लिख लें। || નાના બાળકને મોટા કરતાં ઓછી ખાંડ જોઈએ. યોગ્ય માત્રા બાળકના ડૉક્ટરને પૂછીને ઇમરજન્સી કાર્ડ પર લખી લો.
+. If you are fasting and have diabetes, ask your doctor before the fast how to change your medicines. || डायबिटीज़ है और उपवास रखते हैं तो पहले डॉक्टर से दवा बदलने के बारे में पूछें। || ડાયાબિટીસ છે અને ઉપવાસ રાખો છો તો પહેલાં ડૉક્ટરને દવાના ફેરફાર વિશે પૂછો.
+@src Resuscitation Council UK, first aid guidelines 2025 | https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+@src US Centers for Disease Control, treating low blood sugar | https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html
+@src St John Ambulance, fainting | https://www.sja.org.uk/first-aid-advice/fainting/

@@ -1,0 +1,257 @@
+C G | Glaucoma || काला मोतिया (ग्लॉकोमा) || ઝામર (ગ્લુકોમા)
+C E | Eye surgery in the last 6 weeks || पिछले 6 हफ़्ते में आँख का ऑपरेशन || છેલ્લા 6 અઠવાડિયામાં આંખનું ઓપરેશન
+C R | Retina problem || पर्दे (रेटिना) की तकलीफ़ || પડદા (રેટિના)ની તકલીફ
+C P | Pregnancy || गर्भावस्था || ગર્ભાવસ્થા
+C B | High blood pressure || हाई ब्लड प्रेशर || હાઈ બ્લડ પ્રેશર
+C H | Heart disease || हृदय रोग || હૃદયરોગ
+C K | Back or neck problem || कमर या गर्दन की तकलीफ़ || કમર કે ગરદનની તકલીફ
+C O | Weak bones (osteoporosis) || कमज़ोर हड्डियाँ (ऑस्टियोपोरोसिस) || નબળાં હાડકાં (ઓસ્ટિયોપોરોસિસ)
+C J | Knee or hip pain || घुटने या कूल्हे का दर्द || ઘૂંટણ કે થાપાનો દુખાવો
+C V | Dizziness or poor balance || चक्कर या कमज़ोर संतुलन || ચક્કર કે નબળું સંતુલન
+C S | Other surgery or hernia || दूसरा ऑपरेशन या हर्निया || બીજું ઓપરેશન કે હર્નિયા
+
+N op | Wait. No poses until your eye surgeon says yes. || रुकिए। आँख के सर्जन के हाँ कहने तक कोई आसन नहीं। || રાહ જુઓ. આંખના સર્જન હા પાડે ત્યાં સુધી કોઈ આસન નહીં.
+N oppos | Lie or sit only in the position your surgeon has told you. || केवल उसी स्थिति में लेटें या बैठें जो सर्जन ने बताई है। || સર્જને કહી હોય તે જ સ્થિતિમાં સૂઓ કે બેસો.
+N optouch | Do not touch your face. Breathe softly through both nostrils instead. || चेहरे को न छुएँ। इसके बजाय दोनों नासिका से धीरे साँस लें। || ચહેરાને અડશો નહીં. તેના બદલે બંને નસકોરાંથી ધીમે શ્વાસ લો.
+N head | Leave this out. Eye pressure goes up while the head is low. || इसे छोड़ दें। सिर नीचे रहने पर आँख का दबाव बढ़ता है। || આ છોડી દો. માથું નીચું રહે ત્યારે આંખનું દબાણ વધે છે.
+N headr | Leave this out. Avoid low-head poses until your eye doctor agrees. || इसे छोड़ दें। आँख के डॉक्टर की अनुमति तक सिर नीचे वाले आसन न करें। || આ છોડી દો. આંખના ડૉક્ટર હા પાડે ત્યાં સુધી માથું નીચું રહે તેવાં આસન ન કરો.
+N strain | Leave this out. It asks for strain. || इसे छोड़ दें। इसमें ज़ोर लगता है। || આ છોડી દો. તેમાં જોર પડે છે.
+N belly | Leave this out. It presses or stretches the belly. || इसे छोड़ दें। इससे पेट पर दबाव या खिंचाव आता है। || આ છોડી દો. તેનાથી પેટ પર દબાણ કે ખેંચાણ આવે છે.
+N onback | Leave this out from the fourth month. Do not lie flat on your back for long. || चौथे महीने से इसे छोड़ दें। पीठ के बल देर तक सीधे न लेटें। || ચોથા મહિનાથી આ છોડી દો. પીઠ પર લાંબો સમય સીધા ન સૂઓ.
+N twist | Leave this out. Turning the spine strongly can hurt you. || इसे छोड़ दें। रीढ़ को ज़ोर से मोड़ने से चोट लग सकती है। || આ છોડી દો. કરોડને જોરથી વાળવાથી ઈજા થઈ શકે.
+N round | Leave this out. Rounding a weak spine under load can crack a bone. || इसे छोड़ दें। कमज़ोर रीढ़ को आगे गोल मोड़ने से हड्डी में दरार आ सकती है। || આ છોડી દો. નબળી કરોડને આગળ ગોળ વાળવાથી હાડકામાં તિરાડ પડી શકે.
+N chairsit | Sit on a chair instead. || इसके बजाय कुर्सी पर बैठें। || તેના બદલે ખુરશી પર બેસો.
+N hold | Hold a wall or a firm chair the whole time. || पूरे समय दीवार या मज़बूत कुर्सी पकड़े रखें। || આખો સમય દીવાલ કે મજબૂત ખુરશી પકડી રાખો.
+N flat | Keep both heels on the floor. || दोनों एड़ियाँ ज़मीन पर रखें। || બંને એડી જમીન પર રાખો.
+N toe | Keep the toes of the lifted foot on the floor. || उठे पैर की उँगलियाँ ज़मीन पर ही रखें। || ઊંચા પગની આંગળીઓ જમીન પર જ રાખો.
+N low | Bring the arms down after two breaths. || दो साँस बाद हाथ नीचे ले आएँ। || બે શ્વાસ પછી હાથ નીચે લાવો.
+N short | Stay for two breaths only, with hands on the hips. || केवल दो साँसों तक आसन में रहें, साँस चलने दें। हाथ कमर पर रखें। || ફક્ત બે શ્વાસ સુધી આસનમાં રહો, શ્વાસ ચાલુ રાખો. હાથ કમર પર રાખો.
+N small | Make it a small movement. Stop well before any pain. || छोटी हलचल करें। दर्द से काफ़ी पहले रुक जाएँ। || નાની હલચલ કરો. દુખાવો થાય તે પહેલાં જ અટકો.
+N seat | Rest the lower hand on a chair seat, so your head stays high. || नीचे वाला हाथ कुर्सी की सीट पर रखें, ताकि सिर ऊँचा रहे। || નીચેનો હાથ ખુરશીની સીટ પર ટેકવો, જેથી માથું ઊંચું રહે.
+N level | Do not let the head hang. Keep it level with the back. || सिर लटकने न दें। उसे पीठ की सीध में रखें। || માથું લટકવા ન દો. તેને પીઠની સીધમાં રાખો.
+N fists | Rest the forehead on a firm cushion or a chair seat, not on the floor. || माथा ज़मीन पर नहीं, सख़्त तकिए या कुर्सी की सीट पर टिकाएँ। || કપાળ જમીન પર નહીં, કઠણ ઓશીકા કે ખુરશીની સીટ પર ટેકવો.
+N knees | Keep the knees wide apart, so there is room for the belly. || घुटने दूर-दूर रखें, ताकि पेट के लिए जगह रहे। || ઘૂંટણ પહોળા રાખો, જેથી પેટ માટે જગ્યા રહે.
+N pad | Put a folded blanket under the knees. || घुटनों के नीचे मोड़ा हुआ कंबल रखें। || ઘૂંટણ નીચે વાળેલો ધાબળો મૂકો.
+N elbows | Stay low, with the elbows on the floor. Keep breathing. || नीचे ही रहें, कोहनियाँ ज़मीन पर। साँस चलती रहे। || નીચા રહો, કોણી જમીન પર. શ્વાસ ચાલુ રાખો.
+N breathe | Do not hold your breath or push. || साँस न रोकें, ज़ोर न लगाएँ। || શ્વાસ ન રોકો, જોર ન કરો.
+N lift | Lift only a little, for two breaths. Leave it out if your disease is advanced. || थोड़ा ही उठें, दो साँस तक। रोग बढ़ा हुआ हो तो छोड़ दें। || થોડું જ ઊંચકો, બે શ્વાસ સુધી. રોગ આગળ વધેલો હોય તો છોડી દો.
+N open | Turn gently away from the bent knee, not towards it. || मुड़े घुटने की ओर नहीं, उससे दूर धीरे मुड़ें। || વાળેલા ઘૂંટણ તરફ નહીં, તેનાથી દૂર ધીમે વળો.
+N side | Lie on your left side, with a pillow between the knees. || बाईं करवट लेटें, घुटनों के बीच तकिया रखें। || ડાબે પડખે સૂઓ, ઘૂંટણ વચ્ચે ઓશીકું રાખો.
+N prop | If lying flat makes you breathless, raise your head and back on pillows. || सीधे लेटने से साँस फूले, तो सिर और पीठ तकियों पर ऊँचे रखें। || સીધા સૂવાથી શ્વાસ ચડે, તો માથું અને પીઠ ઓશીકાં પર ઊંચાં રાખો.
+N eyes | Turn the head to one side. Do not rest your eyes on your arms. || सिर एक ओर घुमाएँ। आँखें बाँहों पर न टिकाएँ। || માથું એક બાજુ ફેરવો. આંખો હાથ પર ન ટેકવો.
+N headdown | Keep the head on the floor. Do not lift it to the knee. || सिर ज़मीन पर ही रखें। घुटने तक न उठाएँ। || માથું જમીન પર જ રાખો. ઘૂંટણ સુધી ન ઊંચકો.
+N soft | Breathe out softly, without force. || धीरे साँस छोड़ें, ज़ोर से नहीं। || ધીમે શ્વાસ છોડો, જોરથી નહીં.
+N ask | Ask your surgeon first. || पहले अपने सर्जन से पूछें। || પહેલાં તમારા સર્જનને પૂછો.
+N slow | Come up slowly and sit for a minute before you stand. || धीरे उठें और खड़े होने से पहले एक मिनट बैठें। || ધીમે ઊઠો અને ઊભા થતા પહેલાં એક મિનિટ બેસો.
+N prop2 | Keep the legs flat and the head on a pillow instead. || इसके बजाय पैर सीधे रखें और सिर तकिए पर। || તેના બદલે પગ સીધા રાખો અને માથું ઓશીકા પર.
+N ophum | Wait until your eye surgeon says yes. || आँख के सर्जन के हाँ कहने तक रुकें। || આંખના સર્જન હા પાડે ત્યાં સુધી રાહ જુઓ.
+
+P samasthiti | Samasthiti || समस्थिति || સમસ્થિતિ | Standing still || सीधे खड़े रहना || સ્થિર ઊભા રહેવું
+- Stand with the feet a little apart and the weight even on both. || पैर थोड़े दूर रखकर खड़े हों, वज़न दोनों पर बराबर रखें। || પગ થોડા દૂર રાખીને ઊભા રહો, વજન બંને પર સરખું રાખો.
+- Let the arms hang. Relax the shoulders and jaw. || हाथ ढीले छोड़ें। कंधे और जबड़ा ढीला रखें। || હાથ ઢીલા છોડો. ખભા અને જડબું ઢીલાં રાખો.
+b 5 quiet breaths || 5 शांत साँसें || 5 શાંત શ્વાસ
+c E:x.op V:~hold
+
+P tadasana | Tadasana || ताड़ासन || તાડાસન | Palm tree || ताड़ का पेड़ || તાડનું ઝાડ
+- Stand with the feet a little apart. Look at one point in front of you. || पैर थोड़े दूर रखकर खड़े हों। सामने एक बिंदु पर देखें। || પગ થોડા દૂર રાખીને ઊભા રહો. સામે એક બિંદુ પર જુઓ.
+- Breathe in and raise both arms. Stretch upwards. || साँस लेते हुए दोनों हाथ ऊपर उठाएँ। ऊपर की ओर खिंचें। || શ્વાસ લેતાં બંને હાથ ઊંચા કરો. ઉપરની તરફ ખેંચાઓ.
+- If you are steady, lift the heels. Breathe out and come down. || स्थिर हों तो एड़ियाँ उठाएँ। साँस छोड़ते हुए नीचे आएँ। || સ્થિર હો તો એડી ઊંચી કરો. શ્વાસ છોડતાં નીચે આવો.
+b Stay 3 breaths, 3 times || 3 साँसों तक आसन में रहें, 3 बार || 3 શ્વાસ સુધી આસનમાં રહો, 3 વાર
+e Keep the heels down, or stand near a wall. || एड़ियाँ नीचे रखें, या दीवार के पास खड़े हों। || એડી નીચે રાખો, અથવા દીવાલ પાસે ઊભા રહો.
+c E:x.op V:~hold J:~flat B:~low H:~low P:~flat
+
+P vrikshasana | Vrikshasana || वृक्षासन || વૃક્ષાસન | Tree || पेड़ || ઝાડ
+- Stand near a wall. Put your weight on one leg. || दीवार के पास खड़े हों। वज़न एक पैर पर लें। || દીવાલ પાસે ઊભા રહો. વજન એક પગ પર લો.
+- Place the other foot on the inner calf or thigh, never on the knee. || दूसरा पैर भीतरी पिंडली या जाँघ पर रखें, घुटने पर कभी नहीं। || બીજો પગ અંદરની પિંડી કે સાથળ પર મૂકો, ઘૂંટણ પર કદી નહીં.
+- Join the palms at the chest or above the head. Then change legs. || हथेलियाँ छाती के सामने या सिर के ऊपर जोड़ें। फिर पैर बदलें। || હથેળીઓ છાતી પાસે કે માથા ઉપર જોડો. પછી પગ બદલો.
+b 3 to 5 breaths on each leg || हर पैर पर 3 से 5 साँस || દરેક પગ પર 3 થી 5 શ્વાસ
+e Keep the toes of the lifted foot on the floor. || उठे पैर की उँगलियाँ ज़मीन पर रखें। || ઊંચા પગની આંગળીઓ જમીન પર રાખો.
+c E:x.op V:~hold O:~hold P:~hold J:~toe B:~low H:~low
+
+P trikonasana | Trikonasana || त्रिकोणासन || ત્રિકોણાસન | Triangle || त्रिकोण || ત્રિકોણ
+- Stand with the feet wide apart. Turn one foot out. || पैर दूर रखकर खड़े हों। एक पंजा बाहर घुमाएँ। || પગ પહોળા રાખીને ઊભા રહો. એક પંજો બહાર ફેરવો.
+- Raise the arms to shoulder height. Breathe out and bend sideways over that foot. || हाथ कंधे की ऊँचाई तक उठाएँ। साँस छोड़ते हुए उसी पैर की ओर बगल में झुकें। || હાથ ખભાની ઊંચાઈએ લાવો. શ્વાસ છોડતાં એ પગ તરફ બાજુમાં નમો.
+- Rest the lower hand on the shin. Breathe in to come up, then change sides. || नीचे वाला हाथ पिंडली पर रखें। साँस लेते हुए उठें, फिर दूसरी ओर करें। || નીચેનો હાથ પિંડી પર મૂકો. શ્વાસ લેતાં ઊઠો, પછી બીજી બાજુ કરો.
+b 3 breaths on each side || हर ओर 3 साँस || દરેક બાજુ 3 શ્વાસ
+e Rest the lower hand on a chair seat. || नीचे वाला हाथ कुर्सी की सीट पर रखें। || નીચેનો હાથ ખુરશીની સીટ પર મૂકો.
+c E:x.op G:~seat R:~seat K:~small O:~small V:~hold P:~seat S:x.belly B:~seat H:~seat J:~small
+
+P virabhadrasana | Virabhadrasana 2 || वीरभद्रासन 2 || વીરભદ્રાસન 2 | Warrior || वीर || યોદ્ધા
+- Step the feet wide apart. Turn one foot out. || पैर काफ़ी दूर रखें। एक पंजा बाहर घुमाएँ। || પગ ઘણા પહોળા રાખો. એક પંજો બહાર ફેરવો.
+- Bend that knee until it is above the ankle. Keep the other leg straight. || वह घुटना मोड़ें, जब तक वह टखने के ऊपर आ जाए। दूसरा पैर सीधा रखें। || એ ઘૂંટણ ઘૂંટી ઉપર આવે ત્યાં સુધી વાળો. બીજો પગ સીધો રાખો.
+- Stretch the arms out at shoulder height and look over the front hand. || हाथ कंधे की ऊँचाई पर फैलाएँ और आगे वाले हाथ के पार देखें। || હાથ ખભાની ઊંચાઈએ ફેલાવો અને આગળના હાથની પાર જુઓ.
+b 3 to 5 breaths on each side || हर ओर 3 से 5 साँस || દરેક બાજુ 3 થી 5 શ્વાસ
+e Bend the knee less, with hands on the hips. || घुटना कम मोड़ें, हाथ कमर पर रखें। || ઘૂંટણ ઓછો વાળો, હાથ કમર પર રાખો.
+c E:x.op J:~small V:~hold O:~hold P:~hold B:~short H:~short S:~ask
+
+P utkatasana | Utkatasana || उत्कटासन || ઉત્કટાસન | Chair pose || कुर्सी जैसा आसन || ખુરશી જેવું આસન
+- Stand with the feet hip-width apart. || पैर कूल्हों जितने दूर रखकर खड़े हों। || પગ થાપા જેટલા દૂર રાખીને ઊભા રહો.
+- Breathe out and sit back, as if on a chair. Keep the heels down. || साँस छोड़ते हुए पीछे बैठें, जैसे कुर्सी पर। एड़ियाँ नीचे रखें। || શ્વાસ છોડતાં પાછળ બેસો, જાણે ખુરશી પર. એડી નીચે રાખો.
+- Raise the arms and keep breathing. Then stand up. || हाथ उठाएँ और साँस लेते रहें। फिर खड़े हो जाएँ। || હાથ ઊંચા કરો અને શ્વાસ લેતા રહો. પછી ઊભા થાઓ.
+b 3 breaths, 3 times || 3 साँस, 3 बार || 3 શ્વાસ, 3 વાર
+e Do it with your back against a wall. || पीठ दीवार से लगाकर करें। || પીઠ દીવાલને અડાડીને કરો.
+c E:x.op J:~small V:~hold B:~short H:~short G:~breathe R:~breathe P:~hold S:~ask
+
+P marjari+bitila | Marjari and Bitilasana || मार्जरी और बिटिलासन || માર્જરી અને બિટિલાસન | Cat and cow || बिल्ली और गाय || બિલાડી અને ગાય
+- Come on to your hands and knees. Hands under shoulders, knees under hips. || हाथों और घुटनों पर आएँ। हाथ कंधों के नीचे, घुटने कूल्हों के नीचे। || હાથ અને ઘૂંટણ પર આવો. હાથ ખભાની નીચે, ઘૂંટણ થાપાની નીચે.
+- Breathe out and round the back, like a cat. || साँस छोड़ते हुए पीठ गोल करें, बिल्ली की तरह। || શ્વાસ છોડતાં પીઠ ગોળ કરો, બિલાડીની જેમ.
+- Breathe in, let the back dip a little and look ahead, like a cow. || साँस लेते हुए पीठ थोड़ी नीचे करें और सामने देखें, गाय की तरह। || શ્વાસ લેતાં પીઠ થોડી નીચે કરો અને સામે જુઓ, ગાયની જેમ.
+b 6 slow rounds || 6 धीमे चक्र || 6 ધીમા ચક્ર
+e Do the same movement sitting on a chair. || यही हलचल कुर्सी पर बैठकर करें। || આ જ હલચલ ખુરશી પર બેસીને કરો.
+c E:x.op J:~pad G:~level R:~level K:~small O:~small P:~small S:~ask
+
+P shashankasana | Shashankasana || शशांकासन || શશાંકાસન | Rabbit || खरगोश || સસલું
+- Kneel and sit back on your heels. || घुटने टेककर एड़ियों पर बैठें। || ઘૂંટણિયે પડીને એડી પર બેસો.
+- Breathe out and fold forward. Rest the forehead on the mat. || साँस छोड़ते हुए आगे झुकें। माथा चटाई पर टिकाएँ। || શ્વાસ છોડતાં આગળ નમો. કપાળ ચટાઈ પર ટેકવો.
+- Let the arms rest and the shoulders soften. Come up slowly. || हाथों को आराम दें, कंधे ढीले छोड़ें। धीरे उठें। || હાથને આરામ આપો, ખભા ઢીલા છોડો. ધીમે ઊઠો.
+b 5 easy breaths || 5 सहज साँसें || 5 સહજ શ્વાસ
+e Rest the forehead on a cushion. || माथा तकिए पर टिकाएँ। || કપાળ ઓશીકા પર ટેકવો.
+c E:x.op G:~fists R:~fists B:~fists H:~fists V:~slow O:x.round K:~small J:x.chairsit P:~knees S:~ask
+
+P bhujangasana | Bhujangasana || भुजंगासन || ભુજંગાસન | Snake || साँप || સાપ
+- Lie on your front, with the hands beside the chest. || पेट के बल लेटें, हाथ छाती के पास रखें। || પેટ પર સૂઓ, હાથ છાતી પાસે રાખો.
+- Breathe in and lift the head and chest. Keep the elbows bent. || साँस लेते हुए सिर और छाती उठाएँ। कोहनियाँ मुड़ी रखें। || શ્વાસ લેતાં માથું અને છાતી ઊંચકો. કોણી વાળેલી રાખો.
+- Keep the shoulders away from the ears. Breathe out and come down. || कंधे कानों से दूर रखें। साँस छोड़ते हुए नीचे आएँ। || ખભા કાનથી દૂર રાખો. શ્વાસ છોડતાં નીચે આવો.
+b 3 breaths, 3 times || 3 साँस, 3 बार || 3 શ્વાસ, 3 વાર
+e Stay on the elbows. || कोहनियों पर ही रहें। || કોણી પર જ રહો.
+c E:x.op P:x.belly S:x.belly K:~elbows O:~elbows G:~breathe R:~elbows B:~elbows H:~elbows
+
+P shalabhasana | Ardha Shalabhasana || अर्ध शलभासन || અર્ધ શલભાસન | Half locust || आधा टिड्डी आसन || અડધું તીડ આસન
+- Lie on your front, with the arms beside the body. || पेट के बल लेटें, हाथ शरीर के पास रखें। || પેટ પર સૂઓ, હાથ શરીર પાસે રાખો.
+- Breathe in and lift one straight leg a little. Keep the hips down. || साँस लेते हुए एक सीधा पैर थोड़ा उठाएँ। कूल्हे नीचे रखें। || શ્વાસ લેતાં એક સીધો પગ થોડો ઊંચકો. થાપા નીચે રાખો.
+- Breathe out and lower it. Then the other leg. || साँस छोड़ते हुए नीचे लाएँ। फिर दूसरा पैर। || શ્વાસ છોડતાં નીચે લાવો. પછી બીજો પગ.
+b 4 times each leg, 1 breath up || हर पैर से 4 बार, 1 साँस ऊपर || દરેક પગે 4 વાર, 1 શ્વાસ ઉપર
+c E:x.op P:x.belly S:x.belly B:x.strain H:x.strain R:x.strain G:~breathe K:~small
+
+P setu | Setu Bandhasana || सेतु बंधासन || સેતુ બંધાસન | Bridge || पुल || પુલ
+- Lie on your back. Bend the knees, feet flat and close to the hips. || पीठ के बल लेटें। घुटने मोड़ें, पैर ज़मीन पर, कूल्हों के पास। || પીઠ પર સૂઓ. ઘૂંટણ વાળો, પગ જમીન પર, થાપા પાસે.
+- Breathe in and lift the hips. Do not turn the head. || साँस लेते हुए कूल्हे उठाएँ। सिर न घुमाएँ। || શ્વાસ લેતાં થાપા ઊંચકો. માથું ન ફેરવો.
+- Breathe out and lower the back slowly. || साँस छोड़ते हुए पीठ धीरे नीचे लाएँ। || શ્વાસ છોડતાં પીઠ ધીમે નીચે લાવો.
+b 3 breaths, 3 times || 3 साँस, 3 बार || 3 શ્વાસ, 3 વાર
+e Lift the hips only a little. || कूल्हे थोड़े ही उठाएँ। || થાપા થોડા જ ઊંચકો.
+c E:x.op G:~lift R:x.headr P:x.onback B:~lift H:~lift K:~small S:x.belly
+
+P vakrasana | Vakrasana || वक्रासन || વક્રાસન | Seated twist || बैठकर मुड़ना || બેસીને વળવું
+- Sit with the legs straight. Bend one knee and put that foot beside the other knee. || पैर सीधे करके बैठें। एक घुटना मोड़कर पंजा दूसरे घुटने के पास रखें। || પગ સીધા કરીને બેસો. એક ઘૂંટણ વાળીને પંજો બીજા ઘૂંટણ પાસે મૂકો.
+- Sit tall. Put one hand behind you and turn towards the bent knee. || सीधे बैठें। एक हाथ पीछे रखें और मुड़े घुटने की ओर मुड़ें। || ટટ્ટાર બેસો. એક હાથ પાછળ મૂકો અને વાળેલા ઘૂંટણ તરફ વળો.
+- Turn from the ribs, not by pulling. Then change sides. || पसलियों से मुड़ें, खींचकर नहीं। फिर दूसरी ओर करें। || પાંસળીઓથી વળો, ખેંચીને નહીં. પછી બીજી બાજુ કરો.
+b 3 breaths on each side || हर ओर 3 साँस || દરેક બાજુ 3 શ્વાસ
+e Twist gently on a chair. || कुर्सी पर बैठकर धीरे मुड़ें। || ખુરશી પર બેસીને ધીમે વળો.
+c E:x.op P:~open S:x.belly K:x.twist O:x.twist J:~small G:~breathe R:~breathe
+
+P simhasana | Simhasana || सिंहासन || સિંહાસન | Lion || शेर || સિંહ
+- Kneel and sit back on your heels, hands on the knees. || घुटने टेककर एड़ियों पर बैठें, हाथ घुटनों पर। || ઘૂંટણિયે પડીને એડી પર બેસો, હાથ ઘૂંટણ પર.
+- Breathe in through the nose. || नाक से साँस लें। || નાકથી શ્વાસ લો.
+- Open the mouth, put out the tongue and breathe out with a long "haaa". || मुँह खोलें, जीभ बाहर निकालें और लंबे "हाऽऽ" के साथ साँस छोड़ें। || મોં ખોલો, જીભ બહાર કાઢો અને લાંબા "હાઽઽ" સાથે શ્વાસ છોડો.
+b 3 times || 3 बार || 3 વાર
+c E:x.op J:x.chairsit G:~soft R:~soft B:~soft H:~soft
+
+P bhadrasana | Bhadrasana || भद्रासन || ભદ્રાસન | Butterfly || तितली || પતંગિયું
+- Sit tall and bring the soles of the feet together. || सीधे बैठें और दोनों तलवे मिलाएँ। || ટટ્ટાર બેસો અને બંને તળિયાં ભેગાં કરો.
+- Hold the feet. Let the knees sink by themselves. || पैर पकड़ें। घुटनों को अपने आप नीचे आने दें। || પગ પકડો. ઘૂંટણને આપમેળે નીચે આવવા દો.
+- Do not push the knees down. || घुटनों को दबाएँ नहीं। || ઘૂંટણને દબાવો નહીં.
+b 5 to 8 breaths || 5 से 8 साँस || 5 થી 8 શ્વાસ
+e Sit on a folded blanket. || मोड़े हुए कंबल पर बैठें। || વાળેલા ધાબળા પર બેસો.
+c E:x.op J:~small
+
+P pavanmukt | Ek Pada Pavanamuktasana || एक पाद पवनमुक्तासन || એક પાદ પવનમુક્તાસન | One knee to the chest || एक घुटना छाती की ओर || એક ઘૂંટણ છાતી તરફ
+- Lie on your back. Bend one knee towards the chest. || पीठ के बल लेटें। एक घुटना छाती की ओर मोड़ें। || પીઠ પર સૂઓ. એક ઘૂંટણ છાતી તરફ વાળો.
+- Hold it with both hands. Keep the head down. || दोनों हाथों से पकड़ें। सिर नीचे ही रखें। || બંને હાથે પકડો. માથું નીચે જ રાખો.
+- Breathe into the belly. Then change legs. || पेट तक साँस लें। फिर पैर बदलें। || પેટ સુધી શ્વાસ લો. પછી પગ બદલો.
+b 5 breaths on each side || हर ओर 5 साँस || દરેક બાજુ 5 શ્વાસ
+c E:x.op P:x.belly S:x.belly O:~headdown K:~small J:~small
+
+P shavasana | Shavasana || शवासन || શવાસન | Lying in rest || लेटकर विश्राम || સૂઈને વિશ્રામ
+- Lie on your back with the legs a little apart and the palms up. || पीठ के बल लेटें, पैर थोड़े दूर, हथेलियाँ ऊपर। || પીઠ પર સૂઓ, પગ થોડા દૂર, હથેળી ઉપર.
+- Close the eyes. Let each part grow heavy, from the feet to the face. || आँखें बंद करें। पैरों से चेहरे तक हर अंग को भारी होने दें। || આંખો બંધ કરો. પગથી ચહેરા સુધી દરેક અંગને ભારે થવા દો.
+- Do nothing with the breath. Get up slowly, from one side. || साँस के साथ कुछ न करें। करवट लेकर धीरे उठें। || શ્વાસ સાથે કંઈ ન કરો. પડખું ફરીને ધીમે ઊઠો.
+b 3 to 5 minutes || 3 से 5 मिनट || 3 થી 5 મિનિટ
+e Put a pillow under the head and one under the knees. || एक तकिया सिर के नीचे और एक घुटनों के नीचे रखें। || એક ઓશીકું માથા નીચે અને એક ઘૂંટણ નીચે મૂકો.
+c E:~oppos P:~side H:~prop V:~slow
+
+P seat-breathe | Quiet sitting || शांत बैठना || શાંત બેસવું | On a chair || कुर्सी पर || ખુરશી પર
+- Sit with both feet flat on the floor and the back straight. || दोनों पैर ज़मीन पर टिकाकर, पीठ सीधी रखकर बैठें। || બંને પગ જમીન પર ટેકવીને, પીઠ સીધી રાખીને બેસો.
+- Rest the hands on the thighs. Feel the belly move as you breathe. || हाथ जाँघों पर रखें। साँस के साथ पेट का हिलना महसूस करें। || હાથ સાથળ પર રાખો. શ્વાસ સાથે પેટ હલે તે અનુભવો.
+b 10 easy breaths || 10 सहज साँसें || 10 સહજ શ્વાસ
+c E:~oppos
+
+P seat-cat+seat-cow | Marjari on a chair || कुर्सी पर मार्जरी आसन || ખુરશી પર માર્જરી આસન | Cat and cow, seated || बैठकर बिल्ली और गाय || બેસીને બિલાડી અને ગાય
+- Sit towards the front of the chair, hands on the knees. || कुर्सी पर थोड़ा आगे बैठें, हाथ घुटनों पर। || ખુરશી પર થોડા આગળ બેસો, હાથ ઘૂંટણ પર.
+- Breathe out and round the back a little. || साँस छोड़ते हुए पीठ थोड़ी गोल करें। || શ્વાસ છોડતાં પીઠ થોડી ગોળ કરો.
+- Breathe in, lift the chest and look ahead. || साँस लेते हुए छाती उठाएँ और सामने देखें। || શ્વાસ લેતાં છાતી ઊંચી કરો અને સામે જુઓ.
+b 6 slow rounds || 6 धीमे चक्र || 6 ધીમા ચક્ર
+c E:x.op K:~small O:~small S:~ask
+
+P seat-twist | Vakrasana on a chair || कुर्सी पर वक्रासन || ખુરશી પર વક્રાસન | Gentle turn || हल्का मोड़ || હળવો વળાંક
+- Sit tall. Put one hand on the opposite knee and the other on the chair. || सीधे बैठें। एक हाथ सामने वाले घुटने पर और दूसरा कुर्सी पर रखें। || ટટ્ટાર બેસો. એક હાથ સામેના ઘૂંટણ પર અને બીજો ખુરશી પર મૂકો.
+- Turn the chest slowly to that side. Do not pull with the arms. || छाती को धीरे उस ओर घुमाएँ। हाथों से न खींचें। || છાતીને ધીમે એ બાજુ ફેરવો. હાથથી ખેંચો નહીં.
+- Come back to the centre, then turn to the other side. || बीच में लौटें, फिर दूसरी ओर मुड़ें। || વચ્ચે પાછા આવો, પછી બીજી બાજુ વળો.
+b 3 breaths on each side || हर ओर 3 साँस || દરેક બાજુ 3 શ્વાસ
+c E:x.op K:~small O:x.twist S:~ask P:~small
+
+P tada-chair | Tadasana with a chair || कुर्सी के सहारे ताड़ासन || ખુરશીના ટેકે તાડાસન | One arm up || एक हाथ ऊपर || એક હાથ ઊંચો
+- Stand beside a firm chair and hold its back. || मज़बूत कुर्सी के पास खड़े होकर उसकी पीठ पकड़ें। || મજબૂત ખુરશી પાસે ઊભા રહીને તેની પીઠ પકડો.
+- Breathe in and raise the free arm. Grow tall. || साँस लेते हुए खाली हाथ उठाएँ। लंबे हों। || શ્વાસ લેતાં ખાલી હાથ ઊંચો કરો. ઊંચા થાઓ.
+- Breathe out and lower it. Turn round for the other arm. || साँस छोड़ते हुए नीचे लाएँ। दूसरे हाथ के लिए घूम जाएँ। || શ્વાસ છોડતાં નીચે લાવો. બીજા હાથ માટે ફરી જાઓ.
+b 5 times each arm || हर हाथ से 5 बार || દરેક હાથે 5 વાર
+c E:x.op
+
+P vriksha-wall | Vrikshasana by a wall || दीवार के पास वृक्षासन || દીવાલ પાસે વૃક્ષાસન | Tree with support || सहारे के साथ पेड़ || ટેકા સાથે ઝાડ
+- Stand beside a wall with one hand flat on it. || दीवार के पास खड़े हों, एक हथेली उस पर टिकाएँ। || દીવાલ પાસે ઊભા રહો, એક હથેળી તેના પર ટેકવો.
+- Turn one knee out and rest that heel on the other ankle, toes on the floor. || एक घुटना बाहर घुमाएँ, एड़ी दूसरे टखने पर टिकाएँ, उँगलियाँ ज़मीन पर। || એક ઘૂંટણ બહાર ફેરવો, એડી બીજી ઘૂંટી પર ટેકવો, આંગળીઓ જમીન પર.
+- If you are steady, slide the foot up to the calf. Keep the hand on the wall. || स्थिर हों तो पैर पिंडली तक ले जाएँ। हाथ दीवार पर ही रखें। || સ્થિર હો તો પગ પિંડી સુધી લઈ જાઓ. હાથ દીવાલ પર જ રાખો.
+b 5 breaths on each leg || हर पैर पर 5 साँस || દરેક પગ પર 5 શ્વાસ
+c E:x.op J:~toe V:~toe
+
+P lunge-chair | Virabhadrasana with a chair || कुर्सी के सहारे वीरभद्रासन || ખુરશીના ટેકે વીરભદ્રાસન | Warrior with support || सहारे के साथ वीर || ટેકા સાથે યોદ્ધા
+- Stand behind a firm chair and hold its back. || मज़बूत कुर्सी के पीछे खड़े होकर उसकी पीठ पकड़ें। || મજબૂત ખુરશી પાછળ ઊભા રહીને તેની પીઠ પકડો.
+- Take one foot back. Bend the front knee a little. || एक पैर पीछे ले जाएँ। आगे वाला घुटना थोड़ा मोड़ें। || એક પગ પાછળ લઈ જાઓ. આગળનો ઘૂંટણ થોડો વાળો.
+- Keep the chest up. Come back and change legs. || छाती ऊपर रखें। वापस आएँ और पैर बदलें। || છાતી ઊંચી રાખો. પાછા આવો અને પગ બદલો.
+b 3 breaths, 2 times each leg || 3 साँस, हर पैर से 2 बार || 3 શ્વાસ, દરેક પગે 2 વાર
+c E:x.op J:~small S:~ask
+
+P half-bend | Ardha Uttanasana with a chair || कुर्सी के सहारे अर्ध उत्तानासन || ખુરશીના ટેકે અર્ધ ઉત્તાનાસન | Half bend, head level || आधा झुकना, सिर सीध में || અડધું નમવું, માથું સીધમાં
+- Hold the back of a firm chair and step back. || मज़बूत कुर्सी की पीठ पकड़ें और पीछे कदम लें। || મજબૂત ખુરશીની પીઠ પકડો અને પાછળ પગલાં ભરો.
+- Bend from the hips until the back is flat. The head stays in line with the back. || कूल्हों से झुकें, जब तक पीठ सीधी हो जाए। सिर पीठ की सीध में रहे। || થાપાથી નમો, પીઠ સપાટ થાય ત્યાં સુધી. માથું પીઠની સીધમાં રહે.
+- Walk in towards the chair and rise slowly. || कुर्सी की ओर चलकर धीरे उठें। || ખુરશી તરફ ચાલીને ધીમે ઊઠો.
+b 3 breaths, 2 times || 3 साँस, 2 बार || 3 શ્વાસ, 2 વાર
+e Bend only halfway. || आधा ही झुकें। || અડધું જ નમો.
+c E:x.op V:~slow B:~slow H:~slow K:~small G:~level R:~level
+
+P legschair | Shavasana, legs on a chair || शवासन, पैर कुर्सी पर || શવાસન, પગ ખુરશી પર | Lying in rest || लेटकर विश्राम || સૂઈને વિશ્રામ
+- Do this only if you can get down to the floor and up again easily. A bed is fine too. || तभी करें जब ज़मीन पर बैठना और उठना आसान हो। बिस्तर पर भी कर सकते हैं। || જમીન પર બેસવું અને ઊઠવું સહેલું હોય તો જ કરો. પથારીમાં પણ કરી શકાય.
+- Lie on your back, with a thin pillow under the head and the calves on a chair. || पीठ के बल लेटें, सिर के नीचे पतला तकिया, पिंडलियाँ कुर्सी पर। || પીઠ પર સૂઓ, માથા નીચે પાતળું ઓશીકું, પિંડીઓ ખુરશી પર.
+- Rest. Then roll to one side, sit for a minute, and stand. || विश्राम करें। फिर करवट लें, एक मिनट बैठें और खड़े हों। || વિશ્રામ કરો. પછી પડખું ફરો, એક મિનિટ બેસો અને ઊભા થાઓ.
+b 3 to 5 minutes || 3 से 5 मिनट || 3 થી 5 મિનિટ
+c E:~oppos H:~prop V:~slow G:~prop2
+
+
+P belly | Belly breathing || पेट से साँस || પેટથી શ્વાસ | The first one to learn || सबसे पहले यही सीखें || સૌથી પહેલાં આ શીખો
+- Sit straight on the floor or a chair. Rest one hand on the belly. || ज़मीन या कुर्सी पर सीधे बैठें। एक हाथ पेट पर रखें। || જમીન કે ખુરશી પર સીધા બેસો. એક હાથ પેટ પર રાખો.
+- Breathe in through the nose. The belly rises under your hand. || नाक से साँस लें। हाथ के नीचे पेट उठेगा। || નાકથી શ્વાસ લો. હાથ નીચે પેટ ઊંચકાશે.
+- Breathe out slowly. The belly falls. Do not push it. || धीरे साँस छोड़ें। पेट बैठेगा। ज़ोर न लगाएँ। || ધીમે શ્વાસ છોડો. પેટ બેસશે. જોર ન કરો.
+b 10 breaths, or 2 minutes || 10 साँस, या 2 मिनट || 10 શ્વાસ, અથવા 2 મિનિટ
+c E:~oppos S:~soft
+
+P sukhasana | Long breath out || लंबी साँस छोड़ना || લાંબો શ્વાસ છોડવો | To settle before sleep or an exam || नींद या परीक्षा से पहले शांत होने के लिए || ઊંઘ કે પરીક્ષા પહેલાં શાંત થવા
+- Breathe in while you count to 4 in your mind. || मन में 4 तक गिनते हुए साँस लें। || મનમાં 4 સુધી ગણતાં શ્વાસ લો.
+- Breathe out while you count to 6. If that is hard, use 3 and 4. || 6 तक गिनते हुए साँस छोड़ें। कठिन लगे तो 3 और 4 गिनें। || 6 સુધી ગણતાં શ્વાસ છોડો. અઘરું લાગે તો 3 અને 4 ગણો.
+- Do not stop the breath in between. || बीच में साँस न रोकें। || વચ્ચે શ્વાસ ન રોકો.
+b 2 to 5 minutes || 2 से 5 मिनट || 2 થી 5 મિનિટ
+c E:~oppos
+
+P nadi | Anulom Vilom || अनुलोम विलोम || અનુલોમ વિલોમ | One nostril at a time || बारी-बारी से एक नासिका || વારાફરતી એક નસકોરું
+- Close the right nostril gently with the thumb. Breathe in through the left. || अँगूठे से दाईं नासिका धीरे बंद करें। बाईं से साँस लें। || અંગૂઠાથી જમણું નસકોરું હળવેથી બંધ કરો. ડાબાથી શ્વાસ લો.
+- Close the left with the ring finger. Breathe out through the right. || अनामिका से बाईं बंद करें। दाईं से साँस छोड़ें। || અનામિકાથી ડાબું બંધ કરો. જમણાથી શ્વાસ છોડો.
+- Breathe in through the right, then out through the left. That is one round. || दाईं से साँस लें, फिर बाईं से छोड़ें। यह एक चक्र है। || જમણાથી શ્વાસ લો, પછી ડાબાથી છોડો. આ એક ચક્ર છે.
+b 5 to 10 rounds, no holding || 5 से 10 चक्र, साँस रोके बिना || 5 થી 10 ચક્ર, શ્વાસ રોક્યા વિના
+e If the nose is blocked, breathe through both nostrils. || नाक बंद हो तो दोनों नासिका से साँस लें। || નાક બંધ હોય તો બંને નસકોરાંથી શ્વાસ લો.
+c E:~optouch G:~breathe R:~breathe P:~breathe B:~breathe H:~breathe
+
+P bhramari | Bhramari || भ्रामरी || ભ્રામરી | Humming bee || भौंरे की गूँज || ભમરાનો ગુંજારવ
+- Sit straight and close the eyes. Close the ears lightly with the thumbs or fingers. || सीधे बैठें, आँखें बंद करें। अँगूठे या उँगलियों से कान हल्के से बंद करें। || સીધા બેસો, આંખો બંધ કરો. અંગૂઠા કે આંગળીથી કાન હળવેથી બંધ કરો.
+- Breathe in through the nose. Breathe out with a soft, steady hum. || नाक से साँस लें। धीमी, एक-सी गूँज के साथ साँस छोड़ें। || નાકથી શ્વાસ લો. ધીમા, એકસરખા ગુંજારવ સાથે શ્વાસ છોડો.
+- Never press on the eyeballs, even if you have seen it taught that way. || आँखों की पुतलियों को कभी न दबाएँ, भले ही कहीं ऐसा सिखाया गया हो। || આંખના ડોળાને કદી ન દબાવો, ભલે ક્યાંક એમ શીખવાતું હોય.
+b 5 rounds || 5 चक्र || 5 ચક્ર
+c E:x.ophum G:~soft R:~soft B:~soft H:~soft
+

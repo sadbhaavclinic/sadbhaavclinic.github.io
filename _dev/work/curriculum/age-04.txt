@@ -2,7 +2,7 @@ title: Four
 sub: Why, how many, and what if
 lead: At four, your child asks why all day long. Treat every why as a gift. Answer one part, then ask, "What do you think?"
 brain: They begin to see that other people know and want different things. | They can wait and stop themselves for a short time. Games such as statues make this stronger. | They hold about three things in mind and enjoy silly rules. | They love pretend play. It trains planning, language and self-control together.
-goals: Counts ten things, and knows that the last number tells how many | Makes and copies patterns such as red, red, blue | Compares longer, heavier and more, and says how they know | Tells a short story in order | Hears rhymes and the first sound in a word | Says how a friend may feel, and waits for a turn
+goals: Counts ten things, and knows that the last number tells how many | Makes and copies patterns such as red, red, blue | Compares longer, heavier and more, and says how they know | Tells a short story in order | Hears rhymes and the first sound in a word | Says how a friend may feel, and waits for a turn | Plans a short path with arrows, and finds the one arrow that is wrong
 shelf: Dominoes and a large dice | Building blocks of several sizes | Child-safe scissors, glue and old magazines | A magnifying glass | Snakes and ladders | Dressing-up clothes | Rhyme books
 projects: A shop in the living room with labels and pretend money | A pattern necklace of pasta or beads | A seed diary with one drawing every few days
 skip: No long worksheets. Ten real objects teach more than a page of printed ones. | No pressure to write neatly. Play dough, scissors and drawing build the hand first. | No teasing about fears. Name the fear, stay close, take one small step.
@@ -17,6 +17,10 @@ A: Play robot: walk only when told, in steps. "Three steps forward."
 q We counted five toys. I moved them. How many are there now? = Still five. Moving does not change how many.
 q How are a cat and a dog the same? = Both have four legs, fur and babies. Any true reason is right.
 q What was a good thing today? = Any answer. Tell yours too.
+R: Noughts and crosses on a big sheet. For now, just look: who is about to have three in a row?
+C: Arrow cards: draw up, down, left and right. Lay a row of arrows and let teddy follow them on floor tiles.
+q Teddy follows these arrows: right, right, up. How many steps does teddy take? = Three. One arrow is one step.
+q You have two in a row at noughts and crosses. What do you need to win? = One more in the same line. Look for it before each turn.
 2 More, fewer, the same
 M: Two plates of grapes, cut lengthwise into quarters. Which has more pieces? Match one to one.
 L: Pattern: clap, clap, stamp. Keep it going.
@@ -27,6 +31,10 @@ A: Make a picture list for the morning: brush, dress, eat.
 q I have 4 pencils and you have 6. Who has more? = You. Match them one to one and two are left over.
 q Clap, stamp, stamp, clap, stamp, stamp ... what comes next? = Clap. The group is clap, stamp, stamp.
 q Why does a can sometimes roll and sometimes slide? = It rolls on its round side and slides on its flat end.
+R: Weigh with your hands: big balloon, small stone. Is the bigger one always heavier?
+C: Loop cards: instead of "step, step, step, step", say "step, 4 times".
+q How can I say "hop, hop, hop, hop, hop" in a shorter way? = "Hop 5 times." That is a loop, and it saves words.
+q Which is heavier, a big balloon or a small stone? = The stone. Big does not always mean heavy.
 3 Shapes all around
 M: Find circles, squares, rectangles and triangles on a walk.
 L: Which one does not belong: apple, banana, chair, mango?
@@ -37,6 +45,10 @@ A: Build from a picture: copy a block tower exactly.
 q How many sides does a triangle have? = Three sides and three corners.
 q Apple, banana, chair, mango. Which one does not belong? = The chair. The others are fruit.
 q Will a magnet pull a wooden spoon? = No. A magnet pulls iron and most steel things, not wood.
+R: Turn the piece: cut a picture into four and put it back together, some parts upside down.
+C: Draw by orders: "Draw a big circle. Put two small circles inside." What did we get?
+q Draw a square and put a triangle on top. What does it look like? = A house. Clear orders make a clear picture.
+q I turn a square a little so that it stands on its corner. Is it still a square? = Yes. Turning does not change its sides or corners.
 4 Order, order
 M: Put sticks in order from short to long.
 L: What comes first: put on shoes or put on socks? Mix up other steps.
@@ -47,6 +59,10 @@ A: Cook together with three steps.
 q First socks, then shoes. What happens if we do it the other way? = The socks go over the shoes, and that is silly. Order matters.
 q Ali is taller than Bo. Who is shorter? = Bo.
 q You want to join a game. What can you say? = "Can I play too?" or "What are you playing?"
+R: Story detective: wet umbrella, wet shoes, open door. What happened?
+C: Order matters: make a sandwich with the steps mixed up, only in pretend.
+q There is a wet umbrella at the door. What do you think happened? = It rained, or someone came in from the rain. We used a clue.
+q Steps for a bath: dry yourself, take off your clothes, wash. Which order is right? = Take off clothes, wash, dry. The right steps in the wrong order do not work.
 5 Six to ten
 M: Count ten steps, ten claps, ten beans. Fingers first.
 L: Twenty questions with five toys: ask only yes or no questions.
@@ -57,6 +73,10 @@ A: Follow a map to a hidden toy.
 q Show me seven fingers. How many are folded? = Three are folded, because 7 and 3 make 10.
 q I am thinking of an animal. It has no legs and it swims. What is it? = A fish. Ask your own riddle now.
 q What melts faster in the sun, ice or butter? = Ice usually starts first, because it melts at 0 degrees. Try both on a plate.
+R: Think of a toy on the shelf. Your child has five questions. Which question removes the most toys?
+C: If, then, else: "If it is raining, take an umbrella. If not, take a hat."
+q If it rains we take an umbrella, if not we take a hat. It is not raining. What do we take? = The hat. The rule has an answer for both days.
+q I think of a toy. Which question is better, "Is it red?" or "Is it the red car with one wheel?", if you have only a few? = "Is it red?" It helps even when the answer is no.
 6 One more, one less
 M: Frogs on a log: five frogs, one jumps off. How many?
 L: Fix my mistake: "Fish live in trees." Make silly sentences for each other.
@@ -67,6 +87,10 @@ A: Choose between two plans and say why.
 q Five frogs sit on a log. One jumps into the water. How many are on the log? = Four.
 q "Fish live in trees." What is wrong? = Fish live in water. They breathe with gills.
 q Is a car alive? It moves and it drinks petrol. = No. It does not grow, have young or feel. Good question to argue about.
+R: Who sits where? Teddy is not next to Cat. Three chairs, three toys.
+C: Fix the path: lay arrows with one mistake. Teddy hits the wall. Which arrow is wrong?
+q Teddy must go right, but one arrow points left. What do we do? = Turn that arrow round and try again. We change one thing, then test.
+q Cat sits in the middle of three chairs. How many friends sit next to Cat? = Two, one on each side.
 7 Halfway and halves
 M: Cut a roti into two equal parts. What makes it fair?
 L: Fold paper and guess the shape before you open it.
@@ -77,6 +101,10 @@ A: Ask permission before using someone's things or taking a photo.
 q If I cut a roti into one big and one small piece, are they halves? = No. Halves are two equal parts.
 q I fold a square paper in half, side to side. What shape is it now? = A rectangle.
 q Which falls faster, flat paper or crushed paper? = The crushed one. Air holds the flat one up.
+R: Fold and cut: fold paper once and cut a small half circle on the fold. Guess before you open it.
+C: Name a dance: "Star" means arms up and jump. Now you only need to say "Star".
+q "Star" means arms up and jump. I say "Star, Star". How many jumps? = Two. One short name can hold many steps.
+q I fold a paper and cut half a heart on the fold. What do I see when I open it? = A whole heart. The two sides match like a mirror.
 8 Numbers that jump
 M: Snakes and ladders. Count on from where you are, not from one.
 L: Two rules at once: find something red and round.
@@ -87,6 +115,10 @@ A: Save coins in a clear jar for one small thing.
 q You are on square 4 and you roll 3. Where do you land? = Square 7. Count on: 5, 6, 7.
 q Find something in this room that is soft and blue. = Anything that fits both rules. If only one fits, look again.
 q You lost the game. What can you say? = "Good game. Shall we play again?"
+R: Stepping stones: go from 1 to 7 in jumps of two. Which stones do you touch?
+C: Squared paper: colour the boxes someone calls out, "second row, third box". You are drawing with pixels.
+q I start on stone 1 and jump two each time. Do I land on stone 4? = No. I land on 1, 3, 5 and 7.
+q A picture on a phone is made of very many tiny coloured dots. What could we make with four coloured boxes? = A flag, a window or a pattern. Try it on squared paper.
 9 Add with your hands
 M: Three toys and two toys. Put them together and count.
 L: What if: what if it were always night?
@@ -97,6 +129,10 @@ A: Learn a safe adult's phone number as a song.
 q Three birds are on the wall and two more come. How many now? = Five.
 q What would change if it were always night? = It would be cold and dark, plants could not grow well, and we would need lamps. Any thoughtful answer is good.
 q Two children want one truck. What can they do? = Take turns, play together, or find another toy.
+R: Four children and three biscuits. How many ways can your child find to make it fair?
+C: Count and stop: "Keep clapping until I touch my nose." That is a loop with a stop sign.
+q Keep walking until you touch the wall. When do you stop? = When you touch the wall. You did not need to know the number of steps.
+q There are three biscuits and four children. What could we do? = Break them into pieces, share, or make one more. Ask which way is fairest.
 10 Look closely
 M: Measure the bed in shoes. Then in smaller shoes. Why more?
 L: Spot what changed: move three things in a room.
@@ -107,6 +143,10 @@ A: Real or made up? Talk about a cartoon.
 q The bed is 6 big shoes long. With small shoes, is the number more or less? = More. Small shoes take less space, so you need more of them.
 q Something in this room has changed. What is it? = Look slowly from left to right. A plan helps the eyes.
 q Can a real dog talk like the dog in the cartoon? = No, that is made up. Dogs tell us things with barks, tails and ears.
+R: Same but turned: draw an L shape in three positions. Which one is a mirror picture?
+C: Sort like a machine: big or small first, then red or not red. Two questions make four boxes.
+q Look at your two hands. Are they the same? = Nearly. They are mirror pictures. Put them palm to palm to see it.
+q First question: is it big? Second question: is it red? My toy is small and red. What are the two answers? = No, then yes. Every toy finds its place with two questions.
 11 Teen numbers and night skies
 M: Count to twenty with a hop on 5, 10, 15 and 20.
 L: Riddles: I have hands but no fingers. What am I?
@@ -117,6 +157,10 @@ A: Fix something broken together before you buy a new one.
 q What number comes after 12? = 13.
 q I have hands but I cannot clap. What am I? = A clock.
 q Somebody asks you to keep a secret that makes you feel bad. What do you do? = Tell a parent or another safe adult. You will never be in trouble for telling.
+R: Make a maze for each other with two dead ends. Try the way out backwards, from the end.
+C: Treasure map with arrows and one loop: "Forward 3 times, turn, forward 2 times."
+q Forward 3 times, turn, forward 2 times. How many steps forward in all? = Five. The turn is not a step forward.
+q You are stuck in a maze. What can you do? = Go back to the last crossing and choose the other way. Being stuck is part of solving.
 12 My big four show
 M: Set up a shop with prices from 1 to 10.
 L: Make your own pattern and let the family finish it.
@@ -127,3 +171,7 @@ A: Teach a younger child or a doll how to do one thing.
 q A pencil costs 3 and a rubber costs 2. How much for both? = 5.
 q Red, red, blue, red, red ... what comes next? = Blue.
 q What do you like about your friend? = Any kind and true answer.
+R: Three in a row, now with a plan: put your mark where it wins, or where it stops the other person.
+C: Put on a robot show: your child writes the arrows, a grown-up is the robot, the family claps.
+q The other person has two in a row. It is your turn. Where do you play? = In the empty place of that line, to stop them. Unless you can win at once.
+q The robot turned the wrong way. Is the robot silly, or do we change the orders? = We change the orders. A robot does just what it is told.

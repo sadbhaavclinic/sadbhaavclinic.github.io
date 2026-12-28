@@ -1,0 +1,42 @@
+@slug first-aid-bleeding-cuts-nosebleed
+@icon fa-droplet
+@group 1
+@title Bleeding, Deep Cuts and Nosebleed: First Aid at Home
+@desc How to stop heavy bleeding with firm pressure, when to use a tourniquet, how to save a cut finger, and the right way to stop a nosebleed. In three languages.
+@name Bleeding, cuts, nosebleed || ख़ून बहना, कटना, नकसीर || લોહી વહેવું, કાપો, નસકોરી
+@sub Press hard and do not keep looking || ज़ोर से दबाएँ, बार-बार हटाकर न देखें || જોરથી દબાવો, વારંવાર ઉઠાવીને ન જુઓ
+@say Deep wound, cut finger, nose bleeding || गहरा घाव, कटी उँगली, नाक से ख़ून || ઊંડો ઘા, કપાયેલી આંગળી, નાકમાંથી લોહી
+C Blood **spurts, pours** or soaks through the cloth || ख़ून **फव्वारे जैसा या तेज़ी से** बहे, या कपड़ा भीग जाए || લોહી **ફુવારાની જેમ કે ઝડપથી** વહે, અથવા કપડું પલળી જાય
+C The person is **pale, cold, sweating or confused** || व्यक्ति **पीला, ठंडा, पसीने से तर या भ्रमित** हो || વ્યક્તિ **ફિક્કી, ઠંડી, પરસેવે રેબઝેબ કે મૂંઝાયેલી** હોય
+C The wound is in the **neck, chest or belly**, or something is **stuck in it** || घाव **गर्दन, छाती या पेट** में हो, या उसमें कुछ **धँसा** हो || ઘા **ગળા, છાતી કે પેટ**માં હોય, અથવા તેમાં કંઈ **ખૂંપેલું** હોય
+C A finger, hand or foot is **cut off** || उँगली, हाथ या पैर **कट गया** हो || આંગળી, હાથ કે પગ **કપાઈ ગયો** હોય
+# Heavy bleeding: do this now || तेज़ ख़ून बहना: अभी यह करें || ભારે લોહી વહે: હમણાં આ કરો
+1 Put a clean, thick cloth on the wound and **press hard with both hands**. Wear gloves or a plastic bag if you have one. || घाव पर साफ़, मोटा कपड़ा रखें और **दोनों हाथों से ज़ोर से दबाएँ**। दस्ताने या प्लास्टिक की थैली हो तो पहनें। || ઘા પર સ્વચ્છ, જાડું કપડું મૂકો અને **બંને હાથે જોરથી દબાવો**. મોજાં કે પ્લાસ્ટિકની કોથળી હોય તો પહેરો.
+P press | Firm pressure on the wound, without a break || घाव पर लगातार मज़बूत दबाव || ઘા પર સતત મજબૂત દબાણ
+1 **Keep pressing** without lifting to look. If blood comes through, add more cloth on top. || **दबाए रखें**, हटाकर न देखें। ख़ून ऊपर आए तो उसी पर और कपड़ा रखें। || **દબાવી રાખો**, ઉઠાવીને ન જુઓ. લોહી ઉપર આવે તો તેના પર જ બીજું કપડું મૂકો.
+1 Lay the person down and keep them warm. When it slows, tie the cloth firmly in place. || व्यक्ति को लिटाएँ और गरम रखें। ख़ून कम हो तो कपड़ा वहीं कसकर बाँध दें। || વ્યક્તિને સુવડાવો અને ગરમ રાખો. લોહી ઓછું થાય એટલે કપડું ત્યાં જ મજબૂત બાંધો.
+1 **Only if an arm or leg is bleeding dangerously and pressing does not stop it:** tie a wide band 5 to 7 cm above the wound, not over a joint, and twist it tight with a stick until the bleeding stops. Write down the time. Do not loosen it. || **केवल तब जब हाथ या पैर से जानलेवा ख़ून बहे और दबाने से न रुके:** घाव से 5 से 7 सेमी ऊपर, जोड़ पर नहीं, चौड़ी पट्टी बाँधें और डंडी से घुमाकर कसें जब तक ख़ून रुक न जाए। समय लिखें। ढीली न करें। || **ફક્ત ત્યારે જ, જ્યારે હાથ કે પગમાંથી જીવલેણ લોહી વહે અને દબાવવાથી ન અટકે:** ઘાથી 5 થી 7 સેમી ઉપર, સાંધા પર નહીં, પહોળો પટ્ટો બાંધો અને લાકડીથી ફેરવીને લોહી અટકે ત્યાં સુધી કસો. સમય લખો. ઢીલો ન કરો.
+> A tight band is for life-threatening bleeding only. Never use one for a snake bite. || कसी पट्टी केवल जानलेवा ख़ून बहने पर। साँप के काटने पर कभी नहीं। || કસેલો પટ્ટો ફક્ત જીવલેણ લોહી વહે ત્યારે. સાપ કરડે ત્યારે ક્યારેય નહીં.
+# A finger or part is cut off || उँगली या अंग कट गया || આંગળી કે અંગ કપાઈ ગયું
+1 First press on the wound and stop the bleeding. || पहले घाव दबाकर ख़ून रोकें। || પહેલાં ઘા દબાવીને લોહી રોકો.
+1 Wrap the part in a **clean, damp cloth**, put it in a **sealed plastic bag**, and put that bag in **ice water**. || कटे हिस्से को **साफ़, गीले कपड़े** में लपेटें, **बंद प्लास्टिक थैली** में रखें, और उस थैली को **बर्फ़ वाले पानी** में रखें। || કપાયેલા ભાગને **સ્વચ્છ, ભીના કપડા**માં વીંટો, **બંધ પ્લાસ્ટિકની કોથળી**માં મૂકો, અને તે કોથળી **બરફવાળા પાણી**માં મૂકો.
+1 Take it to the hospital together with the person. || उसे व्यक्ति के साथ ही अस्पताल ले जाएँ। || તેને વ્યક્તિની સાથે જ હોસ્પિટલ લઈ જાઓ.
+# Small cut or graze || छोटा घाव या खरोंच || નાનો કાપો કે ઉઝરડો
+1 Wash your hands. Press till the bleeding stops, then rinse the wound under **running tap water** until no dirt is left. || हाथ धोएँ। ख़ून रुकने तक दबाएँ, फिर मिट्टी निकलने तक घाव को **नल के बहते पानी** से धोएँ। || હાથ ધુઓ. લોહી અટકે ત્યાં સુધી દબાવો, પછી માટી નીકળે ત્યાં સુધી ઘાને **નળના વહેતા પાણી**થી ધુઓ.
+1 Pat it dry and cover with a clean dressing. || थपथपाकर सुखाएँ और साफ़ पट्टी लगाएँ। || થપથપાવીને સૂકવો અને સ્વચ્છ પટ્ટી લગાવો.
+# Nosebleed || नाक से ख़ून (नकसीर) || નાકમાંથી લોહી (નસકોરી)
+1 Sit up and **lean forward**, mouth open. || सीधे बैठें और **आगे झुकें**, मुँह खुला। || સીધા બેસો અને **આગળ નમો**, મોં ખુલ્લું.
+1 **Pinch the soft part of the nose** for **10 to 15 minutes** without letting go. Breathe through the mouth. || **नाक का नरम हिस्सा** **10 से 15 मिनट** लगातार दबाएँ, बीच में न छोड़ें। मुँह से साँस लें। || **નાકનો નરમ ભાગ** **10 થી 15 મિનિટ** સતત દબાવો, વચ્ચે ન છોડો. મોંથી શ્વાસ લો.
+P nose | Lean forward and pinch the soft part || आगे झुकें और नरम हिस्सा दबाएँ || આગળ નમો અને નરમ ભાગ દબાવો
+T 10 | Keep pinching || दबाए रखें || દબાવી રાખો
+X Do not pull out a knife, glass or rod that is stuck. Press on both sides of it. || धँसा चाकू, काँच या सरिया न निकालें। उसके दोनों ओर दबाएँ। || ખૂંપેલું ચપ્પુ, કાચ કે સળિયો ન કાઢો. તેની બંને બાજુ દબાવો.
+X Do not put turmeric, coffee powder, lime, mud or ash in a wound. || घाव में हल्दी, कॉफ़ी पाउडर, चूना, मिट्टी या राख न भरें। || ઘામાં હળદર, કૉફી પાઉડર, ચૂનો, માટી કે રાખ ન ભરો.
+X In a nosebleed, do not tilt the head back or lie down flat. || नकसीर में सिर पीछे न करें, सीधे न लेटें। || નસકોરીમાં માથું પાછળ ન કરો, ચત્તા ન સૂઓ.
+X Do not put a cut-off part straight on ice or into water. || कटे हिस्से को सीधे बर्फ़ या पानी में न रखें। || કપાયેલા ભાગને સીધો બરફ કે પાણીમાં ન મૂકો.
+H A nosebleed goes on after 15 minutes, came after a blow to the head, or the person takes blood-thinning tablets. || नकसीर 15 मिनट बाद भी चले, सिर पर चोट के बाद हो, या व्यक्ति ख़ून पतला करने की गोली लेता हो। || નસકોરી 15 મિનિટ પછી પણ ચાલુ રહે, માથામાં વાગ્યા પછી થઈ હોય, અથવા વ્યક્તિ લોહી પાતળું કરવાની ગોળી લેતી હોય.
+H The cut is gaping, deep or dirty, from rusty metal or a bite, or the part beyond it is numb or cannot move. || घाव खुला, गहरा या गंदा हो, ज़ंग लगी चीज़ या काटने से हो, या आगे का हिस्सा सुन्न हो या न हिले। || કાપો પહોળો, ઊંડો કે ગંદો હોય, કાટવાળી વસ્તુ કે કરડવાથી હોય, અથવા આગળનો ભાગ બહેરો હોય કે ન હલે.
+H You are not sure the tetanus injection is up to date. || टिटनेस का इंजेक्शन समय पर लगा है या नहीं, यह पक्का न हो। || ધનુરનું ઇન્જેક્શન સમયસર લીધું છે કે નહીં તે નક્કી ન હોય.
+@more first-aid-road-accident.html Road accident || सड़क दुर्घटना || રોડ અકસ્માત
+@src Resuscitation Council UK, first aid guidelines 2025 | https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+@src NHS, nosebleed | https://www.nhs.uk/conditions/nosebleed/
+@src MedlinePlus (US National Library of Medicine), saving a cut-off part | https://medlineplus.gov/ency/article/000006.htm

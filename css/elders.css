@@ -1,0 +1,91 @@
+/* Elders' Corner (Dec 2026): marigold, tulsi green and brick red on white; large letters and large buttons. Loaded after explore.css by the elders' pages only.
+   Pages: _dev/tools/build_explore.py with build_explore_elders.py */
+.xp-elders{--ink:#16291E;--mari:#F2B233;--marib:#FFF3D1;--brick:#A83A1E;color:var(--ink);font-size:21px}
+.xp-elders h2{color:var(--g);font-size:clamp(26px,3vw,34px)}
+.xp-elders .lead{font-size:1.14em;line-height:1.6;color:var(--ink)}
+.xp-elders .xp-small{font-size:16.5px}
+/* hero: a flat marigold morning with the courtyard at the right, dark letters */
+body.theme-clinic.refresh .xp-hero-elders{background-color:#F2B233!important;background-size:auto 100%!important;background-position:right bottom!important;background-repeat:no-repeat!important}
+body.theme-clinic.refresh .xp-hero-elders .overlay{display:none!important}
+body.theme-clinic.refresh.theme-clinic .xp-hero-elders.hero-wrap .slider-text h1.bread,body.theme-clinic.refresh .xp-hero-elders h1,body.theme-clinic.refresh .xp-hero-elders h2.h3,body.theme-clinic.refresh .xp-hero-elders .breadcrumbs,body.theme-clinic.refresh .xp-hero-elders .breadcrumbs a,body.theme-clinic.refresh .xp-hero-elders .breadcrumbs span{color:#16291E!important;text-shadow:none!important;opacity:1!important}
+body.theme-clinic.refresh .xp-hero-elders h1{font-size:clamp(36px,4.6vw,60px)!important}
+body.theme-clinic.refresh .xp-hero-elders h2.h3{max-width:17em}
+body.theme-clinic.refresh .xp-hero-elders .cr-btn-primary{background:#1C4A33!important;border-color:#1C4A33!important;color:#fff!important}
+body.theme-clinic.refresh .xp-hero-elders .cr-btn-ghost{background:#fff!important;border-color:#1C4A33!important;color:#1C4A33!important}
+@media (max-width:991px){body.theme-clinic.refresh .xp-hero-elders{background-size:auto 210px!important;background-position:right -10px bottom!important}body.theme-clinic.refresh .xp-hero-elders .slider-text{padding-bottom:200px!important}}
+/* section strip */
+.el-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.el-nav a{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:8px 18px;border-radius:12px;background:var(--marib);color:var(--ink);font-size:19px;font-weight:600;line-height:1.3;text-decoration:none!important}
+.el-nav a:hover{background:#FBDD94}.el-nav a[aria-current]{background:var(--g);color:#fff}
+.xp-elders a:focus-visible,.xp-elders button:focus-visible{outline:4px solid #A83A1E;outline-offset:3px}
+/* the day's four things */
+.el-today{background:var(--mari);border-radius:22px;padding:28px 30px;margin:10px 0 40px}
+.xp .el-today h2{margin:0 0 4px;color:var(--ink)}
+.el-today>p{margin:0 0 16px}
+.el-row{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:6px 22px;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:0 0 12px}
+.el-row .el-pic{width:92px;height:84px;border-radius:12px;background:var(--marib);display:flex;align-items:center;justify-content:center;font-size:36px;color:var(--g)}
+.el-row .el-pic svg{width:88px;height:80px}
+.el-row small{display:block;font-size:17px;font-weight:600;color:var(--brick)}
+.el-row b{display:block;font-size:1.06em;line-height:1.4;font-weight:600}
+.el-row a{color:var(--g);font-weight:600}
+.el-row label{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:16px;font-weight:600;margin:0;cursor:pointer;min-width:64px}
+.el-row input{width:38px;height:38px;accent-color:var(--g)}
+.el-row.on{background:#E3F0E4}
+@media (max-width:575px){.el-today{padding:22px 14px;border-radius:16px}.el-row{grid-template-columns:minmax(0,1fr) auto;padding:14px}.el-row .el-pic{display:none}}
+/* four doors */
+.el-doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+.el-door{border-radius:22px;padding:24px 24px 14px;scroll-margin-top:90px;position:relative}
+.el-play{background:#FBE3DA}.el-move{background:#DFEEDC}.el-care{background:#FCE9B8}.el-home{background:#DCE9F1}
+.el-door svg{width:118px;height:84px;float:right;margin:-6px -6px 4px 12px}
+.xp .el-door h2{margin:12px 0 18px;font-size:27px;color:var(--ink)}
+.xp .el-door ul{list-style:none;padding:0;margin:0;clear:both}.xp .el-door li{margin:0 0 10px}
+.el-door li a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 12px;align-items:center;background:#fff;border-radius:14px;padding:12px 14px;color:var(--ink)!important;text-decoration:none!important;border:2px solid transparent}
+.el-door li a:hover{border-color:var(--g)}
+.el-door li a>.fa-solid{grid-row:1/3;font-size:25px;color:var(--brick);text-align:center}
+.el-door li b{font-weight:600;line-height:1.35}.el-door li small{font-size:16.5px;line-height:1.45;color:#43564A}
+@media (max-width:860px){.el-doors{grid-template-columns:minmax(0,1fr)}.el-door{padding:20px 14px 8px}}
+/* exercises */
+.el-ex{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:6px 32px;border-top:3px solid var(--mari);padding:22px 0 26px;scroll-margin-top:90px}
+.xp .el-ex h3{grid-column:1/-1;font-size:26px;font-weight:700;line-height:1.35;margin:0 0 8px;color:var(--ink);display:flex;align-items:center;gap:14px}
+.el-ex h3 b{flex:none;width:46px;height:46px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+.el-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}.el-pics svg{width:100%;height:auto;background:var(--marib);border-radius:16px;padding:6px}
+.xp .el-ex ol{margin:0 0 10px}
+.xp .el-much{font-weight:700;color:var(--brick);margin:0 0 10px}
+.xp .el-safe{background:#F6F1E7;border-radius:12px;padding:10px 16px;font-size:18.5px;line-height:1.55;margin:0 0 14px}
+.el-count{display:flex;flex-wrap:wrap;align-items:center;gap:18px;background:var(--g);color:#fff;border-radius:18px;padding:12px 22px;margin:4px 0 0}
+.el-count b{font-size:64px;line-height:1.1;min-width:1.3em;text-align:center}.el-count span{font-size:22px;font-weight:600;flex:1;min-width:7em}
+@media (max-width:767px){.el-ex{grid-template-columns:minmax(0,1fr)}}
+/* games and cards */
+.xp-elders .xp-gtabs button{font-size:20px}.xp-elders .xp-gbox{background:var(--marib)}
+.el-talk{background:#1C4A33;color:#fff;border-radius:22px;padding:34px 32px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.xp .el-talk p{margin:0}.xp .el-talk .q{color:#fff!important;font-size:clamp(26px,3.6vw,38px);line-height:1.45;font-weight:600}
+.xp .el-talk .g{color:#FFD77A;font-weight:600}
+.el-talk .xp-btn{background:var(--mari);border-color:var(--mari);color:#16291E!important;font-size:20px;min-height:58px}
+.el-talk .xp-btn.xp-ghost{background:transparent;color:#fff!important;border-color:#fff}
+.el-chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.el-chips button{border:2px solid var(--g);background:#fff;color:var(--g);border-radius:12px;font-size:19px;font-weight:600;padding:9px 16px;min-height:52px;cursor:pointer}
+.el-chips button[aria-pressed=true]{background:var(--g);color:#fff}
+.el-big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:640px;margin:0 0 18px}
+.el-big button{min-height:92px;border-radius:16px;border:2.5px solid var(--g);background:#fff;color:var(--ink);font-size:25px;font-weight:600;line-height:1.3;padding:10px;cursor:pointer}
+.el-big button.ok{background:#CFEBD8;border-color:#1C4A33}.el-big button.no{background:#F7DAD5;border-color:#B3261E}
+.el-clock{width:min(300px,80vw);display:block;margin:0 0 18px}
+.el-sudo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;max-width:420px;background:var(--g);padding:5px;border-radius:14px;margin:0 0 16px}
+.el-sudo button{aspect-ratio:1;border:0;background:#fff;font-size:clamp(34px,8vw,52px);line-height:1;cursor:pointer;padding:0;border-radius:5px}
+.el-sudo button.fix{background:#F6E6BD;cursor:default}.el-sudo button.sel{outline:5px solid #A83A1E;outline-offset:-5px}.el-sudo button.bad{background:#F7DAD5}
+.el-sudo button:nth-child(4n+2){margin-right:5px}.el-sudo button:nth-child(n+5):nth-child(-n+8){margin-bottom:5px}
+.el-pickrow{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px}.el-pickrow button{width:74px;height:74px;font-size:42px;line-height:1;border-radius:14px;border:2.5px solid var(--g);background:#fff;cursor:pointer;padding:0}
+.el-lamps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:420px;margin:0 0 18px}
+.el-lamps button{min-height:128px;border-radius:18px;border:3px solid #6B4A17;background:#4B3A22;cursor:pointer;padding:0;color:#fff}
+.el-lamps svg{width:84px;height:84px}.el-lamps .fl{opacity:.12}.el-lamps .lit{background:#F2B233}.el-lamps .lit .fl{opacity:1}
+.el-odd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:520px;margin:0 0 18px}.el-odd button{aspect-ratio:1;border-radius:14px;border:2px solid var(--g);background:#fff;padding:8px;cursor:pointer}.el-odd svg{width:100%;height:100%}.el-odd button.ok{background:#CFEBD8;border-width:5px}
+.el-tally{font-size:44px;letter-spacing:.2em;min-height:1.4em;margin:0 0 10px!important}
+@media print{#xp-print .xp-elders{font-size:12pt}}
+@media (max-width:575px){#games2 .xp-gtabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}#games2 .xp-gtabs button{padding:8px 6px;font-size:16px;line-height:1.25;width:100%}}
+@media print{   /* the day plan and the fraud card are short, so they print in large letters; the falls and family lists fill the page */
+ #xp-print:is(.p-daily-routine-older-people,.p-phone-fraud-safety-older-people) .xp-phead{display:block;font:700 24pt/1.3 Poppins,Roboto,sans-serif;margin:0 0 4mm;color:#000}
+ #xp-print.p-daily-routine-older-people #page-list{font-size:18pt}#xp-print.p-daily-routine-older-people #page-list h2{font-size:19pt;margin:5mm 0 1.5mm}
+ #xp-print.p-phone-fraud-safety-older-people #page-list{font-size:16pt}#xp-print.p-phone-fraud-safety-older-people #page-list h2{font-size:18pt;margin:4.5mm 0 1.5mm}
+ #xp-print.p-phone-fraud-safety-older-people .xp-tip p{font-size:16pt}
+ #xp-print.p-daily-routine-older-people .xp-check input,#xp-print.p-phone-fraud-safety-older-people .xp-check input{width:6.5mm;height:6.5mm}
+ #xp-print.p-daily-routine-older-people .xp-check label,#xp-print.p-phone-fraud-safety-older-people .xp-check label{padding:1.2mm 0;font-size:inherit}
+}

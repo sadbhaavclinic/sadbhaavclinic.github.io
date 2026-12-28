@@ -1,0 +1,40 @@
+@slug first-aid-choking
+@icon fa-lungs
+@group 1
+@title Choking First Aid: Adult, Child and Baby Under 1 Year
+@desc What to do when someone chokes on food or a small object: 5 back blows, then 5 belly thrusts, and the safe way for a baby. In English, Hindi and Gujarati.
+@name Choking || गले में कुछ अटकना || ગળામાં કંઈ અટકવું
+@sub 5 blows on the back, then 5 thrusts, again and again || पीठ पर 5 थपकी, फिर 5 झटके, बार-बार || પીઠ પર 5 થપાટ, પછી 5 ધક્કા, વારંવાર
+@say Food, coin or toy stuck, cannot speak || खाना, सिक्का या खिलौना अटका, बोल न सके || ખોરાક, સિક્કો કે રમકડું અટક્યું, બોલી ન શકે
+CT It is serious if the person || ख़तरा है अगर व्यक्ति || જોખમ છે જો વ્યક્તિ
+C **cannot speak, cough or cry** || **बोल, खाँस या रो न सके** || **બોલી, ઉધરસ ખાઈ કે રડી ન શકે**
+C holds the throat, or the lips turn **blue** || गला पकड़े, या होंठ **नीले** पड़ें || ગળું પકડે, અથવા હોઠ **ભૂરા** પડે
+C makes no sound, or only a high squeak || आवाज़ न निकले, या केवल पतली सीटी जैसी आवाज़ आए || અવાજ ન નીકળે, અથવા ફક્ત પાતળો સિસોટી જેવો અવાજ આવે
+> If the person can cough loudly, let them cough. Stay close and watch. || व्यक्ति ज़ोर से खाँस पा रहा हो तो खाँसने दें। पास रहें और देखते रहें। || વ્યક્તિ જોરથી ઉધરસ ખાઈ શકતી હોય તો ખાવા દો. પાસે રહો અને જોતા રહો.
+# Adult, or child over 1 year || वयस्क, या 1 साल से बड़ा बच्चा || પુખ્ત, અથવા 1 વર્ષથી મોટું બાળક
+1 Shout for someone to **call 112** while you start. || आप शुरू करें और किसी को **112 पर कॉल** करने को कहें। || તમે શરૂ કરો અને કોઈને **112 પર ફોન** કરવા કહો.
+1 Stand to the side and a little behind. Bend the person **forward**. Give **5 hard blows between the shoulder blades** with the heel of your hand. || बगल में, थोड़ा पीछे खड़े हों। व्यक्ति को **आगे झुकाएँ**। हथेली के निचले हिस्से से **कंधों के बीच पीठ पर 5 ज़ोरदार थपकी** दें। || બાજુમાં, થોડા પાછળ ઊભા રહો. વ્યક્તિને **આગળ નમાવો**. હથેળીના નીચેના ભાગથી **ખભાની વચ્ચે પીઠ પર 5 જોરદાર થપાટ** મારો.
+P back | Support the chest with one hand, hit with the other || एक हाथ से छाती को सहारा, दूसरे से थपकी || એક હાથે છાતીને ટેકો, બીજા હાથે થપાટ
+1 Still stuck? Stand behind and put your arms round the waist. Make a fist **just above the navel**, hold it with the other hand and pull sharply **inwards and upwards, 5 times**. || अब भी अटका है? पीछे खड़े होकर कमर को बाँहों से घेरें। **नाभि से ज़रा ऊपर** मुट्ठी रखें, दूसरे हाथ से पकड़ें और **अंदर और ऊपर की ओर 5 बार** झटके से खींचें। || હજી અટક્યું છે? પાછળ ઊભા રહી કમરને હાથથી ઘેરો. **નાભિથી સહેજ ઉપર** મુઠ્ઠી મૂકો, બીજા હાથે પકડો અને **અંદર અને ઉપરની તરફ 5 વાર** ઝાટકાથી ખેંચો.
+P belly | Fist above the navel, pull in and up || मुट्ठी नाभि के ऊपर, अंदर और ऊपर खींचें || મુઠ્ઠી નાભિ ઉપર, અંદર અને ઉપર ખેંચો
+1 Repeat **5 back blows and 5 thrusts** until it comes out. || चीज़ निकलने तक **5 थपकी और 5 झटके** दोहराते रहें। || વસ્તુ નીકળે ત્યાં સુધી **5 થપાટ અને 5 ધક્કા** ફરી ફરી આપો.
+1 If the person **becomes unconscious**, lay them on the floor and **start CPR**. Look in the mouth before giving breaths and take out only what you can see. || व्यक्ति **बेहोश हो जाए** तो फ़र्श पर लिटाकर **CPR शुरू करें**। साँस देने से पहले मुँह में देखें और केवल दिखती चीज़ निकालें। || વ્યક્તિ **બેભાન થાય** તો જમીન પર સુવડાવી **CPR શરૂ કરો**. શ્વાસ આપતા પહેલાં મોંમાં જુઓ અને દેખાય તે જ વસ્તુ કાઢો.
+> Pregnant, or too large to reach round? Pull on the middle of the chest instead of the belly. || गर्भवती हो, या कमर तक बाँहें न पहुँचें? पेट की जगह छाती के बीच झटका दें। || ગર્ભવતી હોય, અથવા કમર ફરતે હાથ ન પહોંચે? પેટને બદલે છાતીની વચ્ચે ધક્કો આપો.
+# Baby under 1 year || 1 साल से छोटा शिशु || 1 વર્ષથી નાનું શિશુ
+1 Lay the baby **face down** along your forearm, head lower than the chest. Hold the jaw, not the throat. || शिशु को अपनी बाँह पर **पेट के बल** लिटाएँ, सिर छाती से नीचे। जबड़ा पकड़ें, गला नहीं। || શિશુને તમારા હાથ પર **ઊંધું** સુવડાવો, માથું છાતીથી નીચું. જડબું પકડો, ગળું નહીં.
+1 Give **5 firm blows** between the shoulder blades with the heel of your hand. || हथेली के निचले हिस्से से कंधों के बीच **5 थपकी** दें। || હથેળીના નીચેના ભાગથી ખભાની વચ્ચે **5 થપાટ** આપો.
+P babyback | Face down, head low || पेट के बल, सिर नीचे || ઊંધું, માથું નીચું
+1 Turn the baby **face up**, head still low. Give **5 pushes on the centre of the chest** with the heel of one hand. || शिशु को **सीधा** करें, सिर नीचे ही रहे। एक हथेली के निचले हिस्से से **छाती के बीच 5 बार दबाएँ**। || શિશુને **ચત્તું** કરો, માથું નીચું જ રહે. એક હથેળીના નીચેના ભાગથી **છાતીની વચ્ચે 5 વાર દબાવો**.
+P babychest | Face up, push on the chest, never on the belly || सीधा, छाती पर दबाएँ, पेट पर कभी नहीं || ચત્તું, છાતી પર દબાવો, પેટ પર ક્યારેય નહીં
+1 Repeat until it comes out or the baby cries. If the baby goes limp, **start baby CPR** and call 112. || चीज़ निकलने या शिशु के रोने तक दोहराएँ। शिशु ढीला पड़ जाए तो **शिशु का CPR शुरू करें** और 112 लगाएँ। || વસ્તુ નીકળે કે શિશુ રડે ત્યાં સુધી ફરી કરો. શિશુ ઢીલું પડી જાય તો **શિશુનું CPR શરૂ કરો** અને 112 લગાવો.
+X Do not sweep a finger blindly inside the mouth. It can push the object deeper. || मुँह में बिना देखे उँगली न घुमाएँ। चीज़ और अंदर जा सकती है। || મોંમાં જોયા વિના આંગળી ન ફેરવો. વસ્તુ વધુ અંદર જઈ શકે છે.
+X Do not give water, banana or rice to push it down. || नीचे उतारने के लिए पानी, केला या चावल न दें। || નીચે ઉતારવા પાણી, કેળું કે ભાત ન આપો.
+X Do not press a baby's belly or hang a child upside down. || शिशु का पेट न दबाएँ, बच्चे को उल्टा न लटकाएँ। || શિશુનું પેટ ન દબાવો, બાળકને ઊંધું ન લટકાવો.
+H You gave belly thrusts, even if the person feels well. They can bruise the inside of the belly. || पेट पर झटके दिए हों, चाहे व्यक्ति ठीक लगे। अंदर चोट लग सकती है। || પેટ પર ધક્કા આપ્યા હોય, ભલે વ્યક્તિ સારી લાગે. અંદર ઈજા થઈ શકે છે.
+H Cough, noisy breathing or trouble swallowing goes on. A piece may still be inside. || खाँसी, साँस में आवाज़ या निगलने में तकलीफ़ बनी रहे। टुकड़ा अंदर रह गया हो सकता है। || ઉધરસ, શ્વાસમાં અવાજ કે ગળવામાં તકલીફ ચાલુ રહે. ટુકડો અંદર રહી ગયો હોઈ શકે.
+. For children under 5, cut grapes lengthwise and avoid whole peanuts, chana and hard sweets. Let them eat sitting down, not running. || 5 साल से छोटे बच्चों के लिए अंगूर लंबाई में काटें, साबुत मूँगफली, चना और सख़्त टॉफ़ी न दें। बैठाकर खिलाएँ, दौड़ते हुए नहीं। || 5 વર્ષથી નાનાં બાળકો માટે દ્રાક્ષ લંબાઈમાં કાપો, આખી સિંગ, ચણા અને કઠણ પીપર ન આપો. બેસાડીને ખવડાવો, દોડતાં નહીં.
+@more first-aid-cpr-not-breathing.html CPR steps || CPR के चरण || CPRનાં પગલાં
+@more first-aid-poisoning-swallowed.html Swallowed a button battery || बटन बैटरी निगल ली || બટન બેટરી ગળી ગયા
+@src American Heart Association, choking steps 2025 | https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival
+@src American Red Cross, adult and child choking (pregnant or large person) | https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking
+@src Resuscitation Council UK, child choking chart 2025 | https://www.resus.org.uk/sites/default/files/2025-10/Paediatric%20choking%20algorithm%202025.pdf

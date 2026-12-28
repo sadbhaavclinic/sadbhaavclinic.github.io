@@ -1,0 +1,28 @@
+@slug first-aid-dog-bite-animal-bite
+@icon fa-dog
+@group 3
+@title Dog Bite First Aid: Wash 15 Minutes, Rabies Vaccine Today
+@desc What to do after a bite or scratch from a dog, cat or monkey: wash with soap for 15 minutes and start the rabies vaccine the same day. In three languages.
+@name Dog, cat or monkey bite || कुत्ते, बिल्ली या बंदर का काटना || કૂતરા, બિલાડી કે વાંદરાનું કરડવું
+@sub Soap and water for 15 minutes, vaccine the same day || 15 मिनट साबुन-पानी, टीका उसी दिन || 15 મિનિટ સાબુ-પાણી, રસી એ જ દિવસે
+@say Bite or scratch, even a small one || काटा या खरोंचा, चाहे छोटा हो || કરડ્યું કે નહોર માર્યો, ભલે નાનો હોય
+C The wound is on the **face, head, neck or hands**, or is deep || घाव **चेहरे, सिर, गर्दन या हाथ** पर हो, या गहरा हो || ઘા **ચહેરા, માથા, ગળા કે હાથ** પર હોય, અથવા ઊંડો હોય
+C **Heavy bleeding**, or a small child was attacked || **ज़्यादा ख़ून** बह रहा हो, या छोटे बच्चे पर हमला हुआ हो || **ભારે લોહી** વહેતું હોય, અથવા નાના બાળક પર હુમલો થયો હોય
+> Rabies cannot be cured once it starts, but washing and the vaccine in time prevent it. || रेबीज़ शुरू हो जाए तो उसका इलाज नहीं है, पर समय पर धोना और टीका उसे रोक देते हैं। || હડકવા શરૂ થાય પછી તેનો ઇલાજ નથી, પણ સમયસર ધોવું અને રસી તેને અટકાવે છે.
+# Do this now || अभी यह करें || હમણાં આ કરો
+1 **Wash the wound for 15 minutes** with soap under running tap water. Time it. Do it even if the bite was hours ago. If blood is pouring, press on it first. || घाव को नल के बहते पानी में **साबुन से 15 मिनट धोएँ**। घड़ी देखें। काटे कई घंटे हो गए हों तब भी धोएँ। ख़ून तेज़ बह रहा हो तो पहले दबाएँ। || ઘાને નળના વહેતા પાણીમાં **સાબુથી 15 મિનિટ ધુઓ**. ઘડિયાળ જુઓ. કરડ્યાને કલાકો થયા હોય તો પણ ધુઓ. લોહી ઝડપથી વહેતું હોય તો પહેલાં દબાવો.
+P wash | Soap and running water, 15 full minutes || साबुन और बहता पानी, पूरे 15 मिनट || સાબુ અને વહેતું પાણી, પૂરી 15 મિનિટ
+T 15 | Washing time || धोने का समय || ધોવાનો સમય
+1 Dry it and put on **povidone iodine** (such as Betadine) if you have it. Leave it open or cover it loosely. || सुखाकर **पोविडोन आयोडीन** (जैसे बीटाडीन) हो तो लगाएँ। खुला छोड़ें या ढीला ढकें। || સૂકવીને **પોવિડોન આયોડિન** (જેમ કે બીટાડિન) હોય તો લગાવો. ખુલ્લું રાખો કે ઢીલું ઢાંકો.
+1 **Go to a doctor or government hospital the same day** for the rabies vaccine. For bites that bleed, ask about **rabies immunoglobulin** too. || रेबीज़ के टीके के लिए **उसी दिन डॉक्टर या सरकारी अस्पताल जाएँ**। ख़ून निकला हो तो **रेबीज़ इम्युनोग्लोबुलिन** के बारे में भी पूछें। || હડકવાની રસી માટે **એ જ દિવસે ડૉક્ટર કે સરકારી હોસ્પિટલ જાઓ**. લોહી નીકળ્યું હોય તો **હડકવા ઇમ્યુનોગ્લોબ્યુલિન** વિશે પણ પૂછો.
+1 **Finish every dose** on the dates the doctor writes, even if the animal looks healthy, unless the doctor tells you to stop. || डॉक्टर की लिखी तारीख़ों पर **हर ख़ुराक पूरी करें**, चाहे जानवर ठीक दिखे, जब तक डॉक्टर मना न करें। || ડૉક્ટરે લખેલી તારીખે **દરેક ડોઝ પૂરો કરો**, ભલે પ્રાણી સાજું દેખાય, સિવાય કે ડૉક્ટર ના પાડે.
+X No **chilli, turmeric, oil, lime, salt, ash, soil or plant juice** on the wound. Do not burn it. || घाव पर **मिर्च, हल्दी, तेल, चूना, नमक, राख, मिट्टी या पौधों का रस** नहीं। जलाएँ नहीं। || ઘા પર **મરચું, હળદર, તેલ, ચૂનો, મીઠું, રાખ, માટી કે વનસ્પતિનો રસ** નહીં. બાળો નહીં.
+X Do not ask for stitches or a tight bandage before a doctor has judged the rabies risk. || डॉक्टर के रेबीज़ का ख़तरा देखने से पहले टाँके या कसी पट्टी न करवाएँ। || ડૉક્ટર હડકવાનું જોખમ જુએ તે પહેલાં ટાંકા કે કસેલો પાટો ન કરાવો.
+X Do not wait to see whether the dog falls ill. || कुत्ता बीमार होता है या नहीं, यह देखने का इंतज़ार न करें। || કૂતરું માંદું પડે છે કે નહીં તે જોવાની રાહ ન જુઓ.
+H Any animal bite or scratch that broke the skin, or a lick on broken skin, eyes or mouth. This includes pets, puppies and vaccinated dogs. || किसी जानवर ने काटा या खरोंचा और त्वचा छिली, या कटी त्वचा, आँख या मुँह पर चाटा। इसमें पालतू, पिल्ले और टीका लगे कुत्ते भी शामिल हैं। || કોઈ પ્રાણીએ કરડ્યું કે નહોર માર્યો અને ચામડી છોલાઈ, અથવા છોલાયેલી ચામડી, આંખ કે મોં પર ચાટ્યું. તેમાં પાળેલાં, ગલૂડિયાં અને રસી લીધેલાં કૂતરાં પણ આવે.
+H You need a tetanus injection too. Ask at the same visit. || टिटनेस का इंजेक्शन भी लगवाना हो सकता है। उसी समय पूछें। || ધનુરનું ઇન્જેક્શન પણ લેવું પડી શકે. એ જ વખતે પૂછો.
+. The usual course is on day 0, 3, 7, 14 and 28 in the arm muscle, or a shorter skin-injection course in many government hospitals. The doctor decides which. || आम तौर पर बाँह की मांसपेशी में दिन 0, 3, 7, 14 और 28 पर टीका लगता है, या कई सरकारी अस्पतालों में त्वचा में छोटा कोर्स। कौन सा, डॉक्टर तय करते हैं। || સામાન્ય રીતે હાથના સ્નાયુમાં દિવસ 0, 3, 7, 14 અને 28 ના રોજ રસી અપાય છે, અથવા ઘણી સરકારી હોસ્પિટલમાં ચામડીમાં ટૂંકો કોર્સ. કયો, તે ડૉક્ટર નક્કી કરે છે.
+. Teach children: do not disturb a dog that is eating, sleeping or with puppies, and tell an adult about every scratch. || बच्चों को सिखाएँ: खाते, सोते या पिल्लों वाले कुत्ते को न छेड़ें, और हर खरोंच बड़ों को बताएँ। || બાળકોને શીખવો: ખાતા, સૂતા કે ગલૂડિયાંવાળા કૂતરાને ન છંછેડો, અને દરેક નહોર વિશે મોટાને કહો.
+@src National Rabies Control Programme, India: questions and answers | https://rabiesfreeindia.mohfw.gov.in/faq
+@src National Rabies Control Programme, India: wound washing | https://rabiesfreeindia.mohfw.gov.in/resources/uploads/PageContentPdf/169391055721.pdf
+@src National Rabies Control Programme, India: vaccine schedule | https://rabiesfreeindia.mohfw.gov.in/vaccination_dose?tab=nhf

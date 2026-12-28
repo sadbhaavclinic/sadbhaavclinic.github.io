@@ -1,0 +1,33 @@
+@slug first-aid-burns-scalds
+@icon fa-fire-flame-curved
+@group 2
+@title Burns and Scalds: First Aid at Home in the First 20 Minutes
+@desc First aid for a burn or hot-liquid scald: cool running water for 20 minutes, no ice, toothpaste or ghee, and when to go to hospital. In three languages.
+@name Burns and scalds || जलना और झुलसना || દાઝવું
+@sub Cool running water for 20 minutes, nothing else on the skin || 20 मिनट ठंडा बहता पानी, त्वचा पर और कुछ नहीं || 20 મિનિટ ઠંડું વહેતું પાણી, ચામડી પર બીજું કંઈ નહીં
+@say Fire, hot milk, tea, oil, steam, silencer || आग, गरम दूध, चाय, तेल, भाप, साइलेंसर || આગ, ગરમ દૂધ, ચા, તેલ, વરાળ, સાઇલેન્સર
+C The burn is **larger than the person's own hand** || जला हिस्सा **व्यक्ति के अपने हाथ से बड़ा** हो || દાઝેલો ભાગ **વ્યક્તિના પોતાના હાથ કરતાં મોટો** હોય
+C It is on the **face, neck, hands, feet, joints or private parts** || **चेहरे, गर्दन, हाथ, पैर, जोड़ या गुप्तांग** पर हो || **ચહેરા, ગળા, હાથ, પગ, સાંધા કે ગુપ્ત ભાગ** પર હોય
+C It is from **electricity or a chemical**, or the skin looks white, brown or charred || **बिजली या केमिकल** से हो, या त्वचा सफ़ेद, भूरी या काली दिखे || **વીજળી કે કેમિકલ**થી હોય, અથવા ચામડી સફેદ, કથ્થઈ કે કાળી દેખાય
+C There was **smoke** in a closed room, or the voice is hoarse or breathing is hard || बंद कमरे में **धुआँ** था, या आवाज़ बैठी है, या साँस में तकलीफ़ है || બંધ ઓરડામાં **ધુમાડો** હતો, અથવા અવાજ બેસી ગયો છે, અથવા શ્વાસમાં તકલીફ છે
+C The person is a **baby, a small child, elderly or pregnant** || व्यक्ति **शिशु, छोटा बच्चा, बुज़ुर्ग या गर्भवती** हो || વ્યક્તિ **શિશુ, નાનું બાળક, વૃદ્ધ કે ગર્ભવતી** હોય
+# Do this now || अभी यह करें || હમણાં આ કરો
+1 Move away from the heat. **If clothes are on fire: stop, lie down and roll**, or cover the person with a thick cotton blanket or bedsheet. || गरमी से दूर हटें। **कपड़ों में आग हो तो रुकें, लेटें और लुढ़कें**, या व्यक्ति को मोटे सूती कंबल या चादर से ढकें। || ગરમીથી દૂર ખસો. **કપડાંમાં આગ હોય તો અટકો, સૂઈ જાઓ અને આળોટો**, અથવા વ્યક્તિને જાડા સુતરાઉ ધાબળા કે ચાદરથી ઢાંકો.
+1 Hold the burn under **cool running tap water for 20 minutes**. Start at once. It still helps up to 3 hours later. || जले हिस्से को नल के **ठंडे बहते पानी के नीचे 20 मिनट** रखें। तुरंत शुरू करें। 3 घंटे बाद तक भी इससे फ़ायदा होता है। || દાઝેલા ભાગને નળના **ઠંડા વહેતા પાણી નીચે 20 મિનિટ** રાખો. તરત શરૂ કરો. 3 કલાક પછી સુધી પણ તેનાથી ફાયદો થાય છે.
+P tap | Cool tap water, not ice water || नल का ठंडा पानी, बर्फ़ का नहीं || નળનું ઠંડું પાણી, બરફનું નહીં
+T 20 | Cooling time || ठंडा करने का समय || ઠંડું કરવાનો સમય
+1 While it cools, take off **rings, bangles, watch and clothes** near the burn, before it swells. **Leave anything that is stuck** to the skin. || ठंडा करते हुए पास की **अँगूठी, चूड़ी, घड़ी और कपड़े** सूजन आने से पहले उतार दें। **त्वचा से चिपकी चीज़ न खींचें।** || ઠંડું કરતી વખતે નજીકની **વીંટી, બંગડી, ઘડિયાળ અને કપડાં** સોજો આવે તે પહેલાં કાઢી નાખો. **ચામડી સાથે ચોંટેલી વસ્તુ ન ખેંચો.**
+1 Keep the rest of the body **warm and covered**, above all a small child. || शरीर का बाकी हिस्सा **गरम और ढका** रखें, ख़ासकर छोटे बच्चे का। || શરીરનો બાકીનો ભાગ **ગરમ અને ઢાંકેલો** રાખો, ખાસ કરીને નાના બાળકનો.
+1 Then lay **clean cling film** or a clean, dry cotton cloth loosely over the burn. Do not wrap it tight. || फिर जले हिस्से पर **साफ़ क्लिंग फ़िल्म** या साफ़ सूखा सूती कपड़ा ढीला रखें। कसकर न लपेटें। || પછી દાઝેલા ભાગ પર **સ્વચ્છ ક્લિંગ ફિલ્મ** કે સ્વચ્છ સૂકું સુતરાઉ કપડું ઢીલું મૂકો. કસીને ન વીંટો.
+> For a chemical on the skin, take off the wet clothes and rinse with plenty of water for at least 20 minutes. For a chemical in the eye, rinse first and read the eye page. || त्वचा पर केमिकल गिरे तो भीगे कपड़े उतारें और कम से कम 20 मिनट खूब पानी से धोएँ। आँख में केमिकल जाए तो पहले धोएँ, फिर आँख वाला पेज पढ़ें। || ચામડી પર કેમિકલ પડે તો ભીનાં કપડાં કાઢો અને ઓછામાં ઓછી 20 મિનિટ પુષ્કળ પાણીથી ધુઓ. આંખમાં કેમિકલ જાય તો પહેલાં ધુઓ, પછી આંખનું પેજ વાંચો.
+X No **ice or ice water**. It can damage the skin further. || **बर्फ़ या बर्फ़ का पानी** नहीं। इससे त्वचा को और नुकसान हो सकता है। || **બરફ કે બરફનું પાણી** નહીં. તેનાથી ચામડીને વધુ નુકસાન થઈ શકે છે.
+X No **toothpaste, ghee, butter, oil, turmeric, potato, ink or flour**. || **टूथपेस्ट, घी, मक्खन, तेल, हल्दी, आलू, स्याही या आटा** नहीं। || **ટૂથપેસ્ટ, ઘી, માખણ, તેલ, હળદર, બટાકા, શાહી કે લોટ** નહીં.
+X Do not burst **blisters** or stick cotton wool or plaster on them. || **छाले** न फोड़ें, उन पर रुई या पट्टी न चिपकाएँ। || **ફોલ્લા** ન ફોડો, તેના પર રૂ કે પટ્ટી ન ચોંટાડો.
+H The burn is painless, deep, or goes all the way round a finger, arm or leg. || जले हिस्से में दर्द न हो, घाव गहरा हो, या उँगली, हाथ या पैर के चारों ओर हो। || દાઝેલા ભાગમાં દુખાવો ન હોય, ઘા ઊંડો હોય, અથવા આંગળી, હાથ કે પગની ફરતે હોય.
+H Over the next days it becomes more red, swollen or painful, leaks pus, or there is fever. || अगले दिनों में लाली, सूजन या दर्द बढ़े, मवाद आए या बुखार हो। || પછીના દિવસોમાં લાલાશ, સોજો કે દુખાવો વધે, પરુ આવે કે તાવ આવે.
+H The last tetanus injection was long ago, or you do not remember it. || टिटनेस का इंजेक्शन बहुत पहले लगा हो, या याद न हो। || ધનુરનું ઇન્જેક્શન ઘણા સમય પહેલાં લીધું હોય, અથવા યાદ ન હોય.
+. For pain, an adult can take paracetamol in the usual dose. For a child, go by the weight on the label or ask the doctor. || दर्द के लिए वयस्क सामान्य मात्रा में पैरासिटामोल ले सकते हैं। बच्चे के लिए लेबल पर लिखे वज़न के अनुसार दें या डॉक्टर से पूछें। || દુખાવા માટે પુખ્ત વ્યક્તિ સામાન્ય માત્રામાં પેરાસિટામોલ લઈ શકે. બાળક માટે લેબલ પર લખેલા વજન પ્રમાણે આપો અથવા ડૉક્ટરને પૂછો.
+. Most scalds in small children come from tea, milk and bath water. Keep cups and pans away from the edge, and put cold water in the bucket first. || छोटे बच्चों का झुलसना ज़्यादातर चाय, दूध और नहाने के पानी से होता है। कप और बर्तन किनारे से दूर रखें, बाल्टी में पहले ठंडा पानी डालें। || નાનાં બાળકો મોટે ભાગે ચા, દૂધ અને નાહવાના પાણીથી દાઝે છે. કપ અને વાસણ કિનારીથી દૂર રાખો, ડોલમાં પહેલાં ઠંડું પાણી નાખો.
+@more chemical-eye-injury-first-aid.html Chemical in the eye || आँख में केमिकल || આંખમાં કેમિકલ
+@more fireworks-eye-safety.html Firecrackers and the eyes || पटाखे और आँखें || ફટાકડા અને આંખો
+@src NHS, burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/

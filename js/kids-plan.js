@@ -38,7 +38,7 @@
     if (k.list.length) bar.appendChild(btn("Remove", function () {
       var c = current(kids()); if (!c) return;
       clear(slot).appendChild(h("div", { "class": "kp-form" }, [h("p", { style: "margin:0;flex-basis:100%" }, "Remove " + c.name + " and all progress from this device?"),
-        btn("Yes, remove", function () { var x = kids(); x.list = x.list.filter(function (q) { return q.id !== c.id; }); x.cur = x.list.length ? x.list[0].id : null; B.save(KIDS, x); try { localStorage.removeItem(cardKey(c)); } catch (e) { /* ignore */ } render(); }, "bk-main"), btn("Keep", function () { clear(slot); })]));
+        btn("Yes, remove", function () { var x = kids(); x.list = x.list.filter(function (q) { return q.id !== c.id; }); x.cur = x.list.length ? x.list[0].id : null; B.save(KIDS, x); try { [cardKey(c), cardKey(c) + "-day", weekKey(c)].forEach(function (n) { localStorage.removeItem(n); }); } catch (e) { /* ignore */ } render(); }, "bk-main"), btn("Keep", function () { clear(slot); })]));
     }));
     return h("div", {}, [bar, slot]);
   }
@@ -53,32 +53,47 @@
     render();
   }
 
-  /* ---------- Today box on a year page ---------- */
+  /* ---------- "This week" on a year page: 52 weeks inside the 12 months ---------- */
+  /* Wording of the week view and the printed sheet. The Gujarati and Hindi editions replace this block. Pairs: [week, card for 0 to 3 years]. */
+  /* TX-START */
+  var TX = {
+    h: ["This week with {0}", "Now with {0}"], kid: "your child", n: ["Week {0} of 52", "Card {0} of 52"], wk: ["Week {0}", "Card {0}"], here: ["Make this our week", "Make this our card"], how: ["Five minutes of questions a day, and the other parts on any day you like. Nothing else on this page is needed.", "Stay on each card for about three weeks. Little ones love doing the same thing again."],
+    prev: ["Week before", "Card before"], next: ["Week after", "Card after"], fits: ["Week {0} fits {1}'s age today.", "Card {0} fits {1}'s age today."], one: ["Begin at week 1 instead", "Begin at card 1 instead"],
+    act: "Do together: {0}", ask: "Ask: a few minutes a day", play: "Play a coding game: {0}", open: "Open the game", chk: "Short check: what stayed?", chkp: "Up to ten questions from the last three months. It is not an exam. It only shows what to come back to.", chkp0: "A few questions from the last cards. It only shows what to come back to.", chks: "Start the check", chki: "Question {0} of {1}",
+    good: "{0} of {1}. Nearly everything stayed. Go on.", mid: "{0} of {1}. Good. Come back to the parts below, a few minutes each.", low: "{0} of {1}. Do the parts below again before you go on. There is no hurry.", back: "Come back to:", again: "The missed questions will also return in the daily questions, from tomorrow.", last: "Last check: {0} of {1}.",
+    tick: "Done", fin: ["We finished this week", "We finished this card"], done: ["{0} of 52 weeks finished", "{0} of 52 cards finished"], end: "You have finished the whole year together. That is something to celebrate.", go: "Open the next year", missed: ["Missed a week or two? Just go on from here. Nothing piles up.", "Missed some time? Just go on from here. Nothing piles up."],
+    print: ["Print this week's sheet", "Print this card"], more: "More for this week, and settings", jump: ["Go to another week", "Go to another card"], fresh: "Fresh questions that never run out", puz: "One more puzzle from the Corner", all: ["See all 52 weeks", "See all 52 cards"],
+    p_name: "Name", p_date: "Date", p_do: "Do together", p_ask: "Think and tell", p_num: "Number work", p_next: "What comes next?", p_robot: "Bring the robot to the star. Write one arrow in each box.", p_robot2: "Bring the robot to the star. Write F for forward, L for turn left and R for turn right.", p_code: "What does this program show at the end?", p_ans: "Answers for the parent", p_draw: "Draw or write here", p_feel: "How was it? Colour one:", p_feels: ["Easy", "Just right", "Hard"], p_note: "What did we notice?", p_chk: "Short check: tick what stayed"
+  };
+  /* TX-END */
+  function f(t) { var a = arguments; return t.replace(/\{(\d)\}/g, function (m, i) { return a[+i + 1]; }); }
+  function weekKey(c) { return "kp-weeks-v1-" + (c ? c.id : "guest"); }
   function todayBox(root) {
-    var age = +root.getAttribute("data-age"), per = age === 0 ? "Step" : "Month";
-    var cards = [].map.call(document.querySelectorAll(".kp-card[data-c]"), function (d) { return { id: age + ":" + d.getAttribute("data-c"), mon: +d.getAttribute("data-c").split("-")[0], q: d.querySelector("summary").textContent, a: d.querySelector("p").textContent }; });
-    var units = [].map.call(document.querySelectorAll(".kp-month"), function (u) {
-      return { t: u.querySelector("summary").textContent.trim(), rows: [].map.call(u.querySelectorAll(".kp-row"), function (r) { return [r.querySelector("dt").textContent, r.querySelector("dd").textContent]; }) };
+    var age = +root.getAttribute("data-age"), z = age === 0 ? 1 : 0;
+    var weeks = [].map.call(document.querySelectorAll(".kp-week"), function (u) {
+      return { w: +u.getAttribute("data-w"), mon: +u.getAttribute("data-m"), t: u.getAttribute("data-t"), check: u.hasAttribute("data-check"), rows: [].map.call(u.querySelectorAll(".kp-row"), function (r) { return [r.querySelector("dt").textContent, r.querySelector("dd").textContent]; }) };
     });
+    var cards = [].map.call(document.querySelectorAll(".kp-card[data-c]"), function (d) { return { id: age + ":" + d.getAttribute("data-c"), mon: +d.getAttribute("data-c").split("-")[0], w: +d.parentNode.getAttribute("data-w"), q: d.querySelector("summary").textContent, a: d.querySelector("p").textContent }; });
     var extra = false, session = null;
-    function monthFor(c) {
-      if (c && c.mon && c.mon[age]) return c.mon[age];
-      if (!c) return B.load("kp-guest-mon-" + age, 1);
-      var m = months(c);
-      if (age === 0) return Math.max(1, Math.min(12, Math.floor(m / 3) + 1));
-      return ageOf(c) === age ? m % 12 + 1 : 1;
+    function first(mon) { return weeks.filter(function (x) { return x.mon === mon; })[0].w; }
+    function state(c) { var all = B.load(weekKey(c), {}), o = all[age] || {}; return { w: o.w || 0, t: o.t || {}, d: o.d || {}, q: o.q || {} }; }
+    function keep(c, o) { var all = B.load(weekKey(c), {}); all[age] = o; B.save(weekKey(c), all); }
+    function weekFor(c) { /* a saved week; else the month chosen in the first edition; else the child's age */
+      var o = state(c); if (o.w) return o.w;
+      if (!c) return first(B.load("kp-guest-mon-" + age, 1));
+      if (c.mon && c.mon[age]) return first(c.mon[age]);
+      var m = months(c); if (age === 0) return first(Math.max(1, Math.min(12, Math.floor(m / 3) + 1))) + Math.min(3, m % 3);
+      return ageOf(c) === age ? first(m % 12 + 1) : 1;
     }
-    function setMonth(c, v) {
-      if (!c) { B.save("kp-guest-mon-" + age, v); return; }
-      var k = kids(), x = current(k); x.mon = x.mon || {}; x.mon[age] = v; B.save(KIDS, k);
-    }
-    function build(c) {
-      var st = B.load(cardKey(c), {}), t = today(), mon = monthFor(c);
-      var due = cards.filter(function (x) { return st[x.id] && st[x.id].d <= t; }).sort(function (p, q) { return st[p.id].d - st[q.id].d; });
-      var fresh = cards.filter(function (x) { return !st[x.id] && x.mon <= mon; }).sort(function (p, q) { return q.mon - p.mon || (p.id < q.id ? -1 : 1); });
+    function setWeek(c, w) { var o = state(c); o.w = Math.max(1, Math.min(52, w)); keep(c, o); session = null; extra = false; }
+    function build(c, wk) {
+      var st = B.load(cardKey(c), {}), t = today(), byDue = function (p, q) { return st[p.id].d - st[q.id].d; };
+      var due = cards.filter(function (x) { return st[x.id] && st[x.id].d <= t; }).sort(byDue);
+      var fresh = cards.filter(function (x) { return !st[x.id] && (extra ? x.mon <= wk.mon : x.w <= wk.w); }).sort(function (p, q) { return (q.w === wk.w) - (p.w === wk.w) || q.mon - p.mon || (p.id < q.id ? -1 : 1); });
       var doneToday = B.load(cardKey(c) + "-day", {}), left = extra ? 5 : Math.max(0, 5 - (doneToday.d === t ? doneToday.n : 0));
       var old = due.slice(0, fresh.length ? Math.min(3, left) : left), nw = fresh.slice(0, left - old.length);
       if (old.length + nw.length < left) old = due.slice(0, left - nw.length);
+      if (extra && !old.length && !nw.length) old = cards.filter(function (x) { return st[x.id]; }).sort(byDue).slice(0, 5);
       return old.map(function (x) { return [x, "Revision"]; }).concat(nw.map(function (x) { return [x, "New"]; }));
     }
     function mark(c, x, ok) {
@@ -86,39 +101,95 @@
       st[x.id] = { b: nb, d: t + (ok ? GAP[nb] : 1) }; B.save(key, st);
       var dd = B.load(key + "-day", {}); B.save(key + "-day", { d: t, n: (dd.d === t ? dd.n : 0) + 1 });
     }
-    function render() {
-      var k = kids(), c = current(k), mon = monthFor(c), st = B.load(cardKey(c), {}); clear(root);
-      add(root, [h("h2", { style: "margin-top:0" }, "Today" + (c ? " with " + c.name : " with your child")), kidBar(function (x) { session = null; extra = false; if (pageAge(ageOf(x)) !== age) { render(); } else render(); }, render)]);
-      if (c && pageAge(ageOf(c)) !== age) root.appendChild(h("p", {}, [c.name + " is " + (ageOf(c) < 3 ? "under 3" : ageOf(c)) + ". This is the page for " + word(age) + ". ", h("a", { href: slug(ageOf(c)) + "#today" }, "Open the page for " + word(ageOf(c))), " or stay here if this level fits."]));
-      var opts = units.map(function (u, i) { return [i + 1, u.t]; });
-      root.appendChild(select("We are on", opts, mon, function (v) { setMonth(current(kids()), +v); session = null; render(); }));
-      if (!session) session = build(c);
-      var box = h("div", { "class": "kp-ask", "aria-live": "polite" }); root.appendChild(h("h3", { style: "margin:16px 0 8px" }, "1. Ask")); root.appendChild(box); ask(box, c);
-      /* one strand a day: Monday maths ... Saturday skills, Sunday free */
-      var wd = new Date().getDay(), u = units[mon - 1], r = wd ? u.rows[wd - 1] : null;
-      root.appendChild(h("h3", { style: "margin:16px 0 8px" }, "2. Teach and do"));
-      root.appendChild(h("div", { "class": "kp-teach" }, r ? [h("p", {}, [h("strong", {}, r[0] + ": "), r[1]]), h("p", { "class": "bk-src" }, "One strand a day, Monday to Saturday. The other five are in " + per.toLowerCase() + " " + mon + " below.")] : [h("p", {}, [h("strong", {}, "Sunday: "), "no lesson. Let your child choose a favourite from this " + per.toLowerCase() + ", or teach you something."])]));
-      if (age >= 3) root.appendChild(h("p", { style: "margin:14px 0 0" }, [h("strong", {}, "3. Practise: "), h("a", { href: "#practice" }, "five minutes of fresh questions")]));
-      var seen = cards.filter(function (x) { return st[x.id]; }).length, firm = cards.filter(function (x) { return st[x.id] && st[x.id].b >= 4; }).length;
-      root.appendChild(h("p", { "class": "bk-src", style: "margin:14px 0 0" }, seen + " of " + cards.length + " questions asked, " + firm + " remembered for a week or more."));
-      root.appendChild(tools(c));
+    function step(c, wk, key, title, kids) { /* one part of the week, with a box to tick */
+      var id = wk.w + "-" + key, on = !!state(c).t[id], box = h("input", { type: "checkbox" }), li = h("li", { "class": on ? "is-done" : "" }, [h("div", { "class": "kp-dohead" }, [h("strong", {}, title), h("label", { "class": "kp-tick" }, [box, " " + TX.tick])]), h("div", {}, kids)]);
+      box.checked = on; box.addEventListener("change", function () { var o = state(c); if (!o.w) o.w = wk.w; if (box.checked) o.t[id] = 1; else delete o.t[id]; keep(c, o); li.className = box.checked ? "is-done" : ""; });
+      return li;
     }
-    function ask(box, c) {
+    function render(top) {
+      var k = kids(), c = current(k), w = weekFor(c), wk = weeks[w - 1], o = state(c), st = B.load(cardKey(c), {}), nm = c ? c.name : TX.kid; clear(root);
+      add(root, [h("h2", { style: "margin-top:0", tabindex: "-1" }, f(TX.h[z], nm)), kidBar(function () { session = null; extra = false; render(); }, render)]);
+      if (c && pageAge(ageOf(c)) !== age) root.appendChild(h("p", {}, [c.name + " is " + (ageOf(c) < 3 ? "under 3" : ageOf(c)) + ". This is the page for " + word(age) + ". ", h("a", { href: slug(ageOf(c)) + "#today" }, "Open the page for " + word(ageOf(c))), " or stay here if this level fits."]));
+      function arrow(t, label, d) { var b = btn(t, function () { setWeek(c, w + d); render(true); }, "bk-num"); b.setAttribute("aria-label", label); b.disabled = w + d < 1 || w + d > 52; return b; }
+      add(root, h("div", { "class": "kp-wk" }, [arrow("‹", TX.prev[z], -1), h("p", {}, [h("b", {}, f(TX.n[z], w)), h("span", {}, wk.t)]), arrow("›", TX.next[z], 1)]));
+      var nd = Object.keys(o.d).length, bar = h("div", { "class": "kp-52", role: "img", "aria-label": f(TX.done[z], nd) }); weeks.forEach(function (x) { bar.appendChild(h("i", { "class": (o.d[x.w] ? "d" : "") + (x.w === w ? " c" : "") })); }); root.appendChild(bar);
+      if (c && !o.w && w > 1 && !(c.mon && c.mon[age])) root.appendChild(h("p", { "class": "bk-src", style: "margin:0 0 8px" }, [f(TX.fits[z], w, c.name) + " ", h("button", { type: "button", "class": "kp-link", on: { click: function () { setWeek(c, 1); render(true); } } }, TX.one[z])]));
+      root.appendChild(h("p", { "class": "bk-src", style: "margin:0 0 10px" }, TX.how[z]));
+      if (!session) session = build(c, wk);
+      var list = h("ol", { "class": "kp-do" }), box = h("div", { "class": "kp-ask", "aria-live": "polite" });
+      wk.rows.forEach(function (r, i) { list.appendChild(step(c, wk, i, f(TX.act, r[0]), h("p", {}, r[1]))); });
+      if (wk.check) { var cb = h("div", { "class": "kp-ask" }); list.appendChild(step(c, wk, "c", TX.chk, cb)); quarter(cb, c, wk); }
+      list.appendChild(step(c, wk, "q", TX.ask, box)); ask(box, c, wk);
+      var pool = CODE.filter(function (t) { return age >= t[3] && age <= t[4]; }), g = pool[(w - 1) % (pool.length || 1)];
+      if (g) list.appendChild(step(c, wk, "g", f(TX.play, g[1]), [g[5] ? h("p", {}, g[5]) : null, row([btn(TX.open, function () { var e = document.querySelector("[data-kp-practice][data-set='code']"); if (e && e.kpPick) { e.kpPick(g[0]); B.open("coding"); } })])]));
+      root.appendChild(list);
+      if (w === 52 && o.d[52]) root.appendChild(h("p", { "class": "kp-a" }, [TX.end + " ", age < 19 ? h("a", { href: slug(age === 0 ? 3 : age + 1) }, TX.go) : null]));
+      root.appendChild(row([btn(TX.fin[z], function () { var x = state(c); x.w = w; x.d[w] = 1; keep(c, x); if (w < 52) setWeek(c, w + 1); render(true); }, "bk-main"), btn(TX.print[z], function () { sheet(c, wk); })]));
+      root.appendChild(h("p", { "class": "bk-src", style: "margin:10px 0 0" }, f(TX.done[z], nd) + ". " + TX.missed[z])); root.appendChild(tools(c, wk, st));
+      if (top) { root.scrollIntoView({ block: "start" }); root.firstChild.focus({ preventScroll: true }); }
+    }
+    function ask(box, c, wk) {
       clear(box);
       if (!session.length) {
-        var left = cards.filter(function (x) { return !B.load(cardKey(c), {})[x.id]; }).length;
-        add(box, [h("p", { "class": "kp-q" }, "Done for today."), h("p", {}, "Missed questions come back tomorrow, and the others in a few days."), row([btn("Ask five more", function () { extra = true; session = build(c); if (session.length) ask(box, c); else { clear(box).appendChild(h("p", {}, left ? "Nothing more for this " + per.toLowerCase() + ". Move to the next one above when you are ready." : "Every question of this year has been asked. Come back for revision.")); } })])]); return;
+        add(box, [h("p", { "class": "kp-q" }, "Done for today."), h("p", {}, "Missed questions come back tomorrow, and the others in a few days."), row([btn("Ask five more", function () { extra = true; session = build(c, wk); ask(box, c, wk); })])]); return;
       }
       var it = session[0], x = it[0], a = h("p", { "class": "kp-a" }, x.a), foot = h("div", {}); a.hidden = true;
-      function judge(ok) { mark(c, x, ok); session.shift(); if (session.length) ask(box, c); else render(); }
+      function judge(ok) { mark(c, x, ok); session.shift(); ask(box, c, wk); }
       var show = btn("Show the answer", function () { a.hidden = false; clear(foot).appendChild(row([btn("Knew it", function () { judge(true); }, "bk-main"), btn("Needed help", function () { judge(false); })])); }, "bk-main");
       add(box, [h("p", { "class": "bk-kind" }, it[1] + " · " + session.length + (session.length === 1 ? " question left" : " questions left")), h("p", { "class": "kp-q" }, x.q), a, foot]); foot.appendChild(row([show]));
     }
-    function tools(c) {
-      var out = h("div", { "class": "kp-xfer" }), d = h("details", { "class": "kp-more" }, [h("summary", {}, age > 3 ? "Is this the right year? Copy progress to another phone" : "Copy progress to another phone")]);
+    function quarterCards(c, wk) { /* questions of the last 13 weeks, the least known first */
+      var st = B.load(cardKey(c), {}); return shuffle(cards.filter(function (x) { return x.w > wk.w - 13 && x.w <= wk.w; })).sort(function (p, q) { return (st[p.id] ? st[p.id].b : 0) - (st[q.id] ? st[q.id].b : 0); }).slice(0, 10);
+    }
+    function quarter(box, c, wk) {
+      var last = state(c).q[wk.w]; clear(box);
+      add(box, [h("p", {}, age === 0 ? TX.chkp0 : TX.chkp), last ? h("p", { "class": "bk-src" }, f(TX.last, last[0], last[1])) : null, row([btn(TX.chks, function () {
+        var Q = shuffle(quarterCards(c, wk)), i = 0, miss = [];
+        (function next() {
+          clear(box);
+          if (i === Q.length) {
+            var ok = Q.length - miss.length, o = state(c); if (!o.w) o.w = wk.w; o.q[wk.w] = [ok, Q.length]; keep(c, o);
+            box.appendChild(h("p", { "class": "kp-a" }, f(ok >= Q.length * 0.85 ? TX.good : ok >= Q.length * 0.55 ? TX.mid : TX.low, ok, Q.length)));
+            if (miss.length) { var by = {}; miss.forEach(function (x) { (by[x.w] = by[x.w] || []).push(x.q); }); add(box, [h("p", {}, h("strong", {}, TX.back)), h("ul", {}, Object.keys(by).map(function (v) { return h("li", {}, [h("a", { href: "#w" + v }, f(TX.wk[z], v)), ": " + weeks[v - 1].t.replace(/^[^:]*: /, "") + " · " + weeks[v - 1].rows.map(function (r) { return r[0]; }).join(", ")]); })), h("p", { "class": "bk-src" }, TX.again)]); }
+            return;
+          }
+          var x = Q[i], a = h("p", { "class": "kp-a" }, x.a), ft = h("div", {}); a.hidden = true;
+          function j(ok) { mark(c, x, ok); if (!ok) miss.push(x); i++; next(); }
+          ft.appendChild(row([btn("Show the answer", function () { a.hidden = false; clear(ft).appendChild(row([btn("Knew it", function () { j(true); }, "bk-main"), btn("Needed help", function () { j(false); })])); }, "bk-main")]));
+          add(box, [h("p", { "class": "bk-kind" }, f(TX.chki, i + 1, Q.length)), h("p", { "class": "kp-q" }, x.q), a, ft]);
+        })();
+      }, "bk-main")])]);
+    }
+    /* one page to print: the week's two activities, its questions, fresh sums, a series and a coding puzzle on paper */
+    function sheet(c, wk) {
+      var old = document.getElementById("kp-sheet"); if (old) old.remove();
+      var ans = [], S = h("div", { id: "kp-sheet" }), qs = wk.check ? quarterCards(c, wk).slice(0, age < 12 ? 6 : 4) : cards.filter(function (x) { return x.w === wk.w; }), i, m, g, KIT = window.KPLab && window.KPLab.kit;
+      function part(t, kids) { S.appendChild(h("section", {}, [h("h3", {}, t)].concat(kids))); }
+      add(S, [h("header", {}, [h("div", {}, [h("b", {}, f(TX.n[z], wk.w)), h("span", {}, wk.t)]), h("p", {}, [TX.p_name + ": ", h("u", {}, c ? c.name : ""), " " + TX.p_date + ": ", h("u", {}, "")])])]);
+      part(TX.p_do, wk.rows.map(function (r) { return h("p", { "class": "ks-box" }, [h("strong", {}, r[0] + ": "), r[1]]); }));
+      if (qs.length) part(wk.check ? TX.p_chk : TX.p_ask, qs.map(function (x) { if (!wk.check) ans.push(x.a); return h("div", { "class": wk.check ? "ks-q ks-box" : "ks-q" }, [h("p", {}, x.q), wk.check || age < 6 ? null : h("i", {})]); }));
+      if (age >= 3) {
+        var pool = MA.filter(function (q) { return age >= q[0] && age <= q[1]; }), L = [], seen = {}, an = []; for (i = 0; L.length < (age <= 5 ? 3 : age < 12 ? 6 : 4) && i < 60; i++) { m = pickOf(pool)[2](); var id = m.q + (m.p || ""); if (seen[id]) continue; seen[id] = 1; an.push(sg(m.a)); L.push(h("li", {}, [m.p ? h("span", { "class": "ks-dots" }, new Array(m.p + 1).join("●")) : null, m.q + (/[?)]$/.test(m.q) || m.p ? " " : " = "), h("u", {}, "")])); }
+        part(TX.p_num, [h("ol", {}, L)]); ans.push(an.join(", "));
+        if (KIT) {
+          if (age < 8 || age < 12 && wk.w % 2) { g = KIT.world(age); var n = g.best.length, boxes = h("div", { "class": "ks-boxes" }), fd = KIT.field(g); fd.put([g.x, g.y, g.d]); for (i = 0; i < n; i++) boxes.appendChild(h("i", {})); part(g.turns ? TX.p_robot2 : TX.p_robot, [h("div", { "class": "ks-robot" }, [fd.sv, boxes])]); ans.push(g.best.split("").map(function (q) { return g.turns ? q : { L: "←", U: "↑", D: "↓", R: "→" }[q]; }).join(" ")); }
+          else { g = KIT.prog(age); part(TX.p_code, [h("pre", {}, g[0].join("\n")), h("p", {}, h("u", {}, ""))]); ans.push(sg(g[1])); }
+        }
+      }
+      part(age === 0 ? TX.p_note : TX.p_draw, [h("div", { "class": "ks-draw" })]);
+      S.appendChild(h("div", { "class": "ks-foot" }, [age === 0 ? null : h("p", {}, [TX.p_feel + " "].concat(TX.p_feels.map(function (t) { return h("span", {}, "○ " + t + "  "); }))), ans.length ? h("p", { "class": "ks-ans" }, TX.p_ans + ": " + ans.join(" | ")) : null, h("p", { "class": "ks-url" }, "Bright Kids Corner · sadbhaavclinic.com")]));
+      document.body.appendChild(S); document.body.classList.add("kp-psheet"); window.print(); document.body.classList.remove("kp-psheet");
+    }
+    function tools(c, wk, st) {
+      var out = h("div", { "class": "kp-xfer" }), d = h("details", { "class": "kp-more" }, [h("summary", {}, TX.more)]);
+      d.appendChild(select(TX.jump[z], weeks.map(function (x) { return [x.w, x.w + ". " + x.t]; }), wk.w, function (v) { setWeek(c, +v); render(true); }));
+      var np = +root.getAttribute("data-np"), L = [age >= 3 ? h("li", {}, h("a", { href: "#practice" }, TX.fresh)) : null, h("li", {}, h("a", { href: root.getAttribute("data-band") + "#p" + ((wk.w - 1) % np + 1) }, TX.puz)), h("li", {}, h("a", { href: "#months" }, TX.all[z]))];
+      d.appendChild(h("ul", { style: "margin:10px 0" }, L));
+      var seen = cards.filter(function (x) { return st[x.id]; }).length, firm = cards.filter(function (x) { return st[x.id] && st[x.id].b >= 4; }).length;
+      d.appendChild(h("p", { "class": "bk-src" }, seen + " of " + cards.length + " questions asked, " + firm + " remembered for a week or more."));
       if (age > 3) d.appendChild(row([btn("Six-question check", function () { check(out); }), h("span", {}, "Uses questions from the year before.")]));
       d.appendChild(row([btn("Copy progress", function () {
-        var k = kids(), data = { k: k, c: {} }; k.list.concat([null]).forEach(function (q) { data.c[q ? q.id : "guest"] = B.load(cardKey(q), {}); });
+        var k = kids(), data = { k: k, c: {}, w: {} }; k.list.concat([null]).forEach(function (q) { var id = q ? q.id : "guest"; data.c[id] = B.load(cardKey(q), {}); data.w[id] = B.load(weekKey(q), {}); });
         var t = h("textarea", { readonly: "readonly", "aria-label": "Progress code" }); t.value = btoa(unescape(encodeURIComponent(JSON.stringify(data))));
         clear(out); add(out, [h("p", {}, "Copy this code, send it to yourself, and paste it on the other phone. It holds the nicknames and birth months you entered."), t]); t.select();
         if (navigator.clipboard) navigator.clipboard.writeText(t.value).catch(function () { /* the box is still there to copy by hand */ });
@@ -127,7 +198,7 @@
         add(out, [h("p", {}, "Paste the code. It replaces the progress on this device."), t, row([btn("Use this code", function () {
           try {
             var data = JSON.parse(decodeURIComponent(escape(atob(t.value.trim())))); if (!data.k || !Array.isArray(data.k.list) || typeof data.c !== "object") throw 0;
-            B.save(KIDS, data.k); Object.keys(data.c).forEach(function (id) { B.save("kp-cards-v1-" + id, data.c[id]); }); session = null; render();
+            B.save(KIDS, data.k); Object.keys(data.c).forEach(function (id) { B.save("kp-cards-v1-" + id, data.c[id]); }); Object.keys(data.w || {}).forEach(function (id) { B.save("kp-weeks-v1-" + id, data.w[id]); }); session = null; render();
           } catch (e) { m.textContent = "That code is not complete. Copy the whole of it and try again."; }
         }, "bk-main")]), m]);
       })])); d.appendChild(out); return d;
@@ -135,7 +206,7 @@
     function check(out) {
       clear(out).appendChild(h("p", {}, "Loading ..."));
       fetch("js/kids-plan/age-" + (age - 1) + ".json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (all) {
-        var qs = shuffle(all.filter(function (q, i) { return i % 3 < 2; })).slice(0, 6), i = 0, ok = 0;
+        var qs = shuffle(all.filter(function (q, i) { return i % 5 !== 2; })).slice(0, 6), i = 0, ok = 0;
         (function next() {
           clear(out);
           if (i === qs.length) { out.appendChild(h("p", { "class": "kp-a" }, ok + " of 6. " + (ok >= 5 ? "This year fits well." : ok >= 3 ? "This year is fine. Do the earlier months slowly." : "Begin with the plan for " + word(age - 1) + " for a month or two. That is a good start, not a step back."))); if (ok < 3) out.appendChild(h("p", {}, h("a", { href: slug(age - 1) }, "Open the plan for " + word(age - 1)))); return; }
@@ -144,6 +215,9 @@
         })();
       }).catch(function () { clear(out).appendChild(h("p", {}, "The check needs an internet connection. Please try again.")); });
     }
+    [].forEach.call(document.querySelectorAll(".kp-week"), function (u, i) {
+      u.appendChild(row([btn(TX.here[z], function () { setWeek(current(kids()), i + 1); render(true); }), btn(TX.print[z], function () { sheet(current(kids()), weeks[i]); })]));
+    });
     render();
   }
 
@@ -295,27 +369,33 @@
       inp.addEventListener("keydown", function (e) { if (e.key === "Enter") go(); }); slot.appendChild(row([inp, btn("Check", go, "bk-main")])); inp.focus();
     }
   };
+  /* trainers from js/kids-lab.js and js/kids-code.js, in two sets: thinking and coding. [name, label, trainer, first age, last age, idea] */
+  var THINK = [["maths", "Maths", T.maths, 3, 19], ["series", "What comes next", T.series, 3, 19], ["pictures", "Picture puzzles", T.pictures, 3, 19], ["memory", "Memory", T.memory, 3, 19]], CODE = [];
+  (function () {
+    var kit = { r: r, pickOf: pickOf, answerBox: answerBox }, lab = window.KPLab ? window.KPLab(kit) : [], kc = window.KPCode ? window.KPCode(kit) : { idea: {}, games: [] };
+    lab.forEach(function (t) { if (kc.idea[t[0]]) CODE.push(t.concat(kc.idea[t[0]])); else THINK.push(t); }); CODE = CODE.concat(kc.games);
+    THINK.concat(CODE).forEach(function (t) { T[t[0]] = t[2]; });
+  })();
   function practice(root) {
-    var age = +root.getAttribute("data-age"), lvl = age, kind = "maths", right = 0, tries = 0, state = {}, box = h("div", {}), msg = status(), sc = h("span", { "class": "bk-pillout" }, "0 right"), tabs = h("div", { "class": "kp-tabs", role: "group", "aria-label": "Trainer" }), counted;
-    function next() { clear(box); msg.textContent = ""; counted = false; T[kind](box, lvl, msg, next, function (ok) { if (counted) return; counted = true; tries++; if (ok) right++; sc.textContent = right + " right out of " + tries; }, state); }
-    [["maths", "Maths"], ["series", "What comes next"], ["pictures", "Picture puzzles"], ["memory", "Memory"]].forEach(function (t) { var b = btn(t[1], function () { kind = t[0]; [].forEach.call(tabs.children, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); next(); }, "bk-pill"); b.setAttribute("aria-pressed", t[0] === kind ? "true" : "false"); tabs.appendChild(b); });
+    var age = +root.getAttribute("data-age"), SET = root.getAttribute("data-set") === "code" ? CODE : THINK, lvl = age, kind = SET[0][0], right = 0, tries = 0, state = {}, box = h("div", {}), idea = h("p", { "class": "bk-src kc-idea" }), msg = status(), sc = h("span", { "class": "bk-pillout" }, "0 right"), tabs = h("div", { "class": "kp-tabs", role: "group", "aria-label": "Trainer" }), counted;
+    function next() { clear(box); msg.textContent = ""; counted = false; idea.textContent = SET.filter(function (t) { return t[0] === kind; })[0][5] || ""; T[kind](box, lvl, msg, next, function (ok) { if (counted) return; counted = true; tries++; if (ok) right++; sc.textContent = right + " right out of " + tries; }, state); }
+    function menu() {
+      var A = SET.filter(function (t) { return lvl >= t[3] && lvl <= t[4]; });
+      if (!A.some(function (t) { return t[0] === kind; })) kind = A[0][0]; clear(tabs);
+      A.forEach(function (t) { var b = btn(t[1], function () { kind = t[0]; [].forEach.call(tabs.children, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); next(); }, "bk-pill"); b.setAttribute("aria-pressed", t[0] === kind ? "true" : "false"); tabs.appendChild(b); });
+    }
+    menu();
     var L = []; for (var i = 3; i < 20; i++) L.push([i, "Age " + i]);
-    clear(root); add(root, [tabs, box, msg, row([btn("Next question", next, "bk-main"), sc, select("Level", L, lvl, function (v) { lvl = +v; state = {}; next(); })])]); next();
+    clear(root); add(root, [tabs, idea, box, msg, row([btn("Next question", next, "bk-main"), sc, h("span", { "class": "kp-lvl" }, select("Level", L, lvl, function (v) { lvl = +v; state = {}; menu(); next(); }))])]); next();
+    root.kpPick = function (k) { kind = k; lvl = age; root.querySelector(".kp-lvl select").value = age; state = {}; menu(); next(); };
   }
 
-  function prints() {
-    [].forEach.call(document.querySelectorAll("[data-kp-print]"), function (b) {
-      b.addEventListener("click", function () { var m = document.getElementById(b.getAttribute("data-kp-print")); m.classList.add("kp-pmon"); document.body.classList.add("kp-pm"); window.print(); m.classList.remove("kp-pmon"); document.body.classList.remove("kp-pm"); });
-    });
-    /* open the month a link points to */
-    function hash() { var m = /^#m\d+$/.test(location.hash) && document.querySelector(location.hash); if (m) m.open = true; } hash(); window.addEventListener("hashchange", hash);
-  }
   window.KP = { MA: MA, T: T };
   function init() {
     var on = document.querySelector(".kp-strip [aria-current]"); if (on) on.parentNode.scrollLeft = on.offsetLeft - 60;
     [].forEach.call(document.querySelectorAll("[data-kp-hub]"), hub);
     [].forEach.call(document.querySelectorAll("[data-kp-today]"), todayBox);
-    [].forEach.call(document.querySelectorAll("[data-kp-practice]"), practice); prints();
+    [].forEach.call(document.querySelectorAll("[data-kp-practice]"), practice);
   }
   if (document.readyState !== "loading") init(); else document.addEventListener("DOMContentLoaded", init);
 })();

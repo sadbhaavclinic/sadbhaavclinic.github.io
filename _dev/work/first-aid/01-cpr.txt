@@ -1,0 +1,46 @@
+@slug first-aid-cpr-not-breathing
+@icon fa-heart-pulse
+@group 1
+@title CPR at Home: Someone Has Collapsed and Is Not Breathing
+@desc What to do when a person collapses and is not breathing: call 112, push hard and fast on the chest. For adults, children and babies, in three languages.
+@name Collapsed, not breathing: CPR || बेहोश, साँस नहीं: CPR || બેભાન, શ્વાસ નથી: CPR
+@sub Push hard and fast on the chest until help comes || मदद आने तक छाती ज़ोर से और तेज़ दबाते रहें || મદદ આવે ત્યાં સુધી છાતી જોરથી અને ઝડપથી દબાવતા રહો
+@say Does not wake, does not breathe normally || न जागे, न ठीक से साँस ले || જાગે નહીં, બરાબર શ્વાસ ન લે
+CT Start CPR if the person || CPR शुरू करें अगर व्यक्ति || CPR શરૂ કરો જો વ્યક્તિ
+C does **not wake** when you tap the shoulders and shout, **and** || कंधे थपथपाने और ज़ोर से पुकारने पर **न जागे, और** || ખભા થપથપાવવાથી અને જોરથી બોલાવવાથી **જાગે નહીં, અને**
+C is **not breathing**, or only gasps now and then || **साँस न ले रहा हो**, या बीच-बीच में केवल हाँफता हो || **શ્વાસ ન લેતી હોય**, અથવા ક્યારેક જ ડચકાં ખાતી હોય
+# Adult: do this now || वयस्क: अभी यह करें || પુખ્ત: હમણાં આ કરો
+1 **Call 112** (or 108). Put the phone on **speaker** and keep it beside you. Send someone for a defibrillator (AED) if the building has one. || **112** (या 108) पर **कॉल करें**। फ़ोन **स्पीकर** पर रखकर पास में रखें। इमारत में AED मशीन हो तो किसी को लाने भेजें। || **112** (અથવા 108) પર **ફોન કરો**. ફોન **સ્પીકર** પર રાખી બાજુમાં મૂકો. મકાનમાં AED મશીન હોય તો કોઈને લેવા મોકલો.
+1 Lay the person **flat on the back** on the floor or other hard surface. Kneel beside the chest. || व्यक्ति को फ़र्श या सख़्त जगह पर **पीठ के बल सीधा** लिटाएँ। छाती के पास घुटनों पर बैठें। || વ્યક્તિને જમીન કે કઠણ જગ્યા પર **પીઠ પર સીધી** સુવડાવો. છાતી પાસે ઘૂંટણિયે બેસો.
+1 Put the heel of one hand on the **centre of the chest**, on the lower half of the breastbone. Put the other hand on top. Keep your arms straight. || एक हथेली का निचला हिस्सा **छाती के बीच**, बीच की हड्डी के निचले आधे भाग पर रखें। दूसरा हाथ उसके ऊपर रखें। बाँहें सीधी रखें। || એક હથેળીનો નીચેનો ભાગ **છાતીની વચ્ચે**, વચલા હાડકાના નીચલા અડધા ભાગ પર મૂકો. બીજો હાથ તેની ઉપર મૂકો. હાથ સીધા રાખો.
+P hands | Heel of the hand on the centre of the chest || हथेली का निचला हिस्सा छाती के बीच || હથેળીનો નીચેનો ભાગ છાતીની વચ્ચે
+1 **Push down 5 to 6 cm**, then let the chest come fully up. Push **about 2 times every second** (100 to 120 a minute). || **5 से 6 सेमी नीचे दबाएँ**, फिर छाती को पूरा ऊपर आने दें। **हर सेकंड लगभग 2 बार** दबाएँ (एक मिनट में 100 से 120)। || **5 થી 6 સેમી નીચે દબાવો**, પછી છાતીને પૂરી ઉપર આવવા દો. **દર સેકન્ડે લગભગ 2 વાર** દબાવો (એક મિનિટમાં 100 થી 120).
+P cpr | Arms straight, push straight down || बाँहें सीधी, सीधा नीचे दबाएँ || હાથ સીધા, સીધું નીચે દબાવો
+M
+1 **Do not stop** until the person moves or breathes, or trained help takes over. If another person is there, change places every 2 minutes. || **रुकें नहीं**, जब तक व्यक्ति हिले या साँस न ले, या प्रशिक्षित मदद न आ जाए। दूसरा व्यक्ति हो तो हर 2 मिनट में जगह बदलें। || **અટકશો નહીં**, જ્યાં સુધી વ્યક્તિ હલે કે શ્વાસ લે નહીં, અથવા તાલીમ પામેલી મદદ આવે નહીં. બીજી વ્યક્તિ હોય તો દર 2 મિનિટે જગ્યા બદલો.
+> Never learnt CPR? Pushing on the chest alone is enough for an adult. Do not lose time over breaths. || CPR सीखा नहीं है? वयस्क के लिए केवल छाती दबाना काफ़ी है। साँस देने के चक्कर में समय न गँवाएँ। || CPR શીખ્યા નથી? પુખ્ત માટે ફક્ત છાતી દબાવવી પૂરતી છે. શ્વાસ આપવામાં સમય ન ગુમાવો.
+# Child, from 1 year to the teens || बच्चा, 1 साल से किशोर उम्र तक || બાળક, 1 વર્ષથી કિશોર વય સુધી
+1 **Call 112** on speaker and start at once. || स्पीकर पर **112 लगाएँ** और तुरंत शुरू करें। || સ્પીકર પર **112 લગાવો** અને તરત શરૂ કરો.
+1 Use **one hand** (two for a bigger child) on the centre of the chest. Push down **about 5 cm**, one third of the chest, at the same speed. || छाती के बीच **एक हाथ** (बड़े बच्चे में दोनों) रखें। **लगभग 5 सेमी**, यानी छाती का एक तिहाई, उसी गति से दबाएँ। || છાતીની વચ્ચે **એક હાથ** (મોટા બાળકમાં બંને) મૂકો. **લગભગ 5 સેમી**, એટલે છાતીનો ત્રીજો ભાગ, એ જ ઝડપે દબાવો.
+P child | One hand is enough for a small child || छोटे बच्चे के लिए एक हाथ काफ़ी है || નાના બાળક માટે એક હાથ પૂરતો છે
+1 After every **30 pushes, give 2 breaths**: tilt the head back a little, lift the chin, pinch the nose, seal your mouth over the child's and blow until the chest rises. || हर **30 बार दबाने के बाद 2 साँसें** दें: सिर थोड़ा पीछे झुकाएँ, ठोड़ी उठाएँ, नाक बंद करें, बच्चे के मुँह पर अपना मुँह लगाकर इतना फूँकें कि छाती उठे। || દર **30 વાર દબાવ્યા પછી 2 શ્વાસ** આપો: માથું થોડું પાછળ નમાવો, દાઢી ઊંચી કરો, નાક બંધ કરો, બાળકના મોં પર તમારું મોં લગાવી છાતી ઊંચી થાય એટલું ફૂંકો.
+> Children often stop breathing first, so breaths matter more for them. If you cannot give breaths, keep pushing. || बच्चों में अक्सर पहले साँस रुकती है, इसलिए उनके लिए साँस देना ज़्यादा ज़रूरी है। साँस न दे सकें तो भी दबाते रहें। || બાળકોમાં ઘણી વાર પહેલાં શ્વાસ અટકે છે, એટલે તેમના માટે શ્વાસ આપવો વધુ જરૂરી છે. શ્વાસ ન આપી શકો તો પણ દબાવતા રહો.
+# Baby under 1 year || 1 साल से छोटा शिशु || 1 વર્ષથી નાનું શિશુ
+1 Tap the sole of the foot and call out. Do not shake a baby. || पैर का तलवा थपथपाएँ और पुकारें। शिशु को झकझोरें नहीं। || પગનું તળિયું થપથપાવો અને બોલાવો. શિશુને હલાવશો નહીં.
+1 Push with the **heel of one hand**, or with **both thumbs** while your hands hold the chest. Push on the centre of the chest, just below the line between the nipples, **about 4 cm** deep. || **एक हथेली के निचले हिस्से** से दबाएँ, या दोनों हाथों से छाती पकड़कर **दोनों अँगूठों** से। छाती के बीच, निप्पलों की रेखा से ज़रा नीचे, **लगभग 4 सेमी** दबाएँ। || **એક હથેળીના નીચેના ભાગથી** દબાવો, અથવા બંને હાથે છાતી પકડીને **બંને અંગૂઠાથી**. છાતીની વચ્ચે, ડીંટડીઓની લીટીથી સહેજ નીચે, **લગભગ 4 સેમી** દબાવો.
+P baby | Heel of one hand on the centre of the chest || एक हथेली का निचला हिस्सा छाती के बीच || એક હથેળીનો નીચેનો ભાગ છાતીની વચ્ચે
+1 After every **30 pushes, 2 small breaths**. Keep the head level and cover the **mouth and nose together** with your mouth. || हर **30 बार दबाने के बाद 2 छोटी साँसें**। सिर सीधा रखें और अपने मुँह से शिशु का **मुँह और नाक एक साथ** ढकें। || દર **30 વાર દબાવ્યા પછી 2 નાના શ્વાસ**. માથું સીધું રાખો અને તમારા મોંથી શિશુનું **મોં અને નાક એકસાથે** ઢાંકો.
+# Not awake, but breathing normally || बेहोश, पर साँस ठीक चल रही है || બેભાન, પણ શ્વાસ બરાબર ચાલે છે
+1 Roll the person **on to one side**. Bend the upper knee forward so that they do not roll over. || व्यक्ति को **एक करवट** लिटाएँ। ऊपर वाला घुटना आगे मोड़ें ताकि वह लुढ़के नहीं। || વ્યક્તિને **એક પડખે** સુવડાવો. ઉપરનો ઘૂંટણ આગળ વાળો જેથી તે ગબડે નહીં.
+P side | On one side, head tilted back, mouth towards the floor || एक करवट, सिर पीछे झुका, मुँह ज़मीन की ओर || એક પડખે, માથું પાછળ નમેલું, મોં જમીન તરફ
+1 Tilt the head back a little so that the mouth can drain. **Call 112** and watch the breathing. If it stops, start CPR. || सिर थोड़ा पीछे झुकाएँ ताकि मुँह से उल्टी या लार बाहर निकल सके। **112 पर कॉल करें** और साँस देखते रहें। साँस रुके तो CPR शुरू करें। || માથું થોડું પાછળ નમાવો જેથી મોંમાંથી ઊલટી કે લાળ બહાર નીકળે. **112 પર ફોન કરો** અને શ્વાસ જોતા રહો. શ્વાસ અટકે તો CPR શરૂ કરો.
+X Do not wait to find a pulse. If the person does not wake and does not breathe normally, start. || नाड़ी ढूँढने में समय न लगाएँ। व्यक्ति न जागे और ठीक से साँस न ले, तो शुरू करें। || નાડી શોધવામાં સમય ન બગાડો. વ્યક્તિ જાગે નહીં અને બરાબર શ્વાસ ન લે, તો શરૂ કરો.
+X Do not splash water, give water, or make them smell an onion or a shoe. || पानी न छिड़कें, पानी न पिलाएँ, प्याज़ या जूता न सुँघाएँ। || પાણી ન છાંટો, પાણી ન પીવડાવો, ડુંગળી કે જોડો ન સૂંઘાડો.
+X Do not take gasping for breathing. Slow gasps after a collapse mean the heart has stopped. || हाँफने को साँस न समझें। गिरने के बाद रुक-रुककर हाँफना बताता है कि दिल रुक गया है। || ડચકાંને શ્વાસ ન સમજો. ઢળી પડ્યા પછી અટકી અટકીને આવતાં ડચકાં એટલે હૃદય અટક્યું છે.
+. You may feel a rib crack. Carry on. A broken rib heals, a stopped heart does not start by itself. || पसली चटकने जैसा लग सकता है। फिर भी जारी रखें। पसली जुड़ जाती है, रुका दिल अपने आप नहीं चलता। || પાંસળી તૂટવા જેવું લાગી શકે. છતાં ચાલુ રાખો. પાંસળી સંધાઈ જાય છે, અટકેલું હૃદય જાતે ચાલુ થતું નથી.
+. With an AED, switch it on and do what the voice says. It gives a shock only when one is needed. || AED मशीन मिले तो चालू करें और उसकी आवाज़ के अनुसार करें। वह ज़रूरत होने पर ही झटका देती है। || AED મશીન મળે તો ચાલુ કરો અને તેનો અવાજ કહે તેમ કરો. તે જરૂર હોય તો જ ઝટકો આપે છે.
+. After drowning, start with breaths. See the drowning page. || डूबने के बाद साँस देने से शुरू करें। डूबने वाला पेज देखें। || ડૂબ્યા પછી શ્વાસ આપવાથી શરૂ કરો. ડૂબવાનું પેજ જુઓ.
+. Reading helps, practice helps more. Ask your hospital or Red Cross branch about a CPR class. || पढ़ना अच्छा है, अभ्यास उससे बेहतर। अपने अस्पताल या रेड क्रॉस शाखा से CPR कक्षा के बारे में पूछें। || વાંચવું સારું છે, મહાવરો વધુ સારો. તમારી હોસ્પિટલ કે રેડ ક્રોસ શાખામાં CPR વર્ગ વિશે પૂછો.
+@src American Heart Association, CPR guidelines 2025: adults | https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-and-advanced-life-support
+@src American Heart Association, CPR guidelines 2025: children and babies | https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support
+@src Indian Resuscitation Council, compression-only life support for the public, 2017 | https://pmc.ncbi.nlm.nih.gov/articles/5702999/

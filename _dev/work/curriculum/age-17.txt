@@ -2,7 +2,7 @@ title: Seventeen
 sub: Change, chance, systems and choices you can defend
 lead: In a year or two your child may live elsewhere. Use this year to hand over the skills nobody examines: cooking, paperwork, money, health, saying no, asking for help.
 brain: They can weigh long-term results well when they have time to think. | Planning and impulse control go on developing into the twenties. | Identity settles through doing, not through long talks about it. | Pressure can hide as anger, silence or endless scrolling.
-goals: Uses derivatives and probability on real problems | Separates cause from selection and luck | Writes and defends a position under questions | Uses AI as a tutor and critic, and can work without it | Books own appointments and reads a contract | Has two adults outside the home to turn to
+goals: Uses derivatives and probability on real problems | Separates cause from selection and luck | Writes and defends a position under questions | Uses AI as a tutor and critic, and can work without it | Books own appointments and reads a contract | Has two adults outside the home to turn to | Models a real problem in code and states where the model fails
 shelf: Past papers and one hard book for joy | A budget and calendar system | A cookbook with ten learnt dishes | A folder with own documents | Something to do with the hands
 projects: A final work to be proud of: essay, app, machine, film or study | Ten dishes, ten repairs: learn them before leaving home | An open lesson for the public or for a school
 skip: Do not make one exam the judge of a life. | Do not write their application. Read it and ask questions. | Do not ignore a change that lasts for weeks. Ask, and get help early.
@@ -17,6 +17,10 @@ A: Use AI as a tutor: "Ask me questions one at a time. Do not give answers."
 q What is the derivative of x³ - 4x? = 3x² - 4.
 q A 12 cm square sheet loses equal corners and folds to an open box. Which cut gives the largest box? = 2 cm corners. 8 × 8 × 2 = 128 cubic cm.
 q You have put a task off for two weeks. What do you do in the next two minutes? = Open it and write the first line, or send the message. Starting is the hard part.
+R: Continuity as a tool: prove that at some moment today you were exactly halfway through your walk.
+C: Numerical derivative: (f(x + h) − f(x)) ÷ h. Make h smaller and smaller. When does it get worse, and why?
+q A monk walks up a hill from 6 to 6 one day and down the same path from 6 to 6 the next. Is there a place passed at the same time on both days? = Yes. Imagine both walks on one day. The two must meet.
+q In Python 0.1 + 0.2 is not exactly 0.3. Why? = The computer stores numbers in binary, and 0.1 has no exact end there. Compare with a small tolerance.
 2 The most and the least
 M: Set the derivative to zero. Is it a top or a bottom?
 L: Secretary puzzle: see 100 flats in order, no going back. When do you choose?
@@ -27,6 +31,10 @@ A: Compare your solution with a tool's. Find the step where they differ.
 q Where does x² - 6x + 11 have its lowest value, and what is it? = At x = 3, and it is 2.
 q You see 100 flats one by one with no return. When do you stop looking and start choosing? = After about 37. Then take the first that beats all of those.
 q For which choices is "good enough" the wise rule? = For small ones that can be undone. Keep long thinking for the few big ones.
+R: Constraints first: write what is fixed, what is free, and what you optimise, before any formula.
+C: Gradient descent: walk downhill on a curve by code. What if the steps are too big?
+q You minimise x² from x = 4 with x becoming x − 0.1 × 2x. What is x after one step? = 3.2.
+q Your steps in gradient descent are far too big. What do you see? = The value jumps from side to side and may grow without limit.
 3 Areas and totals
 M: The integral as many thin strips.
 L: A bus comes every 10 minutes on average. Why do you often wait longer than five?
@@ -37,6 +45,10 @@ A: Program the thin strips and watch the answer settle.
 q What is the area under y = 2x from 0 to 3? = 9.
 q Half the gaps between buses are 5 minutes and half are 15. You arrive at random. What is your average wait? = 6.25 minutes, not 5. You are more likely to arrive in a long gap.
 q Which small daily act would help someone close to you? = Any concrete act with a time.
+R: Expected waiting: buses 5 and 15 minutes apart in turn. How long do you wait on average?
+C: Integrate three ways: strips, trapezoids and random points. Compare the error for the same work.
+q One class has 10 pupils and another has 90, so the mean class has 50. If you ask every pupil for the size of their class, what is the mean answer? = 82. Ninety pupils say 90 and only ten say 10.
+q You throw 10,000 random points in a square with a quarter circle inside, and 7,850 land in it. What is your estimate of pi? = 3.14. Four times 0.785.
 4 Choosing and counting
 M: Combinations: choose 3 of 8. Why divide by 6?
 L: Pascal's triangle: find four patterns.
@@ -47,6 +59,10 @@ A: Estimate how long a password lasts against guessing.
 q In how many ways can you choose 3 people from 8? = 56. 8 × 7 × 6 ÷ 6.
 q Four DNA letters in groups of three. How many different groups? = 64.
 q A lottery has a chance of 1 in 10 million. How would you explain that to a friend? = With one ticket a week you would wait about 190,000 years on average.
+R: Double counting: count one thing in two ways to prove a formula. Try the sum of a row in Pascal's triangle.
+C: Backtracking: solve the eight queens or a sudoku. How does the program know when to go back?
+q How many ways can you pick any number of toppings from 5, none included? = 32. Each is in or out, so 2 to the power 5.
+q A sudoku solver finds that no number fits in a box. What does it do? = It goes back to its last choice and tries the next number.
 5 Cause, truly
 M: Simpson's surprise: a treatment is better in both groups and worse in total.
 L: Draw arrows: which third thing may cause both?
@@ -57,6 +73,10 @@ A: Ask AI for five other explanations of a result. Rank them.
 q Drug A is better for mild cases and better for severe cases, yet drug B looks better in total. How? = A was given to more severe cases. Compare like with like.
 q Successful founders often left college. Should you leave? = That looks only at winners. Count also those who left and failed.
 q Rewrite "It was his fault" as a cause. = For example: "Two people each thought the other had locked the door." Then you can fix it.
+R: Causal graphs: draw smoking, coffee and lung disease. Which one do you adjust for, and which must you not?
+C: Regression in code, with and without the third variable. Watch the number change sign.
+q Coffee drinkers have more lung disease, and many of them smoke. Among people who never smoked there is no difference. What do you think? = Smoking explains the link. Coffee is not shown to be the cause.
+q A model gives a strong link, but it leaves out age. How do you find out if that matters? = Add age, or compare people of the same age, and see whether the link changes.
 6 Fields, circuits, light
 M: Inverse square: double the distance, a quarter of the light.
 L: Twelve wires of 1 ohm make a cube. Start with symmetry.
@@ -67,6 +87,10 @@ A: Make a sensor project, or simulate one.
 q You stand twice as far from a lamp. How bright is it on your page? = One quarter.
 q Why can a mirror swap left and right but not up and down? = It swaps neither. It swaps front and back, and we imagine ourselves turned around.
 q You have 15 minutes with an expert. What is a good first question? = Something you could not find yourself, such as "What did you misunderstand when you began?"
+R: Dimensional analysis: find how the time of a pendulum depends on its length from the units alone.
+C: Simulate a circuit or a spring with small time steps. Check that the energy does not grow by itself.
+q Time depends only on length L in metres and gravity g in metres per second squared. Which form has the unit of seconds? = The square root of L ÷ g.
+q In your spring simulation the swings grow without a push. What is likely wrong? = The time step is too big or the method is too simple. Check the energy.
 7 Law, contracts, consent
 M: Loan table: how much of the first payment is interest?
 L: Read a rental contract. Where is the trap?
@@ -77,6 +101,10 @@ A: Know your data rights: what may a service keep, and how do you delete it?
 q You borrow 100,000 at 12% a year. How much is the interest for the first month? = 1,000. One per cent a month.
 q A contract says "renews automatically unless cancelled 30 days before". What do you do on the day you sign? = Put the cancel date in the calendar.
 q Someone said yes last week and is unsure today. What does that mean? = It is not a yes. Stop and respect it.
+R: Steel trap: a rule says "No vehicles in the park." Bicycle? Ambulance? Toy car? State your principle.
+C: Privacy by design: change a small app so that it needs half the data. What do you lose?
+q "No vehicles in the park." May an ambulance go in to save a life? How do you argue? = Look at the purpose of the rule, safety and quiet, and not only at its words.
+q You remove the names from a data set, but keep birth date, sex and postcode. Is it anonymous? = Often not. These three together point to very few people.
 8 Mind the mind
 M: Regression to the mean: after a very bad result, the next is often better by itself.
 L: Coach shouts after bad games, and the next game is better. Did shouting help?
@@ -87,6 +115,10 @@ A: Audit one app: what does it want from you, and what do you want from it?
 q A coach shouts after a terrible game and the next one is better. Did shouting work? = Not shown. After an extreme result the next is usually nearer to normal.
 q You take 10% off a number and it is 540. What was it? = 600.
 q Low mood has lasted more than two weeks. What do you do? = Talk to an adult and see a doctor. It is common and it can be treated.
+R: Forecast ten events for this term with percent. Score them: (forecast − result) squared. Lower is better.
+C: Build a small web app with a database. Draw the tables first.
+q You said 80% and it happened. Your friend said 60%. Who has the better score, if we square the miss? = You: 0.04 against 0.16. But one event proves little.
+q One table has customers, another has orders. How do you link them? = Each order stores the customer's number. Names may repeat, numbers do not.
 9 Machines and minds
 M: Gradient descent by hand: walk downhill on y = x² in steps.
 L: Can a machine understand? Set out both sides.
@@ -97,6 +129,10 @@ A: Test an AI tool for bias or invention with ten planned questions.
 q On y = x² you stand at x = 4 and step against the slope by 0.1 × slope. Where are you now? = At 3.2. The slope is 8.
 q A language model gives a perfect-looking reference that does not exist. Why? = It produces likely text and does not look up truth, unless it is connected to sources, and even then you check.
 q Which decisions should stay with humans? = Those where someone must answer for it: punishment, treatment, war, care. Argue your own list.
+R: The room with the rule book: does following rules without understanding count as understanding? Write both sides on one page.
+C: Build a tiny neural network by hand: two inputs, one neuron. Which of AND, OR, XOR can it learn?
+q One neuron draws one straight line between yes and no. Can it learn XOR (true if exactly one input is true)? = No. No single line separates the cases. You need a second layer.
+q A language model answers with great confidence. What does its tone tell you about the truth? = Nothing. It is built to continue text well. Check the claim elsewhere.
 10 The interview
 M: Estimate aloud: how many piano tuners are in a big city?
 L: Answer a case: sales fall by 20%. What do you ask first?
@@ -107,6 +143,10 @@ A: Practise with an AI interviewer, then with a human. What was different?
 q How would you estimate the number of piano tuners in a city of 5 million? = Homes, share with a piano, tunings a year, tunings one person can do. The path counts more than the number.
 q Sales fell by 20%. What do you ask first? = Where, since when, and which: fewer buyers, smaller baskets, or one product?
 q "Tell me about a failure." What makes a good answer? = A real one, your part in it, and what you do differently now.
+R: Case maths in your head: 18% of 450, 7 × 86, 1,200 ÷ 48. Use the easy way round.
+C: Interview style: talk while you solve. Restate, example, simple way, better way, test.
+q 18% of 450 in your head? = 81. 20% is 90, minus 2%, which is 9.
+q In a coding interview you see no good solution. What do you do first? = Say the question in your own words, take a small example and give the simple slow way.
 11 Ready to leave home
 M: Budget for a month alone: rent, food, travel, surprise.
 L: Sort by urgent and important. What goes first?
@@ -117,6 +157,10 @@ A: Set up passwords, two-step login and backups for everything important.
 q Your income is 20,000 a month. Rent is 40%, food 30%, travel 10%. How much is left? = 4,000.
 q Two tasks: one urgent and unimportant, one important and not urgent. Which one gets lost most often? = The important one. Give it a fixed time.
 q You are ill and alone in a new city. What are your first steps? = Water, a call to someone, the nearest doctor's number, and a neighbour who knows. Save these on the first day.
+R: Pre-commit: decide now what you will do if the plan fails by a set date. Write it down.
+C: Harden your own machine: updates, full backup, password manager. Then restore one file as a test.
+q When do you really know that your backup works? = When you have restored a file from it.
+q You are tired and angry and want to send a message. Which rule would the calm you set? = Write it, wait until morning, then read it again.
 12 Finish well
 M: One hard old exam question a day for ten days, explained aloud.
 L: Leave a puzzle behind for the younger ones.
@@ -127,3 +171,7 @@ A: Plan the next 90 days: learn, earn, rest.
 q You climb 10 stairs, one or two at a time. In how many ways? = 89. Each number is the sum of the two before it.
 q A hundred friends stand in a line and each sees only the hats in front. Hats are red or blue. How many can be sure to be right? = 99. The last one calls "red" if the number of reds in front is odd. All others work it out.
 q What do you want to thank your parents for, and what do you want to do differently? = Both parts matter. Say them out loud.
+R: Write a puzzle that needs two ideas at once. Test it on three people and improve the wording.
+C: Hand over a project so that a stranger can run it in ten minutes. Watch without speaking.
+q A stranger cannot start your program. Who has to change something? = You. Add the missing step to the instructions.
+q You have 100 lockers and 100 children who change every nth door. Which doors stay open? = The square numbers, 1, 4, 9 up to 100. Only they have an odd number of divisors.

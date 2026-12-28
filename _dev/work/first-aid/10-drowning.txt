@@ -1,0 +1,31 @@
+@slug first-aid-drowning
+@icon fa-person-drowning
+@group 1
+@title Drowning First Aid: Safe Rescue, Breaths First, Then CPR
+@desc How to help someone who is drowning without going under yourself, why breaths come first, and why everyone needs a hospital check. In three languages.
+@name Drowning || डूबना || ડૂબવું
+@sub Reach or throw, do not jump in. Then breaths first || पहुँचाएँ या फेंकें, कूदें नहीं। फिर पहले साँस दें || લંબાવો કે ફેંકો, કૂદો નહીં. પછી પહેલાં શ્વાસ આપો
+@say Lake, canal, tank, bucket, pool || तालाब, नहर, टंकी, बाल्टी, पूल || તળાવ, કેનાલ, ટાંકી, ડોલ, પૂલ
+CT Call 112 at once, even if the person seems well || तुरंत 112 पर कॉल करें, चाहे व्यक्ति ठीक लगे || તરત 112 પર ફોન કરો, ભલે વ્યક્તિ સારી લાગે
+C Someone is **in trouble in the water** || कोई **पानी में संकट में** है || કોઈ **પાણીમાં મુશ્કેલીમાં** છે
+C Someone was pulled out and is **unconscious, coughing, breathless or drowsy** || कोई निकाला गया और **बेहोश है, खाँस रहा है, साँस फूल रही है या सुस्त** है || કોઈને બહાર કાઢ્યા અને **બેભાન છે, ઉધરસ ખાય છે, શ્વાસ ચઢે છે કે ઘેનમાં** છે
+# Get them out safely || सुरक्षित बाहर निकालें || સલામત રીતે બહાર કાઢો
+1 Shout for help. **Reach** with a bamboo, stick, dupatta or rope while lying flat on the edge, or **throw** something that floats: a tube, an empty closed can, a ball. || मदद के लिए पुकारें। किनारे पर लेटकर बाँस, डंडा, दुपट्टा या रस्सी **बढ़ाएँ**, या तैरने वाली चीज़ **फेंकें**: ट्यूब, बंद ख़ाली कैन, गेंद। || મદદ માટે બૂમ પાડો. કિનારે સૂઈને વાંસ, લાકડી, દુપટ્ટો કે દોરડું **લંબાવો**, અથવા તરતી વસ્તુ **ફેંકો**: ટ્યૂબ, બંધ ખાલી કેન, દડો.
+1 **Do not jump in** unless you are trained in water rescue. Many people drown trying to save another. || पानी से बचाव का प्रशिक्षण न हो तो **न कूदें**। दूसरे को बचाते हुए बहुत लोग डूब जाते हैं। || પાણીમાંથી બચાવની તાલીમ ન હોય તો **ન કૂદો**. બીજાને બચાવવા જતાં ઘણા લોકો ડૂબી જાય છે.
+# Out of the water, not breathing normally || पानी से बाहर, ठीक से साँस नहीं || પાણીની બહાર, બરાબર શ્વાસ નથી
+1 Lay the person flat on the back. **Give 5 breaths first**: tilt the head back, lift the chin, pinch the nose, and blow until the chest rises. For a baby, cover the mouth and nose together. || व्यक्ति को पीठ के बल लिटाएँ। **पहले 5 साँसें दें**: सिर पीछे झुकाएँ, ठोड़ी उठाएँ, नाक बंद करें और छाती उठने तक फूँकें। शिशु में मुँह और नाक एक साथ ढकें। || વ્યક્તિને પીઠ પર સુવડાવો. **પહેલાં 5 શ્વાસ આપો**: માથું પાછળ નમાવો, દાઢી ઊંચી કરો, નાક બંધ કરો અને છાતી ઊંચી થાય ત્યાં સુધી ફૂંકો. શિશુમાં મોં અને નાક એકસાથે ઢાંકો.
+1 Then **CPR: 30 pushes and 2 breaths**, again and again, until the person breathes or help takes over. || फिर **CPR: 30 बार दबाएँ और 2 साँसें**, बार-बार, जब तक व्यक्ति साँस न ले या मदद न आ जाए। || પછી **CPR: 30 વાર દબાવો અને 2 શ્વાસ**, વારંવાર, જ્યાં સુધી વ્યક્તિ શ્વાસ ન લે કે મદદ ન આવે.
+P cpr | 30 pushes, then 2 breaths || 30 बार दबाएँ, फिर 2 साँसें || 30 વાર દબાવો, પછી 2 શ્વાસ
+M
+1 If water or vomit comes up, roll the person on one side, wipe the mouth and carry on. || पानी या उल्टी आए तो करवट देकर मुँह पोंछें और जारी रखें। || પાણી કે ઊલટી આવે તો પડખે ફેરવીને મોં લૂછો અને ચાલુ રાખો.
+# Breathing again || साँस लौट आई || શ્વાસ પાછો આવ્યો
+1 Lay them **on one side**. Take off wet clothes, dry them and wrap them in something warm. || **करवट** लिटाएँ। गीले कपड़े उतारें, सुखाएँ और गरम चीज़ में लपेटें। || **પડખે** સુવડાવો. ભીનાં કપડાં કાઢો, લૂછો અને ગરમ વસ્તુમાં વીંટો.
+P side | On one side, warm and watched || करवट, गरम और नज़र में || પડખે, ગરમ અને નજર હેઠળ
+X Do not press the belly, hang the person upside down or spin them to drain the water. It wastes time and brings up vomit. || पानी निकालने के लिए पेट न दबाएँ, उल्टा न लटकाएँ, न घुमाएँ। इससे समय जाता है और उल्टी आती है। || પાણી કાઢવા પેટ ન દબાવો, ઊંધું ન લટકાવો, ગોળ ન ફેરવો. તેનાથી સમય બગડે છે અને ઊલટી આવે છે.
+X Do not send someone home because they look fine. Breathing can get worse over the next hours. || ठीक दिखने पर भी घर न भेजें। अगले कुछ घंटों में साँस बिगड़ सकती है। || સારી દેખાય તો પણ ઘેર ન મોકલો. પછીના કેટલાક કલાકમાં શ્વાસ બગડી શકે છે.
+H Always. Everyone who was rescued from drowning needs a check. || हमेशा। डूबने से बचाए गए हर व्यक्ति की जाँच ज़रूरी है। || હંમેશાં. ડૂબતાં બચાવેલી દરેક વ્યક્તિની તપાસ જરૂરી છે.
+. A small child can drown in a bucket, in a few centimetres of water, without a sound. Empty buckets, cover tanks, and stay within arm's reach at bath time. || छोटा बच्चा बाल्टी के थोड़े से पानी में भी चुपचाप डूब सकता है। बाल्टी ख़ाली रखें, टंकी ढकें, और नहलाते समय हाथ भर की दूरी पर रहें। || નાનું બાળક ડોલના થોડા પાણીમાં પણ અવાજ વિના ડૂબી શકે છે. ડોલ ખાલી રાખો, ટાંકી ઢાંકો, અને નવડાવતી વખતે હાથવેંતમાં રહો.
+@more first-aid-cpr-not-breathing.html CPR steps || CPR के चरण || CPRનાં પગલાં
+@src St John Ambulance, drowning | https://www.sja.org.uk/first-aid-advice/drowning/
+@src Resuscitation Council UK, first aid guidelines 2025 | https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines
+@src American Academy of Family Physicians, resuscitation after drowning, 2026 | https://www.aafp.org/afp/2026/0400/practice-guidelines-resuscitation-after-drowning
