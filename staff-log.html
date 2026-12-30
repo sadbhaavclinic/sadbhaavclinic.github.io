@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Staff daily work log</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;background:#fff;color:#15181c;--c:#0a6c74}
+header{background:var(--c);color:#fff;padding:18px 16px}header div,main{max-width:640px;margin:auto}h1{font-size:22px;margin:0}header p{margin:2px 0 0}main{padding:16px 16px 160px}
+h2{font-size:19px;margin:24px 0 2px}h3{font-size:15px;color:var(--c);margin:16px 0 0}label{display:block;font-weight:600;margin:14px 0 4px}
+input,select,button{font:inherit;min-height:46px;border-radius:8px;border:1px solid #8a929b;padding:8px 12px;background:#fff;color:inherit}input,select{width:100%}
+button{cursor:pointer}.go{background:var(--c);border-color:var(--c);color:#fff;font-weight:700;width:100%}.go:disabled{opacity:.6}:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+.j{padding:12px 0;border-bottom:1px solid #d9dde2}.o{display:flex;gap:8px;margin-top:8px}.o button{flex:1;padding:6px 4px;font-size:15px}
+.o [aria-pressed=true]{color:#fff;font-weight:700}.o [data-s=Done][aria-pressed=true]{background:#1c7a37;border-color:#1c7a37}.o [data-s="Not done"][aria-pressed=true]{background:#b3261e;border-color:#b3261e}.o [data-s="Not needed"][aria-pressed=true]{background:#59616a;border-color:#59616a}
+.j input{margin-top:8px}.bar{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid #cfd4da;padding:10px 16px}.bar div{max-width:640px;margin:auto}#msg{min-height:22px;margin:0 0 6px;font-weight:600}.bad{color:#b3261e}.c{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.c label{font-size:14px}[hidden]{display:none!important}
+#wa{display:block;text-align:center;padding:12px 0 2px;color:var(--c);font-weight:700}.ot{display:flex;gap:10px;align-items:center;font-weight:600}.ot input{width:24px;min-height:24px}
+</style></head><body>
+<header><div><h1 id="title">Staff daily work log</h1><p id="sub">Sadbhaav Eye &amp; Dental Clinic</p></div></header>
+<main>
+<form id="login"><label for="role">Your name</label><select id="role"></select><label for="pin">Your PIN</label><input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off" required><p id="err" class="bad" role="alert"></p><button class="go">Open my work list</button></form>
+<div id="work" hidden></div></main>
+<div class="bar" id="bar" hidden><div><p id="msg" role="status"></p><button class="go" id="save">Save</button><a id="wa" target="_blank" rel="noopener" hidden>Send summary to the WhatsApp group</a></div></div>
+<script>
+// Paste the web app URL from Google Apps Script between the quotes:
+const API = "https://script.google.com/macros/s/AKfycbztCW_B83ko6rJVm2yfXwN1NlozXBpbJtVhfY6mm8EGZWkQaaqilrZYiLTQbhAmyCa_mg/exec";
+const $ = id => document.getElementById(id), COLORS = {FD1:'#0a6c74', FD2:'#8a3b12', FD3:'#5a2d82'};
+let me, data, state = {}, cash = {}, dirty = false;
+const el = (t, p = {}, ...kids) => { const e = Object.assign(document.createElement(t), p); e.append(...kids); return e; };
+async function call(body) {
+  // Plain text avoids a cross-site preflight, which Apps Script does not answer.
+  const r = await fetch(API, body ? {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(body)} : {});
+  return r.json();
+}
+const key = j => j.id + '|' + j.session;
+function show(d) {
+  data = d; state = {}; cash = {};
+  d.jobs.forEach(j => { const s = d.saved[key(j)]; state[key(j)] = s ? {status:s.status, reason:s.reason} : {status:'', reason:''}; });
+  if (d.cash) ['Morning','Evening'].forEach(s => cash[s] = (d.cash[s] || ['','','']).map(String));
+  document.body.style.setProperty('--c', COLORS[me.role] || '#0a6c74');
+  $('title').textContent = d.name; $('sub').textContent = me.role + ', ' + d.date.split('-').reverse().join('-');
+  $('login').hidden = true; $('work').hidden = $('bar').hidden = false; dirty = false; draw();
+}
+function draw() {
+  const w = $('work'); w.replaceChildren();
+  if (data.jobs.some(j => j.when === 'OT day')) {
+    if (me.ot === undefined) me.ot = data.jobs.some(j => j.when === 'OT day' && state[key(j)].status);
+    const c = el('input', {type:'checkbox', id:'ot', checked:me.ot}); c.onchange = () => { me.ot = c.checked; draw(); };
+    w.append(el('label', {className:'ot'}, c, 'Today is an OT day'));
+  }
+  ['Morning','Evening'].forEach(s => {
+    w.append(el('h2', {textContent:s})); let g = '';
+    data.jobs.filter(j => j.session === s && (j.when !== 'OT day' || me.ot)).forEach(j => {
+      if (j.group !== g) w.append(el('h3', {textContent:g = j.group}));
+      const st = state[key(j)], reason = el('input', {value:st.reason, placeholder:'Reason (no patient names)', maxLength:300, hidden:st.status !== 'Not done'});
+      reason.setAttribute('aria-label', 'Reason: ' + j.job); reason.oninput = () => { st.reason = reason.value; changed(); };
+      const o = el('div', {className:'o'});
+      ['Done','Not done','Not needed'].forEach(v => {
+        const b = el('button', {type:'button', textContent:v}); b.dataset.s = v; b.setAttribute('aria-pressed', st.status === v);
+        b.onclick = () => { st.status = v; if (v !== 'Not done') st.reason = reason.value = ''; [...o.children].forEach(x => x.setAttribute('aria-pressed', x === b)); reason.hidden = v !== 'Not done'; if (!reason.hidden) reason.focus(); changed(); };
+        o.append(b);
+      });
+      w.append(el('div', {className:'j'}, j.job + (j.when === 'Daily' ? '' : ' (' + j.when.toLowerCase() + ')'), o, reason));
+    });
+    if (data.cash) {
+      const c = el('div', {className:'c'});
+      ['OPD cash','Pharmacy cash','UPI / card'].forEach((n, i) => {
+        const x = el('input', {type:'number', min:0, inputMode:'numeric', value:cash[s][i]}); x.oninput = () => { cash[s][i] = x.value; changed(); };
+        c.append(el('label', {}, n, x));
+      });
+      w.append(el('h3', {textContent:s + ' collection (₹)'}), c);
+    }
+  });
+}
+function say(t, bad) { $('msg').textContent = t; $('msg').className = bad ? 'bad' : ''; }
+function summary() {
+  const mine = data.jobs.filter(j => j.when !== 'OT day' || me.ot), is = v => mine.filter(j => state[key(j)].status === v);
+  const line = j => '- ' + j.job + ' (' + j.session + ')', no = is('Not done'), left = is('').filter(j => j.when !== 'If needed');
+  return [me.role + ' ' + data.name + ', ' + data.date.split('-').reverse().join('-'), 'Done: ' + is('Done').length,
+    ...(no.length ? ['Not done:', ...no.map(j => line(j) + ': ' + state[key(j)].reason)] : []), 'Still to fill: ' + left.length].join('\n');
+}
+function changed() { $('wa').hidden = true; dirty = true; say('Not saved yet'); }
+$('login').onsubmit = async e => {
+  e.preventDefault(); const b = e.target.querySelector('button'); b.disabled = true; $('err').textContent = '';
+  try { const o = $('role').selectedOptions[0]; me = {role:o.dataset.role, as:o.dataset.as, pin:$('pin').value.trim()}; const d = await call({action:'login', ...me}); if (d.ok) show(d); else $('err').textContent = d.error; }
+  catch { $('err').textContent = 'No connection. Check the internet and try again.'; }
+  $('pin').value = ''; b.disabled = false;
+};
+$('save').onclick = async () => {
+  const items = data.jobs.filter(j => state[key(j)].status && (j.when !== 'OT day' || me.ot)).map(j => ({id:j.id, session:j.session, ...state[key(j)]}));
+  if (items.some(i => i.status === 'Not done' && !i.reason.trim())) return say('Write a reason for each job marked Not done.', true);
+  $('save').disabled = true; say('Saving…');
+  try {
+    const d = await call({action:'save', role:me.role, as:me.as, pin:me.pin, date:data.date, items, cash:data.cash ? cash : null});
+    if (d.ok) { show(d); const left = d.jobs.filter(j => !state[key(j)].status && j.when !== 'If needed' && (j.when !== 'OT day' || me.ot)).length; say(left ? 'Saved. ' + left + ' still to fill today.' : 'Saved. All filled for today.'); $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(summary()); $('wa').hidden = false; }
+    else say(d.error, true);
+  } catch { say('Not saved. Check the internet and press Save again.', true); }
+  $('save').disabled = false;
+};
+addEventListener('beforeunload', e => { if (dirty) e.preventDefault(); });
+call().then(d => d.staff.forEach(s => { const o = new Option(s.label, s.as + '-' + s.role); o.dataset.role = s.role; o.dataset.as = s.as; $('role').append(o); })).catch(() => $('err').textContent = 'Could not load the staff list. Check the internet, then reload.');
+</script></body></html>
