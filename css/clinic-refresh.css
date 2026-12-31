@@ -184,3 +184,28 @@ body.theme-clinic.refresh .ftco-navbar-light:has(.show){z-index:1000}
 @media (min-width:992px){body.theme-clinic.refresh .navbar-nav .dropdown-menu{max-height:calc(100vh - 140px);overflow-y:auto}}
 /* One line per menu entry, so the long More menu stays short (28 Dec 2026) */
 @media (min-width:992px){body.theme-clinic.refresh .navbar-nav .dropdown-menu{width:max-content;min-width:210px}body.theme-clinic.refresh .navbar-nav .dropdown-item{white-space:nowrap;padding:3px 14px}body.theme-clinic.refresh .navbar-nav>.dropdown:nth-last-child(2) .dropdown-menu{left:auto;right:0}}
+
+/* MORE MENU (31 Dec 2026): Patients, Doctors, and one Family & Learning link. Phones: tap a group to open it. Computers: columns. Built by _dev/tools/build_menu_home.py */
+body.theme-clinic.refresh .mm .mm-b{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:46px;padding:8px 14px;border:0;border-radius:8px;background:none;color:#5B2410;font:600 15px/1.3 Poppins,Roboto,Arial,sans-serif;text-align:left;text-decoration:none;white-space:nowrap;cursor:pointer}
+.mm button.mm-b::after{content:"";width:8px;height:8px;margin:-4px 4px 0 12px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);flex:none}
+.mm button.mm-b[aria-expanded=true]::after{transform:rotate(-135deg);margin-top:4px}
+.mm .mm-b:focus-visible{outline:3px solid #0F6B66;outline-offset:-3px}
+body.theme-clinic.refresh .mm a.mm-b:hover{background:var(--cr-sand);color:var(--cr-accent-dark)}
+@media (max-width:991.98px){
+  .mm .mm-l{display:none;padding:0 0 8px}
+  .mm .mm-b[aria-expanded=true]+.mm-l{display:block}
+  body.theme-clinic.refresh .mm .mm-b[aria-expanded=true]{background:var(--cr-sand)}
+  .mm .mm-g+.mm-g{border-top:1px solid var(--cr-line)}
+  body.theme-clinic.refresh .mm .dropdown-item{display:flex;align-items:center;min-height:44px;padding:6px 14px 6px 24px;white-space:normal}
+}
+@media (min-width:992px){
+  body.theme-clinic.refresh .mm.show{display:flex;gap:6px;padding:14px 10px}
+  .mm .mm-g+.mm-g{border-left:1px solid var(--cr-line);padding-left:6px}
+  body.theme-clinic.refresh .mm .mm-b{min-height:0;padding:6px 14px 8px}
+  body.theme-clinic.refresh .mm button.mm-b{cursor:default}.mm button.mm-b::after{display:none}
+}
+/* An open menu longer than the phone screen scrolls inside itself (the bar is fixed once the page has scrolled) */
+@media (max-width:991.98px){body.theme-clinic.refresh .ftco-navbar-light .navbar-collapse{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;-webkit-overflow-scrolling:touch}}
+/* The fixed bar stays above the trust strip; on the home page the strip follows the three links, so it no longer overlaps the banner */
+body.theme-clinic.refresh .ftco-navbar-light.scrolled{z-index:1000}
+body.theme-clinic.refresh .ce-links+.cr-trust{margin-top:24px}

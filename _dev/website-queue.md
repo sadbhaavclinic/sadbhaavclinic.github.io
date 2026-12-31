@@ -1279,3 +1279,10 @@ To add one: write a new @slug block in _dev/work/sanatan/detail/, with @parent t
 - Confirmed: biometry is not charged extra to patients who have their cataract operation here.
 - Fee list is final (owner, 31 Dec 2026): anything not listed goes through the "Ask a fee on WhatsApp" button.
 - Later (owner): before and after slider, patient videos, fees for patients from abroad.
+
+## 245. Clinic-only home page, shorter More menu and footer (2026-12-31)
+- Owner: the home page should carry nothing that is not about the clinic. The 21-card section and the floating books box are off index.html and index-gujarati.html. No page was deleted and no address changed.
+- Fees, Book a visit and Dental problem guide sit just below the banner on both home pages. "How we sterilise" moved from the home strip to the Patients menu group.
+- More menu on 652 clinic pages: Patients (10), Doctors (4) and one Family & Learning link to explore.html. Tap to open on phones, columns on computers.
+- Footer on 1,633 pages: the Family & Learning column is now one link in Patients' Zone.
+- Also fixed: on phones a long open menu could not be scrolled to its end once the page had scrolled; the fixed bar could go under the trust strip.
