@@ -1262,6 +1262,12 @@ To add one: write a new @slug block in _dev/work/sanatan/detail/, with @parent t
 - Total 48 animations, 412 steps, on 30 pages plus the hub; links on 38 related pages. No new pages in this set. Patient pages left alone.
 - Held for the same combined upload zip.
 
+## 244. Misplaced pages corrected (2026-12-31)
+- Owner's report: the animated operations sat under "Cataract surgery" on surgery-simulator.html and eye-simulators.html. Now a section of their own by subspecialty, and a list on each of 9 subject pages.
+- Whole-site check of trails, subject indexes, dashboard codes and hub tiles; corrections are in _dev/tools/fix_placement.py.
+- Owner's choices the same day: wet lab, logbook, skill score sheet, OT assistant guide and eye anaesthesia are General (Z), not Lens; presbyopia drops are Optics; retinoblastoma genetics is under Oculoplasty and also Retina.
+- Side-box page counts changed by a few on about 940 pages. Not shipped (counts only); they come right with the next large update, after build_surgplay.py.
+
 ## 244. Fees, booking, dental problem guide, how we sterilise (2026-12-31)
 - Asked by the owner after comparing goeldentalcare.com. Four new pages: clinic-fees.html, book-appointment.html, dental-problem-guide.html, how-we-sterilise-dental-instruments.html. Text and drawings are original.
 - "Plan your visit" strip on 35 existing clinic pages. Cataract packages pages (English, Gujarati) have a new Basic row from Rs 25,000; ranges updated on the pages that quote them.

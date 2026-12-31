@@ -108,16 +108,39 @@ page(HUB, 'eye-simulators.html', 'Animated Eye Surgery: ' + str(NOP) + ' Operati
 print('new pages', PH, HUB)
 
 # hub tiles
-T1 = '<a class="dr-tile" href="' + HUB + '"><strong>Animated operations</strong><span>' + str(NOP) + ' operations played step by step</span></a>'
+# (the animations have their own section, grouped by subspecialty: never put the hub tile under "Cataract")
+T1 = '<a class="dr-tile" href="' + HUB + '"><strong>All ' + str(len(S)) + ' animations</strong><span>Every operation on one page, with pictures</span></a>'
 T2 = '<a class="dr-tile" href="' + PH + '"><strong>Phaco, start to finish</strong><span>The whole operation, animated in 13 steps</span></a>'
+slug = lambda h: re.sub(r'[^a-z]+', '-', h.lower())
+def gtile(h, L):
+    n = list(dict.fromkeys(S[o]['name'].split(' (')[0].split(':')[0] for o in L))
+    return '<a class="dr-tile" href="' + HUB + '#' + slug(h) + '"><strong>' + e(h) + '</strong><span>' + e(', '.join(n[:3])) + (' and ' + str(len(n) - 3) + ' more' if len(n) > 3 else '') + '</span></a>'
+ANIM = '<!--sp-hub--><h2 id="animated" class="grad-section">Animated operations, by subspecialty</h2><p>Watch each operation step by step, with moving instruments and a pearl at each step. Choose your subspecialty.</p><div class="dr-grid">' + T1 + ''.join(gtile(h, L) for h, L in GR) + '</div>\n<!--/sp-hub-->'
 for f in ['surgery-simulator.html', 'eye-simulators.html']:
-    s = open(f, encoding='utf-8').read(); s = re.sub(r'<a class="dr-tile" href="' + HUB + r'">.*?</a>', '', s).replace(T2, ''); i = s.index('<h2 id="cataract" class="grad-section">'); j = s.index('<div class="dr-grid">', i) + len('<div class="dr-grid">'); s = s[:j] + T1 + T2 + s[j:]
+    s = open(f, encoding='utf-8').read(); s = re.sub(r'<!--sp-hub-->.*?<!--/sp-hub-->', '', s, flags=re.S); s = re.sub(r'<a class="dr-tile" href="' + HUB + r'">.*?</a>', '', s).replace(T2, ''); i = s.index('<h2 id="cataract" class="grad-section">'); s = s[:i] + ANIM + s[i:]
+    j = s.index('<div class="dr-grid">', s.index('<h2 id="cataract" class="grad-section">')) + len('<div class="dr-grid">'); s = s[:j] + T2 + s[j:]
+    if f == 'surgery-simulator.html':  # covers every subspecialty, so its trail is not "Lens & Cataract"
+        s = s.replace('<span class="mr-2"><a href="lens.html">Lens &amp; Cataract <i', '<span class="mr-2"><a href="misc.html">General &amp; Miscellaneous <i', 1)
+        s = re.sub(r'("position": 3,\s*"name": ")Lens (?:&|&amp;) Cataract(",\s*"item": ")[^"]*lens\.html"', lambda m: m.group(1) + 'General & Miscellaneous' + m.group(2) + B + 'misc.html"', s, count=1)
     open(f, 'w', encoding='utf-8').write(touch(s))
+# each subspecialty page lists its own animations
+SUB = {'lens': ('Cataract and lens', 'phaco msics paedcat yamane yagcaps'), 'misc': ('Eye anaesthesia', 'needleblock subtenon'), 'cornea': ('Cornea and refractive', 'pterygium pk dalk dsaek dmek crosslinking lasik smile icl openglobe'),
+ 'glaucoma': ('Glaucoma', 'trabeculectomy ahmed migs lpi goniotomy trabeculotomy aqueous'), 'retina': ('Retina', 'vitrectomy buckle pneumatic macularhole intravitreal rdform'),
+ 'oculoplasty': ('Oculoplasty', 'levator sling entropion ectropion chalazion lidtear canalicular dcr endodcr probing evisceration enucleation'),
+ 'pediatricophthalmology': ('Squint and children', 'recession resection ioweak paedcat goniotomy trabeculotomy probing'), 'strabismus': ('Squint', 'recession resection ioweak'),
+ 'neurophthalmology': ('Neuro-ophthalmology', 'pupilpath visualpath'), 'opticslectures': ('Optics', 'accom')}
+assert set(' '.join(x for _, x in SUB.values()).split()) == set(S)
+for f, (nm, L) in SUB.items():
+    s = open(f + '.html', encoding='utf-8').read(); s = re.sub(r'<!--sp-sub-->.*?<!--/sp-sub-->\n', '', s, flags=re.S); L = L.split(); idea = all(S[o]['idea'] for o in L)
+    b = ('<!--sp-sub--><section id="animated" style="margin:0 0 24px"><h3 style="color: var(--brand-accent);">' + ('See how it works, in motion' if idea else nm + ': animated operations') + '</h3><div class="dr-grid">'
+      + ''.join('<a class="dr-tile" href="' + HOME[o] + '#operation=' + o + '"><strong>' + e(S[o]['name']) + '</strong><span>' + ('How it works, ' if S[o]['idea'] and not idea else '') + str(len(S[o]['steps'])) + ' steps</span></a>' for o in L)
+      + '</div><p style="margin:10px 0 0"><a href="' + HUB + '" ' + LS + '>All ' + str(len(S)) + ' animations</a></p></section><!--/sp-sub-->\n')
+    k = s.find('<!--rev-plan-->'); k = k if k > 0 else s.find('<!--hub-index-->'); assert k > 0, f; s = s[:k] + b + s[k:]; open(f + '.html', 'w', encoding='utf-8').write(s)
 s = open('eye-simulators.html', encoding='utf-8').read(); nall = len(set(re.findall(r'<a class="dr-tile" href="([^"#]+)"', s.split('<h2 id="vision"')[1].split('<h2 id="more"')[0])))
 s = re.sub(r'<li>\d+ free simulators and practice tools', '<li>' + str(nall) + ' free simulators and practice tools', s, count=1)
 for pat in [r'(Eye Simulators: )\d+( Free Hands-On)', r'(All )\d+( free RPC Rounds simulators)']: s = re.sub(pat, lambda m: m.group(1) + str(nall) + m.group(2), s)
 open('eye-simulators.html', 'w', encoding='utf-8').write(s)
-s = open('surgery-simulator.html', encoding='utf-8').read(); ns = len(set(re.findall(r'<a class="dr-tile" href="([^"]+)"', s))); s = re.sub(r'<li>\d+ free browser simulators: ', '<li>' + str(ns) + ' free browser simulators: ', s, count=1); open('surgery-simulator.html', 'w', encoding='utf-8').write(s); print('surgery hub', ns, 'all', nall)
+s = open('surgery-simulator.html', encoding='utf-8').read(); ns = len(set(re.findall(r'<a class="dr-tile" href="([^"#]+)"', s))); s = re.sub(r'<li>\d+ free browser simulators: ', '<li>' + str(ns) + ' free browser simulators: ', s, count=1); open('surgery-simulator.html', 'w', encoding='utf-8').write(s); print('surgery hub', ns, 'all', nall)
 
 # pointers from related reading pages
 PT = {'watering-eye-syringing-probing-simulator': ['probing', 'dcr'], 'congenital-nasolacrimal-duct-obstruction': ['probing'], 'dacryocystitis-canaliculitis-adults': ['dcr', 'endodcr'], 'watering-eye-adults-approach': ['dcr', 'endodcr'], 'phaco-steps-beginners': ['phaco'], 'phaco-nucleus-management-simulator': ['phaco'],
