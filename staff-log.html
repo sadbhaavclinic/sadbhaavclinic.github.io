@@ -2,26 +2,34 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Staff daily work log</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;background:#fff;color:#15181c;--c:#0a6c74}
-header{background:var(--c);color:#fff;padding:18px 16px}header div,main{max-width:640px;margin:auto}h1{font-size:22px;margin:0}header p{margin:2px 0 0}main{padding:16px 16px 160px}
-h2{font-size:19px;margin:24px 0 2px}h3{font-size:15px;color:var(--c);margin:16px 0 0}label{display:block;font-weight:600;margin:14px 0 4px}
+*{box-sizing:border-box}body{margin:0;font:16px/1.3 system-ui,"Segoe UI",Roboto,sans-serif;background:#fff;color:#15181c;--c:#0a6c74}
+header{background:var(--c);color:#fff;padding:5px 12px}header div,main,.bar div{max-width:640px;margin:auto}header div{display:flex;align-items:center;gap:0 10px;flex-wrap:wrap}h1{font-size:18px;margin:0}header p{margin:0;font-size:14px;flex:1}#hours{flex:0 0 100%;font-weight:600;padding-top:2px}
+main{padding:4px 12px 84px}#login{padding-top:8px}label{display:block;font-weight:600;margin:14px 0 4px}
 input,select,button{font:inherit;min-height:46px;border-radius:8px;border:1px solid #8a929b;padding:8px 12px;background:#fff;color:inherit}input,select{width:100%}
-button{cursor:pointer}.go{background:var(--c);border-color:var(--c);color:#fff;font-weight:700;width:100%}.go:disabled{opacity:.6}:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
-.j{padding:12px 0;border-bottom:1px solid #d9dde2}.o{display:flex;gap:8px;margin-top:8px}.o button{flex:1;padding:6px 4px;font-size:15px}
-.o [aria-pressed=true]{color:#fff;font-weight:700}.o [data-s=Done][aria-pressed=true]{background:#1c7a37;border-color:#1c7a37}.o [data-s="Not done"][aria-pressed=true]{background:#b3261e;border-color:#b3261e}.o [data-s="Not needed"][aria-pressed=true]{background:#59616a;border-color:#59616a}
-.j input{margin-top:8px}.bar{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid #cfd4da;padding:10px 16px}.bar div{max-width:640px;margin:auto}#msg{min-height:22px;margin:0 0 6px;font-weight:600}.bad{color:#b3261e}.c{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.c label{font-size:14px}[hidden]{display:none!important}
-#wa{display:block;text-align:center;padding:12px 0 2px;color:var(--c);font-weight:700}.ot{display:flex;gap:10px;align-items:center;font-weight:600}.ot input{width:24px;min-height:24px}
+button{cursor:pointer}.go{background:var(--c);border-color:var(--c);color:#fff;font-weight:700;width:100%}.go:disabled{opacity:.6}:focus-visible{outline:3px solid #f2a900;outline-offset:1px}
+#out{min-height:32px;padding:3px 10px;font-size:14px;background:transparent;border-color:#fff;color:#fff}#work[inert]{opacity:.55}
+.key{font-size:13px;color:#4b535c;margin:0}.bar div:has(#wa:not([hidden])) .key{display:none}
+.j{padding:4px 0;border-bottom:1px solid #d9dde2;display:flex;flex-wrap:wrap;align-items:center;gap:0 8px}.t{flex:1;min-width:0;font-size:16px;line-height:1.2}.t small{white-space:nowrap;color:var(--c);font-weight:700;font-size:12px}
+.o{display:flex;gap:5px}.o button{width:46px;min-height:44px;padding:0;font-size:18px;font-weight:700;color:#59616a}
+.o [aria-pressed=true]{color:#fff}.o [data-s=Done][aria-pressed=true]{background:#1c7a37;border-color:#1c7a37}.o [data-s="Not done"][aria-pressed=true]{background:#b3261e;border-color:#b3261e}.o [data-s="Not needed"][aria-pressed=true]{background:#59616a;border-color:#59616a}
+.by{color:#1c7a37;font-weight:700;min-height:44px;display:flex;align-items:center}.j input{margin:3px 0;min-height:40px;padding:6px 10px}
+.bar{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid #cfd4da;padding:7px 12px calc(7px + env(safe-area-inset-bottom))}.bar div{display:flex;align-items:center;gap:8px}.bar section{flex:1;min-width:0}#msg{margin:0;font-weight:600;font-size:14px}.bar .go{width:auto;min-height:42px;padding:6px 22px}.bad{color:#b3261e}
+#wa{color:var(--c);font-weight:700;font-size:15px;padding:10px 2px}
+[hidden]{display:none!important}
+.ot{display:flex;gap:8px;align-items:center;font-size:15px;margin:7px 0 3px}.ot input{width:22px;min-height:22px;margin:0}
 </style></head><body>
-<header><div><h1 id="title">Staff daily work log</h1><p id="sub">Sadbhaav Eye &amp; Dental Clinic</p></div></header>
+<header><div><h1 id="title">Staff daily work log</h1><p id="sub">Sadbhaav Eye &amp; Dental Clinic</p><button type="button" id="out" hidden>Sign out</button><p id="hours" hidden></p></div></header>
 <main>
-<form id="login"><label for="role">Your name</label><select id="role"></select><label for="pin">Your PIN</label><input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off" required><p id="err" class="bad" role="alert"></p><button class="go">Open my work list</button></form>
+<form id="login"><label for="role">Your name</label><select id="role"><option value="">Loading names…</option></select><label for="pin">Your PIN</label><input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off" required><p id="err" class="bad" role="alert"></p><button class="go" id="open" disabled>Open my work list</button><button type="button" id="retry" hidden>Try again</button></form>
 <div id="work" hidden></div></main>
-<div class="bar" id="bar" hidden><div><p id="msg" role="status"></p><button class="go" id="save">Save</button><a id="wa" target="_blank" rel="noopener" hidden>Send summary to the WhatsApp group</a></div></div>
+<div class="bar" id="bar" hidden><div><section><p id="msg" role="status"></p><p class="key">✓ done &nbsp;✗ not done &nbsp;– not needed</p></section><a id="wa" target="_blank" rel="noopener" hidden aria-label="Send summary to the WhatsApp group">WhatsApp</a><button class="go" id="save">Save</button></div></div>
 <script>
 // Paste the web app URL from Google Apps Script between the quotes:
 const API = "https://script.google.com/macros/s/AKfycbztCW_B83ko6rJVm2yfXwN1NlozXBpbJtVhfY6mm8EGZWkQaaqilrZYiLTQbhAmyCa_mg/exec";
 const $ = id => document.getElementById(id), COLORS = {FD1:'#0a6c74', FD2:'#8a3b12', FD3:'#5a2d82'};
-let me, data, state = {}, cash = {}, dirty = false;
+// Duty hours shown under the name. Change them here.
+const HOURS = {FD1:'10:00 to 1:00, 4:00 to 8:00', FD2:'9:30 to 1:00, 4:00 to 8:00', FD3:'10:00 to 1:30, 4:00 to 8:30'}, OT_HOURS = {FD2:'7:30 to 1:00, 4:00 to 8:00'};
+let me, data, state = {}, dirty = false;
 const el = (t, p = {}, ...kids) => { const e = Object.assign(document.createElement(t), p); e.append(...kids); return e; };
 async function call(body) {
   // Plain text avoids a cross-site preflight, which Apps Script does not answer.
@@ -30,52 +38,50 @@ async function call(body) {
 }
 const key = j => j.id + '|' + j.session;
 function show(d) {
-  data = d; state = {}; cash = {};
+  data = d; state = {};
   d.jobs.forEach(j => { const s = d.saved[key(j)]; state[key(j)] = s ? {status:s.status, reason:s.reason} : {status:'', reason:''}; });
-  if (d.cash) ['Morning','Evening'].forEach(s => cash[s] = (d.cash[s] || ['','','']).map(String));
   document.body.style.setProperty('--c', COLORS[me.role] || '#0a6c74');
   $('title').textContent = d.name; $('sub').textContent = me.role + ', ' + d.date.split('-').reverse().join('-');
-  $('login').hidden = true; $('work').hidden = $('bar').hidden = false; dirty = false; draw();
+  $('login').hidden = true; $('work').hidden = $('bar').hidden = $('out').hidden = false; dirty = false; draw();
 }
+const NO_OT = 'No OT today', otJobs = () => data.jobs.filter(j => j.when === 'OT day'), noOt = j => state[key(j)].reason === NO_OT;
+const MARK = {'Done':'✓', 'Not done':'✗', 'Not needed':'–'};
+const shown = () => data.jobs.filter(j => j.when !== 'OT day' || me.ot).sort((a, b) => b.group.startsWith('Shared') - a.group.startsWith('Shared'));
 function draw() {
   const w = $('work'); w.replaceChildren();
-  if (data.jobs.some(j => j.when === 'OT day')) {
-    if (me.ot === undefined) me.ot = data.jobs.some(j => j.when === 'OT day' && state[key(j)].status);
-    const c = el('input', {type:'checkbox', id:'ot', checked:me.ot}); c.onchange = () => { me.ot = c.checked; draw(); };
-    w.append(el('label', {className:'ot'}, c, 'Today is an OT day'));
-  }
-  ['Morning','Evening'].forEach(s => {
-    w.append(el('h2', {textContent:s})); let g = '';
-    data.jobs.filter(j => j.session === s && (j.when !== 'OT day' || me.ot)).forEach(j => {
-      if (j.group !== g) w.append(el('h3', {textContent:g = j.group}));
-      const st = state[key(j)], reason = el('input', {value:st.reason, placeholder:'Reason (no patient names)', maxLength:300, hidden:st.status !== 'Not done'});
-      reason.setAttribute('aria-label', 'Reason: ' + j.job); reason.oninput = () => { st.reason = reason.value; changed(); };
-      const o = el('div', {className:'o'});
-      ['Done','Not done','Not needed'].forEach(v => {
-        const b = el('button', {type:'button', textContent:v}); b.dataset.s = v; b.setAttribute('aria-pressed', st.status === v);
-        b.onclick = () => { st.status = v; if (v !== 'Not done') st.reason = reason.value = ''; [...o.children].forEach(x => x.setAttribute('aria-pressed', x === b)); reason.hidden = v !== 'Not done'; if (!reason.hidden) reason.focus(); changed(); };
-        o.append(b);
-      });
-      w.append(el('div', {className:'j'}, j.job + (j.when === 'Daily' ? '' : ' (' + j.when.toLowerCase() + ')'), o, reason));
+  if (me.ot === undefined) me.ot = otJobs().some(j => state[key(j)].status && !noOt(j)) || (!!data.otToday && !otJobs().some(noOt));
+  $('hours').textContent = 'Duty time: ' + ((me.ot && OT_HOURS[me.role]) || HOURS[me.role]); $('hours').hidden = !HOURS[me.role];
+  shown().forEach(j => {
+    const st = state[key(j)], reason = el('input', {value:st.reason, placeholder:'Reason (no patient names)', maxLength:300, hidden:st.status !== 'Not done'});
+    reason.setAttribute('aria-label', 'Reason: ' + j.job); reason.oninput = () => { st.reason = reason.value; changed(); };
+    const o = el('div', {className:'o'});
+    Object.keys(MARK).forEach(v => {
+      const b = el('button', {type:'button', textContent:MARK[v]}); b.dataset.s = v; b.setAttribute('aria-pressed', st.status === v); b.setAttribute('aria-label', v + ': ' + j.job);
+      b.onclick = () => { st.status = v; if (v !== 'Not done') st.reason = reason.value = ''; [...o.children].forEach(x => x.setAttribute('aria-pressed', x === b)); reason.hidden = v !== 'Not done'; if (!reason.hidden) reason.focus(); changed(); };
+      o.append(b);
     });
-    if (data.cash) {
-      const c = el('div', {className:'c'});
-      ['OPD cash','Pharmacy cash','UPI / card'].forEach((n, i) => {
-        const x = el('input', {type:'number', min:0, inputMode:'numeric', value:cash[s][i]}); x.oninput = () => { cash[s][i] = x.value; changed(); };
-        c.append(el('label', {}, n, x));
-      });
-      w.append(el('h3', {textContent:s + ' collection (₹)'}), c);
-    }
+    const t = el('div', {className:'t'}, j.job);
+    if (j.when !== 'Daily') t.append(' ', el('small', {textContent:j.when + (j.session === 'Day' ? '' : ', ' + j.session)}));
+    if (/^(Shared|Any one)/.test(j.group)) t.append(' ', el('small', {textContent:j.group.split(': ')[1] || 'Whole team'}));
+    if (j.by && !st.status) return w.append(el('div', {className:'j'}, t, el('span', {className:'by', textContent:'✓ ' + j.by}))); // a colleague did it
+    w.append(el('div', {className:'j'}, t, o, reason));
   });
+  if (otJobs().length) {
+    const c = el('input', {type:'checkbox', id:'ot', checked:me.ot}); c.onchange = () => {
+      // Unticking records "No OT today", so a cancelled OT does not look like forgotten work.
+      me.ot = c.checked; otJobs().forEach(j => state[key(j)] = me.ot ? {status:'', reason:''} : {status:'Not needed', reason:NO_OT}); changed(); draw();
+    };
+    w.append(el('label', {className:'ot'}, c, data.otToday ? 'OT day (untick if no OT today)' : 'Tick if there is OT today'));
+  }
 }
 function say(t, bad) { $('msg').textContent = t; $('msg').className = bad ? 'bad' : ''; }
 function summary() {
   const mine = data.jobs.filter(j => j.when !== 'OT day' || me.ot), is = v => mine.filter(j => state[key(j)].status === v);
-  const line = j => '- ' + j.job + ' (' + j.session + ')', no = is('Not done'), left = is('').filter(j => j.when !== 'If needed');
+  const line = j => '- ' + j.job, no = is('Not done'), left = is('').filter(j => j.when !== 'If needed' && !j.by);
   return [me.role + ' ' + data.name + ', ' + data.date.split('-').reverse().join('-'), 'Done: ' + is('Done').length,
     ...(no.length ? ['Not done:', ...no.map(j => line(j) + ': ' + state[key(j)].reason)] : []), 'Still to fill: ' + left.length].join('\n');
 }
-function changed() { $('wa').hidden = true; dirty = true; say('Not saved yet'); }
+function changed() { $('wa').hidden = true; dirty = true; leave = false; say('Not saved yet'); }
 $('login').onsubmit = async e => {
   e.preventDefault(); const b = e.target.querySelector('button'); b.disabled = true; $('err').textContent = '';
   try { const o = $('role').selectedOptions[0]; me = {role:o.dataset.role, as:o.dataset.as, pin:$('pin').value.trim()}; const d = await call({action:'login', ...me}); if (d.ok) show(d); else $('err').textContent = d.error; }
@@ -83,16 +89,28 @@ $('login').onsubmit = async e => {
   $('pin').value = ''; b.disabled = false;
 };
 $('save').onclick = async () => {
-  const items = data.jobs.filter(j => state[key(j)].status && (j.when !== 'OT day' || me.ot)).map(j => ({id:j.id, session:j.session, ...state[key(j)]}));
-  if (items.some(i => i.status === 'Not done' && !i.reason.trim())) return say('Write a reason for each job marked Not done.', true);
-  $('save').disabled = true; say('Saving…');
+  const items = data.jobs.filter(j => state[key(j)].status && (j.when !== 'OT day' || me.ot || noOt(j))).map(j => ({id:j.id, session:j.session, ...state[key(j)]}));
+  const blank = items.find(i => i.status === 'Not done' && !i.reason.trim());
+  if (blank) { [...document.querySelectorAll('.j input:not([hidden])')].find(x => !x.value.trim())?.focus(); return say('Write a reason for each job marked ✗.', true); }
+  $('save').disabled = $('work').inert = true; say('Saving…');
   try {
-    const d = await call({action:'save', role:me.role, as:me.as, pin:me.pin, date:data.date, items, cash:data.cash ? cash : null});
-    if (d.ok) { show(d); const left = d.jobs.filter(j => !state[key(j)].status && j.when !== 'If needed' && (j.when !== 'OT day' || me.ot)).length; say(left ? 'Saved. ' + left + ' still to fill today.' : 'Saved. All filled for today.'); $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(summary()); $('wa').hidden = false; }
+    const d = await call({action:'save', role:me.role, as:me.as, pin:me.pin, date:data.date, items});
+    if (d.ok) { show(d); const left = d.jobs.filter(j => !state[key(j)].status && !j.by && j.when !== 'If needed' && (j.when !== 'OT day' || me.ot)).length; say(left ? 'Saved. ' + left + ' left today.' : 'Saved. All filled.'); $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(summary()); $('wa').hidden = false; }
     else say(d.error, true);
   } catch { say('Not saved. Check the internet and press Save again.', true); }
-  $('save').disabled = false;
+  $('save').disabled = $('work').inert = false;
 };
 addEventListener('beforeunload', e => { if (dirty) e.preventDefault(); });
-call().then(d => d.staff.forEach(s => { const o = new Option(s.label, s.as + '-' + s.role); o.dataset.role = s.role; o.dataset.as = s.as; $('role').append(o); })).catch(() => $('err').textContent = 'Could not load the staff list. Check the internet, then reload.');
+let leave = false;
+$('out').onclick = () => {
+  if (dirty && !leave) { leave = true; return say('Not saved yet. Press Save, or tap Sign out again to leave without saving.', true); }
+  dirty = false; location.reload();
+};
+$('retry').onclick = () => location.reload();
+function noList(t) { $('role').replaceChildren(new Option('Names not loaded', '')); $('err').textContent = t; $('retry').hidden = false; }
+if (!API.startsWith('https://')) noList('This page is not connected to the clinic Google Sheet yet.');
+else call().then(d => {
+  $('role').replaceChildren(...d.staff.map(s => { const o = new Option(s.label, s.as + '-' + s.role); o.dataset.role = s.role; o.dataset.as = s.as; return o; }));
+  $('open').disabled = false;
+}).catch(() => noList('Could not load the staff list. Check the internet, then try again.'));
 </script></body></html>

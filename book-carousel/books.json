@@ -104,6 +104,14 @@
   "featured": true
  },
  {
+  "title": "FAICO Decoded: Cataract & Phaco Surgery",
+  "subtitle": "2,425 original MCQs, 60 OSCE stations and 414 viva questions for FAICO",
+  "cover": "images/faico-decoded-cataract.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HY1WCV51?tag=dhavalb20-21",
+  "category": "Ophthalmology Students",
+  "featured": true
+ },
+ {
   "title": "OKAP & ABO Decoded",
   "subtitle": "3,721 original MCQs for the OKAP and ABO Written Qualifying Examination",
   "cover": "images/okap-abo-decoded-cover.jpg",
@@ -356,6 +364,14 @@
   "subtitle": "1,188 puzzles: the ophthalmology you studied, and the ophthalmology you didn’t",
   "cover": "images/ophthalmind-cover.jpg",
   "amazonUrl": "https://www.amazon.in/dp/B0HJ8GB9WY?tag=dhavalb20-21",
+  "category": "Ophthalmology Students",
+  "featured": true
+ },
+ {
+  "title": "Paradoxes in Ophthalmology",
+  "subtitle": "150 concepts that seem wrong until you understand them",
+  "cover": "images/paradoxes-in-ophthalmology-cover.jpg",
+  "amazonUrl": "https://www.amazon.in/dp/B0HY1Z4VDJ?tag=dhavalb20-21",
   "category": "Ophthalmology Students",
   "featured": true
  },

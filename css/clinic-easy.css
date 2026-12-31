@@ -1,0 +1,63 @@
+/* Fees, booking, dental problem guide and sterilisation pages (Dec 2026) */
+.ce{--ink:#2B211C;--mut:#6B5D55;--acc:#C9530C;--accd:#A7430A;--br:#5B2410;--line:#EFDCCB;--cream:#FFF8F2;--teal:#0F6B66;--teall:#E8F5F3;color:var(--ink)}
+.ce h2{font-size:1.6rem;font-weight:700;margin:2.4rem 0 .8rem;color:var(--br)}
+.ce h3{font-size:1.15rem;font-weight:700;color:var(--br)}
+.ce .lead{font-size:1.15rem;line-height:1.65}
+.ce a:not(.ce-btn){color:var(--accd);text-decoration:underline;text-underline-offset:2px}
+.ce-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:600;border:2px solid var(--acc,#C9530C);background:var(--acc,#C9530C);color:#fff!important;text-decoration:none!important;cursor:pointer;line-height:1.25;text-align:center}
+.ce-btn:hover{background:#A7430A;border-color:#A7430A}
+.ce-btn.wa{background:#147A3F;border-color:#147A3F}.ce-btn.wa:hover{background:#0F6132}
+.ce-btn.ghost{background:#fff;color:#A7430A!important}.ce-btn.ghost:hover{background:#FFF8F2}
+.ce :focus-visible,.ce-links :focus-visible{outline:3px solid #0F6B66;outline-offset:2px}
+.ce-row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.ce-warn{background:#FDECEA;border:1px solid #F0B9B3;border-left:6px solid #B3261E;border-radius:12px;padding:14px 18px;margin:20px 0}
+.ce-warn p:last-child,.ce-note p:last-child{margin-bottom:0}
+.ce-warn b.h{color:#8C1D18;display:block;font-size:1.08rem}
+.ce-note{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:20px 0}
+/* fees */
+.fee{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:14px 0 8px;background:#fff}
+.fee-i{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:14px 18px;border-top:1px solid var(--line);align-items:start}
+.fee-i:first-child{border-top:0}
+.fee-i .n{font-weight:600;font-size:1.05rem}.fee-i .d{color:var(--mut);font-size:.95rem;grid-column:1;line-height:1.55}
+.fee-i .p{font-weight:700;font-size:1.2rem;color:var(--br);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;grid-row:1/3;grid-column:2}
+.fee-i .p small{display:block;font-weight:500;font-size:.8rem;color:var(--mut)}
+/* problem guide */
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.pg button{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 8px 12px;font-weight:600;color:var(--ink);font-size:.98rem;line-height:1.3;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;min-height:138px}
+.pg button svg{width:64px;height:64px;flex:none}
+.pg button:hover{border-color:var(--acc)}.pg button[aria-expanded=true]{border-color:var(--teal);background:var(--teall)}
+.pp{border:2px solid var(--teal);border-radius:16px;padding:20px 22px;margin:14px 0;background:#fff;scroll-margin-top:90px}
+.pp h3{font-size:1.4rem;margin:0 0 8px}.pp h4{font-size:1rem;font-weight:700;color:var(--teal);margin:16px 0 4px}
+.pp ul{padding-left:20px;margin-bottom:6px}
+.when{display:inline-block;border-radius:8px;padding:5px 12px;font-weight:700;font-size:.95rem}
+.when.t{background:#FDECEA;color:#8C1D18}.when.w{background:#FFF0D6;color:#6E4300}.when.r{background:#E8F5F3;color:#0B514D}
+.pp .feeline{background:var(--cream);border-radius:10px;padding:10px 14px;margin:14px 0 0}
+.js .pp[hidden]{display:none}
+/* booking */
+.bk{border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:#fff;box-shadow:0 6px 24px rgba(91,36,16,.08)}
+.bk fieldset{border:0;padding:0;margin:0 0 22px;min-width:0}.bk legend{font-weight:700;font-size:1.12rem;color:var(--br);margin-bottom:8px;width:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:100%;height:100%;left:0;top:0;margin:0;cursor:pointer}
+.chips span{display:block;border:2px solid var(--line);border-radius:12px;padding:9px 14px;font-weight:500;background:#fff;line-height:1.3;min-height:44px}
+.chips span small{display:block;color:var(--mut);font-size:.8rem}
+.chips input:checked+span{border-color:var(--teal);background:var(--teall);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
+.bk .f{display:block;font-weight:600;margin:0 0 4px}.bk input[type=text]{width:100%;max-width:420px;border:2px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px;margin-bottom:12px}
+.msg{white-space:pre-wrap;background:#E7F6E3;border-radius:12px 12px 12px 2px;padding:12px 16px;font-family:inherit;font-size:.98rem;line-height:1.55;color:#1d2b1a;margin:0 0 14px;overflow-wrap:anywhere}
+/* sterilisation */
+.st{list-style:none;padding:0;margin:20px 0}
+.st li{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.st li:first-child{border-top:0}.st svg{width:120px;height:100px}
+.st h3{margin:0 0 4px}.st p{margin:0}
+.st li.key{background:var(--teall);border-radius:16px;border:2px solid var(--teal);padding:18px;margin:6px 0}
+/* strip shown on other clinic pages */
+.ce-links{background:#FFF8F2;border-top:1px solid #EFDCCB;border-bottom:1px solid #EFDCCB;padding:26px 0}
+.ce-links .h{font-family:Poppins,Roboto,Arial,sans-serif;font-weight:700;font-size:1.25rem;color:#5B2410;margin:0 0 4px}
+.ce-links .s{margin:0 0 14px;color:#4b3c34}
+.ce-links .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.ce-links .g a{display:block;background:#fff;border:1px solid #E5C9B2;border-radius:12px;padding:13px 16px;color:#2B211C;text-decoration:none;line-height:1.4}
+.ce-links .g a:hover{border-color:#C9530C}
+.ce-links .g b{display:block;color:#A7430A;font-size:1.02rem}.ce-links .g span{font-size:.92rem;color:#5c4c43}
+@media(max-width:991px){.pg{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:575px){.pg{grid-template-columns:repeat(2,1fr);gap:10px}.pp,.bk{padding:16px 15px}.st li{grid-template-columns:84px 1fr;gap:14px}.st svg{width:84px;height:70px}.fee-i{padding:13px 14px;gap:3px 12px}.ce h2{font-size:1.4rem}.ce-row .ce-btn{flex:1 1 100%}.ce-links .g{grid-template-columns:1fr}}

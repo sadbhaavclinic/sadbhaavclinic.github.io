@@ -68,9 +68,9 @@ def insert(t, b):
     if not pos: return t, False
     i = min(pos); return t[:i] + b + '\n' + t[i:], True
 
-SIDECARD = (f'<a class="sidebar-okat sidebar-dec sidebar-learn" href="{HUB}" aria-label="Four books that teach ophthalmology differently, by Dr Dhaval Patel">'
+SIDECARD = (f'<a class="sidebar-okat sidebar-dec sidebar-learn" href="{HUB}" aria-label="Five books that teach ophthalmology differently, by Dr Dhaval Patel">'
             f' <div class="so-covers"><img src="{BOOKS["sherlock"]["thumb"]}" alt="" width="200" height="320" loading="lazy"><img src="{BOOKS["court"]["thumb"]}" alt="" width="200" height="320" loading="lazy"><img src="{BOOKS["mind"]["thumb"]}" alt="" width="200" height="320" loading="lazy"></div>'
-            ' <strong>New: learn ophthalmology differently</strong> <span>Detective cases, courtroom trials, 1,188 puzzles and ophthalmology in verse. Free samples inside.</span><br> <em>See the four books &rarr;</em> </a> ')
+            ' <strong>New: learn ophthalmology differently</strong> <span>Detective cases, courtroom trials, 1,188 puzzles, 150 paradoxes and ophthalmology in verse. Free samples inside.</span><br> <em>See the five books &rarr;</em> </a> ')
 FOOT_A = '<li><a href="optom-decoded.html"><span class="fa fa-chevron-right mr-2"></span>OptomDecoded (optometry)</a></li>'
 FOOT_ADD = ''.join(f'\n                <li><a href="{BOOKS[k]["page"]}"><span class="fa fa-chevron-right mr-2"></span>{E(n)}</a></li>' for k, n in
                    [('sherlock', 'Sherlock’s Eye Clinic (case files)'), ('court', 'The Eye Court (differentials)'), ('mind', 'OphthalMIND (puzzles)'), ('gita', 'Ophthal GITA (in verse)')])

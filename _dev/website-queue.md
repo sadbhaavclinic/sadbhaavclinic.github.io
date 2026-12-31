@@ -1239,3 +1239,37 @@ To add one: write a new @slug block in _dev/work/sanatan/detail/, with @parent t
   40 tests, English, Hindi and Gujarati. It asks age, sex, pregnancy, unit, and fasting, diabetes, fever or blood thinner where they matter; takes the lab's
   printed range; questions an unlikely unit before explaining; saves results only in the reader's browser; prints a list for the doctor.
 - Open: the owner to read _dev/work/reports/to-check.md, and the Hindi and Gujarati. No "Medically reviewed" line until the owner agrees.
+
+## 240. Two new books live: FAICO Cataract & Phaco, Paradoxes in Ophthalmology (2026-12-28)
+- Asked: add FAICO Decoded: Cataract & Phaco Surgery (ASIN B0HY1WCV51) and Paradoxes in Ophthalmology: 150 Concepts That Seem Wrong Until You Understand Them (ASIN B0HY1Z4VDJ) to the book pages.
+- FAICO cataract: the card on faico-decoded-books.html now has the five store buttons (Read a free sample added by amazon-store.js) and Book JSON-LD; Amazon lines in the FAICO boxes on decoded-series and mykindlebooks; table row; new FAICO card (data-i 11) and row in which-exam-book-chooser.html; book box on lens.html (which now loads amazon-store.js); carousel entry.
+- Paradoxes: new page paradoxes-in-ophthalmology.html (built from ophthalmind.html by _dev/work/books-2026-12-28/build_paradoxes.py; text written from the Kindle description, no passages from the book); cover images/paradoxes-in-ophthalmology-cover.jpg and -thumb.jpg. Added as the fifth "learn ophthalmology differently" book (page, ItemList, mykindlebooks box, sitewide sidebar box "five books" on 785 pages, promote.py), in the chooser's viva card and table, on ophthalmology-books-outside-india.html, a pointer on viva-hot-seat.html, carousel, sitemap and search.
+- Script: _dev/work/books-2026-12-28/add_two_books.py. Not yet checked: that both ASINs open the right Amazon pages (the owner to click once).
+
+## 241. Staff daily work log page (2026-12-30)
+- New unlisted page staff-log.html in the main folder, supplied by the owner and connected to a Google Apps Script web app. Not in menus, sitemap or site search, on purpose.
+- Changes to the owner's version: the list pauses during a save (taps made then were lost), a Sign out button, a clear message and Try again when names do not load.
+- Not yet checked: real Google, real phones, WhatsApp (the owner to test).
+
+## 242. Animated operations, step by step (2026-12-30)
+- Asked by the owner after seeing another group's animated DCR: the same for all operations, on existing simulator pages with present cases kept. Original drawings and text.
+- 20 operations, 200 steps: DCR, probing, trabeculectomy, Ahmed valve, levator resection, frontalis sling, entropion, ectropion, recession, resection, phaco, MSICS, pterygium, PK, DSAEK, DMEK, vitrectomy, scleral buckle, evisceration, enucleation.
+- New pages: animated-eye-surgery.html (hub), phaco-surgery-steps-simulator.html. Links on 15 related pages. Simulator count corrected to 118.
+- Held for one combined upload zip; the owner will ask for it.
+
+## 243. Animated operations, second set (2026-12-30)
+- 28 more, asked for by the owner: open globe, lid margin tear, canalicular tear, chalazion, intravitreal injection, needle blocks, sub-Tenon's block, YAG capsulotomy, laser iridotomy, childhood cataract, Yamane, goniotomy, trabeculotomy, trabecular stent, DALK, cross-linking, LASIK, SMILE, ICL, macular hole, pneumatic retinopexy, endonasal DCR, inferior oblique recession; and five "how it works": aqueous flow and angle closure, pupil pathway, visual pathway, accommodation, how a retinal detachment forms.
+- Total 48 animations, 412 steps, on 30 pages plus the hub; links on 38 related pages. No new pages in this set. Patient pages left alone.
+- Held for the same combined upload zip.
+
+## 244. Fees, booking, dental problem guide, how we sterilise (2026-12-31)
+- Asked by the owner after comparing goeldentalcare.com. Four new pages: clinic-fees.html, book-appointment.html, dental-problem-guide.html, how-we-sterilise-dental-instruments.html. Text and drawings are original.
+- "Plan your visit" strip on 35 existing clinic pages. Cataract packages pages (English, Gujarati) have a new Basic row from Rs 25,000; ranges updated on the pages that quote them.
+- Fees live in one list: FEES in _dev/tools/build_clinic_easy.py. Change there and run it again (python3 -I _dev/tools/build_clinic_easy.py .). Safe to repeat. Run it LAST when building a full site, because it edits shared pages.
+- Booking opens a ready WhatsApp message; nothing is stored or sent by the page.
+- Confirmed by the owner (31 Dec 2026): all seven sterilisation steps; Rs 25,000 cataract = MICS with a basic IOL; LASIK Rs 40,000 is for both eyes; implant fee is without the crown.
+- Eye test fees added (31 Dec 2026): glaucoma package Rs 6,000 both eyes; per eye: OCT 1,500, OCT angiography 2,500, perimetry 1,500, optical biometry 2,500. Strip now on 40 pages. The owner has approved the dental guide.
+- Also added: topography 1,500 and YAG capsulotomy 3,500 and laser iridotomy 7,500 per eye; fundus photo 600 both eyes. Glaucoma package = RNFL OCT, perimetry, fundus photos. Strip now on 44 pages.
+- Confirmed: biometry is not charged extra to patients who have their cataract operation here.
+- Fee list is final (owner, 31 Dec 2026): anything not listed goes through the "Ask a fee on WhatsApp" button.
+- Later (owner): before and after slider, patient videos, fees for patients from abroad.

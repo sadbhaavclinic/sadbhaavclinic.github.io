@@ -1,0 +1,3270 @@
+{
+ "dcr": {
+  "name": "External DCR",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Plan the incision",
+    "say": "Adult with a blocked nasolacrimal duct: watering, reflux from the sac and a hard stop on syringing. Feel the anterior lacrimal crest. Mark a gently curved line about 10 to 11 mm from the medial canthus, starting just above the tendon and 10 to 15 mm long.",
+    "pearl": "Curve the line down and outwards along the natural fold beside the nose. The scar hides there.",
+    "trap": "Placing it closer to the canthus: the scar can bowstring into a web.",
+    "tools": "Skin marker, ruler"
+   },
+   {
+    "t": "Numb the area and pack the nose",
+    "say": "Infiltrate lignocaine with adrenaline under the skin and down to the periosteum, along the crest. Pack the middle meatus with ribbon gauze soaked in a decongestant and local anaesthetic.",
+    "pearl": "Wait ten minutes and tilt the head up 15 to 20 degrees. A dry field makes this operation; a wet one spoils it.",
+    "trap": "Injecting without drawing back first. The angular vessels are right there.",
+    "tools": "Syringe with fine needle, ribbon gauze, forceps"
+   },
+   {
+    "t": "Skin incision",
+    "say": "Cut along the mark through skin only, with a No. 15 blade.",
+    "pearl": "Keep the cut superficial and find the plane by blunt dissection. The angular vein can then be seen and moved towards the nose.",
+    "trap": "One deep stab to bone. It cuts the angular vessels and the field fills with blood.",
+    "tools": "No. 15 blade, bipolar cautery"
+   },
+   {
+    "t": "Split the muscle and reach bone",
+    "say": "Spread the orbicularis along its fibres down to the periosteum. Traction sutures or a self-retaining retractor hold the wound open.",
+    "pearl": "Splitting along the fibres, not across them, spares the muscle that pumps the tears.",
+    "trap": "",
+    "tools": "Blunt scissors, 4-0 silk traction sutures or retractor"
+   },
+   {
+    "t": "Lift the periosteum and sac",
+    "say": "Cut the periosteum just in front of the anterior lacrimal crest. Lift it off the bone and roll the sac outwards, out of its fossa.",
+    "pearl": "Stay on bone. The plane between periosteum and fossa is almost bloodless.",
+    "trap": "Pushing the elevator through the thin lacrimal bone before you mean to.",
+    "tools": "Blade, Freer elevator"
+   },
+   {
+    "t": "Open the bone",
+    "say": "Start where the bone is thinnest, at the suture between the lacrimal bone and the maxilla. Enlarge the opening bite by bite to about 15 mm, forwards past the crest and down to the start of the duct.",
+    "pearl": "Slip the punch between bone and nasal lining each time. An intact lining gives you good flaps.",
+    "trap": "Twisting the punch, or going high above the tendon level: that is how the skull base is cracked and CSF leaks.",
+    "tools": "Kerrison bone punches (small, then large), or a drill"
+   },
+   {
+    "t": "Open the sac",
+    "say": "Pass a probe through the canaliculus to tent the inner wall of the sac. Cut from fundus to duct over the probe, with short relaxing cuts at each end to make flaps.",
+    "pearl": "See the probe tip bare inside the sac. If you see only a tent, a layer is still uncut. Look for stones, and take a biopsy if anything looks odd.",
+    "trap": "Cutting too deep and injuring the common opening on the far wall.",
+    "tools": "Bowman probe 0 or 00, crescent blade, Westcott scissors"
+   },
+   {
+    "t": "Open the nasal lining",
+    "say": "Cut the nasal lining to match the opening in the sac. This makes a larger front flap and a smaller back flap.",
+    "pearl": "Take the nasal pack out, or pull it back, before you cut, so it is not caught in the blade or in a suture.",
+    "trap": "Heavy cautery on the flap edges. Burnt edges scar, and a scarred opening closes.",
+    "tools": "Crescent blade, scissors, fine forceps"
+   },
+   {
+    "t": "Join the back flaps",
+    "say": "Suture the back flap of the sac to the back flap of the nasal lining with 6-0 absorbable sutures.",
+    "pearl": "If the back flaps are small, many surgeons trim them and join only the front ones. Results are similar.",
+    "trap": "",
+    "tools": "Needle holder with a small half-circle needle, 6-0 polyglactin"
+   },
+   {
+    "t": "Pass the silicone tube",
+    "say": "Pass the tube through the upper and lower canaliculi, through the opening and down into the nose. Tie the ends so that the loop at the eye lies loose.",
+    "pearl": "A tube matters most when the common canaliculus is tight, or the operation is a repeat. In a simple case it is optional.",
+    "trap": "A tight loop: it cheese-wires the puncta.",
+    "tools": "Bicanalicular silicone tube on metal probes, retrieving hook"
+   },
+   {
+    "t": "Join the front flaps",
+    "say": "Bring the front flaps together over the tube with two or three sutures. The sac and the nose are now one lined channel.",
+    "pearl": "Hitch the flaps up to the overlying muscle. It keeps the roof of the channel from falling in.",
+    "trap": "",
+    "tools": "6-0 polyglactin, needle holder, forceps"
+   },
+   {
+    "t": "Close in layers",
+    "say": "Close the orbicularis with absorbable sutures, then the skin with fine 6-0 sutures. Put the tendon back if it was released.",
+    "pearl": "Tell the patient: no nose blowing for a week. A little blood-stained discharge is expected; steady bleeding is not.",
+    "trap": "",
+    "tools": "6-0 polyglactin, 6-0 nylon or polypropylene"
+   },
+   {
+    "t": "The new route for tears",
+    "say": "Tears now go from the sac straight into the middle of the nose, past the blocked duct. The tube is commonly removed in the clinic at 4 to 8 weeks, sometimes later.",
+    "pearl": "Syringe at follow-up. Free flow to the nose with a dry eye is the result you want.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The duct is blocked. The sac fills and swells, and tears run down the cheek.",
+  "after": "Tears drain through the new opening into the nose. The blocked duct is left alone."
+ },
+ "probing": {
+  "name": "Probing (infant)",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Is it time to probe?",
+    "say": "The usual cause is a thin membrane at the lower end of the duct, at the valve of Hasner. Teach sac massage first: most babies clear by about 12 months. Probe if watering and discharge go on beyond that.",
+    "pearl": "A large cornea, photophobia or a hazy cornea means congenital glaucoma until you have excluded it.",
+    "trap": "Probing an acutely infected sac. Treat the infection first.",
+    "tools": ""
+   },
+   {
+    "t": "Dilate the punctum",
+    "say": "Under general anaesthesia, dilate the upper punctum gently, with the dilator held at right angles to the lid margin.",
+    "pearl": "Many surgeons use the upper punctum, so that any damage spares the lower canaliculus.",
+    "trap": "",
+    "tools": "Punctum dilator"
+   },
+   {
+    "t": "In, then along the canaliculus",
+    "say": "Enter vertically for about 2 mm. Then turn the probe flat and slide it along the canaliculus towards the nose, with the lid pulled outwards.",
+    "pearl": "Keep the lid on the stretch. It straightens the canaliculus and prevents a kink.",
+    "trap": "Pushing when the lid puckers towards the nose. You are in a fold and about to make a false passage.",
+    "tools": "Bowman probe 0 or 00"
+   },
+   {
+    "t": "Feel the hard stop",
+    "say": "Go on until the tip meets bone: the inner wall of the lacrimal fossa. This is the hard stop.",
+    "pearl": "A spongy, soft stop means the tip is still in the canaliculus, not in the sac.",
+    "trap": "",
+    "tools": "Bowman probe"
+   },
+   {
+    "t": "Turn and go down the duct",
+    "say": "Draw back a millimetre. Swing the probe up against the brow until it stands vertical, then slide it down the duct: downwards, slightly backwards and outwards.",
+    "pearl": "Let the probe find its own way, with the weight of your fingers only.",
+    "trap": "Force. If it does not slide, draw back and try again; do not drive it through.",
+    "tools": "Bowman probe"
+   },
+   {
+    "t": "Through the membrane",
+    "say": "Near the floor of the nose there is slight resistance, then a small give as the tip goes through the membrane.",
+    "pearl": "Check with a second probe under the inferior turbinate. Metal touching metal proves the first is in the nose.",
+    "trap": "",
+    "tools": "Bowman probe, second probe or endoscope"
+   },
+   {
+    "t": "Prove that it is open",
+    "say": "Take the probe out. Syringe with fluorescein-stained saline and recover it from the nose with a fine suction catheter.",
+    "pearl": "Use a small volume, with suction ready. The airway matters more than the syringing.",
+    "trap": "",
+    "tools": "Lacrimal cannula, fluorescein-stained saline, suction"
+   },
+   {
+    "t": "Result",
+    "say": "Tears reach the nose under the inferior turbinate. If watering returns, options are repeat probing, balloon dilatation or a silicone tube.",
+    "pearl": "Success is lower in older children and when the blockage is more than a simple membrane.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "A membrane closes the lower end of the duct. Tears and mucus collect above it.",
+  "after": "The membrane is open. Tears drain under the inferior turbinate."
+ },
+ "trabeculectomy": {
+  "name": "Trabeculectomy",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Hold the eye",
+    "say": "Pass a traction suture through half the thickness of the clear cornea, just in front of the upper limbus. Turn the eye down to show the superior sclera.",
+    "pearl": "A corneal suture leaves the superior conjunctiva and superior rectus untouched.",
+    "trap": "",
+    "tools": "7-0 silk or polyglactin on a spatulated needle"
+   },
+   {
+    "t": "Open the conjunctiva",
+    "say": "Cut the conjunctiva and Tenon’s layer along the limbus (fornix-based flap). Dissect well back on both sides to make a wide pocket.",
+    "pearl": "A wide pocket and a wide treated area give a low, spread-out bleb, which is the safe kind.",
+    "trap": "Gripping the conjunctiva with toothed forceps. Every hole is a future leak.",
+    "tools": "Blunt Westcott scissors, non-toothed forceps"
+   },
+   {
+    "t": "Mitomycin C",
+    "say": "Lay sponges soaked in mitomycin C far back and over a wide area. Dose and time follow the scarring risk and your unit’s protocol. Remove every sponge and wash well.",
+    "pearl": "Count the sponges in and count them out.",
+    "trap": "Mitomycin on the cut conjunctival edge. The wound will not heal and will leak.",
+    "tools": "Polyvinyl alcohol sponges, mitomycin C, balanced salt solution"
+   },
+   {
+    "t": "Make the scleral flap",
+    "say": "Light cautery first. Outline a flap about 4 mm wide and 3 mm long, at half the scleral thickness. Lift it forwards with a crescent blade until you see the clear, blue-grey cornea.",
+    "pearl": "You are at the right depth when the blade is just visible through the flap.",
+    "trap": "A flap that is too thin or has a buttonhole. You cannot control flow with it.",
+    "tools": "Wet-field cautery, No. 15 or diamond blade, crescent blade"
+   },
+   {
+    "t": "Paracentesis",
+    "say": "Make a small side opening in clear cornea before you enter the eye under the flap.",
+    "pearl": "You will need it to refill the chamber and to test the flow. Making it now, in a firm eye, is easy.",
+    "trap": "",
+    "tools": "Side-port blade"
+   },
+   {
+    "t": "Sclerostomy",
+    "say": "Enter the chamber at the front of the bed, then remove a small block of tissue with a punch. The opening lies just in front of the scleral spur.",
+    "pearl": "Keep the opening well covered by the flap on all sides. The flap, not the hole, controls the flow.",
+    "trap": "Cutting too far back, over the ciliary body. It bleeds.",
+    "tools": "Keratome or blade, Kelly Descemet punch"
+   },
+   {
+    "t": "Peripheral iridectomy",
+    "say": "Draw a small knuckle of peripheral iris into the opening and cut it, with the scissors parallel to the limbus.",
+    "pearl": "It keeps the iris from being sucked into the opening and blocking it.",
+    "trap": "Pulling on the iris root: it tears and bleeds.",
+    "tools": "Fine toothed forceps, Vannas or DeWecker scissors"
+   },
+   {
+    "t": "Suture the flap",
+    "say": "Lay the flap back and close it with 10-0 nylon. Releasable or adjustable sutures let you loosen it in clinic.",
+    "pearl": "If in doubt, tie tighter. A suture is easy to release later; a flat chamber is hard to live with.",
+    "trap": "",
+    "tools": "10-0 nylon, needle holder, tying forceps"
+   },
+   {
+    "t": "Test the flow",
+    "say": "Fill the chamber through the side opening. Fluid should ooze slowly from the edges of the flap while the chamber stays deep.",
+    "pearl": "Adjust now. Add a suture for a gush; loosen one if nothing comes.",
+    "trap": "",
+    "tools": "Balanced salt solution on a blunt cannula, dry sponge"
+   },
+   {
+    "t": "Close the conjunctiva",
+    "say": "Bring the conjunctiva back to the limbus and fix it firmly at both corners and between them. Check for a leak with fluorescein.",
+    "pearl": "Pull it slightly over the cornea so that it stays put as it shrinks.",
+    "trap": "Leaving with a leak, however small.",
+    "tools": "10-0 nylon or 8-0 to 10-0 polyglactin on a round-bodied needle"
+   },
+   {
+    "t": "The bleb",
+    "say": "Aqueous leaves through the opening, passes under the flap and spreads beneath the conjunctiva, where it is absorbed. The pressure falls.",
+    "pearl": "The operation is half the work. Early visits, suture release and steroid drops decide the result.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The drain in the angle is blocked. Aqueous cannot leave and the pressure is high.",
+  "after": "Aqueous leaves by the new guarded opening and lifts the conjunctiva into a bleb."
+ },
+ "ahmed": {
+  "name": "Ahmed valve",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Choose the quadrant",
+    "say": "The upper outer quadrant is the usual site. The plate sits between the superior and lateral recti, with its front edge 8 to 10 mm behind the limbus.",
+    "pearl": "Upper inner is the wrong place in most eyes: a large plate there can reach the optic nerve and disturb the superior oblique.",
+    "trap": "",
+    "tools": "Caliper, marker"
+   },
+   {
+    "t": "Open the pocket and find the muscles",
+    "say": "Open the conjunctiva at the limbus and dissect back between the two recti. Hook both muscles so that you know where they are.",
+    "pearl": "Spread Tenon’s layer bluntly until the plate can drop in without a push.",
+    "trap": "",
+    "tools": "Westcott scissors, muscle hooks"
+   },
+   {
+    "t": "Prime the valve",
+    "say": "Push balanced salt solution through the tube with a fine cannula until fluid jets out from the valve onto the plate.",
+    "pearl": "The two valve leaflets are stuck together from the factory. Priming separates them.",
+    "trap": "Forgetting this step. An unprimed valve does not open.",
+    "tools": "27G or 30G cannula, balanced salt solution"
+   },
+   {
+    "t": "Slide the plate back",
+    "say": "Hold the plate at its front edge and slide it into the pocket between the muscles.",
+    "pearl": "If the plate springs forwards, the pocket is too small. Dissect more; do not rely on the sutures.",
+    "trap": "Holding the valve housing with forceps. It can be crushed.",
+    "tools": "Smooth forceps"
+   },
+   {
+    "t": "Fix the plate",
+    "say": "Suture the plate to sclera through its two front holes with a non-absorbable suture. Measure again: 8 to 10 mm from the limbus.",
+    "pearl": "Bury the knots in the holes, so that they do not wear through the conjunctiva.",
+    "trap": "",
+    "tools": "8-0 or 9-0 nylon or polypropylene, spatulated needle"
+   },
+   {
+    "t": "Trim the tube",
+    "say": "Lay the tube over the cornea. Cut it bevel up, long enough to leave 2 to 3 mm inside the chamber.",
+    "pearl": "Cut a little long. You can shorten a tube, but you cannot lengthen it.",
+    "trap": "",
+    "tools": "Sharp Westcott scissors"
+   },
+   {
+    "t": "Into the chamber",
+    "say": "Enter with a 23G needle about 1.5 to 2 mm behind the limbus, parallel to the iris. Pass the tube along the track and tie it down to the sclera.",
+    "pearl": "A 23G track grips the tube, so aqueous does not leak around it.",
+    "trap": "Angling up: the tube touches the cornea and the endothelium fails over the years.",
+    "tools": "23G needle, tube inserter or smooth forceps"
+   },
+   {
+    "t": "Cover the tube",
+    "say": "Lay a patch of donor sclera, pericardium or cornea over the tube where it crosses the limbus, and fix it.",
+    "pearl": "A long scleral tunnel is an alternative when you have no patch.",
+    "trap": "Leaving the tube bare. It wears through the conjunctiva and lets infection in.",
+    "tools": "Patch graft, 10-0 nylon or fibrin glue"
+   },
+   {
+    "t": "Close the conjunctiva",
+    "say": "Bring the conjunctiva and Tenon’s layer forwards over the plate, tube and patch, and suture them at the limbus.",
+    "pearl": "Check the chamber depth, the tube position and the wound for a leak before you finish.",
+    "trap": "",
+    "tools": "8-0 polyglactin"
+   },
+   {
+    "t": "How it drains",
+    "say": "Aqueous runs down the tube, through the valve and spreads around the plate, where a capsule forms and controls the flow.",
+    "pearl": "Expect a high-pressure phase, somewhere between 1 and 6 months, as the capsule thickens. Aqueous suppressants usually carry the eye through.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The drainage angle no longer works and the pressure is high.",
+  "after": "Aqueous goes through the tube to the plate, well behind the limbus."
+ },
+ "levator": {
+  "name": "Ptosis: levator resection",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Measure and mark",
+    "say": "Best when levator function is fair or good. Exclude myasthenia, third nerve palsy and Horner syndrome first. Mark the skin crease to match the other eye.",
+    "pearl": "Mark while the patient is sitting up, before the injection distorts the lid.",
+    "trap": "Forgetting Bell’s phenomenon and dry eye. A weak eye cannot protect itself from a higher lid.",
+    "tools": "Marker, caliper"
+   },
+   {
+    "t": "Incise the crease",
+    "say": "With a corneal guard in place, cut along the crease through skin.",
+    "pearl": "Inject little. A large volume or adrenaline changes the lid height and misleads you later.",
+    "trap": "",
+    "tools": "No. 15 blade, corneal protector"
+   },
+   {
+    "t": "Open the orbicularis",
+    "say": "Divide the orbicularis in the line of the cut. The orbital septum shows as a pale sheet.",
+    "pearl": "Press on the globe through the lower lid. If fat bulges behind the sheet, the sheet is septum.",
+    "trap": "",
+    "tools": "Westcott scissors, bipolar cautery"
+   },
+   {
+    "t": "Open the septum",
+    "say": "Open the septum across its width. Preaponeurotic fat rolls forward. The levator aponeurosis is directly behind it.",
+    "pearl": "The yellow fat is your landmark. What lies just beneath it is levator.",
+    "trap": "Cutting the septum too low, where it has already joined the aponeurosis.",
+    "tools": "Westcott scissors, retractor"
+   },
+   {
+    "t": "Free the levator",
+    "say": "Detach the aponeurosis from the tarsus and lift it off Müller’s muscle, which is red and vascular.",
+    "pearl": "Cautery to the arcade on the upper tarsal border first keeps this step dry.",
+    "trap": "",
+    "tools": "Westcott scissors, fine forceps"
+   },
+   {
+    "t": "Advance and suture",
+    "say": "Draw the levator down over the tarsus. Place three partial-thickness sutures: the centre one first, then one on each side.",
+    "pearl": "The centre suture sets the height. The side sutures set the curve.",
+    "trap": "Full-thickness bites through the tarsus. Turn the lid over and check that no suture shows.",
+    "tools": "5-0 or 6-0 absorbable or polyester suture, needle holder"
+   },
+   {
+    "t": "Check height and curve",
+    "say": "In an adult under local anaesthesia, ask the patient to open the eyes, sitting up if possible, and adjust. In a child under general anaesthesia, the amount is worked out before surgery.",
+    "pearl": "Look at the peak. It should sit just to the nasal side of the pupil centre.",
+    "trap": "",
+    "tools": "Your eyes and the patient’s cooperation"
+   },
+   {
+    "t": "Trim the spare tissue",
+    "say": "When the height is right, cut away the excess aponeurosis beyond the sutures.",
+    "pearl": "Trim last. Tissue you have cut away cannot be let out again.",
+    "trap": "",
+    "tools": "Westcott scissors"
+   },
+   {
+    "t": "Close and form the crease",
+    "say": "Close the skin. Include a bite of the aponeurosis in a few sutures so that the crease folds in the right place.",
+    "pearl": "Put in a temporary lower lid traction suture if the eye does not close.",
+    "trap": "",
+    "tools": "6-0 or 7-0 suture"
+   },
+   {
+    "t": "Result",
+    "say": "The pupil is clear and the lids match. Some lag on downgaze and incomplete closure in sleep are expected early on: use lubricants.",
+    "pearl": "Review the cornea within the first week.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The lid covers part of the pupil. The brow is raised to help.",
+  "after": "The lid sits just below the upper limbus and the pupil is clear."
+ },
+ "sling": {
+  "name": "Ptosis: frontalis sling",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "When to choose a sling",
+    "say": "Severe ptosis with poor levator function, usually under about 4 mm. The sling joins the lid to the frontalis, so that the brow lifts the lid.",
+    "pearl": "In a child whose pupil is covered, do not wait: amblyopia is the danger.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Mark five points",
+    "say": "Fox pentagon: two points on the lid, 2 to 3 mm above the lashes; two just above the brow; one on the forehead between them.",
+    "pearl": "Set the two lid points level with the edges of the pupil’s surround, not at the corners. That gives a natural curve.",
+    "trap": "",
+    "tools": "Marker"
+   },
+   {
+    "t": "Five small cuts",
+    "say": "Make a small stab at each mark: down to tarsus on the lid, down to frontalis at the brow and forehead.",
+    "pearl": "Make a small pocket at the forehead cut. The knot will be buried there.",
+    "trap": "",
+    "tools": "No. 15 or No. 11 blade"
+   },
+   {
+    "t": "Across the lid",
+    "say": "With a guard over the globe, pass the sling needle from one lid cut to the other, on the front surface of the tarsus.",
+    "pearl": "Turn the lid over and check that nothing has come through the conjunctiva.",
+    "trap": "Working without the guard. The needle points at the eye.",
+    "tools": "Silicone rod or fascia lata, Wright or swaged sling needle, lid guard"
+   },
+   {
+    "t": "Up to the brow",
+    "say": "Pass each end upwards behind the orbital septum and out through the brow cut on the same side.",
+    "pearl": "Hug the back of the orbital rim, then come forward. The lid then lifts back against the eye and does not tent away from it.",
+    "trap": "",
+    "tools": "Sling needle, lid guard"
+   },
+   {
+    "t": "To the forehead",
+    "say": "Bring both ends out through the forehead cut to complete the pentagon.",
+    "pearl": "Autologous fascia lata lasts longest and suits children old enough to give it. Silicone is easy to adjust and to remove.",
+    "trap": "",
+    "tools": "Sling needle"
+   },
+   {
+    "t": "Tighten",
+    "say": "Pull the two ends until the lid margin is at or just above the wanted height, then lock them with a sleeve or a tie.",
+    "pearl": "In a child under general anaesthesia, set it near the upper limbus. It settles a little.",
+    "trap": "Over-tightening when Bell’s phenomenon is poor. The cornea pays for it.",
+    "tools": "Silicone sleeve or 5-0 non-absorbable tie"
+   },
+   {
+    "t": "Bury and close",
+    "say": "Trim the ends, bury the sleeve under frontalis and close the forehead and brow cuts. The lid cuts are often left alone or closed with one stitch.",
+    "pearl": "Put in antibiotic ointment and a lower lid traction suture for the first night.",
+    "trap": "",
+    "tools": "6-0 suture"
+   },
+   {
+    "t": "How it works",
+    "say": "Raising the brow now opens the eye. The lids do not close fully in sleep, so lubricants at night are essential.",
+    "pearl": "Warn the family about the lag on downgaze before surgery, not after.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The lid covers the pupil and the levator is too weak to lift it.",
+  "after": "The frontalis lifts the lid through the sling. Watch the brow and the lid move together."
+ },
+ "entropion": {
+  "name": "Entropion repair",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Why the lid turns in",
+    "say": "Age-related entropion: the lower lid retractors have come loose, the lid is slack, and the orbicularis rides up and tips the margin inwards. The lashes rub the cornea.",
+    "pearl": "If it is not visible at once, ask for a hard squeeze. The lid rolls in.",
+    "trap": "Missing scarring of the conjunctiva. A scarred lid needs a different operation.",
+    "tools": ""
+   },
+   {
+    "t": "Cut below the lashes",
+    "say": "Hold the lid with a traction suture. Cut 2 to 3 mm below the lashes, along the width of the lid.",
+    "pearl": "Stop short of the punctum, on its outer side.",
+    "trap": "",
+    "tools": "No. 15 blade, 4-0 silk traction suture"
+   },
+   {
+    "t": "Reach the tarsus",
+    "say": "Go through the orbicularis to the lower border of the tarsus, then open the septum just below it.",
+    "pearl": "The fat pads come forward when the septum opens. The retractors lie behind them.",
+    "trap": "",
+    "tools": "Westcott scissors, bipolar cautery"
+   },
+   {
+    "t": "Find the retractors",
+    "say": "Push the fat aside. The loose upper edge of the retractors is a white sheet lying below the tarsus.",
+    "pearl": "Hold the sheet and ask the patient to look down. If it tugs, you have the right layer.",
+    "trap": "Picking up the septum by mistake. Pulling that down gives lid retraction.",
+    "tools": "Fine forceps, cotton bud"
+   },
+   {
+    "t": "Put the retractors back",
+    "say": "Bring the sheet up to the lower border of the tarsus and fix it with three interrupted sutures.",
+    "pearl": "Aim for a margin that sits upright against the eye.",
+    "trap": "Advancing too much: the lid turns out or is dragged down.",
+    "tools": "5-0 or 6-0 absorbable suture"
+   },
+   {
+    "t": "Tighten the lid",
+    "say": "If the lid is slack, shorten it at the outer corner with a lateral tarsal strip fixed to the periosteum inside the orbital rim.",
+    "pearl": "Retractor repair together with tightening recurs less often than either alone.",
+    "trap": "",
+    "tools": "Scissors, 4-0 or 5-0 suture on a half-circle needle"
+   },
+   {
+    "t": "Close",
+    "say": "Close the skin with fine sutures. A small strip of extra skin and muscle can be trimmed if it bunches, but never more than spare.",
+    "pearl": "Skin sutures can take a bite of the retractors, to keep the muscle from riding up again.",
+    "trap": "",
+    "tools": "6-0 or 7-0 suture"
+   },
+   {
+    "t": "Result",
+    "say": "The margin sits against the eye with the lashes pointing outwards. The cornea can heal.",
+    "pearl": "Check on squeezing. If it still rolls in, there is laxity you have not treated.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The margin rolls in and the lashes scratch the cornea.",
+  "after": "The margin is upright and the lashes are clear of the eye."
+ },
+ "ectropion": {
+  "name": "Ectropion: lateral tarsal strip",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Why the lid turns out",
+    "say": "Age-related ectropion: the lid is too long and slack, so it falls away from the eye. The conjunctiva is exposed and tears spill over.",
+    "pearl": "Pull the lid forwards. More than about 6 mm from the eye means it is slack and needs tightening.",
+    "trap": "Tightening alone when the skin is short. Scarred lids need skin as well.",
+    "tools": ""
+   },
+   {
+    "t": "Lateral canthotomy",
+    "say": "Cut horizontally from the outer corner to the orbital rim, about 1 cm.",
+    "pearl": "Crush the line with a haemostat first. There is less bleeding.",
+    "trap": "",
+    "tools": "Straight scissors, bipolar cautery"
+   },
+   {
+    "t": "Free the lower lid",
+    "say": "Lift the lid and cut the lower limb of the lateral canthal tendon. The lid swings free.",
+    "pearl": "Strum the tendon with the closed scissors to find it. You feel the last band give.",
+    "trap": "Cutting upwards into the upper limb of the tendon.",
+    "tools": "Westcott or Stevens scissors, toothed forceps"
+   },
+   {
+    "t": "Make the strip",
+    "say": "Split the outer part of the lid along the grey line. Separate skin and muscle in front from tarsus behind.",
+    "pearl": "Only split as much as you plan to shorten.",
+    "trap": "",
+    "tools": "Westcott scissors or No. 11 blade"
+   },
+   {
+    "t": "Clean the strip",
+    "say": "Trim off the lashes and margin skin, and scrape the conjunctiva from the back of the strip.",
+    "pearl": "Skin buried in the wound forms cysts. Clean it thoroughly.",
+    "trap": "",
+    "tools": "No. 15 blade, scissors"
+   },
+   {
+    "t": "Shorten to fit",
+    "say": "Lay the strip across the rim and cut off the excess. Leave enough to reach just inside the rim without strain.",
+    "pearl": "Slightly firm is right: the lid relaxes a little in the first weeks.",
+    "trap": "",
+    "tools": "Scissors"
+   },
+   {
+    "t": "Fix to the orbital rim",
+    "say": "Suture the strip to the periosteum on the inner side of the lateral orbital rim, a little above the outer corner.",
+    "pearl": "Inner side, not front. The lid must curve back with the eye, or a gap is left at the corner.",
+    "trap": "Fixing it too low or too far forward.",
+    "tools": "4-0 or 5-0 non-absorbable or polyglactin suture, half-circle needle"
+   },
+   {
+    "t": "Close the corner",
+    "say": "Line up the grey line of both lids at the corner. Trim spare skin and close muscle and skin.",
+    "pearl": "A sharp, well-lined corner is what the patient sees in the mirror.",
+    "trap": "",
+    "tools": "6-0 suture"
+   },
+   {
+    "t": "Result",
+    "say": "The lid sits against the eye, the punctum touches the tear lake and the exposed lining settles.",
+    "pearl": "If the inner part still turns out, add a medial spindle procedure.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The lid hangs away from the eye. The lining is red and tears spill over.",
+  "after": "The shortened lid is back against the eye."
+ },
+ "recession": {
+  "name": "Medial rectus recession",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Plan and test",
+    "say": "For a right eye that turns in. The amount comes from a table, using the largest repeatable deviation. Under anaesthesia, hold the eye at the limbus and move it: is it free or tight?",
+    "pearl": "Write the eye, the muscle and the millimetres on the board, and read them aloud before you cut.",
+    "trap": "Operating on the wrong muscle or the wrong eye. It happens in squint surgery.",
+    "tools": "Toothed forceps at the limbus"
+   },
+   {
+    "t": "Open the conjunctiva",
+    "say": "Limbal approach: cut along the limbus on the nasal side, with a short relaxing cut at each end. Dissect back through Tenon’s layer to bare sclera.",
+    "pearl": "A fornix cut hides the scar and heals faster. The limbal cut shows you more: learn with it.",
+    "trap": "",
+    "tools": "Westcott scissors, fine forceps"
+   },
+   {
+    "t": "Hook the muscle",
+    "say": "Pass a small hook under the insertion with its tip on the sclera, then change to a large hook.",
+    "pearl": "Sweep from a clear quadrant beside the muscle. Pass again if the hook does not come out clean at the far edge.",
+    "trap": "Splitting the muscle. Leaving some fibres behind gives an undercorrection.",
+    "tools": "Stevens hook, then Jameson or Green hook"
+   },
+   {
+    "t": "Clear the muscle",
+    "say": "Strip Tenon’s layer and the check ligaments off the front and edges, just enough to see both borders.",
+    "pearl": "You need to see clean borders for 5 to 7 mm, no more.",
+    "trap": "",
+    "tools": "Cotton bud or sponge, blunt scissors"
+   },
+   {
+    "t": "Secure it with sutures",
+    "say": "Weave a double-armed 6-0 absorbable suture through the muscle, about 1 mm behind the insertion. Lock it at both edges.",
+    "pearl": "Take full-thickness locking bites at the edges. They hold the muscle if the middle frays.",
+    "trap": "Cutting before both edges are locked. A lost medial rectus slips back into the orbit.",
+    "tools": "6-0 polyglactin, double-armed, spatulated needles"
+   },
+   {
+    "t": "Detach the muscle",
+    "say": "Cut the tendon flush with the sclera, in small snips, with the sutures held out of the way.",
+    "pearl": "Leave a low, clean stump. It is your landmark for measuring.",
+    "trap": "Lifting the hook hard while you cut. It tents the sclera into the scissors.",
+    "tools": "Westcott scissors"
+   },
+   {
+    "t": "Measure",
+    "say": "Set the caliper to the planned amount and mark two points behind the original insertion, in line with its two ends.",
+    "pearl": "Measure from the reference your table uses: insertion or limbus. They are not the same.",
+    "trap": "",
+    "tools": "Castroviejo caliper, marker"
+   },
+   {
+    "t": "Scleral bites",
+    "say": "Pass each needle through the outer half of the sclera at the marks, towards the centre. The two tips come out close together.",
+    "pearl": "You should see the needle through the sclera all the way. If it disappears, it is too deep.",
+    "trap": "Perforating the eye. Sclera is thinnest, about 0.3 mm, just behind the insertions.",
+    "tools": "Needle holder, spatulated needles"
+   },
+   {
+    "t": "Tie",
+    "say": "Pull the muscle up to its new line without a gap or sag in the middle, and tie. It is now weaker because its insertion is further back.",
+    "pearl": "Measure once more after the knot.",
+    "trap": "",
+    "tools": "Tying forceps"
+   },
+   {
+    "t": "Close",
+    "say": "Bring the conjunctiva back to the limbus and suture the corners. The eye now looks straight.",
+    "pearl": "Leave no Tenon’s layer showing in the wound. It heals as a pink lump.",
+    "trap": "",
+    "tools": "8-0 absorbable suture"
+   }
+  ],
+  "before": "The right eye turns in.",
+  "after": "With the medial rectus set back, the eyes are straight."
+ },
+ "resection": {
+  "name": "Lateral rectus resection",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Plan and test",
+    "say": "A resection shortens and strengthens a muscle. Here the left lateral rectus is shortened to pull an inturned eye outwards, often together with a medial rectus recession in the same eye.",
+    "pearl": "Move the eye with forceps first. A tight medial rectus must be recessed; resecting the other side alone will not work.",
+    "trap": "",
+    "tools": "Toothed forceps at the limbus"
+   },
+   {
+    "t": "Open the conjunctiva",
+    "say": "Cut along the limbus on the outer side with a relaxing cut at each end, and dissect back to sclera.",
+    "pearl": "The lateral rectus inserts about 7 mm from the limbus, a little further back than the medial.",
+    "trap": "",
+    "tools": "Westcott scissors, fine forceps"
+   },
+   {
+    "t": "Hook and clear",
+    "say": "Hook the whole insertion. Clear the muscle further back than for a recession, because you need more of it exposed.",
+    "pearl": "Look under the lateral rectus for the inferior oblique, and free it from the hook if it has been picked up.",
+    "trap": "Catching the inferior oblique in your sutures.",
+    "tools": "Muscle hooks, cotton bud"
+   },
+   {
+    "t": "Measure back",
+    "say": "Set the caliper to the planned amount and mark the muscle that far behind the insertion.",
+    "pearl": "Measure with the muscle flat and not stretched. Stretching it makes you remove too little.",
+    "trap": "",
+    "tools": "Caliper, second hook"
+   },
+   {
+    "t": "Suture at the mark",
+    "say": "Pass a double-armed suture through the muscle at the mark, and lock it at both edges.",
+    "pearl": "Some surgeons put a muscle clamp just in front of the suture for security.",
+    "trap": "",
+    "tools": "6-0 polyglactin, double-armed"
+   },
+   {
+    "t": "Remove the front piece",
+    "say": "Cut across the muscle just in front of the sutures, then cut the tendon off the sclera. The front piece comes away.",
+    "pearl": "Check for bleeding from the cut end before you let it move.",
+    "trap": "Cutting the suture along with the muscle.",
+    "tools": "Westcott scissors, cautery"
+   },
+   {
+    "t": "Scleral bites at the insertion",
+    "say": "Pass the needles through the outer half of the sclera at the original insertion, one at each end.",
+    "pearl": "Use the firm stump: a bite through it holds better than bare sclera.",
+    "trap": "A deep bite. Watch the needle through the sclera all the way.",
+    "tools": "Needle holder"
+   },
+   {
+    "t": "Pull up and tie",
+    "say": "Draw the shortened muscle forwards to the insertion and tie. The muscle is now tighter and pulls the eye outwards.",
+    "pearl": "Have the assistant turn the eye towards the muscle while you tie. It takes the strain off the suture.",
+    "trap": "",
+    "tools": "Tying forceps"
+   },
+   {
+    "t": "Close",
+    "say": "Close the conjunctiva at the limbus. The eye is straight.",
+    "pearl": "Expect more redness and swelling than after a recession; tell the family beforehand.",
+    "trap": "",
+    "tools": "8-0 absorbable suture"
+   }
+  ],
+  "before": "The left eye turns in.",
+  "after": "With the lateral rectus shortened, the eyes are straight."
+ },
+ "phaco": {
+  "name": "Phaco, start to finish",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Prepare",
+    "say": "Check the patient, the eye and the lens power aloud. Put 5% povidone-iodine on the eye for 3 minutes, drape the lashes away and place the speculum.",
+    "pearl": "Set the head flat and centre the eye before you scrub. Good position makes every later step easier.",
+    "trap": "Starting with a small pupil and no plan. Have intracameral phenylephrine, hooks or a ring ready.",
+    "tools": "Povidone-iodine 5%, drape, speculum"
+   },
+   {
+    "t": "Side port",
+    "say": "Make a 1 mm side port, parallel to the iris, 60 to 90 degrees away from where the main wound will be.",
+    "pearl": "Place it where your second hand rests comfortably, not by the clock hour in the book.",
+    "trap": "",
+    "tools": "15 degree or MVR blade"
+   },
+   {
+    "t": "Fill with viscoelastic",
+    "say": "Fill the chamber from the far side towards you, so that aqueous comes out as the viscoelastic goes in. If there is no red glow, stain the capsule with trypan blue first.",
+    "pearl": "A flat lens surface makes the capsule tear easy to control. Keep the chamber deep.",
+    "trap": "",
+    "tools": "Viscoelastic, cannula"
+   },
+   {
+    "t": "Main wound",
+    "say": "Make a 2.2 to 2.8 mm wound in clear cornea at the limbus. Go in, forwards through the cornea, then dip into the chamber.",
+    "pearl": "Aim for a tunnel nearly as long as it is wide. It seals without a stitch.",
+    "trap": "A short tunnel leaks and lets the iris out. A long one wrinkles the cornea and hides your view.",
+    "tools": "Keratome, fixation forceps"
+   },
+   {
+    "t": "Tear the capsule",
+    "say": "Nick the front capsule near the centre, lift a flap, fold it over and lead it round in a circle of 5 to 5.5 mm.",
+    "pearl": "Let go and take hold again near the tearing edge every quarter turn. Keep the flap folded flat.",
+    "trap": "If the tear runs outwards, stop. Add viscoelastic, fold the flap back and pull towards the centre.",
+    "tools": "Cystitome, capsule forceps"
+   },
+   {
+    "t": "Hydrodissection",
+    "say": "Lift the capsule edge with the cannula and inject a gentle stream. A wave of fluid passes behind the lens. Then turn the nucleus: it must move freely.",
+    "pearl": "Press the middle of the lens after the wave, to let trapped fluid out.",
+    "trap": "Injecting hard in a posterior polar cataract, or with a tear in the front capsule. The back capsule can burst.",
+    "tools": "Flat or angled hydrodissection cannula"
+   },
+   {
+    "t": "Sculpt a groove",
+    "say": "Divide and conquer: shave a groove one and a half tips wide. Turn the nucleus by 90 degrees and cut the second groove across it.",
+    "pearl": "Go deep enough: the groove turns redder as you near the back. About 80 to 90 per cent of the depth cracks cleanly.",
+    "trap": "Pushing the nucleus with a blocked tip. It should shave, not shove: that force pulls on the zonules.",
+    "tools": "Phaco tip, second instrument"
+   },
+   {
+    "t": "Crack",
+    "say": "Put both instruments deep in the groove and pull apart. The crack must run through the back plate. Repeat for the other groove.",
+    "pearl": "If it does not crack, you are too shallow in the groove or the groove is too shallow.",
+    "trap": "",
+    "tools": "Phaco tip and chopper, no ultrasound"
+   },
+   {
+    "t": "Remove the quarters",
+    "say": "Hold each quarter with vacuum, bring it to the centre at the level of the iris, and emulsify it there.",
+    "pearl": "Keep the second instrument behind the last piece. It guards the back capsule.",
+    "trap": "Surge: when a piece clears, the chamber can collapse on to the tip. Lower the vacuum for the last quarter.",
+    "tools": "Phaco tip, chopper"
+   },
+   {
+    "t": "Clean the cortex",
+    "say": "Catch the soft cortex at the edge under the iris with vacuum, and strip it towards the centre. Go all the way round.",
+    "pearl": "Do the part under the wound first, while the bag is still held open by the rest.",
+    "trap": "A star of folds round the tip means you have caught the capsule. Stop the vacuum and release at once.",
+    "tools": "Irrigation and aspiration tip, port facing up"
+   },
+   {
+    "t": "Put the lens in the bag",
+    "say": "Fill the bag with viscoelastic. Inject the folded lens so the front loop goes under the capsule edge, then turn the back loop in. It opens slowly.",
+    "pearl": "The capsule edge should cover the edge of the lens all the way round, by about half a millimetre.",
+    "trap": "",
+    "tools": "Lens injector, dialling hook"
+   },
+   {
+    "t": "Wash out the viscoelastic",
+    "say": "Remove it from the chamber and from behind the lens. Tap the lens gently to rock it.",
+    "pearl": "What you leave behind raises the pressure tonight.",
+    "trap": "",
+    "tools": "Irrigation and aspiration tip"
+   },
+   {
+    "t": "Seal and check",
+    "say": "Swell the wound edges with salt solution, give the antibiotic into the chamber, and dry the wound to check that it does not leak.",
+    "pearl": "Press beside the wound with a sponge. If it leaks, put in one 10-0 stitch without hesitation.",
+    "trap": "Leaving a soft eye. It sucks surface fluid in, with the germs.",
+    "tools": "Balanced salt solution, intracameral antibiotic, sponge"
+   }
+  ],
+  "before": "The cloudy lens blocks and scatters light.",
+  "after": "A clear artificial lens focuses light on the retina."
+ },
+ "msics": {
+  "name": "Manual small-incision surgery (MSICS)",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Open the conjunctiva",
+    "say": "After the block, cleaning and draping, cut the conjunctiva at the limbus for about 7 to 8 mm and push it back to bare sclera.",
+    "pearl": "Put the tunnel on the steep side of the cornea when you can. It flattens that side.",
+    "trap": "",
+    "tools": "Speculum, Westcott scissors, forceps"
+   },
+   {
+    "t": "Groove",
+    "say": "Touch the vessels lightly with cautery. Cut a frown-shaped groove 6 to 7 mm long, 1.5 to 2 mm behind the limbus, half the depth of the sclera.",
+    "pearl": "The frown shape is what keeps the wound from gaping and turning the astigmatism.",
+    "trap": "Heavy cautery. It shrinks the sclera and pulls the wound open.",
+    "tools": "Wet-field cautery, blade, caliper"
+   },
+   {
+    "t": "Tunnel",
+    "say": "With the crescent, dissect one flat layer forwards, 1 to 1.5 mm into clear cornea. Widen it towards the inside like a funnel.",
+    "pearl": "You should just see the blade through the tissue. Too clear is too shallow. Not visible is too deep.",
+    "trap": "Lifting or dropping the heel of the blade: a buttonhole above, or early entry below.",
+    "tools": "Crescent blade"
+   },
+   {
+    "t": "Side port, dye, viscoelastic",
+    "say": "Make a side port. Stain the capsule with trypan blue, wash it out and fill the chamber with viscoelastic.",
+    "pearl": "In a white or brown cataract, always stain. You cannot tear what you cannot see.",
+    "trap": "",
+    "tools": "Side-port blade, trypan blue, viscoelastic"
+   },
+   {
+    "t": "Open the inside",
+    "say": "Pass the keratome to the end of the tunnel, tip it down to enter, then widen to both sides. The inner opening is larger than the outer.",
+    "pearl": "Cut while moving in, not while pulling out. This keeps the inner lip clean.",
+    "trap": "A small inner opening. The nucleus will then scrape the cornea or stick.",
+    "tools": "Keratome"
+   },
+   {
+    "t": "Open the capsule",
+    "say": "Tear a large round opening, 6 to 7 mm. If a tear is not possible, a can-opener opening also works.",
+    "pearl": "Match the opening to the nucleus. If in doubt, make two small relaxing cuts in the edge.",
+    "trap": "",
+    "tools": "Cystitome, capsule forceps"
+   },
+   {
+    "t": "Bring the nucleus forwards",
+    "say": "Inject fluid under the capsule edge until one edge of the nucleus tips up. Then roll it out into the front chamber with a hook.",
+    "pearl": "Put viscoelastic in front of the nucleus, to protect the cornea, and behind it, to push the bag back.",
+    "trap": "Forcing a big nucleus through a small capsule opening. The zonules give way.",
+    "tools": "Hydrodissection cannula, Sinskey hook"
+   },
+   {
+    "t": "Deliver the nucleus",
+    "say": "Slide the vectis under the nucleus. Press down on the back lip of the wound and draw it out slowly while fluid flows.",
+    "pearl": "Let the fluid and the open wound do the work. Pull only when the nucleus sits in the tunnel.",
+    "trap": "Lifting towards the cornea. You lose endothelial cells with every scrape.",
+    "tools": "Irrigating vectis; fish-hook or viscoexpression are alternatives"
+   },
+   {
+    "t": "Clean the cortex",
+    "say": "Wash out loose pieces, then strip the cortex from the edge towards the centre with a two-way cannula.",
+    "pearl": "Use the side port for the cortex right under the tunnel.",
+    "trap": "",
+    "tools": "Simcoe cannula"
+   },
+   {
+    "t": "Insert the lens",
+    "say": "Slide a rigid 6 mm lens through the tunnel, first loop into the bag, then turn the second loop in.",
+    "pearl": "Lift the outer lip with forceps while the lens passes, so it does not carry the wound edge in.",
+    "trap": "",
+    "tools": "Lens forceps, Sinskey hook"
+   },
+   {
+    "t": "Wash out, check, close",
+    "say": "Remove the viscoelastic, give the intracameral antibiotic and firm up the eye. The tunnel closes itself. Lay the conjunctiva back over it.",
+    "pearl": "Press on the back lip. If fluid comes out, put in one 10-0 stitch.",
+    "trap": "Leaving a leaking premature entry unstitched. The iris will find it tonight.",
+    "tools": "Simcoe cannula, sponge, forceps"
+   }
+  ],
+  "before": "The hard, cloudy lens blocks light.",
+  "after": "A clear artificial lens focuses light on the retina."
+ },
+ "pterygium": {
+  "name": "Pterygium with autograft",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Assess",
+    "say": "Measure how far it reaches on to the cornea. Look at the redness and thickness, eye movements and astigmatism.",
+    "pearl": "A fleshy pterygium that hides the vessels under it comes back more often. Plan the graft with this in mind.",
+    "trap": "A gelatinous, one-sided or fast-growing mass may be a surface tumour. Send it for histology.",
+    "tools": "Speculum, caliper"
+   },
+   {
+    "t": "Inject under it",
+    "say": "Inject lidocaine with adrenaline under the body. It numbs, reduces bleeding and lifts the growth off the sclera.",
+    "pearl": "A small balloon is enough. Too much fluid hides the edges.",
+    "trap": "",
+    "tools": "Fine needle, 1 to 2 ml"
+   },
+   {
+    "t": "Lift the head off the cornea",
+    "say": "Start just ahead of the head and find the smooth layer. Peel and wipe it back to the limbus.",
+    "pearl": "Pull more than you cut. In the right layer it comes off in one sheet.",
+    "trap": "Digging into the cornea. It leaves a dent and a scar.",
+    "tools": "Crescent or number 15 blade, toothed forceps"
+   },
+   {
+    "t": "Remove body and Tenon’s layer",
+    "say": "Cut away the body, and take the thick Tenon’s tissue from under the edges of the conjunctiva as well, back to clean sclera.",
+    "pearl": "Take a little conjunctiva and much Tenon’s. The scar tissue below is what grows back.",
+    "trap": "The medial rectus is about 5.5 mm behind the limbus. Find it before you cut towards the nose.",
+    "tools": "Westcott scissors, forceps"
+   },
+   {
+    "t": "Smooth the bed",
+    "say": "Scrape or polish the corneal bed smooth. Touch only the bleeding points with cautery.",
+    "pearl": "A smooth bed heals fast and causes less astigmatism.",
+    "trap": "Heavy cautery. Burnt sclera can melt and the graft will not take.",
+    "tools": "Blade or diamond burr, wet-field cautery"
+   },
+   {
+    "t": "Measure and mark the graft",
+    "say": "Measure the bare area. Mark a graft of the same size, up to 1 mm larger, on the conjunctiva above the cornea. Put ink dots on the limbal edge.",
+    "pearl": "The ink tells you two things later: which edge is limbus, and which side faces up.",
+    "trap": "If the eye may need a glaucoma operation, take the graft from below instead.",
+    "tools": "Caliper, marker pen"
+   },
+   {
+    "t": "Take a thin graft",
+    "say": "Balloon the conjunctiva, then dissect it off Tenon’s layer, thin enough to see the scissors through it. Work towards the limbus.",
+    "pearl": "Spend your time here. A thin graft without Tenon’s sticks flat and does not shrink.",
+    "trap": "A buttonhole. Keep the scissor tips flat and in view.",
+    "tools": "Blunt Westcott scissors, fine forceps"
+   },
+   {
+    "t": "Move it into place",
+    "say": "Slide the graft across the wet cornea without lifting it. Turn it so that limbus lies on limbus, and ink side up.",
+    "pearl": "Never pick it up to look at both sides. That is how it ends upside down.",
+    "trap": "",
+    "tools": "Two smooth forceps, wet cornea"
+   },
+   {
+    "t": "Fix it",
+    "say": "Put a small drop of fibrin glue under the graft and smooth it flat within seconds. Tuck its edges against the conjunctiva. Fine sutures also work.",
+    "pearl": "Dry the bed first. One drop is plenty: a thick layer of glue lets the graft slide.",
+    "trap": "",
+    "tools": "Fibrin glue, or 8-0 and 10-0 sutures"
+   },
+   {
+    "t": "Check and cover",
+    "say": "Move the eye and press the edges: the graft should stay. Put on a bandage contact lens or a patch, and a steroid and antibiotic ointment.",
+    "pearl": "Taper the steroid drops slowly over 6 to 8 weeks. Early redness treated in time prevents a recurrence.",
+    "trap": "",
+    "tools": "Bandage lens or patch"
+   }
+  ],
+  "before": "The growth pulls on the cornea and heads for the pupil.",
+  "after": "The cornea is clear and the graft blends in."
+ },
+ "pk": {
+  "name": "Penetrating keratoplasty",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Centre and mark",
+    "say": "Find and mark the centre of the cornea. Choose the trephine, often 7.5 mm, and press on an inked radial marker to guide the sutures.",
+    "pearl": "A graft that is off centre gives astigmatism you cannot suture away.",
+    "trap": "A soft, aphakic or child’s eye may collapse when opened. Sew on a scleral support ring first.",
+    "tools": "Caliper, radial marker"
+   },
+   {
+    "t": "Cut the donor first",
+    "say": "Punch the donor cornea from its inner side, 0.25 mm larger than the host opening. Keep it in storage fluid, cells up.",
+    "pearl": "Cut the donor before you open the eye. If something goes wrong with the donor, the patient still has a cornea.",
+    "trap": "Touching the inner surface. Those cells do not grow back.",
+    "tools": "Donor punch, storage medium"
+   },
+   {
+    "t": "Trephine the host",
+    "say": "Seat the trephine upright and level. Turn it to about 80 to 90 per cent of the depth, not all the way through.",
+    "pearl": "Check the depth in all four quarters before you go further.",
+    "trap": "Tilt. It gives an oval opening and one shallow side.",
+    "tools": "Vacuum or hand trephine"
+   },
+   {
+    "t": "Enter the eye",
+    "say": "Enter slowly at one point in the groove with a sharp blade. Fill the chamber with viscoelastic at once.",
+    "pearl": "A slow release of pressure protects against the most feared problem: bleeding from the choroid.",
+    "trap": "",
+    "tools": "Sharp blade, viscoelastic"
+   },
+   {
+    "t": "Cut with scissors",
+    "say": "Follow the groove with curved corneal scissors, first one way round, then the other. Keep the blades upright.",
+    "pearl": "Lift the edge slightly and look for the iris before each closing of the blades.",
+    "trap": "Cutting the iris or the lens. More viscoelastic is cheap.",
+    "tools": "Right and left corneal scissors"
+   },
+   {
+    "t": "Remove the button",
+    "say": "Lift the diseased button off. The eye is now open. Work fast and calmly.",
+    "pearl": "Have the donor and the first suture ready before this step.",
+    "trap": "If the chamber shallows and the red glow turns dark, a choroidal bleed has started. Close the eye at once, with a finger if need be.",
+    "tools": "Toothed forceps"
+   },
+   {
+    "t": "Place the donor",
+    "say": "Bring the donor on a spatula and lower it, cells down, on to a cushion of viscoelastic.",
+    "pearl": "Hold it only by its edge.",
+    "trap": "",
+    "tools": "Donor spatula, viscoelastic"
+   },
+   {
+    "t": "First suture, 12 o’clock",
+    "say": "Pass a 10-0 nylon suture through 90 per cent of the depth, from donor to host, and tie it so the edges just meet.",
+    "pearl": "Hold the donor with fine double-tipped forceps, and pass the needle between the tips.",
+    "trap": "",
+    "tools": "10-0 nylon, Polack or Colibri forceps"
+   },
+   {
+    "t": "Then 6, 3 and 9",
+    "say": "Place the 6 o’clock suture exactly opposite. It decides how the tissue is shared. Then 3 and 9 o’clock.",
+    "pearl": "Four good cardinal sutures show a square, equal on all sides, in the wet surface of the graft.",
+    "trap": "If the 6 o’clock suture is off, take it out now. Later sutures will not correct it.",
+    "tools": "10-0 nylon"
+   },
+   {
+    "t": "Fill the gaps",
+    "say": "Place the rest between them, each opposite the last, to 16 sutures spaced 22.5 degrees apart.",
+    "pearl": "Same length, same depth, same tension. One tight suture steepens its own meridian.",
+    "trap": "",
+    "tools": "10-0 nylon, 12 more sutures"
+   },
+   {
+    "t": "Bury, balance, test",
+    "say": "Turn the knots into the host side. Wash out the viscoelastic. Look at a ring reflected on the graft: it should be round. Test the edge for leaks.",
+    "pearl": "Replace any suture that pulls the ring oval while you are still in theatre.",
+    "trap": "",
+    "tools": "Tying forceps, keratoscope ring, sponge"
+   }
+  ],
+  "before": "A dense scar blocks the pupil.",
+  "after": "A clear graft, held by 16 fine sutures."
+ },
+ "dsaek": {
+  "name": "DSAEK",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Wounds and mark",
+    "say": "Make two side ports and a 4 to 5 mm main wound. Mark an 8 to 9 mm circle on the surface to guide you.",
+    "pearl": "If the view is poor, scrape off the swollen surface layer in the middle.",
+    "trap": "",
+    "tools": "Side-port blade, keratome, circular marker"
+   },
+   {
+    "t": "Strip the inner layer",
+    "say": "Score a circle in Descemet’s membrane with a reverse hook, then peel it off with its sick cells.",
+    "pearl": "Stay just inside the marked circle. The graft should cover all the bare area.",
+    "trap": "Lifting stromal fibres. They leave a haze in the interface.",
+    "tools": "Reverse Sinskey hook, stripping forceps"
+   },
+   {
+    "t": "Iridotomy and wash-out",
+    "say": "Make a small hole in the lower iris. Then remove every trace of viscoelastic.",
+    "pearl": "The hole keeps aqueous moving when the gas bubble covers the pupil.",
+    "trap": "Viscoelastic left behind is the common reason a graft does not stick.",
+    "tools": "Cutter or needle, irrigation and aspiration"
+   },
+   {
+    "t": "Prepare the donor",
+    "say": "A microkeratome takes off the front of the donor cornea. The thin back layer, with its healthy cells, is then punched to 8 to 9 mm.",
+    "pearl": "Eye banks can supply it already cut. Read the thickness and the cell count before theatre.",
+    "trap": "",
+    "tools": "Microkeratome, donor punch"
+   },
+   {
+    "t": "Bring it in",
+    "say": "Load the graft on a glide, cells protected, and pull it across the chamber with forceps from the far side.",
+    "pearl": "Keep fluid running so that the chamber stays deep and the cells touch nothing.",
+    "trap": "A small wound that squeezes the graft. Crushed cells are lost for good.",
+    "tools": "Busin glide or inserter, micro forceps"
+   },
+   {
+    "t": "Unfold and centre",
+    "say": "A gentle stream opens the graft. Check that the cell side faces down towards the iris, and centre it on the mark.",
+    "pearl": "Find the donor’s orientation mark before you let go.",
+    "trap": "Upside down: the cells face the stroma, and the graft fails.",
+    "tools": "Balanced salt solution, cannula"
+   },
+   {
+    "t": "Lift it with air",
+    "say": "Inject air or gas under the middle of the graft in one steady push. It floats up and presses against the cornea.",
+    "pearl": "One big bubble holds better than several small ones.",
+    "trap": "",
+    "tools": "Filtered air or 20% SF6, fine cannula"
+   },
+   {
+    "t": "Squeeze out the fluid",
+    "say": "Stroke the surface from the middle outwards to press out fluid trapped between graft and host.",
+    "pearl": "If a pocket stays, a tiny venting cut at its edge lets it out.",
+    "trap": "",
+    "tools": "LASIK roller or smooth spatula"
+   },
+   {
+    "t": "Wait",
+    "say": "Keep the eye full of air and firm for about 10 minutes. Do nothing.",
+    "pearl": "Use this time to check that the edge of the graft is flat all the way round.",
+    "trap": "",
+    "tools": "Clock"
+   },
+   {
+    "t": "Leave a safe bubble",
+    "say": "Exchange some air for fluid, so that the bubble clears the iridotomy. The patient lies flat on the back, looking at the ceiling, as much as possible for the first day.",
+    "pearl": "See the patient again after an hour or two and check the pressure and the bubble.",
+    "trap": "Pain and a hard eye mean the bubble has blocked the pupil. Release some air at once.",
+    "tools": "Cannula, balanced salt solution"
+   }
+  ],
+  "before": "The inner cells have failed. The cornea is swollen and cloudy.",
+  "after": "New cells pump the cornea clear."
+ },
+ "dmek": {
+  "name": "DMEK",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Wounds and mark",
+    "say": "Make side ports and a main wound of about 2.5 to 3 mm. Mark an 8 to 9 mm circle.",
+    "pearl": "Start with an easy eye: pseudophakic, normal depth, a clear view. Avoid tubes and big iris holes at first.",
+    "trap": "",
+    "tools": "Side-port blade, keratome, marker"
+   },
+   {
+    "t": "Strip the inner layer",
+    "say": "Score a circle and peel off Descemet’s membrane with its sick cells.",
+    "pearl": "Strip a little wider than the graft. DMEK does not stick well on top of old membrane.",
+    "trap": "",
+    "tools": "Reverse Sinskey hook, forceps, air or viscoelastic"
+   },
+   {
+    "t": "Small pupil, clean chamber",
+    "say": "Make the lower iridotomy, bring the pupil down, and wash out all the viscoelastic.",
+    "pearl": "A small pupil protects the lens and stops the graft from slipping behind the iris.",
+    "trap": "",
+    "tools": "Pilocarpine or carbachol, irrigation and aspiration"
+   },
+   {
+    "t": "Peel and stain the donor",
+    "say": "Under fluid, peel the donor Descemet’s membrane, only about 15 thousandths of a millimetre thick. Stain it blue. It rolls up by itself, cells outside.",
+    "pearl": "Older donors, over about 55, roll less and are easier to open.",
+    "trap": "A tear that runs in from the edge. Free the edge all round before you pull.",
+    "tools": "Fine forceps, trypan blue"
+   },
+   {
+    "t": "Inject the roll",
+    "say": "Draw the blue roll into a glass tube and inject it into the chamber.",
+    "pearl": "Lower the pressure first and close the wound at once, or the roll shoots back out.",
+    "trap": "",
+    "tools": "Glass injector"
+   },
+   {
+    "t": "Which way is up?",
+    "say": "The edges must curl up, towards the cornea. A stamped S must read the right way round.",
+    "pearl": "Slide a cannula beside a curl: if its tip turns blue inside the curl, the graft is the right way up.",
+    "trap": "Upside down is the classic failure. If in doubt, stop and check again before any gas goes in.",
+    "tools": "Cannula, S stamp, hand-held slit beam"
+   },
+   {
+    "t": "Open it without touching",
+    "say": "Make the chamber shallow and tap the outside of the cornea with two cannulas. The roll opens step by step.",
+    "pearl": "Short taps open it. Long presses move it. Never touch the graft itself.",
+    "trap": "",
+    "tools": "Two cannulas, tapping from outside"
+   },
+   {
+    "t": "Lift it with gas",
+    "say": "Put a fine cannula under the graft and inject a slow bubble of air or 20% SF6. The graft floats up against the cornea.",
+    "pearl": "Start small in the centre, check that nothing is folded, then fill.",
+    "trap": "",
+    "tools": "Air or 20% SF6, 30G cannula"
+   },
+   {
+    "t": "Wait",
+    "say": "Leave a full bubble for several minutes, with the eye at a normal to slightly raised pressure.",
+    "pearl": "Check the whole edge for folds now. It is easy to fix today, not tomorrow.",
+    "trap": "",
+    "tools": "Clock"
+   },
+   {
+    "t": "Leave a safe bubble",
+    "say": "Take out enough gas to clear the iridotomy, leaving a large bubble. The patient lies flat on the back for the first days, as much as possible.",
+    "pearl": "A loose edge in the first weeks can be pushed back with a second bubble. Tell the patient beforehand.",
+    "trap": "No flying and no nitrous oxide while SF6 is in the eye.",
+    "tools": "Cannula, balanced salt solution"
+   }
+  ],
+  "before": "The inner cells have failed. The cornea is swollen and cloudy.",
+  "after": "New cells pump the cornea clear."
+ },
+ "vitrectomy": {
+  "name": "Vitrectomy for retinal detachment",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Place the ports",
+    "say": "Three small ports through the pars plana: 4 mm behind the limbus if the eye has its own lens, 3.5 mm if it has an implant. Push the conjunctiva aside and go in at a slant.",
+    "pearl": "Put the infusion port first, in the lower outer quarter.",
+    "trap": "Too far forward hits the lens. Too far back goes through the retina.",
+    "tools": "23G or 25G trocars, caliper"
+   },
+   {
+    "t": "See the infusion tip",
+    "say": "Look through the pupil and find the metal tip inside the vitreous. Only then open the infusion.",
+    "pearl": "If you cannot see it, move the infusion to another port.",
+    "trap": "Opening it blind. The fluid can go under the choroid and lift it like a balloon.",
+    "tools": "Light pipe"
+   },
+   {
+    "t": "Core vitrectomy",
+    "say": "Remove the central vitreous with a high cut rate and moderate suction.",
+    "pearl": "Keep the cutter port in view, facing up or sideways, never down at a mobile retina.",
+    "trap": "",
+    "tools": "Vitreous cutter, light pipe"
+   },
+   {
+    "t": "Lift the back surface of the gel",
+    "say": "Sprinkle triamcinolone to make the gel visible. With suction only, catch it at the edge of the disc and lift until it separates forwards.",
+    "pearl": "Watch for the ring that comes off the disc. The wave then runs outwards.",
+    "trap": "Pulling hard where the gel is stuck. It makes new tears.",
+    "tools": "Triamcinolone, cutter on suction only"
+   },
+   {
+    "t": "Shave the edge",
+    "say": "The assistant presses the outer wall in. Shave the gel close to its base, and cut the flap off the tear.",
+    "pearl": "Search the whole 360 degrees now. A missed small hole is a common cause of failure.",
+    "trap": "High suction near a floating retina. It jumps into the port.",
+    "tools": "Cutter in shave mode, scleral depressor"
+   },
+   {
+    "t": "Flatten the retina",
+    "say": "Exchange the fluid for air while you drain the fluid under the retina through the tear. The retina settles back.",
+    "pearl": "Drain slowly and hold the tip at the tear until the last thick fluid is out.",
+    "trap": "",
+    "tools": "Soft-tipped cannula; heavy liquid if needed"
+   },
+   {
+    "t": "Laser round the tear",
+    "say": "Place three rows of touching burns all round the tear, on flat retina.",
+    "pearl": "Burns only take where the retina is dry and flat. A grey-white spot is right; bright white is too hot.",
+    "trap": "",
+    "tools": "Endolaser"
+   },
+   {
+    "t": "Fill with gas or oil",
+    "say": "Flush the eye with a gas that does not expand, such as 20% SF6 or 12 to 14% C3F8. Silicone oil is for difficult cases.",
+    "pearl": "Two people check the concentration in the syringe before it goes in.",
+    "trap": "Pure gas by mistake. It expands, and the pressure closes the artery.",
+    "tools": "Gas syringe or silicone oil"
+   },
+   {
+    "t": "Plan the head position",
+    "say": "Gas floats up. Position the head so that the bubble presses on the tear.",
+    "pearl": "Write the position, how many hours a day and for how many days on the discharge card, and draw it.",
+    "trap": "No flying, no mountain roads and no nitrous oxide until the gas has gone. Give a wrist band.",
+    "tools": "Written instructions, wrist band"
+   },
+   {
+    "t": "Take out the ports",
+    "say": "Remove the ports one by one, infusion last, and massage each site. Check the pressure and that the artery is open.",
+    "pearl": "If a port leaks gas, one absorbable stitch is safer than hope.",
+    "trap": "",
+    "tools": "Forceps, cotton bud"
+   }
+  ],
+  "before": "Fluid passes through the tear and lifts the retina.",
+  "after": "The retina is flat and welded down round the tear."
+ },
+ "buckle": {
+  "name": "Scleral buckle",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Open the conjunctiva",
+    "say": "Cut the conjunctiva at the limbus and separate Tenon’s layer in the quarters between the muscles. A buckle suits a young eye with its own lens, gel still attached and small round holes.",
+    "pearl": "Spread blunt scissors deep in each quarter, between the muscles, never over them.",
+    "trap": "",
+    "tools": "Westcott and Stevens scissors, forceps"
+   },
+   {
+    "t": "Sling the muscles",
+    "say": "Hook each rectus muscle and pass a silk loop under it. The loops let you turn the eye.",
+    "pearl": "Look at the sclera in every quarter now. Thin, grey patches change your plan.",
+    "trap": "",
+    "tools": "Muscle hook, 2-0 or 4-0 silk"
+   },
+   {
+    "t": "Find and mark the hole",
+    "say": "With the indirect ophthalmoscope, press from outside until the dent lies exactly under the hole. Mark that spot on the sclera.",
+    "pearl": "Mark the front edge, the back edge and both ends of a larger tear.",
+    "trap": "One missed hole means one more operation. Search the whole circle.",
+    "tools": "Indirect ophthalmoscope, depressor, marker"
+   },
+   {
+    "t": "Freeze round the hole",
+    "say": "Under direct view, freeze until the layer under the hole just turns pale. Let it thaw before you move the probe.",
+    "pearl": "One layer of touching spots is enough.",
+    "trap": "Too much freezing. It scatters pigment cells and invites scar tissue.",
+    "tools": "Cryo probe"
+   },
+   {
+    "t": "Place the sutures",
+    "say": "Pass mattress sutures through half the depth of the sclera, in front of and behind the mark. Set them wider apart than the buckle: 2 to 3 mm more.",
+    "pearl": "The extra width makes the ridge. Wider bites, higher ridge.",
+    "trap": "Going through the wall. If pigment or fluid shows, take the needle out and look inside.",
+    "tools": "5-0 polyester or nylon, spatulated needle"
+   },
+   {
+    "t": "Slide the buckle in",
+    "say": "Pass the silicone piece under the muscles and the loose sutures, over the mark.",
+    "pearl": "Soak it in antibiotic solution first, and trim its ends so they do not stick up.",
+    "trap": "",
+    "tools": "Silicone sponge or tyre, with or without a band"
+   },
+   {
+    "t": "Drain, if needed",
+    "say": "If the retina is too high to reach the buckle, make a small cut away from the big vessels and let the yellow fluid out.",
+    "pearl": "Many eyes do not need this step. The pump in the retina clears the fluid once the hole is closed.",
+    "trap": "Bleeding, or retina caught in the cut. Keep the pressure steady while it drains.",
+    "tools": "Fine blade or needle"
+   },
+   {
+    "t": "Tie the sutures",
+    "say": "Tighten and tie. The buckle presses the wall in, up to the hole.",
+    "pearl": "Tie with a temporary knot first. Look inside, then finish.",
+    "trap": "",
+    "tools": "Two tying forceps"
+   },
+   {
+    "t": "Look inside again",
+    "say": "The hole must lie on the front slope or the top of the ridge. Check that the artery at the disc is open.",
+    "pearl": "An open or pulsing artery is safe. If it stays closed, let some fluid out of the front chamber or loosen the buckle.",
+    "trap": "Leaving with a closed artery. The retina has little time.",
+    "tools": "Indirect ophthalmoscope"
+   },
+   {
+    "t": "Close",
+    "say": "Take out the loops. Close Tenon’s layer and the conjunctiva completely over the buckle.",
+    "pearl": "Good Tenon’s cover is what keeps the buckle from showing years later.",
+    "trap": "",
+    "tools": "7-0 or 8-0 absorbable suture"
+   }
+  ],
+  "before": "Fluid passes through the hole and lifts the retina.",
+  "after": "The buckle presses the wall in and closes the hole."
+ },
+ "evisceration": {
+  "name": "Evisceration with implant",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Check, then open the conjunctiva",
+    "say": "Read the name, the side and the consent aloud, with the mark on the forehead. Then cut the conjunctiva all round the limbus and free Tenon’s layer.",
+    "pearl": "Do an ultrasound first if you cannot see the retina. It must show no mass.",
+    "trap": "Never eviscerate an eye that may hold a tumour. Enucleate it.",
+    "tools": "Speculum, Westcott scissors, forceps"
+   },
+   {
+    "t": "Remove the cornea",
+    "say": "Enter at the limbus with a blade and cut the cornea off with scissors.",
+    "pearl": "Some surgeons keep the cornea and work through a cut in the sclera. Taking it off gives more room to learn.",
+    "trap": "",
+    "tools": "Blade, corneal scissors, toothed forceps"
+   },
+   {
+    "t": "Empty the eye",
+    "say": "Slide the spoon between the sclera and the brown layer. Free it all round and at the nerve, and take out everything in one piece if you can.",
+    "pearl": "Start at the front, where the ciliary body holds on most firmly.",
+    "trap": "",
+    "tools": "Evisceration spoon"
+   },
+   {
+    "t": "Clean the shell",
+    "say": "Remove every bit of brown pigment. Wipe with alcohol on a swab, then rinse well. Stop bleeding at the nerve head.",
+    "pearl": "Send the contents for histology every time.",
+    "trap": "Pigment left behind. It is the tissue behind sympathetic ophthalmia, a very rare inflammation of the other eye.",
+    "tools": "Swabs, absolute alcohol, cautery"
+   },
+   {
+    "t": "Make room",
+    "say": "Cut the sclera at the back or in opposite quarters, away from the muscles, so that a larger ball fits.",
+    "pearl": "The sclera must close over the ball without any pull.",
+    "trap": "",
+    "tools": "Stout scissors"
+   },
+   {
+    "t": "Insert the ball",
+    "say": "Try sizers, then put in a ball implant, often 18 to 20 mm in an adult.",
+    "pearl": "A ball that is too small gives a sunken look and a deep upper lid fold.",
+    "trap": "",
+    "tools": "Sizers, implant, introducer"
+   },
+   {
+    "t": "Close the sclera",
+    "say": "Overlap or join the edges of the sclera with strong absorbable sutures, without tension.",
+    "pearl": "If the edges do not meet easily, make the cuts longer or the ball smaller.",
+    "trap": "A tight closure opens later, and the ball comes out.",
+    "tools": "5-0 or 6-0 absorbable suture"
+   },
+   {
+    "t": "Close Tenon’s layer and conjunctiva",
+    "say": "Close Tenon’s layer first, then the conjunctiva, in separate layers.",
+    "pearl": "Tenon’s layer carries the strength. The conjunctiva only covers.",
+    "trap": "",
+    "tools": "6-0 and 7-0 absorbable sutures"
+   },
+   {
+    "t": "Conformer and dressing",
+    "say": "Put in a clear shell with ointment to keep the pockets open. Pad firmly for a day or two. The artificial eye is fitted after 6 to 8 weeks.",
+    "pearl": "Warn about nausea and pain on the first night, and treat both early.",
+    "trap": "",
+    "tools": "Conformer, ointment, pressure pad"
+   }
+  ],
+  "before": "A blind, painful eye.",
+  "after": "Comfortable, with an artificial eye fitted 6 to 8 weeks later. It moves a little, but it does not see."
+ },
+ "enucleation": {
+  "name": "Enucleation with implant",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Check, then open the conjunctiva",
+    "say": "Read the name, the side and the consent aloud. Look into the eye once more if you can. Cut the conjunctiva all round and spread between the muscles.",
+    "pearl": "The whole eye comes out, so use this operation when a tumour is known or possible.",
+    "trap": "Removing the wrong eye. Check the mark, the notes and the scan together with the team.",
+    "tools": "Speculum, Westcott and Stevens scissors"
+   },
+   {
+    "t": "Take the four rectus muscles",
+    "say": "Hook each rectus muscle, lock a double-armed suture near its end, and cut it off the eye.",
+    "pearl": "Clip the sutures to the drape in their own directions so you do not mix them up.",
+    "trap": "With a suspected tumour, no traction suture or needle may enter the eye.",
+    "tools": "Muscle hook, 5-0 or 6-0 absorbable suture"
+   },
+   {
+    "t": "Cut the obliques",
+    "say": "Find the superior oblique tendon and the inferior oblique, and cut both.",
+    "pearl": "Now turn the eye with a finger. It should spin freely. If not, something still holds it.",
+    "trap": "",
+    "tools": "Small hook, scissors"
+   },
+   {
+    "t": "Cut the nerve",
+    "say": "Lift the eye gently by a muscle stump. Slide curved scissors behind it, feel the nerve like a cord, move back along it and cut in one go.",
+    "pearl": "For retinoblastoma, take a long piece of nerve: at least 10 mm, better 15 mm.",
+    "trap": "Pulling hard on the eye. The heart may slow down: warn the anaesthetist first.",
+    "tools": "Clamp, curved enucleation scissors"
+   },
+   {
+    "t": "Stop the bleeding",
+    "say": "Pack the socket and press for 5 to 10 minutes by the clock. Then look at the apex and touch the vessels that remain with cautery.",
+    "pearl": "Check the eye on the table meanwhile: is it whole, and how long is the nerve?",
+    "trap": "",
+    "tools": "Gauze or swab, bipolar cautery"
+   },
+   {
+    "t": "Insert the ball",
+    "say": "Place an implant deep in the muscle cone, behind the back part of Tenon’s layer. Adults often need 20 to 22 mm including any wrap.",
+    "pearl": "Put it in with a smooth glide. Porous balls catch the tissue and ride forwards.",
+    "trap": "",
+    "tools": "Sizers, implant with or without a wrap"
+   },
+   {
+    "t": "Attach the muscles",
+    "say": "Suture each rectus muscle to the front of the wrap or the ball, near where it used to insert.",
+    "pearl": "This gives the artificial eye its movement.",
+    "trap": "Tying the muscles across the front of the ball. They slide, and the ball moves out of place.",
+    "tools": "The sutures already in the muscles"
+   },
+   {
+    "t": "Close in layers",
+    "say": "Close Tenon’s layer with strong buried sutures, then the conjunctiva without tension.",
+    "pearl": "Take many bites of Tenon’s. A ball that shows later nearly always began with a weak layer here.",
+    "trap": "",
+    "tools": "5-0 or 6-0, then 7-0 absorbable suture"
+   },
+   {
+    "t": "Conformer, dressing, histology",
+    "say": "Put in a conformer and a firm pad. Send the eye, with its nerve, for histology, clearly labelled. The artificial eye is fitted after 6 to 8 weeks.",
+    "pearl": "Prescribe strong safety glasses for the other eye before the patient goes home.",
+    "trap": "",
+    "tools": "Conformer, pressure pad, specimen pot"
+   }
+  ],
+  "before": "A blind, painful eye.",
+  "after": "Comfortable, with an artificial eye fitted 6 to 8 weeks later. It moves a little, but it does not see."
+ },
+ "openglobe": {
+  "name": "Open globe repair",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Protect the eye first",
+    "say": "A cut runs from the cornea across the limbus into the sclera, with iris caught in it. Tape on a rigid shield. Keep the patient nil by mouth, give anti-sickness medicine, pain relief, tetanus cover and antibiotics into a vein, and scan the orbit with CT if a fragment is possible.",
+    "pearl": "Repair as early as is safe, within 24 hours. General anaesthesia is usual, so nothing presses on the open eye.",
+    "trap": "A pad, a pressure check or prising the lids open. Each can push the contents out.",
+    "tools": "Rigid shield, CT scan"
+   },
+   {
+    "t": "See the whole wound",
+    "say": "Under the microscope, open the conjunctiva where the cut reaches the sclera. Follow the wound to its far end.",
+    "pearl": "If it runs under a muscle or back past the equator, close what you can reach and stop. Pulling on the eye does more harm than a small gap far back.",
+    "trap": "Missing a second wound. Look all the way round.",
+    "tools": "Spring scissors, fine forceps"
+   },
+   {
+    "t": "Put the iris back",
+    "say": "Make a small side port away from the cut. Fill the chamber with viscoelastic and sweep the iris back from inside. If the iris is dead, dirty or shredded, trim it instead.",
+    "pearl": "Push from the inside through a side port. Pushing through the wound itself brings more iris out.",
+    "trap": "Vitreous in the wound: cut it off flush with a sponge and scissors, never pull it.",
+    "tools": "Side-port blade, viscoelastic, spatula"
+   },
+   {
+    "t": "First stitch at the limbus",
+    "say": "The limbus is the landmark that must match. Join it first with 9-0 or 10-0 nylon.",
+    "pearl": "One accurate stitch here makes every later one easier.",
+    "trap": "",
+    "tools": "Needle holder, 9-0 or 10-0 nylon, fine toothed forceps"
+   },
+   {
+    "t": "Close the cornea",
+    "say": "Stitch the cornea with 10-0 nylon. Go in at right angles, to about 90 per cent of the depth, with equal bites each side. Use long bites near the edge and short ones near the centre.",
+    "pearl": "This flattens the edge and leaves the centre steep, close to its natural shape.",
+    "trap": "Full-thickness bites leave a track for germs. Shallow bites gape at the back. Avoid a stitch across the visual axis.",
+    "tools": "10-0 nylon on a spatulated needle"
+   },
+   {
+    "t": "Close the sclera",
+    "say": "Work backwards from the limbus with 8-0 or 9-0 sutures. Uncover a little, close a little, and ease dark choroid back as you tie.",
+    "pearl": "Close as you go keeps the eye formed and the contents in.",
+    "trap": "Laying the whole wound open at once.",
+    "tools": "8-0 or 9-0 non-absorbable or polyglactin suture"
+   },
+   {
+    "t": "Bury the knots and test for leaks",
+    "say": "Turn each knot into the tissue. Wash out the viscoelastic and form the chamber with salt solution. Paint the wound with fluorescein under blue light: a leak shows as a dark stream in the green.",
+    "pearl": "Press gently beside the wound while you look. A wound that leaks now will leak tonight.",
+    "trap": "",
+    "tools": "Tying forceps, salt solution, fluorescein strip"
+   },
+   {
+    "t": "Cover and protect",
+    "say": "Close the conjunctiva over the scleral part. Give antibiotic cover by your unit’s protocol, then steroid and dilating drops and a shield.",
+    "pearl": "Look at the retina, or scan it, within days. Warn about the other eye too: sympathetic ophthalmia is rare but can appear weeks to years later.",
+    "trap": "",
+    "tools": "8-0 polyglactin"
+   }
+  ],
+  "before": "Iris plugs the wound and the chamber is shallow.",
+  "after": "The edges meet, the iris is free and the chamber is deep."
+ },
+ "lidtear": {
+  "name": "Lid margin tear",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Check the eye, then wash",
+    "say": "A cut runs right through the lower lid margin. Examine the eye itself first, look for bits of glass or wood, and check both canaliculi. Then wash the wound well.",
+    "pearl": "Lids bleed freely and heal well. A clean wound can wait up to a day or two for the right surgeon.",
+    "trap": "Repairing the lid and missing an open globe behind it. Fat in the wound means the cut has gone through the septum.",
+    "tools": "Salt solution, magnification, tetanus cover"
+   },
+   {
+    "t": "Numb it",
+    "say": "Inject lignocaine with adrenaline under the skin on both sides, or block the infraorbital nerve so the edges do not swell. Put anaesthetic drops in the eye.",
+    "pearl": "Put a shield or a lubricated contact lens over the cornea before any needle goes near it.",
+    "trap": "",
+    "tools": "Fine needle, corneal shield"
+   },
+   {
+    "t": "Tidy the edges",
+    "say": "Trim only crushed or ragged tissue, so the tarsal edges are straight and at right angles to the margin.",
+    "pearl": "Keep almost everything. Lid tissue has a rich blood supply and survives when other skin would not.",
+    "trap": "Cutting away good tissue. It turns a simple repair into a flap.",
+    "tools": "Blade, fine scissors"
+   },
+   {
+    "t": "Line up the margin",
+    "say": "Pass the first stitch through the grey line, 2 mm from the cut on each side. Pull it to see that the margin meets exactly, and leave it untied.",
+    "pearl": "The grey line is your ruler. If it matches, the lid matches.",
+    "trap": "Tying it first: it takes the tension and cuts out.",
+    "tools": "6-0 silk or polyglactin, needle holder"
+   },
+   {
+    "t": "Repair the tarsal plate",
+    "say": "Place two or three absorbable 5-0 or 6-0 stitches through the front of the tarsus. This is the layer that holds the lid together.",
+    "pearl": "Go part of the way through only. A stitch that comes out on the inside scratches the cornea with every blink.",
+    "trap": "Relying on skin stitches for strength. The margin then notches.",
+    "tools": "5-0 or 6-0 polyglactin on a spatulated needle"
+   },
+   {
+    "t": "Finish the margin",
+    "say": "Tie the grey-line stitch and add one along the lashes and one at the gland openings if needed. Leave the ends long and lay them down over the skin.",
+    "pearl": "The margin should pout slightly. It flattens as it heals; a flat margin today is a notch in three months.",
+    "trap": "Short, stiff ends pointing at the cornea.",
+    "tools": "6-0 silk"
+   },
+   {
+    "t": "Close muscle and skin",
+    "say": "Close the skin and muscle with fine 6-0 or 7-0 stitches. Catch the long margin ends under them.",
+    "pearl": "In a child, use absorbable stitches throughout and spare a second anaesthetic.",
+    "trap": "",
+    "tools": "6-0 or 7-0 suture"
+   },
+   {
+    "t": "After care",
+    "say": "Antibiotic ointment for a week or so. Skin stitches come out at about 5 to 7 days, margin stitches at about 10 to 14.",
+    "pearl": "Watch for a notch, lashes turning in, or a lid that does not close fully.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The margin gapes and the eye is exposed.",
+  "after": "A smooth margin with a fine line that fades."
+ },
+ "canalicular": {
+  "name": "Canalicular tear",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Suspect it",
+    "say": "Any cut on the nose side of the punctum has gone through the canaliculus until you prove otherwise. Pull the lid gently outwards: a lid that swings away has lost its inner tendon too.",
+    "pearl": "A dog bite or a blow to the cheek can tear it by stretch, with only a small skin wound.",
+    "trap": "Closing the skin in casualty. A cut channel that is not joined will scar shut.",
+    "tools": "Magnification, gentle traction"
+   },
+   {
+    "t": "Numb and prepare",
+    "say": "Repair within about 48 hours, in theatre. Block the infratrochlear and infraorbital nerves and pack the nose. Children and anxious adults need a general anaesthetic.",
+    "pearl": "Use little local anaesthetic in the wound itself. Swelling hides the cut end.",
+    "trap": "",
+    "tools": "Local anaesthetic with adrenaline, nasal pack"
+   },
+   {
+    "t": "Find the inner cut end",
+    "say": "This is the hard part. Look with the microscope for a pale ring with shiny rolled edges, deep and towards the nose. If you cannot see it, inject stained fluid or air through the upper punctum and watch where it comes out.",
+    "pearl": "The nearer the cut is to the nose, the deeper the end lies. Dry the field, use cotton buds to part the tissue, and be patient.",
+    "trap": "Forcing a pigtail probe round. A false passage can ruin the healthy upper channel as well.",
+    "tools": "Microscope, cotton buds, cannula, fluorescein-stained fluid"
+   },
+   {
+    "t": "Thread the stent",
+    "say": "Widen the punctum. Pass a silicone stent down through the punctum and out of the outer cut end.",
+    "pearl": "A one-channel stent with a plug at the punctum suits most single tears and leaves the healthy channel alone.",
+    "trap": "",
+    "tools": "Punctum dilator, silicone stent"
+   },
+   {
+    "t": "Bridge the gap",
+    "say": "Feed the stent into the inner end and on to the sac. Seat its plug flush in the punctum.",
+    "pearl": "It should slide without force. If it stops, you are in soft tissue, not in the channel.",
+    "trap": "",
+    "tools": "Stent, smooth forceps"
+   },
+   {
+    "t": "Join the channel",
+    "say": "Place two or three fine 7-0 or 8-0 absorbable stitches in the tissue around the canaliculus. They bring the ends together over the stent.",
+    "pearl": "Put the stitches in first and tie them afterwards, when the tension is off.",
+    "trap": "Forgetting the deep tendon. If it is torn, fix it to the periosteum behind the sac, or the lid will stand away from the eye.",
+    "tools": "7-0 or 8-0 polyglactin"
+   },
+   {
+    "t": "Close the lid",
+    "say": "Line up the lid margin, then close the muscle and the skin.",
+    "pearl": "The punctum must touch the eye when you finish. A punctum that looks at you does not drain.",
+    "trap": "",
+    "tools": "6-0 polyglactin, 6-0 or 7-0 skin suture"
+   },
+   {
+    "t": "Leave the stent, then test",
+    "say": "Leave the stent for about 2 to 3 months, then take it out in the clinic. Syringe to check that the channel is open.",
+    "pearl": "Tell the patient not to rub the inner corner. A stent pulled out early is the commonest setback.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "The lower channel is cut and tears spill over.",
+  "after": "The channel is joined and tears reach the nose."
+ },
+ "chalazion": {
+  "name": "Chalazion",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Be sure of the diagnosis",
+    "say": "A firm, painless lump in the lid that has not settled after weeks of warm compresses. The skin slides over it.",
+    "pearl": "Many small ones settle on their own. A steroid injection into the lump is another option, best avoided in dark skin over the front because it can leave a pale patch.",
+    "trap": "A lump that keeps coming back, loses lashes or looks odd may be sebaceous carcinoma. Take a biopsy.",
+    "tools": "Torch, a careful look at both sides of the lid"
+   },
+   {
+    "t": "Numb the lid",
+    "say": "Put anaesthetic drops in the eye. Inject lignocaine with adrenaline under the skin around the lump.",
+    "pearl": "Keep the needle parallel to the lid and pointed away from the eye. Wait five minutes.",
+    "trap": "",
+    "tools": "Fine needle, lignocaine with adrenaline"
+   },
+   {
+    "t": "Clamp and turn the lid",
+    "say": "Turn the lid inside out. Place the clamp with its open ring on the inner side, round the lump, and tighten it just enough.",
+    "pearl": "The clamp does three jobs: it steadies the lid, protects the eye and stops the bleeding.",
+    "trap": "",
+    "tools": "Chalazion clamp"
+   },
+   {
+    "t": "Cut in line with the glands",
+    "say": "Cut the conjunctiva and tarsus vertically, at right angles to the lid margin. Stop 2 to 3 mm short of the margin.",
+    "pearl": "The glands run vertically. A cut along them spares their neighbours.",
+    "trap": "Cutting through the margin leaves a notch. Cutting right through the lid leaves a hole in the skin.",
+    "tools": "No. 11 or No. 15 blade"
+   },
+   {
+    "t": "Scoop it out",
+    "say": "Pass the curette in and turn it against every wall until no more soft material comes.",
+    "pearl": "Feel for pockets on each side. A missed pocket is why it comes back.",
+    "trap": "",
+    "tools": "Chalazion curette"
+   },
+   {
+    "t": "Remove thick walls",
+    "say": "Snip away thick capsule that stays behind. Leave the cut open; it needs no stitch. Release the clamp slowly.",
+    "pearl": "Send the tissue to the laboratory if the lump came back, looks unusual, or the patient is older.",
+    "trap": "",
+    "tools": "Fine scissors, toothed forceps"
+   },
+   {
+    "t": "Press",
+    "say": "Turn the lid back and press firmly for 5 to 10 minutes. Give antibiotic ointment for a week.",
+    "pearl": "Tell the patient the lid stays swollen for days, and that new ones can form. Lid hygiene lowers the chance.",
+    "trap": "Sending the patient off before the bleeding stops.",
+    "tools": "Gauze pad, antibiotic ointment"
+   }
+  ],
+  "before": "A firm lump in the upper lid.",
+  "after": "A smooth lid. The cut is on the inside, so there is no skin scar."
+ },
+ "intravitreal": {
+  "name": "Injection into the eye",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Check",
+    "say": "Read aloud the name, the eye, the drug and its expiry date. Mark the side. Ask about infection today, a recent stroke or heart attack, and pregnancy.",
+    "pearl": "Pink eye, a stye or a watering sac means wait and treat that first.",
+    "trap": "The wrong eye. It happens in busy lists, and a mark above the brow prevents it.",
+    "tools": "Checklist, skin marker"
+   },
+   {
+    "t": "Numb and clean",
+    "say": "Anaesthetic drops, then 5% povidone-iodine on the eye and lashes. Wait at least 30 seconds, longer if you can.",
+    "pearl": "Povidone-iodine is the step that prevents endophthalmitis. Antibiotic drops before or after are not needed.",
+    "trap": "Gel before iodine. It keeps the iodine off the surface.",
+    "tools": "Anaesthetic drops, 5% povidone-iodine"
+   },
+   {
+    "t": "Keep the lashes away",
+    "say": "Place the speculum. Everyone wears a mask, or stays silent, while the needle is open.",
+    "pearl": "Do not press or scrub the lid margins. That squeezes germs out of the glands.",
+    "trap": "",
+    "tools": "Speculum, mask, sterile gloves"
+   },
+   {
+    "t": "Measure",
+    "say": "Choose the lower outer part of the eye. Measure back from the limbus: 4 mm if the eye has its own lens, 3.5 to 4 mm if it has an implant.",
+    "pearl": "Avoid 3 and 9 o’clock, where the long ciliary vessels and nerves run.",
+    "trap": "",
+    "tools": "Caliper"
+   },
+   {
+    "t": "Put the needle in",
+    "say": "Slide the conjunctiva a little to one side. Aim the needle at the middle of the eye and pass it in smoothly.",
+    "pearl": "The shifted conjunctiva slides back afterwards and covers the hole.",
+    "trap": "Tilting the needle forwards. It can touch the lens and cause a cataract.",
+    "tools": "30 or 32 gauge short needle"
+   },
+   {
+    "t": "Inject",
+    "say": "Push the plunger slowly. The usual volume is 0.05 ml.",
+    "pearl": "Ask the patient to look up and away and keep still. Tell them they may see swirls or a few black bubbles.",
+    "trap": "",
+    "tools": "Drug by the product’s own instructions"
+   },
+   {
+    "t": "Withdraw and press",
+    "say": "Take the needle out and roll a sterile cotton bud over the spot.",
+    "pearl": "A small red patch is common and harmless. Say so before the patient sees it in the mirror.",
+    "trap": "",
+    "tools": "Sterile cotton bud"
+   },
+   {
+    "t": "Check the eye sees",
+    "say": "Ask the patient to count fingers. If vision has gone, look at the central artery: a very high pressure needs fluid let out of the front chamber at once.",
+    "pearl": "Give one clear rule: pain, falling vision or more redness in the next few days means come the same day.",
+    "trap": "Letting the patient leave without that rule and a phone number.",
+    "tools": ""
+   }
+  ],
+  "before": "",
+  "after": ""
+ },
+ "needleblock": {
+  "name": "Peribulbar and retrobulbar block",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Prepare",
+    "say": "Check the eye, the length of the eye on biometry and the blood thinners. Attach a monitor and a drip, with resuscitation drugs ready. Clean the lid.",
+    "pearl": "A long eye, over about 26 mm, has a thin and bulging back wall. Choose a sub-Tenon’s or topical method instead.",
+    "trap": "Blocking a patient without a monitor. Problems are rare and arrive fast.",
+    "tools": "Monitor, drip, antiseptic"
+   },
+   {
+    "t": "Find the entry point",
+    "say": "Feel the lower orbital rim. Go in just above it, where the outer third meets the inner two thirds.",
+    "pearl": "The eye looks straight ahead. Looking up and in brings the optic nerve and its vessels into the path of the needle.",
+    "trap": "",
+    "tools": "A fingertip"
+   },
+   {
+    "t": "Peribulbar: along the floor",
+    "say": "Pass a short needle of 25 mm or less, bevel towards the eye, straight back along the floor of the orbit. It stays outside the muscle cone.",
+    "pearl": "Watch the eye as you go. If it turns with the needle, you are touching it. Stop.",
+    "trap": "Angling up too early. The eye bulges lowest just behind the lid.",
+    "tools": "25 gauge needle, 25 mm or shorter"
+   },
+   {
+    "t": "Draw back, then inject",
+    "say": "Draw back to exclude blood. Inject 5 to 8 ml slowly. The lid fills and droops a little.",
+    "pearl": "Injecting should be easy. High resistance or sharp pain means stop: the tip may be in the eye wall or a muscle.",
+    "trap": "",
+    "tools": "Lignocaine and bupivacaine, often with hyaluronidase"
+   },
+   {
+    "t": "Compare: retrobulbar",
+    "say": "The retrobulbar needle also starts along the floor, but once past the widest part of the eye it turns up and in, into the cone. The needle is up to 31 mm and the volume 3 to 4 ml.",
+    "pearl": "It works fast and well with little volume.",
+    "trap": "It has the higher risk: bleeding behind the eye, a hole in the eye, damage to the nerve, and anaesthetic reaching the brainstem. Many units now prefer the other methods.",
+    "tools": "25 gauge needle, 31 mm at most"
+   },
+   {
+    "t": "Press and wait",
+    "say": "Close the lids and press gently, or use a pressure-reducing ball, with short releases. The anaesthetic spreads through the fat.",
+    "pearl": "Peribulbar needs about 10 to 15 minutes. Use the time to watch the patient.",
+    "trap": "Hard, unbroken pressure on an eye with poor blood flow.",
+    "tools": "Pad and gentle pressure"
+   },
+   {
+    "t": "Test it",
+    "say": "Ask the patient to look in four directions. The eye should barely move, and the lid should not lift.",
+    "pearl": "Keep watching for 15 minutes. Drowsiness, a numb throat, a wide pupil on the other side or slow breathing means brainstem anaesthesia: call for help and support breathing.",
+    "trap": "A tight, bulging eye with a hard lid is bleeding behind the eye. Check vision, and open the outer canthus if sight is at risk.",
+    "tools": ""
+   }
+  ],
+  "before": "",
+  "after": ""
+ },
+ "subtenon": {
+  "name": "Sub-Tenon’s block",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Prepare",
+    "say": "Anaesthetic drops, povidone-iodine and a speculum. Ask the patient to look up and out.",
+    "pearl": "No sharp needle goes behind the eye, so this suits long eyes and most people on blood thinners.",
+    "trap": "",
+    "tools": "Anaesthetic drops, povidone-iodine, speculum"
+   },
+   {
+    "t": "Pick up the two layers",
+    "say": "In the lower inner quarter, about 5 mm from the limbus, take a firm fold of conjunctiva and Tenon’s layer together.",
+    "pearl": "This quarter lies clear of the muscles and is easy to reach.",
+    "trap": "",
+    "tools": "Blunt toothed forceps"
+   },
+   {
+    "t": "Snip down to white",
+    "say": "Make one small cut through both layers. You should see bare white sclera.",
+    "pearl": "If you do not see clean white, you are still in the layers and the fluid will only swell the surface.",
+    "trap": "A big cut. The anaesthetic runs straight back out.",
+    "tools": "Blunt spring scissors"
+   },
+   {
+    "t": "Slide the cannula round",
+    "say": "Pass a blunt curved cannula through the hole and follow the curve of the eye, past the equator.",
+    "pearl": "Hug the sclera. If it catches, draw back a little, lift the tip and go again.",
+    "trap": "Force. A thin or scarred sclera can still be damaged by a blunt tip.",
+    "tools": "Blunt curved sub-Tenon’s cannula, 19 gauge, 25 mm"
+   },
+   {
+    "t": "Inject",
+    "say": "Give 3 to 5 ml slowly. The fluid runs round the eye and back into the cone.",
+    "pearl": "Ease the cannula forward as you inject: the fluid opens the space ahead of it.",
+    "trap": "",
+    "tools": "Lignocaine, with or without bupivacaine and hyaluronidase"
+   },
+   {
+    "t": "Press for a few minutes",
+    "say": "Take the cannula out and press gently. A little swelling of the conjunctiva is common and settles.",
+    "pearl": "Works within about 5 minutes. It can be topped up during surgery through the same hole.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Test",
+    "say": "Check that the eye is comfortable and moves little. Some movement and lid lift can remain.",
+    "pearl": "A red patch around the hole is usual. Warn the patient.",
+    "trap": "Assuming that a blunt cannula is free of risk. Keep the same monitoring as for a needle block.",
+    "tools": ""
+   }
+  ],
+  "before": "",
+  "after": ""
+ },
+ "yagcaps": {
+  "name": "YAG capsulotomy",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Is the capsule the cause?",
+    "say": "Months or years after cataract surgery, vision or glare worsens. Look for a hazy sheet behind the lens implant, and check the macula first.",
+    "pearl": "If the haze is mild and the sight poor, look for another reason before you treat.",
+    "trap": "Treating early for a complaint about the lens implant. Once the capsule is open, changing the lens is much harder.",
+    "tools": "Slit lamp, OCT if in doubt"
+   },
+   {
+    "t": "Dilate and settle",
+    "say": "Dilate the pupil. Give a drop to prevent a pressure rise. Numb the eye and place the capsulotomy lens.",
+    "pearl": "Mark where the pupil centre is before you dilate; it often shifts.",
+    "trap": "",
+    "tools": "Dilating drop, apraclonidine or brimonidine, contact lens"
+   },
+   {
+    "t": "Focus just behind",
+    "say": "Bring the two aiming spots together on the capsule, then move the focus slightly backwards, into the space behind it.",
+    "pearl": "The shock wave travels forwards. A focus just behind the capsule opens it and spares the implant.",
+    "trap": "Focusing in front. The implant is pitted.",
+    "tools": "Nd:YAG laser, 1064 nm"
+   },
+   {
+    "t": "First shots",
+    "say": "Start low, about 1 mJ, and go up in small steps until a shot opens the capsule. Work from 12 o’clock down to 6.",
+    "pearl": "Aim at lines of tension. One good shot there opens more than five on a slack area.",
+    "trap": "",
+    "tools": "Single pulses, lowest energy that works"
+   },
+   {
+    "t": "Finish the cross",
+    "say": "Now shoot from 3 to 9 o’clock. The corners fold back and leave a clear opening of about 3.5 to 4 mm.",
+    "pearl": "Fewer pulses, less debris, less pressure. Cut across the middle last if you worry about a mark on the implant.",
+    "trap": "Big loose flaps left floating in the visual axis.",
+    "tools": ""
+   },
+   {
+    "t": "Check and warn",
+    "say": "Measure the pressure after about an hour. Give anti-inflammatory drops for a few days if your unit does.",
+    "pearl": "Explain floaters for a day or two. Then give the rule: flashes, a shower of new floaters or a curtain means come the same day.",
+    "trap": "Forgetting that short-sighted eyes have a higher risk of retinal detachment.",
+    "tools": ""
+   }
+  ],
+  "before": "Cloudy capsule: blur and glare.",
+  "after": "A clear central opening."
+ },
+ "lpi": {
+  "name": "Laser iridotomy",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Who needs it",
+    "say": "The iris rests on the lens and fluid struggles to reach the front. It collects behind the iris, pushes it forwards and narrows the angle.",
+    "pearl": "Prove it with gonioscopy in a dark room, with a short beam that does not cross the pupil.",
+    "trap": "Not everyone with a narrow angle needs laser. Treat angle closure with raised pressure or adhesions, an attack in either eye, and suspects at high risk.",
+    "tools": "Gonioscopy lens"
+   },
+   {
+    "t": "Make the iris thin",
+    "say": "Pilocarpine 2% makes the pupil small and stretches the iris. Add a drop against a pressure rise, and an anaesthetic drop.",
+    "pearl": "A stretched iris is thinner and opens with less energy.",
+    "trap": "",
+    "tools": "Pilocarpine, apraclonidine or brimonidine"
+   },
+   {
+    "t": "Choose the spot",
+    "say": "Place the contact lens. Pick a crypt, where the iris is thin, in its outer third. Stay under the upper lid, or choose the temporal side.",
+    "pearl": "A crypt can save you half the energy.",
+    "trap": "Straight up at 12 o’clock: gas bubbles gather there and hide the view. A hole at the lid edge can let in a line of stray light.",
+    "tools": "Iridotomy contact lens"
+   },
+   {
+    "t": "Brown iris: thin it first",
+    "say": "A thick brown iris is best thinned with short argon or green burns. They also seal the small vessels.",
+    "pearl": "This two-step method uses less YAG energy and bleeds less. Light irides can go straight to YAG.",
+    "trap": "",
+    "tools": "Argon or green laser, short pulses"
+   },
+   {
+    "t": "Break through with YAG",
+    "say": "Focus within the iris and fire single YAG pulses. Success is sudden: a plume of pigment pours through and the chamber deepens.",
+    "pearl": "If it bleeds, press on the contact lens for a minute. The bleeding stops.",
+    "trap": "Firing on once it is open. The next pulse hits the lens.",
+    "tools": "Nd:YAG laser, a few mJ, single pulses"
+   },
+   {
+    "t": "The iris falls back",
+    "say": "Fluid takes the new short cut, the pressure on both sides of the iris evens out, and the angle opens.",
+    "pearl": "Aim for a hole of at least 0.2 mm. Confirm it by seeing the lens through it, not only by a red glow.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Check afterwards",
+    "say": "Measure the pressure at about one hour. Give a short course of steroid drops. See the patient again and repeat the gonioscopy.",
+    "pearl": "If the angle is still closed with an open hole, think of plateau iris or a bulky lens.",
+    "trap": "Forgetting the other eye.",
+    "tools": ""
+   }
+  ],
+  "before": "Fluid is trapped behind the iris and the angle is narrow.",
+  "after": "Fluid passes through the hole; the iris lies flat and the angle is open."
+ },
+ "paedcat": {
+  "name": "Childhood cataract",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Timing is everything",
+    "say": "A dense cataract from birth is removed by about 4 to 6 weeks of age if it is in one eye, and by about 6 to 10 weeks if in both. A child who gets it later needs prompt surgery too. Examine and measure both eyes under the same anaesthetic.",
+    "pearl": "The brain learns to see in these weeks. A perfect operation done late gives poor sight.",
+    "trap": "Operating earlier than about 4 weeks raises the risk of glaucoma.",
+    "tools": "Anaesthetist for children, A-scan, keratometry, pressure check"
+   },
+   {
+    "t": "Two small openings",
+    "say": "Make two small side ports, one for water and one for the working instrument. Fill the chamber with thick viscoelastic.",
+    "pearl": "A child’s eye is soft and collapses easily. Snug openings keep it formed.",
+    "trap": "",
+    "tools": "MVR blade, high-viscosity viscoelastic"
+   },
+   {
+    "t": "Open the front capsule",
+    "say": "Stain the capsule with trypan blue. Tear a round opening of about 5 mm. The capsule is stretchy, so aim smaller than you want.",
+    "pearl": "Take hold again often and pull towards the centre. In babies many surgeons cut the opening with the vitrectomy cutter.",
+    "trap": "Pulling round the edge, as in an adult. The tear runs out.",
+    "tools": "Trypan blue, capsule forceps"
+   },
+   {
+    "t": "Suck the lens out",
+    "say": "The lens is soft. It comes out with suction alone, with no ultrasound. Clean every scrap from the edge of the bag.",
+    "pearl": "Cells left behind grow fast in a child. Take your time here.",
+    "trap": "",
+    "tools": "Two-handed irrigation and aspiration"
+   },
+   {
+    "t": "Open the back capsule",
+    "say": "In young children, open the back capsule too: a round opening 1 to 1.5 mm smaller than the lens implant.",
+    "pearl": "Left whole, it turns cloudy in almost every young child, and a toddler will not sit at a laser.",
+    "trap": "Leaving it closed in a child under about 5 to 8 years without a plan for laser.",
+    "tools": "Capsule forceps, or the vitrectomy cutter"
+   },
+   {
+    "t": "Take the front of the vitreous",
+    "say": "Remove a little vitreous just behind the opening with the cutter.",
+    "pearl": "The front vitreous face is the scaffold on which new haze grows. Up to about 5 years, this step belongs with the last one.",
+    "trap": "",
+    "tools": "Vitrectomy cutter, separate infusion"
+   },
+   {
+    "t": "A lens now, or later?",
+    "say": "In an older child, place a foldable lens in the bag. In a baby, most surgeons leave the eye without an implant at first and use a contact lens or glasses.",
+    "pearl": "Aim to leave a young child long-sighted. The eye keeps growing and drifts towards short sight.",
+    "trap": "Using an adult target power in a two-year-old.",
+    "tools": "Foldable acrylic lens, injector"
+   },
+   {
+    "t": "Stitch every opening",
+    "say": "Close each opening with a 10-0 absorbable stitch, however small. Give antibiotic and steroid.",
+    "pearl": "Children rub, and their soft sclera does not seal itself.",
+    "trap": "",
+    "tools": "10-0 polyglactin"
+   },
+   {
+    "t": "Now the real work starts",
+    "say": "Glasses or a contact lens within a week or two, patching of the better eye when needed, and strong steroid drops at first.",
+    "pearl": "Check the pressure at every visit for life. Glaucoma can appear years after a perfect operation.",
+    "trap": "A family that thinks the operation was the cure. Explain the years ahead before you start.",
+    "tools": ""
+   }
+  ],
+  "before": "",
+  "after": ""
+ },
+ "yamane": {
+  "name": "Sutureless scleral lens (Yamane)",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "No capsule to hold a lens",
+    "say": "The eye has no capsule support. Put in an infusion and remove the vitreous fully, so that nothing catches on the lens.",
+    "pearl": "Choose a three-piece lens with tough haptics, such as PVDF. They bend without breaking.",
+    "trap": "A one-piece acrylic lens. Its thick haptics cannot be used here.",
+    "tools": "Vitrectomy cutter, infusion"
+   },
+   {
+    "t": "Mark two points",
+    "say": "Mark two points exactly 180 degrees apart, each 2 mm behind the limbus.",
+    "pearl": "Everything depends on this step. Unequal marks give a tilted or off-centre lens.",
+    "trap": "",
+    "tools": "Toric marker, caliper"
+   },
+   {
+    "t": "First needle",
+    "say": "Pass a 30 gauge thin-wall needle through the sclera at the first mark. Slant it to make a long tunnel, then bring the tip behind the iris into the pupil.",
+    "pearl": "The slant is what holds the lens and seals the hole. Use the same angle on both sides.",
+    "trap": "Going straight in. A short tunnel leaks and lets the haptic slip.",
+    "tools": "30 gauge thin-wall needle, bent, on a syringe"
+   },
+   {
+    "t": "Lens in, first haptic docked",
+    "say": "Inject the lens into the eye. Hold the first haptic with fine forceps and thread its tip into the needle.",
+    "pearl": "Leave the needle in place, still loaded. It parks the first haptic while you work on the second.",
+    "trap": "Letting go of the lens over the open vitreous. Keep the back haptic in the wound until the front one is safe.",
+    "tools": "Injector, 25 gauge forceps"
+   },
+   {
+    "t": "Second needle and haptic",
+    "say": "Pass the second needle at the opposite mark in the same way. Thread the second haptic into it.",
+    "pearl": "The second one is always harder. Bring the needle to the haptic, not the haptic to the needle.",
+    "trap": "",
+    "tools": "Second 30 gauge needle, forceps"
+   },
+   {
+    "t": "Draw both needles out",
+    "say": "Pull both needles out together, slowly. Each haptic follows its needle and appears on the surface.",
+    "pearl": "Both at once keeps the lens level.",
+    "trap": "",
+    "tools": "Two steady hands"
+   },
+   {
+    "t": "Make the flange",
+    "say": "Hold the cautery close to each haptic end, without touching. The tip melts back into a small round bulb.",
+    "pearl": "Make both bulbs the same size. If the lens sits to one side, trim that haptic a little before you melt it.",
+    "trap": "A bulb that is too big will not go into the tunnel. One that is too small slides through.",
+    "tools": "Low-heat cautery"
+   },
+   {
+    "t": "Bury it",
+    "say": "Push each flange back into the sclera until it lies flush, under the conjunctiva.",
+    "pearl": "You should feel nothing when you slide a forceps over it.",
+    "trap": "A flange left on the surface wears through and opens a path for infection.",
+    "tools": "Smooth forceps"
+   },
+   {
+    "t": "Check and close",
+    "say": "Make sure that the lens is centred and level. Make a small hole in the iris if the lens could block the pupil. Close the wound and check for leaks.",
+    "pearl": "Look at the retina before you finish, and check the pressure the same day.",
+    "trap": "",
+    "tools": "10-0 nylon, sponge"
+   }
+  ],
+  "before": "No natural lens and no capsule: the eye cannot focus.",
+  "after": "The lens hangs from two flanges held in the sclera."
+ },
+ "goniotomy": {
+  "name": "Goniotomy",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Examine under anaesthetic",
+    "say": "A baby with watering, light sensitivity and large, cloudy corneas. Measure pressure and corneal diameter, look for breaks in Descemet’s membrane, the angle and the optic disc.",
+    "pearl": "A diameter over 12 mm in the first year is a warning sign. Drops only buy time; surgery is the treatment.",
+    "trap": "Calling it a blocked tear duct. A blocked duct does not make a baby hide from light.",
+    "tools": "Tonometer, calipers, goniolens"
+   },
+   {
+    "t": "Tilt and place the lens",
+    "say": "Turn the baby’s head away and tilt the microscope towards you. Place a surgical goniolens on viscoelastic.",
+    "pearl": "You need a cornea clear enough to see the angle. If it is too cloudy, do a trabeculotomy from outside instead.",
+    "trap": "",
+    "tools": "Direct surgical goniolens"
+   },
+   {
+    "t": "Cross the chamber",
+    "say": "Go in through clear cornea on the side opposite the angle you will treat. Pass the blade over the iris, with the chamber deep.",
+    "pearl": "Fill the chamber with viscoelastic first. It protects the lens and holds the iris back.",
+    "trap": "Dipping towards the pupil. The clear lens of a baby is just beneath.",
+    "tools": "Goniotomy knife or a 25 gauge needle on a syringe"
+   },
+   {
+    "t": "Engage the meshwork",
+    "say": "Touch the front part of the meshwork, just behind Schwalbe’s line, and go in only a fraction of a millimetre.",
+    "pearl": "You should feel almost nothing. Resistance means that you are too deep.",
+    "trap": "",
+    "tools": "Blade tip only"
+   },
+   {
+    "t": "Sweep along the angle",
+    "say": "Sweep the blade smoothly round for 4 to 5 clock hours. An assistant turns the eye to bring more angle to the blade.",
+    "pearl": "A white line opens behind the blade and the iris drops back. That is the sign that you are at the right level.",
+    "trap": "A brown line or bleeding at once means too far back.",
+    "tools": "Goniotomy knife"
+   },
+   {
+    "t": "The angle opens",
+    "say": "The iris falls back and a little blood flows from the canal into the chamber.",
+    "pearl": "This backflow is good news: the canal is open.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Wash out and close",
+    "say": "Wash out the viscoelastic and the blood. Close the small wound with an absorbable stitch. Keep the head raised afterwards.",
+    "pearl": "Examine again under anaesthetic in a few weeks. The other part of the angle can be treated if the pressure is still high.",
+    "trap": "Forgetting the eyesight. These children need glasses and patching too.",
+    "tools": "10-0 absorbable suture"
+   }
+  ],
+  "before": "The iris is attached far forward and fluid cannot get out.",
+  "after": "The inner wall is open and fluid reaches the canal."
+ },
+ "trabeculotomy": {
+  "name": "Trabeculotomy",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "When the cornea is cloudy",
+    "say": "The aim is the same as in goniotomy: to open the way into Schlemm’s canal. Here you reach it from outside, so you do not need a clear view of the angle.",
+    "pearl": "Results are similar to goniotomy when both are possible. The state of the cornea decides.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Conjunctiva and scleral flap",
+    "say": "Open the conjunctiva at the limbus and lift a partial-thickness flap of sclera, hinged at the cornea.",
+    "pearl": "Keep good conjunctiva above untouched if you can. This child may need a trabeculectomy one day.",
+    "trap": "",
+    "tools": "Spring scissors, crescent blade"
+   },
+   {
+    "t": "Find the canal",
+    "say": "Make a small radial cut across the grey-white junction and deepen it slowly, until clear fluid or a little blood wells up.",
+    "pearl": "The canal lies where the blue-grey zone meets white sclera, at the scleral spur.",
+    "trap": "Going too deep and straight into the chamber. The iris comes out and the canal is lost.",
+    "tools": "Fine blade, high magnification"
+   },
+   {
+    "t": "Thread the probe",
+    "say": "Slide one arm of the trabeculotome into the canal. The outer arm lies on the surface and shows you where the inner one is.",
+    "pearl": "It should glide. If it does not, take it out and look again.",
+    "trap": "",
+    "tools": "Trabeculotome, right and left"
+   },
+   {
+    "t": "Turn it into the chamber",
+    "say": "Rotate the probe gently, parallel to the iris. It tears through the inner wall of the canal into the front chamber.",
+    "pearl": "Watch the iris as you turn. It must not move.",
+    "trap": "Turning backwards into the iris, or forwards into the cornea.",
+    "tools": "Trabeculotome"
+   },
+   {
+    "t": "Repeat on the other side",
+    "say": "Use the mirror-image probe the other way. The two sweeps open about 100 to 120 degrees. A suture or a lighted catheter can open the full circle in one sitting.",
+    "pearl": "A little blood in the chamber is expected and clears in days.",
+    "trap": "",
+    "tools": "Second trabeculotome, or suture or microcatheter"
+   },
+   {
+    "t": "Close",
+    "say": "Close the flap firmly with 10-0 stitches, then the conjunctiva. Unlike a trabeculectomy, no fluid should leak here.",
+    "pearl": "Combine it with a trabeculectomy at the same site if the disease is severe.",
+    "trap": "",
+    "tools": "10-0 nylon, 8-0 polyglactin"
+   }
+  ],
+  "before": "The inner wall of the canal blocks the flow.",
+  "after": "The inner wall is open and fluid drains."
+ },
+ "migs": {
+  "name": "MIGS: trabecular stent",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Who is it for?",
+    "say": "Mild to moderate open-angle glaucoma, usually at the same sitting as cataract surgery, to lower the pressure a little and cut down on drops.",
+    "pearl": "The lowest pressure it can give is about that of the veins outside, in the middle teens. If the target is lower, choose another operation.",
+    "trap": "A narrow or scarred angle, or active new vessels.",
+    "tools": "Gonioscopy done and recorded beforehand"
+   },
+   {
+    "t": "Set up the view",
+    "say": "Turn the patient’s head about 30 degrees or more away from you and tilt the microscope towards you. Fill the chamber and rest the goniolens lightly on the cornea.",
+    "pearl": "The view is the operation. Do not start until the meshwork is sharp across the whole field.",
+    "trap": "Pressing on the cornea. It wrinkles and the angle vanishes.",
+    "tools": "Surgical goniolens, viscoelastic"
+   },
+   {
+    "t": "Know your landmarks",
+    "say": "From cornea to iris: Schwalbe’s line, the pigmented meshwork, the white scleral spur, then the brown ciliary band.",
+    "pearl": "Lower the pressure in the eye for a moment. Blood runs back into the canal and paints a red line for you to aim at.",
+    "trap": "",
+    "tools": "Time and patience"
+   },
+   {
+    "t": "Place the first stent",
+    "say": "Bring the injector across the chamber. Touch the meshwork, press until it dimples slightly, and release the stent.",
+    "pearl": "Go in at right angles. The flange should sit flat on the meshwork.",
+    "trap": "Too far back lands in the ciliary band and bleeds. Too far forward sits uselessly in the cornea.",
+    "tools": "Preloaded stent injector"
+   },
+   {
+    "t": "Place the second",
+    "say": "Move along about two clock hours and place another.",
+    "pearl": "Aim near the larger collector channels, often in the lower nasal part of the angle.",
+    "trap": "",
+    "tools": "Same injector"
+   },
+   {
+    "t": "Look for backflow",
+    "say": "Let the pressure fall. A wisp of blood from each stent shows that it lies in the canal.",
+    "pearl": "If a stent looks loose or buried, take it out now. It is far harder next week.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "The other routes",
+    "say": "Other MIGS use other ways out. 1: a stent into the canal. 2: opening the canal wall with a blade or a thread. 3: the space under the sclera beside the choroid. 4: a soft tube to a small bleb under the conjunctiva.",
+    "pearl": "Routes 1 and 2 are the safest and the mildest. Route 4 lowers the pressure most and needs bleb care for life.",
+    "trap": "Not all devices are sold in every country, and one under-sclera stent was withdrawn for corneal cell loss.",
+    "tools": ""
+   },
+   {
+    "t": "Wash out and review",
+    "say": "Remove all the viscoelastic and check the wounds. Expect a little blood in the chamber for a few days.",
+    "pearl": "Do not stop the drops on day one. Reduce them once the pressure shows that the eye can manage.",
+    "trap": "",
+    "tools": "Irrigation and aspiration"
+   }
+  ],
+  "before": "The meshwork resists and the pressure rises.",
+  "after": "The stent lets fluid pass straight into the canal."
+ },
+ "dalk": {
+  "name": "DALK (big bubble)",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Why keep the back layer",
+    "say": "In keratoconus or a scar, the front of the cornea is ill but the endothelium is healthy. DALK replaces the front and leaves the patient’s own endothelium.",
+    "pearl": "No donor endothelium means no endothelial rejection, and a stronger eye.",
+    "trap": "A deep scar, or an old split in Descemet’s membrane from hydrops. The big bubble will burst there.",
+    "tools": "OCT of the cornea, endothelial count"
+   },
+   {
+    "t": "Cut most of the way",
+    "say": "Cut a circle of about 8 mm with a trephine, to 60 to 80 per cent of the depth.",
+    "pearl": "Set the depth from the thinnest reading on that circle, not from the centre.",
+    "trap": "Going through. The case becomes a full-thickness graft.",
+    "tools": "Suction trephine with a depth guard"
+   },
+   {
+    "t": "Make the big bubble",
+    "say": "Pass a 27 or 30 gauge needle, bevel down, deep into the stroma towards the centre. Inject air firmly. The cornea turns white and a round disc of air pops into place.",
+    "pearl": "The deeper the needle, the better the bubble. Watch for a clear, round edge that spreads from the centre.",
+    "trap": "Forcing more air once the disc is formed. It can burst the back layer.",
+    "tools": "Needle or DALK cannula, 5 ml syringe with air"
+   },
+   {
+    "t": "Prove it",
+    "say": "Put a small air bubble into the front chamber. If it stays at the edge and cannot reach the middle, the big bubble is bulging backwards and all is well.",
+    "pearl": "Letting out a little fluid at the same time softens the eye for the next steps.",
+    "trap": "",
+    "tools": "Side-port blade, small air bubble"
+   },
+   {
+    "t": "Shave the front",
+    "say": "Remove the front two thirds of the stroma with a crescent blade. Leave a thin layer over the bubble.",
+    "pearl": "It gives you a clear look at what is beneath.",
+    "trap": "",
+    "tools": "Crescent blade"
+   },
+   {
+    "t": "Open the bubble, clear the rest",
+    "say": "Put viscoelastic on the surface, then make a quick nick into the bubble. The air escapes. Fill the space with viscoelastic and cut the last stroma away in four quarters.",
+    "pearl": "The bared layer is glass-smooth and the pupil looks jet black.",
+    "trap": "If you make a small hole, do not panic. Put air in the front chamber and carry on gently; only a big tear needs a full-thickness graft.",
+    "tools": "15 degree blade, blunt scissors, viscoelastic"
+   },
+   {
+    "t": "Prepare the donor",
+    "say": "Punch the donor button, stain it, and peel off its Descemet’s membrane and endothelium.",
+    "pearl": "Leave none behind. A donor that keeps its back layer can trap fluid and will not stick.",
+    "trap": "",
+    "tools": "Punch, trypan blue, dry sponge, forceps"
+   },
+   {
+    "t": "Stitch it in",
+    "say": "Wash all viscoelastic from the bed. Lay the donor in place and suture it with 10-0 nylon at about 90 per cent depth.",
+    "pearl": "You can adjust the stitches later to reduce astigmatism.",
+    "trap": "Viscoelastic left in the space between them. It makes a second chamber.",
+    "tools": "10-0 nylon, 16 separate stitches or a running one"
+   },
+   {
+    "t": "Look for a gap",
+    "say": "Check for fluid between donor and host. If there is any, an air bubble in the front chamber presses them together.",
+    "pearl": "Drops are needed for less time than after a full-thickness graft, but stitches still loosen. Teach the patient to come the same day for redness or pain.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "Scarred front layers, healthy back layer.",
+  "after": "New front layers, the patient’s own endothelium."
+ },
+ "crosslinking": {
+  "name": "Corneal cross-linking (C3R)",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Is it getting worse?",
+    "say": "Treat keratoconus that is progressing: steepening of about 1 D or more, or thinning, on repeat scans. Young patients progress fastest.",
+    "pearl": "The aim is to stop the disease, not to remove glasses. Say this more than once.",
+    "trap": "Forgetting to stop the eye rubbing. It undoes the treatment.",
+    "tools": "Corneal tomography, repeated"
+   },
+   {
+    "t": "Remove the epithelium",
+    "say": "Numb the eye. Remove the central 8 to 9 mm of epithelium. Riboflavin cannot cross it.",
+    "pearl": "Spare the limbus. Its stem cells rebuild the surface.",
+    "trap": "",
+    "tools": "Blunt blade or brush, sometimes 20% alcohol"
+   },
+   {
+    "t": "Soak with riboflavin",
+    "say": "Put 0.1% riboflavin on the cornea every two minutes for about 30 minutes.",
+    "pearl": "Newer solutions without dextran soak in faster and thin the cornea less. Follow the maker’s times.",
+    "trap": "",
+    "tools": "Riboflavin 0.1%"
+   },
+   {
+    "t": "Look and measure",
+    "say": "With blue light, look for a yellow-green glow in the front chamber: the soak is complete. Then measure the thickness.",
+    "pearl": "Measure again now, not from this morning’s scan. The cornea thins during the soak.",
+    "trap": "",
+    "tools": "Slit lamp with blue filter, ultrasound pachymeter"
+   },
+   {
+    "t": "Is it thick enough?",
+    "say": "You need 400 microns without epithelium. If it is thinner, swell it with a low-salt riboflavin solution and measure again, or use a modified protocol.",
+    "pearl": "The number protects the endothelium: the light is almost used up by that depth.",
+    "trap": "Going ahead at 380 because the machine is ready. Lost endothelial cells do not come back.",
+    "tools": "Hypo-osmolar riboflavin"
+   },
+   {
+    "t": "Ultraviolet light",
+    "say": "Standard treatment is 3 mW/cm² for 30 minutes. A faster one is 9 mW/cm² for 10 minutes. Both give 5.4 J/cm². Keep adding riboflavin.",
+    "pearl": "The yellow dye does two jobs: it makes the cross-links and it shields the deeper layers.",
+    "trap": "A wandering eye. Keep checking that the light is centred.",
+    "tools": "UVA lamp, 365 to 370 nm"
+   },
+   {
+    "t": "Heal and follow",
+    "say": "Place a bandage contact lens. Give antibiotic drops and good pain relief. Remove the lens when the surface has healed, usually in 3 to 5 days.",
+    "pearl": "The cornea looks slightly hazy for a few months and the reading may be worse before it settles. Tell the patient beforehand.",
+    "trap": "Increasing pain, a white spot or falling vision is infection until proven otherwise.",
+    "tools": "Bandage contact lens"
+   }
+  ],
+  "before": "",
+  "after": ""
+ },
+ "lasik": {
+  "name": "LASIK",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Choose the right cornea",
+    "say": "Map the front and back of the cornea and its thickness, after time without contact lenses. Look for early keratoconus. Check for dry eye and a stable prescription.",
+    "pearl": "Plan the sum first: thickness, minus the flap, minus the tissue the laser removes. Most surgeons keep at least 280 to 300 microns behind.",
+    "trap": "Treating a suspicious map because the numbers fit. Ectasia is what screening is for.",
+    "tools": "Tomography, pachymetry, tear tests"
+   },
+   {
+    "t": "Mark and centre",
+    "say": "Put marks across the edge of the future flap. They help you to line it up afterwards.",
+    "pearl": "Check the name, the eye, the numbers and the axis aloud with the team.",
+    "trap": "",
+    "tools": "Marker pen, speculum, anaesthetic drops"
+   },
+   {
+    "t": "Cut the flap",
+    "say": "The suction ring holds the eye still. A femtosecond laser makes thousands of tiny bubbles in one flat sheet, about 100 to 120 microns down, then cuts up to the surface and leaves a hinge.",
+    "pearl": "A microkeratome does the same with an oscillating blade. Confirm the suction before either one starts.",
+    "trap": "If suction is lost, stop. Do not try to finish by hand.",
+    "tools": "Femtosecond laser with suction ring"
+   },
+   {
+    "t": "Lift it",
+    "say": "Slide a spatula across under the flap and fold it back over its hinge.",
+    "pearl": "The bed starts to dry at once, and a dry cornea is over-treated. Be ready with the laser.",
+    "trap": "",
+    "tools": "Flap spatula"
+   },
+   {
+    "t": "Reshape with the excimer laser",
+    "say": "Each pulse removes a fraction of a micron. For short sight, more is taken from the centre, so that the cornea becomes flatter.",
+    "pearl": "The tracker follows the eye, but keep your foot ready: pause if the patient looks away.",
+    "trap": "Fluid on the bed. It blocks the laser and leaves a raised spot.",
+    "tools": "Excimer laser, 193 nm"
+   },
+   {
+    "t": "Float it back",
+    "say": "Rinse under the flap, lay it back and let it settle. Stroke it smooth from the hinge outwards and dry the edge.",
+    "pearl": "Line up the marks and check that the gap is even all the way round.",
+    "trap": "Rushing off. Wait two or three minutes and ask for a blink: the flap must not move.",
+    "tools": "Irrigation cannula, damp sponge"
+   },
+   {
+    "t": "Before going home",
+    "say": "Look at the slit lamp for wrinkles or debris. Give antibiotic, steroid and lubricant drops, and shields for sleep.",
+    "pearl": "See the patient next day. Sand-like haze under the flap is DLK, and it needs strong steroid straight away.",
+    "trap": "Rubbing. The flap can shift for weeks, and a blow can move it even years later.",
+    "tools": ""
+   }
+  ],
+  "before": "Short sight: light meets in front of the retina.",
+  "after": "A flatter cornea moves the focus on to the retina."
+ },
+ "smile": {
+  "name": "SMILE",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Plan",
+    "say": "SMILE takes a thin lens-shaped piece, the lenticule, out of the cornea through a cut of 2 to 4 mm. It treats short sight and astigmatism. The screening is the same as for LASIK.",
+    "pearl": "There is no flap, so nothing can be knocked loose. That suits contact sports.",
+    "trap": "A very small prescription. The lenticule is thin and tears.",
+    "tools": "Tomography, stable prescription"
+   },
+   {
+    "t": "Dock",
+    "say": "The patient looks at a green light as the curved contact glass meets the cornea. Gentle suction then holds the eye.",
+    "pearl": "Centre on the patient’s own fixation. There is no tracker to correct it later.",
+    "trap": "",
+    "tools": "Femtosecond laser with curved contact glass"
+   },
+   {
+    "t": "Three cuts, one laser",
+    "say": "First the back surface of the lenticule, from the edge inwards. Then the front surface, from the centre outwards. Last, the small opening.",
+    "pearl": "The back goes first because the bubbles of a front cut would hide it.",
+    "trap": "If suction is lost, stop and follow the maker’s rules. How far the cut had gone decides what to do next.",
+    "tools": "Femtosecond laser, about 30 seconds"
+   },
+   {
+    "t": "Free the front plane",
+    "say": "Open the small cut. Find the front plane first and sweep a blunt spatula across it.",
+    "pearl": "Mark both edges at the opening before you sweep. Then you always know which plane you are in.",
+    "trap": "Freeing the back plane first. The lenticule then sticks to the cap and is very hard to find.",
+    "tools": "Blunt lenticule spatula"
+   },
+   {
+    "t": "Free the back plane",
+    "say": "Now sweep under the lenticule in the same way.",
+    "pearl": "Keep the spatula flat and let it follow the curve.",
+    "trap": "",
+    "tools": "Same spatula"
+   },
+   {
+    "t": "Take it out",
+    "say": "Hold the lenticule with fine forceps and draw it out through the small cut. The cap sinks and the front of the cornea becomes flatter.",
+    "pearl": "Spread it out on the cornea and look at it. A whole circle means that nothing is left behind.",
+    "trap": "A missing piece causes irregular astigmatism. Look for it now.",
+    "tools": "Lenticule forceps"
+   },
+   {
+    "t": "Rinse and smooth",
+    "say": "Rinse gently and stroke the cap from the centre outwards to press out any fluid.",
+    "pearl": "Vision returns over a day or two, a little slower than after LASIK. The surface nerves are mostly spared, so dryness tends to be milder.",
+    "trap": "",
+    "tools": "Irrigation cannula, damp sponge"
+   }
+  ],
+  "before": "Short sight: light meets in front of the retina.",
+  "after": "A flatter cornea moves the focus on to the retina."
+ },
+ "icl": {
+  "name": "ICL (implantable collamer lens)",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Will it fit?",
+    "say": "For moderate or high short sight, or a cornea that is unsuitable for laser. Measure the chamber depth, the endothelial cell count, the angle and the width of the eye.",
+    "pearl": "The chamber should be about 2.8 to 3 mm deep or more, measured from the endothelium. The maker’s calculator gives the lens size.",
+    "trap": "Guessing the size. Too small touches the natural lens; too large crowds the angle.",
+    "tools": "Anterior segment OCT or tomography, cell count"
+   },
+   {
+    "t": "Openings",
+    "say": "Dilate the pupil widely. Make two small side ports and a 3 mm wound in clear cornea on the temple side. Fill the chamber with a soft, easily removed viscoelastic.",
+    "pearl": "Do not overfill. A tight chamber pushes the lens back at you.",
+    "trap": "",
+    "tools": "Side-port blade, 3 mm keratome, dispersive or methylcellulose viscoelastic"
+   },
+   {
+    "t": "Load it the right way up",
+    "say": "Look at the lens under the microscope. Find the small orientation marks, fold it without twisting and draw it into the cartridge.",
+    "pearl": "Check the marks again once it is in the cartridge. A straight lens opens the right way up.",
+    "trap": "A twist in the cartridge. The lens flips as it opens.",
+    "tools": "Cartridge, soft-tipped forceps"
+   },
+   {
+    "t": "Inject slowly",
+    "say": "Inject it in front of the iris and let it unfold on its own. Check the marks before you touch it.",
+    "pearl": "The marks should sit at the leading right and trailing left corners. If they are the other way round, the lens is upside down: take it out.",
+    "trap": "Turning a flipped lens inside the eye. It scrapes the natural lens and the cornea.",
+    "tools": "Injector"
+   },
+   {
+    "t": "Tuck the corners",
+    "say": "Slide each of the four footplates under the iris, one at a time.",
+    "pearl": "Touch only the corners. Press down and turn slightly.",
+    "trap": "Crossing the centre. Touching the optic can bruise the natural lens behind it and start a cataract.",
+    "tools": "Blunt ICL manipulator"
+   },
+   {
+    "t": "Line it up",
+    "say": "If the lens is toric, turn it by a few degrees to its planned axis. Centre it.",
+    "pearl": "The makers’ plan asks for only a small turn from the horizontal, so mark the eye with the patient sitting up.",
+    "trap": "",
+    "tools": "Axis marks, manipulator"
+   },
+   {
+    "t": "Clear and close",
+    "say": "Wash out every trace of viscoelastic, from in front of the lens and gently from behind. Make the pupil small and seal the wounds.",
+    "pearl": "The hole in the centre lets fluid through, so newer lenses need no iridotomy. Lenses without a hole still do.",
+    "trap": "",
+    "tools": "Irrigation and aspiration, miotic"
+   },
+   {
+    "t": "Check the vault",
+    "say": "The vault is the gap between the ICL and the natural lens. About 250 to 750 microns is ideal, or half to one and a half times the thickness of the cornea.",
+    "pearl": "Measure the pressure within a few hours and again next day. Left-over viscoelastic is the usual cause of an early rise.",
+    "trap": "Discharging for life. Vault, pressure, lens and cell count need checking every year.",
+    "tools": "Slit lamp, anterior segment OCT"
+   }
+  ],
+  "before": "High short sight: light meets well in front of the retina.",
+  "after": "The added lens moves the focus on to the retina."
+ },
+ "macularhole": {
+  "name": "Macular hole surgery",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "What went wrong",
+    "say": "The vitreous pulled on the centre of the macula and left a full-thickness hole. Straight lines look bent and the middle of a face is missing.",
+    "pearl": "Measure the narrowest width on OCT. Small, recent holes close best.",
+    "trap": "Mistaking a pseudo-hole or a partial hole for this. OCT settles it.",
+    "tools": "OCT, Amsler grid"
+   },
+   {
+    "t": "Lift the vitreous off",
+    "say": "Remove the central vitreous. Then use suction near the disc to lift its back surface off the retina.",
+    "pearl": "A few grains of triamcinolone make this clear layer visible. Many holes look open at the back yet still have it attached.",
+    "trap": "Pulling hard close to the hole.",
+    "tools": "Vitrectomy cutter, suction only"
+   },
+   {
+    "t": "Stain the membrane",
+    "say": "Put a little blue dye on the macula to show the internal limiting membrane, the ILM. Wash it away after a few seconds.",
+    "pearl": "Turn the light pipe down and away. Dye and bright light together can harm the retina.",
+    "trap": "",
+    "tools": "Brilliant blue G"
+   },
+   {
+    "t": "Pick up an edge",
+    "say": "Pinch the ILM lightly, away from the centre, and raise a small flap.",
+    "pearl": "Start on the nose side above or below, never on the outer raphe or at the hole.",
+    "trap": "Pinching too deep. A small white or red mark means nerve fibres.",
+    "tools": "End-gripping forceps"
+   },
+   {
+    "t": "Peel in a circle",
+    "say": "Lead the flap round the hole like a capsulorhexis. Clear an area about two disc diameters across or more.",
+    "pearl": "Pull along the surface, not up. Freed from this stiff sheet, the retina can stretch and close the gap.",
+    "trap": "",
+    "tools": "ILM forceps"
+   },
+   {
+    "t": "Large hole: keep a flap",
+    "say": "If the hole is large, over about 400 microns, or old, leave the ILM attached at the edge and fold it over the hole.",
+    "pearl": "The flap acts as a bridge on which the edges can grow together.",
+    "trap": "",
+    "tools": "ILM forceps, a soft touch"
+   },
+   {
+    "t": "Fluid out, gas in",
+    "say": "Check the edge of the retina for tears. Exchange the fluid for air, then for a gas such as SF6.",
+    "pearl": "The gas keeps the hole dry while it seals.",
+    "trap": "Forgetting the edge check. New tears cause detachments later.",
+    "tools": "Soft-tipped cannula, 20% SF6 or air"
+   },
+   {
+    "t": "Face down, then patience",
+    "say": "The patient keeps the face down for some days, as your unit advises. The hole usually closes within the first days; sight improves over months.",
+    "pearl": "About nine in ten holes close. Lines get straighter first, then the letters come.",
+    "trap": "No flying, no mountain travel and no nitrous oxide until the gas has gone. Give the patient a wristband.",
+    "tools": ""
+   }
+  ],
+  "before": "A gap with swollen, raised edges.",
+  "after": "The edges have met and the pit is back."
+ },
+ "pneumatic": {
+  "name": "Pneumatic retinopexy",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Pick the right detachment",
+    "say": "One break, or a few within one clock hour, in the upper two thirds of the retina, in a patient who can hold a head position for days.",
+    "pearl": "The macula still attached, or only just off, gives the most to gain. In the PIVOT trial, suitable eyes ended up seeing slightly better than after vitrectomy.",
+    "trap": "Breaks in the lower third, scar tissue on the retina, or a view too poor to search every clock hour.",
+    "tools": "Indirect ophthalmoscope, scleral depressor"
+   },
+   {
+    "t": "Freeze round the break",
+    "say": "After an anaesthetic block or drops, freeze round the break from outside until the retina just turns white. Or leave this step and laser it once it is flat.",
+    "pearl": "Treat just enough. Too much freezing scatters pigment cells.",
+    "trap": "",
+    "tools": "Cryo probe, indirect ophthalmoscope"
+   },
+   {
+    "t": "Make room",
+    "say": "Take out 0.2 to 0.4 ml of fluid from the front chamber with a fine needle, before the gas or just after it.",
+    "pearl": "A soft eye accepts the gas without a jump in pressure.",
+    "trap": "Touching the natural lens with the needle.",
+    "tools": "30 gauge needle, no plunger"
+   },
+   {
+    "t": "Inject the gas",
+    "say": "Through the pars plana, 3.5 to 4 mm behind the limbus and away from the detached part, inject about 0.5 to 0.6 ml of pure SF6 or 0.3 ml of pure C3F8. Do it in one steady push.",
+    "pearl": "Keep the tip just inside the vitreous and in the growing bubble. One bubble is what you want.",
+    "trap": "Many small bubbles, like fish eggs. One can slip through the break and go under the retina.",
+    "tools": "30 gauge needle, 1 ml syringe"
+   },
+   {
+    "t": "Is the artery open?",
+    "say": "Look at the central retinal artery straight away. If it is shut or pulsing hard, let out more fluid. Pure SF6 doubles in size over about two days; pure C3F8 grows about four times over three.",
+    "pearl": "Ask the patient to count fingers before leaving the couch.",
+    "trap": "",
+    "tools": "Indirect ophthalmoscope, tonometer"
+   },
+   {
+    "t": "Put the gas on the break",
+    "say": "Tilt the head so that the break is at the highest point. The gas closes it, and the retina’s own pump dries the fluid beneath.",
+    "pearl": "Draw the position on paper and give it to the family. Mark an arrow on the forehead that must point at the ceiling.",
+    "trap": "Letting fluid run to the macula. If the detachment hangs close to it, start face down and turn slowly: the gas rolls the fluid away.",
+    "tools": ""
+   },
+   {
+    "t": "Seal it",
+    "say": "If the break was not frozen, laser round it as soon as the retina is flat, usually after one or two days.",
+    "pearl": "Search the whole edge again. New breaks are the commonest reason for failure.",
+    "trap": "",
+    "tools": "Indirect laser"
+   },
+   {
+    "t": "Until the gas goes",
+    "say": "Position for 5 to 8 days. SF6 lasts about 2 weeks and C3F8 about 6 to 8.",
+    "pearl": "About three in four are fixed with this alone, rather more in well-chosen eyes. The rest need a buckle or vitrectomy and still do well.",
+    "trap": "Flying or nitrous oxide with gas in the eye. Either can blind.",
+    "tools": ""
+   }
+  ],
+  "before": "Fluid passes through the break and lifts the retina.",
+  "after": "The break is sealed and the retina is flat."
+ },
+ "rdform": {
+  "name": "How a retinal detachment forms",
+  "idea": 1,
+  "steps": [
+   {
+    "t": "A healthy eye",
+    "say": "The vitreous is a clear gel that fills the eye and touches the retina. The retina is held in place by a constant gentle suction from the layer behind it.",
+    "pearl": "The gel holds on most firmly near the front edge of the retina, around the disc and along the vessels.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "The gel shrinks",
+    "say": "With age, or earlier in short sight, the gel turns partly to liquid and peels off the back of the eye. Most people notice floaters. Where it still pulls on the retina, they see flashes.",
+    "pearl": "The flash is the retina’s only way to say that it is being pulled. It has no pain nerves.",
+    "trap": "New floaters and flashes need a full look at the retina with dilated pupils, within a day or so.",
+    "tools": ""
+   },
+   {
+    "t": "A tear",
+    "say": "If the gel does not let go, it rips the retina. The typical tear is a horseshoe, with its flap still held by the gel. Blood cells pour out as a shower of black dots.",
+    "pearl": "At this point, laser round the tear takes minutes and nearly always prevents a detachment.",
+    "trap": "Reassuring a patient because the sight is still 6/6.",
+    "tools": ""
+   },
+   {
+    "t": "Fluid gets through",
+    "say": "Liquid from the vitreous passes through the tear and lifts the retina off, a little more each hour. The patient sees a shadow in the opposite part of the view.",
+    "pearl": "A tear at the top is urgent: gravity helps the fluid to spread down to the macula.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "The macula comes off",
+    "say": "When fluid reaches the macula, reading and faces are lost. The cells begin to starve, since they feed from the layer they have left.",
+    "pearl": "Macula still on: the same day or the next. Macula off: within days, ideally within a week.",
+    "trap": "Sending the patient home to wait for a routine appointment.",
+    "tools": ""
+   },
+   {
+    "t": "The three keys to repair",
+    "say": "Every operation does the same three things: finds every break, closes it, and seals it with laser or freezing. Gas, oil or a buckle only holds the break shut until the seal is firm.",
+    "pearl": "Once the break is shut, the eye pumps the fluid out by itself, just as it did before.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "",
+  "after": ""
+ },
+ "endodcr": {
+  "name": "Endonasal DCR",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "The same new route, from inside",
+    "say": "The aim is the same as in external DCR: join the tear sac to the nose. Here everything is done through the nostril, so there is no scar on the face.",
+    "pearl": "Results are close to external surgery in trained hands. It also suits a sac that is infected now.",
+    "trap": "A suspected tumour of the sac, or a very narrow nose with a bent septum that has not been dealt with.",
+    "tools": "0 or 30 degree endoscope, camera"
+   },
+   {
+    "t": "Shrink and numb",
+    "say": "Pack the nose with a decongestant for ten minutes. Then inject lignocaine with adrenaline under the lining in front of the middle turbinate.",
+    "pearl": "The lining turns pale. A dry field is half the operation.",
+    "trap": "",
+    "tools": "Decongestant pledgets, long needle"
+   },
+   {
+    "t": "Raise a flap of lining",
+    "say": "Cut the lining down to bone: start about 8 to 10 mm above the root of the middle turbinate, come forward about 8 mm, and go down to just above the lower turbinate. Lift the flap off the bone.",
+    "pearl": "The sac lies higher than most beginners expect. A good part of it is above the root of the turbinate.",
+    "trap": "Starting too low. You open only the duct, and the sac above fills again.",
+    "tools": "Crescent or sickle knife, suction elevator"
+   },
+   {
+    "t": "Remove the bone",
+    "say": "The thin lacrimal bone peels away. Take off the thicker maxilla in front of it with a punch, and use a drill for the hard part higher up.",
+    "pearl": "Keep going until the whole sac is bare, up to its dome.",
+    "trap": "Stopping early because the drill is needed. A small opening is the main cause of failure.",
+    "tools": "Upbiting bone punch, diamond burr"
+   },
+   {
+    "t": "Open the sac",
+    "say": "Pass a probe through the canaliculus and see it tent the sac. Cut the sac from top to bottom over it, and fold the two halves flat like the pages of a book.",
+    "pearl": "Cut where the probe makes a clear tent. If you cannot see metal through a thin wall, there is still bone or a fold in the way.",
+    "trap": "Pushing the probe hard against the common opening. It makes a false hole.",
+    "tools": "Bowman probe, sac knife"
+   },
+   {
+    "t": "Trim to fit",
+    "say": "Trim the flap of nasal lining so that it covers the bare bone but not the opening. The lining of the sac and the lining of the nose should touch.",
+    "pearl": "Lining to lining heals in days. Bare bone heals with scar tissue, which closes holes.",
+    "trap": "",
+    "tools": "Through-cutting forceps, fine scissors"
+   },
+   {
+    "t": "Tube, if needed",
+    "say": "Pass silicone tubes through both canaliculi into the nose and hold them with a clip or a loose knot.",
+    "pearl": "Many surgeons leave the tube out in a simple case. Use it if the common canaliculus was tight.",
+    "trap": "",
+    "tools": "Silicone tube, clip"
+   },
+   {
+    "t": "Keep it clean",
+    "say": "Salt-water rinses start the next day. Clean away crusts with the endoscope after one to two weeks. A tube comes out at about 4 to 6 weeks.",
+    "pearl": "Put a drop of fluorescein in the eye and watch it arrive in the nose. That is success you can see.",
+    "trap": "No nose blowing for a week, and heavy bleeding means come back.",
+    "tools": "Nasal rinses, endoscope"
+   }
+  ],
+  "before": "The duct is blocked and the sac is full.",
+  "after": "Tears pass straight from the sac to the nose, with no skin scar."
+ },
+ "ioweak": {
+  "name": "Inferior oblique recession",
+  "idea": 0,
+  "steps": [
+   {
+    "t": "Up and in",
+    "say": "Under general anaesthesia, pull the eye up and towards the nose. This brings the lower outer quadrant into view. Mark a cut deep in the fornix, about 8 mm from the limbus.",
+    "pearl": "Test the oblique by stretch first. A tight muscle feels like a ridge as the eye rolls over it.",
+    "trap": "Overacting inferior obliques with a head tilt may really be a fourth nerve palsy. Decide before theatre.",
+    "tools": "Speculum, traction suture, marker"
+   },
+   {
+    "t": "Open in the fornix",
+    "say": "Cut the conjunctiva, then Tenon’s layer, down to bare white sclera.",
+    "pearl": "The lower lid hides this cut, and it often needs few sutures.",
+    "trap": "Cutting too far back lets fat into the wound.",
+    "tools": "Westcott scissors, toothed forceps"
+   },
+   {
+    "t": "Hold the two recti",
+    "say": "Pass a muscle hook under the lateral rectus and another under the inferior rectus. Lift the conjunctiva and look into the space between them.",
+    "pearl": "With both recti held, the oblique has only one place to be.",
+    "trap": "",
+    "tools": "Two muscle hooks"
+   },
+   {
+    "t": "Hook the oblique, all of it",
+    "say": "See the back edge of the inferior oblique and sweep a small hook under it. Bring the whole muscle forward and clear its thin sheath.",
+    "pearl": "Look behind the hook for a white gap. A second strip of muscle left behind is the usual reason the overaction returns.",
+    "trap": "Blind sweeps. They tear the vortex vein or break into orbital fat, and the scar that follows pulls the eye down.",
+    "tools": "Small muscle hook, retractor"
+   },
+   {
+    "t": "Suture and detach",
+    "say": "Lock an absorbable suture near the insertion, below the lateral rectus. Then cut the muscle from the eye close to the sclera.",
+    "pearl": "The insertion lies close to the macula on the inside. Keep the tips flat against the sclera and in full view.",
+    "trap": "",
+    "tools": "6-0 absorbable suture, blunt scissors"
+   },
+   {
+    "t": "Measure from the inferior rectus",
+    "say": "Find the outer end of the inferior rectus insertion. Mark a point about 3 mm behind it and 2 mm to the outer side.",
+    "pearl": "Measure from the muscle, not from the limbus. That is how the result stays the same from eye to eye.",
+    "trap": "Moving the insertion level with, or in front of, the inferior rectus turns the muscle into one that holds the eye down. Do that only by plan.",
+    "tools": "Caliper, marker"
+   },
+   {
+    "t": "Fix it at the new place",
+    "say": "Pass the needles through half the thickness of the sclera at the mark and tie. The muscle is now shorter in reach and pulls less.",
+    "pearl": "Keep the needle visible through the sclera all the way.",
+    "trap": "Bunching the muscle, or spreading it wide to the outer side. Both can limit looking up.",
+    "tools": "Spatulated needle, needle holder"
+   },
+   {
+    "t": "Check and close",
+    "say": "Check for bleeding and for any fibres still attached. Let the conjunctiva fall back, and close it with one to three fine sutures.",
+    "pearl": "If both eyes overact, operate on both. Operating on one often uncovers the other.",
+    "trap": "",
+    "tools": "8-0 absorbable suture"
+   }
+  ],
+  "before": "The right eye shoots up as it turns in.",
+  "after": "Both eyes stay level."
+ },
+ "aqueous": {
+  "name": "Aqueous flow and angle closure",
+  "idea": 1,
+  "steps": [
+   {
+    "t": "Made behind the iris",
+    "say": "The ciliary body makes clear fluid all day, about 2 to 3 microlitres a minute. It enters the space behind the iris.",
+    "pearl": "Timolol, dorzolamide and acetazolamide work here. They turn the tap down.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Through the pupil",
+    "say": "It slips between the iris and the lens, comes through the pupil and turns over slowly in the front chamber.",
+    "pearl": "Fluid rises near the warm iris and sinks near the cool cornea. That is why cells and pigment settle low on the cornea.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Out by two doors",
+    "say": "Most of it leaves through the trabecular meshwork into Schlemm’s canal and the veins. The rest seeps back through the ciliary muscle.",
+    "pearl": "Prostaglandin drops open the second door. Trabecular stents and goniotomy work on the first.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "The pupil gets tight",
+    "say": "In a small eye with a thick lens the iris lies snugly on the lens. With the pupil half open, the contact is tightest and fluid is held back.",
+    "pearl": "This is why attacks come in dim light, after some drugs, or after dilating drops.",
+    "trap": "In open angle glaucoma this door is wide open. The fault there is inside the meshwork, so the eye looks normal.",
+    "tools": ""
+   },
+   {
+    "t": "The iris bows and the angle shuts",
+    "say": "Fluid collects behind the iris and pushes it forwards like a sail. Its edge covers the meshwork.",
+    "pearl": "On gonioscopy, pressing on the cornea opens an angle that is only touching. One stuck by scars stays shut.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "The attack",
+    "say": "Fluid is still made but cannot leave, so the pressure climbs within hours. The cornea turns hazy, the eye goes red, and the pupil stays half open.",
+    "pearl": "A stony hard eye with vomiting is angle closure until you have checked.",
+    "trap": "Pilocarpine does little while the pressure is very high, because the iris muscle has no blood supply.",
+    "tools": ""
+   },
+   {
+    "t": "A second way through",
+    "say": "First bring the pressure down with drugs. Then a small laser hole in the iris lets fluid pass, the iris falls back and the angle opens.",
+    "pearl": "Do the other eye too. Removing the lens opens the angle even more, and suits an eye with cataract or a thick lens.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "When the hole is not enough",
+    "say": "In plateau iris the ciliary body sits too far forwards and props up the edge of the iris. The angle can close again even with an open hole.",
+    "pearl": "Press on the cornea and look for two humps: one over the lens and one at the edge.",
+    "trap": "Do not stop at an open hole. Repeat gonioscopy after every iridotomy.",
+    "tools": ""
+   }
+  ],
+  "before": "The iris bows forwards and covers the meshwork.",
+  "after": "Fluid passes through the hole and the angle is open."
+ },
+ "accom": {
+  "name": "How the eye focuses",
+  "idea": 1,
+  "steps": [
+   {
+    "t": "Looking far away",
+    "say": "The ring of ciliary muscle is relaxed and wide. The fine zonules are pulled tight and hold the lens flat. Distant light lands on the retina.",
+    "pearl": "A relaxed muscle means a tight zonule. Most students guess it the other way round.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Something comes close",
+    "say": "Light from a near page spreads out more. With the lens still flat, it would meet behind the retina, so the page is blurred.",
+    "pearl": "The closer the page, the more focus is needed: 1 dioptre at 1 metre, 3 at 33 cm, 4 at 25 cm.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "The muscle tightens",
+    "say": "The ring of muscle tightens, moves inwards and slightly forwards. The zonules slacken, and the springy lens rounds up by itself.",
+    "pearl": "The front of the lens moves most. The front chamber gets a little shallower.",
+    "trap": "The muscle does not squeeze the lens. It lets go of it.",
+    "tools": ""
+   },
+   {
+    "t": "Three things together",
+    "say": "Each time you look near, three things happen: the lens rounds up, the pupils get smaller and the two eyes turn in.",
+    "pearl": "The third nerve drives all three. Cyclopentolate stops the first, which is how we find hidden long sight in children.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "After forty",
+    "say": "The lens grows thicker and stiffer each year. The muscle still tightens and the zonules still slacken, but the lens hardly changes shape.",
+    "pearl": "Average power falls by about 0.3 dioptres a year: 18.5 less 0.3 times the age.",
+    "trap": "A young person who loses near focus does not have presbyopia. Think of drugs, a third nerve palsy, an Adie pupil or illness.",
+    "tools": ""
+   },
+   {
+    "t": "Reading glasses do the work",
+    "say": "A plus lens in front of the eye bends the light before it enters. The page is clear again without any effort from the lens.",
+    "pearl": "Give the least plus that is comfortable at their own working distance. Too much brings the page too close.",
+    "trap": "",
+    "tools": ""
+   }
+  ],
+  "before": "Far: muscle relaxed, zonules tight, lens flat.",
+  "after": "Near: muscle tight, zonules slack, lens round."
+ },
+ "pupilpath": {
+  "name": "The pupil pathway",
+  "idea": 1,
+  "steps": [
+   {
+    "t": "Light in, both pupils small",
+    "say": "Shine a light in the right eye. The signal runs along the optic nerve, half of it crosses at the chiasm, and it reaches the back of the midbrain on both sides.",
+    "pearl": "Yellow brings the message in. Green carries the order out.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "The order goes to both sides",
+    "say": "Each pretectal nucleus speaks to both Edinger-Westphal nuclei. From there the third nerve carries the order to the ciliary ganglion and on to the iris.",
+    "pearl": "Because the wiring crosses twice, the two pupils are always equal in a problem of the eye or optic nerve.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "A sick optic nerve",
+    "say": "The right optic nerve is damaged. Light on that eye sends only a weak message, so both pupils shrink a little.",
+    "pearl": "The pupils are still the same size as each other. Unequal pupils are never explained by the optic nerve.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Swing the torch",
+    "say": "Light on the good left eye: both pupils go small. Swing to the right eye: both open up, although the light is just as bright. This is a relative afferent pupillary defect.",
+    "pearl": "Stay two to three seconds on each eye, in a dim room, while the patient looks far away.",
+    "trap": "Cataract does not cause it. If you find it, look for optic nerve or widespread retinal disease.",
+    "tools": ""
+   },
+   {
+    "t": "Third nerve cut",
+    "say": "Now the message arrives but the order cannot leave on the right. The right pupil stays large whichever eye you light. The left pupil works from both sides.",
+    "pearl": "The pupil fibres lie on the surface of the nerve, so pressure from outside hits them early.",
+    "trap": "A new large pupil with a drooping lid or double vision is an aneurysm until a scan of the vessels says otherwise. Send today.",
+    "tools": ""
+   },
+   {
+    "t": "Adie pupil",
+    "say": "Damage sits in the ciliary ganglion. The pupil is large and barely moves to light. With a near target it shrinks slowly, and it is slow to open again.",
+    "pearl": "Weak pilocarpine, about 0.1%, makes it small, because the starved muscle has become oversensitive.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Near works, light does not",
+    "say": "Pressure on the back of the midbrain cuts the light message on both sides. The near signal takes a separate path, further forward, and still gets through.",
+    "pearl": "Look for poor upgaze and jerky eyes as well. In the young think of a pineal tumour or a blocked shunt.",
+    "trap": "Test near only when the light response is poor. If light works well, near adds nothing.",
+    "tools": ""
+   },
+   {
+    "t": "The other system: Horner",
+    "say": "The nerves that open the pupil take a long way round: down to the chest, over the top of the lung, up the neck with the carotid, and to the eye. A cut anywhere leaves a small pupil and a slight droop.",
+    "pearl": "Turn the lights off. The normal pupil opens at once and the Horner pupil lags, so the difference grows in the dark.",
+    "trap": "A painful new Horner is a torn carotid artery until proved otherwise.",
+    "tools": ""
+   }
+  ],
+  "before": "Light on the left eye: both pupils small.",
+  "after": "Light on the right eye: both pupils open."
+ },
+ "visualpath": {
+  "name": "The visual pathway and field loss",
+  "idea": 1,
+  "steps": [
+   {
+    "t": "Each side lands on the opposite side",
+    "say": "The eye turns the picture round. The left half of the world falls on the right half of each retina, and the right half on the left.",
+    "pearl": "Follow one colour. Blue is everything to the left, in both eyes.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Half the fibres cross",
+    "say": "Fibres from the nasal retina cross at the chiasm. After it, everything blue runs on the right side of the brain, and everything orange on the left.",
+    "pearl": "In front of the chiasm, one eye. Behind it, one side of both eyes.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Optic nerve",
+    "say": "A lesion of the right optic nerve affects the right eye alone. Expect poor vision and colour, and a relative afferent pupillary defect.",
+    "pearl": "Cover the good eye before you believe that a problem is in one eye. Patients often call a left field loss \"my left eye\".",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Middle of the chiasm",
+    "say": "A pituitary tumour presses on the crossing fibres. The outer half of the view is lost in each eye.",
+    "pearl": "From below, as with a pituitary tumour, the upper outer parts go first. From above, the lower outer parts go first.",
+    "trap": "Bitemporal loss with sudden headache is bleeding into a pituitary tumour. It is an emergency.",
+    "tools": ""
+   },
+   {
+    "t": "Optic tract",
+    "say": "A lesion of the right tract takes the left side of both fields. The two defects do not match exactly, because fibres from the two eyes are not yet lined up.",
+    "pearl": "The further back the lesion, the better the two fields match.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Temporal lobe",
+    "say": "The lower fibres swing forwards into the temporal lobe before they turn back. A lesion there takes the upper left quarter of both fields.",
+    "pearl": "Temporal is top: \"pie in the sky\".",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Parietal lobe",
+    "say": "The upper fibres run straight back through the parietal lobe. A lesion there takes the lower left quarter.",
+    "pearl": "Parietal is lower: \"pie on the floor\". Watch for neglect of the left side.",
+    "trap": "",
+    "tools": ""
+   },
+   {
+    "t": "Occipital lobe",
+    "say": "A stroke at the back of the brain takes the left half of both fields, and the two defects match exactly. The very centre is often spared.",
+    "pearl": "The pupils react normally and the discs look healthy, since the damage is behind the pupil branch.",
+    "trap": "A new hemianopia is a stroke until proved otherwise. It is not a routine field test for next month.",
+    "tools": ""
+   }
+  ],
+  "before": "Looking at the red cross: the whole street is there.",
+  "after": "The left half is missing. It is a blank, and not black."
+ }
+}

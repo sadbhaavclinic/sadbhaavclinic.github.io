@@ -27,6 +27,7 @@ ROWS=[
 ('Optometry licensing (NBEO, OCANZ, OEBC, UK, Gulf) and B.Optom exams','International and India','OptomDecoded','optom-decoded.html',['B0HSMNPPMD'],
  '5,885 original MCQs, 150 OSCE stations and 800 viva questions for optometry exams.',
  [('optometry-exams-abroad.html','optometry exams abroad'),('optom-decoded-sample-mock-test-1.html','free sample mock')]),
+# 28 Dec 2026: the FAICO card (data-i 11) and the Paradoxes line in the viva card were added by hand in the page (_dev/work/books-2026-12-28/add_two_books.py).
 ('Last-week revision and viva','Any exam','Most Commons in Ophthalmology and Ophthalmonics','mykindlebooks.html#ophthalmology-books',['B0HGLGNJ4N','B0HGSXCV7L'],
  'Quick facts and mnemonics for the final days before an exam or viva.',
  [('flashcard-review.html','flashcard review'),('clinical-pearls.html','clinical pearls')]),
