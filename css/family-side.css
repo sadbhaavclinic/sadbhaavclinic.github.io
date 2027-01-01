@@ -1,0 +1,10 @@
+/* Family & Health box in the sidebar of the eye and dental pages. Written by _dev/tools/build_family_side.py */
+body.theme-clinic.refresh .fh-side{background:#fff;color:#3B2A20;border:1px solid var(--cr-line);padding:18px 18px 16px}
+body.theme-clinic.refresh .fh-side h3{color:var(--cr-brown)!important;font-size:18px;font-weight:600;margin:0 0 8px}
+body.theme-clinic.refresh .fh-side ul{list-style:none;margin:0 0 14px;padding:0}
+body.theme-clinic.refresh .fh-side li{margin:0;padding:0;border-top:1px solid var(--cr-line)}
+body.theme-clinic.refresh .fh-side li:first-child{border-top:0}
+body.theme-clinic.refresh .fh-side li a{display:flex;align-items:center;gap:11px;min-height:44px;padding:5px 0;font-size:15px;line-height:1.35;color:#3B2A20;text-decoration:none}
+body.theme-clinic.refresh .fh-side li a:hover,body.theme-clinic.refresh .fh-side li a:focus{color:var(--cr-accent-dark);text-decoration:underline}
+body.theme-clinic.refresh .fh-side li .fa-solid{flex:0 0 30px;height:30px;border-radius:50%;background:var(--cr-sand);color:var(--cr-accent-dark);display:flex;align-items:center;justify-content:center;font-size:14px}
+body.theme-clinic.refresh .fh-side .cr-btn{background:var(--cr-accent-dark);color:#fff!important}

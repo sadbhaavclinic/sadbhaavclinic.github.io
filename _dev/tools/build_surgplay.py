@@ -4,7 +4,7 @@
 # First: node _dev/work/surgery-play/export.js <site> <playwright>   (writes steps.json and images/surgery-play/*.webp)
 # Usage: python3 -I _dev/tools/build_surgplay.py <site>; then hub_index_sync.py, selfhost_heads.py, check.py
 import sys, os, re, json, html, glob
-os.chdir(sys.argv[1]); B = 'https://www.sadbhaavclinic.com/'; DATE = '2026-12-30'; VER = '20261230b'
+os.chdir(sys.argv[1]); B = 'https://www.sadbhaavclinic.com/'; DATE = '2026-12-31'; VER = '20261231'
 S = json.load(open('_dev/work/surgery-play/steps.json', encoding='utf-8'))
 NS = sum(len(o['steps']) for o in S.values()); NOP = sum(1 for o in S.values() if not o['idea']); NID = len(S) - NOP; e = lambda x: html.escape(x, quote=False)
 LS = 'style="color:var(--brand-secondary,#1D4E89);text-decoration:underline;font-weight:500"'
@@ -33,7 +33,7 @@ PG = {
  'glued-iol-yamane-scleral-fixation-simulator.html': ('cataract2', ['yamane'], 'A lens held in the sclera by its own two flanges, without glue or sutures.'),
  'trabeculectomy-aftercare-migs-decision-simulator.html': ('glaucoma2', ['goniotomy', 'trabeculotomy', 'migs'], 'Three operations on the angle: goniotomy and trabeculotomy for children, and trabecular stents for adults.'),
  'corneal-cross-linking-steps-simulator.html': ('refractive', ['crosslinking'], 'The standard epithelium-off treatment, from the thickness check to the healed surface.'),
- 'lasik-prk-smile-silk-surgery-simulator.html': ('refractive', ['lasik', 'smile'], 'Two operations: LASIK under a flap, and SMILE through a small cut.'),
+ 'lasik-prk-smile-silk-surgery-simulator.html': ('refractive', ['lasik', 'smile'], 'Two operations: LASIK under a flap, with a nasal or a superior hinge, and SMILE through a small cut.'),
  'phakic-iol-icl-ipcl-surgery-simulator.html': ('refractive', ['icl'], 'A lens placed behind the iris and in front of the natural lens.'),
  'macular-hole-surgery-simulator.html': ('retina retina2', ['macularhole'], 'From the core vitrectomy to the gas that lets the hole close.'),
  'gonioscopy-3d-simulator.html': ('flow', ['aqueous'], 'Where the fluid of the eye comes from, where it goes, and what happens when the angle shuts.'),
@@ -46,8 +46,10 @@ PH = 'phaco-surgery-steps-simulator.html'; HUB = 'animated-eye-surgery.html'
 HOME = {o: f for f, (_, ops, *_) in PG.items() for o in ops if not (f.startswith('retinal-det') and o == 'vitrectomy')}; HOME['phaco'] = PH
 def jsv(): return '?v=' + VER
 def steps(o, h='h3'):
-    L = ''.join('<li><strong>' + e(s['t']) + '.</strong> ' + e(s['say']) + (' <em>Pearl:</em> ' + e(s['pearl']) if s['pearl'] else '') + (' <em>Avoid:</em> ' + e(s['trap']) if s['trap'] else '') + '</li>' for s in S[o]['steps'])
-    return '<details class="sp-words"><summary>' + e(S[o]['name']) + ': all ' + str(len(S[o]['steps'])) + ' steps in words</summary><ol class="sp-list">' + L + '</ol></details>\n'
+    W = lambda s: '<strong>' + e(s['t']) + '.</strong> ' + e(s['say']) + (' <em>Pearl:</em> ' + e(s['pearl']) if s['pearl'] else '') + (' <em>Avoid:</em> ' + e(s['trap']) if s['trap'] else '')
+    V = S[o].get('vary') or []; A = S[o]['steps']; L = ''.join('<li>' + W(s) + '</li>' for s in A)
+    alt = ''.join('<p><b>' + e(v['name']) + ': what is different</b></p><ul class="sp-list">' + ''.join('<li>' + W(b) + '</li>' for a, b in zip(A, v['steps']) if W(a) != W(b)) + '</ul>' for v in V[1:])
+    return '<details class="sp-words"><summary>' + e(S[o]['name']) + ': all ' + str(len(A)) + ' steps in words</summary>' + ('<p><b>' + e(V[0]['name']) + '</b></p>' if V else '') + '<ol class="sp-list">' + L + '</ol>' + alt + '</details>\n'
 def block(files, ops, intro, h2=None, tail=True):
     idea = all(S[o]['idea'] for o in ops); h2 = h2 or ('See how it works, in motion' if idea else 'Watch the operation, step by step' if len(ops) == 1 else 'Watch the operations, step by step')
     how = ' Press play, or move through the steps one at a time. Each step has a pearl, and a second picture shows the same moment from another side.' if idea else ' Press play, or move through the steps one at a time. Each step has a pearl, and many show the instruments and the mistake to avoid; a second picture shows the same moment from another side.'

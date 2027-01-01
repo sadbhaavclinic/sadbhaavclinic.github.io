@@ -2561,14 +2561,14 @@
    },
    {
     "t": "Cut the flap",
-    "say": "The suction ring holds the eye still. A femtosecond laser makes thousands of tiny bubbles in one flat sheet, about 100 to 120 microns down, then cuts up to the surface and leaves a hinge.",
-    "pearl": "A microkeratome does the same with an oscillating blade. Confirm the suction before either one starts.",
-    "trap": "If suction is lost, stop. Do not try to finish by hand.",
-    "tools": "Femtosecond laser with suction ring"
+    "say": "The suction ring holds the eye still. The microkeratome glides across from the ear side. Its oscillating blade cuts a flap about 100 to 120 microns deep and stops short of the nose side. The strip left uncut is the hinge. The head then slides back.",
+    "pearl": "A linear head, such as the Moria One Use-Plus, gives a nasal hinge. Confirm the suction, wet the cornea, then make one smooth pass without stopping.",
+    "trap": "If suction is lost, stop. Do not cut again on the same day.",
+    "tools": "Microkeratome with its suction ring"
    },
    {
     "t": "Lift it",
-    "say": "Slide a spatula across under the flap and fold it back over its hinge.",
+    "say": "Slide a spatula under the flap from the ear side. Sweep across and fold the flap back towards the nose, over its hinge.",
     "pearl": "The bed starts to dry at once, and a dry cornea is over-treated. Be ready with the laser.",
     "trap": "",
     "tools": "Flap spatula"
@@ -2593,6 +2593,116 @@
     "pearl": "See the patient next day. Sand-like haze under the flap is DLK, and it needs strong steroid straight away.",
     "trap": "Rubbing. The flap can shift for weeks, and a blow can move it even years later.",
     "tools": ""
+   }
+  ],
+  "vary": [
+   {
+    "name": "Nasal (microkeratome)",
+    "steps": [
+     {
+      "t": "Choose the right cornea",
+      "say": "Map the front and back of the cornea and its thickness, after time without contact lenses. Look for early keratoconus. Check for dry eye and a stable prescription.",
+      "pearl": "Plan the sum first: thickness, minus the flap, minus the tissue the laser removes. Most surgeons keep at least 280 to 300 microns behind.",
+      "trap": "Treating a suspicious map because the numbers fit. Ectasia is what screening is for.",
+      "tools": "Tomography, pachymetry, tear tests"
+     },
+     {
+      "t": "Mark and centre",
+      "say": "Put marks across the edge of the future flap. They help you to line it up afterwards.",
+      "pearl": "Check the name, the eye, the numbers and the axis aloud with the team.",
+      "trap": "",
+      "tools": "Marker pen, speculum, anaesthetic drops"
+     },
+     {
+      "t": "Cut the flap",
+      "say": "The suction ring holds the eye still. The microkeratome glides across from the ear side. Its oscillating blade cuts a flap about 100 to 120 microns deep and stops short of the nose side. The strip left uncut is the hinge. The head then slides back.",
+      "pearl": "A linear head, such as the Moria One Use-Plus, gives a nasal hinge. Confirm the suction, wet the cornea, then make one smooth pass without stopping.",
+      "trap": "If suction is lost, stop. Do not cut again on the same day.",
+      "tools": "Microkeratome with its suction ring"
+     },
+     {
+      "t": "Lift it",
+      "say": "Slide a spatula under the flap from the ear side. Sweep across and fold the flap back towards the nose, over its hinge.",
+      "pearl": "The bed starts to dry at once, and a dry cornea is over-treated. Be ready with the laser.",
+      "trap": "",
+      "tools": "Flap spatula"
+     },
+     {
+      "t": "Reshape with the excimer laser",
+      "say": "Each pulse removes a fraction of a micron. For short sight, more is taken from the centre, so that the cornea becomes flatter.",
+      "pearl": "The tracker follows the eye, but keep your foot ready: pause if the patient looks away.",
+      "trap": "Fluid on the bed. It blocks the laser and leaves a raised spot.",
+      "tools": "Excimer laser, 193 nm"
+     },
+     {
+      "t": "Float it back",
+      "say": "Rinse under the flap, lay it back and let it settle. Stroke it smooth from the hinge outwards and dry the edge.",
+      "pearl": "Line up the marks and check that the gap is even all the way round.",
+      "trap": "Rushing off. Wait two or three minutes and ask for a blink: the flap must not move.",
+      "tools": "Irrigation cannula, damp sponge"
+     },
+     {
+      "t": "Before going home",
+      "say": "Look at the slit lamp for wrinkles or debris. Give antibiotic, steroid and lubricant drops, and shields for sleep.",
+      "pearl": "See the patient next day. Sand-like haze under the flap is DLK, and it needs strong steroid straight away.",
+      "trap": "Rubbing. The flap can shift for weeks, and a blow can move it even years later.",
+      "tools": ""
+     }
+    ]
+   },
+   {
+    "name": "Superior (femtosecond laser)",
+    "steps": [
+     {
+      "t": "Choose the right cornea",
+      "say": "Map the front and back of the cornea and its thickness, after time without contact lenses. Look for early keratoconus. Check for dry eye and a stable prescription.",
+      "pearl": "Plan the sum first: thickness, minus the flap, minus the tissue the laser removes. Most surgeons keep at least 280 to 300 microns behind.",
+      "trap": "Treating a suspicious map because the numbers fit. Ectasia is what screening is for.",
+      "tools": "Tomography, pachymetry, tear tests"
+     },
+     {
+      "t": "Mark and centre",
+      "say": "Put marks across the edge of the future flap. They help you to line it up afterwards.",
+      "pearl": "Check the name, the eye, the numbers and the axis aloud with the team.",
+      "trap": "",
+      "tools": "Marker pen, speculum, anaesthetic drops"
+     },
+     {
+      "t": "Cut the flap",
+      "say": "The suction ring holds the eye still. A femtosecond laser makes thousands of tiny bubbles in one flat sheet, about 100 to 120 microns down, then cuts up to the surface and leaves a hinge at the top.",
+      "pearl": "Confirm the suction first. The laser can place the hinge at the top or on the nose side. A rotating microkeratome, such as the Moria M2, can also cut a superior hinge.",
+      "trap": "If suction is lost, stop. Do not try to finish by hand.",
+      "tools": "Femtosecond laser with suction ring"
+     },
+     {
+      "t": "Lift it",
+      "say": "Slide a spatula across under the flap and fold it back over its hinge, towards the brow.",
+      "pearl": "The bed starts to dry at once, and a dry cornea is over-treated. Be ready with the laser.",
+      "trap": "",
+      "tools": "Flap spatula"
+     },
+     {
+      "t": "Reshape with the excimer laser",
+      "say": "Each pulse removes a fraction of a micron. For short sight, more is taken from the centre, so that the cornea becomes flatter.",
+      "pearl": "The tracker follows the eye, but keep your foot ready: pause if the patient looks away.",
+      "trap": "Fluid on the bed. It blocks the laser and leaves a raised spot.",
+      "tools": "Excimer laser, 193 nm"
+     },
+     {
+      "t": "Float it back",
+      "say": "Rinse under the flap, lay it back and let it settle. Stroke it smooth from the hinge outwards and dry the edge.",
+      "pearl": "Line up the marks and check that the gap is even all the way round.",
+      "trap": "Rushing off. Wait two or three minutes and ask for a blink: the flap must not move.",
+      "tools": "Irrigation cannula, damp sponge"
+     },
+     {
+      "t": "Before going home",
+      "say": "Look at the slit lamp for wrinkles or debris. Give antibiotic, steroid and lubricant drops, and shields for sleep.",
+      "pearl": "See the patient next day. Sand-like haze under the flap is DLK, and it needs strong steroid straight away.",
+      "trap": "Rubbing. The flap can shift for weeks, and a blow can move it even years later.",
+      "tools": ""
+     }
+    ]
    }
   ],
   "before": "Short sight: light meets in front of the retina.",

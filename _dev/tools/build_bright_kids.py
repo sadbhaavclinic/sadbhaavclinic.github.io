@@ -273,8 +273,7 @@ for f in sorted(os.listdir(SITE)):
     lang = re.search(r'<html lang="(\w+)', t).group(1)
     m = re.search(r'<div class="sidebar-box[^"]*sidebar-box-mykindlebooks">', t)
     card = side(lang if lang in T else "en")
-    if "<!-- bk:side -->" in t: t = re.sub(r"<!-- bk:side -->.*?<!-- /bk:side -->\n", lambda k: card, t, flags=re.S); nside += 1
-    elif m: t = t[:m.start()] + card + t[m.start():]; nside += 1
+    # No sidebar card since 1 Jan 2027: build_family_side.py puts one Family & Health box there instead
     item = '<a class="dropdown-item" href="%s">%s</a>' % (HUB, NAME)
     if item not in t:
         t = re.sub(r'(<div class="dropdown-menu" aria-labelledby="moreNavDropdown">\n)(\s*)', lambda k: k.group(1) + k.group(2) + item + "\n" + k.group(2), t, count=1)

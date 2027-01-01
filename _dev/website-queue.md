@@ -1286,3 +1286,13 @@ To add one: write a new @slug block in _dev/work/sanatan/detail/, with @parent t
 - More menu on 652 clinic pages: Patients (10), Doctors (4) and one Family & Learning link to explore.html. Tap to open on phones, columns on computers.
 - Footer on 1,633 pages: the Family & Learning column is now one link in Patients' Zone.
 - Also fixed: on phones a long open menu could not be scrolled to its end once the page had scrolled; the fixed bar could go under the trust strip.
+
+## 246. LASIK flap hinge: nasal or superior (2026-12-31)
+- Owner uses a Moria microkeratome with a nasal hinge. The LASIK animation now offers both: nasal (linear microkeratome, shown first) and superior (femtosecond laser). Link to one with #operation=lasik&option=superior.
+- core.js: an operation may carry `vary` (versions). It stays one operation, so totals are still 48. steps.json holds the versions; build_surgplay.py writes both in words.
+- surgsim.js: microkeratome case = nasal hinge, femtosecond case = superior hinge. New section "Nasal or superior hinge?" on the page between the hinge markers.
+
+## 247. Family & Health box in the sidebar (2027-01-01)
+- Asked by the owner: more exposure for the family pages from the sidebar of the eye and dental pages. Clinic and patient boxes stay above; Family & Health, then My Books, below.
+- One box with six links and See all (explore.html) on 90 pages, in English, Gujarati or Hindi by page language. It replaces the separate Bright Kids Corner and Sanatan Gyan Corner boxes. The home pages stay clinic-only.
+- Built by _dev/tools/build_family_side.py; look in css/family-side.css. build_bright_kids.py and build_sanatan.py no longer add sidebar boxes.

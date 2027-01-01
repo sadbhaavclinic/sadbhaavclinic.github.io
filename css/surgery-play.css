@@ -2,6 +2,7 @@
 .sp{font-size:16px;color:#1b2a3a;margin:0 0 22px}.sp *{box-sizing:border-box}
 .sp p{margin:0 0 8px}
 .sp-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.sp-vary{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px}.sp-vary[hidden]{display:none}.sp-vary span{font-weight:700}.sp-vary .sp-tab{padding:7px 13px;font-size:14.5px}
 .sp button{font-family:inherit;cursor:pointer}
 .sp-tab{border:1px solid #1D4E89;background:#fff;color:#1D4E89;border-radius:8px;padding:8px 16px;font-size:15px;font-weight:600}
 .sp-tab[aria-pressed=true]{background:#1D4E89;color:#fff}

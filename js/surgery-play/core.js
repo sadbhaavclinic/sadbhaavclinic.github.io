@@ -278,8 +278,12 @@ function mount(root, ids) {
   ids = ids.filter(function (i) { return OPS[i] }); if (!root || !ids.length) return;
   root.classList.add('sp'); root.innerHTML = ''; var host = el('div'), tabs = null, cur = null, h = (location.hash.match(/operation=([\w-]+)/) || [])[1];
   if (ids.length > 1) { tabs = el('div', 'sp-tabs'); tabs.setAttribute('role', 'group'); tabs.setAttribute('aria-label', 'Choose the operation'); ids.forEach(function (i) { var b = el('button', 'sp-tab', OPS[i].name); b.type = 'button'; b.onclick = function () { go(i) }; b.dataset.i = i; tabs.appendChild(b) }); root.appendChild(tabs) }
-  root.appendChild(host);
-  function go(i) { if (cur) cur.stop(); host.innerHTML = ''; cur = player(host, OPS[i], i); if (tabs) [].forEach.call(tabs.children, function (b) { b.setAttribute('aria-pressed', b.dataset.i === i) }) }
+  var pick = el('div', 'sp-vary'); pick.setAttribute('role', 'group'); root.appendChild(pick); root.appendChild(host);
+  /* an operation may offer versions: op.vary = { label, items: [{ id, name, op }] }; the first is shown first. Link to one with #operation=lasik&option=superior */
+  function vary(i, id, at) { var V = OPS[i].vary, it = V.items.filter(function (q) { return q.id === id })[0] || V.items[0]; pick.innerHTML = ''; pick.setAttribute('aria-label', V.label); pick.appendChild(el('span', null, V.label + ':'));
+    V.items.forEach(function (q) { var b = el('button', 'sp-tab', q.name); b.type = 'button'; b.setAttribute('aria-pressed', q === it); b.onclick = function () { if (q === it) return; var w = cur && cur.where(); cur.stop(); host.innerHTML = ''; vary(i, q.id, w); [].forEach.call(pick.querySelectorAll('button'), function (z) { if (z.textContent === q.name) z.focus() }) }; pick.appendChild(b) });
+    cur = player(host, it.op, i); if (at && at.on) cur.set(at.s, at.p) }
+  function go(i) { if (cur) cur.stop(); host.innerHTML = ''; pick.innerHTML = ''; pick.hidden = !OPS[i].vary; if (OPS[i].vary) vary(i, (location.hash.match(/option=([\w-]+)/) || [])[1]); else cur = player(host, OPS[i], i); if (tabs) [].forEach.call(tabs.children, function (b) { b.setAttribute('aria-pressed', b.dataset.i === i) }) }
   go(ids.indexOf(h) > -1 ? h : ids[0]);
   window.addEventListener('hashchange', function () { var k = (location.hash.match(/operation=([\w-]+)/) || [])[1]; if (ids.indexOf(k) > -1) { go(k); root.scrollIntoView() } });
   root.SP = function () { return cur }; return cur;
@@ -323,7 +327,7 @@ function player(host, op, id) {
   box.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('sp-full')) fs.click(); if (e.target.tagName === 'INPUT') return; if (e.key === 'ArrowRight') { nextStep(); e.preventDefault() } if (e.key === 'ArrowLeft') { B.prev.click(); e.preventDefault() } });
   var io; if (window.IntersectionObserver) { io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.target === stage) seen = e.isIntersecting; else { cmpSeen = e.isIntersecting; if (cmpSeen) cmp() } }); kick() }, { threshold: .05 }); io.observe(stage); if (cA) io.observe(cA.c.parentNode.parentNode) } else { seen = cmpSeen = true }
   var ro; if (window.ResizeObserver) { ro = new ResizeObserver(function () { if (!dead) { draw(); if (cA) cmp() } }); ro.observe(stage) }
-  var api = { stop: function () { dead = true; if (io) io.disconnect(); if (ro) ro.disconnect(); document.documentElement.classList.remove('sp-lock') }, set: function (s, p, T) { playing = false; if (T != null) amb = T; t = start[s] + clamp(p, 0, .9999) * dur[s]; ui(); draw() }, cmp: function (T) { amb = T || 0; if (cA) cmp() }, n: n, op: op };
+  var api = { stop: function () { dead = true; if (io) io.disconnect(); if (ro) ro.disconnect(); document.documentElement.classList.remove('sp-lock') }, set: function (s, p, T) { playing = false; if (T != null) amb = T; t = start[s] + clamp(p, 0, .9999) * dur[s]; ui(); draw() }, where: function () { var q = pos(); q.on = t > 0; return q }, cmp: function (T) { amb = T || 0; if (cA) cmp() }, n: n, op: op };
   ui(); if (op.poster) { t = 0 } draw(); if (cA) cmp(); return api;
 }
 return { op: function (i, d) { OPS[i] = d }, ops: OPS, mount: mount, clamp: clamp, ease: ease, mix: mix, rng: rng, sample: sample, along: along, part: part, morph: morph, arc: arc, vessels: vessels, tools: TOOLS, G: G, co: co, ci: ci, crv: crv, SCO: SCO, SCI: SCI, gp: gp, ring: ring, piv: function (P, x, y, s) { return [x, y, Math.atan2(P[1] - y, P[0] - x) * 180 / Math.PI, s] } };
