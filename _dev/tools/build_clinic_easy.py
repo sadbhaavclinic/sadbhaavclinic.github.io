@@ -21,7 +21,7 @@ FEES = {
  'implant': ('Dental implant', '₹30,000', 'onwards, per implant', 'This is without the crown on top, which is separate. The fee depends on the implant system and whether extra bone is needed.'),
  'scale': ('Scaling (teeth cleaning)', '₹2,000', 'onwards', 'Depends on how much hard tartar there is and whether cleaning below the gum is needed.'),
  'econ': ('Eye consultation', '₹650', '', 'Eye examination and advice from Dr. Dhaval Patel, MD (AIIMS, New Delhi).'),
- 'cat': ('Cataract surgery', '₹25,000', 'onwards, per eye', 'Starts with micro-incision surgery (MICS) and a basic lens. The fee depends mainly on the lens you choose. See <a href="cataract-surgery-packages.html">the cataract packages, lens by lens</a>.'),
+ 'cat': ('Cataract surgery', '₹25,000', 'onwards, per eye', 'Starts with the Essential Care package. The fee depends mainly on the lens you choose. See <a href="cataract-surgery-packages.html">the cataract packages, lens by lens</a>.'),
  'lasik': ('LASIK', '₹40,000', 'onwards, both eyes', 'Depends on the laser method that suits your cornea. A check-up first shows whether <a href="lasik-treatment.html">LASIK</a> is suitable for you.'),
  'glau': ('Glaucoma package', '₹6,000', 'both eyes', 'Three tests for both eyes at one price: OCT of the nerve fibre layer (RNFL), perimetry and fundus photos. Read about <a href="glaucoma-treatment.html">glaucoma care</a>.'),
  'oct': ('Retinal OCT scan', '₹1,500', 'per eye', 'A painless light scan of the layers of the retina. <a href="oct-scan-test.html">What happens in an OCT scan</a>.'),
@@ -66,7 +66,7 @@ ICON = {
 P = [
  ('tooth-pain','Tooth pain','w','See a dentist within a day or two',
   ['Deep decay that has reached or come close to the nerve inside the tooth','A crack in the tooth, or a filling that has leaked','An infection at the tip of the root, if it hurts to bite'],
-  ['Rinse gently with lukewarm water and clear trapped food with floss.','A painkiller that you normally take safely can help. Follow the pack, and do not place a tablet or clove oil on the gum, as it can burn.','Do not start antibiotics on your own. They do not remove the cause.'],
+  ['Rinse gently with lukewarm water and clear trapped food with floss.','A painkiller that you normally take safely can help. Follow the pack, and do not place a tablet on the gum, as it can burn.','Clove oil can ease the pain for a short time: one small drop mixed with a little cooking oil, on a cotton bud, held on the painful tooth. Keep it off the gum, do not swallow it, and do not use it for small children. Still see the dentist.','Do not start antibiotics on your own. They do not remove the cause.'],
   'An examination and often a small X-ray. Depending on what is found: a filling, a root canal treatment to save the tooth, or removal if it cannot be saved.',
   'the pain keeps you awake, or there is swelling or fever',
   [('root-canal-treatment.html','Root canal treatment')],['dcon','xray','rct']),
@@ -369,21 +369,9 @@ def sub(f, pairs):
         if b not in t or a not in b: t = t.replace(a, b)
     wr(f, t)
 row = lambda n, b, w: f'<tr data-ce-basic><td>{n}</td><td>{b[0]}</td><td>{b[1]}</td><td>&#8377;25,000 {w}</td></tr>\n                '
-sub('cataract-surgery-packages.html', [
- ('<tr><td>Monofocal Spheric</td>', row('Basic lens with MICS', BASIC_EN, 'onwards') + '<tr><td>Monofocal Spheric</td>'),
- ('longest track record and the most economical choice', 'longest track record, at a moderate cost'),
- ('Monofocal spheric is the most economical option and has', 'Monofocal spheric is an economical option and has'),
- ('Motera: ₹35,000 to ₹60,000 per eye by lens type', 'Motera: ₹25,000 to ₹60,000 per eye by lens type'),
- ('packages range from ₹35,000 (monofocal spheric lens) to', 'packages range from ₹25,000 (MICS with a basic lens) to'),
- ('packages range from &#8377;35,000 (monofocal spheric lens) to', 'packages range from &#8377;25,000 (MICS with a basic lens) to'),
- ('Rates last updated August 2026', 'Rates last updated December 2026'), ('last updated in August 2026', 'last updated in December 2026')])
-sub('cataractpackages.html', [
- ('<tr><td>Monofocal Spheric</td>', row('Basic lens with MICS', BASIC_GU, 'થી શરૂ') + '<tr><td>Monofocal Spheric</td>'),
- ('ભરોસાપાત્ર અને સૌથી સસ્તો વિકલ્પ', 'ભરોસાપાત્ર અને કિફાયતી વિકલ્પ'), ('last updated in August 2026', 'last updated in December 2026')])
-sub('cataract-hindi.html', [('Ahmedabad: ₹35,000 to', 'Ahmedabad: ₹25,000 to')])
+# Both cataract packages pages, their prices and the price range: cataract_packages.py
 for a in 'ahmedabad chandkheda koteshwar sabarmati visat'.split():
     sub(f'eye-doctor-{a}.html', [('package prices</strong> from &#8377;35,000 per eye', 'package prices</strong> from &#8377;25,000 per eye')])
-sub('site-search/search-index.json', [('packages from ₹35,000 to', 'packages from ₹25,000 to')])
 
 # ---------- sitemap and site search ----------
 x = rd('sitemap.xml')

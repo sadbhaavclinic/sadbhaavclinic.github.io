@@ -14,6 +14,7 @@ LINKS = [
  ("family-eye-health.html", "fa-eye", "Family Eye Health", "પરિવારની આંખોની સંભાળ", "परिवार की आँखों की सेहत"),
  ("home-first-aid.html", "fa-kit-medical", "Home First Aid", "ઘરે પ્રાથમિક સારવાર", "घर पर प्राथमिक उपचार"),
  ("elders-corner.html", "fa-person-cane", "Elders' Corner", "વડીલોનો કોર્નર", "बुज़ुर्गों का कॉर्नर"),
+ ("daily-life-hacks.html", "fa-lightbulb", "Daily Life Hacks", "રોજના સરળ નુસખા", "रोज़ के आसान नुस्खे"),
  ("bright-kids-corner.html", "fa-puzzle-piece", "Bright Kids Corner", "બાળકો માટે Bright Kids Corner", "बच्चों के लिए Bright Kids Corner"),
  ("yoga-pranayam.html", "fa-spa", "Yoga and Pranayam", "યોગ અને પ્રાણાયામ", "योग और प्राणायाम"),
  ("sanatan-dharma-knowledge.html", "fa-om", "Sanatan Gyan Corner", "સનાતન જ્ઞાન કોર્નર", "सनातन ज्ञान कॉर्नर"),

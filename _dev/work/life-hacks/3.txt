@@ -1,0 +1,199 @@
+# trip | route | Journeys || सफ़र || મુસાફરી
+@ railway-139 :: night> train@160,120,1.3; phone@60,60,1.2; say:139@60,58,.9#8-97; zzz@160,60#10-55; bell@230,55~w58-90#58-97; man@285,120#70-97
+t Ask 139 to wake you || 139 से कहें, जगा दे || 139ને કહો, જગાડે
+d On an overnight train, call 139 and ask for the wake-up or destination alert. For illness or danger on the train, call the same number. || रात की ट्रेन में 139 पर फ़ोन करके वेक-अप या डेस्टिनेशन अलर्ट माँगें। ट्रेन में तबीयत बिगड़े या खतरा हो, तो भी यही नंबर है। || રાતની ટ્રેનમાં 139 પર ફોન કરીને વેક-અપ કે ડેસ્ટિનેશન અલર્ટ માગો. ટ્રેનમાં તબિયત બગડે કે જોખમ હોય, તો પણ આ જ નંબર છે.
+@ count-back :: room> clock@70,70,1.5; train@240,135,.9; say:9:00@240,90,1.1#4-97; arrow@155,135,1,180#14-97; say:8:30@160,90,1.1#28-97; house@60,140,.8#44-97; say:7:30@85,112,1.1#48-97; tick@160,45#74-97
+t Count back from the train || ट्रेन के समय से उल्टा गिनें || ટ્રેનના સમયથી ઊંધું ગણો
+d Train at 9? Platform by 8:30, leave home at 7:30, bags closed by 7. Write the times down, last one first. || 9 बजे ट्रेन है? 8:30 तक प्लेटफ़ॉर्म, 7:30 पर घर से निकलना, 7 तक बैग बंद। समय उल्टे क्रम में लिख लें। || 9 વાગ્યે ટ્રેન છે? 8:30 સુધી પ્લૅટફૉર્મ, 7:30 વાગ્યે ઘરેથી નીકળવું, 7 સુધી બૅગ બંધ. સમય ઊંધા ક્રમમાં લખી લો.
+@ ribbon-suitcase :: room> belt2@160,160,1.4; suitcase:black@60,125|60:160,125|100:230,125; suitcase:black@-20,125|60:80,125|100:150,125; ribbon@60,95,.9|60:160,95,.9|100:230,95,.9; phone@285,60#20-97; eyes@160,45#40-97
+t Ribbon and a photo of your bag || बैग पर रिबन और उसकी फ़ोटो || બૅગ પર રિબન અને તેનો ફોટો
+d Tie a bright ribbon so you know it at once. A photo of the bag helps if it is lost. || चमकीला रिबन बाँधें ताकि तुरंत पहचान सकें। बैग खो जाए तो उसकी फ़ोटो काम आएगी। || ચમકતી રિબન બાંધો જેથી તરત ઓળખાય. બૅગ ખોવાય તો તેનો ફોટો કામ લાગશે.
+@ power-bank-hand-bag :: room> plane@240,50; suitcase:blue@240,130,1.2; cross@240,130#22-97; battery@240,95,1.3|10:240,95,1.3|34:80,115; bag:orange@80,130,1.3; tick@80,80#42-97; zap@80,50,.7#56-66; cross@80,50,.7#60-97
+t Power bank in the hand bag || पावर बैंक हैंडबैग में || પાવર બૅન્ક હૅન્ડબૅગમાં
+d On a flight, keep it with you, never in the checked suitcase or the overhead bin. It may not be used or charged in the air. || उड़ान में इसे अपने पास रखें, चेक-इन सूटकेस या ऊपर के खाने में नहीं। हवा में इसे चलाना या चार्ज करना मना है। || ફ્લાઇટમાં તેને તમારી પાસે રાખો, ચેક-ઇન સૂટકેસ કે ઉપરના ખાનામાં નહીં. હવામાં તેને વાપરવાની કે ચાર્જ કરવાની મનાઈ છે.
+@ one-set-with-you :: room> suitcase:blue@230,120,1.5|45:230,120,1.5|65:360,120,1.5; bag:green@90,120,1.5; shirt@230,50,.9|10:230,50,.9|32:90,118,.6; pills@160,40,.9|18:160,40,.9|42:100,112,.6; ask@250,70#62-76; face:happy@200,90#78-97
+t One set of clothes with you || एक जोड़ी कपड़े अपने पास || એક જોડી કપડાં તમારી પાસે
+d Keep one change of clothes, medicines, glasses and papers in the bag that never leaves you. The big suitcase may come late. || एक जोड़ी कपड़े, दवाएँ, चश्मा और कागज़ उस बैग में रखें जो हमेशा साथ रहता है। बड़ा सूटकेस देर से आ सकता है। || એક જોડી કપડાં, દવા, ચશ્માં અને કાગળ એ બૅગમાં રાખો જે હંમેશાં સાથે રહે છે. મોટી સૂટકેસ મોડી આવી શકે.
+> yatra-medicine-kit-packing-list.html
+@ roll-clothes :: room> suitcase:orange@225,125,1.6; shirt@70,60|15:70,60|28:70,60,.5; cloth2@70,60,.1,0,0|28:70,60,.7,0,0|29:70,60,.8|46:200,112,.6; shirt@110,130|38:110,130|50:110,130,.5,0,0; cloth2@110,130,.1,0,0|50:110,130,.8,0,0|51:110,130,.8|68:225,112,.6; socks:red@40,150|66:40,150|84:250,128,.5; tick@285,50#86-97
+t Roll, do not fold || मोड़ें नहीं, लपेटें || વાળો નહીં, રોલ કરો
+d Rolled clothes take less room and you can see each one. Fill the shoes with socks. || लपेटे हुए कपड़े कम जगह लेते हैं और सब दिखते हैं। जूतों के अंदर मोज़े भर दें। || રોલ કરેલાં કપડાં ઓછી જગ્યા રોકે છે અને બધાં દેખાય છે. બૂટની અંદર મોજાં ભરી દો.
+@ motion-sickness :: road> carside@130,112,1.7; face:sick@95,88,.5#0-40; face:happy@160,88,.5#46-97; arrow@130,55#36-50; eyes@200,70#50-97; mountain@280,80; wind@215,100#60-97
+t Feeling sick? Sit in front || जी मिचलाए तो आगे बैठें || ઊબકા આવે તો આગળ બેસો
+d Look far ahead at one fixed point, open the window a little, and keep the phone and book closed. Eat light before you start. || दूर एक स्थिर जगह को देखें, खिड़की थोड़ी खोलें, फ़ोन और किताब बंद रखें। निकलने से पहले हल्का खाएँ। || દૂર એક સ્થિર જગ્યાએ જુઓ, બારી થોડી ખોલો, ફોન અને ચોપડી બંધ રાખો. નીકળતાં પહેલાં હલકું ખાઓ.
+> yatra-long-journeys-steps-heat.html
+@ move-your-ankles :: room> seat@80,110,1.3; foot@160,140,1.3,-18|25:160,140,1.3,18|50:160,140,1.3,-18|75:160,140,1.3,18|100:160,140,1.3,-18; clock@250,55; man@250,122~b#40-97; feet@215,168#50-97; feet@285,168#60-97
+t Move your ankles || टखने चलाते रहें || ઘૂંટી હલાવતા રહો
+d On a journey over three hours, move your feet up and down often and walk a little every hour or two. || तीन घंटे से लंबे सफ़र में पैर बार-बार ऊपर-नीचे करें और हर एक-दो घंटे में थोड़ा चलें। || ત્રણ કલાકથી લાંબી મુસાફરીમાં પગ વારંવાર ઉપર-નીચે કરો અને દર એક-બે કલાકે થોડું ચાલો.
+> yatra-long-journeys-steps-heat.html
+@ offline-map :: road> map@90,90,1.8; phone@220,90,1.6; map@90,90,1|15:90,90,1|38:220,90,.8; bars@285,45#0-50; cross@285,45#52-97; pin@220,82,.8~b#58-97
+t Save the map first || मैप पहले सेव करें || મૅપ પહેલાં સેવ કરો
+d Download the area in your map app on the home Wi-Fi. It will work in the hills and on empty roads without signal. || घर के वाई-फ़ाई पर मैप ऐप में वह इलाका डाउनलोड करें। पहाड़ों और सुनसान सड़कों पर बिना सिग्नल भी चलेगा। || ઘરના વાઇ-ફાઇ પર મૅપ ઍપમાં તે વિસ્તાર ડાઉનલોડ કરો. પહાડોમાં અને સૂમસામ રસ્તે સિગ્નલ વગર પણ ચાલશે.
+@ share-trip :: night> car:gold@20,130|100:230,130; phone@90,55,1.3; pin@80,62,.6|100:100,48,.6; house@285,110; heart@285,50#76-97
+t Share your trip || अपना सफ़र साझा करें || તમારી મુસાફરી શૅર કરો
+d Travelling late? Send your cab or live location to one person at home. || देर रात सफ़र कर रहे हैं? कैब या लाइव लोकेशन घर के एक व्यक्ति को भेजें। || મોડી રાત્રે મુસાફરી કરો છો? કૅબ કે લાઇવ લોકેશન ઘરની એક વ્યક્તિને મોકલો.
+@ bag-in-front :: out> man@150,112,1.3; bag:pink@118,105,.8|30:118,105,.8|45:150,108,.8; hand@20,100|12:20,100|28:90,102|45:90,102|62:10,102; shield@230,60#56-97; people@265,128,.9
+t Bag in front in a crowd || भीड़ में बैग आगे || ભીડમાં બૅગ આગળ
+d In a crowded bus, train or market, wear the bag on your chest and close the zip. || भीड़ वाली बस, ट्रेन या बाज़ार में बैग सीने पर रखें और ज़िप बंद करें। || ભીડવાળી બસ, ટ્રેન કે બજારમાં બૅગ છાતી પર રાખો અને ચેઇન બંધ કરો.
+@ stop-the-milk :: out> house@160,100,1.5; bottle:white@110,155#8-36; note:=@135,158,.7#16-36; cross@120,140#30-44; speech:call@60,50#36-60; lock@160,112,.6#50-97; woman@265,120#60-97; tick@215,50#72-97
+t Tell one neighbour || एक पड़ोसी को बताएँ || એક પાડોશીને કહો
+d Going away? Stop the milk and the newspaper. A pile at the door shows that nobody is home. || बाहर जा रहे हैं? दूध और अखबार बंद करवाएँ। दरवाज़े पर लगा ढेर बताता है कि घर खाली है। || બહારગામ જાઓ છો? દૂધ અને છાપું બંધ કરાવો. દરવાજે પડેલો ઢગલો બતાવે છે કે ઘર ખાલી છે.
+# glasses | glasses | Glasses and medicines || चश्मा और दवाएँ || ચશ્માં અને દવા
+@ two-homes :: room> sofa@110,130,1.4; glasses@110,105|30:110,105|36:110,80,1,0,0|38:110,105,1,0,0; man@60,60,.9,0,0|10:110,40,.9,0,0|12:110,40,.9|26:110,84,.9|32:110,70,.9|36:110,70,.9,0,0; cross@110,60,1.2#28-50; face:happy@200,80,1.2#40-97; glasses@200,80,1.1#46-97; case@275,120,1.2#62-97; tick@200,130#54-97; tick@275,160#70-97
+t Glasses have two homes || चश्मे के दो घर || ચશ્માંનાં બે ઘર
+d On your face or in the case. Never on the bed, sofa or chair. || आँखों पर या डिब्बी में। बिस्तर, सोफ़े या कुर्सी पर कभी नहीं। || આંખ પર કે ડબ્બીમાં. પથારી, સોફા કે ખુરશી પર ક્યારેય નહીં.
+s Not on the sofa || सोफ़े पर नहीं || સોફા પર નહીં
+s On your face || आँखों पर || આંખ પર
+s Or in the case || या डिब्बी में || અથવા ડબ્બીમાં
+@ photo-of-number :: room> note:Rx@80,90,1.4; phone@180,90,1.5; flash@80,90#12-20; note:Rx@180,86,.8#22-97; glasses@270,60#4-40; cross@270,60#26-40; glasses@270,60#66-97; spark@270,40#72-97; arrow@230,110#48-66
+t Photo of your glasses number || चश्मे के नंबर की फ़ोटो || ચશ્માંના નંબરનો ફોટો
+d Keep a photo of your latest glasses prescription on your phone. If they break on a trip, any optician can read it. || चश्मे के नए पर्चे की फ़ोटो फ़ोन में रखें। सफ़र में चश्मा टूटे तो कोई भी ऑप्टिशियन उसे पढ़ सकेगा। || ચશ્માંના નવા નંબરનો ફોટો ફોનમાં રાખો. મુસાફરીમાં ચશ્માં તૂટે તો કોઈ પણ ઑપ્ટિશિયન તે વાંચી શકશે.
+@ old-pair-travels :: room> glasses@80,60,1.2|15:80,60,1.2|40:200,115,.7; suitcase:green@200,125,1.6; heart@200,60#48-97; tick@270,60#66-97
+t Old pair in the travel bag || पुराना चश्मा सफ़र के बैग में || જૂનાં ચશ્માં મુસાફરીની બૅગમાં
+d Keep your last pair of glasses in the travel bag as a spare. || पिछला चश्मा सफ़र के बैग में रखें, ज़रूरत पर काम आएगा। || આગલાં ચશ્માં મુસાફરીની બૅગમાં રાખો, જરૂર પડે ત્યારે કામ લાગશે.
+@ medicine-with-tea :: kitchen> cup@90,125,1.3; steam@90,90; pillbox@230,70,1.3~w30-50; shelf@230,100; arrow@160,90#22-44; pills@165,140#50-97; glasswater@205,135#50-97; tick@270,135#70-97
+t Tie medicine to a daily job || दवा को रोज़ के काम से जोड़ें || દવાને રોજના કામ સાથે જોડો
+d Keep the morning tablets where you do something every day, such as making tea, but away from heat, steam and children. || सुबह की गोलियाँ वहाँ रखें जहाँ रोज़ कुछ करते हैं, जैसे चाय बनाना, पर गर्मी, भाप और बच्चों से दूर। || સવારની ગોળીઓ ત્યાં રાખો જ્યાં રોજ કંઈક કરો છો, જેમ કે ચા બનાવવી, પણ ગરમી, વરાળ અને બાળકોથી દૂર.
+> medicines-safety-older-people.html
+@ tick-after-dose :: room> calendar:7@100,100,1.7; pills@220,80,1.2|15:220,80,1.2|30:220,80,1.2,0,0; tick@100,112,1.4#36-97; ask@220,60#50-68; pills@220,110,1.2#56-70; cross@220,110#64-80; face:happy@240,100#82-97
+t Tick after each dose || दवा लेकर निशान लगाएँ || દવા લઈને નિશાની કરો
+d No more "did I take it?" If you are not sure, do not take another before asking your doctor or chemist. || अब यह सवाल नहीं रहेगा कि "दवा ली थी?" पक्का न हो तो डॉक्टर या केमिस्ट से पूछे बिना दूसरी न लें। || હવે "દવા લીધી હતી?" એ પ્રશ્ન નહીં રહે. ખાતરી ન હોય તો ડૉક્ટર કે કેમિસ્ટને પૂછ્યા વગર બીજી ન લો.
+> medicines-safety-older-people.html
+@ date-on-drops :: room> dropper@110,105,1.7; pen@250,50|12:250,50|28:150,95|44:145,112|56:250,50; tag:2/1@110,115,.9#44-97; calendar:30@230,110,1.2#58-97; bin@285,150,.8#76-97; tick@230,60#80-97
+t Date on the eye drops || आई ड्रॉप पर तारीख || આંખનાં ટીપાં પર તારીખ
+d Write the opening date on the bottle. Throw it away when the label or your eye doctor says, often about four weeks after opening. || बोतल पर खोलने की तारीख लिखें। लेबल या आँख के डॉक्टर जब बताएँ तब फेंक दें, अक्सर खोलने के लगभग चार हफ़्ते बाद। || બૉટલ પર ખોલ્યાની તારીખ લખો. લેબલ કે આંખના ડૉક્ટર કહે ત્યારે ફેંકી દો, ઘણી વાર ખોલ્યાના લગભગ ચાર અઠવાડિયાં પછી.
+> eye-drops-safety-older-people.html
+@ three-questions :: room> face:think@70,110,1.4; ask@60,50|10:60,50|26:210,75,.6; ask@90,40|24:90,40|42:210,103,.6; ask@120,55|40:120,55|58:210,131,.6; note@215,100,1.8; tick@250,75,.7#66-97; tick@250,103,.7#74-97; tick@250,131,.7#82-97
+t Three questions on paper || कागज़ पर तीन सवाल || કાગળ પર ત્રણ પ્રશ્ન
+d Before you see a doctor, write your three main questions. Ask them first. || डॉक्टर के पास जाने से पहले अपने तीन मुख्य सवाल लिखें। पहले वही पूछें। || ડૉક્ટર પાસે જતાં પહેલાં તમારા ત્રણ મુખ્ય પ્રશ્ન લખો. પહેલાં એ જ પૂછો.
+@ reports-pouch :: room> bag:blue@220,120,1.6; note:+@60,50|10:60,50|28:215,112,.5; pills@60,100|30:60,100|46:222,112,.5; glasses@60,145|48:60,145|64:230,112,.5; tick@285,60#74-97
+t Old reports in one pouch || पुरानी रिपोर्ट एक थैली में || જૂના રિપોર્ટ એક થેલીમાં
+d Carry old reports, the medicine strips and your glasses to every visit. || हर बार पुरानी रिपोर्ट, दवा की पट्टियाँ और अपना चश्मा साथ ले जाएँ। || દરેક વખતે જૂના રિપોર્ટ, દવાની પટ્ટીઓ અને તમારાં ચશ્માં સાથે લઈ જાઓ.
+# well | heart-pulse | Health in one minute || एक मिनट की सेहत || એક મિનિટનું આરોગ્ય
+@ look-far :: room> laptop@80,125,1.4; eye@80,60; clock@160,45,.9; arrow@155,100#30-60; tree@265,115#34-97; say:20 s@215,60#44-97; eye@80,60,1.2#40-97
+t Every 20 minutes, look far || हर 20 मिनट में दूर देखें || દર 20 મિનિટે દૂર જુઓ
+d On a screen or a book, stop every 20 minutes. Look about 20 feet away for 20 seconds and blink slowly. || स्क्रीन या किताब पर हर 20 मिनट में रुकें। लगभग 20 फ़ुट दूर 20 सेकंड देखें और धीरे-धीरे पलकें झपकाएँ। || સ્ક્રીન કે ચોપડી પર દર 20 મિનિટે રોકાઓ. લગભગ 20 ફૂટ દૂર 20 સેકન્ડ જુઓ અને ધીમે ધીમે પલકો પટપટાવો.
+> screens-children-family-plan.html
+@ one-drop-close :: room> eye@160,120,2|44:160,120,2,0,1|46:160,120,2,0,0; dropper@160,45,1,180#4-44; drop@160,72|14:160,72|30:160,112,.9|32:160,112,.9,0,0; eyeshut@160,120,2#46-97; finger2@125,118#54-97; say:1-2 min@240,60,.9#56-97
+t One drop, then close the eye || एक बूँद, फिर आँख बंद || એક ટીપું, પછી આંખ બંધ
+d Close the eye gently and press the corner near the nose for 1 to 2 minutes. Wait 5 minutes before a different drop. || आँख धीरे से बंद करें और नाक के पास वाला कोना 1 से 2 मिनट दबाएँ। दूसरी दवा से पहले 5 मिनट रुकें। || આંખ હળવેથી બંધ કરો અને નાક પાસેનો ખૂણો 1થી 2 મિનિટ દબાવો. બીજી દવા પહેલાં 5 મિનિટ રોકાઓ.
+> eye-drops-safety-older-people.html
+@ chemical-in-eye :: room> eye@110,130,1.6; splash@110,80#4-24; hand@60,60#10-26; cross@60,60#16-30; tap@160,50,1.3#32-97; stream@135,98#36-97; say:20 min@255,60#44-97; cross24@255,120#66-97
+t Chemical in the eye? Rinse now || आँख में केमिकल? तुरंत धोएँ || આંખમાં કેમિકલ? તરત ધુઓ
+d Do not rub. Rinse with clean tap water for 20 to 30 minutes, then go to an eye doctor or hospital at once. || रगड़ें नहीं। नल के साफ़ पानी से 20 से 30 मिनट धोएँ, फिर तुरंत आँख के डॉक्टर या अस्पताल जाएँ। || ઘસો નહીં. નળના ચોખ્ખા પાણીથી 20થી 30 મિનિટ ધુઓ, પછી તરત આંખના ડૉક્ટર કે હૉસ્પિટલ જાઓ.
+> first-aid-eye-injury-knocked-out-tooth.html
+@ burn-cool-water :: kitchen> hand@150,120,1.6; flame@80,120#2-24; paste@250,60,1.1#14-36; cross@250,60#22-40; tap@150,40,1.3#30-97; stream@127,90#34-97; say:20 min@250,70#44-97
+t Burn? Cool water, 20 minutes || जल गए? 20 मिनट ठंडा पानी || દાઝ્યા? 20 મિનિટ ઠંડું પાણી
+d Hold it under cool running tap water for 20 minutes. No ice, toothpaste, ghee or turmeric. || नल के ठंडे बहते पानी के नीचे 20 मिनट रखें। बर्फ़, टूथपेस्ट, घी या हल्दी न लगाएँ। || નળના ઠંડા વહેતા પાણી નીચે 20 મિનિટ રાખો. બરફ, ટૂથપેસ્ટ, ઘી કે હળદર ન લગાવો.
+> first-aid-burns-scalds.html
+@ nosebleed-forward :: room> face:plain@160,80,1.7|20:160,80,1.7|38:160,106,1.9; redrop@160,106#4-22; arrow@60,90,1.1,90#20-48; finger2@160,106,1.1#44-97; clock@265,55#50-97; say:10-15@265,105,.9#54-97
+t Nosebleed? Lean forward || नकसीर? आगे झुकें || નસકોરી? આગળ નમો
+d Pinch the soft part of the nose for 10 to 15 minutes without letting go to check. Do not tip the head back. || नाक का नरम हिस्सा 10 से 15 मिनट दबाए रखें, बीच में छोड़कर न देखें। सिर पीछे न करें। || નાકનો નરમ ભાગ 10થી 15 મિનિટ દબાવી રાખો, વચ્ચે છોડીને ન જુઓ. માથું પાછળ ન કરો.
+> first-aid-bleeding-cuts-nosebleed.html
+@ stroke-signs :: room> face:droop@60,85,1.3#4-97; hand@150,60#26-97; hand@185,100,1,30#34-97; speech:?@250,60#50-97; clock@100,145,.8#66-97; say:112@200,148,1.5#72-97
+t Face, arm, speech: call 112 || चेहरा, हाथ, बोली: 112 करें || ચહેરો, હાથ, બોલી: 112 કરો
+d One side of the face drops, one arm falls, or speech is unclear? It may be a stroke. Note the time and call 112 or 108 at once. || चेहरे का एक हिस्सा लटके, एक हाथ गिरे या बोली साफ़ न हो? यह लकवा हो सकता है। समय देखें और तुरंत 112 या 108 पर फ़ोन करें। || ચહેરાની એક બાજુ લટકે, એક હાથ પડી જાય કે બોલી સ્પષ્ટ ન હોય? લકવો હોઈ શકે. સમય જુઓ અને તરત 112 કે 108 પર ફોન કરો.
+> first-aid-stroke-paralysis.html
+@ tooth-in-milk :: room> tooth@90,60|15:90,60|38:180,110,.9; milkglass@180,120,1.6; clock@270,55#44-97; say:30 min@270,105,.9#48-97; tick@110,120#62-97
+t Tooth knocked out? Into milk || दाँत टूटकर गिरा? दूध में रखें || દાંત નીકળી ગયો? દૂધમાં મૂકો
+d An adult tooth may be saved if you reach a dentist within 30 minutes. Hold it by the white part and carry it in cold milk. Do not scrub it. || पक्का दाँत बच सकता है अगर 30 मिनट में दाँत के डॉक्टर तक पहुँचें। सफ़ेद हिस्से से पकड़ें और ठंडे दूध में ले जाएँ। रगड़ें नहीं। || પાકો દાંત બચી શકે, જો 30 મિનિટમાં દાંતના ડૉક્ટર પાસે પહોંચો. સફેદ ભાગથી પકડો અને ઠંડા દૂધમાં લઈ જાઓ. ઘસો નહીં.
+> first-aid-eye-injury-knocked-out-tooth.html
+@ spit-dont-rinse :: room> face:grin@100,100,1.6; brush2@150,110,1.1~w5-45#2-50; clock@260,55; say:2 min@260,105,.9#8-97; glasswater@205,135#54-97; cross@205,135#62-97; spark@130,70#74-97
+t Spit, do not rinse || थूकें, कुल्ला न करें || થૂંકો, કોગળા ન કરો
+d Brush for two minutes at bedtime with fluoride toothpaste. Spit it out, do not rinse with a lot of water, and have only water after that. || सोते समय फ़्लोराइड टूथपेस्ट से दो मिनट ब्रश करें। थूक दें, ज़्यादा पानी से कुल्ला न करें, और उसके बाद सिर्फ़ पानी लें। || સૂતી વખતે ફ્લોરાઇડ ટૂથપેસ્ટથી બે મિનિટ બ્રશ કરો. થૂંકી દો, વધુ પાણીથી કોગળા ન કરો, અને પછી ફક્ત પાણી લો.
+> family-habits.html
+@ phone-basket :: room> table@160,142,1.6; basket@160,100,1.2; phone@50,50,.7|8:50,50,.7|28:150,92,.5; phone@160,30,.7|22:160,30,.7|42:160,92,.5; phone@270,50,.7|36:270,50,.7|56:170,92,.5; thali@95,112,.7#60-97; thali@225,112,.7#60-97; heart@160,45#70-97
+t Phones in the basket at dinner || खाने के समय फ़ोन टोकरी में || જમતી વખતે ફોન ટોપલીમાં
+d Before dinner everyone puts the phone in one basket, parents first. Phones come out when the last person has finished. || खाने से पहले सब अपना फ़ोन एक टोकरी में रखें, माता-पिता पहले। आखिरी व्यक्ति खा ले, तब फ़ोन निकालें। || જમતાં પહેલાં બધાં પોતાનો ફોન એક ટોપલીમાં મૂકે, માતાપિતા પહેલાં. છેલ્લી વ્યક્તિ જમી રહે ત્યારે ફોન કાઢો.
+> family-habits.html
+@ walk-after-meal :: out> thali@50,60,.9#0-30; man@40,120~b|100:250,120; woman@0,120~b|100:210,120; tree@150,110,.9; say:15 min@240,50#20-97; heart@150,45#60-97
+t Walk 15 minutes after a meal || खाने के बाद 15 मिनट चलें || જમ્યા પછી 15 મિનિટ ચાલો
+d Walk together in the lane or on the terrace, at a pace that lets you talk. It helps keep blood sugar steadier. || गली में या छत पर साथ चलें, ऐसी चाल से कि बात कर सकें। इससे शुगर ज़्यादा स्थिर रहती है। || શેરીમાં કે ધાબા પર સાથે ચાલો, એવી ઝડપે કે વાત થઈ શકે. તેનાથી શુગર વધુ સ્થિર રહે છે.
+> family-habits.html
+@ sodium-times :: kitchen> packet@80,100,1.5; eyes@80,45#10-40; say:800 mg@190,55,1#20-97; say:×2.5@190,90,1.1#40-97; spoon@250,135,1.2#58-97; say:2 g@190,130,1.2#60-97
+t Find the hidden salt || छिपा हुआ नमक पहचानें || છુપાયેલું મીઠું ઓળખો
+d The packet gives sodium, not salt. Multiply by 2.5: 800 mg of sodium is 2 g of salt. || पैकेट पर सोडियम लिखा होता है, नमक नहीं। 2.5 से गुणा करें: 800 मि.ग्रा. सोडियम यानी 2 ग्राम नमक। || પૅકેટ પર સોડિયમ લખેલું હોય છે, મીઠું નહીં. 2.5થી ગુણો: 800 મિ.ગ્રા. સોડિયમ એટલે 2 ગ્રામ મીઠું.
+> kitchen-food-labels-shopping.html
+@ drink-before-thirst :: out> sun@60,45; glasswater@160,115,1.5; fill@160,120,1.5; child@250,125; drop@110,90~b#10-97; cold@275,50#30-60; cross@275,50#40-60; face:happy@250,60#66-97
+t Drink before you feel thirsty || प्यास से पहले पानी पिएँ || તરસ પહેલાં પાણી પીઓ
+d In the heat, keep a filled bottle in sight and sip often. If a doctor has limited your water, keep to that limit. || गर्मी में भरी बोतल सामने रखें और बार-बार घूँट लें। डॉक्टर ने पानी की सीमा बताई हो तो वही मानें। || ગરમીમાં ભરેલી બૉટલ સામે રાખો અને વારંવાર ઘૂંટડા લો. ડૉક્ટરે પાણીની મર્યાદા કહી હોય તો તે જ પાળો.
+> summer-heat-health.html
+@ empty-water-weekly :: out> bucket@80,130,1.5|30:80,130,1.5|48:80,130,1.5,100; mosquito@70,70~b#0-46; mosquito@110,55~b#0-46; puddle@140,165#50-80; pots@220,135,1.3; cross@90,60#50-66; calendar:S@275,50; tick@80,80,1.3#70-97
+t Empty standing water weekly || जमा पानी हर हफ़्ते खाली करें || ભરાયેલું પાણી દર અઠવાડિયે ખાલી કરો
+d Cooler, plant plates, bird bowl, old tyres. Ten minutes every Sunday keeps the dengue mosquito away. || कूलर, गमले की तश्तरी, चिड़ियों का बर्तन, पुराने टायर। हर रविवार दस मिनट डेंगू के मच्छर को दूर रखते हैं। || કૂલર, કૂંડાની રકાબી, પક્ષીનું વાસણ, જૂનાં ટાયર. દર રવિવારે દસ મિનિટ ડેન્ગ્યુના મચ્છરને દૂર રાખે છે.
+> dengue-malaria-monsoon-fever.html
+@ night-light-path :: night> bed@50,140,1.1; elder@90,120|25:90,120|80:230,120; lampsmall@130,150#14-97; lampsmall@190,150#14-97; door@285,98; mat@160,166,1#0-20; cross@160,160,.8#6-20; tick@230,50#82-97
+t A lit path at night || रात को रोशन रास्ता || રાત્રે અજવાળાવાળો રસ્તો
+d Put a night light from the bed to the toilet and lift the loose rugs. Most needed for older people. || बिस्तर से शौचालय तक नाइट लाइट लगाएँ और ढीली दरियाँ हटा दें। बुज़ुर्गों के लिए सबसे ज़रूरी। || પથારીથી ટૉઇલેટ સુધી નાઇટ લાઇટ લગાવો અને છૂટી શેતરંજી હટાવો. વડીલો માટે સૌથી જરૂરી.
+> preventing-falls-older-people.html
+@ weekly-pill-box :: room> pillbox@160,110,2; pills@60,50|8:60,50|26:110,105,.4; pills@160,40|24:160,40|42:160,105,.4; pills@260,50|40:260,50|58:210,105,.4; phone@270,130#62-97; list@270,130,.5#66-97; tick@60,130#76-97
+t Fill a pill box once a week || हफ़्ते में एक बार दवा का डिब्बा || અઠવાડિયે એક વાર દવાનો ડબ્બો
+d Fill it on the same day each week and ask someone to check. Keep a photo of the medicine list on two phones. || हर हफ़्ते एक ही दिन भरें और किसी से जाँच करवाएँ। दवाओं की सूची की फ़ोटो दो फ़ोन में रखें। || દર અઠવાડિયે એક જ દિવસે ભરો અને કોઈની પાસે ચકાસાવો. દવાની યાદીનો ફોટો બે ફોનમાં રાખો.
+> medicines-safety-older-people.html
+@ family-word :: room> elder@80,120; phone@130,90; mask@270,100#8-60; speech:!@215,45#14-60; stop@130,90,1.2#44-62; speech:heart@130,40#68-97; child@250,125#68-97; shield@190,110#74-97
+t A secret family word || परिवार का एक गुप्त शब्द || પરિવારનો એક ગુપ્ત શબ્દ
+d A voice can be copied. If a call says "I had an accident, send money", ask for the word. Then put the phone down and call the person yourself. || आवाज़ की नकल हो सकती है। कोई कहे "मेरा एक्सीडेंट हुआ, पैसे भेजो", तो वह शब्द पूछें। फिर फ़ोन रखकर खुद उस व्यक्ति को फ़ोन करें। || અવાજની નકલ થઈ શકે. કોઈ કહે "મારો અકસ્માત થયો, પૈસા મોકલો", તો તે શબ્દ પૂછો. પછી ફોન મૂકીને તે વ્યક્તિને જાતે ફોન કરો.
+> phone-fraud-safety-older-people.html
+@ five-in-five-out :: out> face:calm@160,110,1.5; ring@160,110,1|45:160,110,2.6|55:160,110,2.6|100:160,110,1; say:5@60,60,1.3#4-48; say:5@260,60,1.3#52-97; heart@160,35#50-97
+t Breathe in 5, out 5 || 5 तक साँस अंदर, 5 तक बाहर || 5 સુધી શ્વાસ અંદર, 5 સુધી બહાર
+d Worried or angry? Breathe in while you count to 5 and out while you count to 5, for about five minutes. || चिंता या गुस्सा है? 5 तक गिनते हुए साँस लें और 5 तक गिनते हुए छोड़ें, लगभग पाँच मिनट। || ચિંતા કે ગુસ્સો છે? 5 સુધી ગણતાં શ્વાસ લો અને 5 સુધી ગણતાં છોડો, લગભગ પાંચ મિનિટ.
+> calm-mind-breathing.html
+@ phone-sleeps-outside :: night> bed@80,140,1.3; zzz@90,80#50-97; phone@80,110,.8|15:80,110,.8|42:260,110,.8; table@260,142; door@180,98; alarm@130,112,.6#30-97; moon@50,42
+t The phone sleeps outside || फ़ोन कमरे के बाहर सोए || ફોન રૂમની બહાર સૂએ
+d Charge it outside the bedroom and use a clock as the alarm. Screens off one hour before bed. || इसे बेडरूम के बाहर चार्ज करें और अलार्म के लिए घड़ी रखें। सोने से एक घंटा पहले स्क्रीन बंद। || તેને બેડરૂમની બહાર ચાર્જ કરો અને અલાર્મ માટે ઘડિયાળ રાખો. સૂવાના એક કલાક પહેલાં સ્ક્રીન બંધ.
+> calm-mind-phone-habits.html
+@ lift-with-knees :: room> box:@210,140,1.2|30:210,140,1.2|60:200,100,1.2; bent@150,125#2-20; cross@150,60#6-20; squat@165,125#24-46; man@155,120#48-97; tick@80,70#56-97
+t Lift with your knees || घुटनों से उठाएँ || ઘૂંટણથી ઊંચકો
+d Feet apart, bend the knees and hips, not the back, and keep the load close. Too heavy? Call a second person. || पैर थोड़े खुले, घुटने और कूल्हे मोड़ें, कमर नहीं, और वज़न शरीर के पास रखें। ज़्यादा भारी है? किसी को बुलाएँ। || પગ થોડા પહોળા, ઘૂંટણ અને થાપા વાળો, કમર નહીં, અને વજન શરીરની નજીક રાખો. બહુ ભારે છે? કોઈને બોલાવો.
+> home-care-moving-lifting.html
+@ know-when-due :: room> calendar:♥@160,100,1.9; eye@60,60,.9|10:60,60,.9|30:130,110,.4; tooth@260,60,.9|26:260,60,.9|46:160,110,.5; syringe@270,140|42:270,140|62:190,110,.5; tick@160,45,1.2#72-97
+t Know which check-up is due || कौन-सी जाँच बाकी है, जानें || કઈ તપાસ બાકી છે, જાણો
+d Eyes, teeth, blood pressure, sugar, vaccines: see what is due for each person at home, by age. || आँख, दाँत, बीपी, शुगर, टीके: घर के हर सदस्य की उम्र के हिसाब से देखें कि क्या बाकी है। || આંખ, દાંત, બીપી, શુગર, રસી: ઘરના દરેક સભ્યની ઉંમર પ્રમાણે જુઓ કે શું બાકી છે.
+> family-health-planner.html
+# shop | basket-shopping | Shopping and guests || खरीदारी और मेहमान || ખરીદી અને મહેમાન
+@ eat-then-shop :: out> shop@250,95,1.2; thali@90,60,1.1#0-40; face:happy@60,110,.9; cart@100,130|35:100,130|65:230,135; list@160,60#40-97; tick@160,60#70-97
+t Eat, then shop || पहले खाएँ, फिर खरीदें || પહેલાં જમો, પછી ખરીદો
+d Do not buy groceries when you are hungry. You will buy less that you do not need. || भूख लगी हो तब राशन न खरीदें। बेकार की चीज़ें कम आएँगी। || ભૂખ લાગી હોય ત્યારે કરિયાણું ન ખરીદો. વગર કામની વસ્તુઓ ઓછી આવશે.
+@ cloth-bag :: room> cloth@80,120,.9|15:80,120,.9|28:160,100,1.2|34:160,100,1.2,0,0; tote@160,100,.3,0,0|33:160,100,.4,0,0|35:160,100,.5|55:160,100,1.7; veg@60,50|58:60,50|72:150,90,.7; box:@260,50,.7|66:260,50,.7|80:175,92,.5; leaf@270,130#82-97
+t A cloth bag in every bag || हर बैग में एक कपड़े की थैली || દરેક બૅગમાં એક કપડાની થેલી
+d Fold one into the scooter, the office bag and the purse. You will never pay for a carry bag. || एक-एक थैली स्कूटर, ऑफ़िस बैग और पर्स में रखें। कैरी बैग के पैसे नहीं देने पड़ेंगे। || એક એક થેલી સ્કૂટર, ઑફિસની બૅગ અને પર્સમાં રાખો. કૅરી બૅગના પૈસા નહીં આપવા પડે.
+@ price-per-kilo :: room> balance@160,105,1.7; packet@95,70,1.1|20:95,70,1.1|45:95,92,1.1; packet@225,70,.7|20:225,70,.7|45:225,58,.7; say:₹/kg@160,35,1.1#30-97; tick@265,50#60-97
+t Look at the price per kilo || प्रति किलो दाम देखें || કિલોના ભાવ જુઓ
+d The big pack is not always cheaper. Compare the price per kilo or litre. || बड़ा पैकेट हमेशा सस्ता नहीं होता। प्रति किलो या लीटर का दाम मिलाएँ। || મોટું પૅકેટ હંમેશાં સસ્તું નથી હોતું. કિલો કે લિટરના ભાવ સરખાવો.
+@ date-at-the-back :: room> shelf@160,125,1.6; packet@100,92; packet@150,92; packet@200,92; packet@215,70,.85|30:215,70,.85|62:270,100,1.2; hand@300,60|10:300,60|28:225,70|62:280,95; eyes@60,40#20-50; tick@270,50#68-97
+t Check the date at the back || पीछे वाले की तारीख देखें || પાછળનાની તારીખ જુઓ
+d Newer packets usually stand at the back of the shelf. Read the date before you buy. || नए पैकेट अक्सर शेल्फ़ में पीछे रहते हैं। खरीदने से पहले तारीख पढ़ें। || નવાં પૅકેટ ઘણી વાર છાજલીમાં પાછળ હોય છે. ખરીદતાં પહેલાં તારીખ વાંચો.
+@ guest-shelf :: room> shelf@110,90,1.4; cup@75,55,.8; cup@110,55,.8; jar:gold@148,52,.8; door@270,98; bell@225,50~w14-34#12-40; people@270,128,.8#36-97; tray@110,140,1.1#48-97; cup@95,122,.8#56-97; cup@125,122,.8#62-97; steam@110,95#68-97
+t A guest shelf || मेहमानों की एक अलमारी || મહેમાન માટે એક ખાનું
+d Keep clean cups, a tray, a dry snack and a fresh towel together for sudden guests. || अचानक आए मेहमानों के लिए साफ़ कप, ट्रे, सूखा नाश्ता और धुला तौलिया एक साथ रखें। || અચાનક આવતા મહેમાનો માટે ચોખ્ખા કપ, ટ્રે, સૂકો નાસ્તો અને ધોયેલો ટુવાલ સાથે રાખો.
+@ note-what-you-lent :: room> drill@80,100,1.3|30:80,100,1.3|48:300,100,1.3,0,0|70:300,100,1.3,0,0|72:300,100,1.3|90:80,100,1.3; note:→@80,45#8-97; calendar:9@170,70#20-97; man@265,120,1,0,1; tick@80,45#92-97
+t Note what you lent || दी हुई चीज़ लिख लें || આપેલી વસ્તુ લખી લો
+d Write who took the book, drill or money, and the date. Or take a photo of the person holding it. || किताब, ड्रिल या पैसे किसने लिए और कब, लिख लें। या चीज़ के साथ उनकी फ़ोटो ले लें। || ચોપડી, ડ્રિલ કે પૈસા કોણે લીધા અને ક્યારે, લખી લો. અથવા વસ્તુ સાથે તેમનો ફોટો લઈ લો.
+@ return-the-box :: room> door@60,98; door@265,98; tiffin@100,140|15:100,140|40:225,140|55:225,140|82:100,140; veg@225,110,.5|44:225,110,.5,0,0|46:225,110,.5|55:225,118,.5|82:100,118,.5; heart@162,60#44-97
+t Return the box with something in it || डिब्बा खाली न लौटाएँ || ડબ્બો ખાલી પાછો ન આપો
+d When a neighbour sends food, put the clean box by the door that same day, so it goes back soon. || पड़ोसी खाना भेजें तो उसी दिन साफ़ डिब्बा दरवाज़े के पास रखें, ताकि जल्दी लौट जाए। || પાડોશી ખાવાનું મોકલે તો તે જ દિવસે ચોખ્ખો ડબ્બો દરવાજા પાસે મૂકો, જેથી જલદી પાછો જાય.
+# mind | lightbulb | Remember and get it done || याद रखें, काम निपटाएँ || યાદ રાખો, કામ પતાવો
+@ three-jobs :: room> list@90,95,1.8|25:90,95,1.8|40:90,95,1.8,0,.2; arrow@160,95#24-44; tag:1@235,55,1.3#42-97; tag:2@235,98,1#50-97; tag:3@235,138,.8#58-97; tick@280,55,1.2#76-97
+t Three jobs a day || दिन के तीन काम || દિવસનાં ત્રણ કામ
+d Write only three jobs each morning. Do the hardest one first. || हर सुबह सिर्फ़ तीन काम लिखें। सबसे मुश्किल पहले करें। || દરરોજ સવારે ફક્ત ત્રણ કામ લખો. સૌથી અઘરું પહેલાં કરો.
+@ new-name :: room> man@90,120; woman@230,120; speech:name@130,45#10-32; speech:name@190,45#38-60; speech:name@130,45#66-88; bulb@230,45,.8#88-97; tag:1@70,40#14-97; tag:2@70,70#42-97; tag:3@40,55#70-97
+t New name, three times || नया नाम तीन बार || નવું નામ ત્રણ વાર
+d Use a new person's name when you meet, once in the talk and once when you leave. || नए व्यक्ति का नाम मिलते ही लें, एक बार बातचीत में और एक बार विदा लेते समय। || નવી વ્યક્તિનું નામ મળતાં જ લો, એક વાર વાતચીતમાં અને એક વાર છૂટા પડતાં.
+@ other-wrist :: room> hand@100,110,1.6; hand@225,110,1.6; watch@100,146,1.1|20:100,146,1.1|45:225,146,1.1; ask@225,50~w46-76#48-76; tick@160,60,1.3#80-97
+t Watch on the other wrist || घड़ी दूसरी कलाई पर || ઘડિયાળ બીજા કાંડે
+d Something to remember today? Wear your watch on the other wrist until it is done. It will keep bothering you. || आज कुछ याद रखना है? काम होने तक घड़ी दूसरी कलाई पर पहनें। वह बार-बार याद दिलाएगी। || આજે કંઈ યાદ રાખવાનું છે? કામ થાય ત્યાં સુધી ઘડિયાળ બીજા કાંડે પહેરો. તે વારંવાર યાદ અપાવશે.
+@ voice-note :: out> man@80,120~b; bulb@80,45#8-30; speech:wave@150,55,1|26:150,55,1|48:240,95,.6; phone@240,105,1.4; moon@285,40#64-97; play@240,105#70-97
+t Voice note to yourself || खुद को वॉइस नोट || પોતાને વૉઇસ નોટ
+d An idea or a job while walking? Stop and record ten seconds. Listen in the evening. || चलते हुए कोई बात या काम याद आया? रुककर दस सेकंड रिकॉर्ड करें। शाम को सुन लें। || ચાલતાં કોઈ વિચાર કે કામ યાદ આવ્યું? ઊભા રહીને દસ સેકન્ડ રેકૉર્ડ કરો. સાંજે સાંભળી લો.
+@ after-this :: room> brush2@80,100,1.5; link@160,105,1.3#30-97; bottle:blue@240,105,1.5|10:290,105,1.5,0,.4|36:240,105,1.5; drop@240,45~b#44-76; tick@160,55#70-97
+t After this, I will... || इसके बाद वह || આ પછી તે
+d Join a new habit to an old one: after brushing, I fill the water bottles. || नई आदत को पुरानी से जोड़ें: ब्रश के बाद पानी की बोतलें भरूँगा या भरूँगी। || નવી ટેવને જૂની સાથે જોડો: બ્રશ કર્યા પછી પાણીની બૉટલ ભરીશ.
+@ ten-minutes-only :: room> clock@60,55,1.2; say:10 min@130,55#8-97; snail@40,150|40:110,150|42:110,150,1,0,0; snailfast@110,150,1,0,0|42:110,150,1,0,0|43:110,150|90:290,150; flag@285,120; spark@285,80#84-97
+t Ten minutes only || सिर्फ़ दस मिनट || ફક્ત દસ મિનિટ
+d Don't feel like starting? Promise yourself ten minutes. Starting is the hard part. || शुरू करने का मन नहीं? खुद से सिर्फ़ दस मिनट का वादा करें। मुश्किल बस शुरुआत है। || શરૂ કરવાનું મન નથી? પોતાને ફક્ત દસ મિનિટનું વચન આપો. અઘરી ફક્ત શરૂઆત છે.
+@ family-calendar :: room> bigcal@160,95,1.5; dot:red@60,50|10:60,50|24:125,90; dot:blue@270,50|20:270,50|36:165,90; dot:green@60,140|32:60,140|48:200,112; dot:gold@270,140|44:270,140|60:145,128; heart@285,95#70-97; face:happy@40,95,.8#70-97
+t One family calendar || पूरे परिवार का एक कैलेंडर || આખા પરિવારનું એક કૅલેન્ડર
+d Hang one calendar where all pass. Exams, functions, bills and doctor visits go there, one colour per person. || जहाँ से सब गुज़रते हैं वहाँ एक कैलेंडर टाँगें। परीक्षा, कार्यक्रम, बिल, डॉक्टर: हर सदस्य का एक रंग। || જ્યાંથી બધાં પસાર થાય ત્યાં એક કૅલેન્ડર લટકાવો. પરીક્ષા, પ્રસંગ, બિલ, ડૉક્ટર: દરેક સભ્યનો એક રંગ.
+@ sunday-ten :: room> calendar:S@160,55,1.2; man@60,120; woman@120,120; child@180,125; elder@245,120; note:1@60,60,.7#24-97; note:2@115,62,.7#36-97; note:3@205,62,.7#48-97; note:4@255,60,.7#60-97; clock@290,40,.7; heart@160,105,.8#74-97
+t Sunday ten || रविवार के दस मिनट || રવિવારની દસ મિનિટ
+d Every Sunday the family sits for ten minutes: what is coming this week, and who does what? || हर रविवार परिवार दस मिनट साथ बैठे: इस हफ़्ते क्या-क्या है और कौन क्या करेगा? || દર રવિવારે પરિવાર દસ મિનિટ સાથે બેસે: આ અઠવાડિયે શું શું છે અને કોણ શું કરશે?

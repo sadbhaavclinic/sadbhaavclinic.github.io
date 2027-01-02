@@ -16,7 +16,19 @@
   var scripts = document.getElementsByTagName("script");
   var thisScript = document.currentScript || scripts[scripts.length - 1];
   var basePath = thisScript.src.replace(/search-widget\.js(\?.*)?$/, "");
-  var INDEX_URL = basePath + "search-index.json";
+  var INDEX_URL = basePath + "search-index.json?v=20270101";
+
+  // Clinic pages have their own Search button in the menu bar (class cr-find). There the round floating button stays hidden.
+  var navBtns = document.querySelectorAll("[data-site-search]");
+
+  // Words of the search box, by page language
+  var TX = {
+    en: ["Search the site (e.g. cataract, root canal, Star Health form)", "Start typing to search across patient pages and the RPC Rounds blog.", "Search is temporarily unavailable.", "No pages found for", "Close", "Search this site"],
+    gu: ["શોધો (જેમ કે મોતિયો, cataract, Star Health form)", "શોધવા માટે ટાઇપ કરો. વધુ પરિણામ માટે અંગ્રેજીમાં પણ લખી જુઓ.", "હમણાં શોધ ઉપલબ્ધ નથી.", "કોઈ પેજ મળ્યું નથી:", "બંધ કરો", "આ વેબસાઇટમાં શોધો"],
+    hi: ["खोजें (जैसे मोतियाबिंद, cataract, Star Health form)", "खोजने के लिए टाइप करें। ज़्यादा नतीजों के लिए अंग्रेज़ी में भी लिखकर देखें।", "अभी खोज उपलब्ध नहीं है।", "कोई पेज नहीं मिला:", "बंद करें", "इस वेबसाइट में खोजें"]
+  };
+  var T = TX[(document.documentElement.lang || "en").slice(0, 2)] || TX.en;
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   var style = document.createElement("style");
   style.textContent = `
@@ -126,7 +138,8 @@
 
   var btn = document.createElement("button");
   btn.id = "sadbhaav-search-btn";
-  btn.setAttribute("aria-label", "Search this site");
+  btn.setAttribute("aria-label", T[5]);
+  if (navBtns.length) { btn.style.display = "none"; btn.tabIndex = -1; }
   btn.innerHTML = '<span class="fa fa-search"></span>';
   document.body.appendChild(btn);
 
@@ -136,10 +149,10 @@
     '<div id="sadbhaav-search-box">' +
       '<div id="sadbhaav-search-input-row">' +
         '<span class="fa fa-search"></span>' +
-        '<input id="sadbhaav-search-input" type="text" placeholder="Search the site (e.g. cataract, LASIK, glaucoma classification)...">' +
-        '<button id="sadbhaav-search-close" aria-label="Close">&times;</button>' +
+        '<input id="sadbhaav-search-input" type="text" aria-label="' + T[5] + '" placeholder="' + T[0] + '">' +
+        '<button id="sadbhaav-search-close" aria-label="' + T[4] + '">&times;</button>' +
       '</div>' +
-      '<div id="sadbhaav-search-results"><p class="sadbhaav-search-hint">Start typing to search across patient pages and the RPC Rounds blog.</p></div>' +
+      '<div id="sadbhaav-search-results"><p class="sadbhaav-search-hint">' + T[1] + '</p></div>' +
     '</div>';
   document.body.appendChild(overlay);
 
@@ -149,26 +162,29 @@
   var searchIndex = null;
   var activeIndex = -1;
 
+  var lastFocus = null;
   function openSearch() {
     overlay.classList.add("open");
     setTimeout(function () { input.focus(); }, 50);
     if (!searchIndex) {
       fetch(INDEX_URL)
         .then(function (r) { return r.json(); })
-        .then(function (data) { searchIndex = data; })
+        .then(function (data) { searchIndex = data.map(prep); if (input.value.trim()) run(); })
         .catch(function () {
-          resultsEl.innerHTML = '<p class="sadbhaav-search-hint">Search is temporarily unavailable.</p>';
+          resultsEl.innerHTML = '<p class="sadbhaav-search-hint">' + T[2] + '</p>';
         });
     }
   }
   function closeSearch() {
     overlay.classList.remove("open");
+    if (lastFocus) { lastFocus.focus(); lastFocus = null; }
     input.value = "";
     activeIndex = -1;
-    resultsEl.innerHTML = '<p class="sadbhaav-search-hint">Start typing to search across patient pages and the RPC Rounds blog.</p>';
+    resultsEl.innerHTML = '<p class="sadbhaav-search-hint">' + T[1] + '</p>';
   }
 
   btn.addEventListener("click", openSearch);
+  Array.prototype.forEach.call(navBtns, function (b) { b.addEventListener("click", function () { lastFocus = b; openSearch(); }); });
   closeBtn.addEventListener("click", closeSearch);
   overlay.addEventListener("click", function (e) {
     if (e.target === overlay) closeSearch();
@@ -179,7 +195,7 @@
 
   function renderResults(matches, query) {
     if (!matches.length) {
-      resultsEl.innerHTML = '<p class="sadbhaav-search-hint">No pages found for "' + query + '".</p>';
+      resultsEl.innerHTML = '<p class="sadbhaav-search-hint">' + T[3] + ' "' + esc(query) + '"</p>';
       return;
     }
     resultsEl.innerHTML = matches.slice(0, 10).map(function (m, i) {
@@ -191,18 +207,41 @@
     activeIndex = -1;
   }
 
-  input.addEventListener("input", function () {
-    var q = input.value.trim().toLowerCase();
-    if (!q) {
-      resultsEl.innerHTML = '<p class="sadbhaav-search-hint">Start typing to search across patient pages and the RPC Rounds blog.</p>';
-      return;
+  // Every word typed must be on the page's title, keywords or description. Titles count most, and the start of a word more than its middle.
+  function words(t) { return (t || "").replace(/&[a-z#0-9]+;/gi, " ").toLowerCase().split(/[^\p{L}\p{M}\p{N}]+/u).filter(Boolean); }
+  function prep(p) { return { p: p, t: words(p.title), d: words(p.desc), k: words(p.keys), kf: (p.keys || "").toLowerCase(), c: words(p.co), full: (p.title || "").toLowerCase() }; }
+  function hit(list, w, whole, start, inside) {
+    var best = 0;
+    for (var i = 0; i < list.length; i++) {
+      var n = list[i].indexOf(w);
+      if (n < 0) continue;
+      best = Math.max(best, list[i] === w ? whole : n === 0 ? start : inside);
     }
+    return best;
+  }
+  function score(x, ws, q) {
+    var sum = 0, co = false;
+    for (var i = 0; i < ws.length; i++) {
+      var s = Math.max(hit(x.t, ws[i], 6, 5, 2), hit(x.k, ws[i], 6, 5, 0), hit(x.d, ws[i], 2, 1.5, 0.5));
+      if (!s) return 0;
+      if (hit(x.c, ws[i], 1, 1, 0)) co = true;
+      sum += s;
+    }
+    if (x.c.length) { if (!co || (q.indexOf(" ") < 0 && /^(health|india)$/.test(q))) return 0; sum += 4; }   // an insurer's card shows only when its own name is typed
+    if (x.full.indexOf(q) === 0) sum += 3; else if (ws.length > 1 && x.full.indexOf(q) > 0) sum += 2;
+    if (x.kf.indexOf(q) >= 0) sum += 3;
+    return sum;
+  }
+  function run() {
+    var q = input.value.trim().toLowerCase(), ws = words(q);
+    if (!ws.length) { resultsEl.innerHTML = '<p class="sadbhaav-search-hint">' + T[1] + '</p>'; return; }
     if (!searchIndex) return;
-    var matches = searchIndex.filter(function (p) {
-      return p.title.toLowerCase().indexOf(q) !== -1 || (p.desc || '').toLowerCase().indexOf(q) !== -1;
-    });
-    renderResults(matches, input.value.trim());
-  });
+    var found = [];
+    searchIndex.forEach(function (x, i) { var s = score(x, ws, q); if (s) found.push([s, i, x.p]); });
+    found.sort(function (a, b) { return b[0] - a[0] || a[1] - b[1]; });
+    renderResults(found.map(function (f) { return f[2]; }), input.value.trim());
+  }
+  input.addEventListener("input", run);
 
   input.addEventListener("keydown", function (e) {
     var items = resultsEl.querySelectorAll(".sadbhaav-search-result");

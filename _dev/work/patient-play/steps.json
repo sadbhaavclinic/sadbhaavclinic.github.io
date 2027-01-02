@@ -1,0 +1,1820 @@
+{
+ "cataract": {
+  "title": [
+   "Cataract surgery",
+   "मोतियाबिंद का ऑपरेशन",
+   "મોતિયાનું ઓપરેશન"
+  ],
+  "line": [
+   "How the cloudy lens is taken out and a clear new lens is put in",
+   "धुंधला लेंस कैसे निकाला जाता है और साफ़ नया लेंस कैसे लगता है",
+   "ધૂંધળો લેન્સ કેવી રીતે કઢાય છે અને ચોખ્ખો નવો લેન્સ કેવી રીતે મુકાય છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "The lens in the eye has turned cloudy",
+     "आँख का लेंस धुंधला हो गया है",
+     "આંખનો લેન્સ ધૂંધળો થઈ ગયો છે"
+    ],
+    "c": [
+     "Inside your eye is a clear lens, like the lens of a camera. With age it slowly turns cloudy. This is a cataract. Light cannot pass through it properly, so everything looks blurred.",
+     "आपकी आँख के अंदर कैमरे जैसा एक साफ़ लेंस होता है। उम्र के साथ यह धीरे-धीरे धुंधला हो जाता है। इसे मोतियाबिंद कहते हैं। रोशनी इसमें से ठीक से नहीं जा पाती, इसलिए सब कुछ धुंधला दिखता है।",
+     "તમારી આંખની અંદર કેમેરા જેવો એક ચોખ્ખો લેન્સ હોય છે. ઉંમર સાથે તે ધીમે ધીમે ધૂંધળો થાય છે. આને મોતિયો કહે છે. પ્રકાશ તેમાંથી બરાબર પસાર થઈ શકતો નથી, એટલે બધું ઝાંખું દેખાય છે."
+    ]
+   },
+   {
+    "t": [
+     "Drops make the eye numb",
+     "बूँदों से आँख सुन्न की जाती है",
+     "ટીપાંથી આંખ બહેરી કરાય છે"
+    ],
+    "c": [
+     "First, drops widen the pupil. Then the eye is made numb with drops, or sometimes with an injection beside the eye. You stay awake, but it should not hurt.",
+     "पहले बूँदें डालकर पुतली फैलाई जाती है। फिर बूँदों से, या कभी-कभी आँख के पास इंजेक्शन से, आँख सुन्न की जाती है। आप जागते रहते हैं, पर दर्द नहीं होना चाहिए।",
+     "પહેલાં ટીપાં નાખીને કીકી પહોળી કરાય છે. પછી ટીપાંથી, કે ક્યારેક આંખની બાજુમાં ઇન્જેક્શનથી, આંખ બહેરી કરાય છે. તમે જાગતા રહો છો, પણ દુખાવો થવો ન જોઈએ."
+    ],
+    "feel": [
+     "The drops may sting for a few seconds.",
+     "बूँदें कुछ सेकंड जलन कर सकती हैं।",
+     "ટીપાંથી થોડી સેકન્ડ બળતરા થઈ શકે."
+    ]
+   },
+   {
+    "t": [
+     "You lie down and look at a light",
+     "आप लेटकर रोशनी की ओर देखते हैं",
+     "તમે સૂઈને પ્રકાશ તરફ જુઓ છો"
+    ],
+    "c": [
+     "A clean sheet covers your face, and fresh air flows under it. Only the eye to be operated on is open. A soft clip holds the eyelids, so you need not worry about blinking.",
+     "चेहरे पर एक साफ़ चादर रखी जाती है और उसके नीचे ताज़ी हवा आती रहती है। सिर्फ़ ऑपरेशन वाली आँख खुली रहती है। एक नरम क्लिप पलकों को थामे रखती है, इसलिए पलक झपकने की चिंता न करें।",
+     "ચહેરા પર ચોખ્ખી ચાદર મુકાય છે અને તેની નીચે તાજી હવા આવતી રહે છે. ફક્ત ઓપરેશનવાળી આંખ ખુલ્લી રહે છે. નરમ ક્લિપ પાંપણને પકડી રાખે છે, એટલે પલકારાની ચિંતા ન કરો."
+    ],
+    "feel": [
+     "Bright light, colours, water and light pressure. You do not see the instruments clearly. If anything hurts, or you need to cough or move, tell the doctor first.",
+     "तेज़ रोशनी, रंग, पानी और हल्का दबाव। औज़ार साफ़ नहीं दिखते। दर्द हो, या खाँसना या हिलना हो, तो पहले डॉक्टर को बताएँ।",
+     "તેજ પ્રકાશ, રંગો, પાણી અને હળવું દબાણ. સાધનો ચોખ્ખાં દેખાતાં નથી. દુખે, કે ખાંસી ખાવી કે હલવું હોય, તો પહેલાં ડૉક્ટરને કહો."
+    ]
+   },
+   {
+    "t": [
+     "A tiny opening is made",
+     "एक बहुत छोटा छेद बनाया जाता है",
+     "એક ખૂબ નાનું છિદ્ર બનાવાય છે"
+    ],
+    "c": [
+     "The doctor makes an opening of only about 2 to 3 millimetres at the edge of the cornea, the clear front window of the eye. It usually closes by itself, so stitches are not needed.",
+     "डॉक्टर आँख की सामने की साफ़ खिड़की (कॉर्निया) के किनारे पर सिर्फ़ लगभग 2 से 3 मिलीमीटर का छेद बनाते हैं। यह आमतौर पर अपने आप बंद हो जाता है, इसलिए टाँके नहीं लगते।",
+     "ડૉક્ટર આંખની આગળની પારદર્શક બારી (કોર્નિયા)ની ધાર પર ફક્ત આશરે 2થી 3 મિલીમીટરનું છિદ્ર બનાવે છે. તે સામાન્ય રીતે જાતે બંધ થઈ જાય છે, એટલે ટાંકાની જરૂર પડતી નથી."
+    ]
+   },
+   {
+    "t": [
+     "The cloudy lens is taken out",
+     "धुंधला लेंस निकाला जाता है",
+     "ધૂંધળો લેન્સ કાઢી લેવાય છે"
+    ],
+    "c": [
+     "A fine probe uses ultrasound to break the cloudy lens into very small pieces, and gently sucks them out. The thin bag that held the lens stays in the eye.",
+     "एक महीन औज़ार अल्ट्रासाउंड से धुंधले लेंस को बहुत छोटे टुकड़ों में तोड़ता है और उन्हें धीरे से खींच लेता है। लेंस की पतली थैली आँख में ही रहती है।",
+     "એક ઝીણું સાધન અલ્ટ્રાસાઉન્ડથી ધૂંધળા લેન્સના ખૂબ નાના ટુકડા કરે છે અને તેને હળવેથી ખેંચી લે છે. લેન્સની પાતળી કોથળી આંખમાં જ રહે છે."
+    ],
+    "feel": [
+     "You may hear the machine hum or beep. That is normal.",
+     "मशीन की आवाज़ या बीप सुनाई दे सकती है। यह सामान्य है।",
+     "મશીનનો અવાજ કે બીપ સંભળાય. તે સામાન્ય છે."
+    ]
+   },
+   {
+    "t": [
+     "A clear new lens goes in",
+     "साफ़ नया लेंस लगाया जाता है",
+     "ચોખ્ખો નવો લેન્સ મુકાય છે"
+    ],
+    "c": [
+     "The new lens (IOL) is folded, passed through the same tiny opening, and opens up inside the bag. It normally stays there for life. You cannot feel it.",
+     "नया लेंस (IOL) मोड़कर उसी छोटे छेद से अंदर डाला जाता है और थैली के अंदर खुल जाता है। यह आमतौर पर जीवन भर वहीं रहता है। वह आपको महसूस नहीं होता।",
+     "નવો લેન્સ (IOL) વાળીને એ જ નાના છિદ્રમાંથી અંદર મુકાય છે અને કોથળીની અંદર ખૂલી જાય છે. તે સામાન્ય રીતે જીવનભર ત્યાં જ રહે છે. તે તમને અનુભવાતો નથી."
+    ]
+   },
+   {
+    "t": [
+     "Light can pass through again",
+     "रोशनी फिर से अंदर जा पाती है",
+     "પ્રકાશ ફરી અંદર જઈ શકે છે"
+    ],
+    "c": [
+     "Light now passes through the clear lens to the back of the eye. Sight is often blurred at first and improves over the next days. You may still need glasses for some work. How clearly you see also depends on the retina and the nerve of the eye.",
+     "अब रोशनी साफ़ लेंस से होकर आँख के पर्दे तक पहुँचती है। शुरू में अक्सर धुंधला दिखता है और अगले कुछ दिनों में सुधरता है। कुछ कामों के लिए चश्मा लग सकता है। कितना साफ़ दिखेगा, यह आँख के पर्दे और नस पर भी निर्भर है।",
+     "હવે પ્રકાશ ચોખ્ખા લેન્સમાંથી આંખના પડદા સુધી પહોંચે છે. શરૂઆતમાં ઘણી વાર ઝાંખું દેખાય છે અને પછીના દિવસોમાં સુધરે છે. કેટલાંક કામ માટે ચશ્માં જોઈએ. કેટલું ચોખ્ખું દેખાશે તે આંખના પડદા અને નસ પર પણ આધાર રાખે છે."
+    ]
+   },
+   {
+    "t": [
+     "You go home the same day",
+     "आप उसी दिन घर जाते हैं",
+     "તમે તે જ દિવસે ઘરે જાઓ છો"
+    ],
+    "c": [
+     "A shield protects your eye. Someone should take you home; do not drive yourself. Use the drops exactly as written, do not rub the eye, and come for your check-ups.",
+     "एक ढाल (शील्ड) आपकी आँख को बचाती है। घर जाने के लिए किसी को साथ रखें, खुद गाड़ी न चलाएँ। बूँदें जैसे लिखी हैं वैसे ही डालें, आँख न मलें और जाँच के लिए आएँ।",
+     "એક કવચ (શીલ્ડ) તમારી આંખનું રક્ષણ કરે છે. ઘરે જવા કોઈને સાથે રાખો, જાતે વાહન ન ચલાવો. ટીપાં લખ્યા પ્રમાણે જ નાખો, આંખ ન ચોળો અને તપાસ માટે આવો."
+    ],
+    "warn": [
+     "if pain or redness increases, sight gets worse, or you see flashes, many new floaters or a curtain.",
+     "अगर दर्द या लाली बढ़े, नज़र घटे, या चमक, बहुत से नए काले धब्बे या पर्दा जैसा दिखे।",
+     "જો દુખાવો કે લાલાશ વધે, નજર ઘટે, અથવા ઝબકારા, ઘણાં નવાં કાળાં ટપકાં કે પડદા જેવું દેખાય."
+    ]
+   }
+  ]
+ },
+ "pterygium": {
+  "title": [
+   "Pterygium surgery",
+   "नाखूना का ऑपरेशन",
+   "વેલનું ઓપરેશન"
+  ],
+  "line": [
+   "How the growth is removed and the area is covered with a thin patch",
+   "बढ़ी हुई झिल्ली कैसे हटाई जाती है और जगह को पतली परत से कैसे ढका जाता है",
+   "વેલ કેવી રીતે કઢાય છે અને તે જગ્યાને પાતળા પડથી કેવી રીતે ઢંકાય છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "A growth on the white of the eye",
+     "आँख के सफ़ेद हिस्से पर बढ़ी झिल्ली",
+     "આંખના સફેદ ભાગ પર થતી વૃદ્ધિ"
+    ],
+    "c": [
+     "A pterygium is a growth that spreads from the corner near the nose onto the clear front of the eye. It is linked to sun, wind and dust. It is not a cancer. Small ones often need only drops and check-ups.",
+     "नाखूना नाक की तरफ़ वाले कोने से आँख के सामने के साफ़ हिस्से पर फैलती झिल्ली है। इसका संबंध धूप, हवा और धूल से है। यह कैंसर नहीं है। छोटे नाखूने में अक्सर सिर्फ़ बूँदें और जाँच काफ़ी होती है।",
+     "વેલ નાક તરફના ખૂણામાંથી આંખના આગળના પારદર્શક ભાગ પર ફેલાતી વૃદ્ધિ છે. તેનો સંબંધ તડકો, પવન અને ધૂળ સાથે છે. તે કૅન્સર નથી. નાની વેલમાં ઘણી વાર ફક્ત ટીપાં અને તપાસ પૂરતાં હોય છે."
+    ]
+   },
+   {
+    "t": [
+     "The eye is made numb",
+     "आँख सुन्न की जाती है",
+     "આંખ બહેરી કરાય છે"
+    ],
+    "c": [
+     "Drops and local anaesthetic numb the eye. You stay awake, but you should not feel pain. A soft clip holds the lids, so you need not worry about blinking.",
+     "बूँदों और सुन्न करने वाली दवा से आँख सुन्न की जाती है। आप जागते रहते हैं, पर दर्द नहीं होना चाहिए। एक नरम क्लिप पलकों को थामे रखती है, इसलिए पलक झपकने की चिंता न करें।",
+     "ટીપાં અને બહેરી કરવાની દવાથી આંખ બહેરી કરાય છે. તમે જાગતા રહો છો, પણ દુખાવો થવો ન જોઈએ. નરમ ક્લિપ પાંપણને પકડી રાખે છે, એટલે પલકારાની ચિંતા ન કરો."
+    ],
+    "feel": [
+     "A short sting first, then only light pressure. If it hurts, tell the doctor.",
+     "पहले थोड़ी जलन, फिर सिर्फ़ हल्का दबाव। दर्द हो तो डॉक्टर को बताएँ।",
+     "પહેલાં થોડી બળતરા, પછી ફક્ત હળવું દબાણ. દુખે તો ડૉક્ટરને કહો."
+    ]
+   },
+   {
+    "t": [
+     "The growth is taken off",
+     "नाखूना हटाया जाता है",
+     "વેલ કાઢી લેવાય છે"
+    ],
+    "c": [
+     "The doctor gently lifts the growth off the clear front of the eye and removes it. This leaves a small bare area on the white of the eye.",
+     "डॉक्टर आँख के सामने के साफ़ हिस्से से नाखूने को धीरे से उठाकर हटाते हैं। इससे सफ़ेद हिस्से पर एक छोटी खुली जगह रह जाती है।",
+     "ડૉક્ટર આંખના આગળના પારદર્શક ભાગ પરથી વેલને હળવેથી ઊંચકીને કાઢી લે છે. તેથી સફેદ ભાગ પર એક નાની ખુલ્લી જગ્યા રહે છે."
+    ]
+   },
+   {
+    "t": [
+     "A thin patch of your own tissue",
+     "आपकी ही आँख की एक पतली परत",
+     "તમારી જ આંખનું એક પાતળું પડ"
+    ],
+    "c": [
+     "A thin patch is taken from the white of the same eye, under the upper lid. That place heals by itself. The patch is moved to cover the bare area.",
+     "उसी आँख के सफ़ेद हिस्से से, ऊपर की पलक के नीचे से, एक पतली परत ली जाती है। वह जगह अपने आप भर जाती है। यह परत खुली जगह पर रखी जाती है।",
+     "એ જ આંખના સફેદ ભાગમાંથી, ઉપરની પાંપણ નીચેથી, એક પાતળું પડ લેવાય છે. તે જગ્યા જાતે રુઝાઈ જાય છે. આ પડ ખુલ્લી જગ્યા પર મુકાય છે."
+    ],
+    "feel": [
+     "You may be asked to look down.",
+     "आपको नीचे देखने को कहा जा सकता है।",
+     "તમને નીચે જોવાનું કહેવાય."
+    ]
+   },
+   {
+    "t": [
+     "The patch is fixed in place",
+     "परत को जमाया जाता है",
+     "પડને તેની જગ્યાએ ચોંટાડાય છે"
+    ],
+    "c": [
+     "Tissue glue or very fine stitches hold the patch in place. Covering the area in this way greatly lowers the chance that the growth comes back.",
+     "टिश्यू ग्लू या बहुत महीन टाँके परत को जगह पर रखते हैं। इस तरह जगह ढकने से नाखूने के दोबारा आने की संभावना बहुत घट जाती है।",
+     "ટિશ્યૂ ગ્લુ કે ખૂબ ઝીણા ટાંકા પડને તેની જગ્યાએ રાખે છે. આ રીતે જગ્યા ઢાંકવાથી વેલ ફરી થવાની શક્યતા ઘણી ઘટે છે."
+    ]
+   },
+   {
+    "t": [
+     "Healing at home",
+     "घर पर भरना",
+     "ઘરે રૂઝ આવવી"
+    ],
+    "c": [
+     "The eye is red and sore for the first days. The redness can take some weeks to fade. Use all the drops as written, do not rub the eye, wear sunglasses outdoors and do not swim for about 2 weeks.",
+     "पहले कुछ दिन आँख लाल रहती है और दुखती है। लाली जाने में कुछ हफ़्ते लग सकते हैं। सारी बूँदें जैसे लिखी हैं वैसे ही डालें, आँख न मलें, बाहर धूप का चश्मा पहनें और लगभग 2 हफ़्ते तैराकी न करें।",
+     "પહેલા થોડા દિવસ આંખ લાલ રહે છે અને દુખે છે. લાલાશ જતાં થોડાં અઠવાડિયાં લાગી શકે. બધાં ટીપાં લખ્યા પ્રમાણે જ નાખો, આંખ ન ચોળો, બહાર ગૉગલ્સ પહેરો અને આશરે 2 અઠવાડિયાં તરવા ન જાઓ."
+    ],
+    "warn": [
+     "if pain or redness increases, sight gets worse, or there is pus.",
+     "अगर दर्द या लाली बढ़े, नज़र घटे या मवाद आए।",
+     "જો દુખાવો કે લાલાશ વધે, નજર ઘટે કે પરુ આવે."
+    ]
+   }
+  ]
+ },
+ "lasik": {
+  "title": [
+   "LASIK",
+   "लेसिक (LASIK)",
+   "લેસિક (LASIK)"
+  ],
+  "line": [
+   "How a laser changes the front of the eye so that you need glasses less",
+   "लेज़र आँख के सामने के हिस्से को कैसे आकार देता है ताकि चश्मे की ज़रूरत कम हो",
+   "લેસર આંખના આગળના ભાગને કેવી રીતે આકાર આપે છે જેથી ચશ્માંની જરૂર ઘટે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Why you need glasses",
+     "चश्मा क्यों लगता है",
+     "ચશ્માં કેમ જોઈએ છે"
+    ],
+    "c": [
+     "In short sight, light meets in front of the back wall of the eye, so far things look blurred. LASIK changes the shape of the clear front window, the cornea. First, tests show whether LASIK is safe for your eyes.",
+     "निकट दृष्टि (माइनस नंबर) में रोशनी आँख के पर्दे से पहले ही मिल जाती है, इसलिए दूर की चीज़ें धुंधली दिखती हैं। लेसिक सामने की साफ़ खिड़की (कॉर्निया) का आकार बदलता है। पहले जाँच से पता चलता है कि लेसिक आपकी आँखों के लिए सुरक्षित है या नहीं।",
+     "માઇનસ નંબરમાં પ્રકાશ આંખના પડદાની પહેલાં જ ભેગો થઈ જાય છે, એટલે દૂરની વસ્તુ ઝાંખી દેખાય છે. લેસિક આગળની પારદર્શક બારી (કોર્નિયા)નો આકાર બદલે છે. પહેલાં તપાસથી ખબર પડે છે કે લેસિક તમારી આંખો માટે સલામત છે કે નહીં."
+    ]
+   },
+   {
+    "t": [
+     "Numbing drops and a soft clip",
+     "सुन्न करने की बूँदें और नरम क्लिप",
+     "બહેરી કરવાનાં ટીપાં અને નરમ ક્લિપ"
+    ],
+    "c": [
+     "Drops make the eye numb. There is no injection, and you stay awake. A soft clip holds the lids, so you cannot blink by mistake.",
+     "बूँदों से आँख सुन्न की जाती है। इंजेक्शन नहीं लगता और आप जागते रहते हैं। एक नरम क्लिप पलकों को थामती है, इसलिए गलती से पलक नहीं झपकती।",
+     "ટીપાંથી આંખ બહેરી કરાય છે. ઇન્જેક્શન અપાતું નથી અને તમે જાગતા રહો છો. નરમ ક્લિપ પાંપણને પકડી રાખે છે, એટલે ભૂલથી પલકારો થતો નથી."
+    ],
+    "feel": [
+     "The drops may sting for a few seconds.",
+     "बूँदें कुछ सेकंड जलन कर सकती हैं।",
+     "ટીપાંથી થોડી સેકન્ડ બળતરા થઈ શકે."
+    ]
+   },
+   {
+    "t": [
+     "A thin flap is made",
+     "एक पतली परत (फ्लैप) बनाई जाती है",
+     "એક પાતળું પડ (ફ્લૅપ) બનાવાય છે"
+    ],
+    "c": [
+     "A ring holds the eye still while a very thin flap is made in the cornea. The flap stays joined on the side near the nose, like the page of a book, and is folded back.",
+     "एक छल्ला आँख को स्थिर रखता है और कॉर्निया में एक बहुत पतली परत बनाई जाती है। यह परत नाक की तरफ़ किताब के पन्ने की तरह जुड़ी रहती है और उसे पीछे मोड़ दिया जाता है।",
+     "એક રિંગ આંખને સ્થિર રાખે છે અને કોર્નિયામાં એક ખૂબ પાતળું પડ બનાવાય છે. આ પડ નાક તરફ ચોપડીના પાનાની જેમ જોડાયેલું રહે છે અને તેને પાછળ વાળવામાં આવે છે."
+    ],
+    "feel": [
+     "Firm pressure, and sight goes dim for a short time. This is expected.",
+     "दबाव महसूस होता है और थोड़ी देर नज़र मंद हो जाती है। ऐसा होना सामान्य है।",
+     "દબાણ લાગે છે અને થોડી વાર નજર ઝાંખી થઈ જાય છે. આ સામાન્ય છે."
+    ]
+   },
+   {
+    "t": [
+     "The laser shapes the cornea",
+     "लेज़र कॉर्निया को आकार देता है",
+     "લેસર કોર્નિયાને આકાર આપે છે"
+    ],
+    "c": [
+     "You look at a small light. A cool laser removes a very thin layer to match your glasses number. It follows small movements of the eye and usually takes well under a minute for each eye.",
+     "आप एक छोटी रोशनी को देखते रहते हैं। ठंडा लेज़र आपके चश्मे के नंबर के हिसाब से बहुत पतली परत हटाता है। यह आँख की छोटी हलचल के साथ चलता है और आमतौर पर हर आँख में एक मिनट से काफ़ी कम लगता है।",
+     "તમે એક નાના પ્રકાશ તરફ જોતા રહો છો. ઠંડું લેસર તમારા ચશ્માંના નંબર પ્રમાણે ખૂબ પાતળું પડ દૂર કરે છે. તે આંખની નાની હલચલ સાથે ચાલે છે અને સામાન્ય રીતે દરેક આંખમાં એક મિનિટથી ઘણો ઓછો સમય લાગે છે."
+    ],
+    "feel": [
+     "A ticking sound and sometimes a smell like burnt hair. It does not hurt.",
+     "टिक-टिक की आवाज़ और कभी-कभी जले बाल जैसी गंध। दर्द नहीं होता।",
+     "ટક-ટક અવાજ અને ક્યારેક બળેલા વાળ જેવી વાસ. દુખતું નથી."
+    ]
+   },
+   {
+    "t": [
+     "The flap goes back",
+     "परत वापस रखी जाती है",
+     "પડ પાછું મુકાય છે"
+    ],
+    "c": [
+     "The flap is laid back in its place and smoothed down. It holds by itself, so there are no stitches. Both eyes are usually treated on the same day.",
+     "परत को वापस अपनी जगह रखकर हल्के से जमाया जाता है। वह अपने आप टिक जाती है, इसलिए टाँके नहीं लगते। आमतौर पर दोनों आँखें एक ही दिन की जाती हैं।",
+     "પડને પાછું તેની જગ્યાએ મૂકીને હળવેથી સરખું કરાય છે. તે જાતે ટકી રહે છે, એટલે ટાંકા લેવાતા નથી. સામાન્ય રીતે બંને આંખ એક જ દિવસે કરાય છે."
+    ]
+   },
+   {
+    "t": [
+     "Light now meets at the right place",
+     "अब रोशनी सही जगह मिलती है",
+     "હવે પ્રકાશ યોગ્ય જગ્યાએ ભેગો થાય છે"
+    ],
+    "c": [
+     "Most people notice clearer sight within a day, and it settles over some weeks. Dryness, glare and rings around lights are common early on. After the age of about 40 you may still need reading glasses.",
+     "ज़्यादातर लोगों को एक दिन में ही साफ़ दिखने लगता है और कुछ हफ़्तों में नज़र स्थिर हो जाती है। शुरू में सूखापन, चकाचौंध और रोशनी के चारों ओर घेरे आम हैं। लगभग 40 की उम्र के बाद पढ़ने का चश्मा फिर भी लग सकता है।",
+     "મોટા ભાગના લોકોને એક દિવસમાં ચોખ્ખું દેખાવા લાગે છે અને થોડાં અઠવાડિયાંમાં નજર સ્થિર થાય છે. શરૂઆતમાં સૂકાપણું, અંજાઈ જવું અને લાઇટની આસપાસ વલયો સામાન્ય છે. આશરે 40 વર્ષ પછી વાંચવાનાં ચશ્માં તો પણ જોઈએ."
+    ]
+   },
+   {
+    "t": [
+     "The first days at home",
+     "घर पर पहले कुछ दिन",
+     "ઘરે પહેલા થોડા દિવસ"
+    ],
+    "c": [
+     "Someone should take you home; do not drive that day. Use the drops as written. Do not rub your eyes, leave eye make-up for about a week and swimming for about 2 weeks.",
+     "घर जाने के लिए किसी को साथ रखें, उस दिन गाड़ी न चलाएँ। बूँदें जैसे लिखी हैं वैसे ही डालें। आँखें न मलें, लगभग एक हफ़्ता आँखों का मेकअप और लगभग 2 हफ़्ते तैराकी न करें।",
+     "ઘરે જવા કોઈને સાથે રાખો, તે દિવસે વાહન ન ચલાવો. ટીપાં લખ્યા પ્રમાણે જ નાખો. આંખો ન ચોળો, આશરે એક અઠવાડિયું આંખનો મેકઅપ અને આશરે 2 અઠવાડિયાં તરવાનું ટાળો."
+    ],
+    "warn": [
+     "if pain gets worse, sight suddenly drops or there is discharge.",
+     "अगर दर्द बढ़े, नज़र अचानक घटे या आँख से मवाद आए।",
+     "જો દુખાવો વધે, નજર અચાનક ઘટે કે આંખમાંથી પરુ આવે."
+    ]
+   }
+  ]
+ },
+ "eye-injection": {
+  "title": [
+   "Injection into the eye",
+   "आँख में इंजेक्शन",
+   "આંખમાં ઇન્જેક્શન"
+  ],
+  "line": [
+   "A quick treatment for swelling or leaking at the back of the eye",
+   "आँख के पर्दे की सूजन या रिसाव के लिए एक छोटा इलाज",
+   "આંખના પડદાના સોજા કે લીકેજ માટેની ટૂંકી સારવાર"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Why it is needed",
+     "इसकी ज़रूरत क्यों है",
+     "તેની જરૂર કેમ છે"
+    ],
+    "c": [
+     "In diabetes, wet age-related macular degeneration or a blocked vein, small vessels at the back of the eye can leak. The centre of the retina swells, and the middle of what you see becomes blurred.",
+     "डायबिटीज़, उम्र से होने वाली पर्दे की बीमारी (वेट AMD) या नस में रुकावट होने पर आँख के पर्दे की महीन नसें रिस सकती हैं। पर्दे के बीच में सूजन आती है और सामने का बीच का हिस्सा धुंधला दिखता है।",
+     "ડાયાબિટીસ, ઉંમરને લીધે થતો પડદાનો રોગ (વેટ AMD) કે નસમાં અવરોધ હોય ત્યારે આંખના પડદાની ઝીણી નસો લીક થઈ શકે. પડદાની વચ્ચે સોજો આવે છે અને વચ્ચેનો ભાગ ઝાંખો દેખાય છે."
+    ]
+   },
+   {
+    "t": [
+     "The eye is numbed and cleaned",
+     "आँख सुन्न और साफ़ की जाती है",
+     "આંખ બહેરી અને સાફ કરાય છે"
+    ],
+    "c": [
+     "Numbing drops are put in first. Then the eye and the lids are cleaned with an antiseptic to prevent infection. A soft clip holds the lids open.",
+     "पहले सुन्न करने की बूँदें डाली जाती हैं। फिर संक्रमण से बचाने के लिए आँख और पलकें एंटीसेप्टिक दवा से साफ़ की जाती हैं। एक नरम क्लिप पलकों को खुला रखती है।",
+     "પહેલાં બહેરી કરવાનાં ટીપાં નખાય છે. પછી ચેપથી બચાવવા આંખ અને પાંપણ એન્ટિસેપ્ટિક દવાથી સાફ કરાય છે. નરમ ક્લિપ પાંપણને ખુલ્લી રાખે છે."
+    ],
+    "feel": [
+     "The cleaning liquid may sting for a short time.",
+     "साफ़ करने की दवा से थोड़ी देर जलन हो सकती है।",
+     "સાફ કરવાની દવાથી થોડી વાર બળતરા થઈ શકે."
+    ]
+   },
+   {
+    "t": [
+     "You look away",
+     "आप दूसरी तरफ़ देखते हैं",
+     "તમે બીજી તરફ જુઓ છો"
+    ],
+    "c": [
+     "The doctor asks you to look to one side and keep still. You do not look at the needle. The doctor measures a safe spot on the white of the eye.",
+     "डॉक्टर आपको एक तरफ़ देखने और स्थिर रहने को कहते हैं। आपको सुई की ओर नहीं देखना होता। डॉक्टर आँख के सफ़ेद हिस्से पर एक सुरक्षित जगह नापते हैं।",
+     "ડૉક્ટર તમને એક તરફ જોવાનું અને સ્થિર રહેવાનું કહે છે. તમારે સોય તરફ જોવાનું હોતું નથી. ડૉક્ટર આંખના સફેદ ભાગ પર એક સલામત જગ્યા માપે છે."
+    ]
+   },
+   {
+    "t": [
+     "A few seconds",
+     "बस कुछ सेकंड",
+     "બસ થોડી સેકન્ડ"
+    ],
+    "c": [
+     "A very fine needle puts a small amount of medicine into the clear jelly inside the eye. This takes only a few seconds.",
+     "एक बहुत महीन सुई से थोड़ी-सी दवा आँख के अंदर की साफ़ जेली में डाली जाती है। इसमें सिर्फ़ कुछ सेकंड लगते हैं।",
+     "એક ખૂબ ઝીણી સોયથી થોડી દવા આંખની અંદરની પારદર્શક જેલીમાં નખાય છે. તેમાં ફક્ત થોડી સેકન્ડ લાગે છે."
+    ],
+    "feel": [
+     "Brief pressure. Most people find it easier than they feared.",
+     "थोड़ी देर का दबाव। ज़्यादातर लोगों को यह उनके डर से आसान लगता है।",
+     "થોડી વારનું દબાણ. મોટા ભાગના લોકોને તે ધાર્યા કરતાં સહેલું લાગે છે."
+    ]
+   },
+   {
+    "t": [
+     "The medicine dries the swelling",
+     "दवा सूजन घटाती है",
+     "દવા સોજો ઘટાડે છે"
+    ],
+    "c": [
+     "The medicine stops the leaking, and the swelling slowly goes down. It is often given once a month for about three months, then further apart. The main aim is to protect your sight; in many people it also improves.",
+     "दवा रिसाव रोकती है और सूजन धीरे-धीरे घटती है। इसे अक्सर लगभग तीन महीने तक हर महीने दिया जाता है, फिर अंतर बढ़ाया जाता है। मुख्य मकसद नज़र बचाना है; कई लोगों में वह सुधरती भी है।",
+     "દવા લીકેજ અટકાવે છે અને સોજો ધીમે ધીમે ઊતરે છે. તે ઘણી વાર આશરે ત્રણ મહિના સુધી દર મહિને અપાય છે, પછી વચ્ચેનો સમય વધારાય છે. મુખ્ય હેતુ નજર બચાવવાનો છે; ઘણા લોકોમાં તે સુધરે પણ છે."
+    ]
+   },
+   {
+    "t": [
+     "After the injection",
+     "इंजेक्शन के बाद",
+     "ઇન્જેક્શન પછી"
+    ],
+    "c": [
+     "A gritty feeling or a red spot is common. Black floating bubbles usually go within a day. Do not rub the eye, do not drive that day, and avoid swimming and eye make-up for 3 days.",
+     "किरकिरापन या लाल धब्बा आम है। तैरते काले बुलबुले आमतौर पर एक दिन में चले जाते हैं। आँख न मलें, उस दिन गाड़ी न चलाएँ, और 3 दिन तैराकी और आँखों का मेकअप न करें।",
+     "ખૂંચવું કે લાલ ડાઘ સામાન્ય છે. તરતા કાળા પરપોટા સામાન્ય રીતે એક દિવસમાં જતા રહે છે. આંખ ન ચોળો, તે દિવસે વાહન ન ચલાવો, અને 3 દિવસ તરવાનું અને આંખનો મેકઅપ ટાળો."
+    ],
+    "warn": [
+     "day or night, if pain grows (above all 2 to 5 days later), sight gets more blurred, the eye is very red or sticky, or you see flashes or a curtain.",
+     "दिन हो या रात, अगर दर्द बढ़े (खासकर 2 से 5 दिन बाद), ज़्यादा धुंधला दिखे, आँख बहुत लाल या चिपचिपी हो, या चमक या पर्दा जैसा दिखे।",
+     "દિવસ હોય કે રાત, જો દુખાવો વધે (ખાસ કરીને 2થી 5 દિવસ પછી), વધુ ઝાંખું દેખાય, આંખ ખૂબ લાલ કે ચીકણી થાય, અથવા ઝબકારા કે પડદા જેવું દેખાય."
+    ],
+    "warnh": [
+     "Contact us straight away",
+     "तुरंत हमसे संपर्क करें",
+     "તરત અમારો સંપર્ક કરો"
+    ]
+   }
+  ]
+ },
+ "glaucoma-laser": {
+  "title": [
+   "Laser for glaucoma",
+   "काला मोतिया का लेज़र",
+   "ઝામરનું લેસર"
+  ],
+  "line": [
+   "Two quick lasers that help the fluid leave the eye",
+   "दो छोटे लेज़र इलाज जो आँख का पानी निकलने में मदद करते हैं",
+   "બે ટૂંકી લેસર સારવાર જે આંખનું પ્રવાહી નીકળવામાં મદદ કરે છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "The fluid does not drain well",
+     "पानी ठीक से नहीं निकलता",
+     "પ્રવાહી બરાબર નીકળતું નથી"
+    ],
+    "c": [
+     "The eye makes a clear fluid all day. If it cannot leave easily, the pressure rises and can harm the nerve of the eye. Laser helps the fluid to leave. It protects the sight you have; it does not bring back lost sight.",
+     "आँख दिन भर एक साफ़ पानी बनाती है। यह आसानी से न निकले तो दबाव बढ़ता है और आँख की नस को नुकसान हो सकता है। लेज़र पानी निकलने में मदद करता है। यह बची हुई नज़र को बचाता है, गई हुई नज़र वापस नहीं लाता।",
+     "આંખ આખો દિવસ ચોખ્ખું પ્રવાહી બનાવે છે. તે સહેલાઈથી ન નીકળે તો દબાણ વધે છે અને આંખની નસને નુકસાન થઈ શકે. લેસર પ્રવાહી નીકળવામાં મદદ કરે છે. તે જે નજર છે તેને બચાવે છે, ગયેલી નજર પાછી લાવતું નથી."
+    ]
+   },
+   {
+    "t": [
+     "You sit at the machine",
+     "आप मशीन के सामने बैठते हैं",
+     "તમે મશીન સામે બેસો છો"
+    ],
+    "c": [
+     "Drops make the eye numb, and a small contact lens is placed on it to guide the laser. Put your chin on the rest, your forehead on the band, and look straight ahead.",
+     "बूँदों से आँख सुन्न की जाती है और लेज़र को सही जगह पहुँचाने के लिए उस पर एक छोटा लेंस रखा जाता है। ठोड़ी सहारे पर रखें, माथा पट्टी से लगाएँ और सामने देखें।",
+     "ટીપાંથી આંખ બહેરી કરાય છે અને લેસરને યોગ્ય જગ્યાએ પહોંચાડવા તેના પર એક નાનો લેન્સ મુકાય છે. હડપચી ટેકા પર મૂકો, કપાળ પટ્ટીને અડાડો અને સામે જુઓ."
+    ],
+    "feel": [
+     "The lens feels strange but should not hurt.",
+     "लेंस थोड़ा अजीब लगता है, पर दर्द नहीं होना चाहिए।",
+     "લેન્સ થોડો અજુગતો લાગે, પણ દુખાવો થવો ન જોઈએ."
+    ]
+   },
+   {
+    "t": [
+     "If the drain is open but slow: SLT",
+     "रास्ता खुला पर धीमा हो तो: SLT",
+     "માર્ગ ખુલ્લો પણ ધીમો હોય તો: SLT"
+    ],
+    "c": [
+     "Short pulses of light are aimed at the eye's own drain, so that it works better. It takes about 2 to 5 minutes. The pressure falls slowly over 4 to 8 weeks. The effect often lasts some years, and the laser can be repeated.",
+     "रोशनी की छोटी-छोटी चमक आँख के पानी निकलने के रास्ते पर दी जाती है, ताकि वह बेहतर काम करे। इसमें लगभग 2 से 5 मिनट लगते हैं। दबाव 4 से 8 हफ़्तों में धीरे-धीरे घटता है। असर अक्सर कुछ साल रहता है और लेज़र दोबारा किया जा सकता है।",
+     "પ્રકાશના નાના ઝબકારા આંખના પ્રવાહી નીકળવાના માર્ગ પર અપાય છે, જેથી તે વધુ સારું કામ કરે. તેમાં આશરે 2થી 5 મિનિટ લાગે છે. દબાણ 4થી 8 અઠવાડિયાંમાં ધીમે ધીમે ઘટે છે. અસર ઘણી વાર કેટલાંક વર્ષ રહે છે અને લેસર ફરી કરી શકાય છે."
+    ],
+    "feel": [
+     "Small flashes of light. Most people feel no pain.",
+     "रोशनी की छोटी चमक। ज़्यादातर लोगों को दर्द नहीं होता।",
+     "પ્રકાશના નાના ઝબકારા. મોટા ભાગના લોકોને દુખતું નથી."
+    ]
+   },
+   {
+    "t": [
+     "If the angle is narrow: a tiny opening",
+     "रास्ता तंग हो तो: एक महीन छेद",
+     "માર્ગ સાંકડો હોય તો: એક ઝીણું છિદ્ર"
+    ],
+    "c": [
+     "Drops first make the pupil small. The laser then makes a tiny opening in the edge of the coloured part of the eye, usually under the upper lid. Fluid gets a new path, and a sudden rise in pressure becomes much less likely. This is called an iridotomy.",
+     "पहले बूँदों से पुतली छोटी की जाती है। फिर लेज़र आँख के रंगीन हिस्से के किनारे पर, आमतौर पर ऊपर की पलक के नीचे, एक महीन छेद बनाता है। पानी को नया रास्ता मिलता है और दबाव अचानक बढ़ने की संभावना बहुत घट जाती है। इसे इरिडोटॉमी कहते हैं।",
+     "પહેલાં ટીપાંથી કીકી નાની કરાય છે. પછી લેસર આંખના રંગીન ભાગની ધાર પર, સામાન્ય રીતે ઉપરની પાંપણ નીચે, એક ઝીણું છિદ્ર બનાવે છે. પ્રવાહીને નવો રસ્તો મળે છે અને દબાણ અચાનક વધવાની શક્યતા ઘણી ઘટે છે. આને ઇરિડોટોમી કહે છે."
+    ],
+    "feel": [
+     "A few sharp clicks or taps, for a few minutes.",
+     "कुछ मिनट तक हल्की टिक-टिक या चुभन।",
+     "થોડી મિનિટ હળવી ટક-ટક કે ચૂભન."
+    ]
+   },
+   {
+    "t": [
+     "Afterwards",
+     "इसके बाद",
+     "ત્યાર પછી"
+    ],
+    "c": [
+     "The pressure is checked again about an hour later. Sight may be blurred for a few hours, so someone should take you home. Keep using your glaucoma drops unless the doctor changes them, and come for your check-ups.",
+     "लगभग एक घंटे बाद दबाव फिर जाँचा जाता है। कुछ घंटे धुंधला दिख सकता है, इसलिए घर जाने के लिए किसी को साथ रखें। जब तक डॉक्टर न बदलें, काला मोतिया की बूँदें डालते रहें और जाँच के लिए आएँ।",
+     "આશરે એક કલાક પછી દબાણ ફરી તપાસાય છે. થોડા કલાક ઝાંખું દેખાઈ શકે, એટલે ઘરે જવા કોઈને સાથે રાખો. ડૉક્ટર બદલે નહીં ત્યાં સુધી ઝામરનાં ટીપાં ચાલુ રાખો અને તપાસ માટે આવો."
+    ],
+    "warn": [
+     "if you have strong pain, feel sick or have a headache with blurred sight and rings around lights, or sight becomes much worse.",
+     "अगर तेज़ दर्द हो, धुंधला दिखने और रोशनी के चारों ओर घेरों के साथ उल्टी जैसा लगे या सिरदर्द हो, या नज़र बहुत घट जाए।",
+     "જો સખત દુખાવો થાય, ઝાંખું દેખાવા અને લાઇટની આસપાસ વલયો સાથે ઊબકા કે માથું દુખે, અથવા નજર ઘણી ઘટી જાય."
+    ],
+    "warnh": [
+     "Contact us straight away",
+     "तुरंत हमसे संपर्क करें",
+     "તરત અમારો સંપર્ક કરો"
+    ]
+   }
+  ]
+ },
+ "vision-glasses": {
+  "title": [
+   "Vision and glasses test",
+   "नज़र और चश्मे की जाँच",
+   "નજર અને ચશ્માંની તપાસ"
+  ],
+  "line": [
+   "How we find out how well you see and which number suits you",
+   "आप कितना साफ़ देखते हैं और कौन-सा नंबर ठीक है, यह कैसे पता चलता है",
+   "તમે કેટલું ચોખ્ખું જુઓ છો અને કયો નંબર યોગ્ય છે તે કેવી રીતે ખબર પડે છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Reading the chart, one eye at a time",
+     "एक-एक आँख से चार्ट पढ़ना",
+     "એક-એક આંખે ચાર્ટ વાંચવો"
+    ],
+    "c": [
+     "You sit about 6 metres from a chart, or look at it in a mirror. One eye is covered. You read the lines from the biggest to the smallest you can see. Then the other eye is tested.",
+     "आप चार्ट से लगभग 6 मीटर दूर बैठते हैं, या उसे शीशे में देखते हैं। एक आँख ढकी जाती है। आप सबसे बड़ी लाइन से शुरू करके जितनी छोटी दिखे वहाँ तक पढ़ते हैं। फिर दूसरी आँख की जाँच होती है।",
+     "તમે ચાર્ટથી આશરે 6 મીટર દૂર બેસો છો, કે તેને અરીસામાં જુઓ છો. એક આંખ ઢંકાય છે. તમે સૌથી મોટી લાઇનથી શરૂ કરીને જેટલી નાની દેખાય ત્યાં સુધી વાંચો છો. પછી બીજી આંખની તપાસ થાય છે."
+    ]
+   },
+   {
+    "t": [
+     "What 6/6 means",
+     "6/6 का मतलब",
+     "6/6 એટલે શું"
+    ],
+    "c": [
+     "6/6 is the usual clear distance vision. 6/60 means you see from 6 metres what others can see from 60 metres. If glasses bring your sight to the clear lines, the eye usually just needs the right number.",
+     "6/6 दूर की सामान्य साफ़ नज़र है। 6/60 का मतलब है कि जो दूसरे लोग 60 मीटर से देख लेते हैं, वह आपको 6 मीटर से दिखता है। चश्मे से साफ़ लाइनें पढ़ी जा सकें, तो आमतौर पर आँख को सिर्फ़ सही नंबर चाहिए।",
+     "6/6 એટલે દૂરની સામાન્ય ચોખ્ખી નજર. 6/60 એટલે બીજા લોકો જે 60 મીટરથી જોઈ શકે તે તમને 6 મીટરથી દેખાય છે. ચશ્માંથી ચોખ્ખી લાઇનો વંચાય, તો સામાન્ય રીતે આંખને ફક્ત યોગ્ય નંબરની જરૂર હોય છે."
+    ]
+   },
+   {
+    "t": [
+     "A machine gives a first estimate",
+     "मशीन शुरुआती अंदाज़ा देती है",
+     "મશીન શરૂઆતનો અંદાજ આપે છે"
+    ],
+    "c": [
+     "You may look at a picture inside a machine for a few seconds. It gives a first idea of your number. Nothing touches your eye. This is only a start, not the final number.",
+     "आप कुछ सेकंड मशीन के अंदर एक तस्वीर देख सकते हैं। इससे आपके नंबर का शुरुआती अंदाज़ा मिलता है। कुछ भी आँख को नहीं छूता। यह सिर्फ़ शुरुआत है, आख़िरी नंबर नहीं।",
+     "તમે થોડી સેકન્ડ મશીનની અંદર એક ચિત્ર જોઈ શકો. તેનાથી તમારા નંબરનો શરૂઆતનો અંદાજ મળે છે. આંખને કંઈ અડતું નથી. આ ફક્ત શરૂઆત છે, છેલ્લો નંબર નથી."
+    ]
+   },
+   {
+    "t": [
+     "Which is better, one or two?",
+     "कौन-सा बेहतर है, पहला या दूसरा?",
+     "કયું વધુ સારું, પહેલું કે બીજું?"
+    ],
+    "c": [
+     "Different lenses are placed in front of each eye. You say which one is clearer. If both look the same, just say so. There are no wrong answers.",
+     "हर आँख के सामने अलग-अलग लेंस रखे जाते हैं। आप बताएँ कि किससे ज़्यादा साफ़ दिखता है। दोनों एक जैसे लगें तो वही कहें। कोई जवाब गलत नहीं होता।",
+     "દરેક આંખ સામે જુદા જુદા લેન્સ મુકાય છે. તમે કહો કે કયાથી વધુ ચોખ્ખું દેખાય છે. બંને સરખા લાગે તો તેમ જ કહો. કોઈ જવાબ ખોટો હોતો નથી."
+    ]
+   },
+   {
+    "t": [
+     "Near vision is checked too",
+     "पास की नज़र भी जाँची जाती है",
+     "નજીકની નજર પણ તપાસાય છે"
+    ],
+    "c": [
+     "After the age of about 40 it usually becomes harder to read small print. This is a normal change. A reading number is added so that you can read at a comfortable distance.",
+     "लगभग 40 की उम्र के बाद छोटे अक्षर पढ़ना आमतौर पर मुश्किल होने लगता है। यह सामान्य बदलाव है। पढ़ने का नंबर जोड़ा जाता है ताकि आप आराम की दूरी से पढ़ सकें।",
+     "આશરે 40 વર્ષ પછી નાના અક્ષર વાંચવા સામાન્ય રીતે અઘરા થવા લાગે છે. આ સામાન્ય ફેરફાર છે. વાંચવાનો નંબર ઉમેરાય છે જેથી તમે આરામદાયક અંતરેથી વાંચી શકો."
+    ]
+   },
+   {
+    "t": [
+     "Your own number",
+     "आपका अपना नंबर",
+     "તમારો પોતાનો નંબર"
+    ],
+    "c": [
+     "You try the final lenses before the glasses are made. Children may need eye drops first, so that the number is correct. New glasses can take a few days to get used to.",
+     "चश्मा बनने से पहले आप आख़िरी लेंस पहनकर देखते हैं। बच्चों में सही नंबर के लिए पहले आँख की बूँदें डालनी पड़ सकती हैं। नए चश्मे की आदत पड़ने में कुछ दिन लग सकते हैं।",
+     "ચશ્માં બને તે પહેલાં તમે છેલ્લા લેન્સ પહેરી જુઓ છો. બાળકોમાં સાચા નંબર માટે પહેલાં આંખમાં ટીપાં નાખવાં પડી શકે. નવાં ચશ્માંની ટેવ પડતાં થોડા દિવસ લાગી શકે."
+    ],
+    "warn": [
+     "if sight drops suddenly or a part of it goes missing. That is not a glasses problem.",
+     "अगर नज़र अचानक घटे या उसका कोई हिस्सा गायब हो जाए। यह चश्मे की समस्या नहीं है।",
+     "જો નજર અચાનક ઘટે કે તેનો કોઈ ભાગ દેખાતો બંધ થાય. આ ચશ્માંની તકલીફ નથી."
+    ],
+    "warnh": [
+     "Contact us straight away",
+     "तुरंत हमसे संपर्क करें",
+     "તરત અમારો સંપર્ક કરો"
+    ]
+   }
+  ]
+ },
+ "eye-pressure": {
+  "title": [
+   "Eye pressure test",
+   "आँख के दबाव की जाँच",
+   "આંખના દબાણની તપાસ"
+  ],
+  "line": [
+   "The quick air puff test that helps to find glaucoma early",
+   "हवा की हल्की फुहार वाली छोटी जाँच, जो काला मोतिया जल्दी पकड़ने में मदद करती है",
+   "હવાની હળવી ફૂંકવાળી ટૂંકી તપાસ, જે ઝામર વહેલો પકડવામાં મદદ કરે છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Why we check the pressure",
+     "दबाव क्यों जाँचते हैं",
+     "દબાણ શા માટે તપાસીએ છીએ"
+    ],
+    "c": [
+     "Your eye makes a clear fluid and drains it all day. If it drains too slowly, the pressure inside rises. High pressure can slowly harm the nerve of the eye. This is glaucoma, and it usually gives no pain or warning.",
+     "आपकी आँख दिन भर एक साफ़ पानी बनाती और बाहर निकालती रहती है। यह धीरे निकले तो अंदर का दबाव बढ़ जाता है। ज़्यादा दबाव आँख की नस को धीरे-धीरे नुकसान पहुँचा सकता है। इसे काला मोतिया (ग्लूकोमा) कहते हैं। इसमें आमतौर पर न दर्द होता है, न कोई चेतावनी मिलती है।",
+     "તમારી આંખ આખો દિવસ એક ચોખ્ખું પ્રવાહી બનાવે છે અને બહાર કાઢે છે. તે ધીમે નીકળે તો અંદરનું દબાણ વધે છે. વધારે દબાણ આંખની નસને ધીમે ધીમે નુકસાન કરી શકે. આને ઝામર (ગ્લુકોમા) કહે છે. તેમાં સામાન્ય રીતે દુખાવો કે ચેતવણી હોતી નથી."
+    ]
+   },
+   {
+    "t": [
+     "Sit and rest your chin",
+     "बैठकर ठोड़ी टिकाएँ",
+     "બેસીને હડપચી ટેકવો"
+    ],
+    "c": [
+     "Take off your glasses or contact lenses. Put your chin on the rest and your forehead against the band. No drops and no injection are needed for this test.",
+     "चश्मा या कॉन्टैक्ट लेंस उतार दें। ठोड़ी को सहारे पर रखें और माथा पट्टी से लगाएँ। इस जाँच के लिए न बूँदें चाहिए, न इंजेक्शन।",
+     "ચશ્માં કે કૉન્ટેક્ટ લેન્સ ઉતારી દો. હડપચી ટેકા પર મૂકો અને કપાળ પટ્ટીને અડાડો. આ તપાસ માટે ટીપાં કે ઇન્જેક્શનની જરૂર નથી."
+    ]
+   },
+   {
+    "t": [
+     "Look at the small light",
+     "छोटी रोशनी की ओर देखें",
+     "નાના પ્રકાશ તરફ જુઓ"
+    ],
+    "c": [
+     "Look straight at the small light inside the machine. Keep both eyes wide open, breathe normally and stay still for a few seconds.",
+     "मशीन के अंदर छोटी रोशनी की ओर सीधे देखें। दोनों आँखें पूरी खुली रखें, सामान्य साँस लें और कुछ सेकंड स्थिर रहें।",
+     "મશીનની અંદરના નાના પ્રકાશ તરફ સીધું જુઓ. બંને આંખો પૂરી ખુલ્લી રાખો, સામાન્ય શ્વાસ લો અને થોડી સેકન્ડ સ્થિર રહો."
+    ]
+   },
+   {
+    "t": [
+     "A soft puff of air",
+     "हवा की हल्की फुहार",
+     "હવાની હળવી ફૂંક"
+    ],
+    "c": [
+     "The machine sends one short puff of air. The air flattens the clear front of the eye very slightly for a moment, and it springs straight back. Nothing but air touches your eye.",
+     "मशीन हवा की एक छोटी फुहार छोड़ती है। हवा आँख के सामने के साफ़ हिस्से को एक पल के लिए ज़रा-सा दबाती है और वह तुरंत वापस आ जाता है। हवा के सिवा कुछ भी आँख को नहीं छूता।",
+     "મશીન હવાની એક ટૂંકી ફૂંક છોડે છે. હવા આંખના આગળના પારદર્શક ભાગને એક પળ માટે સહેજ દબાવે છે અને તે તરત પાછો આવી જાય છે. હવા સિવાય કંઈ આંખને અડતું નથી."
+    ],
+    "feel": [
+     "The puff may surprise you, but it does not hurt.",
+     "फुहार से आप चौंक सकते हैं, पर दर्द नहीं होता।",
+     "ફૂંકથી તમે ચોંકી શકો, પણ દુખતું નથી."
+    ]
+   },
+   {
+    "t": [
+     "The machine shows a number",
+     "मशीन एक नंबर दिखाती है",
+     "મશીન એક આંક બતાવે છે"
+    ],
+    "c": [
+     "From this tiny movement the machine works out the pressure. It is usually between 10 and 21 (mmHg). The test takes a few seconds for each eye and may be repeated to be sure.",
+     "इस ज़रा-सी हलचल से मशीन दबाव का हिसाब लगाती है। यह आमतौर पर 10 से 21 (mmHg) के बीच होता है। हर आँख में कुछ सेकंड लगते हैं। पक्का करने के लिए जाँच दोहराई जा सकती है।",
+     "આ સહેજ હલનચલન પરથી મશીન દબાણ ગણે છે. તે સામાન્ય રીતે 10થી 21 (mmHg)ની વચ્ચે હોય છે. દરેક આંખમાં થોડી સેકન્ડ લાગે છે. ખાતરી માટે તપાસ ફરી કરી શકાય."
+    ]
+   },
+   {
+    "t": [
+     "One number is not the whole answer",
+     "सिर्फ़ एक नंबर पूरा जवाब नहीं है",
+     "ફક્ત એક આંક પૂરો જવાબ નથી"
+    ],
+    "c": [
+     "Some people have high pressure without glaucoma, and some have glaucoma with normal pressure. So the doctor also looks at the nerve of the eye and may advise a field test.",
+     "कुछ लोगों में दबाव ज़्यादा होता है पर काला मोतिया नहीं होता, और कुछ में दबाव सामान्य होने पर भी काला मोतिया होता है। इसलिए डॉक्टर आँख की नस भी देखते हैं और फ़ील्ड टेस्ट की सलाह दे सकते हैं।",
+     "કેટલાક લોકોમાં દબાણ વધારે હોય પણ ઝામર હોતો નથી, અને કેટલાકમાં દબાણ સામાન્ય હોય તો પણ ઝામર હોય છે. એટલે ડૉક્ટર આંખની નસ પણ જુએ છે અને ફિલ્ડ ટેસ્ટની સલાહ આપી શકે."
+    ]
+   }
+  ]
+ },
+ "dilated-check": {
+  "title": [
+   "Check of the back of the eye",
+   "आँख के पर्दे की जाँच",
+   "આંખના પડદાની તપાસ"
+  ],
+  "line": [
+   "Why drops are used to widen the pupil, and what to expect",
+   "पुतली फैलाने की बूँदें क्यों डाली जाती हैं, और क्या होता है",
+   "કીકી પહોળી કરવાનાં ટીપાં કેમ નખાય છે, અને શું થાય છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Why the pupil is widened",
+     "पुतली क्यों फैलाई जाती है",
+     "કીકી કેમ પહોળી કરાય છે"
+    ],
+    "c": [
+     "The doctor looks into your eye through the pupil, the dark round opening. A small pupil is like a keyhole. When it is wide, the doctor can see the back of the eye much better.",
+     "डॉक्टर पुतली, यानी काले गोल छेद, से आपकी आँख के अंदर देखते हैं। छोटी पुतली ताले के छेद जैसी है। वह फैल जाए तो डॉक्टर आँख का पर्दा बहुत बेहतर देख पाते हैं।",
+     "ડૉક્ટર કીકી, એટલે કે કાળા ગોળ છિદ્ર, માંથી તમારી આંખની અંદર જુએ છે. નાની કીકી તાળાના કાણા જેવી છે. તે પહોળી થાય તો ડૉક્ટર આંખનો પડદો ઘણો સારી રીતે જોઈ શકે છે."
+    ]
+   },
+   {
+    "t": [
+     "Drops go into the eyes",
+     "आँखों में बूँदें डाली जाती हैं",
+     "આંખોમાં ટીપાં નખાય છે"
+    ],
+    "c": [
+     "Drops are put into your eyes, sometimes more than once. The pupils widen slowly. Please tell us about any allergy, and if you have ever had narrow-angle glaucoma.",
+     "आपकी आँखों में बूँदें डाली जाती हैं, कभी-कभी एक से ज़्यादा बार। पुतलियाँ धीरे-धीरे फैलती हैं। कोई एलर्जी हो, या कभी तंग कोण वाला काला मोतिया हुआ हो, तो कृपया बताएँ।",
+     "તમારી આંખોમાં ટીપાં નખાય છે, ક્યારેક એકથી વધુ વાર. કીકી ધીમે ધીમે પહોળી થાય છે. કોઈ એલર્જી હોય, કે ક્યારેય સાંકડા માર્ગવાળું ઝામર થયું હોય, તો કૃપા કરીને કહો."
+    ],
+    "feel": [
+     "The drops may sting for a few seconds.",
+     "बूँदें कुछ सेकंड जलन कर सकती हैं।",
+     "ટીપાંથી થોડી સેકન્ડ બળતરા થઈ શકે."
+    ]
+   },
+   {
+    "t": [
+     "You wait for a while",
+     "आप थोड़ी देर इंतज़ार करते हैं",
+     "તમે થોડી વાર રાહ જુઓ છો"
+    ],
+    "c": [
+     "It takes about 20 to 40 minutes, and longer in dark eyes. Near things begin to look blurred and bright light dazzles. Keep this time in mind when you plan your visit.",
+     "इसमें लगभग 20 से 40 मिनट लगते हैं, गहरे रंग की आँखों में ज़्यादा। पास की चीज़ें धुंधली दिखने लगती हैं और तेज़ रोशनी चुभती है। आने का समय तय करते हुए इसका ध्यान रखें।",
+     "તેમાં આશરે 20થી 40 મિનિટ લાગે છે, ઘેરા રંગની આંખોમાં વધારે. નજીકની વસ્તુ ઝાંખી દેખાવા લાગે છે અને તેજ પ્રકાશથી આંખ અંજાય છે. આવવાનો સમય નક્કી કરતી વખતે આ ધ્યાનમાં રાખો."
+    ]
+   },
+   {
+    "t": [
+     "The doctor looks with a light",
+     "डॉक्टर रोशनी से देखते हैं",
+     "ડૉક્ટર પ્રકાશથી જુએ છે"
+    ],
+    "c": [
+     "The doctor shines a light into your eye and looks through a lens held near it. You are asked to look up, down and to the sides, so that the edges can be seen too.",
+     "डॉक्टर आपकी आँख में रोशनी डालकर पास रखे लेंस से देखते हैं। आपको ऊपर, नीचे और दोनों तरफ़ देखने को कहा जाता है ताकि किनारे भी दिख सकें।",
+     "ડૉક્ટર તમારી આંખમાં પ્રકાશ નાખીને નજીક રાખેલા લેન્સથી જુએ છે. તમને ઉપર, નીચે અને બંને બાજુ જોવાનું કહેવાય છે જેથી કિનારી પણ દેખાય."
+    ],
+    "feel": [
+     "The light is very bright, but it does not harm the eye.",
+     "रोशनी बहुत तेज़ होती है, पर आँख को नुकसान नहीं करती।",
+     "પ્રકાશ ખૂબ તેજ હોય છે, પણ આંખને નુકસાન કરતો નથી."
+    ]
+   },
+   {
+    "t": [
+     "What the doctor looks for",
+     "डॉक्टर क्या देखते हैं",
+     "ડૉક્ટર શું જુએ છે"
+    ],
+    "c": [
+     "The doctor checks the nerve, the blood vessels and the centre of the retina, and looks for holes or tears at the edges. This can show diabetes changes, glaucoma and other problems before you notice them.",
+     "डॉक्टर नस, खून की नलियाँ और पर्दे का बीच का हिस्सा देखते हैं, और किनारों पर छेद या दरार तो नहीं, यह भी। इससे डायबिटीज़ का असर, काला मोतिया और दूसरी परेशानियाँ आपको पता चलने से पहले दिख सकती हैं।",
+     "ડૉક્ટર નસ, લોહીની નળીઓ અને પડદાનો વચ્ચેનો ભાગ જુએ છે, અને કિનારી પર કાણું કે ચીરો તો નથી તે પણ. આનાથી ડાયાબિટીસની અસર, ઝામર અને બીજી તકલીફો તમને ખબર પડે તે પહેલાં દેખાઈ શકે."
+    ]
+   },
+   {
+    "t": [
+     "Going home",
+     "घर जाना",
+     "ઘરે જવું"
+    ],
+    "c": [
+     "Blurred near vision and glare usually last 4 to 6 hours in adults. Children's drops can last up to 24 hours. Do not drive until you see clearly. Bring sunglasses and, if you can, someone with you.",
+     "पास का धुंधलापन और चकाचौंध बड़ों में आमतौर पर 4 से 6 घंटे रहती है। बच्चों की बूँदों का असर 24 घंटे तक रह सकता है। साफ़ दिखने तक गाड़ी न चलाएँ। धूप का चश्मा और हो सके तो किसी को साथ लाएँ।",
+     "નજીકનું ઝાંખું દેખાવું અને અંજાઈ જવું મોટાઓમાં સામાન્ય રીતે 4થી 6 કલાક રહે છે. બાળકોનાં ટીપાંની અસર 24 કલાક સુધી રહી શકે. ચોખ્ખું દેખાય નહીં ત્યાં સુધી વાહન ન ચલાવો. ગૉગલ્સ અને બની શકે તો કોઈને સાથે લાવો."
+    ],
+    "warn": [
+     "if the eye becomes painful and red, with blurred sight, rings around lights, headache or vomiting.",
+     "अगर आँख में दर्द और लाली हो, साथ में धुंधला दिखे, रोशनी के चारों ओर घेरे दिखें, सिरदर्द या उल्टी हो।",
+     "જો આંખ દુખે અને લાલ થાય, સાથે ઝાંખું દેખાય, લાઇટની આસપાસ વલયો દેખાય, માથું દુખે કે ઊલટી થાય."
+    ],
+    "warnh": [
+     "Contact us straight away",
+     "तुरंत हमसे संपर्क करें",
+     "તરત અમારો સંપર્ક કરો"
+    ]
+   }
+  ]
+ },
+ "oct": {
+  "title": [
+   "OCT scan of the eye",
+   "आँख का OCT स्कैन",
+   "આંખનું OCT સ્કૅન"
+  ],
+  "line": [
+   "A scan made with light that shows the layers at the back of the eye",
+   "रोशनी से होने वाला स्कैन, जो आँख के पर्दे की परतें दिखाता है",
+   "પ્રકાશથી થતું સ્કૅન, જે આંખના પડદાનાં પડ બતાવે છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "What the scan shows",
+     "स्कैन क्या दिखाता है",
+     "સ્કૅન શું બતાવે છે"
+    ],
+    "c": [
+     "The retina lines the back of the eye and is made of very thin layers, like a layered cake. The scan shows these layers from the side. Swelling or thinning can be seen even when it is very small.",
+     "पर्दा (रेटिना) आँख के पीछे की तरफ़ होता है और बहुत पतली परतों से बना होता है, जैसे परतों वाला केक। स्कैन इन परतों को बगल से दिखाता है। सूजन या पतलापन बहुत कम हो तब भी दिख जाता है।",
+     "પડદો (રેટિના) આંખના પાછળના ભાગમાં હોય છે અને ખૂબ પાતળાં પડનો બનેલો હોય છે, જાણે પડવાળી કેક. સ્કૅન આ પડ બાજુથી બતાવે છે. સોજો કે પાતળાપણું ખૂબ ઓછું હોય તો પણ દેખાઈ જાય છે."
+    ]
+   },
+   {
+    "t": [
+     "Sit and rest your chin",
+     "बैठकर ठोड़ी टिकाएँ",
+     "બેસીને હડપચી ટેકવો"
+    ],
+    "c": [
+     "Put your chin on the rest and your forehead against the band. The scan uses light, not X-rays, and nothing touches the eye. Sometimes drops are needed to widen the pupil.",
+     "ठोड़ी सहारे पर रखें और माथा पट्टी से लगाएँ। स्कैन रोशनी से होता है, एक्स-रे से नहीं, और कुछ भी आँख को नहीं छूता। कभी-कभी पुतली फैलाने की बूँदें डालनी पड़ती हैं।",
+     "હડપચી ટેકા પર મૂકો અને કપાળ પટ્ટીને અડાડો. સ્કૅન પ્રકાશથી થાય છે, એક્સ-રેથી નહીં, અને આંખને કંઈ અડતું નથી. ક્યારેક કીકી પહોળી કરવાનાં ટીપાં નાખવાં પડે છે."
+    ]
+   },
+   {
+    "t": [
+     "Look at the target light",
+     "निशान वाली रोशनी को देखें",
+     "નિશાનવાળા પ્રકાશ તરફ જુઓ"
+    ],
+    "c": [
+     "Blink a few times, then open your eyes wide and look at the small light or cross. Keep still. Each scan takes only a few seconds, and the whole test a few minutes.",
+     "कुछ बार पलक झपकाएँ, फिर आँखें पूरी खोलकर छोटी रोशनी या क्रॉस को देखें। स्थिर रहें। हर स्कैन में सिर्फ़ कुछ सेकंड लगते हैं और पूरी जाँच में कुछ मिनट।",
+     "થોડી વાર પલકારા મારો, પછી આંખો પૂરી ખોલીને નાના પ્રકાશ કે ચોકડી તરફ જુઓ. સ્થિર રહો. દરેક સ્કૅનમાં ફક્ત થોડી સેકન્ડ અને આખી તપાસમાં થોડી મિનિટ લાગે છે."
+    ],
+    "feel": [
+     "You may see a moving line of light. It does not hurt.",
+     "रोशनी की चलती हुई लकीर दिख सकती है। दर्द नहीं होता।",
+     "પ્રકાશની ચાલતી લીટી દેખાઈ શકે. દુખતું નથી."
+    ]
+   },
+   {
+    "t": [
+     "Healthy layers and swelling",
+     "स्वस्थ परतें और सूजन",
+     "તંદુરસ્ત પડ અને સોજો"
+    ],
+    "c": [
+     "In a healthy eye the centre shows a small dip. If fluid collects, the layers swell and dark spaces appear. This helps the doctor to decide on treatment, such as injections, and to see whether it is working.",
+     "स्वस्थ आँख में बीच में एक छोटा गड्ढा दिखता है। पानी जमा हो तो परतें फूल जाती हैं और काली जगहें दिखती हैं। इससे डॉक्टर को इंजेक्शन जैसे इलाज का फ़ैसला करने और उसका असर देखने में मदद मिलती है।",
+     "તંદુરસ્ત આંખમાં વચ્ચે એક નાનો ખાડો દેખાય છે. પાણી ભરાય તો પડ ફૂલી જાય છે અને કાળી જગ્યાઓ દેખાય છે. આનાથી ડૉક્ટરને ઇન્જેક્શન જેવી સારવાર નક્કી કરવામાં અને તેની અસર જોવામાં મદદ મળે છે."
+    ]
+   },
+   {
+    "t": [
+     "Afterwards",
+     "इसके बाद",
+     "ત્યાર પછી"
+    ],
+    "c": [
+     "If no drops were used, you can go back to your day at once. If your pupils were widened, do not drive until you see clearly. The scan may be repeated later to compare.",
+     "बूँदें न डाली गई हों तो आप तुरंत अपने काम पर लौट सकते हैं। पुतली फैलाई गई हो तो साफ़ दिखने तक गाड़ी न चलाएँ। तुलना के लिए स्कैन बाद में दोहराया जा सकता है।",
+     "ટીપાં ન નાખ્યાં હોય તો તમે તરત તમારા કામે લાગી શકો. કીકી પહોળી કરી હોય તો ચોખ્ખું દેખાય નહીં ત્યાં સુધી વાહન ન ચલાવો. સરખામણી માટે સ્કૅન પછી ફરી કરી શકાય."
+    ]
+   }
+  ]
+ },
+ "field-test": {
+  "title": [
+   "Field test of the eye",
+   "आँख का फ़ील्ड टेस्ट",
+   "આંખનો ફિલ્ડ ટેસ્ટ"
+  ],
+  "line": [
+   "A test of your side vision, one small light at a time",
+   "अगल-बगल की नज़र की जाँच, एक-एक छोटी रोशनी से",
+   "આજુબાજુની નજરની તપાસ, એક-એક નાના પ્રકાશથી"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Side vision can fade without notice",
+     "अगल-बगल की नज़र चुपचाप घट सकती है",
+     "આજુબાજુની નજર ચૂપચાપ ઘટી શકે"
+    ],
+    "c": [
+     "Glaucoma and some nerve problems can take away parts of your side vision. You may not notice, because the other eye and the brain fill the gaps. The field test finds these areas early.",
+     "काला मोतिया और नस की कुछ बीमारियाँ अगल-बगल की नज़र के हिस्से कम कर सकती हैं। आपको पता नहीं चलता, क्योंकि दूसरी आँख और दिमाग कमी पूरी कर देते हैं। फ़ील्ड टेस्ट इन हिस्सों को जल्दी पकड़ता है।",
+     "ઝામર અને નસના કેટલાક રોગો આજુબાજુની નજરના ભાગ ઘટાડી શકે. તમને ખબર પડતી નથી, કારણ કે બીજી આંખ અને મગજ ખોટ પૂરી દે છે. ફિલ્ડ ટેસ્ટ આવા ભાગ વહેલા પકડે છે."
+    ]
+   },
+   {
+    "t": [
+     "One eye at a time",
+     "एक बार में एक आँख",
+     "એક વખતે એક આંખ"
+    ],
+    "c": [
+     "One eye is covered. Put your chin on the rest, your forehead on the band, and sit comfortably. If you need it, a lens for your glasses number is placed in front of the eye.",
+     "एक आँख ढकी जाती है। ठोड़ी सहारे पर रखें, माथा पट्टी से लगाएँ और आराम से बैठें। ज़रूरत हो तो आपके चश्मे के नंबर का लेंस आँख के सामने रखा जाता है।",
+     "એક આંખ ઢંકાય છે. હડપચી ટેકા પર મૂકો, કપાળ પટ્ટીને અડાડો અને આરામથી બેસો. જરૂર હોય તો તમારા ચશ્માંના નંબરનો લેન્સ આંખ સામે મુકાય છે."
+    ],
+    "feel": [
+     "The test is painless. Nothing touches the eye.",
+     "जाँच में दर्द नहीं होता। कुछ भी आँख को नहीं छूता।",
+     "તપાસમાં દુખતું નથી. આંખને કંઈ અડતું નથી."
+    ]
+   },
+   {
+    "t": [
+     "Keep looking at the centre",
+     "बीच में ही देखते रहें",
+     "વચ્ચે જ જોતા રહો"
+    ],
+    "c": [
+     "Look only at the light in the middle the whole time. Do not search for the other lights. You may blink normally; just after you press the button is a good moment.",
+     "पूरे समय सिर्फ़ बीच की रोशनी को देखें। दूसरी रोशनियों को ढूँढें नहीं। पलक सामान्य रूप से झपका सकते हैं; बटन दबाने के ठीक बाद का समय अच्छा है।",
+     "આખો સમય ફક્ત વચ્ચેના પ્રકાશ તરફ જુઓ. બીજા પ્રકાશને શોધો નહીં. પલકારા સામાન્ય રીતે મારી શકો; બટન દબાવ્યા પછી તરતનો સમય સારો છે."
+    ]
+   },
+   {
+    "t": [
+     "Press when you see a light",
+     "रोशनी दिखे तो बटन दबाएँ",
+     "પ્રકાશ દેખાય તો બટન દબાવો"
+    ],
+    "c": [
+     "Small lights flash at different places, some bright and some very faint. Press the button each time you think you see one. Each eye takes about 5 to 10 minutes.",
+     "अलग-अलग जगह छोटी रोशनियाँ चमकती हैं, कुछ तेज़ और कुछ बहुत धीमी। जब भी लगे कि रोशनी दिखी, बटन दबाएँ। हर आँख में लगभग 5 से 10 मिनट लगते हैं।",
+     "જુદી જુદી જગ્યાએ નાના પ્રકાશ ઝબકે છે, કેટલાક તેજ અને કેટલાક ખૂબ ઝાંખા. જ્યારે લાગે કે પ્રકાશ દેખાયો, બટન દબાવો. દરેક આંખમાં આશરે 5થી 10 મિનિટ લાગે છે."
+    ],
+    "feel": [
+     "You can ask for a short rest.",
+     "आप थोड़ा रुकने को कह सकते हैं।",
+     "તમે થોડો આરામ માગી શકો."
+    ]
+   },
+   {
+    "t": [
+     "Missing some lights is normal",
+     "कुछ रोशनी न दिखना सामान्य है",
+     "થોડા પ્રકાશ ન દેખાય તે સામાન્ય છે"
+    ],
+    "c": [
+     "The machine keeps making the lights fainter to find the weakest one you can see. So everyone misses many of them. Do not worry and do not guess. Just carry on.",
+     "मशीन रोशनी को धीमा करती जाती है ताकि पता चले कि सबसे हल्की कौन-सी आपको दिखती है। इसलिए हर किसी से कई रोशनियाँ छूटती हैं। चिंता न करें, अंदाज़ा न लगाएँ। बस जारी रखें।",
+     "મશીન પ્રકાશને ઝાંખો કરતું જાય છે જેથી ખબર પડે કે સૌથી ઝાંખો કયો તમને દેખાય છે. એટલે દરેકથી ઘણા પ્રકાશ ચૂકાય છે. ચિંતા ન કરો, અંદાજ ન લગાવો. બસ ચાલુ રાખો."
+    ]
+   },
+   {
+    "t": [
+     "A map of your vision",
+     "आपकी नज़र का नक्शा",
+     "તમારી નજરનો નકશો"
+    ],
+    "c": [
+     "The result is a map that is compared with people of your age and with your earlier tests. The first test is often not perfect, so it may be repeated. Regular tests show if anything is changing.",
+     "नतीजा एक नक्शा होता है, जिसकी तुलना आपकी उम्र के लोगों से और आपकी पिछली जाँचों से की जाती है। पहली जाँच अक्सर पूरी सही नहीं होती, इसलिए दोहराई जा सकती है। नियमित जाँच से पता चलता है कि कुछ बदल रहा है या नहीं।",
+     "પરિણામ એક નકશો હોય છે, જેને તમારી ઉંમરના લોકો અને તમારી અગાઉની તપાસ સાથે સરખાવાય છે. પહેલી તપાસ ઘણી વાર પૂરી બરાબર હોતી નથી, એટલે ફરી કરી શકાય. નિયમિત તપાસથી ખબર પડે છે કે કંઈ બદલાય છે કે નહીં."
+    ]
+   }
+  ]
+ },
+ "lens-measurement": {
+  "title": [
+   "Lens measurement before cataract surgery",
+   "मोतियाबिंद ऑपरेशन से पहले लेंस की नाप",
+   "મોતિયાના ઓપરેશન પહેલાં લેન્સનું માપ"
+  ],
+  "line": [
+   "How the right power for your new lens is found (biometry)",
+   "आपके नए लेंस का सही नंबर कैसे निकाला जाता है (बायोमेट्री)",
+   "તમારા નવા લેન્સનો યોગ્ય નંબર કેવી રીતે કઢાય છે (બાયોમેટ્રી)"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Every eye has its own size",
+     "हर आँख का अपना नाप होता है",
+     "દરેક આંખનું પોતાનું માપ હોય છે"
+    ],
+    "c": [
+     "In cataract surgery a clear new lens is put into the eye. Its power has to match your eye. So the eye is measured carefully before the operation, usually both eyes.",
+     "मोतियाबिंद के ऑपरेशन में आँख में एक साफ़ नया लेंस लगाया जाता है। उसका नंबर आपकी आँख के हिसाब से होना चाहिए। इसलिए ऑपरेशन से पहले आँख ध्यान से नापी जाती है, आमतौर पर दोनों आँखें।",
+     "મોતિયાના ઓપરેશનમાં આંખમાં એક ચોખ્ખો નવો લેન્સ મુકાય છે. તેનો નંબર તમારી આંખ પ્રમાણે હોવો જોઈએ. એટલે ઓપરેશન પહેલાં આંખ ધ્યાનથી મપાય છે, સામાન્ય રીતે બંને આંખો."
+    ]
+   },
+   {
+    "t": [
+     "Before you come",
+     "आने से पहले",
+     "આવતાં પહેલાં"
+    ],
+    "c": [
+     "Contact lenses change the shape of the eye for a while. Stop soft lenses 1 to 2 weeks before, and hard lenses longer, as the doctor advises. Tell us if you ever had LASIK or another eye operation.",
+     "कॉन्टैक्ट लेंस कुछ समय के लिए आँख का आकार बदल देते हैं। सॉफ़्ट लेंस 1 से 2 हफ़्ते पहले बंद करें, हार्ड लेंस डॉक्टर की सलाह के अनुसार उससे भी पहले। कभी लेसिक या आँख का कोई और ऑपरेशन हुआ हो तो बताएँ।",
+     "કૉન્ટેક્ટ લેન્સ થોડા સમય માટે આંખનો આકાર બદલી નાખે છે. સૉફ્ટ લેન્સ 1થી 2 અઠવાડિયાં પહેલાં બંધ કરો, હાર્ડ લેન્સ ડૉક્ટરની સલાહ પ્રમાણે તેનાથી પણ વહેલા. ક્યારેય લેસિક કે આંખનું બીજું ઓપરેશન થયું હોય તો કહો."
+    ]
+   },
+   {
+    "t": [
+     "Light measures the eye",
+     "रोशनी से आँख नापी जाती है",
+     "પ્રકાશથી આંખ મપાય છે"
+    ],
+    "c": [
+     "You rest your chin and look at a small light for a few seconds. The machine measures the length of the eye and the curve of its clear front, the cornea. Nothing touches the eye.",
+     "आप ठोड़ी टिकाकर कुछ सेकंड एक छोटी रोशनी को देखते हैं। मशीन आँख की लंबाई और सामने के साफ़ हिस्से (कॉर्निया) की गोलाई नापती है। कुछ भी आँख को नहीं छूता।",
+     "તમે હડપચી ટેકવીને થોડી સેકન્ડ નાના પ્રકાશ તરફ જુઓ છો. મશીન આંખની લંબાઈ અને આગળના પારદર્શક ભાગ (કોર્નિયા)નો ગોળાવો માપે છે. આંખને કંઈ અડતું નથી."
+    ],
+    "feel": [
+     "It does not hurt. Blink when you are told.",
+     "दर्द नहीं होता। कहने पर पलक झपकाएँ।",
+     "દુખતું નથી. કહેવાય ત્યારે પલકારો મારો."
+    ]
+   },
+   {
+    "t": [
+     "If the cataract is very dense",
+     "मोतियाबिंद बहुत घना हो तो",
+     "મોતિયો ખૂબ ઘટ્ટ હોય તો"
+    ],
+    "c": [
+     "Light may not pass through a very dense cataract. Then ultrasound is used. Drops make the eye numb, and a small smooth probe gently touches the front of the eye for a few seconds.",
+     "बहुत घने मोतियाबिंद से रोशनी पार नहीं हो पाती। तब अल्ट्रासाउंड से नापा जाता है। बूँदों से आँख सुन्न की जाती है और एक छोटा चिकना औज़ार कुछ सेकंड आँख के सामने के हिस्से को हल्के से छूता है।",
+     "ખૂબ ઘટ્ટ મોતિયામાંથી પ્રકાશ પસાર થઈ શકતો નથી. ત્યારે અલ્ટ્રાસાઉન્ડથી મપાય છે. ટીપાંથી આંખ બહેરી કરાય છે અને એક નાનું લીસું સાધન થોડી સેકન્ડ આંખના આગળના ભાગને હળવેથી અડે છે."
+    ],
+    "feel": [
+     "You may feel a light touch, but it should not hurt.",
+     "हल्का स्पर्श लग सकता है, पर दर्द नहीं होना चाहिए।",
+     "હળવો સ્પર્શ લાગી શકે, પણ દુખાવો થવો ન જોઈએ."
+    ]
+   },
+   {
+    "t": [
+     "Choosing your lens",
+     "आपका लेंस चुनना",
+     "તમારો લેન્સ પસંદ કરવો"
+    ],
+    "c": [
+     "From these numbers the right lens power is worked out. The doctor will talk with you about what you want to see without glasses. The result is usually very close, but you may still need glasses for some work.",
+     "इन नापों से लेंस का सही नंबर निकाला जाता है। आप बिना चश्मे के क्या देखना चाहते हैं, इस पर डॉक्टर आपसे बात करते हैं। नतीजा आमतौर पर बहुत करीब होता है, फिर भी कुछ कामों के लिए चश्मा लग सकता है।",
+     "આ માપ પરથી લેન્સનો યોગ્ય નંબર કઢાય છે. તમે ચશ્માં વગર શું જોવા માગો છો તે વિશે ડૉક્ટર તમારી સાથે વાત કરે છે. પરિણામ સામાન્ય રીતે ઘણું નજીક હોય છે, છતાં કેટલાંક કામ માટે ચશ્માં જોઈએ."
+    ]
+   }
+  ]
+ },
+ "scaling": {
+  "title": [
+   "Teeth scaling and polishing",
+   "दाँतों की सफ़ाई (स्केलिंग और पॉलिशिंग)",
+   "દાંતની સફાઈ (સ્કેલિંગ અને પોલિશિંગ)"
+  ],
+  "line": [
+   "How tartar is removed, and why it does not make teeth loose",
+   "टार्टर कैसे हटाया जाता है, और इससे दाँत ढीले क्यों नहीं होते",
+   "છારી કેવી રીતે કઢાય છે, અને તેનાથી દાંત ઢીલા કેમ થતા નથી"
+  ],
+  "steps": [
+   {
+    "t": [
+     "A soft layer turns into hard tartar",
+     "नरम परत सख़्त टार्टर बन जाती है",
+     "નરમ પડ કઠણ છારી બની જાય છે"
+    ],
+    "c": [
+     "A soft, sticky layer called plaque forms on the teeth every day. If it is not brushed away, it hardens into tartar. A brush cannot remove tartar. The gums become red and may bleed.",
+     "दाँतों पर हर दिन एक नरम, चिपचिपी परत (प्लाक) जमती है। ब्रश से न हटे तो वह सख़्त होकर टार्टर बन जाती है। टार्टर ब्रश से नहीं निकलता। मसूड़े लाल हो जाते हैं और उनसे खून आ सकता है।",
+     "દાંત પર રોજ એક નરમ, ચીકણું પડ (પ્લાક) જામે છે. બ્રશથી ન નીકળે તો તે કઠણ થઈને છારી (ટાર્ટર) બની જાય છે. છારી બ્રશથી નીકળતી નથી. પેઢાં લાલ થાય છે અને તેમાંથી લોહી આવી શકે."
+    ]
+   },
+   {
+    "t": [
+     "You lie back in the chair",
+     "आप कुर्सी पर पीछे टिकते हैं",
+     "તમે ખુરશીમાં પાછળ ટેકો લો છો"
+    ],
+    "c": [
+     "The dentist first checks your teeth and gums. A small tube in the mouth takes away the water, so you can rest and breathe through your nose.",
+     "डेंटिस्ट पहले आपके दाँत और मसूड़े देखते हैं। मुँह में एक छोटी नली पानी खींचती रहती है, इसलिए आप आराम से रहें और नाक से साँस लें।",
+     "ડેન્ટિસ્ટ પહેલાં તમારા દાંત અને પેઢાં તપાસે છે. મોંમાં એક નાની નળી પાણી ખેંચતી રહે છે, એટલે તમે નિરાંતે રહો અને નાકથી શ્વાસ લો."
+    ],
+    "feel": [
+     "If you want to stop for a moment, just raise your hand.",
+     "थोड़ा रुकना हो तो बस हाथ उठा दें।",
+     "થોડું અટકવું હોય તો બસ હાથ ઊંચો કરો."
+    ]
+   },
+   {
+    "t": [
+     "The tartar is loosened",
+     "टार्टर को ढीला करके हटाते हैं",
+     "છારીને છૂટી પાડીને કઢાય છે"
+    ],
+    "c": [
+     "The tip of the scaler shakes very fast and sprays water. This breaks the tartar into bits and washes it away. The tip works on the tartar. It does not cut or file the tooth.",
+     "स्केलर की नोक बहुत तेज़ी से थरथराती है और पानी छिड़कती है। इससे टार्टर टूटकर पानी के साथ बह जाता है। नोक टार्टर पर काम करती है। वह दाँत को काटती या घिसती नहीं।",
+     "સ્કેલરની અણી ખૂબ ઝડપથી ધ્રૂજે છે અને પાણી છાંટે છે. તેનાથી છારી તૂટીને પાણી સાથે નીકળી જાય છે. અણી છારી પર કામ કરે છે. તે દાંતને કાપતી કે ઘસતી નથી."
+    ],
+    "feel": [
+     "A buzzing sound, cold water and sometimes sensitivity. The gums may bleed a little. If it hurts, tell us; the gums can be numbed.",
+     "भनभनाहट की आवाज़, ठंडा पानी और कभी-कभी झनझनाहट। मसूड़ों से थोड़ा खून आ सकता है। दर्द हो तो बताएँ, मसूड़े सुन्न किए जा सकते हैं।",
+     "ગણગણાટનો અવાજ, ઠંડું પાણી અને ક્યારેક સેન્સિટિવિટી. પેઢાંમાંથી થોડું લોહી આવી શકે. દુખે તો કહો, પેઢાં બહેરાં કરી શકાય છે."
+    ]
+   },
+   {
+    "t": [
+     "Cleaning just under the gum",
+     "मसूड़े के ठीक नीचे की सफ़ाई",
+     "પેઢાંની સહેજ નીચે સફાઈ"
+    ],
+    "c": [
+     "Tartar also hides just below the edge of the gum, where you cannot see it. It is gently cleaned away with a fine tip or a hand instrument. If the gum disease is deeper, the dentist will plan separate treatment.",
+     "टार्टर मसूड़े के किनारे के ठीक नीचे भी छिपा होता है, जहाँ वह दिखता नहीं। उसे महीन नोक या हाथ के औज़ार से धीरे से साफ़ किया जाता है। मसूड़ों की बीमारी गहरी हो तो डेंटिस्ट अलग इलाज की योजना बनाते हैं।",
+     "છારી પેઢાંની ધારની સહેજ નીચે પણ છુપાયેલી હોય છે, જ્યાં તે દેખાતી નથી. તેને ઝીણી અણી કે હાથના સાધનથી હળવેથી સાફ કરાય છે. પેઢાંનો રોગ ઊંડો હોય તો ડેન્ટિસ્ટ અલગ સારવાર નક્કી કરે છે."
+    ]
+   },
+   {
+    "t": [
+     "Polishing",
+     "पॉलिशिंग",
+     "પોલિશિંગ"
+    ],
+    "c": [
+     "A soft rubber cup with paste turns on each tooth. It makes the surface smooth and lifts stains from tea, coffee or tobacco. It does not change the natural colour of the teeth.",
+     "पेस्ट लगा एक नरम रबर कप हर दाँत पर घूमता है। इससे सतह चिकनी होती है और चाय, कॉफ़ी या तंबाकू के दाग हटते हैं। दाँतों का कुदरती रंग नहीं बदलता।",
+     "પેસ્ટ લગાડેલો નરમ રબરનો કપ દરેક દાંત પર ફરે છે. તેનાથી સપાટી લીસી થાય છે અને ચા, કૉફી કે તમાકુના ડાઘ નીકળે છે. દાંતનો કુદરતી રંગ બદલાતો નથી."
+    ],
+    "feel": [
+     "A gentle tickle and the taste of the paste.",
+     "हल्की गुदगुदी और पेस्ट का स्वाद।",
+     "હળવી ગલીપચી અને પેસ્ટનો સ્વાદ."
+    ]
+   },
+   {
+    "t": [
+     "What is normal afterwards",
+     "बाद में क्या सामान्य है",
+     "પછી શું સામાન્ય છે"
+    ],
+    "c": [
+     "Teeth may feel sensitive to cold and the gums a little sore for a few days. You may notice small gaps, because tartar was filling them. Scaling does not make healthy teeth loose.",
+     "कुछ दिन दाँतों में ठंडा लग सकता है और मसूड़े थोड़े दुख सकते हैं। आपको छोटी जगहें महसूस हो सकती हैं, क्योंकि पहले उनमें टार्टर भरा था। स्केलिंग से स्वस्थ दाँत ढीले नहीं होते।",
+     "થોડા દિવસ દાંતમાં ઠંડું લાગી શકે અને પેઢાં થોડાં દુખી શકે. તમને નાની જગ્યાઓ લાગી શકે, કારણ કે પહેલાં તેમાં છારી ભરેલી હતી. સ્કેલિંગથી તંદુરસ્ત દાંત ઢીલા થતા નથી."
+    ]
+   },
+   {
+    "t": [
+     "Keep them clean at home",
+     "घर पर साफ़ रखें",
+     "ઘરે સ્વચ્છ રાખો"
+    ],
+    "c": [
+     "Brush gently twice a day with a fluoride toothpaste, and clean between the teeth once a day. The dentist will tell you when to come again, depending on your gums.",
+     "फ्लोराइड वाले टूथपेस्ट से दिन में दो बार हल्के हाथ से ब्रश करें, और दिन में एक बार दाँतों के बीच सफ़ाई करें। दोबारा कब आना है, यह डेंटिस्ट आपके मसूड़े देखकर बताएँगे।",
+     "ફ્લોરાઇડવાળી ટૂથપેસ્ટથી દિવસમાં બે વાર હળવા હાથે બ્રશ કરો, અને દિવસમાં એક વાર દાંતની વચ્ચે સફાઈ કરો. ફરી ક્યારે આવવું તે ડેન્ટિસ્ટ તમારાં પેઢાં જોઈને કહેશે."
+    ],
+    "warn": [
+     "if bleeding does not stop, swelling increases or pain is strong.",
+     "अगर खून बंद न हो, सूजन बढ़े या तेज़ दर्द हो।",
+     "જો લોહી બંધ ન થાય, સોજો વધે કે સખત દુખાવો થાય."
+    ]
+   }
+  ]
+ },
+ "filling": {
+  "title": [
+   "Tooth filling",
+   "दाँत की फिलिंग",
+   "દાંતની ફિલિંગ"
+  ],
+  "line": [
+   "How decay is removed and the hole is closed",
+   "सड़न कैसे हटाई जाती है और गड्ढा कैसे भरा जाता है",
+   "સડો કેવી રીતે દૂર કરાય છે અને ખાડો કેવી રીતે ભરાય છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Decay makes a hole",
+     "सड़न से गड्ढा बनता है",
+     "સડાથી ખાડો પડે છે"
+    ],
+    "c": [
+     "Germs in the mouth turn sugar into acid, and the acid slowly eats into the tooth. At first you may feel nothing. If the hole reaches the soft inside of the tooth, it can hurt and may need a root canal.",
+     "मुँह के कीटाणु चीनी से तेज़ाब बनाते हैं और वह धीरे-धीरे दाँत को गलाता है। शुरू में शायद कुछ महसूस न हो। गड्ढा दाँत के नरम अंदरूनी हिस्से तक पहुँचे तो दर्द हो सकता है और रूट कैनाल की ज़रूरत पड़ सकती है।",
+     "મોંના જંતુ ખાંડમાંથી એસિડ બનાવે છે અને તે ધીમે ધીમે દાંતને ખાય છે. શરૂઆતમાં કદાચ કંઈ ન લાગે. ખાડો દાંતના નરમ અંદરના ભાગ સુધી પહોંચે તો દુખાવો થાય અને રૂટ કેનાલની જરૂર પડી શકે."
+    ]
+   },
+   {
+    "t": [
+     "The tooth is made numb if needed",
+     "ज़रूरत हो तो दाँत सुन्न किया जाता है",
+     "જરૂર હોય તો દાંત બહેરો કરાય છે"
+    ],
+    "c": [
+     "For a small hole you may not need it. For a deeper one, a local anaesthetic numbs the tooth first. Your lip or cheek may also feel numb for a few hours.",
+     "छोटे गड्ढे में शायद इसकी ज़रूरत न पड़े। गहरे गड्ढे में पहले दाँत सुन्न करने की दवा दी जाती है। होंठ या गाल भी कुछ घंटे सुन्न लग सकते हैं।",
+     "નાના ખાડામાં કદાચ તેની જરૂર ન પડે. ઊંડા ખાડામાં પહેલાં દાંત બહેરો કરવાની દવા અપાય છે. હોઠ કે ગાલ પણ થોડા કલાક બહેરા લાગી શકે."
+    ],
+    "feel": [
+     "A small prick that passes quickly.",
+     "हल्की चुभन जो जल्दी चली जाती है।",
+     "નાની ચૂભન જે તરત જતી રહે છે."
+    ]
+   },
+   {
+    "t": [
+     "The decay is removed",
+     "सड़न हटाई जाती है",
+     "સડો દૂર કરાય છે"
+    ],
+    "c": [
+     "The dentist removes the soft, decayed part and keeps as much healthy tooth as possible. Water cools the tooth. Then the hole is cleaned and dried.",
+     "डेंटिस्ट सड़ा हुआ नरम हिस्सा हटाते हैं और जितना हो सके स्वस्थ दाँत बचाते हैं। पानी दाँत को ठंडा रखता है। फिर गड्ढा साफ़ करके सुखाया जाता है।",
+     "ડેન્ટિસ્ટ સડેલો નરમ ભાગ દૂર કરે છે અને બને તેટલો તંદુરસ્ત દાંત બચાવે છે. પાણી દાંતને ઠંડો રાખે છે. પછી ખાડો સાફ કરીને સૂકવાય છે."
+    ],
+    "feel": [
+     "Sound, shaking and water. Raise your hand if it hurts.",
+     "आवाज़, कंपन और पानी। दर्द हो तो हाथ उठाएँ।",
+     "અવાજ, ધ્રુજારી અને પાણી. દુખે તો હાથ ઊંચો કરો."
+    ]
+   },
+   {
+    "t": [
+     "The hole is filled and hardened",
+     "गड्ढा भरकर सख़्त किया जाता है",
+     "ખાડો ભરીને કઠણ કરાય છે"
+    ],
+    "c": [
+     "A tooth-coloured filling is placed in thin layers. A bright blue light hardens each layer in seconds. Other filling materials may suit some teeth better; the dentist will tell you.",
+     "दाँत के रंग की फिलिंग पतली परतों में भरी जाती है। तेज़ नीली रोशनी हर परत को कुछ सेकंड में सख़्त कर देती है। कुछ दाँतों के लिए दूसरी सामग्री बेहतर हो सकती है; डेंटिस्ट आपको बताएँगे।",
+     "દાંતના રંગની ફિલિંગ પાતળાં પડમાં ભરાય છે. તેજ વાદળી પ્રકાશ દરેક પડને થોડી સેકન્ડમાં કઠણ કરી દે છે. કેટલાક દાંત માટે બીજી સામગ્રી વધુ સારી હોઈ શકે; ડેન્ટિસ્ટ તમને કહેશે."
+    ]
+   },
+   {
+    "t": [
+     "The bite is checked",
+     "दाँत मिलाकर देखे जाते हैं",
+     "દાંત ભેગા કરીને તપાસાય છે"
+    ],
+    "c": [
+     "You bite on thin coloured paper. If the filling is too high, it is smoothed a little. Then it is polished, so that it feels like your own tooth.",
+     "आप पतले रंगीन काग़ज़ को दाँतों से दबाते हैं। फिलिंग ऊँची हो तो उसे थोड़ा घिसकर ठीक किया जाता है। फिर पॉलिश की जाती है ताकि वह आपके अपने दाँत जैसी लगे।",
+     "તમે પાતળો રંગીન કાગળ દાંતથી દબાવો છો. ફિલિંગ ઊંચી હોય તો તેને થોડી ઘસીને સરખી કરાય છે. પછી પોલિશ કરાય છે જેથી તે તમારા પોતાના દાંત જેવી લાગે."
+    ]
+   },
+   {
+    "t": [
+     "Afterwards",
+     "इसके बाद",
+     "ત્યાર પછી"
+    ],
+    "c": [
+     "Do not chew on that side until the numbness has gone, or you may bite your cheek. Some sensitivity to cold or pressure is common and usually settles within 1 to 2 weeks. Brush twice a day and cut down on sweets.",
+     "सुन्नपन जाने तक उस तरफ़ से न चबाएँ, वरना गाल कट सकता है। ठंडे या दबाव से थोड़ी झनझनाहट आम है और आमतौर पर 1 से 2 हफ़्ते में चली जाती है। दिन में दो बार ब्रश करें और मीठा कम करें।",
+     "બહેરાશ જાય નહીં ત્યાં સુધી તે બાજુથી ન ચાવો, નહીં તો ગાલ કપાઈ શકે. ઠંડા કે દબાણથી થોડી સેન્સિટિવિટી સામાન્ય છે અને સામાન્ય રીતે 1થી 2 અઠવાડિયાંમાં જતી રહે છે. દિવસમાં બે વાર બ્રશ કરો અને ગળ્યું ઓછું કરો."
+    ],
+    "warn": [
+     "if biting hurts or the filling feels high, pain is strong, or it lasts longer than 2 weeks.",
+     "अगर चबाने पर दर्द हो या फिलिंग ऊँची लगे, दर्द तेज़ हो, या 2 हफ़्ते से ज़्यादा रहे।",
+     "જો ચાવતાં દુખે કે ફિલિંગ ઊંચી લાગે, દુખાવો સખત હોય, કે 2 અઠવાડિયાંથી વધુ રહે."
+    ],
+    "warnh": [
+     "Contact us",
+     "हमसे संपर्क करें",
+     "અમારો સંપર્ક કરો"
+    ]
+   }
+  ]
+ },
+ "root-canal": {
+  "title": [
+   "Root canal treatment",
+   "रूट कैनाल इलाज",
+   "રૂટ કેનાલ ટ્રીટમેન્ટ"
+  ],
+  "line": [
+   "How an infected tooth is cleaned inside and saved",
+   "संक्रमित दाँत को अंदर से साफ़ करके कैसे बचाया जाता है",
+   "ચેપ લાગેલા દાંતને અંદરથી સાફ કરીને કેવી રીતે બચાવાય છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Infection has reached the inside",
+     "संक्रमण अंदर तक पहुँच गया है",
+     "ચેપ અંદર સુધી પહોંચ્યો છે"
+    ],
+    "c": [
+     "Inside each tooth is soft living tissue called the pulp. Deep decay or a crack lets germs reach it. It becomes infected and painful, and the infection can spread to the bone below.",
+     "हर दाँत के अंदर एक नरम हिस्सा होता है जिसे पल्प कहते हैं। गहरी सड़न या दरार से कीटाणु वहाँ पहुँच जाते हैं। उसमें संक्रमण और दर्द होता है, और संक्रमण नीचे की हड्डी तक फैल सकता है।",
+     "દરેક દાંતની અંદર એક નરમ ભાગ હોય છે જેને પલ્પ કહે છે. ઊંડો સડો કે તિરાડથી જંતુ ત્યાં પહોંચી જાય છે. તેમાં ચેપ અને દુખાવો થાય છે, અને ચેપ નીચેના હાડકા સુધી ફેલાઈ શકે."
+    ]
+   },
+   {
+    "t": [
+     "The tooth is made numb",
+     "दाँत सुन्न किया जाता है",
+     "દાંત બહેરો કરાય છે"
+    ],
+    "c": [
+     "A local anaesthetic numbs the tooth and the gum around it. The dentist starts only when the area is numb. The treatment is done to take the pain away, not to cause it.",
+     "दाँत और आसपास का मसूड़ा सुन्न करने की दवा दी जाती है। जगह सुन्न होने पर ही डेंटिस्ट शुरू करते हैं। यह इलाज दर्द हटाने के लिए है, देने के लिए नहीं।",
+     "દાંત અને આસપાસના પેઢાંને બહેરાં કરવાની દવા અપાય છે. જગ્યા બહેરી થાય પછી જ ડેન્ટિસ્ટ શરૂ કરે છે. આ સારવાર દુખાવો દૂર કરવા માટે છે, આપવા માટે નહીં."
+    ],
+    "feel": [
+     "A small prick, then heaviness and numbness for a few hours.",
+     "हल्की चुभन, फिर कुछ घंटे भारीपन और सुन्नपन।",
+     "નાની ચૂભન, પછી થોડા કલાક ભારેપણું અને બહેરાશ."
+    ]
+   },
+   {
+    "t": [
+     "A small opening is made",
+     "एक छोटा रास्ता बनाया जाता है",
+     "એક નાનો રસ્તો બનાવાય છે"
+    ],
+    "c": [
+     "The decay is removed and a small opening is made in the top of the tooth. Through it the infected pulp is taken out. A thin rubber sheet may be used to keep the tooth dry and clean.",
+     "सड़न हटाकर दाँत के ऊपर एक छोटा रास्ता बनाया जाता है। उसी से संक्रमित पल्प निकाला जाता है। दाँत को सूखा और साफ़ रखने के लिए पतली रबर शीट लगाई जा सकती है।",
+     "સડો દૂર કરીને દાંતની ઉપર એક નાનો રસ્તો બનાવાય છે. તેમાંથી ચેપવાળો પલ્પ કઢાય છે. દાંતને સૂકો અને ચોખ્ખો રાખવા પાતળી રબરની શીટ વપરાઈ શકે."
+    ],
+    "feel": [
+     "The sound of the drill, water and light pressure.",
+     "मशीन की आवाज़, पानी और हल्का दबाव।",
+     "મશીનનો અવાજ, પાણી અને હળવું દબાણ."
+    ]
+   },
+   {
+    "t": [
+     "The canals are cleaned",
+     "नलियाँ साफ़ की जाती हैं",
+     "નળીઓ સાફ કરાય છે"
+    ],
+    "c": [
+     "Very fine instruments clean and shape the thin canals inside the roots. They are washed with a liquid that kills germs. Sometimes medicine is left inside and the work is finished at a second visit.",
+     "बहुत महीन औज़ार जड़ों के अंदर की पतली नलियों को साफ़ करते और आकार देते हैं। उन्हें कीटाणु मारने वाली दवा से धोया जाता है। कभी-कभी अंदर दवा रखकर बाकी काम दूसरी बार में पूरा किया जाता है।",
+     "ખૂબ ઝીણાં સાધનો મૂળની અંદરની પાતળી નળીઓને સાફ કરે છે અને આકાર આપે છે. તેને જંતુ મારતી દવાથી ધોવાય છે. ક્યારેક અંદર દવા મૂકીને બાકીનું કામ બીજી મુલાકાતે પૂરું કરાય છે."
+    ]
+   },
+   {
+    "t": [
+     "The canals are filled and sealed",
+     "नलियाँ भरकर बंद की जाती हैं",
+     "નળીઓ ભરીને બંધ કરાય છે"
+    ],
+    "c": [
+     "The clean canals are filled with a soft rubber-like material so that germs cannot get back in. The opening on top is then closed with a filling. The bone around the root can now heal.",
+     "साफ़ नलियों को रबर जैसी नरम सामग्री से भरा जाता है ताकि कीटाणु फिर अंदर न जाएँ। फिर ऊपर का रास्ता फिलिंग से बंद किया जाता है। अब जड़ के आसपास की हड्डी ठीक हो सकती है।",
+     "ચોખ્ખી નળીઓને રબર જેવી નરમ સામગ્રીથી ભરાય છે જેથી જંતુ ફરી અંદર ન જાય. પછી ઉપરનો રસ્તો ફિલિંગથી બંધ કરાય છે. હવે મૂળની આસપાસનું હાડકું સારું થઈ શકે છે."
+    ]
+   },
+   {
+    "t": [
+     "A crown protects the tooth",
+     "कैप (क्राउन) दाँत को बचाती है",
+     "કેપ (ક્રાઉન) દાંતનું રક્ષણ કરે છે"
+    ],
+    "c": [
+     "After a root canal a tooth can be weaker. So a crown is usually needed, above all on back teeth that do the chewing. With good care your own tooth can serve you for many years.",
+     "रूट कैनाल के बाद दाँत कमज़ोर हो सकता है। इसलिए आमतौर पर कैप लगानी पड़ती है, खासकर चबाने वाले पीछे के दाँतों पर। अच्छी देखभाल से आपका अपना दाँत कई साल चल सकता है।",
+     "રૂટ કેનાલ પછી દાંત નબળો થઈ શકે. એટલે સામાન્ય રીતે કેપ લગાવવી પડે છે, ખાસ કરીને ચાવવાના પાછળના દાંત પર. સારી સંભાળથી તમારો પોતાનો દાંત ઘણાં વર્ષ ચાલી શકે."
+    ]
+   },
+   {
+    "t": [
+     "The next days",
+     "अगले कुछ दिन",
+     "પછીના દિવસો"
+    ],
+    "c": [
+     "Mild soreness when you bite is normal for a few days. Do not chew hard food on this tooth until the final filling or crown is in place. Brush as usual, and come for the next visit even if the pain has gone.",
+     "कुछ दिन चबाने पर हल्का दर्द सामान्य है। पक्की फिलिंग या कैप लगने तक इस दाँत से सख़्त चीज़ें न चबाएँ। रोज़ की तरह ब्रश करें, और दर्द चला जाए तब भी अगली बार ज़रूर आएँ।",
+     "થોડા દિવસ ચાવતી વખતે હળવો દુખાવો સામાન્ય છે. પાકી ફિલિંગ કે કેપ લાગે નહીં ત્યાં સુધી આ દાંતથી કઠણ વસ્તુ ન ચાવો. રોજની જેમ બ્રશ કરો, અને દુખાવો જતો રહે તો પણ આગલી મુલાકાતે જરૂર આવો."
+    ],
+    "warn": [
+     "if pain is strong or grows, swelling appears, you have fever, or the temporary filling comes out.",
+     "अगर दर्द तेज़ हो या बढ़े, सूजन आए, बुखार हो, या कच्ची फिलिंग निकल जाए।",
+     "જો દુખાવો સખત હોય કે વધે, સોજો આવે, તાવ આવે, કે કાચી ફિલિંગ નીકળી જાય."
+    ]
+   }
+  ]
+ },
+ "crown": {
+  "title": [
+   "Dental crown (cap)",
+   "दाँत की कैप (क्राउन)",
+   "દાંતની કેપ (ક્રાઉન)"
+  ],
+  "line": [
+   "How a weak tooth is covered and protected",
+   "कमज़ोर दाँत को कैसे ढककर बचाया जाता है",
+   "નબળા દાંતને કેવી રીતે ઢાંકીને બચાવાય છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Why a crown is needed",
+     "कैप की ज़रूरत क्यों है",
+     "કેપની જરૂર કેમ છે"
+    ],
+    "c": [
+     "A tooth can become weak after a large filling, a crack or a root canal. A crown is a strong cover that fits over the whole tooth, so that it does not break when you chew.",
+     "बड़ी फिलिंग, दरार या रूट कैनाल के बाद दाँत कमज़ोर हो सकता है। कैप पूरे दाँत पर बैठने वाला मज़बूत कवर है, ताकि चबाते समय दाँत न टूटे।",
+     "મોટી ફિલિંગ, તિરાડ કે રૂટ કેનાલ પછી દાંત નબળો થઈ શકે. કેપ આખા દાંત પર બેસતું મજબૂત કવર છે, જેથી ચાવતી વખતે દાંત ન તૂટે."
+    ]
+   },
+   {
+    "t": [
+     "The tooth is numbed and shaped",
+     "दाँत सुन्न करके आकार दिया जाता है",
+     "દાંત બહેરો કરીને આકાર અપાય છે"
+    ],
+    "c": [
+     "The dentist numbs the tooth and the gum. Then a thin layer is trimmed from all sides, to make room for the crown.",
+     "डेंटिस्ट दाँत और मसूड़े को सुन्न करते हैं। फिर कैप की जगह बनाने के लिए चारों तरफ़ से एक पतली परत घिसी जाती है।",
+     "ડેન્ટિસ્ટ દાંત અને પેઢાંને બહેરાં કરે છે. પછી કેપની જગ્યા બનાવવા ચારે બાજુથી એક પાતળું પડ ઘસાય છે."
+    ],
+    "feel": [
+     "Sound, water and light pressure. Raise your hand if it hurts.",
+     "आवाज़, पानी और हल्का दबाव। दर्द हो तो हाथ उठाएँ।",
+     "અવાજ, પાણી અને હળવું દબાણ. દુખે તો હાથ ઊંચો કરો."
+    ]
+   },
+   {
+    "t": [
+     "A copy of the tooth is made",
+     "दाँत की नकल ली जाती है",
+     "દાંતની નકલ લેવાય છે"
+    ],
+    "c": [
+     "An impression or a digital scan records the exact shape of your tooth. The crown is made from it in a laboratory. Until then a temporary crown covers the tooth. Avoid sticky food on it.",
+     "नाप या डिजिटल स्कैन से आपके दाँत का सही आकार लिया जाता है। लैब में उसी से कैप बनती है। तब तक दाँत पर कच्ची (अस्थायी) कैप रहती है। उस पर चिपचिपी चीज़ें न खाएँ।",
+     "માપ કે ડિજિટલ સ્કૅનથી તમારા દાંતનો ચોક્કસ આકાર લેવાય છે. લેબમાં તેના પરથી કેપ બને છે. ત્યાં સુધી દાંત પર કાચી (કામચલાઉ) કેપ રહે છે. તેના પર ચીકણી વસ્તુ ન ખાઓ."
+    ]
+   },
+   {
+    "t": [
+     "The final crown is fixed",
+     "पक्की कैप लगाई जाती है",
+     "પાકી કેપ લગાવાય છે"
+    ],
+    "c": [
+     "At the next visit the dentist checks the fit, the colour and your bite. When everything is right, the crown is fixed with a strong dental cement.",
+     "अगली बार डेंटिस्ट कैप की फ़िटिंग, रंग और दाँतों का मिलना जाँचते हैं। सब ठीक होने पर कैप को मज़बूत डेंटल सीमेंट से चिपकाया जाता है।",
+     "આગલી મુલાકાતે ડેન્ટિસ્ટ કેપનું ફિટિંગ, રંગ અને દાંતનું મળવું તપાસે છે. બધું બરાબર હોય ત્યારે કેપને મજબૂત ડેન્ટલ સિમેન્ટથી ચોંટાડાય છે."
+    ]
+   },
+   {
+    "t": [
+     "Living with your crown",
+     "कैप के साथ",
+     "કેપ સાથે"
+    ],
+    "c": [
+     "The tooth may feel different for a few days. Brush and floss along the gum as before, because the tooth under the crown can still decay. Do not bite very hard things such as ice or nutshells.",
+     "कुछ दिन दाँत अलग-सा लग सकता है। मसूड़े के किनारे पहले की तरह ब्रश और फ्लॉस करें, क्योंकि कैप के नीचे का दाँत फिर भी सड़ सकता है। बर्फ़ या मेवे के छिलके जैसी बहुत सख़्त चीज़ें न चबाएँ।",
+     "થોડા દિવસ દાંત જુદો લાગી શકે. પેઢાંની ધારે પહેલાંની જેમ બ્રશ અને ફ્લૉસ કરો, કારણ કે કેપ નીચેનો દાંત છતાં સડી શકે. બરફ કે સૂકા મેવાનાં છોતરાં જેવી ખૂબ કઠણ વસ્તુ ન ચાવો."
+    ],
+    "warn": [
+     "if the crown feels high or loose or comes off, or if you have pain. Keep the crown and bring it with you.",
+     "अगर कैप ऊँची या ढीली लगे या निकल जाए, या दर्द हो। कैप सँभालकर रखें और साथ लाएँ।",
+     "જો કેપ ઊંચી કે ઢીલી લાગે કે નીકળી જાય, અથવા દુખાવો થાય. કેપ સાચવીને રાખો અને સાથે લાવો."
+    ],
+    "warnh": [
+     "Contact us",
+     "हमसे संपर्क करें",
+     "અમારો સંપર્ક કરો"
+    ]
+   }
+  ]
+ },
+ "implant": {
+  "title": [
+   "Dental implant",
+   "डेंटल इम्प्लांट",
+   "ડેન્ટલ ઇમ્પ્લાન્ટ"
+  ],
+  "line": [
+   "How a missing tooth is replaced with one that stands on its own root",
+   "खोए दाँत की जगह अपनी जड़ पर टिका नया दाँत कैसे लगता है",
+   "પડી ગયેલા દાંતની જગ્યાએ પોતાના મૂળ પર ટકેલો નવો દાંત કેવી રીતે લાગે છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "A tooth is missing",
+     "एक दाँत नहीं है",
+     "એક દાંત નથી"
+    ],
+    "c": [
+     "An implant replaces the root of a missing tooth. First the dentist checks your gums and looks at the jaw bone with an X-ray or scan. There must be enough bone. If there is too little, bone may be added first.",
+     "इम्प्लांट खोए हुए दाँत की जड़ की जगह लेता है। पहले डेंटिस्ट मसूड़े देखते हैं और एक्स-रे या स्कैन से जबड़े की हड्डी जाँचते हैं। हड्डी काफ़ी होनी चाहिए। कम हो तो पहले हड्डी बढ़ाई जा सकती है।",
+     "ઇમ્પ્લાન્ટ પડી ગયેલા દાંતના મૂળની જગ્યા લે છે. પહેલાં ડેન્ટિસ્ટ પેઢાં જુએ છે અને એક્સ-રે કે સ્કૅનથી જડબાનું હાડકું તપાસે છે. હાડકું પૂરતું હોવું જોઈએ. ઓછું હોય તો પહેલાં હાડકું વધારી શકાય."
+    ]
+   },
+   {
+    "t": [
+     "The implant is placed in the bone",
+     "इम्प्लांट हड्डी में लगाया जाता है",
+     "ઇમ્પ્લાન્ટ હાડકામાં મુકાય છે"
+    ],
+    "c": [
+     "The area is made numb. The dentist prepares a small space in the jaw bone and gently turns a titanium post into it. The gum is then closed around or over it.",
+     "जगह को सुन्न किया जाता है। डेंटिस्ट जबड़े की हड्डी में छोटी जगह बनाकर टाइटेनियम का पेंच जैसा इम्प्लांट धीरे से घुमाकर लगाते हैं। फिर मसूड़े को उसके आसपास या ऊपर बंद किया जाता है।",
+     "જગ્યા બહેરી કરાય છે. ડેન્ટિસ્ટ જડબાના હાડકામાં નાની જગ્યા બનાવીને ટાઇટેનિયમનો સ્ક્રૂ જેવો ઇમ્પ્લાન્ટ હળવેથી ફેરવીને મૂકે છે. પછી પેઢાંને તેની આસપાસ કે ઉપર બંધ કરાય છે."
+    ],
+    "feel": [
+     "Pressure and some vibration, but it should not hurt.",
+     "दबाव और थोड़ा कंपन, पर दर्द नहीं होना चाहिए।",
+     "દબાણ અને થોડી ધ્રુજારી, પણ દુખાવો થવો ન જોઈએ."
+    ]
+   },
+   {
+    "t": [
+     "The bone joins with the implant",
+     "हड्डी इम्प्लांट से जुड़ती है",
+     "હાડકું ઇમ્પ્લાન્ટ સાથે જોડાય છે"
+    ],
+    "c": [
+     "Over the next months the bone grows tightly around the implant and holds it firmly, like a natural root. Until then the dentist may give you a temporary tooth.",
+     "अगले कुछ महीनों में हड्डी इम्प्लांट के चारों ओर कसकर जुड़ जाती है और उसे असली जड़ की तरह मज़बूती से पकड़ती है। तब तक डेंटिस्ट आपको अस्थायी दाँत दे सकते हैं।",
+     "પછીના મહિનાઓમાં હાડકું ઇમ્પ્લાન્ટની આસપાસ સજ્જડ જોડાય છે અને તેને અસલી મૂળની જેમ મજબૂત પકડે છે. ત્યાં સુધી ડેન્ટિસ્ટ તમને કામચલાઉ દાંત આપી શકે."
+    ]
+   },
+   {
+    "t": [
+     "The new tooth is fitted",
+     "नया दाँत लगाया जाता है",
+     "નવો દાંત બેસાડાય છે"
+    ],
+    "c": [
+     "A small connector is fixed on the implant. Then a crown made to match your other teeth is placed on it. The neighbouring teeth do not have to be cut down for this.",
+     "इम्प्लांट पर एक छोटा जोड़ लगाया जाता है। फिर उस पर आपके बाकी दाँतों से मेल खाती कैप लगती है। इसके लिए बगल के दाँतों को घिसना नहीं पड़ता।",
+     "ઇમ્પ્લાન્ટ પર એક નાનું જોડાણ લગાવાય છે. પછી તેના પર તમારા બીજા દાંત સાથે મેળ ખાતી કેપ બેસાડાય છે. આ માટે બાજુના દાંતને ઘસવા પડતા નથી."
+    ]
+   },
+   {
+    "t": [
+     "Looking after it",
+     "इसकी देखभाल",
+     "તેની સંભાળ"
+    ],
+    "c": [
+     "Mild soreness and swelling for a few days after placing it are normal. Clean around the implant every day. Do not smoke, because smoking is a major cause of failure. Keep diabetes under control and come for check-ups.",
+     "लगाने के बाद कुछ दिन हल्का दर्द और सूजन सामान्य है। इम्प्लांट के आसपास रोज़ सफ़ाई करें। धूम्रपान न करें, क्योंकि यह इम्प्लांट खराब होने का बड़ा कारण है। डायबिटीज़ काबू में रखें और जाँच के लिए आएँ।",
+     "મૂક્યા પછી થોડા દિવસ હળવો દુખાવો અને સોજો સામાન્ય છે. ઇમ્પ્લાન્ટની આસપાસ રોજ સફાઈ કરો. ધૂમ્રપાન ન કરો, કારણ કે તે ઇમ્પ્લાન્ટ નિષ્ફળ જવાનું મોટું કારણ છે. ડાયાબિટીસ કાબૂમાં રાખો અને તપાસ માટે આવો."
+    ],
+    "warn": [
+     "if swelling or pain grows, bleeding does not stop, there is pus or fever, or the implant feels loose.",
+     "अगर सूजन या दर्द बढ़े, खून बंद न हो, मवाद या बुखार हो, या इम्प्लांट हिलता लगे।",
+     "જો સોજો કે દુખાવો વધે, લોહી બંધ ન થાય, પરુ કે તાવ આવે, કે ઇમ્પ્લાન્ટ હલતો લાગે."
+    ]
+   }
+  ]
+ },
+ "extraction": {
+  "title": [
+   "Tooth removal",
+   "दाँत निकालना",
+   "દાંત કાઢવો"
+  ],
+  "line": [
+   "What happens, and how to help the place heal",
+   "क्या होता है, और जगह जल्दी भरने में कैसे मदद करें",
+   "શું થાય છે, અને જગ્યાને રુઝાવામાં કેવી રીતે મદદ કરવી"
+  ],
+  "steps": [
+   {
+    "t": [
+     "When a tooth has to come out",
+     "दाँत कब निकालना पड़ता है",
+     "દાંત ક્યારે કાઢવો પડે"
+    ],
+    "c": [
+     "Saving your own tooth comes first. It is removed only if it is too decayed, broken or loose to be saved, or if it is pressing on others. An X-ray may be taken. Tell us all your medicines, above all blood thinners.",
+     "पहली कोशिश आपका दाँत बचाने की होती है। दाँत तभी निकाला जाता है जब वह बहुत सड़ा, टूटा या ढीला हो, या दूसरे दाँतों को दबाता हो। एक्स-रे लिया जा सकता है। अपनी सभी दवाएँ बताएँ, खासकर खून पतला करने वाली।",
+     "પહેલો પ્રયત્ન તમારો દાંત બચાવવાનો હોય છે. દાંત ત્યારે જ કઢાય છે જ્યારે તે ખૂબ સડેલો, તૂટેલો કે ઢીલો હોય, અથવા બીજા દાંતને દબાવતો હોય. એક્સ-રે લેવાય. તમારી બધી દવાઓ કહો, ખાસ કરીને લોહી પાતળું કરવાની."
+    ]
+   },
+   {
+    "t": [
+     "The area is made numb",
+     "जगह सुन्न की जाती है",
+     "જગ્યા બહેરી કરાય છે"
+    ],
+    "c": [
+     "A local anaesthetic numbs the tooth, the gum and the bone around it. The dentist checks that it is fully numb before starting. You stay awake.",
+     "दाँत, मसूड़े और आसपास की हड्डी को सुन्न करने की दवा दी जाती है। शुरू करने से पहले डेंटिस्ट देखते हैं कि जगह पूरी सुन्न है। आप जागते रहते हैं।",
+     "દાંત, પેઢાં અને આસપાસના હાડકાને બહેરાં કરવાની દવા અપાય છે. શરૂ કરતાં પહેલાં ડેન્ટિસ્ટ તપાસે છે કે જગ્યા પૂરી બહેરી છે. તમે જાગતા રહો છો."
+    ],
+    "feel": [
+     "A small prick, then numbness.",
+     "हल्की चुभन, फिर सुन्नपन।",
+     "નાની ચૂભન, પછી બહેરાશ."
+    ]
+   },
+   {
+    "t": [
+     "The tooth is loosened and lifted out",
+     "दाँत ढीला करके निकाला जाता है",
+     "દાંત ઢીલો કરીને કઢાય છે"
+    ],
+    "c": [
+     "The dentist gently rocks the tooth until it is loose, and then lifts it out. Sometimes it is removed in parts, or a few stitches are placed.",
+     "डेंटिस्ट दाँत को धीरे-धीरे हिलाकर ढीला करते हैं और फिर बाहर निकालते हैं। कभी-कभी उसे टुकड़ों में निकाला जाता है या कुछ टाँके लगाए जाते हैं।",
+     "ડેન્ટિસ્ટ દાંતને ધીમે ધીમે હલાવીને ઢીલો કરે છે અને પછી બહાર કાઢે છે. ક્યારેક તેને ટુકડામાં કઢાય છે અથવા થોડા ટાંકા લેવાય છે."
+    ],
+    "feel": [
+     "You feel pushing and hear sounds, but it should not hurt. Raise your hand if it does.",
+     "दबाव और आवाज़ महसूस होती है, पर दर्द नहीं होना चाहिए। हो तो हाथ उठाएँ।",
+     "દબાણ અને અવાજ લાગે છે, પણ દુખાવો થવો ન જોઈએ. થાય તો હાથ ઊંચો કરો."
+    ]
+   },
+   {
+    "t": [
+     "A blood clot protects the place",
+     "खून का थक्का जगह को बचाता है",
+     "લોહીનો ગઠ્ઠો જગ્યાનું રક્ષણ કરે છે"
+    ],
+    "c": [
+     "Bite firmly on the gauze for 30 to 45 minutes. A clot forms in the empty socket. It works like a natural bandage, and healing starts under it. Do not touch or disturb it.",
+     "गॉज़ को 30 से 45 मिनट तक दाँतों से दबाकर रखें। खाली जगह में खून का थक्का बनता है। यह कुदरती पट्टी का काम करता है और उसके नीचे घाव भरने लगता है। इसे न छुएँ, न हिलाएँ।",
+     "ગૉઝને 30થી 45 મિનિટ સુધી દાંતથી દબાવી રાખો. ખાલી જગ્યામાં લોહીનો ગઠ્ઠો બને છે. તે કુદરતી પાટાનું કામ કરે છે અને તેની નીચે ઘા રુઝાવા લાગે છે. તેને અડશો નહીં કે હલાવશો નહીં."
+    ]
+   },
+   {
+    "t": [
+     "The first day",
+     "पहला दिन",
+     "પહેલો દિવસ"
+    ],
+    "c": [
+     "Do not spit, rinse hard or drink through a straw for 24 hours, and do not smoke for at least 72 hours. Eat soft, cool food. An ice pack on the cheek helps. Gentle salt water rinses can start the next day.",
+     "24 घंटे थूकें नहीं, ज़ोर से कुल्ला न करें और स्ट्रॉ से न पिएँ। कम से कम 72 घंटे धूम्रपान न करें। नरम, ठंडा खाना खाएँ। गाल पर बर्फ़ की सिकाई मदद करती है। अगले दिन से नमक के गुनगुने पानी से हल्के कुल्ले कर सकते हैं।",
+     "24 કલાક થૂંકશો નહીં, જોરથી કોગળા ન કરો અને સ્ટ્રૉથી ન પીઓ. ઓછામાં ઓછા 72 કલાક ધૂમ્રપાન ન કરો. નરમ, ઠંડો ખોરાક લો. ગાલ પર બરફનો શેક મદદ કરે છે. બીજા દિવસથી મીઠાના હૂંફાળા પાણીથી હળવા કોગળા કરી શકો."
+    ]
+   },
+   {
+    "t": [
+     "The place heals",
+     "जगह भरती है",
+     "જગ્યા રુઝાય છે"
+    ],
+    "c": [
+     "The gum closes over the next weeks, and new bone fills the space over some months. Ask your dentist about replacing the tooth, so that the teeth beside it do not lean into the gap.",
+     "अगले कुछ हफ़्तों में मसूड़ा बंद हो जाता है और कुछ महीनों में नई हड्डी जगह भर देती है। नया दाँत लगवाने के बारे में पूछें, ताकि बगल के दाँत खाली जगह की ओर न झुकें।",
+     "પછીનાં અઠવાડિયાંમાં પેઢું બંધ થઈ જાય છે અને થોડા મહિનામાં નવું હાડકું જગ્યા ભરી દે છે. નવો દાંત લગાવવા વિશે પૂછો, જેથી બાજુના દાંત ખાલી જગ્યા તરફ ન નમે."
+    ],
+    "warn": [
+     "if bleeding does not stop after 30 to 45 minutes of firm pressure, swelling grows after day 3, you have fever, trouble swallowing or opening the mouth, strong pain 2 to 4 days later, or numbness for more than 24 hours.",
+     "अगर 30 से 45 मिनट दबाने पर भी खून न रुके, तीसरे दिन के बाद सूजन बढ़े, बुखार हो, निगलने या मुँह खोलने में दिक्कत हो, 2 से 4 दिन बाद तेज़ दर्द हो, या 24 घंटे से ज़्यादा सुन्नपन रहे।",
+     "જો 30થી 45 મિનિટ દબાવવા છતાં લોહી ન અટકે, ત્રીજા દિવસ પછી સોજો વધે, તાવ આવે, ગળવામાં કે મોં ખોલવામાં તકલીફ થાય, 2થી 4 દિવસ પછી સખત દુખાવો થાય, કે 24 કલાકથી વધુ બહેરાશ રહે."
+    ]
+   }
+  ]
+ },
+ "braces": {
+  "title": [
+   "Braces",
+   "दाँतों के ब्रेसेस (तार)",
+   "દાંતના બ્રેસિસ (તાર)"
+  ],
+  "line": [
+   "How gentle, steady pressure moves teeth into line",
+   "हल्का, लगातार दबाव दाँतों को सीध में कैसे लाता है",
+   "હળવું, સતત દબાણ દાંતને સીધમાં કેવી રીતે લાવે છે"
+  ],
+  "steps": [
+   {
+    "t": [
+     "Why teeth are straightened",
+     "दाँत सीधे क्यों किए जाते हैं",
+     "દાંત સીધા કેમ કરાય છે"
+    ],
+    "c": [
+     "Crowded or crooked teeth can be hard to clean and may not meet well when you bite. Braces can help children and adults. Photos, X-rays and a scan or mould of the teeth are taken to plan the treatment.",
+     "टेढ़े-मेढ़े या भीड़ वाले दाँत साफ़ करना मुश्किल हो सकता है और चबाते समय वे ठीक से नहीं मिलते। ब्रेसेस बच्चों और बड़ों दोनों के लिए हो सकते हैं। योजना बनाने के लिए फ़ोटो, एक्स-रे और दाँतों का स्कैन या नाप लिया जाता है।",
+     "વાંકાચૂકા કે ભીડવાળા દાંત સાફ કરવા અઘરા પડી શકે અને ચાવતી વખતે બરાબર મળતા નથી. બ્રેસિસ બાળકો અને મોટા બંને માટે હોઈ શકે. યોજના માટે ફોટા, એક્સ-રે અને દાંતનું સ્કૅન કે માપ લેવાય છે."
+    ]
+   },
+   {
+    "t": [
+     "Brackets are fixed on the teeth",
+     "दाँतों पर ब्रैकेट लगाए जाते हैं",
+     "દાંત પર બ્રેકેટ લગાવાય છે"
+    ],
+    "c": [
+     "The teeth are cleaned and dried. A small bracket is glued on each tooth with a special dental glue. No injection or drilling is needed for this. For milder problems, clear removable aligners may be another choice.",
+     "दाँत साफ़ करके सुखाए जाते हैं। हर दाँत पर खास डेंटल गोंद से एक छोटा ब्रैकेट चिपकाया जाता है। इसके लिए न इंजेक्शन चाहिए, न घिसाई। कम टेढ़े दाँतों के लिए पारदर्शी अलाइनर भी एक विकल्प हो सकते हैं।",
+     "દાંત સાફ કરીને સૂકવાય છે. દરેક દાંત પર ખાસ ડેન્ટલ ગુંદરથી એક નાનું બ્રેકેટ ચોંટાડાય છે. આ માટે ઇન્જેક્શન કે ઘસવાની જરૂર નથી. ઓછા વાંકા દાંત માટે પારદર્શક અલાઇનર પણ એક વિકલ્પ હોઈ શકે."
+    ]
+   },
+   {
+    "t": [
+     "A thin wire joins them",
+     "एक पतला तार उन्हें जोड़ता है",
+     "એક પાતળો તાર તેમને જોડે છે"
+    ],
+    "c": [
+     "A thin springy wire runs through the brackets and is held by small ties. It tries to become straight again, and so it pulls each tooth gently towards its place.",
+     "एक पतला लचीला तार सभी ब्रैकेट से होकर जाता है और छोटे छल्लों से टिकता है। वह फिर सीधा होना चाहता है, इसलिए हर दाँत को धीरे से अपनी जगह की ओर खींचता है।",
+     "એક પાતળો લચીલો તાર બધાં બ્રેકેટમાંથી પસાર થાય છે અને નાની રિંગથી ટકે છે. તે ફરી સીધો થવા માગે છે, એટલે દરેક દાંતને હળવેથી તેની જગ્યા તરફ ખેંચે છે."
+    ],
+    "feel": [
+     "Tightness and soreness for the first few days.",
+     "पहले कुछ दिन कसाव और हल्का दर्द।",
+     "પહેલા થોડા દિવસ ખેંચાણ અને હળવો દુખાવો."
+    ]
+   },
+   {
+    "t": [
+     "The teeth move slowly",
+     "दाँत धीरे-धीरे हिलते हैं",
+     "દાંત ધીમે ધીમે ખસે છે"
+    ],
+    "c": [
+     "The braces are adjusted every 6 to 8 weeks. Treatment often takes about one to three years, depending on your teeth. Keep every visit, because missed visits make it longer.",
+     "हर 6 से 8 हफ़्ते में ब्रेसेस को ठीक किया जाता है। इलाज में अक्सर लगभग एक से तीन साल लगते हैं, यह आपके दाँतों पर निर्भर है। हर बार समय पर आएँ, क्योंकि छूटने से इलाज लंबा होता है।",
+     "દર 6થી 8 અઠવાડિયે બ્રેસિસ ગોઠવાય છે. સારવારમાં ઘણી વાર આશરે એકથી ત્રણ વર્ષ લાગે છે, તે તમારા દાંત પર આધાર રાખે છે. દરેક મુલાકાતે આવો, કારણ કે ચૂકવાથી સારવાર લંબાય છે."
+    ]
+   },
+   {
+    "t": [
+     "Care while you wear braces",
+     "ब्रेसेस के साथ देखभाल",
+     "બ્રેસિસ સાથે સંભાળ"
+    ],
+    "c": [
+     "Brush after every meal, around each bracket and along the gum. Avoid hard, sticky and very sweet food, and cut apples and carrots into small pieces. If a wire rubs, cover it with the wax we give you.",
+     "हर खाने के बाद ब्रश करें, हर ब्रैकेट के आसपास और मसूड़े के किनारे। सख़्त, चिपचिपी और बहुत मीठी चीज़ें न खाएँ। सेब और गाजर छोटे टुकड़ों में काटें। तार चुभे तो उस पर वैक्स लगाएँ।",
+     "દરેક ભોજન પછી બ્રશ કરો, દરેક બ્રેકેટની આસપાસ અને પેઢાંની ધારે. કઠણ, ચીકણી અને ખૂબ ગળી વસ્તુ ન ખાઓ. સફરજન અને ગાજર નાના ટુકડામાં કાપો. તાર વાગે તો તેના પર વેક્સ લગાવો."
+    ],
+    "warn": [
+     "if a bracket or wire breaks or comes loose. Do not wait for the next visit.",
+     "अगर ब्रैकेट या तार टूटे या ढीला हो जाए। अगली तारीख का इंतज़ार न करें।",
+     "જો બ્રેકેટ કે તાર તૂટે કે ઢીલો થાય. આગલી મુલાકાતની રાહ ન જુઓ."
+    ],
+    "warnh": [
+     "Call us",
+     "हमें फ़ोन करें",
+     "અમને ફોન કરો"
+    ]
+   },
+   {
+    "t": [
+     "Keeping them straight",
+     "दाँत सीधे बनाए रखना",
+     "દાંત સીધા રાખવા"
+    ],
+    "c": [
+     "When the braces come off, teeth try to move back. So you wear a retainer for as long as your dentist advises. Without it the teeth can become crooked again.",
+     "ब्रेसेस निकलने के बाद दाँत वापस खिसकने लगते हैं। इसलिए जितने समय डेंटिस्ट कहें, रिटेनर पहनें। इसके बिना दाँत फिर टेढ़े हो सकते हैं।",
+     "બ્રેસિસ નીકળ્યા પછી દાંત પાછા ખસવા લાગે છે. એટલે ડેન્ટિસ્ટ કહે તેટલો સમય રિટેનર પહેરો. તેના વગર દાંત ફરી વાંકા થઈ શકે."
+    ]
+   }
+  ]
+ }
+}

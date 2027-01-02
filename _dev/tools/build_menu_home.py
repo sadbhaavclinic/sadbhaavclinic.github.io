@@ -7,15 +7,16 @@ Safe to run again. Tapping is handled at the end of js/main.js; the look is the 
 """
 import os, re, sys
 SITE = sys.argv[1]
-V = "20261231m"  # cache tag for clinic-refresh.css and main.js on clinic pages
+V = "20270101b"  # cache tag for clinic-refresh.css on clinic pages
+JV = "20261231m"  # cache tag for main.js on clinic pages
 EV = "20261231"  # cache tag for clinic-easy.css
 rd = lambda f: open(os.path.join(SITE, f), encoding="utf-8", newline="").read()
 def wr(f, t): open(os.path.join(SITE, f), "w", encoding="utf-8", newline="").write(t)
 
 # ---------- the menu: edit the lists here. A group with one address instead of a list is a plain link. ----------
 MENU = [
- ("patients", "Patients", [("clinic-fees.html", "Fees"), ("dental-problem-guide.html", "Dental Problem Guide"), ("how-we-sterilise-dental-instruments.html", "How We Sterilise"),
-   ("understand-your-reports.html", "Understand Your Reports"), ("family-eye-health.html", "Family Eye Health"), ("cashless-facilities.html", "Cashless"), ("testimonials.html", "Testimonials"),
+ ("patients", "Patients", [("clinic-fees.html", "Fees"), ("patient-animations.html", "Treatments in Moving Pictures"), ("dental-problem-guide.html", "Dental Problem Guide"), ("how-we-sterilise-dental-instruments.html", "How We Sterilise"),
+   ("understand-your-reports.html", "Understand Your Reports"), ("family-eye-health.html", "Family Eye Health"), ("eye-health-guides-for-patients.html", "Eye Health Guides"), ("cashless-facilities.html", "Cashless"), ("cashless-help-desk-insurance-forms-india.html", "Insurance Forms (Cashless Help Desk)"), ("testimonials.html", "Testimonials"),
    ("faq.html", "FAQ"), ("gallery.html", "Gallery"), ("contactus.html", "Contact")]),
  ("doctors", "Doctors", [("ophthalmology.html", "RPC Rounds"), ("eye-simulators.html", "Simulators and Animations"), ("mock-tests.html", "Mock Tests"), ("mykindlebooks.html", "Books")]),
  ("family", "Family &amp; Learning", "explore.html"),
@@ -37,7 +38,7 @@ for f in sorted(os.listdir(SITE)):
     t = o = rd(f)
     if 'id="moreNavDropdown"' not in t: continue
     t, c = re.subn(r'(?s)<div class="dropdown-menu[^"]*" aria-labelledby="moreNavDropdown">.*?</div>\s*</li>', lambda m: M, t)
-    t, a = re.subn(r"css/clinic-refresh\.css\?v=\w+", "css/clinic-refresh.css?v=" + V, t); t, b = re.subn(r"js/main\.js\?v=\w+", "js/main.js?v=" + V, t)
+    t, a = re.subn(r"css/clinic-refresh\.css\?v=\w+", "css/clinic-refresh.css?v=" + V, t); t, b = re.subn(r"js/main\.js\?v=\w+", "js/main.js?v=" + JV, t)
     assert (c, a, b) == (1, 1, 1), (f, c, a, b)
     n += 1
     if t != o: wr(f, t)

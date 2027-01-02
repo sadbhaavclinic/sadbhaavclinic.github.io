@@ -339,17 +339,13 @@ var IVS_SCENE = (function () {
       t: 'Also called an enhanced monofocal. Sharp for distance, with clearer middle vision (dashboard, computer, cooking) than a standard monofocal. Reading still needs glasses. Night vision like a monofocal.' },
     mvision: { n: 'Monovision (two monofocal lenses)', grp: 1, b: [0.5, 0.7, 1.8], ct: 0.03, halo: 'none',
       t: 'Two monofocal lenses: one eye set for distance, the other slightly for near. Together they cover distance, middle and some reading. Not everyone gets used to it, so it is often tried first with contact lenses.' },
-    edofnd: { n: 'EDOF lens (non-diffractive)', grp: 2, b: [0.25, 0.5, 3.0], ct: 0.02, halo: 'nd',
-      t: 'Distance plus a useful middle range (dashboard, computer, cooking). Small print usually needs light reading glasses. Night effects are mild.' },
-    edofd: { n: 'EDOF lens (diffractive)', grp: 2, b: [0.3, 0.35, 2.0], ct: 0.03, halo: 'edof',
-      t: 'Distance and middle range clear; the phone is often readable in good light. Some people notice faint rings around lights.' },
-    bifocal: { n: 'Multifocal lens (bifocal)', grp: 2, b: [0.5, 3.2, 0.6], ct: 0.07, halo: 'bi',
-      t: 'Clear for distance and reading; the middle range (dashboard, computer) is weaker. Halos around lights at night are common, and contrast is a little lower.' },
-    trifocal: { n: 'Trifocal lens', grp: 2, b: [0.5, 0.6, 0.7], ct: 0.06, halo: 'tri',
-      t: 'Clear at far, middle and near in good light. Halos and glare around lights at night are common; most people notice them less after a few months.' }
+    edof: { n: 'EDOF lens', grp: 2, b: [0.25, 0.5, 2.5], ct: 0.02, halo: 'edof',
+      t: 'Also called extended depth of focus. Distance plus a useful middle range (dashboard, computer, cooking). Small print usually needs light reading glasses. At night most people notice little; some designs cause mild glare or faint rings around lights.' },
+    multi: { n: 'Multifocal / Trifocal lens', grp: 2, b: [0.5, 1.8, 0.7], ct: 0.06, halo: 'tri',
+      t: 'Made for far and near, with the least need for glasses. A trifocal is usually better at middle distance (dashboard, computer) than a multifocal made for two distances. Halos and glare around lights at night are common; most people notice them less after a few months.' }
   };
-  var IOLS = ['mono', 'monoplus', 'mvision', 'edofnd', 'edofd', 'bifocal', 'trifocal'];
-  var SPLIT_LENS = { edofd: 1, bifocal: 1, trifocal: 1 };
+  var IOLS = ['mono', 'monoplus', 'mvision', 'edof', 'multi'];
+  var SPLIT_LENS = { multi: 1 };
 
   /* ---------- Eye conditions ---------- */
   var DIS = {
@@ -508,7 +504,7 @@ var IVS_SCENE = (function () {
     function eff(b) { return Math.sqrt(b * b + ex * ex); }
     r.far = word(eff(P.b[0])); r.mid = word(eff(P.b[1])); r.near = word(eff(P.b[2]));
     if (o.lens === 'cataract') { var C = CAT[o.stage]; ['far', 'mid', 'near'].forEach(function (k) { if (r[k] === 'Clear' || r[k] === 'Slightly soft') r[k] = C.word; else r[k] = r[k] + ', ' + C.word.toLowerCase(); }); r.night = C.g >= 3 ? 'Strong glare' : C.g === 2 ? 'Glare' : 'Some glare'; }
-    else r.night = { none: 'Normal', nd: 'Mild glare', edof: 'Faint rings', bi: 'Halos', tri: 'Halos' }[P.halo];
+    else r.night = { none: 'Normal', nd: 'Mild glare', edof: 'Mild glare or faint rings', bi: 'Halos', tri: 'Halos' }[P.halo];
     if (P.astig) r.night = (r.night === 'Normal' ? 'Lights streaky' : r.night + ', streaky');
     r.glasses = [];
     if (['Blurred', 'Very blurred'].indexOf(word(eff(P.b[0]))) >= 0) r.glasses.push('distance');
@@ -521,8 +517,8 @@ var IVS_SCENE = (function () {
     if (o.lens === 'cataract' && o.dis !== 'none') a.push({ k: 'info', t: 'Part of this blur is the cataract and part is the ' + D.part + '. Cataract surgery can clear only the cataract part.' });
     if (IOLS.indexOf(L) >= 0 && o.dis !== 'none') {
       if (SPLIT_LENS[L] && D.heavy) a.push({ k: 'warn', t: 'Usually not advised with this condition. This lens splits light between distances, which lowers contrast; an eye with ' + D.n.replace(/ \(.*\)/, '').toLowerCase() + ' has little contrast to spare. A monofocal or enhanced monofocal lens is usually preferred.' });
-      else if (L === 'edofnd' && D.heavy) a.push({ k: 'warn', t: 'Discuss carefully: this lens lowers contrast only slightly, but with ' + D.n.replace(/ \(.*\)/, '').toLowerCase() + ' a monofocal lens is often the safer choice.' });
-      else if (SPLIT_LENS[L]) a.push({ k: 'note', t: 'Possible, but discuss it first: this condition can progress over the years, and this lens lowers contrast a little.' });
+      else if (L === 'edof' && D.heavy) a.push({ k: 'warn', t: 'Discuss carefully: this lens can lower contrast slightly, and with ' + D.n.replace(/ \(.*\)/, '').toLowerCase() + ' a monofocal lens is often the safer choice.' });
+      else if (SPLIT_LENS[L] || L === 'edof') a.push({ k: 'note', t: 'Possible, but discuss it first: this condition can progress over the years, and this lens can lower contrast a little.' });
       a.push({ k: 'info', t: 'A new lens cannot repair the ' + D.part + '. What the surgery changes is the cloudy lens.' });
     }
     if (IOLS.indexOf(L) >= 0 && o.cyl >= 1 && !o.toric) a.push({ k: 'note', t: 'With ' + o.cyl.toFixed(2) + ' D of astigmatism left uncorrected, lights look streaky and text is smeared. A toric version of the lens, or a corneal step during surgery, can correct it.' });
@@ -535,21 +531,21 @@ var IVS_SCENE = (function () {
   var DEF = [
     { lens: 'cataract', stage: 'intermediate', cyl: 0, axis: 180, toric: true, dis: 'none' },
     { lens: 'mono', stage: 'intermediate', cyl: 0, axis: 180, toric: true, dis: 'none' },
-    { lens: 'trifocal', stage: 'intermediate', cyl: 0, axis: 180, toric: true, dis: 'none' }
+    { lens: 'multi', stage: 'intermediate', cyl: 0, axis: 180, toric: true, dis: 'none' }
   ];
   var PRESETS = [
-    { n: 'Cataract and two lens types', night: false, o: [{ lens: 'cataract' }, { lens: 'mono' }, { lens: 'trifocal' }] },
-    { n: 'Night driving', night: true, o: [{ lens: 'mono' }, { lens: 'edofnd' }, { lens: 'trifocal' }] },
-    { n: 'Reading and the phone', view: 'near', o: [{ lens: 'mono' }, { lens: 'edofd' }, { lens: 'trifocal' }] },
-    { n: 'Astigmatism: toric or not', o: [{ lens: 'mono', cyl: 2.5, toric: false }, { lens: 'mono', cyl: 2.5, toric: true }, { lens: 'trifocal', cyl: 2.5, toric: false }] },
+    { n: 'Cataract and two lens types', night: false, o: [{ lens: 'cataract' }, { lens: 'mono' }, { lens: 'multi' }] },
+    { n: 'Night driving', night: true, o: [{ lens: 'mono' }, { lens: 'edof' }, { lens: 'multi' }] },
+    { n: 'Reading and the phone', view: 'near', o: [{ lens: 'mono' }, { lens: 'edof' }, { lens: 'multi' }] },
+    { n: 'Astigmatism: toric or not', o: [{ lens: 'mono', cyl: 2.5, toric: false }, { lens: 'mono', cyl: 2.5, toric: true }, { lens: 'multi', cyl: 2.5, toric: false }] },
     { n: 'Cataract with diabetic macular oedema', o: [{ lens: 'cataract', dis: 'dme' }, { lens: 'mono', dis: 'dme' }, { lens: 'mono', dis: 'dr' }] },
-    { n: 'Choosing a lens with glaucoma', o: [{ lens: 'cataract', dis: 'gl2' }, { lens: 'mono', dis: 'gl2' }, { lens: 'trifocal', dis: 'gl2' }] },
-    { n: 'Choosing a lens with AMD', o: [{ lens: 'cataract', dis: 'amdwet' }, { lens: 'mono', dis: 'amdwet' }, { lens: 'trifocal', dis: 'amdga' }] }
+    { n: 'Choosing a lens with glaucoma', o: [{ lens: 'cataract', dis: 'gl2' }, { lens: 'mono', dis: 'gl2' }, { lens: 'multi', dis: 'gl2' }] },
+    { n: 'Choosing a lens with AMD', o: [{ lens: 'cataract', dis: 'amdwet' }, { lens: 'mono', dis: 'amdwet' }, { lens: 'multi', dis: 'amdga' }] }
   ];
 
   function opts(sel, list) { return list.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === sel ? ' selected' : '') + '>' + x[1] + '</option>'; }).join(''); }
   function lensSelect() {
-    var g = [['Before surgery', ['healthy', 'cataract']], ['After surgery: monofocal types', ['mono', 'monoplus', 'mvision']], ['After surgery: extended range', ['edofnd', 'edofd', 'bifocal', 'trifocal']]];
+    var g = [['Before surgery', ['healthy', 'cataract']], ['After surgery: monofocal types', ['mono', 'monoplus', 'mvision']], ['After surgery: extended range', ['edof', 'multi']]];
     return g.map(function (x) { return '<optgroup label="' + x[0] + '">' + x[1].map(function (k) { return '<option value="' + k + '">' + LENS[k].n + '</option>'; }).join('') + '</optgroup>'; }).join('');
   }
   function disSelect() {
@@ -577,7 +573,7 @@ var IVS_SCENE = (function () {
           '<label>Axis <select class="ivs-ax">' + opts('', [['180', '180°'], ['90', '90°'], ['45', '45°'], ['135', '135°']]) + '</select></label>' +
           '<label class="ivs-chk"><input type="checkbox" class="ivs-tor"> Toric version (corrects it)</label></div>' +
           '<label class="ivs-row">Other eye condition <select class="ivs-dis">' + disSelect() + '</select></label>' +
-          '<table class="ivs-tab"><tbody></tbody></table><p class="ivs-sum"></p><div class="ivs-adv"></div><p class="ivs-more"></p></div>';
+          '<table class="ivs-tab"><tbody></tbody></table><p class="ivs-sum"></p><div class="ivs-adv"></div><p class="ivs-more"></p><p class="ivs-gl" hidden><button type="button" data-gl>Where will I need glasses with this lens?</button></p></div>';
       }).join('') + '</div>';
     root.innerHTML = html;
     var cv = root.querySelector('canvas'), ctx = cv.getContext('2d'), stage = root.querySelector('.ivs-stage'), divs = root.querySelectorAll('.ivs-div'), busy = root.querySelector('.ivs-busy');
@@ -636,12 +632,13 @@ var IVS_SCENE = (function () {
         cd.querySelector('tbody').innerHTML = rows.map(function (x) { var c = /^(Clear|Normal|Clear island)/.test(x[1]) ? 'ok' : /Slightly|Mild|Faint|little|not noticed/.test(x[1]) ? 'mid' : 'bad'; return '<tr><th scope="row">' + x[0] + '</th><td class="' + c + '">' + x[1] + '</td></tr>'; }).join('');
         var sum = o.lens === 'cataract' ? catText(o.stage) : LENS[o.lens].t;
         if (iol && r.glasses.length) sum += ' Glasses likely for: ' + r.glasses.join(', ') + '.';
-        if (iol && !r.glasses.length) sum += ' Glasses rarely needed.';
+        if (iol && !r.glasses.length) sum += ' Most daily tasks need no glasses; very small print still may.';
         cd.querySelector('.ivs-sum').textContent = sum;
         var adv = (o.dis !== 'none' ? '<p class="ivs-dis-t"><b>' + D.n + ':</b> ' + D.t + '</p>' : '') + advice(o).map(function (a) { return '<p class="ivs-' + a.k + '">' + a.t + '</p>'; }).join('');
         cd.querySelector('.ivs-adv').innerHTML = adv;
         var m = [o.lens === 'cataract' ? MORE.cataract : MORE.lens]; if (o.dis !== 'none') m.push(MORE[D.g]);
         cd.querySelector('.ivs-more').innerHTML = 'Read more: ' + m.map(function (x) { return '<a href="' + x[0] + '">' + x[1] + '</a>'; }).join(' · ');
+        cd.querySelector('.ivs-gl').hidden = !(iol && window.IOLG);
       });
       root.querySelectorAll('[data-view]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-view') === st.view); });
       root.querySelectorAll('[data-light]').forEach(function (b) { b.setAttribute('aria-pressed', (b.getAttribute('data-light') === 'night') === st.night); });
@@ -653,7 +650,8 @@ var IVS_SCENE = (function () {
     // events
     root.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      if (b.hasAttribute('data-view')) { st.view = b.getAttribute('data-view'); st.o.forEach(function (o) { o.user = false; }); update(); }
+      if (b.hasAttribute('data-gl')) { var go = st.o[+b.closest('.ivs-card').getAttribute('data-i')]; if (window.IOLG) IOLG.pick(go.lens, go.cyl >= 1 ? (go.toric ? 'toric' : 'no') : 'none'); }
+      else if (b.hasAttribute('data-view')) { st.view = b.getAttribute('data-view'); st.o.forEach(function (o) { o.user = false; }); update(); }
       else if (b.hasAttribute('data-light')) { st.night = b.getAttribute('data-light') === 'night'; update(); }
       else if (b.hasAttribute('data-p')) {
         var p = PRESETS[+b.getAttribute('data-p')]; st.night = !!p.night; st.view = p.view || 'all'; st.split = [1 / 3, 2 / 3];
@@ -686,10 +684,19 @@ var IVS_SCENE = (function () {
       if (o.dis === 'none') return;
       o.gx = C[0] + fx * C[2]; o.gy = C[1] + fy * C[3]; o.user = true; update();
     });
+    // used by js/iol-glasses.js: put one lens in the middle view and scroll to the picture
+    window.IVS.show = function (lens, x) {
+      st.night = !!x.night; st.view = 'all'; st.split = [1 / 3, 2 / 3];
+      st.o[1] = { lens: lens, stage: 'intermediate', cyl: x.cyl || 0, axis: 180, toric: x.toric !== false, dis: 'none', gx: null, gy: null, user: false };
+      if (st.o[2].lens === lens) st.o[2].lens = lens === 'mono' ? 'multi' : 'mono'; // never the same lens twice
+      st.o.forEach(function (o) { o.user = false; });
+      update(); stage.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    };
+    window.addEventListener('load', cards);
     update();
   }
 
+  window.IVS = { LENS: LENS, DIS: DIS, render: render, results: results, advice: advice };
   function boot() { var r = document.getElementById('ivs'); if (r) init(r); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
-  window.IVS = { LENS: LENS, DIS: DIS, render: render, results: results, advice: advice };
 })();

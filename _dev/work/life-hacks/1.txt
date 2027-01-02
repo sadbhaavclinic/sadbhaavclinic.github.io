@@ -1,0 +1,160 @@
+# leave | door | Before you leave || निकलने से पहले || નીકળતાં પહેલાં
+@ mobile-purse-keys :: room> door@272,98; man@60,120|40:60,120|100:60,120; phone@112,62#4-97; purse@160,62,.9#34-97; key@212,62,.8#64-97; tick@112,108,.8#12-97; tick@160,108,.8#44-97; tick@212,108,.8#74-97
+t Mobile, purse, keys || मोबाइल, पर्स, चाबी || મોબાઇલ, પર્સ, ચાવી
+d Stop at the door and touch each one: mobile, purse, keys. Say the three words aloud, every time, from every place. || दरवाज़े पर रुकें और तीनों को छुएँ: मोबाइल, पर्स, चाबी। हर बार, हर जगह से निकलते समय ये तीन शब्द बोलें। || દરવાજે ઊભા રહો અને ત્રણેયને હાથ લગાડો: મોબાઇલ, પર્સ, ચાવી. દર વખતે, દરેક જગ્યાએથી નીકળતાં આ ત્રણ શબ્દ બોલો.
+s Touch your mobile || मोबाइल छुएँ || મોબાઇલને અડો
+s Touch your purse || पर्स छुएँ || પર્સને અડો
+s Touch your keys, then go || चाबी छुएँ, फिर निकलें || ચાવીને અડો, પછી નીકળો
+@ look-back :: out> chair@90,128; umbrella@90,92,.8|55:90,92,.8|72:210,108,.8; man@230,120|30:270,120|45:270,120|65:225,120; eyes@225,40#45-70; arrow@160,60,1,180#45-66
+t Look back once || एक बार मुड़कर देखें || એક વાર પાછળ જુઓ
+d Before you leave an auto, train, restaurant or clinic, turn round and look at the seat, the table and the floor. || ऑटो, ट्रेन, रेस्तराँ या क्लिनिक से निकलने से पहले मुड़कर सीट, मेज़ और फ़र्श देखें। || રિક્ષા, ટ્રેન, રેસ્ટોરન્ટ કે ક્લિનિકમાંથી નીકળતાં પહેલાં પાછળ ફરીને સીટ, ટેબલ અને ફરસ જુઓ.
+@ bowl-by-door :: room> door@272,98; table@130,142; bowl@130,106; key@60,40|10:60,40|25:130,92,.7; purse@130,30|30:130,30,1,0,0|32:130,30|45:118,92,.7; glasses@200,40|50:200,40,1,0,0|52:200,40|65:142,92,.7; spark@130,60#70-95
+t One bowl by the door || दरवाज़े के पास एक कटोरा || દરવાજા પાસે એક વાટકો
+d Keys, purse and glasses go into the same bowl the moment you come home. Tomorrow they are already found. || घर आते ही चाबी, पर्स और चश्मा एक ही कटोरे में रखें। कल ढूँढना नहीं पड़ेगा। || ઘરે આવતાં જ ચાવી, પર્સ અને ચશ્માં એક જ વાટકામાં મૂકો. કાલે શોધવાં નહીં પડે.
+@ on-your-shoes :: room> door@272,98; moon@60,45#0-38; sun@60,45#42-97; shoes@160,150; file@160,40|8:160,40|28:160,122; man@40,120|50:40,120|64:112,120; spark@160,90#68-95
+t Put it on your shoes || उसे जूतों पर रखें || તેને બૂટ પર મૂકો
+d Something to carry tomorrow? Put it on top of your shoes tonight. You cannot leave without it. || कल कुछ साथ ले जाना है? आज रात उसे जूतों के ऊपर रखें। उसके बिना निकल ही नहीं पाएँगे। || કાલે કંઈક સાથે લઈ જવાનું છે? આજે રાત્રે તેને બૂટ ઉપર મૂકો. તેના વગર નીકળી જ નહીં શકાય.
+s At night, put it on your shoes || रात को उसे जूतों पर रखें || રાત્રે તેને બૂટ પર મૂકો
+s In the morning, reach for your shoes || सुबह जूते पहनने जाएँ || સવારે બૂટ પહેરવા જાઓ
+s You cannot miss it || वह सामने ही मिलेगा || તે સામે જ દેખાશે
+@ key-in-tiffin :: kitchen> fridge@90,100; tiffin@200,126; key@260,50|10:260,50|32:200,92; tick@250,110#50-95; arrow@135,110#55-95
+t Keep the key with the tiffin || चाबी टिफ़िन के साथ रखें || ચાવી ટિફિન સાથે રાખો
+d Tiffin in the fridge for office? Keep your vehicle key beside it. No key, no leaving. || ऑफ़िस का टिफ़िन फ़्रिज में है? गाड़ी की चाबी उसी के पास रखें। चाबी के बिना निकलना नहीं होगा। || ઑફિસનું ટિફિન ફ્રિજમાં છે? ગાડીની ચાવી તેની પાસે જ રાખો. ચાવી વગર નીકળાશે નહીં.
+@ say-it-locked :: out> door@80,98; lock@112,104,.6; key@180,104,.8|15:180,104,.8|28:135,104,.8|38:135,104,.8,90; speech:lock@190,50#40-95; man@235,120; tick@285,60#62-95
+t Say it when you lock || ताला लगाते समय बोलें || તાળું મારતાં બોલો
+d As you turn the key, say "Door locked, Saturday" with the day's name. Later you will remember saying it, and will not go back to check. || चाबी घुमाते समय दिन के साथ बोलें, "ताला लग गया, शनिवार"। बाद में याद रहेगा और देखने के लिए लौटना नहीं पड़ेगा। || ચાવી ફેરવતાં વારનું નામ લઈને બોલો, "તાળું માર્યું, શનિવાર". પછી યાદ રહેશે અને જોવા પાછા નહીં આવવું પડે.
+@ four-switches :: room> gas@50,120; geyser@120,66; iron@185,130; tap@245,76; flame@50,98,.7|10:50,98,.7|16:50,98,.1,0,0; steam@120,26#0-36; zap@185,92,.7#0-56; drop@231,112~b#0-76; tick@50,160,.8#16-97; tick@120,112,.8#38-97; tick@185,165,.8#58-97; tick@245,140,.8#78-97
+t Gas, geyser, iron, taps || गैस, गीज़र, इस्त्री, नल || ગેસ, ગીઝર, ઇસ્ત્રી, નળ
+d Stick a small card with these four words inside the main door. Read it before a long outing. || इन चार शब्दों का छोटा कार्ड मुख्य दरवाज़े के अंदर चिपकाएँ। लंबे समय के लिए बाहर जाने से पहले पढ़ें। || આ ચાર શબ્દનું નાનું કાર્ડ મુખ્ય દરવાજાની અંદર ચોંટાડો. લાંબા સમય માટે બહાર જતાં પહેલાં વાંચો.
+s Gas off || गैस बंद || ગેસ બંધ
+s Geyser and iron off || गीज़र और इस्त्री बंद || ગીઝર અને ઇસ્ત્રી બંધ
+s Taps closed || नल बंद || નળ બંધ
+@ count-bags :: road> car:gold@240,120,1.3; bag:pink@40,110|12:210,90,.5; suitcase:blue@80,120|22:80,120|34:225,90,.5; bag:green@130,112|44:130,112|54:240,90,.5; tag:1@60,40#12-97; tag:2@110,40#34-97; tag:3@160,40#54-97
+t Count your bags || सामान गिनें || સામાન ગણો
+d On a journey, count the bags once and remember only the number. Count again at every change. || सफ़र में एक बार सामान गिनें और सिर्फ़ संख्या याद रखें। हर बार गाड़ी बदलते समय फिर गिनें। || મુસાફરીમાં એક વાર સામાન ગણો અને ફક્ત સંખ્યા યાદ રાખો. દરેક વખતે ગાડી બદલતાં ફરી ગણો.
+@ charger-first :: room> socket@70,80; suitcase:orange@220,120,1.4; charger@78,92|20:78,92|32:140,50|48:220,98,.5; shirt@150,150,.7|55:150,150,.7|68:180,60,.7|80:220,100,.4; tick@278,70#82-97
+t Charger comes out first || चार्जर सबसे पहले निकालें || ચાર્જર સૌથી પહેલાં કાઢો
+d In a hotel or a relative's house, unplug the charger before you pack the clothes. Chargers are easy to leave behind. || होटल या रिश्तेदार के घर कपड़े रखने से पहले चार्जर निकालें। चार्जर अक्सर वहीं छूट जाता है। || હોટલ કે સગાંના ઘરે કપડાં મૂકતાં પહેલાં ચાર્જર કાઢી લો. ચાર્જર ઘણી વાર ત્યાં જ રહી જાય છે.
+# find | magnifying-glass | Finding things || चीज़ें ढूँढना || વસ્તુઓ શોધવી
+@ one-home :: room> shelf@160,80,1.3; scissors@60,150|15:60,150|40:115,55,.8; torch@160,150|35:160,150|60:160,55,.7; tape@260,150|55:260,150|80:205,55,.8; spark@160,110#84-96
+t One thing, one home || हर चीज़ की एक जगह || દરેક વસ્તુની એક જગ્યા
+d Scissors, torch, tape, nail cutter: fix one place for each and tell the whole family. || कैंची, टॉर्च, टेप, नेल कटर: हर चीज़ की एक जगह तय करें और पूरे परिवार को बताएँ। || કાતર, ટૉર્ચ, ટેપ, નેઇલ કટર: દરેકની એક જગ્યા નક્કી કરો અને આખા પરિવારને કહો.
+@ photo-box :: room> box:7@90,120,1.3; shirt@90,40|8:90,40|28:90,108,.5; flash@210,90#34-44; phone@230,90,1.4; shirt@230,84,.5#46-97; tag:7@262,40#58-97
+t Photo before you store || रखने से पहले फ़ोटो || મૂકતાં પહેલાં ફોટો
+d Packing winter clothes or festival items? Take a photo of what is inside and stick a number on the box. || सर्दी के कपड़े या त्योहार का सामान रख रहे हैं? अंदर के सामान की फ़ोटो लें और डिब्बे पर नंबर चिपकाएँ। || શિયાળાનાં કપડાં કે તહેવારનો સામાન મૂકો છો? અંદરના સામાનનો ફોટો લો અને ખોખા પર નંબર ચોંટાડો.
+@ bright-ribbon :: room> table@160,142,1.3; key@100,100|35:100,100|50:100,100,1,0,.25; key@210,96; ribbon@232,80~w40-90; eyes@160,40#36-95; spark@225,60#55-95
+t Bright ribbon on the keys || चाबी पर चमकीला रिबन || ચાવી પર ચમકતી રિબન
+d Tie a bright ribbon or a big key ring to your keys. Bright things are quicker to spot. || चाबियों पर चमकीला रिबन या बड़ा छल्ला बाँधें। चमकीली चीज़ जल्दी दिखती है। || ચાવી પર ચમકતી રિબન કે મોટું કીચેન બાંધો. ચમકતી વસ્તુ જલદી દેખાય છે.
+@ key-dots :: room> key@70,100; key@150,100; key@230,100; dot:red@58,100#15-97; dot:blue@138,100#30-97; dot:green@218,100#45-97; lock@285,60#55-97; tick@285,120#75-97
+t Coloured key dots || चाबियों पर रंगीन बिंदी || ચાવી પર રંગીન ટપકાં
+d Put a dot of a different nail polish on each similar-looking key. || एक जैसी दिखने वाली चाबियों पर अलग-अलग रंग की नेल पॉलिश की बिंदी लगाएँ। || સરખી દેખાતી ચાવીઓ પર અલગ અલગ રંગની નેઇલ પૉલિશનું ટપકું કરો.
+@ spare-key :: out> door@70,98; mat@70,162; key@70,156,.6|20:70,156,.6|50:226,96,.9; cross@110,140,.8#4-26; woman@250,120; tick@285,60#56-97
+t Spare key with someone you trust || भरोसेमंद के पास दूसरी चाबी || ભરોસાપાત્ર પાસે બીજી ચાવી
+d Leave one house key with a trusted neighbour or relative, not under the mat or in the flower pot. || घर की एक चाबी भरोसेमंद पड़ोसी या रिश्तेदार को दें। पायदान या गमले के नीचे न रखें। || ઘરની એક ચાવી ભરોસાપાત્ર પાડોશી કે સગાંને આપો. પગલૂછણિયા કે કૂંડા નીચે ન મૂકો.
+@ small-things-jar :: room> jar:clear@200,110,1.5; screw@50,150|15:50,150|32:195,118; button@90,154|35:90,154|52:206,126; battery@130,150|55:130,150|72:200,104,.8; eyes@200,36#76-97
+t The small-things jar || छोटी चीज़ों का मर्तबान || નાની વસ્તુઓની બરણી
+d Loose screws, buttons and batteries go into one clear jar with a lid, out of a small child's reach. You can see them without emptying a drawer. || पेच, बटन और बैटरी एक पारदर्शी ढक्कन वाले मर्तबान में रखें, छोटे बच्चों की पहुँच से दूर। दराज़ खाली किए बिना सब दिखेगा। || સ્ક્રૂ, બટન અને બૅટરી એક પારદર્શક ઢાંકણવાળી બરણીમાં રાખો, નાનાં બાળકોથી દૂર. ખાનું ખાલી કર્યા વગર બધું દેખાશે.
+@ retrace :: room> man@250,120|30:250,120|48:160,120|64:85,120; feet@215,166#32-97; feet@165,166#42-97; feet@115,166#52-97; ask@250,40#3-30; clock@160,45#30-97; glasses@45,140,.9#62-97; spark@45,110#68-97
+t Walk back ten minutes || दस मिनट पीछे जाएँ || દસ મિનિટ પાછળ જાઓ
+d Lost something? Stop. Walk through your last ten minutes, room by room, before turning the house upside down. || कुछ खो गया? रुकें। पूरा घर उलटने से पहले पिछले दस मिनट में जहाँ-जहाँ गए, वहाँ एक-एक कमरा देखें। || કંઈ ખોવાયું? થોભો. આખું ઘર ઊંધું કરતાં પહેલાં છેલ્લી દસ મિનિટમાં જ્યાં ગયા, ત્યાં એક એક રૂમ જુઓ.
+s Stop and think || रुकें और सोचें || થોભો અને વિચારો
+s Walk back the way you came || उसी रास्ते वापस जाएँ || એ જ રસ્તે પાછા જાઓ
+s It is usually on that path || अक्सर वहीं मिल जाता है || ઘણી વાર ત્યાં જ મળી જાય છે
+@ cable-rolls :: room> wires@70,110,1.3|30:70,110,1.3|45:70,110,.2,90,0; roll:red@130,120#40-97; roll:blue@195,120#50-97; roll:green@260,120#60-97; tag:A@130,70,.7#68-97; tag:B@195,70,.7#74-97; tag:C@260,70,.7#80-97
+t Cables in paper rolls || तार कागज़ के रोल में || વાયર કાગળના રોલમાં
+d Keep each cable in an empty tissue roll and write its name on the roll. || हर तार को टिशू के खाली रोल में रखें और रोल पर उसका नाम लिखें। || દરેક વાયરને ટિશ્યૂના ખાલી રોલમાં રાખો અને રોલ પર તેનું નામ લખો.
+# phone | mobile-screen | Phone and money || फ़ोन और पैसे || ફોન અને પૈસા
+@ lock-screen-number :: out> chair@80,135; phone@80,100,.9~w20-40; man@250,120|20:250,120|40:140,120; speech:call@190,45#48-97; heart@270,60#72-97
+t A number on the lock screen || लॉक स्क्रीन पर एक नंबर || લૉક સ્ક્રીન પર એક નંબર
+d Write "If found, call..." with a family member's number on your lock screen. A finder can then reach you without unlocking the phone. || लॉक स्क्रीन पर लिखें "मिले तो फ़ोन करें" और परिवार के किसी सदस्य का नंबर। जिसे फ़ोन मिले, वह बिना खोले बता सकेगा। || લૉક સ્ક્રીન પર લખો "મળે તો ફોન કરો" અને પરિવારના કોઈનો નંબર. જેને ફોન મળે, તે ખોલ્યા વગર જાણ કરી શકશે.
+@ imei :: room> phone@85,90,1.5; say:*#06#@85,88,1#8-97; book@225,110,1.4; say:35 7...@150,60,1|30:150,60,1,0,0|32:150,60|55:225,104,.9; tick@285,60#66-97
+t Note your IMEI today || आज ही IMEI लिख लें || આજે જ IMEI લખી લો
+d Dial *#06# and write the number in a diary at home. With it, and a police complaint, you can block a lost phone on the government's Sanchar Saathi website. || *#06# डायल करें और नंबर घर की डायरी में लिखें। इससे और पुलिस शिकायत से, खोया फ़ोन सरकार की संचार साथी वेबसाइट पर बंद कराया जा सकता है। || *#06# ડાયલ કરો અને નંબર ઘરની ડાયરીમાં લખો. આ નંબર અને પોલીસ ફરિયાદથી, ખોવાયેલો ફોન સરકારની સંચાર સાથી વેબસાઇટ પર બંધ કરાવી શકાય છે.
+@ wet-phone :: room> bowl@80,128,1.3; phone@80,90,.9|8:80,90,.9|30:80,90,.9|48:215,110; cross@80,50#10-36; drop@200,60~b#36-62; drop@232,60~b#36-62; cloth@215,110|36:150,60,1,0,0|40:150,60|48:200,106|56:230,106|62:200,106|66:260,60,1,0,0; fan@285,100~s#68-97; wind@250,90#70-97; clock@215,45#72-97
+t Wet phone: no rice || फ़ोन भीगे तो चावल में नहीं || ફોન ભીનો થાય તો ચોખામાં નહીં
+d Switch it off, wipe it, and leave it in moving air. Do not charge it until fully dry; it can take a day. Rice grains can harm it. || फ़ोन बंद करें, पोंछें और हवा में रखें। पूरी तरह सूखने तक चार्ज न करें; एक दिन लग सकता है। चावल के दाने नुकसान कर सकते हैं। || ફોન બંધ કરો, લૂછો અને હવામાં રાખો. પૂરો સુકાય નહીં ત્યાં સુધી ચાર્જ ન કરો; એક દિવસ લાગી શકે. ચોખાના દાણા નુકસાન કરી શકે.
+s Not into the rice || चावल में न डालें || ચોખામાં ન મૂકો
+s Switch off and wipe || बंद करें और पोंछें || બંધ કરો અને લૂછો
+s Dry in moving air, then charge || हवा में सुखाएँ, फिर चार्ज करें || હવામાં સૂકવો, પછી ચાર્જ કરો
+@ no-pin-to-receive :: room> phone@90,95,1.6; say:₹@90,80,1.6#4-30; say:PIN?@90,95#32-97; note500@90,60|34:90,60,1,0,0|36:90,60|52:200,60~w; mask@265,100#30-97; stop@180,110,1.3#64-97; shield@60,45#72-97
+t No PIN to receive money || पैसे पाने के लिए PIN नहीं || પૈસા મેળવવા PIN નહીં
+d You never need your UPI PIN to receive money. If someone asks for it to "send" you money, it is a fraud. || पैसे पाने के लिए UPI PIN कभी नहीं लगता। कोई पैसे "भेजने" के लिए PIN माँगे, तो वह ठगी है। || પૈસા મેળવવા UPI PIN ક્યારેય જોઈતો નથી. કોઈ પૈસા "મોકલવા" PIN માગે, તો તે છેતરપિંડી છે.
+s "I am sending you money" || "मैं आपको पैसे भेज रहा हूँ" || "હું તમને પૈસા મોકલું છું"
+s "Enter your PIN to get it" || "पाने के लिए PIN डालें" || "મેળવવા PIN નાખો"
+s Stop. A PIN only sends money out || रुकें। PIN से पैसे सिर्फ़ जाते हैं || થોભો. PINથી પૈસા ફક્ત જાય છે
+> phone-fraud-safety-older-people.html
+@ read-name-first :: out> shop@235,92,1.1; qr@235,128,.8; phone@80,110,1.3|25:150,112,1.3; speech:name@90,45#36-97; tick@150,112#56-97; note500@150,70|66:150,70,1,0,0|68:150,70|86:235,90,.5
+t Read the name, then pay || नाम पढ़ें, फिर पैसे दें || નામ વાંચો, પછી પૈસા આપો
+d After scanning a QR code, read the name aloud to the shopkeeper before you type the amount. || QR स्कैन करने के बाद रकम लिखने से पहले दुकानदार को नाम पढ़कर सुनाएँ। || QR સ્કૅન કર્યા પછી રકમ લખતાં પહેલાં દુકાનદારને નામ વાંચી સંભળાવો.
+@ save-1930 :: room> say:1930@160,40,2|20:160,40,2|35:160,40,1.5; phone@70,125,1.1; phone@160,125,1.1; phone@250,125,1.1; tick@70,125#40-97; tick@160,125#52-97; tick@250,125#64-97; shield@285,40#74-97
+t Save 1930 today || आज ही 1930 सेव करें || આજે જ 1930 સેવ કરો
+d 1930 is the national cyber fraud helpline. Save it in every phone at home. If money goes, call at once. || 1930 साइबर ठगी की राष्ट्रीय हेल्पलाइन है। घर के हर फ़ोन में सेव करें। पैसे जाएँ तो तुरंत फ़ोन करें। || 1930 સાઇબર છેતરપિંડીની રાષ્ટ્રીય હેલ્પલાઇન છે. ઘરના દરેક ફોનમાં સેવ કરો. પૈસા જાય તો તરત ફોન કરો.
+> phone-fraud-safety-older-people.html
+@ small-notes :: out> phone@90,100,1.5; bars@90,90#2-40; cross@90,95#42-97; purse@220,125,1.2; note500@220,110,.8|50:220,110,.8|68:220,62; tick@275,60#72-97
+t Small money apart || कुछ नकद अलग रखें || થોડા રોકડા અલગ રાખો
+d Keep ₹500 in small notes in a separate pocket, for the day the network or battery fails. || अलग जेब में ₹500 के छोटे नोट रखें, उस दिन के लिए जब नेटवर्क या बैटरी साथ न दे। || અલગ ખિસ્સામાં ₹500ની નાની નોટો રાખો, નેટવર્ક કે બૅટરી સાથ ન આપે તે દિવસ માટે.
+@ screenshot-ticket :: out> phone@100,100,1.6; ticket@100,95,.8#6-97; flash@100,95#22-30; bars@200,50#0-44; cross@200,50#46-97; gate@250,110|70:250,110|84:250,60; tick@160,60#66-97
+t Screenshot the ticket || टिकट का स्क्रीनशॉट || ટિકિટનો સ્ક્રીનશૉટ
+d Save the ticket, the address and the booking number as pictures before you leave, in case there is no signal. || निकलने से पहले टिकट, पता और बुकिंग नंबर की तस्वीर सेव करें, ताकि सिग्नल न मिले तो भी काम चले। || નીકળતાં પહેલાં ટિકિટ, સરનામું અને બુકિંગ નંબર ફોટામાં સેવ કરો, જેથી સિગ્નલ ન મળે તો પણ કામ ચાલે.
+@ wait-a-day :: room> cart@160,125,1.4; box:1@140,98,.6; box:2@180,98,.6|55:180,98,.6|70:180,40,.6,20,0; sun@50,45|30:160,25|45:280,45,1,0,0; moon@50,45|45:50,45,1,0,0|48:60,45|65:260,45; tick@265,120#78-97
+t Wait a day before you buy || खरीदने से पहले एक दिन रुकें || ખરીદતાં પહેલાં એક દિવસ રોકાઓ
+d Want something online that you did not plan? Leave it in the cart for one day. Buy it only if you still want it. || ऑनलाइन कुछ ऐसा पसंद आया जो सोचा नहीं था? उसे एक दिन कार्ट में रहने दें। फिर भी चाहिए, तभी खरीदें। || ઑનલાઇન વિચાર્યા વગરનું કંઈ ગમ્યું? તેને એક દિવસ કાર્ટમાં રહેવા દો. પછી પણ જોઈએ, તો જ ખરીદો.
+# kitchen | kitchen-set | In the kitchen || रसोई में || રસોડામાં
+@ half-empty-list :: kitchen> jar:dal@80,110,1.4; fridge@240,100; list@240,90,.8; arrow@160,90#30-60; spark@240,50#60-95
+t Write it at half || आधा बचे तभी लिखें || અડધું રહે ત્યારે જ લખો
+d Put an item on the fridge list when it is half finished, not when it is over. Photograph the list before you go to the shop. || कोई चीज़ आधी बचे तभी फ़्रिज की सूची में लिखें, खत्म होने पर नहीं। दुकान जाने से पहले सूची की फ़ोटो लें। || કોઈ વસ્તુ અડધી રહે ત્યારે જ ફ્રિજની યાદીમાં લખો, ખલાસ થાય ત્યારે નહીં. દુકાને જતાં પહેલાં યાદીનો ફોટો લો.
+@ old-in-front :: kitchen> shelf@160,112,1.5; jar:red@205,75|25:205,75|45:160,75; jar:red@160,75|25:160,75|45:115,75; jar:green@290,40|50:290,40|70:205,75; arrow@160,150,1,180#25-95
+t Old in front, new behind || पुराना आगे, नया पीछे || જૂનું આગળ, નવું પાછળ
+d New packets go behind the old ones, so the older one is used first. || नए पैकेट पुराने के पीछे रखें, ताकि पुराना पहले काम में आए। || નવાં પૅકેટ જૂનાની પાછળ મૂકો, જેથી જૂનું પહેલાં વપરાય.
+@ date-the-jar :: kitchen> jar:red@150,105,1.7; pen@270,60|15:270,60|35:185,100|48:150,112|58:175,112|70:270,60; tag:2/1@150,112,1#52-97
+t Date on the jar || बरनी पर तारीख || બરણી પર તારીખ
+d Write the opening date on masala, sauce and pickle with a marker or paper tape. || मसाले, सॉस और अचार पर खोलने की तारीख मार्कर या कागज़ की टेप से लिखें। || મસાલા, સૉસ અને અથાણા પર ખોલ્યાની તારીખ માર્કર કે કાગળની ટેપથી લખો.
+@ taller-pot :: kitchen> gas@160,150,1.3; pot:tall@160,98,1.2; milk@160,104,1|15:160,104,1|55:160,80,1|80:160,104,1; flame@160,134,.6~b; tick@250,70#60-97
+t A taller pot for milk || दूध के लिए ऊँचा बर्तन || દૂધ માટે ઊંચું વાસણ
+d Milk boils over when the pot is small and the gas is high. Use a pot twice the height of the milk, and stay beside it. || छोटा बर्तन और तेज़ आँच हो तो दूध उबलकर गिरता है। दूध से दुगुनी ऊँचाई का बर्तन लें और पास खड़े रहें। || વાસણ નાનું અને તાપ વધુ હોય તો દૂધ ઊભરાય છે. દૂધ કરતાં બમણી ઊંચાઈનું વાસણ લો અને પાસે ઊભા રહો.
+@ timer-not-memory :: kitchen> gas@80,150; pot@80,118; flame@80,136,.5~b; phone@150,110,.9|20:150,110,.9|45:245,95,.9; man@285,120; clock@150,50#12-60; bell@245,45~w62-90#60-97
+t Timer, not memory || याद नहीं, टाइमर || યાદ નહીં, ટાઇમર
+d Put a phone timer on the moment you light the gas, and carry the phone with you. || गैस जलाते ही फ़ोन में टाइमर लगाएँ और फ़ोन अपने साथ रखें। || ગેસ ચાલુ કરતાં જ ફોનમાં ટાઇમર મૂકો અને ફોન સાથે રાખો.
+@ cold-onion :: kitchen> fridge@70,100; onion@70,90|20:70,90|40:190,136; cool@70,50#2-30; knife@220,60|48:220,60|56:200,118|64:215,80|72:200,118|80:220,60; face:happy@275,60#50-97
+t Chop without tears || बिना आँसू प्याज काटें || આંસુ વગર ડુંગળી કાપો
+d Cool the onion in the fridge for half an hour and use a sharp knife. || प्याज को आधा घंटा फ़्रिज में ठंडा करें और तेज़ धार वाला चाकू लें। || ડુંગળીને અડધો કલાક ફ્રિજમાં ઠંડી કરો અને ધારદાર છરી વાપરો.
+@ peel-bowl :: kitchen> bowl@235,125,1.3; veg@100,130; peel@100,120|15:100,120|25:165,50|35:235,110; peel@90,125|38:90,125|48:165,50|58:232,112; peel@110,125|60:110,125|70:165,50|80:238,110; spark@100,90#84-96
+t A bowl for peels || छिलकों का एक कटोरा || છાલ માટે એક વાટકો
+d Keep one bowl beside the chopping board for peels and packets. One trip to the bin, and a clean platform. || काटते समय छिलकों और पैकेटों के लिए पास में एक कटोरा रखें। कूड़ेदान तक एक ही चक्कर और साफ़ प्लेटफ़ॉर्म। || કાપતી વખતે છાલ અને પૅકેટ માટે પાસે એક વાટકો રાખો. કચરાપેટી સુધી એક જ ફેરો અને ચોખ્ખું પ્લૅટફૉર્મ.
+@ too-salty :: kitchen> pot@100,125,1.3; salt@100,50~w4-20#2-26; face:sad@240,60#20-52; veg@30,60|34:30,60,1,0,0|36:30,60|52:95,95,.6; jar:dal@170,50,.7|48:170,50,.7,0,0|50:170,50,.7|64:110,95,.5; face:happy@240,60#70-97
+t Too much salt? Add food || नमक ज़्यादा? और सब्ज़ी डालें || મીઠું વધી ગયું? બીજું ઉમેરો
+d Add more dal, vegetables, curd or water. Spread the salt out; no trick takes it away. || और दाल, सब्ज़ी, दही या पानी मिलाएँ। नमक को फैलाएँ; कोई नुस्खा उसे निकाल नहीं सकता। || વધુ દાળ, શાક, દહીં કે પાણી ઉમેરો. મીઠું વહેંચાઈ જશે; કોઈ નુસખો તેને કાઢી શકતો નથી.
+@ rice-two-hours :: kitchen> clock@60,50; say:2 h@60,98#8-97; rice@150,128,1.1|40:150,128,1.1|60:252,92,.7; fridge@255,100; cool@255,50#62-97; tick@200,60#70-97
+t Rice in the fridge within 2 hours || चावल 2 घंटे में फ़्रिज में || ભાત 2 કલાકમાં ફ્રિજમાં
+d Put cooked rice and leftovers in small covered boxes in the fridge within two hours, sooner in summer. Eat rice within two days. Heat food once only, steaming hot. || पके चावल और बचा खाना छोटे ढके डिब्बों में दो घंटे के अंदर फ़्रिज में रखें, गर्मी में और जल्दी। चावल दो दिन में खा लें। खाना एक ही बार, भाप निकलने तक गरम करें। || રાંધેલો ભાત અને વધેલું ખાવાનું નાના ઢાંકેલા ડબ્બામાં બે કલાકમાં ફ્રિજમાં મૂકો, ઉનાળામાં વહેલું. ભાત બે દિવસમાં ખાઈ લો. ખાવાનું એક જ વાર, વરાળ નીકળે તેવું ગરમ કરો.
+@ soak-at-night :: kitchen> moon@50,42; bowl@170,124,1.5; chana@170,112,.7|20:170,112,.7|80:170,106,1.15; drop@170,60~b#5-25; zzz@260,60#30-85; sun@50,42#86-97
+t Soak before you sleep || सोने से पहले भिगोएँ || સૂતાં પહેલાં પલાળો
+d Put the bowl for chana or rajma on the platform after dinner. Seeing it will remind you to soak. || रात के खाने के बाद चने या राजमा का कटोरा प्लेटफ़ॉर्म पर रखें। उसे देखकर भिगोना याद आएगा। || રાતના જમ્યા પછી ચણા કે રાજમાનો વાટકો પ્લૅટફૉર્મ પર મૂકો. તેને જોઈને પલાળવાનું યાદ આવશે.
+# clean | broom | Cleaning and clothes || सफ़ाई और कपड़े || સફાઈ અને કપડાં
+@ two-minute-rule :: room> clock@160,55,1.3; towel@60,140|15:60,140|28:60,80; cup@160,140|38:160,140|50:160,128; shirt@260,145,.8|60:260,145,.8|74:260,85; tick@60,150#30-97; tick@160,160#52-97; tick@260,150#76-97
+t The two-minute rule || दो मिनट का नियम || બે મિનિટનો નિયમ
+d If it takes less than two minutes, do it now: hang the towel, rinse the cup, close the drawer. || जो काम दो मिनट से कम का है, अभी करें: तौलिया टाँगें, कप धोएँ, दराज़ बंद करें। || જે કામ બે મિનિટથી ઓછું છે, હમણાં જ કરો: ટુવાલ લટકાવો, કપ ધોઈ લો, ખાનું બંધ કરો.
+@ one-song :: room> note8@60,50~w; note8@250,40~w; box:1@90,145|20:90,145|45:70,110; ball@180,155|30:180,155|55:110,112,.8; book@240,150|45:240,150|70:150,108; shelf@110,140,1.1; woman@275,120~b
+t One song, one room || एक गाना, एक कमरा || એક ગીત, એક રૂમ
+d Play one song and tidy one room until it ends. Everyone joins. || एक गाना चलाएँ और उसके खत्म होने तक एक कमरा ठीक करें। सब साथ जुड़ें। || એક ગીત વગાડો અને તે પૂરું થાય ત્યાં સુધી એક રૂમ ગોઠવો. બધાં જોડાય.
+@ top-to-bottom :: room> fan@160,34,1.2~s; shelf@160,104; dust@160,58|20:160,58|40:160,92|62:160,158; broom@40,130|64:40,130|84:215,130; dust@215,158,1|84:215,158,1,0,0
+t Top to bottom || ऊपर से नीचे || ઉપરથી નીચે
+d Fan first, then shelves, then floor. Dust falls down, so you sweep only once. || पहले पंखा, फिर अलमारी, फिर फ़र्श। धूल नीचे गिरती है, तो झाड़ू एक ही बार लगेगी। || પહેલાં પંખો, પછી છાજલી, પછી ફરસ. ધૂળ નીચે પડે છે, એટલે કચરો એક જ વાર કાઢવો પડે.
+@ never-mix :: room> bottle:blue@90,105,1.3|15:90,105,1.3|35:125,95,1.3,30; bottle:green@230,105,1.3|15:230,105,1.3|35:195,95,1.3,-30; gas2@160,60#36-62; stop@160,105,1.5#52-97
+t Never mix cleaners || सफ़ाई की दवाएँ न मिलाएँ || સફાઈનાં પ્રવાહી ભેગાં ન કરો
+d Do not mix bleach with toilet cleaner, acid or any other cleaner. It can give off a poisonous gas. Use one, rinse, then the other. || ब्लीच को टॉयलेट क्लीनर, तेज़ाब या किसी और क्लीनर में न मिलाएँ। ज़हरीली गैस निकल सकती है। एक लगाएँ, पानी से धोएँ, फिर दूसरा। || બ્લીચને ટૉઇલેટ ક્લીનર, ઍસિડ કે બીજા કોઈ ક્લીનર સાથે ન ભેળવો. ઝેરી ગૅસ નીકળી શકે. એક વાપરો, પાણીથી ધુઓ, પછી બીજું.
+@ fresh-stain :: room> shirt@160,100,1.9; stain@168,105,1|30:168,105,1|75:168,105,.2,0,0; cloth@260,60|15:260,60|30:175,90|40:175,104|50:175,90|60:175,104|72:260,60; drop@260,120~b#4-30; spark@170,100#78-96
+t Cold water on a fresh stain || ताज़े दाग पर ठंडा पानी || તાજા ડાઘ પર ઠંડું પાણી
+d Dab a fresh stain with cold water at once. Do not rub, and do not iron over it. || ताज़े दाग को तुरंत ठंडे पानी से थपथपाएँ। रगड़ें नहीं और उस पर इस्त्री न करें। || તાજા ડાઘને તરત ઠંડા પાણીથી થપથપાવો. ઘસો નહીં અને તેના પર ઇસ્ત્રી ન કરો.
+@ empty-pockets :: room> washer@230,110,1.2; shirt@70,70,1.1|62:70,70,1.1|82:230,112,.5; bowl@130,145; coin@70,90|15:70,90|28:125,128; key@80,90,.5|35:80,90,.5|48:135,128,.5; tick@285,45#84-97
+t Empty the pockets || जेबें खाली करें || ખિસ્સાં ખાલી કરો
+d Keep a small box next to the washing machine. Every pocket is emptied before the clothes go in. || वॉशिंग मशीन के पास एक छोटा डिब्बा रखें। कपड़े डालने से पहले हर जेब खाली करें। || વૉશિંગ મશીન પાસે નાનો ડબ્બો રાખો. કપડાં નાખતાં પહેલાં દરેક ખિસ્સું ખાલી કરો.
+@ socks-net :: room> washer@240,110,1.2; net@110,100,1.3|45:110,100,1.3|65:240,112,.6; socks:red@50,50|8:50,50|20:100,100,.7|45:100,100,.7|46:100,100,.7,0,0; socks:blue@160,40|22:160,40|36:120,104,.7|45:120,104,.7|46:120,104,.7,0,0; socks:red@90,140#76-97; socks:blue@140,140#82-97
+t Socks in a net bag || मोज़े जाली की थैली में || મોજાં જાળીની થેલીમાં
+d Put all socks in one net bag and wash the bag. No lost partners. || सारे मोज़े एक जाली की थैली में डालकर धोएँ। कोई जोड़ीदार नहीं खोएगा। || બધાં મોજાં એક જાળીની થેલીમાં નાખીને ધુઓ. કોઈ જોડી છૂટી નહીં પડે.
+@ shake-and-hang :: out> rope@160,50; shirt@70,120,1.3~w10-35|45:70,120,1.3|62:170,82,1.3; hanger@170,50#55-97; sun@280,40; wind@70,70#10-36; spark@215,90#70-95
+t Shake, then hang || झटकें, फिर टाँगें || ઝાટકો, પછી લટકાવો
+d Give each garment one strong shake and hang shirts on hangers to dry. Less ironing. || हर कपड़े को एक बार ज़ोर से झटकें और कमीज़ें हैंगर पर सुखाएँ। इस्त्री कम करनी पड़ेगी। || દરેક કપડાને એક વાર જોરથી ઝાટકો અને શર્ટ હેંગર પર સૂકવો. ઇસ્ત્રી ઓછી કરવી પડશે.
+@ clothes-tonight :: room> moon@55,42; chair@180,120,1.4; shirt@60,120|10:60,120|26:180,72; socks:blue@60,120,1|28:60,120,1,0,0|30:60,120|46:180,118,.8; shoes@60,140|48:60,140,1,0,0|50:60,140|66:180,158; tick@255,70#70-97
+t Tomorrow's clothes tonight || कल के कपड़े आज रात || કાલનાં કપડાં આજે રાત્રે
+d Keep the full set ready at night, from uniform to socks. Find the missing button now, not at 7 am. || यूनिफ़ॉर्म से मोज़े तक पूरा सेट रात को तैयार रखें। टूटा बटन अभी देखें, सुबह 7 बजे नहीं। || યુનિફૉર્મથી મોજાં સુધી આખો સેટ રાત્રે તૈયાર રાખો. તૂટેલું બટન અત્યારે જુઓ, સવારે 7 વાગ્યે નહીં.

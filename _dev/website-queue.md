@@ -1296,3 +1296,75 @@ To add one: write a new @slug block in _dev/work/sanatan/detail/, with @parent t
 - Asked by the owner: more exposure for the family pages from the sidebar of the eye and dental pages. Clinic and patient boxes stay above; Family & Health, then My Books, below.
 - One box with six links and See all (explore.html) on 90 pages, in English, Gujarati or Hindi by page language. It replaces the separate Bright Kids Corner and Sanatan Gyan Corner boxes. The home pages stay clinic-only.
 - Built by _dev/tools/build_family_side.py; look in css/family-side.css. build_bright_kids.py and build_sanatan.py no longer add sidebar boxes.
+
+## 248. Clinic search, insurance forms and lens notes (2027-01-01)
+- Owner: could reach the Cashless Help Desk only from the blog. Now in the More menu (Patients), at the top of cashless-facilities.html and in the cashless box of 187 pages. Search button in the menu bar of 652 clinic pages, label in the page's language, visible on phones.
+- Search ranks titles first, accepts words in any order, and an insurer or TPA name opens its own card. 43 entries added.
+- Help desk: Cashless and Reimbursement groups on all 43 cards, plus a filter. All 66 saved PDFs were opened. Found: bajaj-claim.pdf is only an intimation letter; magma-claim.pdf is Part B only; fhpl, mediassist and sompo claim files are Part A only; indusind-claim-a.pdf holds both parts (dead Part B link removed); generali has one patient form; digit-claim.pdf and oriental-claim.pdf are the same IRDAI standard form.
+- Linked, not hosted (the cloud cannot download them): Star and Galaxy claim forms, Galaxy pre-auth, Magma claim A and B and Zurich Kotak pre-auth (Paramount TPA's site), Bajaj claim A and B (Bandhan Bank's site). Each was read before linking.
+- Still without an own form: cashless for Shriram and Kshema (and the four public sector insurers); reimbursement for Kshema and Narayana, and for TPAs Ericson, Good Health, Health Assist, Health India, MDIndia, Medsave, Paramount, Vidal, Volo (card says to use the insurer's form).
+- Owner's notes: insurance limit and lens choice, three things behind a good result, fixed fees the same for everyone (confirmed by the owner). Left out on purpose: any hint that care suffers when a patient bargains.
+- Menu bar between 992 and 1199 px no longer wraps to two lines.
+
+## 249. Patient guides from the blog linked on clinic pages (2027-01-01)
+- Owner: some patient pages sit in the RPC Rounds blog; link them from the clinic. 20 guides found that are written for patients. 65 clinic pages show the 1 to 4 that fit; patientzone.html and eyeinformation.html list all 20; "Eye Health Guides" added in More > Patients. Gujarati and Hindi pages use the Gujarati or Hindi version where one exists, and say "in English" where not.
+- Not linked, because the text is written for doctors although patients ask about it: eyelid-twitching-myokymia, headache-and-the-eyes, visual-snow-and-unusual-visual-symptoms, watering-eye-adults-approach, weight-loss-drugs-bariatric-surgery-eye, semaglutide-naion, presbyopia-eye-drops, myopia-control-2026. Optician pages also left out: sunglasses, spectacle lens types, new glasses not suiting.
+- No dental page for patients exists in the blog.
+
+## 250. Where will I need glasses? Pictures for each lens (2027-01-01)
+- Asked by the owner: choose an IOL and see pictures of what needs glasses and what does not, joined to the IOL vision simulator.
+- New section #glasses on iol-vision-simulator.html: 5 lens choices, 12 everyday tasks in three groups (usually no glasses, sometimes, usually glasses), astigmatism none / toric / not corrected, night note, comparison table, sources (read in PubMed, 1 Jan 2027).
+- Linked both ways with the simulator; direct links such as iol-vision-simulator.html#glasses-multi.
+- Gujarati and Hindi: see 252.
+- One EDOF choice and one Multifocal / Trifocal choice (owner, same day: too many options confuse). Joined in the pictures, the simulator, its table and FAQ. Ratings follow the more careful of the two types; the night line says designs differ, and a line says a trifocal is usually better at computer distance. Old links (#glasses-edofnd, -edofd, -bifocal, -trifocal) still open the right choice.
+- Disclaimer shown with every lens, at the owner's wish: clear vision also depends on the retina, optic nerve, cornea and the rest of the eye. Keep it.
+- "Which lens fits my daily life?" (#choose, owner, same day): the patient ticks tasks to do without glasses and answers five questions; the page shows a best match and one alternative as "Lens types to discuss with your doctor". Same pictures and ratings as the guide. Rules are in suggest() in js/iol-glasses.js: the simplest lens wins unless another covers more; an eye problem leaves only the two monofocals; night driving or dislike of halos removes multifocal / trifocal. Nothing is saved or sent. The disclaimer that the doctor decides stays with the result.
+
+## 251. Lens chooser linked from all eye and cataract pages (2027-01-01)
+- Asked by the owner ("try to link this in all eye-cataract pages").
+- A box with a button on 15 pages about cataract and lenses (list in `_dev/tools/link_lens_chooser.py`); the sidebar lens card on 69 eye pages now opens the chooser, with a second link to the road simulator; "Which Lens Fits Me?" in the Eye menu after "IOL Lens Types Guide" on all clinic pages.
+- Left out on purpose: blog pages for doctors, dental pages, cards on the home pages.
+
+## 252. Lens chooser and glasses pictures in Gujarati and Hindi (2027-01-01)
+- Agreed by the owner. Pages which-lens-fits-me-gujarati.html and which-lens-fits-me-hindi.html: chooser, pictures (words in the drawings too), table, both disclaimers. Same rules and ratings as the English page.
+- Linked from the boxes, sidebar cards and menu of the Gujarati and Hindi pages, from patient-leaflets.html and the leaflet rows. The road simulator stays in English and the links say so.
+- Waiting for the owner to check the wording. No "reviewed by" line until then.
+
+## 253. Five cataract packages from the owner's sheet (2027-01-01)
+- Premium Freedom 1,00,000 to 1,20,000 (toric 1,20,000 to 1,40,000), Monofocal Advanced / Active 60,000 (75,000), Standard HD 45,000 (60,000), Standard Comfort 30,000 to 35,000, Essential Care 25,000. Medicines and goggles (about 500) currently free.
+- The old aspheric and yellow packages are merged into Standard HD 45,000; whether the lens is aspheric, yellow or both depends on the company (owner).
+- Replaced: Basic lens with MICS 25,000, Monofocal Spheric 35,000, Aspheric 40,000, Aspheric Yellow 45,000, Enhanced Monofocal and its Yellow version 60,000, and "quoted after biometry" for toric, EDOF, multifocal and trifocal.
+- International pages: same prices, without the 25,000 package, in rupees and about US dollars at 95.
+- Owner confirmed the range as per the list: 25,000 to 1,20,000, up to 1,40,000 with toric.
+
+## 254. Patient leaflets on eyelid twitching, headache and watering eyes (2027-01-01)
+- Agreed by the owner. The blog pages on these topics are for doctors, so patients now get clinic leaflets in plain words, in English, Gujarati and Hindi.
+- New: eyelid-twitching, headache-from-eyes, watering-eyes-gujarati, watering-eyes-hindi and the other language versions (8 pages). watering-eyes.html existed (5 Nov 2026, adults only): same address, now with babies, home care, warning signs and an original drawing of the tear drain.
+- Linked from the leaflet library, Patients' Zone, Eye & Related Diseases, netragyan, the "Helpful guides" boxes (23 guides on 85 clinic pages) and the blog's guide list. The three doctors' pages link to the leaflets.
+- Facts checked on 1 Jan 2027 with NHS, NICE, EyeWiki, Mayo Clinic, patient.info, Glaucoma Research Foundation, Hull NHS and PubMed abstracts.
+- Text read and approved by the owner (1 Jan 2027); "Medically reviewed" line on all nine pages. The owner wants HTML pages only, no PDFs.
+
+## 255. More symptom pages, eye and dental (2027-01-01)
+Owner: "you can also add such similar issue's pages if you feel...to get better SEO when patient search for these terms".
+- 39 new pages (13 topics in English, Gujarati and Hindi where no page existed, plus Hindi floaters). List and rules: CLAUDE.md, "More symptom pages".
+- Older pages kept at their own address and linked: floaters.html (new title and description only), floatersgujarati, styegujarati, conjunctivitis (three languages), chalazion, dental-problem-guide, eight dental treatment pages, dentalinformation.
+- Status: eye text approved by the owner (1 Jan 2027), review line added. Clove oil advice changed at the owner's request (toothache pages and dental-problem-guide). Dental text reviewed by Dr Dhara Patel (confirmed by the owner, 1 Jan 2027), review line added. Ready for the next upload.
+
+## 256. Patient animations, eye and dental (2027-01-02)
+- Asked by the owner ("patient explanation animations ... whole sections for patient education"). Three samples shown on 1 Jan; the owner chose "Yes, make the rest" on 2 Jan and wrote "all are good .. go ahead" and, when asked about Dr Dhara Patel, "yes...go for both eye n dental pages animations - all are okay".
+- 18 topics. Eye operations: cataract, pterygium, LASIK, eye injection, glaucoma laser. Eye tests: vision and glasses, air puff pressure, dilated check, OCT, field test, lens measurement. Dental: scaling, filling, root canal, crown, implant, extraction, braces.
+- Reviewer lines on all 18 topics: eye Dr Dhaval Patel, dental Dr Dhara Patel (the owner confirmed both on 2 Jan 2027).
+- A filling has no treatment page of its own, so that animation is only on the section page.
+
+## 257. Daily Life Hacks (2027-01-02)
+- Owner approved the list (2 Jan 2027) and asked for car, two-wheeler and journey tips, a colourful animated page, and the tips from the rest of the site in one place.
+- New page daily-life-hacks.html, 15 groups, every hack with its own animated drawing. Short health and eye hacks link to their full pages.
+- Full-screen player, search, saved hacks, today's hack, leaving check with a card to print, WhatsApp link to one hack.
+- Tile on explore.html, sitemap and search entry. Not in the menu, footer or home page.
+- Also linked in the Family & Health sidebar box (added with the 2 January zip; to undo, remove its line in LINKS of `build_family_side.py` and run it).
+
+## 258. Tips for myopia-control glasses (2027-01-02)
+- From Udenia H et al., Rom J Ophthalmol 2026;70(4):498-518 (doi 10.22336/rjo.2026.70), sent by the owner. Trial figures for HAL wear time, 6-year DIMS and rebound checked against the PubMed abstracts.
+- Parents: myopia.html#myopia-glasses-tips. Doctors: myopia-control-2026.html#lens-tips. Wear advice in the spectacle guide changed from 10-12 hours to 12 hours or more.
+- Approved by the owner; lines that followed the article closely were rewritten, and the checklist order is our own. Article credited and linked on both pages.
+- Gujarati and Hindi pages not changed.

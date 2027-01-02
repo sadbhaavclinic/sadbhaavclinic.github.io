@@ -1,0 +1,173 @@
+# morning | school | Mornings and school || सुबह और स्कूल || સવાર અને સ્કૂલ
+@ bag-at-the-door :: room> door@272,98; moon@60,42#0-62; zzz@130,40#34-60; book@60,140|6:60,140|18:110,112,.6|24:110,112,.6,0,0; tiffin@160,146|16:160,146|28:115,112,.6|34:115,112,.6,0,0; bag:orange@110,125,1.3|36:110,125,1.3|56:215,125,1.3; sun@60,42#66-97; child@150,125|66:150,125,1,0,0|68:110,125|86:185,125; spark@215,80#80-96
+t Bag at the door by night || रात को बस्ता दरवाज़े पर || રાત્રે દફ્તર દરવાજે
+d Pack the school bag and the office bag before bed and stand them by the door. || सोने से पहले स्कूल और ऑफ़िस का बैग भरकर दरवाज़े के पास रखें। || સૂતાં પહેલાં સ્કૂલ અને ઑફિસની બૅગ ભરીને દરવાજા પાસે મૂકો.
+s Pack at night || रात को भरें || રાત્રે ભરો
+s Stand it by the door || दरवाज़े के पास रखें || દરવાજા પાસે મૂકો
+s Pick it up and go || उठाएँ और निकलें || ઉપાડો અને નીકળો
+@ alarm-across-room :: room> bed@70,140,1.2; alarm@270,120~w0-60; bell@270,70#4-60; man@80,95,.9|25:80,95,.9|32:130,120|55:235,120; sun@160,40#62-97; tick@270,70#66-97
+t Alarm across the room || अलार्म बिस्तर से दूर || અલાર્મ પથારીથી દૂર
+d Keep the alarm where you must stand up to stop it. || अलार्म वहाँ रखें जहाँ बंद करने के लिए उठना पड़े। || અલાર્મ ત્યાં મૂકો જ્યાં બંધ કરવા ઊભા થવું પડે.
+@ leave-now-alarm :: room> alarm@60,80,1.2~w4-30; say:-10@60,40#8-97; shoes@140,150#30-97; bottle:blue@195,135#45-97; key@245,140#60-97; door@285,98; tick@160,70,1.4#76-97
+t An alarm called "Leave now" || "अब निकलें" वाला अलार्म || "હવે નીકળો" અલાર્મ
+d Set a second alarm ten minutes before you must go. Use those minutes for shoes, bottle and keys. || निकलने से दस मिनट पहले का दूसरा अलार्म लगाएँ। ये मिनट जूते, बोतल और चाबी के लिए हैं। || નીકળવાની દસ મિનિટ પહેલાંનો બીજો અલાર્મ મૂકો. આ મિનિટો બૂટ, બૉટલ અને ચાવી માટે છે.
+@ picture-list :: room> board@190,90,1.7; brush2@150,60,.7; bucket@150,92,.6; shirt@150,124,.6; tick@205,60,.8#20-97; tick@205,92,.8#42-97; tick@205,124,.8#64-97; child@80,125~b; heart@80,60#76-97
+t Picture list for little ones || छोटे बच्चों के लिए चित्र सूची || નાનાં બાળકો માટે ચિત્ર યાદી
+d Draw brush, bath, clothes, breakfast and bag, and stick it at the child's height. The child ticks; you do not shout. || ब्रश, नहाना, कपड़े, नाश्ता और बस्ते के चित्र बनाकर बच्चे की ऊँचाई पर चिपकाएँ। बच्चा निशान लगाए, आपको चिल्लाना न पड़े। || બ્રશ, નાહવું, કપડાં, નાસ્તો અને દફ્તરનાં ચિત્રો દોરીને બાળકની ઊંચાઈએ ચોંટાડો. બાળક નિશાની કરે, તમારે બૂમો ન પાડવી પડે.
+@ name-on-everything :: out> bottle:blue@60,125,1.3|50:60,125,1.3|80:235,125,1.3; tag:☎@60,130,.8#14-50; school@265,100,.9|45:265,100,.9|48:265,100,.9,0,0; house@265,100#50-97; umbrella@140,120,.8#26-97; tag:☎@140,140,.7#32-97; heart@265,40#82-97
+t Name on everything || हर चीज़ पर नाम || દરેક વસ્તુ પર નામ
+d Write the name and a phone number on the bottle, tiffin, umbrella and sweater. || बोतल, टिफ़िन, छाते और स्वेटर पर नाम और फ़ोन नंबर लिखें। || બૉટલ, ટિફિન, છત્રી અને સ્વેટર પર નામ અને ફોન નંબર લખો.
+@ number-in-pocket :: out> child@110,125,1.1|45:110,125,1.1|65:170,125,1.1; note:☎@180,50|10:180,50|26:116,128,.5|44:116,128,.5|48:116,128,.5,0,0; police@230,118#30-97; speech:call@262,45#46-97; woman@55,120#70-97; heart@110,50#78-97
+t Your number in the child's pocket || बच्चे की जेब में आपका नंबर || બાળકના ખિસ્સામાં તમારો નંબર
+d In a mela, station or temple, put a slip with your number in the child's pocket and fix one meeting place. || मेले, स्टेशन या मंदिर में बच्चे की जेब में अपने नंबर की पर्ची रखें और मिलने की एक जगह तय करें। || મેળા, સ્ટેશન કે મંદિરમાં બાળકના ખિસ્સામાં તમારા નંબરની ચિઠ્ઠી મૂકો અને મળવાની એક જગ્યા નક્કી કરો.
+@ photo-before-crowd :: out> child@90,125,1.2; phone@200,100,1.5; flash@200,100#20-32; child@200,98,.55#33-97; people@275,128,.9#52-97; eyes@275,50#58-97
+t Photo before the crowd || भीड़ से पहले एक फ़ोटो || ભીડ પહેલાં એક ફોટો
+d Take a photo of your child before you enter a crowded place. You will have today's clothes to show if needed. || भीड़ वाली जगह जाने से पहले बच्चे की फ़ोटो लें। ज़रूरत पड़े तो आज के कपड़े दिखा सकेंगे। || ભીડવાળી જગ્યાએ જતાં પહેલાં બાળકનો ફોટો લો. જરૂર પડે તો આજનાં કપડાં બતાવી શકાશે.
+@ homework-table :: room> table@170,140,1.5; clock@60,50; lamp@235,90; book@150,100,1.1#20-97; pen@200,98#32-97; child@80,125|10:60,125|35:105,125; tick@150,45#70-97
+t Same time, same table || वही समय, वही मेज़ || એ જ સમય, એ જ ટેબલ
+d Fix one table and one time for homework. Pencils, sharpener and eraser stay there in a box. || होमवर्क के लिए एक मेज़ और एक समय तय करें। पेंसिल, शार्पनर और रबर वहीं एक डिब्बे में रहें। || હોમવર્ક માટે એક ટેબલ અને એક સમય નક્કી કરો. પેન્સિલ, સંચો અને રબર ત્યાં જ એક ડબ્બામાં રહે.
+# papers | folder-open | Papers and bills || कागज़ और बिल || કાગળ અને બિલ
+@ file-each :: room> note@60,50|8:60,50|28:80,125,.5; note@160,40|22:160,40|42:160,125,.5; note@260,50|36:260,50|56:240,125,.5; file:red@80,130,1.1; file:blue@160,130,1.1; file:green@240,130,1.1; face:happy@80,85,.5#60-97; face:happy@160,85,.5#66-97; face:happy@240,85,.5#72-97
+t One file for each person || हर सदस्य की एक फ़ाइल || દરેક સભ્યની એક ફાઇલ
+d Give every family member one file: ID copies, school or work papers, reports. Write the name on the spine. || हर सदस्य की एक फ़ाइल बनाएँ: पहचान पत्र की कॉपी, स्कूल या काम के कागज़, रिपोर्ट। किनारे पर नाम लिखें। || દરેક સભ્યની એક ફાઇલ બનાવો: ઓળખપત્રની કૉપી, સ્કૂલ કે કામના કાગળ, રિપોર્ટ. કિનારે નામ લખો.
+@ one-bill-day :: room> calendar:5@160,105,1.7; bulb@50,60|10:50,60|28:140,110,.4; drop@50,140|25:50,140|42:160,112,.6; phone@270,60|40:270,60|56:180,110,.4; school@270,140,.7|54:270,140,.7|70:165,120,.3; tick@215,60,1.3#76-97
+t One bill day a month || महीने में एक बिल का दिन || મહિનામાં એક બિલનો દિવસ
+d Choose one date for light, gas, mobile and school fees. Put it on the calendar as a repeating reminder. || बिजली, गैस, मोबाइल और स्कूल फ़ीस के लिए एक तारीख चुनें। कैलेंडर में हर महीने का रिमाइंडर लगाएँ। || લાઇટ, ગૅસ, મોબાઇલ અને સ્કૂલ ફી માટે એક તારીખ પસંદ કરો. કૅલેન્ડરમાં દર મહિનાનું રિમાઇન્ડર મૂકો.
+@ photograph-bill :: room> note:₹@90,100,1.7|40:90,100,1.7|80:90,100,1.7,0,.18; flash@90,100#16-26; phone@230,100,1.6; note:₹@230,96,.9#28-97; tick@285,45#70-97
+t Photograph the bill || बिल की फ़ोटो लें || બિલનો ફોટો લો
+d Shop bills fade. Photograph the bill and the warranty card on the day you buy. || दुकान के बिल की छपाई उड़ जाती है। खरीदने के दिन ही बिल और वारंटी कार्ड की फ़ोटो लें। || દુકાનનાં બિલ ઝાંખાં પડી જાય છે. ખરીદીના દિવસે જ બિલ અને વૉરંટી કાર્ડનો ફોટો લો.
+@ write-on-machine :: room> fridge@100,98,1.3; note:☎@240,60|10:240,60|28:100,110,.7; zap@160,60#44-62; speech:call@215,60#58-97; man@240,122; tick@285,45#78-97
+t Write on the machine || मशीन पर लिख दें || મશીન પર લખી દો
+d Stick the purchase date and the service number on the side of the fridge, AC or water purifier. || फ़्रिज, AC या वॉटर प्यूरीफ़ायर के किनारे खरीद की तारीख और सर्विस नंबर चिपकाएँ। || ફ્રિજ, AC કે વૉટર પ્યુરિફાયરની બાજુ પર ખરીદીની તારીખ અને સર્વિસ નંબર ચોંટાડો.
+@ digilocker :: road> scooter@80,120,1.2|68:80,120,1.2|95:20,120,1.2; police@250,110; phone@165,80,1.4#20-97; idcard@165,78,.8#26-97; tick@165,78#50-97
+t Licence and RC in DigiLocker || लाइसेंस और RC डिजिलॉकर में || લાઇસન્સ અને RC ડિજિલૉકરમાં
+d Keep them in the DigiLocker app too. The road transport ministry has asked states to accept them like the originals. || इन्हें डिजिलॉकर ऐप में भी रखें। सड़क परिवहन मंत्रालय ने राज्यों से इन्हें असली की तरह मानने को कहा है। || તેને ડિજિલૉકર ઍપમાં પણ રાખો. માર્ગ પરિવહન મંત્રાલયે રાજ્યોને તે અસલની જેમ સ્વીકારવા કહ્યું છે.
+@ lock-aadhaar :: room> finger@130,100,1.8; lock@130,100,.1,0,0|25:130,40,1.3,0,0|28:130,40,1.3|42:130,105,1.3; mask@260,110#4-97; cross@260,60#54-97; shield@200,45#60-97
+t Lock your Aadhaar biometrics || आधार का बायोमेट्रिक लॉक करें || આધારનું બાયોમેટ્રિક લૉક કરો
+d UIDAI lets you lock your fingerprint, iris and face, so that nobody can use them. Unlock when you need them. || UIDAI की सुविधा से उँगली, आँख और चेहरे की पहचान लॉक करें, ताकि कोई इनका उपयोग न कर सके। ज़रूरत पर खोल लें। || UIDAIની સુવિધાથી આંગળી, આંખ અને ચહેરાની ઓળખ લૉક કરો, જેથી કોઈ વાપરી ન શકે. જરૂર પડે ત્યારે ખોલો.
+@ purpose-on-copy :: room> idcard@150,100,2; pen@80,60|15:80,60|20:95,120|65:205,80|80:280,50; scrib@150,100,1.3,-18#40-97; tick@270,110#82-97
+t Write the purpose on copies || कॉपी पर कारण लिखें || કૉપી પર કારણ લખો
+d On every ID photocopy, write what it is for and the date, such as "For SIM card only, 2 Jan 2027". || पहचान पत्र की हर फ़ोटोकॉपी पर लिखें कि किसलिए है और तारीख, जैसे "केवल सिम कार्ड के लिए, 2 जनवरी 2027"। || ઓળખપત્રની દરેક ફોટોકૉપી પર શા માટે છે તે અને તારીખ લખો, જેમ કે "ફક્ત સિમ કાર્ડ માટે, 2 જાન્યુઆરી 2027".
+@ renew-early :: room> calendar:30@220,105,1.6; idcard@80,70; car:red@80,140,.7; arrow@150,105,1,180#20-60; calendar:1@80,105,1.3#50-97; bell@130,50~w60-90#56-97; tick@220,105,1.6#76-97
+t Renewal reminder, a month early || एक महीना पहले रिमाइंडर || એક મહિનો વહેલું રિમાઇન્ડર
+d Licence, insurance, PUC, passport: set the reminder 30 days before the last date. || लाइसेंस, बीमा, PUC, पासपोर्ट: आखिरी तारीख से 30 दिन पहले का रिमाइंडर लगाएँ। || લાઇસન્સ, વીમો, PUC, પાસપોર્ટ: છેલ્લી તારીખના 30 દિવસ પહેલાંનું રિમાઇન્ડર મૂકો.
+# safe | house-chimney | A safer home || सुरक्षित घर || સલામત ઘર
+@ regulator-off :: kitchen> gas@90,140,1.4; flame@90,112~b#0-26; cylinder@230,115,1.3; tick@90,80#28-97; cross@230,62,.7#46-97; bulb@160,40#0-70; dark@160,100#72-97; moon@50,42#72-97
+t Regulator off at night || रात को रेगुलेटर बंद || રાત્રે રેગ્યુલેટર બંધ
+d Make it the last job in the kitchen: burner off, regulator off, light off. || रसोई का आखिरी काम यही रखें: बर्नर बंद, रेगुलेटर बंद, बत्ती बंद। || રસોડાનું છેલ્લું કામ આ જ રાખો: બર્નર બંધ, રેગ્યુલેટર બંધ, લાઇટ બંધ.
+@ smell-gas :: room> cylinder@70,118,1.2; gas2@70,60#2-50; switch@160,60; flame@215,62#2-34; cross@160,60,1.1#8-34; cross@215,62,1.1#8-34; window@185,75#38-97; wind@130,70#46-70; man@130,122|34:130,122|52:200,122|72:275,122; say:1906@265,50,1.3#72-97
+t Smell gas? || गैस की गंध? || ગૅસની ગંધ?
+d No flame and no switches. Turn the regulator off, open doors and windows, go outside, then call 1906. || न आग जलाएँ, न कोई स्विच छुएँ। रेगुलेटर बंद करें, दरवाज़े-खिड़कियाँ खोलें, बाहर जाएँ, फिर 1906 पर फ़ोन करें। || આગ ન સળગાવો, કોઈ સ્વિચ ન અડો. રેગ્યુલેટર બંધ કરો, બારી-બારણાં ખોલો, બહાર જાઓ, પછી 1906 પર ફોન કરો.
+s No flame, no switches || न आग, न स्विच || ન આગ, ન સ્વિચ
+s Regulator off, windows open || रेगुलेटर बंद, खिड़की खुली || રેગ્યુલેટર બંધ, બારી ખુલ્લી
+s Go outside, then call 1906 || बाहर जाएँ, फिर 1906 || બહાર જાઓ, પછી 1906
+@ torch-place :: room> bed@80,140,1.2; table@235,142; torch@235,104|45:235,104|60:200,80,1.1,-40; dark@160,100#14-62; beam@150,60#62-97; bulb@160,30#0-12; man@150,120#30-97
+t Torch in one fixed place || टॉर्च की एक पक्की जगह || ટૉર્ચની એક પાકી જગ્યા
+d Keep a charged torch at the same spot near the bed. Everyone should be able to find it in the dark. || चार्ज की हुई टॉर्च बिस्तर के पास एक ही जगह रखें। अँधेरे में भी सबको मिल जाए। || ચાર્જ કરેલી ટૉર્ચ પથારી પાસે એક જ જગ્યાએ રાખો. અંધારામાં પણ બધાંને મળી જાય.
+@ label-switches :: room> board@160,95,2; switch@105,80,.9; switch@160,80,.9; switch@215,80,.9; fan@105,125,.4#22-97; geyser@160,125,.4#42-97; bulb@215,125,.5#62-97; hand@215,90|70:290,150|84:222,92
+t Label the switches || स्विच पर नाम लिखें || સ્વિચ પર નામ લખો
+d Write fan, geyser, AC and kitchen under the switches and the MCBs. || स्विच और MCB के नीचे पंखा, गीज़र, AC और रसोई लिखें। || સ્વિચ અને MCB નીચે પંખો, ગીઝર, AC અને રસોડું લખો.
+@ one-machine-socket :: room> extension@160,110,1.5; iron@70,60,.9|36:70,60,.9|55:60,120; geyser@160,50,.8|36:160,50,.8|55:160,70,.9; heater@250,60,.8|36:250,60,.8|55:262,125; zap@160,95,1.4~w#8-34; cross@160,110,1.5#36-97; socket@60,70#56-97; socket@262,70#56-97
+t One heavy machine, one socket || एक भारी मशीन, एक सॉकेट || એક ભારે મશીન, એક સૉકેટ
+d Geyser, iron, heater: plug each straight into the wall, never together on an extension board. || गीज़र, इस्त्री, हीटर: हर एक को सीधे दीवार के सॉकेट में लगाएँ, एक्सटेंशन बोर्ड पर एक साथ कभी नहीं। || ગીઝર, ઇસ્ત્રી, હીટર: દરેકને સીધું દીવાલના સૉકેટમાં લગાવો, એક્સ્ટેન્શન બોર્ડ પર સાથે ક્યારેય નહીં.
+@ handles-in :: kitchen> gas@190,150,1.4; pan@190,116,1.3|30:190,116,1.3|50:190,116,1.3,0,0; flame@190,134,.5~b; child@70,125|10:60,125|30:100,122; cross@130,90#14-34; pan2@190,116,1.3#40-97; tick@260,70#60-97
+t Handles turned in || हैंडल अंदर की ओर || હાથા અંદરની તરફ
+d Turn pan handles towards the wall, away from little hands. || बर्तन के हैंडल दीवार की ओर घुमाकर रखें, छोटे हाथों से दूर। || વાસણના હાથા દીવાલ તરફ ફેરવીને રાખો, નાના હાથોથી દૂર.
+@ wipe-spill :: room> puddle@190,168,1.2|45:190,168,1.2|70:190,168,.1,0,0; man@60,120|25:60,120|40:130,120; cloth@130,60#26-44; cloth@160,160|45:160,160|52:215,160|59:165,160|66:215,160|72:280,160,1,0,0; spark@190,140#74-96
+t Wipe the spill first || गिरा हुआ पहले पोंछें || ઢોળાયેલું પહેલાં લૂછો
+d Water or oil on the floor? Wipe it before you do anything else. || फ़र्श पर पानी या तेल गिरा? कुछ और करने से पहले उसे पोंछें। || ફરસ પર પાણી કે તેલ ઢોળાયું? બીજું કંઈ કરતાં પહેલાં તેને લૂછો.
+> preventing-falls-older-people.html
+@ numbers-on-fridge :: kitchen> fridge@160,92,1.6; say:112@90,40|6:60,50,1.3|24:160,62,1; say:108@250,40|26:265,50,1.3|42:160,88,1; house@60,130,.6|44:60,130,.6|60:145,118,.35; bulb@265,130,.6|56:265,130,.6|72:178,118,.35; tick@225,40#78-97
+t Emergency numbers on the fridge || फ़्रिज पर ज़रूरी नंबर || ફ્રિજ પર જરૂરી નંબર
+d Write 112, 108, the family doctor, a neighbour and the electrician in large letters. || 112, 108, घर के डॉक्टर, पड़ोसी और बिजली मिस्त्री के नंबर बड़े अक्षरों में लिखें। || 112, 108, ઘરના ડૉક્ટર, પાડોશી અને ઇલેક્ટ્રિશિયનના નંબર મોટા અક્ષરે લખો.
+> first-aid-emergency-card.html
+# car | car-side | Driving a car || कार चलाते समय || કાર ચલાવતાં
+@ seat-mirror-belt :: room> seat@70,110,1.2; tick@70,60#14-97; mirror@160,90,1.3; tick@160,60#36-97; belt@250,100,1.3; tick@250,55#58-97; key@160,145#74-97
+t Seat, mirror, belt, then start || सीट, शीशा, बेल्ट, फिर स्टार्ट || સીટ, અરીસો, બેલ્ટ, પછી સ્ટાર્ટ
+d Same order every time. Set the seat and the mirrors before the car moves, and wait until every belt clicks, back seat too. || हर बार यही क्रम। गाड़ी चलने से पहले सीट और शीशे ठीक करें, और पीछे वालों की बेल्ट लगने तक रुकें। || દર વખતે આ જ ક્રમ. ગાડી ચાલે તે પહેલાં સીટ અને અરીસા ગોઠવો, અને પાછળ બેઠેલાંનો બેલ્ટ લાગે ત્યાં સુધી રોકાઓ.
+@ far-hand-door :: road> carside@120,118,1.5; cardoor@150,112,1|30:150,112,1|42:150,112,1,-20|62:150,112,1,-20|70:150,112; cycle@330,130|20:330,130|75:10,130; eyes@150,50#14-66; hand@185,95#8-40; stop@220,60#42-66; tick@150,45#76-97
+t Open the door with the far hand || दूर वाले हाथ से दरवाज़ा खोलें || દૂરના હાથે દરવાજો ખોલો
+d Use the hand that is away from the door. Your body turns, and you see the bike or cycle coming from behind. || दरवाज़े से दूर वाला हाथ लगाएँ। शरीर अपने आप घूमेगा और पीछे से आती बाइक या साइकिल दिखेगी। || દરવાજાથી દૂરનો હાથ વાપરો. શરીર આપોઆપ ફરશે અને પાછળથી આવતી બાઇક કે સાઇકલ દેખાશે.
+s Reach with the far hand || दूर वाला हाथ बढ़ाएँ || દૂરનો હાથ લંબાવો
+s Look behind and wait || पीछे देखें और रुकें || પાછળ જુઓ અને રોકાઓ
+s Open when it is clear || रास्ता खाली हो तब खोलें || રસ્તો ખાલી થાય ત્યારે ખોલો
+@ three-second-gap :: road> tree@200,95; car:red@150,130|40:360,130|41:360,130,1,0,0; car:gold@-40,130|12:-40,130|70:190,130|100:330,130; say:1@90,50,1.3#26-38; say:2@130,50,1.3#38-50; say:3@170,50,1.3#50-97
+t Count three seconds || तीन सेकंड गिनें || ત્રણ સેકન્ડ ગણો
+d When the car ahead passes a tree or pole, count one, two, three. If you reach it sooner, drop back. In rain, leave about double. || आगे की गाड़ी पेड़ या खंभे से निकले तो एक, दो, तीन गिनें। आप पहले पहुँचें तो पीछे रहें। बारिश में लगभग दुगुनी दूरी रखें। || આગળની ગાડી ઝાડ કે થાંભલો વટાવે ત્યારે એક, બે, ત્રણ ગણો. તમે વહેલા પહોંચો તો પાછળ રહો. વરસાદમાં લગભગ બમણું અંતર રાખો.
+@ tyre-check :: out> tyre@110,105,1.7; gauge@220,90|10:280,60|30:190,110; calendar:1@265,70#46-97; coin@110,55,.9#40-66; tick@110,105,1.5#70-97
+t Tyres once a month || महीने में एक बार टायर || મહિનામાં એક વાર ટાયર
+d Check the air when the tyres are cold, and before every long trip. Do not forget the spare. Change a tyre when its grooves are nearly flat. || टायर ठंडे हों तब हवा जाँचें, और हर लंबी यात्रा से पहले भी। स्टेपनी न भूलें। खाँचे लगभग मिट जाएँ तो टायर बदलें। || ટાયર ઠંડાં હોય ત્યારે હવા તપાસો, અને દરેક લાંબી મુસાફરી પહેલાં પણ. સ્ટેપની ન ભૂલો. ખાંચા લગભગ ઘસાઈ જાય તો ટાયર બદલો.
+@ look-before-lock :: road> carside@150,112,1.7; bag:pink@60,120|8:60,120|24:108,94,.45; child@134,95,.5; sun@285,40; man@285,118#36-97; eyes@175,45#46-80; heart@225,60#76-97
+t Your bag goes on the back seat || अपना बैग पीछे की सीट पर || તમારી બૅગ પાછળની સીટ પર
+d Travelling with a small child? Put your bag beside them, so you look there before you lock. Never leave a child in a parked car, even for two minutes. || छोटे बच्चे के साथ हैं? अपना बैग उसके पास रखें, ताकि लॉक करने से पहले वहाँ नज़र जाए। खड़ी कार में बच्चे को दो मिनट भी न छोड़ें। || નાના બાળક સાથે છો? તમારી બૅગ તેની પાસે મૂકો, જેથી લૉક કરતાં પહેલાં ત્યાં નજર જાય. ઊભેલી કારમાં બાળકને બે મિનિટ પણ ન છોડો.
+@ sleepy-stop :: road> car:blue@60,130|30:160,130|100:160,130; moon@280,40; face:sleepy@60,60|30:160,60#0-44; zzz@200,50#36-72; say:20 min@160,60,1.1#46-74; cup@230,110#64-97; face:happy@160,60#76-97
+t Sleepy? Stop and nap || नींद आए तो रुककर झपकी लें || ઊંઘ આવે તો રોકાઈને ઝોકું લો
+d Park in a safe, lit place and sleep for 20 minutes. Tea or coffee helps only for a short time; loud music does not replace sleep. || सुरक्षित, रोशनी वाली जगह गाड़ी रोकें और 20 मिनट सो लें। चाय-कॉफ़ी का असर थोड़ी देर का है; तेज़ संगीत नींद की जगह नहीं ले सकता। || સલામત, અજવાળાવાળી જગ્યાએ ગાડી રોકો અને 20 મિનિટ સૂઈ જાઓ. ચા-કૉફીની અસર થોડી વાર જ રહે છે; મોટું સંગીત ઊંઘની જગ્યા ન લઈ શકે.
+@ highway-1033 :: road> car:red@100,130; smoke@70,95#4-97; triangle@40,140#24-97; phone@180,80,1.4#30-97; say:1033@180,78,.8#36-97; truck@400,120|55:400,120|82:255,120
+t 1033 on the highway || हाईवे पर 1033 || હાઇવે પર 1033
+d Breakdown, accident or illness on a national highway? Call 1033, day or night. Stand behind the barrier, away from traffic, while you wait. || राष्ट्रीय राजमार्ग पर गाड़ी बिगड़े, दुर्घटना हो या तबीयत खराब हो? दिन हो या रात, 1033 पर फ़ोन करें। इंतज़ार में ट्रैफ़िक से दूर, रेलिंग के पीछे खड़े रहें। || રાષ્ટ્રીય ધોરીમાર્ગ પર ગાડી બગડે, અકસ્માત થાય કે તબિયત બગડે? દિવસ હોય કે રાત, 1033 પર ફોન કરો. રાહ જોતાં ટ્રાફિકથી દૂર, રેલિંગ પાછળ ઊભા રહો.
+@ flooded-road :: road> rain@160,60; water@240,160,1.3~b; car:gold@20,130|40:130,130|55:130,130|90:-50,130; stop@200,80,1.2#36-97; arrow@80,60,1,180#56-90
+t Water on the road? Turn back || सड़क पर पानी? लौट जाएँ || રસ્તા પર પાણી? પાછા વળો
+d You cannot see how deep it is, or the open drain below it. Wait, or take another road. || पानी कितना गहरा है या नीचे खुला नाला है, यह दिखता नहीं। रुकें, या दूसरा रास्ता लें। || પાણી કેટલું ઊંડું છે કે નીચે ખુલ્લી ગટર છે, તે દેખાતું નથી. રોકાઓ, અથવા બીજો રસ્તો લો.
+@ dip-lights :: night> car:gold@60,130; beam2@150,120,1.3#0-40; beam2@150,135,.8#44-97; car:blue@330,130|20:330,130,1,0,1|100:215,130; face:sad@270,60#14-40; face:happy@270,60#48-97
+t Dip the lights || लाइट नीची करें || લાઇટ નીચી કરો
+d High beam blinds the driver in front of you. Switch to low beam when a vehicle comes towards you or is just ahead. || हाई बीम से सामने वाले को कुछ नहीं दिखता। सामने से गाड़ी आए या कोई ठीक आगे हो, तो लो बीम करें। || હાઈ બીમથી સામેવાળાને કંઈ દેખાતું નથી. સામેથી ગાડી આવે કે કોઈ બરાબર આગળ હોય, ત્યારે લો બીમ કરો.
+@ clean-inside-glass :: night> glass@160,95,2; smear@160,95,1.5|30:160,95,1.5|65:160,95,1.5,0,0; cloth@90,80|25:90,80|35:220,70|45:100,100|55:220,120|68:290,150,1,0,0; spark@200,70#70-96
+t Clean the glass inside too || शीशा अंदर से भी साफ़ करें || કાચ અંદરથી પણ સાફ કરો
+d A film on the inside of the windscreen spreads the light at night. Wipe it with a clean dry cloth every week. || विंडस्क्रीन के अंदर जमी परत रात में रोशनी फैलाती है। हर हफ़्ते साफ़ सूखे कपड़े से पोंछें। || વિન્ડસ્ક્રીનની અંદરનું પડ રાત્રે પ્રકાશ ફેલાવે છે. દર અઠવાડિયે ચોખ્ખા સૂકા કપડાથી લૂછો.
+@ hot-car :: road> sun@280,40; carside@150,112,1.6; hot@150,50~b#2-44; wind@150,70#30-70; cool@150,50#62-97; face:happy@240,80#74-97
+t Let the hot air out first || पहले गर्म हवा निकालें || પહેલાં ગરમ હવા કાઢો
+d Open all the doors or windows for a minute, then start the AC. The car cools sooner. || एक मिनट सारे दरवाज़े या खिड़कियाँ खोलें, फिर AC चलाएँ। कार जल्दी ठंडी होगी। || એક મિનિટ બધા દરવાજા કે બારીઓ ખોલો, પછી AC ચાલુ કરો. કાર જલદી ઠંડી થશે.
+@ parking-photo :: road> car:blue@60,130; car:green@150,130; car:red@240,130; pillar:B7@240,70; phone@100,65,1.2|10:60,60,1.2|24:200,70,1.2; flash@240,70#26-33; man@20,122,1,0,0|40:20,122,1,0,0|42:20,122|66:190,122; ask@60,50#42-60; pillar:B7@200,70,.45#36-97; spark@240,105#70-96
+t Photo of the parking spot || पार्किंग की फ़ोटो || પાર્કિંગનો ફોટો
+d Photograph the pillar number, or the nearest shop board, when you park. || गाड़ी लगाते ही खंभे का नंबर या पास की दुकान का बोर्ड फ़ोटो में लें। || ગાડી મૂકતાં જ થાંભલાનો નંબર કે પાસેની દુકાનના બોર્ડનો ફોટો લો.
+s Park and take a photo || गाड़ी लगाएँ, फ़ोटो लें || ગાડી મૂકો, ફોટો લો
+s Forgot where? || कहाँ लगाई थी? || ક્યાં મૂકી હતી?
+s The photo leads you back || फ़ोटो रास्ता बताएगी || ફોટો રસ્તો બતાવશે
+@ phone-away :: road> car:gold@60,130|40:130,130|60:190,130|100:190,130; phone@130,60|15:130,60|30:200,70,.7; bag:pink@210,80#0-50; map@100,50#2-20; speech:call@200,55#64-97; stop@265,80,.8#52-97
+t Map first, phone away || पहले मैप, फिर फ़ोन अंदर || પહેલાં મૅપ, પછી ફોન અંદર
+d Set the map before you start, then put the phone away. Stop at the side to take a call. || चलने से पहले मैप लगाएँ, फिर फ़ोन रख दें। कॉल लेनी हो तो किनारे रुकें। || નીકળતાં પહેલાં મૅપ મૂકો, પછી ફોન મૂકી દો. કૉલ લેવો હોય તો બાજુ પર રોકાઓ.
+@ fuel-half :: road> pump@250,105,1.2; fuel@100,80,1.6; needle@100,92,1.6,60|45:100,92,1.6,0; car:red@-30,140,.8|40:-30,140,.8|75:190,140,.8; drop@215,90~b#74-97
+t Fill up at half || आधी टंकी पर भरवाएँ || અડધી ટાંકીએ ભરાવો
+d On long trips and in heavy rain, fill up at half a tank, not at the last line. || लंबी यात्रा और तेज़ बारिश में आधी टंकी पर ही भरवाएँ, आखिरी निशान पर नहीं। || લાંબી મુસાફરી અને ભારે વરસાદમાં અડધી ટાંકીએ જ ભરાવો, છેલ્લા નિશાને નહીં.
+# bike | motorcycle | Scooter and bike || स्कूटर और बाइक || સ્કૂટર અને બાઇક
+@ helmet-click :: room> face:happy@160,118,1.5; helmetf@160,36,1.5|10:160,36,1.5|30:160,116,1.5; strap@160,163,1.2#42-97; spark@205,150#50-66; child@275,125#66-97; helmetf@275,111,.5#72-97; tick@60,80,1.3#82-97
+t Helmet on, strap clicked || हेलमेट पहनें, पट्टा बाँधें || હેલ્મેટ પહેરો, પટ્ટો બાંધો
+d An open strap lets the helmet fly off. Buy one with the ISI mark and a snug fit, and one for the person behind too. || पट्टा खुला हो तो हेलमेट उड़ जाता है। ISI निशान वाला, ठीक बैठने वाला हेलमेट लें, और पीछे बैठने वाले के लिए भी। || પટ્ટો ખુલ્લો હોય તો હેલ્મેટ ઊડી જાય છે. ISI માર્કવાળું, બરાબર બેસે તેવું હેલ્મેટ લો, અને પાછળ બેસનાર માટે પણ.
+s Helmet on || हेलमेट पहनें || હેલ્મેટ પહેરો
+s Click the strap || पट्टा बाँधें || પટ્ટો બાંધો
+s One for the person behind too || पीछे वाले के लिए भी || પાછળ બેસનાર માટે પણ
+@ stand-up :: road> rider@110,125,1.25|70:110,125,1.25|97:300,125,1.25; stand@108,156,.85,35|25:108,156,.85,35|45:108,156,.85,90|70:108,156,.85,90|71:108,156,.85,90,0; arrow@66,150,.7,-90#20-50; tick@190,60#50-97
+t Stand up before you go || चलने से पहले स्टैंड ऊपर || નીકળતાં પહેલાં સ્ટૅન્ડ ઉપર
+d Say "stand" each time you sit down, and look at it. A side stand left down can throw you at the first turn. || बैठते ही "स्टैंड" बोलें और देखें। खुला साइड स्टैंड पहले ही मोड़ पर गिरा सकता है। || બેસતાં જ "સ્ટૅન્ડ" બોલો અને જુઓ. ખુલ્લું સાઇડ સ્ટૅન્ડ પહેલા જ વળાંકે પાડી શકે છે.
+@ key-before-seat :: road> scooter@150,118,1.7; key@150,60|8:150,60|26:160,98,.7|44:160,98,.7|62:240,60; cross@160,95,.8#22-42; arrow@200,80,.9,-35#44-62; hand@248,75#56-97; tick@285,60#70-97
+t Key out before the seat shuts || सीट बंद करने से पहले चाबी हाथ में || સીટ બંધ કરતાં પહેલાં ચાવી હાથમાં
+d Take the key in your hand before you close the scooter seat. || स्कूटर की सीट बंद करने से पहले चाबी हाथ में ले लें। || સ્કૂટરની સીટ બંધ કરતાં પહેલાં ચાવી હાથમાં લઈ લો.
+@ both-brakes :: road> rider@10,120,1.3|45:190,120,1.3|100:190,120,1.3; rain@160,50; hand@110,60#24-97; hand@160,60#30-97; cone@275,145; tick@230,60#58-97
+t Both brakes, gently || दोनों ब्रेक, धीरे से || બંને બ્રેક, હળવેથી
+d Squeeze the front and back brakes together, little by little. Start earlier in the rain and brake before the turn, not in it. || आगे और पीछे के ब्रेक साथ में, धीरे-धीरे दबाएँ। बारिश में जल्दी शुरू करें और मोड़ से पहले ब्रेक लगाएँ, मोड़ में नहीं। || આગળ અને પાછળની બ્રેક સાથે, ધીમે ધીમે દબાવો. વરસાદમાં વહેલી શરૂ કરો અને વળાંક પહેલાં બ્રેક મારો, વળાંકમાં નહીં.
+@ first-rain :: road> rain@160,50; manhole@190,168; zebra@250,165; rider@10,112,1.1|30:110,112,1.1|50:180,100,1.1|100:310,112,1.1; slip@190,140#30-97; cross@250,140,.7#40-97
+t Mind the wet paint and covers || गीली पट्टी और ढक्कन से बचें || ભીના પટ્ટા અને ઢાંકણથી બચો
+d In the rain, painted lines, drain covers and oil spots turn slippery. Slow down and ride around them. || बारिश में सड़क की पेंट वाली पट्टियाँ, नाले के ढक्कन और तेल के धब्बे फिसलन भरे होते हैं। धीमे चलें और बचकर निकलें। || વરસાદમાં રસ્તાના રંગેલા પટ્ટા, ગટરનાં ઢાંકણ અને તેલના ડાઘ લપસણા થાય છે. ધીમે ચલાવો અને બાજુમાંથી નીકળો.
+@ tuck-dupatta :: road> scooter@120,120,1.5; scarf@70,110,1.2~w0-40|38:70,110,1.2|55:140,70,.7; cross@65,140#8-36; woman@250,112,1.1#4-97; tick@200,60#62-97
+t Tuck in the dupatta || दुपट्टा समेट लें || દુપટ્ટો ખોસી લો
+d Dupatta, sari end, scarf or bag strap: tuck it in before the wheel can catch it. || दुपट्टा, साड़ी का पल्लू, स्कार्फ़ या बैग का पट्टा: पहिए में फँसने से पहले समेट लें। || દુપટ્ટો, સાડીનો છેડો, સ્કાર્ફ કે બૅગનો પટ્ટો: પૈડામાં ફસાય તે પહેલાં ખોસી લો.
+@ truck-mirror :: road> truck@90,110,1.5; mirror@160,70,.6; rider@60,150,.9|30:60,150,.9|70:255,150,.9; cross@60,110,.9#6-34; eyes@160,40#50-97; tick@255,90#72-97
+t See the truck driver's mirror || ट्रक के शीशे में दिखें || ટ્રકના અરીસામાં દેખાઓ
+d If you cannot see the driver's mirror, the driver cannot see you. Do not ride close beside or right behind a truck or bus. || आपको ड्राइवर का शीशा न दिखे, तो ड्राइवर को आप नहीं दिखते। ट्रक या बस से सटकर, बगल में या ठीक पीछे न चलें। || તમને ડ્રાઇવરનો અરીસો ન દેખાય, તો ડ્રાઇવરને તમે નથી દેખાતા. ટ્રક કે બસની અડોઅડ, બાજુમાં કે બરાબર પાછળ ન ચલાવો.
+@ bright-at-night :: night> rider@90,125,1.3; shine@84,40#30-97; car:gold@340,130|30:340,130|80:235,130; beam3@180,125,1#40-97; eyes@235,70#56-97
+t Be seen at night || रात में दिखाई दें || રાત્રે દેખાઓ
+d Wear something light, and put a strip of reflective tape on the helmet and the bag. || हल्के रंग के कपड़े पहनें और हेलमेट व बैग पर चमकने वाली टेप लगाएँ। || આછા રંગનાં કપડાં પહેરો અને હેલ્મેટ તથા બૅગ પર ચમકતી ટેપ લગાવો.
+@ visor-down :: road> face:happy@130,105,1.5; helmetf@130,103,1.5; dust@270,90|10:280,90|35:180,95|45:200,60|60:280,40; fly@290,100|50:290,100|70:180,100|80:240,50; visor@121,100,1.5#12-97; eye@250,140#70-97; tick@285,140,.7#76-97
+t Visor down, eyes safe || शीशा नीचे, आँखें सुरक्षित || કાચ નીચે, આંખ સલામત
+d Dust and insects hit the eye hard at speed. Keep the visor down or wear clear glasses. Use dark glasses only by day. || तेज़ चलने पर धूल और कीड़े आँख में ज़ोर से लगते हैं। हेलमेट का शीशा नीचे रखें या साफ़ चश्मा पहनें। काला चश्मा सिर्फ़ दिन में। || ઝડપમાં ધૂળ અને જીવડાં આંખમાં જોરથી વાગે છે. હેલ્મેટનો કાચ નીચે રાખો કે પારદર્શક ચશ્માં પહેરો. કાળાં ચશ્માં ફક્ત દિવસે.
+> chemical-eye-injury-first-aid.html
+@ rain-kit :: road> cloud@70,40; cloud@250,45; rain@160,70#40-97; scooter@110,125,1.3; raincoat@110,110,.3,0,0|40:110,110,.3|58:200,100,1.1; pouch@110,110,.3,0,0|50:110,110,.3|68:270,110; phone@270,108,.5#68-97
+t Rain kit under the seat || सीट के नीचे बारिश का सामान || સીટ નીચે વરસાદનો સામાન
+d Keep a raincoat, a cloth and a plastic pouch for the phone in the scooter all through the monsoon. || पूरे मानसून में स्कूटर में रेनकोट, एक कपड़ा और फ़ोन के लिए प्लास्टिक की थैली रखें। || આખા ચોમાસામાં સ્કૂટરમાં રેઇનકોટ, એક કપડું અને ફોન માટે પ્લાસ્ટિકની થેલી રાખો.
+@ helmet-holder :: room> helmet@160,110,1.8; gloves@60,60|12:60,60|32:150,118,.7; maskf@260,60|36:260,60|56:172,120,.7; arrow@160,50,1,90#14-56; tick@250,110,1.2#66-97
+t Helmet holds the gloves and mask || दस्ताने और मास्क हेलमेट में || મોજાં અને માસ્ક હેલ્મેટમાં
+d Keep gloves and mask inside the helmet when you take it off. One thing to pick up, not three. || हेलमेट उतारकर दस्ताने और मास्क उसी में रखें। उठानी है एक चीज़, तीन नहीं। || હેલ્મેટ ઉતારીને મોજાં અને માસ્ક તેમાં જ મૂકો. ઉપાડવાની એક વસ્તુ, ત્રણ નહીં.
+@ sunday-five :: out> scooter@100,115,1.5; tyre@200,60,.6#10-97; drop@245,60#26-97; bulb@290,60,.7#42-97; speech:!@200,120,.8#58-97; brakes@250,120#72-97; calendar:S@40,45,.8; tick@285,125#84-97
+t Sunday five-point check || रविवार की पाँच जाँच || રવિવારની પાંચ તપાસ
+d Air, oil, lights, horn, brakes. Five minutes at home can save a bad day on the road. || हवा, तेल, लाइट, हॉर्न, ब्रेक। घर पर पाँच मिनट रास्ते की बड़ी परेशानी बचा सकते हैं। || હવા, ઑઇલ, લાઇટ, હૉર્ન, બ્રેક. ઘરે પાંચ મિનિટ રસ્તાની મોટી મુશ્કેલી બચાવી શકે છે.
